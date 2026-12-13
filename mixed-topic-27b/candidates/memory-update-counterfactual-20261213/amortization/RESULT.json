@@ -1,0 +1,687 @@
+{
+  "checks": 27200,
+  "sink": 8016708,
+  "cells": [
+    {
+      "len": 5,
+      "queries": 1,
+      "episodes": 32,
+      "reps": 453,
+      "times": {
+        "scan": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "indexed": [
+          13,
+          13,
+          13,
+          13,
+          12
+        ],
+        "online": [
+          17,
+          17,
+          16,
+          16,
+          16
+        ]
+      },
+      "median": {
+        "scan": 6,
+        "indexed": 13,
+        "online": 16
+      }
+    },
+    {
+      "len": 5,
+      "queries": 4,
+      "episodes": 32,
+      "reps": 120,
+      "times": {
+        "scan": [
+          4,
+          6,
+          5,
+          5,
+          5
+        ],
+        "indexed": [
+          6,
+          5,
+          5,
+          6,
+          6
+        ],
+        "online": [
+          7,
+          7,
+          7,
+          6,
+          6
+        ]
+      },
+      "median": {
+        "scan": 5,
+        "indexed": 6,
+        "online": 7
+      }
+    },
+    {
+      "len": 5,
+      "queries": 16,
+      "episodes": 32,
+      "reps": 31,
+      "times": {
+        "scan": [
+          5,
+          5,
+          4,
+          6,
+          5
+        ],
+        "indexed": [
+          3,
+          4,
+          3,
+          3,
+          3
+        ],
+        "online": [
+          3,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "median": {
+        "scan": 5,
+        "indexed": 3,
+        "online": 4
+      }
+    },
+    {
+      "len": 5,
+      "queries": 64,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          11,
+          12,
+          11,
+          12,
+          11
+        ],
+        "indexed": [
+          8,
+          7,
+          8,
+          7,
+          8
+        ],
+        "online": [
+          8,
+          7,
+          7,
+          7,
+          8
+        ]
+      },
+      "median": {
+        "scan": 11,
+        "indexed": 8,
+        "online": 7
+      }
+    },
+    {
+      "len": 20,
+      "queries": 1,
+      "episodes": 32,
+      "reps": 373,
+      "times": {
+        "scan": [
+          8,
+          8,
+          9,
+          8,
+          8
+        ],
+        "indexed": [
+          29,
+          32,
+          28,
+          29,
+          29
+        ],
+        "online": [
+          43,
+          41,
+          41,
+          41,
+          40
+        ]
+      },
+      "median": {
+        "scan": 8,
+        "indexed": 29,
+        "online": 41
+      }
+    },
+    {
+      "len": 20,
+      "queries": 4,
+      "episodes": 32,
+      "reps": 114,
+      "times": {
+        "scan": [
+          9,
+          9,
+          9,
+          9,
+          8
+        ],
+        "indexed": [
+          11,
+          10,
+          11,
+          12,
+          11
+        ],
+        "online": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "median": {
+        "scan": 9,
+        "indexed": 11,
+        "online": 14
+      }
+    },
+    {
+      "len": 20,
+      "queries": 16,
+      "episodes": 32,
+      "reps": 30,
+      "times": {
+        "scan": [
+          8,
+          9,
+          8,
+          8,
+          9
+        ],
+        "indexed": [
+          5,
+          4,
+          5,
+          5,
+          5
+        ],
+        "online": [
+          6,
+          6,
+          6,
+          6,
+          5
+        ]
+      },
+      "median": {
+        "scan": 8,
+        "indexed": 5,
+        "online": 6
+      }
+    },
+    {
+      "len": 20,
+      "queries": 64,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          23,
+          23,
+          23,
+          23,
+          23
+        ],
+        "indexed": [
+          8,
+          9,
+          10,
+          9,
+          9
+        ],
+        "online": [
+          9,
+          8,
+          9,
+          9,
+          9
+        ]
+      },
+      "median": {
+        "scan": 23,
+        "indexed": 9,
+        "online": 9
+      }
+    },
+    {
+      "len": 100,
+      "queries": 1,
+      "episodes": 32,
+      "reps": 191,
+      "times": {
+        "scan": [
+          10,
+          9,
+          8,
+          9,
+          10
+        ],
+        "indexed": [
+          58,
+          58,
+          57,
+          57,
+          57
+        ],
+        "online": [
+          93,
+          96,
+          94,
+          94,
+          93
+        ]
+      },
+      "median": {
+        "scan": 9,
+        "indexed": 57,
+        "online": 94
+      }
+    },
+    {
+      "len": 100,
+      "queries": 4,
+      "episodes": 32,
+      "reps": 88,
+      "times": {
+        "scan": [
+          19,
+          19,
+          20,
+          20,
+          20
+        ],
+        "indexed": [
+          28,
+          28,
+          28,
+          27,
+          27
+        ],
+        "online": [
+          46,
+          44,
+          45,
+          44,
+          44
+        ]
+      },
+      "median": {
+        "scan": 20,
+        "indexed": 28,
+        "online": 44
+      }
+    },
+    {
+      "len": 100,
+      "queries": 16,
+      "episodes": 32,
+      "reps": 28,
+      "times": {
+        "scan": [
+          21,
+          22,
+          22,
+          21,
+          21
+        ],
+        "indexed": [
+          11,
+          11,
+          12,
+          12,
+          12
+        ],
+        "online": [
+          16,
+          16,
+          16,
+          15,
+          16
+        ]
+      },
+      "median": {
+        "scan": 21,
+        "indexed": 12,
+        "online": 16
+      }
+    },
+    {
+      "len": 100,
+      "queries": 64,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          59,
+          59,
+          62,
+          58,
+          58
+        ],
+        "indexed": [
+          15,
+          15,
+          14,
+          14,
+          14
+        ],
+        "online": [
+          17,
+          17,
+          17,
+          17,
+          16
+        ]
+      },
+      "median": {
+        "scan": 59,
+        "indexed": 14,
+        "online": 17
+      }
+    },
+    {
+      "len": 500,
+      "queries": 1,
+      "episodes": 32,
+      "reps": 56,
+      "times": {
+        "scan": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "indexed": [
+          66,
+          64,
+          66,
+          69,
+          67
+        ],
+        "online": [
+          130,
+          130,
+          128,
+          132,
+          128
+        ]
+      },
+      "median": {
+        "scan": 6,
+        "indexed": 66,
+        "online": 130
+      }
+    },
+    {
+      "len": 500,
+      "queries": 4,
+      "episodes": 32,
+      "reps": 42,
+      "times": {
+        "scan": [
+          17,
+          17,
+          17,
+          17,
+          16
+        ],
+        "indexed": [
+          51,
+          49,
+          50,
+          51,
+          51
+        ],
+        "online": [
+          96,
+          97,
+          98,
+          97,
+          98
+        ]
+      },
+      "median": {
+        "scan": 17,
+        "indexed": 51,
+        "online": 97
+      }
+    },
+    {
+      "len": 500,
+      "queries": 16,
+      "episodes": 32,
+      "reps": 21,
+      "times": {
+        "scan": [
+          37,
+          36,
+          37,
+          38,
+          37
+        ],
+        "indexed": [
+          27,
+          29,
+          29,
+          29,
+          28
+        ],
+        "online": [
+          51,
+          51,
+          51,
+          53,
+          52
+        ]
+      },
+      "median": {
+        "scan": 37,
+        "indexed": 29,
+        "online": 51
+      }
+    },
+    {
+      "len": 500,
+      "queries": 64,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          139,
+          140,
+          140,
+          138,
+          143
+        ],
+        "indexed": [
+          32,
+          33,
+          33,
+          33,
+          34
+        ],
+        "online": [
+          54,
+          53,
+          54,
+          54,
+          54
+        ]
+      },
+      "median": {
+        "scan": 140,
+        "indexed": 33,
+        "online": 54
+      }
+    },
+    {
+      "len": 2000,
+      "queries": 1,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ],
+        "indexed": [
+          97,
+          98,
+          92,
+          90,
+          92
+        ],
+        "online": [
+          186,
+          190,
+          187,
+          185,
+          184
+        ]
+      },
+      "median": {
+        "scan": 6,
+        "indexed": 92,
+        "online": 186
+      }
+    },
+    {
+      "len": 2000,
+      "queries": 4,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          27,
+          27,
+          27,
+          29,
+          26
+        ],
+        "indexed": [
+          91,
+          92,
+          93,
+          91,
+          91
+        ],
+        "online": [
+          184,
+          184,
+          184,
+          179,
+          181
+        ]
+      },
+      "median": {
+        "scan": 27,
+        "indexed": 91,
+        "online": 184
+      }
+    },
+    {
+      "len": 2000,
+      "queries": 16,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          100,
+          98,
+          98,
+          98,
+          106
+        ],
+        "indexed": [
+          92,
+          93,
+          93,
+          93,
+          98
+        ],
+        "online": [
+          183,
+          184,
+          183,
+          189,
+          196
+        ]
+      },
+      "median": {
+        "scan": 98,
+        "indexed": 93,
+        "online": 184
+      }
+    },
+    {
+      "len": 2000,
+      "queries": 64,
+      "episodes": 32,
+      "reps": 20,
+      "times": {
+        "scan": [
+          434,
+          446,
+          433,
+          443,
+          437
+        ],
+        "indexed": [
+          99,
+          107,
+          106,
+          100,
+          102
+        ],
+        "online": [
+          189,
+          198,
+          194,
+          193,
+          190
+        ]
+      },
+      "median": {
+        "scan": 437,
+        "indexed": 102,
+        "online": 193
+      }
+    }
+  ],
+  "clock": "Date.now ms; pre-parsed synthetic events; build/reset and reads included; generation excluded; 2 warmup and 5 timed batches rotating order. Millisecond resolution limits small cells."
+}
