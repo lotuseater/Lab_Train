@@ -143,7 +143,7 @@ class CandidateCensusTests(unittest.TestCase):
         with self.assertRaisesRegex(A.AuditError,'DERIVED_SHA256_MISMATCH'):
             A.audit(self.root,scope)
         p=self.root/'candidates/temporal-evidence-v2/train-endpoints.jsonl'
-        p.write_text('{"group_id":"te-000001","prefix":[]}\\n')
+        p.write_text('{"group_id":"te-000001","prefix":[]}\n')
         import hashlib
         side=self.root/'candidates/temporal-evidence-v2/evidence-endpoints.jsonl'
         valid=A.explicit_scope('candidates/temporal-evidence-v2',
@@ -155,14 +155,14 @@ class CandidateCensusTests(unittest.TestCase):
     def test_derived_cannot_mask_a_chat_row_or_lack_group(self):
         chat,side,sha=self.scoped()
         p=self.root/side
-        p.write_text('{"group_id":"te-000001","id":"chat-1","prompt":"hidden"}\\n')
+        p.write_text('{"group_id":"te-000001","id":"chat-1","prompt":"hidden"}\n')
         import hashlib
         valid=A.explicit_scope('candidates/temporal-evidence-v2',
                               ['train-endpoints.jsonl'],
                               ['evidence-endpoints.jsonl='+hashlib.sha256(p.read_bytes()).hexdigest()])
         with self.assertRaisesRegex(A.AuditError,'DERIVED_NOT_NONCHAT'):
             A.audit(self.root,valid)
-        p.write_text('{"source_ids":["te-000001-en"],"prefix":[]}\\n')
+        p.write_text('{"source_ids":["te-000001-en"],"prefix":[]}\n')
         valid=A.explicit_scope('candidates/temporal-evidence-v2',
                               ['train-endpoints.jsonl'],
                               ['evidence-endpoints.jsonl='+hashlib.sha256(p.read_bytes()).hexdigest()])
@@ -219,9 +219,9 @@ class CandidateCensusTests(unittest.TestCase):
         self.scoped()
         side=self.root/'candidates/temporal-evidence-v2/evidence-endpoints.jsonl'
         import hashlib
-        for bad,reason in [('{"group_id":"ok","group_id":"other"}\\n','DUPLICATE_JSON_KEY'),
+        for bad,reason in [('{"group_id":"ok","group_id":"other"}\n','DUPLICATE_JSON_KEY'),
                            ('{"group_id":"ok"}','MISSING_FINAL_NEWLINE'),
-                           ('{"group_id":"ok","n":NaN}\\n','NONFINITE_JSON')]:
+                           ('{"group_id":"ok","n":NaN}\n','NONFINITE_JSON')]:
             side.write_text(bad)
             pin=hashlib.sha256(side.read_bytes()).hexdigest()
             scope=A.explicit_scope('candidates/temporal-evidence-v2',
