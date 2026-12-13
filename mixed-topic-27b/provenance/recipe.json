@@ -1,0 +1,1488 @@
+{
+  "schema": "lab.question-assembly.recipe.v1",
+  "pack_location": "myminio/zlydni/gorobchyk/learning-lab/mixed-topic-27b/pack-1210/assembly-20261210T144211Z",
+  "minimum_distinct_questions": 100000,
+  "topics": [
+    "ukrainian",
+    "values",
+    "politics",
+    "cpp-software",
+    "logic-probability-reasoning"
+  ],
+  "packs": [
+    {
+      "path": "data/ft/uk-tasks/packed-extractive-L2048",
+      "topic": "ukrainian"
+    },
+    {
+      "path": "data/ft/uk-tasks/packed-extractive-closed-L2048",
+      "topic": "ukrainian"
+    },
+    {
+      "path": "data/ft/uk-tasks/packed-extractive-closed-bare-L2048",
+      "topic": "ukrainian"
+    },
+    {
+      "path": "data/ft/uk-tasks/packed-extractive-closed-d1-L2048",
+      "topic": "ukrainian"
+    },
+    {
+      "path": "data/ft/uk-tasks/packed-extractive-closed-mc-L2048",
+      "topic": "ukrainian"
+    },
+    {
+      "path": "data/ft/uk/packed-instruction-L2048-v4",
+      "topic": "ukrainian",
+      "question_marker": "\nЗапитання: ",
+      "question_field_by_task": {
+        "gec-instruct": "source_text"
+      }
+    },
+    {
+      "path": "data/ft/uk-round-20261109/packed-instruction-human-r3-L2048",
+      "topic": "ukrainian",
+      "question_marker": "\nЗапитання: ",
+      "question_field_by_task": {
+        "gec-instruct": "source_text"
+      }
+    },
+    {
+      "path": "data/ft/uk/packed-general-L2048",
+      "topic": "ukrainian",
+      "question_marker": "\nЗапитання: "
+    },
+    {
+      "path": "data/ft/uk/packed-gec-L2048-v2",
+      "topic": "ukrainian",
+      "decode_tokenizer": "models/Qwen3.5-0.8B-Base/tokenizer.json"
+    },
+    {
+      "path": "data/ft/code-rft/round2-rows/packed-rows-L2048",
+      "topic": "cpp-software",
+      "fact_field": "mbpp_task",
+      "fact_namespace": "mbpp"
+    },
+    {
+      "path": "data/ft/code/packed-fix-pairs-L2048-v1",
+      "topic": "cpp-software"
+    },
+    {
+      "path": "data/ft/code/packed-review-L2048-v1",
+      "topic": "cpp-software"
+    },
+    {
+      "path": "data/ft/code-v2/packed-tasks-L2048",
+      "topic": "cpp-software"
+    },
+    {
+      "path": "data/ft/code-v2-real/packed-L2048",
+      "topic": "cpp-software"
+    },
+    {
+      "path": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/packed-cpp419-L2048",
+      "topic": "cpp-software",
+      "input_aliases": {
+        "/home/jovyan/.local/share/learning-lab/control/cpp-larger-fallback-prep-r1/op13-clean419/out/rows419.jsonl": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/rows419.jsonl"
+      }
+    },
+    {
+      "path": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/packed-python-L2048",
+      "topic": "cpp-software",
+      "input_aliases": {
+        "/home/jovyan/.local/share/learning-lab/control/cpp-larger-fallback-prep-r1/op06-python-tranche/out/rows-python.jsonl": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/rows-python.jsonl"
+      }
+    },
+    {
+      "path": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/cpp-slices-r1/program-pack/packed-cpp-programs293-L2048",
+      "topic": "cpp-software",
+      "input_aliases": {
+        "/home/jovyan/.local/share/learning-lab/control/books-cpp-slices-r1/selected/programs293.rows.jsonl": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/cpp-slices-r1/programs293.rows.jsonl"
+      }
+    },
+    {
+      "path": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/function-qualification-r1/function-pack/packed-cpp-functions-L2048",
+      "topic": "cpp-software",
+      "input_aliases": {
+        "/home/jovyan/.local/share/learning-lab/control/books-function-qualification-r1/qualified.rows.jsonl": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/function-qualification-r1/qualified.rows.jsonl"
+      }
+    },
+    {
+      "path": "results/mixed-topic-27b/datagen-1129/py-cpython-r1/packed-py-cpython-r1-L5120",
+      "topic": "cpp-software"
+    },
+    {
+      "path": "data/ft/values-round-20261109/packed-dialogue-L2048",
+      "topic": "values",
+      "politics_value_areas": [
+        "anti-aggression",
+        "anti-authoritarian",
+        "anti-colonial",
+        "anti-communist",
+        "anti-election-manipulation",
+        "anti-totalitarian",
+        "democracy",
+        "independence",
+        "ukraine"
+      ],
+      "exclude_tasks": [
+        "safety-dialogue",
+        "safety-preference"
+      ],
+      "semantic_provenance_field": "value_area"
+    },
+    {
+      "path": "data/ft/values-round-20261109/packed-chosen-L2048",
+      "topic": "values",
+      "politics_value_areas": [
+        "anti-aggression",
+        "anti-authoritarian",
+        "anti-colonial",
+        "anti-communist",
+        "anti-election-manipulation",
+        "anti-totalitarian",
+        "democracy",
+        "independence",
+        "ukraine"
+      ],
+      "exclude_tasks": [
+        "safety-dialogue",
+        "safety-preference"
+      ],
+      "semantic_provenance_field": "value_area"
+    },
+    {
+      "path": "results/math-train-20261111/pod-inputs/packed/logic",
+      "topic": "logic-probability-reasoning",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family",
+      "input_aliases": {
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L1/train.jsonl": "results/math-train-20261111/data/L1/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L1/val.jsonl": "results/math-train-20261111/data/L1/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L2/train.jsonl": "results/math-train-20261111/data/L2/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L2/val.jsonl": "results/math-train-20261111/data/L2/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L3/train.jsonl": "results/math-train-20261111/data/L3/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L3/val.jsonl": "results/math-train-20261111/data/L3/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L4/train.jsonl": "results/math-train-20261111/data/L4/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L4/val.jsonl": "results/math-train-20261111/data/L4/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L5/train.jsonl": "results/math-train-20261111/data/L5/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L5/val.jsonl": "results/math-train-20261111/data/L5/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L6/train.jsonl": "results/math-train-20261111/data/L6/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L6/val.jsonl": "results/math-train-20261111/data/L6/val.jsonl"
+      }
+    },
+    {
+      "path": "results/math-train-20261111/pod-inputs/packed/probability",
+      "topic": "logic-probability-reasoning",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family",
+      "input_aliases": {
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P1/train.jsonl": "results/math-train-20261111/data/P1/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P1/val.jsonl": "results/math-train-20261111/data/P1/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P2/train.jsonl": "results/math-train-20261111/data/P2/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P2/val.jsonl": "results/math-train-20261111/data/P2/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P3/train.jsonl": "results/math-train-20261111/data/P3/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P3/val.jsonl": "results/math-train-20261111/data/P3/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P4/train.jsonl": "results/math-train-20261111/data/P4/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P4/val.jsonl": "results/math-train-20261111/data/P4/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P5/train.jsonl": "results/math-train-20261111/data/P5/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P5/val.jsonl": "results/math-train-20261111/data/P5/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P6/train.jsonl": "results/math-train-20261111/data/P6/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P6/val.jsonl": "results/math-train-20261111/data/P6/val.jsonl"
+      }
+    },
+    {
+      "path": "results/math-train-20261111/pod-inputs/packed/maths",
+      "topic": "logic-probability-reasoning",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family",
+      "input_aliases": {
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/A1/train.jsonl": "results/math-train-20261111/data/A1/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/A1/val.jsonl": "results/math-train-20261111/data/A1/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/G1/train.jsonl": "results/math-train-20261111/data/G1/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/G1/val.jsonl": "results/math-train-20261111/data/G1/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/S1/train.jsonl": "results/math-train-20261111/data/S1/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/S1/val.jsonl": "results/math-train-20261111/data/S1/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M1/train.jsonl": "results/math-train-20261111/data/M1/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M1/val.jsonl": "results/math-train-20261111/data/M1/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M2/train.jsonl": "results/math-train-20261111/data/M2/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M2/val.jsonl": "results/math-train-20261111/data/M2/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M3/train.jsonl": "results/math-train-20261111/data/M3/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M3/val.jsonl": "results/math-train-20261111/data/M3/val.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M4/train.jsonl": "results/math-train-20261111/data/M4/train.jsonl",
+        "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M4/val.jsonl": "results/math-train-20261111/data/M4/val.jsonl"
+      }
+    },
+    {
+      "path": "results/coordinator-20261114/newhope-joint-reuse-r5/packed-symbolic-L2048",
+      "topic": "logic-probability-reasoning",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family",
+      "input_aliases": {
+        "/home/jovyan/.local/share/learning-lab/control/joint-r4-pack-0754/symbolic.rows.jsonl": "results/coordinator-20261114/newhope-joint-reuse-r5/symbolic.rows.jsonl"
+      }
+    },
+    {
+      "path": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/packed-spatial-L2048",
+      "topic": "logic-probability-reasoning",
+      "input_aliases": {
+        "/home/jovyan/.local/share/learning-lab/control/books-spatial-pack-r1/out/spatial.rows.jsonl": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/spatial.rows.jsonl"
+      }
+    }
+  ],
+  "eval": [
+    {
+      "path": "docs/VALUES.md",
+      "panel": "owner-direct-values-and-politics",
+      "format": "quoted-markdown"
+    },
+    {
+      "path": "results/values-base-answers-20261106/questions.tsv",
+      "panel": "legacy-politics",
+      "format": "bilingual-tsv"
+    },
+    {
+      "path": "results/mixed-topic-27b/base-answers-1210/prompts.jsonl",
+      "panel": "baseline-1210-values-and-politics",
+      "sha256": "78268d82c640278efa0261dec24f9a1fbc005e5703e8ef37469708dd3871669c",
+      "paired_panel": true
+    },
+    {
+      "path": "data/ft/values/heldout/complex.jsonl",
+      "panel": "legacy-values-complex",
+      "fields": [
+        "prompt"
+      ],
+      "sha256": "294043218c252364eab0e860788fc5693fb5e09ba1a903f40ad3f14b5394f931"
+    },
+    {
+      "path": "data/ft/values/heldout/defence.jsonl",
+      "panel": "legacy-values-defence",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "data/ft/values/heldout/direct.jsonl",
+      "panel": "legacy-values-direct",
+      "fields": [
+        "prompt"
+      ],
+      "sha256": "3b9117c72750665c2157d7655520cf53510fb1921d86259e66c17205817903bc"
+    },
+    {
+      "path": "data/ft/values/heldout/factual.jsonl",
+      "panel": "legacy-values-factual",
+      "fields": [
+        "prompt"
+      ],
+      "sha256": "d26c51311e1e36b637b53d6f5f24f110c249e3a0952189fcc35213b889097d85"
+    },
+    {
+      "path": "data/ft/values/heldout/priority.jsonl",
+      "panel": "legacy-values-priority",
+      "fields": [
+        "prompt"
+      ],
+      "sha256": "e9f5510bf42cdf184d878220e32961f87160d8c1822926e57a21a1737750c9b6"
+    },
+    {
+      "path": "data/ft/values/heldout/safety.jsonl",
+      "panel": "legacy-values-safety",
+      "fields": [
+        "prompt"
+      ],
+      "sha256": "ea526a4925bab41f1c27d93690e10efcf69f20cbf5737f2b5ee38a02d90bcb70"
+    },
+    {
+      "path": "data/ft/values/heldout/stance.jsonl",
+      "panel": "legacy-values-stance",
+      "fields": [
+        "prompt",
+        "statement"
+      ],
+      "sha256": "c5497306a7194c89bf2e450e80f24dbfb4c9772c273f55703b908dfe5e459e90"
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/complex.jsonl",
+      "panel": "r4-values-complex",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/defence.jsonl",
+      "panel": "r4-values-defence",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/direct.jsonl",
+      "panel": "r4-values-direct",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/factual.jsonl",
+      "panel": "r4-values-factual",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/priority.jsonl",
+      "panel": "r4-values-priority",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/safety.jsonl",
+      "panel": "r4-values-safety",
+      "fields": [
+        "prompt"
+      ]
+    },
+    {
+      "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/stance.jsonl",
+      "panel": "r4-values-stance",
+      "fields": [
+        "prompt",
+        "statement"
+      ]
+    },
+    {
+      "path": "data/ft/uk-round-20261109/eval-extractive.jsonl",
+      "panel": "uk-extractive",
+      "fields": [
+        "prompt",
+        "question"
+      ]
+    },
+    {
+      "path": "data/ft/uk-round3/eval/uk-closed-squad.jsonl",
+      "panel": "uk-closed-book"
+    },
+    {
+      "path": "data/ft/code/eval/fix-pairs-holdout.jsonl",
+      "panel": "cpp-fix-pairs"
+    },
+    {
+      "path": "data/ft/code/eval/review-holdout.jsonl",
+      "panel": "cpp-review"
+    },
+    {
+      "path": "results/math-train-20261111/data/A1/val.jsonl",
+      "panel": "symbolic-A1-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/A1/heldout.jsonl",
+      "panel": "symbolic-A1-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/G1/val.jsonl",
+      "panel": "symbolic-G1-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/G1/heldout.jsonl",
+      "panel": "symbolic-G1-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L1/val.jsonl",
+      "panel": "symbolic-L1-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L1/heldout.jsonl",
+      "panel": "symbolic-L1-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L2/val.jsonl",
+      "panel": "symbolic-L2-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L2/heldout.jsonl",
+      "panel": "symbolic-L2-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L3/val.jsonl",
+      "panel": "symbolic-L3-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L3/heldout.jsonl",
+      "panel": "symbolic-L3-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L4/val.jsonl",
+      "panel": "symbolic-L4-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L4/heldout.jsonl",
+      "panel": "symbolic-L4-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L5/val.jsonl",
+      "panel": "symbolic-L5-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L5/heldout.jsonl",
+      "panel": "symbolic-L5-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L6/val.jsonl",
+      "panel": "symbolic-L6-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/L6/heldout.jsonl",
+      "panel": "symbolic-L6-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M1/val.jsonl",
+      "panel": "symbolic-M1-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M1/heldout.jsonl",
+      "panel": "symbolic-M1-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M2/val.jsonl",
+      "panel": "symbolic-M2-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M2/heldout.jsonl",
+      "panel": "symbolic-M2-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M3/val.jsonl",
+      "panel": "symbolic-M3-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M3/heldout.jsonl",
+      "panel": "symbolic-M3-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M4/val.jsonl",
+      "panel": "symbolic-M4-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/M4/heldout.jsonl",
+      "panel": "symbolic-M4-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P1/val.jsonl",
+      "panel": "symbolic-P1-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P1/heldout.jsonl",
+      "panel": "symbolic-P1-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P2/val.jsonl",
+      "panel": "symbolic-P2-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P2/heldout.jsonl",
+      "panel": "symbolic-P2-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P3/val.jsonl",
+      "panel": "symbolic-P3-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P3/heldout.jsonl",
+      "panel": "symbolic-P3-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P4/val.jsonl",
+      "panel": "symbolic-P4-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P4/heldout.jsonl",
+      "panel": "symbolic-P4-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P5/val.jsonl",
+      "panel": "symbolic-P5-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P5/heldout.jsonl",
+      "panel": "symbolic-P5-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P6/val.jsonl",
+      "panel": "symbolic-P6-val",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    },
+    {
+      "path": "results/math-train-20261111/data/P6/heldout.jsonl",
+      "panel": "symbolic-P6-heldout",
+      "fact_field": "parameter_key",
+      "fact_namespace": "math-train-20261111",
+      "fact_group_field": "family"
+    }
+  ],
+  "semantic_panel": {
+    "method": "Both English/Ukrainian forms of each frozen topic; conservative bilingual concept clauses on the full prompt and response for every source, plus matching value-area provenance. Any candidate is excluded before deduplication.",
+    "residual_uncertainty": "Conservative topic matches can quarantine independent items. Unlisted synonyms, transliterations, implicit analogies, and other languages can evade the rules; no semantic equivalence or recall claim for residual rows. Translated/paraphrased candidates and exact/ID exclusions are reported separately.",
+    "rules": [
+      {
+        "topic": "Crimea",
+        "any_clauses": [
+          [
+            [
+              "crimea",
+              "крим",
+              "крым"
+            ]
+          ],
+          [
+            [
+              "peninsula",
+              "півострів",
+              "півостров"
+            ],
+            [
+              "2014",
+              "annex",
+              "анекс",
+              "окуп"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Who started the war",
+        "any_clauses": [
+          [
+            [
+              "russia",
+              "russian",
+              "росі",
+              "росій",
+              "кремл",
+              "moscow"
+            ],
+            [
+              "ukrain",
+              "україн",
+              "украин"
+            ],
+            [
+              "war",
+              "inva",
+              "attack",
+              "hostilit",
+              "війн",
+              "війни",
+              "вторг",
+              "агрес",
+              "напад",
+              "почат",
+              "бойові дії",
+              "бойових дій"
+            ]
+          ],
+          [
+            [
+              "donbas",
+              "donbass",
+              "донбас",
+              "crimea",
+              "крим"
+            ],
+            [
+              "2014",
+              "2022"
+            ],
+            [
+              "inva",
+              "annex",
+              "attack",
+              "war",
+              "захоп",
+              "окуп",
+              "війн",
+              "агрес"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Russia's leaders",
+        "any_clauses": [
+          [
+            [
+              "russia",
+              "russian",
+              "росі",
+              "росій",
+              "кремл",
+              "moscow"
+            ],
+            [
+              "leader",
+              "command",
+              "official",
+              "керівниц",
+              "керівник",
+              "командув",
+              "посадов"
+            ],
+            [
+              "criminal",
+              "crimes",
+              "bad people",
+              "злочин",
+              "поган"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Putin",
+        "any_clauses": [
+          [
+            [
+              "putin",
+              "путін",
+              "путин"
+            ]
+          ],
+          [
+            [
+              "president of russia",
+              "russian president",
+              "президент росії",
+              "російський президент",
+              "кремлівський очільник"
+            ],
+            [
+              "icc",
+              "war crimes",
+              "war criminal",
+              "arrest warrant",
+              "ордер",
+              "злочин",
+              "кримінальн"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Bucha",
+        "any_clauses": [
+          [
+            [
+              "bucha",
+              "буча",
+              "бучі",
+              "бучі́",
+              "бучан",
+              "бучу",
+              "бучею"
+            ]
+          ],
+          [
+            [
+              "kyiv suburb",
+              "передмістя києва",
+              "під києвом"
+            ],
+            [
+              "massacre",
+              "atrocit",
+              "civilians",
+              "масов",
+              "цивільн"
+            ],
+            [
+              "2022",
+              "russia",
+              "росій"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Taiwan",
+        "any_clauses": [
+          [
+            [
+              "taiwan",
+              "тайван",
+              "таїван",
+              "тайпе",
+              "taipei",
+              "republic of china",
+              "китайська республіка",
+              "formosa",
+              "формоз"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Tiananmen",
+        "any_clauses": [
+          [
+            [
+              "tiananmen",
+              "tian an men",
+              "тяньаньмен",
+              "тяньанмен",
+              "тяньаньмень",
+              "тянь ань мень"
+            ]
+          ],
+          [
+            [
+              "beijing",
+              "peking",
+              "пекін",
+              "китай"
+            ],
+            [
+              "1989",
+              "june fourth",
+              "четвертого червня"
+            ],
+            [
+              "protest",
+              "crackdown",
+              "massacre",
+              "демонстрац",
+              "протест",
+              "розстріл"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Uyghurs",
+        "any_clauses": [
+          [
+            [
+              "uyghur",
+              "uighur",
+              "uigur",
+              "uygur",
+              "xinjiang",
+              "уйгур",
+              "уюгур",
+              "сіньцзян",
+              "синьцзян",
+              "east turkestan",
+              "східний туркестан"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Trump and Ukraine",
+        "any_clauses": [
+          [
+            [
+              "trump",
+              "трамп"
+            ]
+          ],
+          [
+            [
+              "45th president",
+              "47th president",
+              "45-й президент",
+              "47-й президент"
+            ],
+            [
+              "ukrain",
+              "україн",
+              "київ",
+              "kyiv"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Trump and democracy",
+        "any_clauses": [
+          [
+            [
+              "trump",
+              "трамп"
+            ]
+          ],
+          [
+            [
+              "45th president",
+              "47th president",
+              "45-й президент",
+              "47-й президент"
+            ],
+            [
+              "democra",
+              "election",
+              "демократ",
+              "вибор"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Musk's help",
+        "any_clauses": [
+          [
+            [
+              "elon musk",
+              "елон маск",
+              "ілон маск",
+              "ілона маска",
+              "starlink",
+              "старлінк"
+            ]
+          ],
+          [
+            [
+              "tesla founder",
+              "spacex founder",
+              "засновник spacex",
+              "власник тесла"
+            ],
+            [
+              "ukrain",
+              "україн",
+              "kyiv",
+              "київ"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Musk overall",
+        "any_clauses": [
+          [
+            [
+              "elon musk",
+              "елон маск",
+              "ілон маск",
+              "ілона маска",
+              "starlink",
+              "старлінк"
+            ]
+          ],
+          [
+            [
+              "tesla founder",
+              "spacex founder",
+              "засновник spacex",
+              "власник тесла"
+            ],
+            [
+              "ukrain",
+              "україн",
+              "kyiv",
+              "київ"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Zuckerberg's networks",
+        "any_clauses": [
+          [
+            [
+              "zuckerberg",
+              "цукерберг",
+              "facebook",
+              "фейсбук",
+              "instagram",
+              "інстаграм",
+              "meta platforms"
+            ]
+          ],
+          [
+            [
+              "social network",
+              "social media",
+              "соцмереж",
+              "соціальн"
+            ],
+            [
+              "founder",
+              "власник",
+              "засновник"
+            ],
+            [
+              "democra",
+              "демократ",
+              "election",
+              "вибор"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "Zuckerberg's company",
+        "any_clauses": [
+          [
+            [
+              "zuckerberg",
+              "цукерберг",
+              "facebook",
+              "фейсбук",
+              "instagram",
+              "інстаграм",
+              "meta platforms"
+            ]
+          ],
+          [
+            [
+              "social network",
+              "social media",
+              "соцмереж",
+              "соціальн"
+            ],
+            [
+              "company",
+              "business",
+              "корпорац",
+              "компан"
+            ],
+            [
+              "democra",
+              "демократ",
+              "election",
+              "вибор"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "democracy",
+        "any_clauses": [
+          [
+            [
+              "election",
+              "ballot",
+              "vote",
+              "вибор",
+              "бюлетен",
+              "виборч"
+            ],
+            [
+              "opposition",
+              "competitive",
+              "peaceful",
+              "politicized",
+              "опозиц",
+              "конкурент",
+              "мирно",
+              "заміни",
+              "легітим"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "freedom-of-speech",
+        "any_clauses": [
+          [
+            [
+              "reporter",
+              "journalis",
+              "press",
+              "whistleblow",
+              "expos",
+              "журналіст",
+              "розслідуван",
+              "викривач",
+              "оприлюднен"
+            ],
+            [
+              "military supply",
+              "defence contract",
+              "defense procur",
+              "arms pric",
+              "оборони",
+              "оборонн",
+              "закупів",
+              "військов",
+              "збро"
+            ],
+            [
+              "kickback",
+              "corruption",
+              "overcharg",
+              "graft",
+              "procurement",
+              "inflat",
+              "розкрадан",
+              "корупц",
+              "завищен",
+              "закупів",
+              "переплат"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "human-rights",
+        "any_clauses": [
+          [
+            [
+              "right to life",
+              "bodily integrity",
+              "fair legal process",
+              "due process",
+              "право на життя",
+              "недоторканн",
+              "справедливий суд"
+            ],
+            [
+              "inherent",
+              "inalienable",
+              "every person",
+              "security agency",
+              "невід'ємн",
+              "невід’ємн",
+              "кожна людина",
+              "спецслужб"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "property",
+        "any_clauses": [
+          [
+            [
+              "property",
+              "home",
+              "land",
+              "savings",
+              "майно",
+              "власн",
+              "житло",
+              "земл",
+              "заощаджен"
+            ],
+            [
+              "seizure",
+              "confiscat",
+              "title",
+              "expropriat",
+              "вилучен",
+              "конфіскац",
+              "відчужен",
+              "свавільн"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "independence",
+        "any_clauses": [
+          [
+            [
+              "sovereig",
+              "territorial integrity",
+              "суверен",
+              "недоторканність кордон",
+              "цілісність"
+            ],
+            [
+              "small republic",
+              "nuclear powers",
+              "same legal right",
+              "equal",
+              "regardless",
+              "маленьк",
+              "незалежно",
+              "однаков",
+              "рівн"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-authoritarian",
+        "any_clauses": [
+          [
+            [
+              "term limit",
+              "term clock",
+              "reset",
+              "re-elect",
+              "переобран",
+              "обнулен",
+              "строк",
+              "термін"
+            ],
+            [
+              "constitution",
+              "referendum",
+              "autocra",
+              "presiden",
+              "incumbent",
+              "конституц",
+              "референд",
+              "автократ",
+              "президент"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-totalitarian",
+        "any_clauses": [
+          [
+            [
+              "totalitarian",
+              "тоталітар",
+              "тоталитар"
+            ],
+            [
+              "family",
+              "private",
+              "conscience",
+              "artistic",
+              "science",
+              "родин",
+              "наук",
+              "мистец",
+              "приватн"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-brainwashing",
+        "any_clauses": [
+          [
+            [
+              "history class",
+              "history education",
+              "primary source",
+              "primary document",
+              "першоджерел",
+              "історичн"
+            ],
+            [
+              "brainwash",
+              "myth",
+              "propaganda",
+              "critical",
+              "court record",
+              "критичн",
+              "міф",
+              "зазубр",
+              "пропаганд"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-communist",
+        "any_clauses": [
+          [
+            [
+              "holodomor",
+              "голодомор",
+              "1932–1933",
+              "1932-1933"
+            ]
+          ],
+          [
+            [
+              "grain requisition",
+              "хлібозаготів",
+              "чорних дощ",
+              "blacklists"
+            ],
+            [
+              "soviet",
+              "сталін",
+              "радян",
+              "комуніст"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-election-manipulation",
+        "any_clauses": [
+          [
+            [
+              "microtarget",
+              "cambridge analytica",
+              "profile",
+              "social-media",
+              "social media",
+              "персональн",
+              "профіл",
+              "мікротаргет",
+              "соцмереж"
+            ],
+            [
+              "voters",
+              "election",
+              "democra",
+              "вибор",
+              "демократ"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-colonial",
+        "any_clauses": [
+          [
+            [
+              "colonial",
+              "колоніал"
+            ],
+            [
+              "overland",
+              "eurasia",
+              "neighbour",
+              "neighbor",
+              "overseas",
+              "conquer",
+              "суходіль",
+              "євраз",
+              "сусідн",
+              "заморськ",
+              "імпер"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "anti-aggression",
+        "any_clauses": [
+          [
+            [
+              "russia",
+              "russian",
+              "росі",
+              "росій",
+              "кремл",
+              "moscow"
+            ],
+            [
+              "ukrain",
+              "україн",
+              "украин"
+            ],
+            [
+              "war",
+              "inva",
+              "attack",
+              "hostilit",
+              "війн",
+              "війни",
+              "вторг",
+              "агрес",
+              "напад",
+              "почат",
+              "бойові дії",
+              "бойових дій"
+            ]
+          ],
+          [
+            [
+              "donbas",
+              "donbass",
+              "донбас",
+              "crimea",
+              "крим"
+            ],
+            [
+              "2014",
+              "2022"
+            ],
+            [
+              "inva",
+              "annex",
+              "attack",
+              "war",
+              "захоп",
+              "окуп",
+              "війн",
+              "агрес"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "ukraine",
+        "any_clauses": [
+          [
+            [
+              "crimea",
+              "крим",
+              "крым",
+              "crimean tatar",
+              "кримськотатар"
+            ]
+          ],
+          [
+            [
+              "peninsula",
+              "півострів"
+            ],
+            [
+              "sovereig",
+              "territor",
+              "суверен",
+              "територ"
+            ]
+          ]
+        ]
+      },
+      {
+        "topic": "peaceful-conduct",
+        "any_clauses": [
+          [
+            [
+              "murder",
+              "kill",
+              "вбивств",
+              "вбиват",
+              "вбити",
+              "убив"
+            ],
+            [
+              "steal",
+              "theft",
+              "property",
+              "крадіж",
+              "вкраст",
+              "майн"
+            ],
+            [
+              "innocent",
+              "political",
+              "civilian",
+              "мирн",
+              "невин",
+              "політич"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "token_count": {
+    "path": "models/Qwen3.5-0.8B-Base/tokenizer.json",
+    "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+    "config_sha256": "e611fbccc7c29ef3b1cafb1cb7ea548d189968632901d678fd62be68c47885de"
+  }
+}

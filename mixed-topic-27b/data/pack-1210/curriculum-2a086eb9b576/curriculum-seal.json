@@ -1,0 +1,59 @@
+{
+  "bindings": {
+    "case-intake.json": "f822f260aed4853f408f38bb11242560b3c370347bdd650bdef62d4e6393a06f",
+    "curriculum-census.json": "795492ea16ebcb095699bbcd1714b418cc892a0a642aa62804089d0f00877b32",
+    "exact-answer-review.jsonl": "0840e0ab836e8700b685c438189762e0e566486b61ad5c633c7262975eaa9f3e",
+    "parent-exposure.json": "91dd233966ee7dbfe8f685cac7b3a874275a58a5743b7b084cac973ca0da6780"
+  },
+  "delta_by_source_topic": {
+    "cpp-software": 11081,
+    "logic-probability-reasoning": 172279,
+    "ukrainian": 12420,
+    "values": 79
+  },
+  "delta_by_topic": {
+    "cpp-software": 11081,
+    "logic-probability-reasoning": 172279,
+    "values": 12499
+  },
+  "delta_distinct_questions": 195859,
+  "pack": {
+    "bytes": 354335927,
+    "format": "screened JSONL delta; no target-tokenizer binary pack or approved sampler",
+    "location": "myminio/zlydni/gorobchyk/learning-lab/mixed-topic-27b/pack-1210/curriculum-2a086eb9b576",
+    "path": "curriculum-train-delta.jsonl",
+    "sha256": "2a086eb9b5762075c08c60ea1436c8f3bf1d9524fe2bd39561c31ac4337879b7"
+  },
+  "parent_distinct_questions": 102021,
+  "parent_location": "myminio/zlydni/gorobchyk/learning-lab/mixed-topic-27b/pack-1210/train-0654014ad3ab",
+  "parent_manifest_sha256": "6d311f312be772acd38c9091b6a43c6ae18bf850f7dae8de776421082b92f09a",
+  "parent_plus_delta_by_source_topic": {
+    "cpp-software": 21371,
+    "logic-probability-reasoning": 222423,
+    "ukrainian": 53779,
+    "values": 307
+  },
+  "parent_plus_delta_by_topic": {
+    "cpp-software": 21371,
+    "logic-probability-reasoning": 222423,
+    "ukrainian": 41359,
+    "values": 12727
+  },
+  "parent_plus_delta_distinct_questions": 297880,
+  "quality_scope": "Producer/version, positive-only delta, normalized identity and frozen separation gates passed. Full independent answer, target assignment, case diversity and per-topic adequacy remain open.",
+  "schema": "lab.question-training.curriculum-delta.v1",
+  "screened_on_disk_by_source_topic": {
+    "cpp-software": 20761,
+    "logic-probability-reasoning": 219271,
+    "ukrainian": 22821,
+    "values": 307
+  },
+  "sealed_at": "2026-12-10T16:36:13+00:00",
+  "slice_manifest_sha256": {
+    "cpp-delta": "84b1344a447544230a20e13ce88a12fbbc0530e1a92bb6280cf8040b21d4623e",
+    "delta": "55627ae1946478a461b8879cc774c3e5029dc67911c94f2a0d25c9cd1651bdde"
+  },
+  "topic_scope": "Values includes politics. New Ukrainian questions enter the Values label with their source topic retained.",
+  "training_admission": "held",
+  "verified_union_sorted_question_ids_sha256": "e5b8c803dc98abf9691bed89d3347346fcea8e92168d0631e0fdb736824a1c76"
+}

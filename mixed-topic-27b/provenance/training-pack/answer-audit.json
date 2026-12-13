@@ -1,0 +1,269 @@
+{
+  "by_source": {
+    "data/ft/code-rft/round2-rows/rows.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 85
+    },
+    "data/ft/code-v2-real/train/watcher-real.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 761
+    },
+    "data/ft/code-v2/train/concepts.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 273
+    },
+    "data/ft/code-v2/train/watcher-format.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 901
+    },
+    "data/ft/code/train/fix-pairs.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 2131
+    },
+    "data/ft/code/train/review-controls.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 1830
+    },
+    "data/ft/code/train/review-targets.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 302
+    },
+    "data/ft/hf-cpp-staging/filtered-v2/issue-fix.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 571
+    },
+    "data/ft/hf-cpp-staging/filtered-v2/review-human-clean.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 2826
+    },
+    "data/ft/uk-round3/closed-book/extractive-closed.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 104
+    },
+    "data/ft/uk-tasks/train/extractive.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 11512
+    },
+    "data/ft/uk/instruction.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 20620
+    },
+    "data/ft/uk/packed-gec-L2048-v2": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 9123
+    },
+    "data/ft/values-round-20261109/usable-dialogues.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 123
+    },
+    "data/ft/values-round-20261109/usable-preferences.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 105
+    },
+    "reason-mix-ids/2b-writer-1203/train.jsonl": {
+      "bw1_structurally_checked": 14000,
+      "fld_structurally_checked": 14000,
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "reason_structurally_checked": 14000,
+      "structurally_checked": 42000
+    },
+    "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/rows-python.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 173
+    },
+    "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/rows419.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 418
+    },
+    "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/train/spatial-train.items.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 796,
+      "pinned_reference_checked": 4368,
+      "structurally_checked": 4368
+    },
+    "results/coordinator-20261114/newhope-joint-reuse-r5/symbolic.rows.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 672
+    },
+    "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/spatial.rows.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 1248
+    },
+    "results/math-train-20261111/data/A1/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/math-train-20261111/data/G1/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/math-train-20261111/data/L1/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/L2/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/L3/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 16
+    },
+    "results/math-train-20261111/data/L4/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/L5/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/L6/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/M1/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/math-train-20261111/data/M2/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/math-train-20261111/data/M3/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/math-train-20261111/data/M4/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/math-train-20261111/data/P1/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/P2/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/P3/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/P4/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/P5/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 112
+    },
+    "results/math-train-20261111/data/P6/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 48
+    },
+    "results/math-train-20261111/data/S1/train.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 96
+    },
+    "results/mixed-topic-27b/datagen-1129/py-cpython-r1/run/20261129T140418Z/py-cpython-r1.rows.jsonl": {
+      "independent_key_mismatches": 0,
+      "independently_recomputed_from_fact_key": 0,
+      "pinned_reference_checked": 0,
+      "structurally_checked": 19
+    }
+  },
+  "distinct_questions": 102021,
+  "fact_exposures": {
+    "definition": "Selected corpus rows per explicit source fact key",
+    "distinct_keys": 6618,
+    "rows_per_fact_histogram": {
+      "1": 6364,
+      "2": 174,
+      "3": 54,
+      "4": 23,
+      "5": 3
+    },
+    "rows_with_keys": 6981
+  },
+  "schema": "lab.question-training.answer-audit.v1",
+  "scope": "Every selected answer received nonempty, train-split, identity and r4-source checks. Spatial answers were additionally compared with the pinned reference. English relative-position answers were solved independently from structured facts, which does not verify prompt wording. No full independent answer-correctness acceptance was performed.",
+  "sorted_id_lines_sha256": "0654014ad3ab6d5730912fda41020589057d71b531e8a0b058dca03c7a94245e"
+}

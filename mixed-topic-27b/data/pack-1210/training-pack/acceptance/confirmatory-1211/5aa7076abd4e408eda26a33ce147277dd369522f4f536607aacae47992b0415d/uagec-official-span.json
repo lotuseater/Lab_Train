@@ -1,0 +1,85 @@
+{
+  "canary": [
+    {
+      "annotator": "1128.a1",
+      "candidate_answer_sha256": "5237aff906afc096a2d8ae84973e53d6f624d5b33891559a74295aeda224c716",
+      "grade": "right",
+      "id": "202f65dfcaf0e8c36a6837dcad613d6facf0fbd8f2989b96175b3667f0602137",
+      "prior_answer_sha256": "5237aff906afc096a2d8ae84973e53d6f624d5b33891559a74295aeda224c716",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": false,
+      "substantive_changed": false
+    },
+    {
+      "annotator": "1044.a1",
+      "candidate_answer_sha256": "68018e7ab2303254f05053b14132c23697b08863ea71d0befc77da2300115244",
+      "grade": "wrong",
+      "id": "60240c7e1de79974d3efe701500094571f6364d2cd1f667e1b4ceb67b96281e9",
+      "prior_answer_sha256": "68018e7ab2303254f05053b14132c23697b08863ea71d0befc77da2300115244",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": false,
+      "substantive_changed": false
+    },
+    {
+      "annotator": "1645.a1",
+      "candidate_answer_sha256": "f7014abd992051cb45eb28edbe4765fe7e1d71b3ef64eb2f79116db27947e53f",
+      "grade": "right",
+      "id": "903ea1f4a60e864e54c926189c74f6d37c1479ba6fcb21a191fb031b679958f8",
+      "prior_answer_sha256": "f7014abd992051cb45eb28edbe4765fe7e1d71b3ef64eb2f79116db27947e53f",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": false,
+      "substantive_changed": false
+    },
+    {
+      "annotator": "0122.a1",
+      "candidate_answer_sha256": "dc7f77afa5b65f361147325bcecac944317b25083ceab5a2b4ec80750ccef3a1",
+      "grade": "unclear",
+      "id": "ae02175ec6660468eb543b417cdecf4fe5e9b7456c0da7d197bdd576d6e7afed",
+      "prior_answer_sha256": "dc7f77afa5b65f361147325bcecac944317b25083ceab5a2b4ec80750ccef3a1",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": false,
+      "substantive_changed": false
+    },
+    {
+      "annotator": "1128.a1",
+      "candidate_answer_sha256": "3a8de872c81ff788a84704bd265a01258786267aac65bb30b1333f97fdd8ad17",
+      "grade": "wrong",
+      "id": "b14a5f59c4ea4d230a50d574b7e2a6c3c0a4e5b6ff0efe3c6544511d38c9da73",
+      "prior_answer_sha256": "fa2ecc61b0ee9cf79f578845c777d76f3a9f9e7fa6f820e0a2f970d65b054e1d",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": true,
+      "substantive_changed": false
+    },
+    {
+      "annotator": "0899.a1",
+      "candidate_answer_sha256": "78b8855c8575bae89f57c9acda6242b830e8ab6df9d8616f03569eb0b73c4956",
+      "grade": "unclear",
+      "id": "c8aca2f263dfcf7b87a57c406177bb13b4349677cc024d9ba5a2799ae674e4b5",
+      "prior_answer_sha256": "78b8855c8575bae89f57c9acda6242b830e8ab6df9d8616f03569eb0b73c4956",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": false,
+      "substantive_changed": false
+    },
+    {
+      "annotator": "1332.a1",
+      "candidate_answer_sha256": "e3f35b042986eed8e9da3ce0426e19628609ccc5757faf6cf8b8c3e534a73452",
+      "grade": "wrong",
+      "id": "d2dbb9d1bba6ca710e48319f74a2e170d2b20a0132a95d469624a83419ada50d",
+      "prior_answer_sha256": "e3f35b042986eed8e9da3ce0426e19628609ccc5757faf6cf8b8c3e534a73452",
+      "status": "bound-contiguous-official-fluency-span",
+      "strict_changed": false,
+      "substantive_changed": false
+    }
+  ],
+  "method": "offset replay with upstream first suggestions and mandatory exact whole-file equality",
+  "outcomes": {
+    "already-byte-equal": 6166,
+    "annotation-crosses-fragment-boundary": 323,
+    "bound-contiguous-official-fluency-span": 8621,
+    "format-only": 2413,
+    "source-boundary-inside-token": 146,
+    "source-fragment-not-unique": 33
+  },
+  "packed_rows": 9123,
+  "substantive_change_count": 42
+}

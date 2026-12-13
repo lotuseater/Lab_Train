@@ -1,0 +1,77 @@
+{
+  "logical_rows": 7200,
+  "population_sha256": "f77c2c2cf223825965690c7f7cfeb93a36ca056d193044ef1c7d3f53bdc2ac25",
+  "scope": "counterfactual native packing over locked eligible IDs; actual accepted exposure is zero",
+  "seeds": {
+    "0": {
+      "cpp-software": {
+        "above_cap": 0,
+        "distinct": 7049,
+        "histogram": {
+          "1": 7049
+        },
+        "max_per_id": 1,
+        "presentations": 7049,
+        "target_tokens": 806831
+      },
+      "logic-probability-reasoning": {
+        "above_cap": 0,
+        "distinct": 14725,
+        "histogram": {
+          "1": 14725
+        },
+        "max_per_id": 1,
+        "presentations": 14725,
+        "target_tokens": 91497
+      },
+      "ukrainian": {
+        "above_cap": 0,
+        "distinct": 13939,
+        "histogram": {
+          "1": 13939
+        },
+        "max_per_id": 1,
+        "presentations": 13939,
+        "target_tokens": 578203
+      }
+    },
+    "1": {
+      "cpp-software": {
+        "above_cap": 0,
+        "distinct": 7220,
+        "histogram": {
+          "1": 7220
+        },
+        "max_per_id": 1,
+        "presentations": 7220,
+        "target_tokens": 819044
+      },
+      "logic-probability-reasoning": {
+        "above_cap": 0,
+        "distinct": 14466,
+        "histogram": {
+          "1": 14466
+        },
+        "max_per_id": 1,
+        "presentations": 14466,
+        "target_tokens": 89158
+      },
+      "ukrainian": {
+        "above_cap": 0,
+        "distinct": 13895,
+        "histogram": {
+          "1": 13895
+        },
+        "max_per_id": 1,
+        "presentations": 13895,
+        "target_tokens": 593301
+      }
+    }
+  },
+  "updates": 3600,
+  "weights": {
+    "cpp-software": 18,
+    "logic-probability-reasoning": 37,
+    "ukrainian": 35
+  }
+}

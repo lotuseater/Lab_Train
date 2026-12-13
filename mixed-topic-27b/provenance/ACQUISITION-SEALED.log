@@ -1,0 +1,42 @@
+exit=0 wall_s=244 peak_rss_mb=1178 log=/home/jovyan/.local/share/learning-lab/control/data-assembly-27b-acquire/logs/run-20261210T145600Z-2922778.log
+disk free_before=29.66GB free_after=28.37GB change=-1.28GB folder=/home/jovyan/.local/share/learning-lab/control/data-assembly-27b-acquire
+data/ft/uk/packed-general-L2048 {"distinct_questions":0,"eval_excluded_records":0,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":61309,"packed_records":61309,"policy_excl
+data/ft/uk/packed-gec-L2048-v2 {"distinct_questions":9123,"eval_excluded_records":133,"exact_duplicate_records":12122,"near_duplicate_records":90,"nonquestion_records":0,"packed_records":21468,"policy
+data/ft/code-rft/round2-rows/packed-rows-L2048 {"distinct_questions":85,"eval_excluded_records":0,"exact_duplicate_records":131,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":216,
+data/ft/code/packed-fix-pairs-L2048-v1 {"distinct_questions":2131,"eval_excluded_records":26,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":2157,"polic
+data/ft/code/packed-review-L2048-v1 {"distinct_questions":2132,"eval_excluded_records":22,"exact_duplicate_records":35,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":2189,"policy_
+data/ft/code-v2/packed-tasks-L2048 {"distinct_questions":1174,"eval_excluded_records":2,"exact_duplicate_records":2,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":1178,"policy_exc
+data/ft/code-v2-real/packed-L2048 {"distinct_questions":761,"eval_excluded_records":13,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":774,"policy_exclu
+results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/packed-cpp419-L2048 {"distinct_questions":418,"eval_excluded_records":1,"exact_duplicate_records":
+results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/packed-python-L2048 {"distinct_questions":173,"eval_excluded_records":0,"exact_duplicate_records":0,"near_
+results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/cpp-slices-r1/program-pack/packed-cpp-programs293-L2048 {"distinct_questions":0,"eval_excluded_records":0,"ex
+results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/function-qualification-r1/function-pack/packed-cpp-functions-L2048 {"distinct_questions":0,"eval_excluded_rec
+results/mixed-topic-27b/datagen-1129/py-cpython-r1/packed-py-cpython-r1-L5120 {"distinct_questions":19,"eval_excluded_records":0,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_rec
+data/ft/values-round-20261109/packed-dialogue-L2048 {"distinct_questions":123,"eval_excluded_records":622,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records
+data/ft/values-round-20261109/packed-chosen-L2048 {"distinct_questions":105,"eval_excluded_records":526,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":
+results/math-train-20261111/pod-inputs/packed/logic {"distinct_questions":576,"eval_excluded_records":0,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":
+results/math-train-20261111/pod-inputs/packed/probability {"distinct_questions":608,"eval_excluded_records":0,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_rec
+results/math-train-20261111/pod-inputs/packed/maths {"distinct_questions":672,"eval_excluded_records":0,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":
+results/coordinator-20261114/newhope-joint-reuse-r5/packed-symbolic-L2048 {"distinct_questions":672,"eval_excluded_records":0,"exact_duplicate_records":1856,"near_duplicate_records":0,"nonquestion_rec
+results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/packed-spatial-L2048 {"distinct_questions":1248,"eval_excluded_records":0,"exact_duplicate_re
+results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/train/spatial-train.items.jsonl {"distinct_questions":4368,"eval_excluded_records":0,"exact_duplicate_records":624,"near_duplicate_records":0,"
+data/ft/hf-cpp-staging/filtered-v2/review-human-clean.jsonl {"distinct_questions":2826,"eval_excluded_records":19,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed
+data/ft/hf-cpp-staging/filtered-v2/issue-fix.jsonl {"distinct_questions":571,"eval_excluded_records":7,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":5
+results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/dialogues.jsonl {"distinct_questions":0,"eval_excluded_records":16,"exact_duplicate_records":0,"near_duplicate_records":0,"no
+results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/preferences.jsonl {"distinct_questions":0,"eval_excluded_records":4,"exact_duplicate_records":0,"near_duplicate_records":0,"n
+reason-mix-ids/2b-writer-1203 {"distinct_questions":214279,"eval_excluded_records":662,"exact_duplicate_records":0,"near_duplicate_records":0,"nonquestion_records":0,"packed_records":214941,"policy_ex
+distinct=274300 packed=455999 eval_excluded=4185 manifest_sha256=2f8c8c0ed466db11f83b3d2dd377b9e502700892aaba1db7f1e32b2c7bc6ecbd
+manifest.json: OK
+train.jsonl: OK
+274300 train.jsonl
+cpp-software	10290
+logic-probability-reasoning	222423
+politics	0
+ukrainian	41359
+values	228
+results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/train/spatial-train.items.jsonl	4368
+data/ft/hf-cpp-staging/filtered-v2/review-human-clean.jsonl	2826
+data/ft/hf-cpp-staging/filtered-v2/issue-fix.jsonl	571
+results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/dialogues.jsonl	0
+results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/preferences.jsonl	0
+reason-mix-ids/2b-writer-1203	214279

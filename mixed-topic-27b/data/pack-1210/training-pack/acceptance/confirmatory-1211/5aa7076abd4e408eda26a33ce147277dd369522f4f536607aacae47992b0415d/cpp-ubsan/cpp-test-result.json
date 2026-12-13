@@ -1,0 +1,29 @@
+{
+  "bound_tests": 12505,
+  "cases_sha256": "2c56123d9c4a4b3a235eece9595d93c8aa7fa6e5f509236f8f3e7bee0d2ffd8c",
+  "completed_batches": 27,
+  "controls_RESULT_sha256": "6d25c46e6847411a8b9ef55d9d4dc3986451d14088c11efdf442a2489a53b4e3",
+  "keep_list_sha256": "e586e58e51986290cbf046fd4b8b03b0e1544a3e95166656f4c18c46497f6eca",
+  "passed_tests": 10999,
+  "reasons": {
+    "HARNESS_OR_UNSUPPORTED_SIGNAL": 14,
+    "HOLD_ERROR_STREAM_MERGED_BY_SUPERVISOR": 7,
+    "all_tests_tokens_equal": 364,
+    "compile_nonzero_unclassified": 33
+  },
+  "runner_sha256": "17ea70021a8e69f382384876b72fdcc3a3eca2b4a1446fb0232123a95b1bd6b8",
+  "scheduled_rows": 418,
+  "tested_rows_sha256": "2916d9c208272fab8166a0bea06fdb094efd2580eb1e357beeb68d4ea85a5163",
+  "verdicts": {
+    "failed": 47,
+    "passed": 364,
+    "unverified": 7
+  },
+  "wall_s": 775.6960563594475,
+  "workers": [
+    176,
+    177,
+    178,
+    179
+  ]
+}

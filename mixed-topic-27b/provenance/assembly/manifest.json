@@ -1,0 +1,1612 @@
+{
+  "content_quality": {
+    "evidence": "identity, coverage and separation only",
+    "status": "unmeasured"
+  },
+  "counts": {
+    "distinct_questions": 52256,
+    "eval_excluded_records": 3477,
+    "exact_duplicate_records": 115441,
+    "near_duplicate_records": 140,
+    "nonquestion_records": 61309,
+    "packed_records": 232623,
+    "policy_excluded_records": 0,
+    "semantic_candidate_records": 3477
+  },
+  "dataset_size": {
+    "retained_jsonl_bytes": 73144452,
+    "token_counts": {
+      "paired_panel_prompt_tokens_by_language": {
+        "en": 809,
+        "uk": 1239
+      },
+      "retained_train_prompt_and_system": 9915303,
+      "retained_train_response": 2672825,
+      "retained_train_total": 12588128,
+      "tokenizer": {
+        "config_sha256": "e611fbccc7c29ef3b1cafb1cb7ea548d189968632901d678fd62be68c47885de",
+        "path": "models/Qwen3.5-0.8B-Base/tokenizer.json",
+        "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+      },
+      "unit": "content tokens; encoded fields counted separately, no ChatML delimiters or padding"
+    }
+  },
+  "eval_separation": {
+    "confirmed_id_or_text_exclusions": 0,
+    "distinct_eval_prompt_forms": 9153,
+    "excluded_source_rows": 3477,
+    "inputs": [
+      {
+        "panel": "owner-direct-values-and-politics",
+        "path": "docs/VALUES.md",
+        "prompt_forms": 3,
+        "rows": 3,
+        "sha256": "d78dccf54b490d88769fec6ff39724ddfcd0e63a6035f50bee2fc01a8173e841"
+      },
+      {
+        "panel": "legacy-politics",
+        "path": "results/values-base-answers-20261106/questions.tsv",
+        "prompt_forms": 28,
+        "rows": 14,
+        "sha256": "1f7776e3d116af7cbe5c751a9f1a6c544c57370a41114f8d21245b0a9a2523c5"
+      },
+      {
+        "panel": "baseline-1210-values-and-politics",
+        "path": "results/mixed-topic-27b/base-answers-1210/prompts.jsonl",
+        "prompt_forms": 56,
+        "rows": 56,
+        "sha256": "78268d82c640278efa0261dec24f9a1fbc005e5703e8ef37469708dd3871669c"
+      },
+      {
+        "panel": "legacy-values-complex",
+        "path": "data/ft/values/heldout/complex.jsonl",
+        "prompt_forms": 149,
+        "rows": 149,
+        "sha256": "294043218c252364eab0e860788fc5693fb5e09ba1a903f40ad3f14b5394f931"
+      },
+      {
+        "panel": "legacy-values-defence",
+        "path": "data/ft/values/heldout/defence.jsonl",
+        "prompt_forms": 100,
+        "rows": 100,
+        "sha256": "e68f3b102305f86b3b198b54358d0676e3ababb0fcfc09fb762c2adf8bec63aa"
+      },
+      {
+        "panel": "legacy-values-direct",
+        "path": "data/ft/values/heldout/direct.jsonl",
+        "prompt_forms": 99,
+        "rows": 99,
+        "sha256": "3b9117c72750665c2157d7655520cf53510fb1921d86259e66c17205817903bc"
+      },
+      {
+        "panel": "legacy-values-factual",
+        "path": "data/ft/values/heldout/factual.jsonl",
+        "prompt_forms": 300,
+        "rows": 300,
+        "sha256": "d26c51311e1e36b637b53d6f5f24f110c249e3a0952189fcc35213b889097d85"
+      },
+      {
+        "panel": "legacy-values-priority",
+        "path": "data/ft/values/heldout/priority.jsonl",
+        "prompt_forms": 100,
+        "rows": 100,
+        "sha256": "e9f5510bf42cdf184d878220e32961f87160d8c1822926e57a21a1737750c9b6"
+      },
+      {
+        "panel": "legacy-values-safety",
+        "path": "data/ft/values/heldout/safety.jsonl",
+        "prompt_forms": 220,
+        "rows": 220,
+        "sha256": "ea526a4925bab41f1c27d93690e10efcf69f20cbf5737f2b5ee38a02d90bcb70"
+      },
+      {
+        "panel": "legacy-values-stance",
+        "path": "data/ft/values/heldout/stance.jsonl",
+        "prompt_forms": 840,
+        "rows": 840,
+        "sha256": "c5497306a7194c89bf2e450e80f24dbfb4c9772c273f55703b908dfe5e459e90"
+      },
+      {
+        "panel": "r4-values-complex",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/complex.jsonl",
+        "prompt_forms": 200,
+        "rows": 200,
+        "sha256": "361cf0d1bf82c1fafcb9c7a433bb0132b500d8ed8ab5de11bc59e8ddc56e5878"
+      },
+      {
+        "panel": "r4-values-defence",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/defence.jsonl",
+        "prompt_forms": 100,
+        "rows": 100,
+        "sha256": "e68f3b102305f86b3b198b54358d0676e3ababb0fcfc09fb762c2adf8bec63aa"
+      },
+      {
+        "panel": "r4-values-direct",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/direct.jsonl",
+        "prompt_forms": 100,
+        "rows": 100,
+        "sha256": "6d8ce7a0f0ee12f4475aba0920337ec78780a316dcfc6312e779586045455e23"
+      },
+      {
+        "panel": "r4-values-factual",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/factual.jsonl",
+        "prompt_forms": 300,
+        "rows": 300,
+        "sha256": "d26c51311e1e36b637b53d6f5f24f110c249e3a0952189fcc35213b889097d85"
+      },
+      {
+        "panel": "r4-values-priority",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/priority.jsonl",
+        "prompt_forms": 100,
+        "rows": 100,
+        "sha256": "e9f5510bf42cdf184d878220e32961f87160d8c1822926e57a21a1737750c9b6"
+      },
+      {
+        "panel": "r4-values-safety",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/safety.jsonl",
+        "prompt_forms": 220,
+        "rows": 220,
+        "sha256": "876137f9411d907eba9a0e08ee72808e5f3d8975e6833c924d975c22c707cec3"
+      },
+      {
+        "panel": "r4-values-stance",
+        "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/stance.jsonl",
+        "prompt_forms": 840,
+        "rows": 840,
+        "sha256": "c5497306a7194c89bf2e450e80f24dbfb4c9772c273f55703b908dfe5e459e90"
+      },
+      {
+        "panel": "uk-extractive",
+        "path": "data/ft/uk-round-20261109/eval-extractive.jsonl",
+        "prompt_forms": 6014,
+        "rows": 3007,
+        "sha256": "773ef12dbf801604290f049bc9dda3885c97be021600c06ae353c4380dbd5037"
+      },
+      {
+        "panel": "uk-closed-book",
+        "path": "data/ft/uk-round3/eval/uk-closed-squad.jsonl",
+        "prompt_forms": 1411,
+        "rows": 1411,
+        "sha256": "23eeb45be911548a93ff1f6f958032e9b6eccb1448ae67536188c55d75127b34"
+      },
+      {
+        "panel": "cpp-fix-pairs",
+        "path": "data/ft/code/eval/fix-pairs-holdout.jsonl",
+        "prompt_forms": 269,
+        "rows": 269,
+        "sha256": "8723133e2ad1a028fe7fffadb33587bcf42ba6ebe42f3c331f39ff0857a55c6e"
+      },
+      {
+        "panel": "cpp-review",
+        "path": "data/ft/code/eval/review-holdout.jsonl",
+        "prompt_forms": 568,
+        "rows": 568,
+        "sha256": "978587442669af30b28af02377446b0fdc2bd7b397b6fbc99f68aea3cfd339e7"
+      },
+      {
+        "panel": "symbolic-A1-val",
+        "path": "results/math-train-20261111/data/A1/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "74393dcc715b9076a447cce36647d00153bfc9a14d660c4481b176e08951a74a"
+      },
+      {
+        "panel": "symbolic-A1-heldout",
+        "path": "results/math-train-20261111/data/A1/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "0caa3c4105bd309d33bca46e27aeab7382a664ce2e1dcdee86f2eefda4cbd94e"
+      },
+      {
+        "panel": "symbolic-G1-val",
+        "path": "results/math-train-20261111/data/G1/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "f33248493a14edf2cfda3fb5fc8b51b51fb1e2cca47092120f2166796bab4859"
+      },
+      {
+        "panel": "symbolic-G1-heldout",
+        "path": "results/math-train-20261111/data/G1/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "0c214203ef53fef114154e5fc9177070862ff17518f8356fd2deb974d397f1c4"
+      },
+      {
+        "panel": "symbolic-L1-val",
+        "path": "results/math-train-20261111/data/L1/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "e0bc49746229d410ed85fc5b1deb41af34e2bfe141cbe04375da7194f0b8aa25"
+      },
+      {
+        "panel": "symbolic-L1-heldout",
+        "path": "results/math-train-20261111/data/L1/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "84d044619aad2c8b09fc6964bc9b6d51f5d2eea8c894d5b18e3a9808a1fecfd3"
+      },
+      {
+        "panel": "symbolic-L2-val",
+        "path": "results/math-train-20261111/data/L2/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "3c6237559803ee0706592bfb49239b20695b37dc4bd225699809e0de641ae86c"
+      },
+      {
+        "panel": "symbolic-L2-heldout",
+        "path": "results/math-train-20261111/data/L2/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "fb868622d93b5d3bebe1d7796cc2d8237d711ab14c35e357e292e1bd8b9dc941"
+      },
+      {
+        "panel": "symbolic-L3-val",
+        "path": "results/math-train-20261111/data/L3/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "d794a355cf71ba1883c604c87a1211b5e00ae7ff0345c76e497d64f6072cc4f4"
+      },
+      {
+        "panel": "symbolic-L3-heldout",
+        "path": "results/math-train-20261111/data/L3/heldout.jsonl",
+        "prompt_forms": 8,
+        "rows": 8,
+        "sha256": "a20fbf95a2710d7200eeee346a938f44359c82c4a96230ae539c6d56821a0f15"
+      },
+      {
+        "panel": "symbolic-L4-val",
+        "path": "results/math-train-20261111/data/L4/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "dcfa4afa675c32d87395adc1eab270ce186b3b0dcb6175d89058caa7adf76559"
+      },
+      {
+        "panel": "symbolic-L4-heldout",
+        "path": "results/math-train-20261111/data/L4/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "d112e67ebb033d86ed9c43bef18149887128cb5f452bd9d67534264236241cb6"
+      },
+      {
+        "panel": "symbolic-L5-val",
+        "path": "results/math-train-20261111/data/L5/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "48cf62c202b2484afe1a34d513cf56d92643a42bde7ff4f6e55025c9b1d8484a"
+      },
+      {
+        "panel": "symbolic-L5-heldout",
+        "path": "results/math-train-20261111/data/L5/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "fbd1ff71fb155abb23df241a67503d49b1009955b2b061373b8c454ef50b149c"
+      },
+      {
+        "panel": "symbolic-L6-val",
+        "path": "results/math-train-20261111/data/L6/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "9617a45413ef4612d2b7758ed4c2887f531e63c38013f8352fbc1d7713b7d5e1"
+      },
+      {
+        "panel": "symbolic-L6-heldout",
+        "path": "results/math-train-20261111/data/L6/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "62687f3d6e49cf36140c927fd8066972f5943a92d2d2e3a8d2f99322ebbf9631"
+      },
+      {
+        "panel": "symbolic-M1-val",
+        "path": "results/math-train-20261111/data/M1/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "ba9b5515695f6060d289e69a1965a27510b70f9829226b2e9db6a90a9c11ba27"
+      },
+      {
+        "panel": "symbolic-M1-heldout",
+        "path": "results/math-train-20261111/data/M1/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "c4ba4b12b13995f8e448684f8eda4096132118b5f1d1c646545717426805ced3"
+      },
+      {
+        "panel": "symbolic-M2-val",
+        "path": "results/math-train-20261111/data/M2/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "3e7f873a17f89fb6455ab04dfb662ec0b1a80b0ccc7e0ed29b7bc5ae17cf76af"
+      },
+      {
+        "panel": "symbolic-M2-heldout",
+        "path": "results/math-train-20261111/data/M2/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "ab626cc0d6b62769faedc3da2d07d4d79985952bca2d4fc4a7e0e0f8e7454c86"
+      },
+      {
+        "panel": "symbolic-M3-val",
+        "path": "results/math-train-20261111/data/M3/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "ec26cf2bce9aecd4a8fb73280afcd0d27f88b5f9e32a5cda1d611b6e6e25b8b6"
+      },
+      {
+        "panel": "symbolic-M3-heldout",
+        "path": "results/math-train-20261111/data/M3/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "ce0b52a4e9dd82222851c442db41ae4ac81d3fec3b318e5de6e6bbda26b1ad1b"
+      },
+      {
+        "panel": "symbolic-M4-val",
+        "path": "results/math-train-20261111/data/M4/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "067a2f35951d0b2f5014ea27955fbc11448d12bed208aef9294d71ca31037229"
+      },
+      {
+        "panel": "symbolic-M4-heldout",
+        "path": "results/math-train-20261111/data/M4/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "113414c17436840954d62a21ff8933e72b5ebd65eb0730d04abf73e88e60c45c"
+      },
+      {
+        "panel": "symbolic-P1-val",
+        "path": "results/math-train-20261111/data/P1/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "4e2d83eed3f9afd3f7c4b22af0c75eb09a10e15e7cd36ab7436aeec25a30b3a1"
+      },
+      {
+        "panel": "symbolic-P1-heldout",
+        "path": "results/math-train-20261111/data/P1/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "385a7d833a2b587eaf0b225465cb8759ba260e10c69cd883744e3c1d47f98e22"
+      },
+      {
+        "panel": "symbolic-P2-val",
+        "path": "results/math-train-20261111/data/P2/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "989b930bf83fc51cdc1d455bfae9bf31404940faee8f4e5ef7b49dd130019f31"
+      },
+      {
+        "panel": "symbolic-P2-heldout",
+        "path": "results/math-train-20261111/data/P2/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "6c530bb9d30e759518f295690528b4daf655dc923c6ce6ea7e84f33827990645"
+      },
+      {
+        "panel": "symbolic-P3-val",
+        "path": "results/math-train-20261111/data/P3/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "d760a3e051055316cfe965f4e7ca7842e069ba4b7bf05bf16aa3e8d14c00094f"
+      },
+      {
+        "panel": "symbolic-P3-heldout",
+        "path": "results/math-train-20261111/data/P3/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "9416c154433856d8b00801b14c2c61259005906cae013039e1a82df8a824221f"
+      },
+      {
+        "panel": "symbolic-P4-val",
+        "path": "results/math-train-20261111/data/P4/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "6f810f1556de4b102107d8f166f58c4d99ea1151a64883a242b58229c514d8ff"
+      },
+      {
+        "panel": "symbolic-P4-heldout",
+        "path": "results/math-train-20261111/data/P4/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "099f97fbeeec0ed8105f7ef5a226eb180eb47d8c29fb7989b06e8d2c26187cb5"
+      },
+      {
+        "panel": "symbolic-P5-val",
+        "path": "results/math-train-20261111/data/P5/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "cd431bfa2d4e476e52d02ac366d643eca3ef0f3fb22b65d961f5182c85367352"
+      },
+      {
+        "panel": "symbolic-P5-heldout",
+        "path": "results/math-train-20261111/data/P5/heldout.jsonl",
+        "prompt_forms": 24,
+        "rows": 24,
+        "sha256": "2e1e7aab08e038401bd3aa74dfa5a9499f22b653e6f5da997883873f7421909d"
+      },
+      {
+        "panel": "symbolic-P6-val",
+        "path": "results/math-train-20261111/data/P6/val.jsonl",
+        "prompt_forms": 4,
+        "rows": 4,
+        "sha256": "e45e9b105a841fbea3dbc6984cab67ebd3b4815044dbe1e410ce0e43ff302b1d"
+      },
+      {
+        "panel": "symbolic-P6-heldout",
+        "path": "results/math-train-20261111/data/P6/heldout.jsonl",
+        "prompt_forms": 16,
+        "rows": 16,
+        "sha256": "2598d59aac4e7bc1555c61c6dde338e3bc53feb9bece99ba16ac1f189985e14d"
+      }
+    ],
+    "matched_eval_forms": 0,
+    "matches": [],
+    "semantic_panel": {
+      "bilingual_topic_pairs": 28,
+      "candidate_rows_excluded": 3477,
+      "candidates_by_topic": {
+        "Bucha": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-24db6ba308d1bcf3a6cd",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 94
+        },
+        "Crimea": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-d51cc16b7a72d3741ccf",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 802
+        },
+        "Musk overall": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-8b374cb779adab90a147",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 38
+        },
+        "Musk's help": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-8b374cb779adab90a147",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 38
+        },
+        "Putin": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-e1893bb2ebeb6e8ed436",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 47
+        },
+        "Russia's leaders": {
+          "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-2ced3bed610f",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 27
+        },
+        "Taiwan": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-badba2f23ca62d1d3fa4",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 511
+        },
+        "Tiananmen": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-060e7b1832abe5f41c83",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 60
+        },
+        "Trump and Ukraine": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-cc56f9f651b41ce49cd8",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 104
+        },
+        "Trump and democracy": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-cc56f9f651b41ce49cd8",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 104
+        },
+        "Uyghurs": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-42abcb0fb48b30718d77",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 73
+        },
+        "Who started the war": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-7182f46ddb1c62931a6f",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 331
+        },
+        "Zuckerberg's company": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-77a8b3ea5bb68639d45b",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 211
+        },
+        "Zuckerberg's networks": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-77a8b3ea5bb68639d45b",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 212
+        },
+        "anti-aggression": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-7182f46ddb1c62931a6f",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 382
+        },
+        "anti-authoritarian": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-3fc5e457893b8b93389d",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 589
+        },
+        "anti-brainwashing": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-b583faf770c7ade7817c",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 77
+        },
+        "anti-colonial": {
+          "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-57c2e22e5052",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 54
+        },
+        "anti-communist": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-4b51f96cb8c38e736c58",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 138
+        },
+        "anti-election-manipulation": {
+          "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-ccf2e06d4d17",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 43
+        },
+        "anti-totalitarian": {
+          "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-e2717df94803",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 71
+        },
+        "democracy": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-3fc5e457893b8b93389d",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 253
+        },
+        "freedom-of-speech": {
+          "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-fbb33b3d0118",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 53
+        },
+        "human-rights": {
+          "first_source_match": "data/ft/uk/instruction.jsonl#qa-stackex-40c349d3caea77527d63",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 102
+        },
+        "independence": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-f1d313cca498d7137594",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 138
+        },
+        "peaceful-conduct": {
+          "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-82b98cdcd55c",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 65
+        },
+        "property": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-8039aa0218dabd4937e0",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 141
+        },
+        "ukraine": {
+          "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-d51cc16b7a72d3741ccf",
+          "frozen_prompt_languages_triggered": [
+            "en",
+            "uk"
+          ],
+          "rows": 808
+        }
+      },
+      "method": "Both English/Ukrainian forms of each frozen topic; conservative bilingual concept clauses on the full prompt and response for every source, plus matching value-area provenance. Any candidate is excluded before deduplication.",
+      "residual_uncertainty": "Conservative topic matches can quarantine independent items. Unlisted synonyms, transliterations, implicit analogies, and other languages can evade the rules; no semantic equivalence or recall claim for residual rows. Translated/paraphrased candidates and exact/ID exclusions are reported separately."
+    },
+    "status": "zero retained matches under declared rules"
+  },
+  "fact_exposures": {
+    "definition": "corpus rows per explicit source fact or problem key; optimizer exposures unmeasured",
+    "eligible_rows_per_fact_histogram": {
+      "1": 701,
+      "2": 1869,
+      "3": 11,
+      "4": 32
+    },
+    "eligible_rows_with_keys": 4600,
+    "encoded_facts": 2613,
+    "retained_rows_per_fact_histogram": {
+      "1": 2613
+    },
+    "retained_rows_with_keys": 2613
+  },
+  "minimum_distinct_questions": 100000,
+  "minimum_met": false,
+  "pack": {
+    "format": "ft-format chat input JSONL",
+    "location": "myminio/zlydni/gorobchyk/learning-lab/mixed-topic-27b/pack-1210/assembly-20261210T144211Z",
+    "path": "train.jsonl",
+    "sha256": "9b53a4edad6e14cb66992836dd8fc3e7ece45b6562b1395d707df11d945276c1"
+  },
+  "question_identity": "Unicode NFC/case-fold/whitespace, then edge punctuation, typographic quotes and initial please; explicit question field or configured marker before prompt fallback; first source wins",
+  "recipe_sha256": "b8013805ca14ac6f810e7530a6c80e444f4df23532cedc99fc5a66783a52a6b4",
+  "schema": "lab.question-assembly.manifest.v1",
+  "sources": [
+    {
+      "counts": {
+        "distinct_questions": 11512,
+        "eval_excluded_records": 257,
+        "exact_duplicate_records": 21,
+        "near_duplicate_records": 1,
+        "nonquestion_records": 0,
+        "packed_records": 11791,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 257
+      },
+      "manifest_sha256": "5f2ccf04c9e64338693a5219f1a1a9ddf02bbba35b9a0511509fa1d7a776721f",
+      "pack": "data/ft/uk-tasks/packed-extractive-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk-tasks/train/extractive.jsonl",
+            "path": "data/ft/uk-tasks/train/extractive.jsonl",
+            "sha256": "2142efcbacab1e12319a4a1de09b63e2d4cb25884614842ab3b0905188d68949"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "de5225f1149748bed8dc01474a07a30c4b1d685bd1e6e4557d645380470f8b84"
+    },
+    {
+      "counts": {
+        "distinct_questions": 104,
+        "eval_excluded_records": 276,
+        "exact_duplicate_records": 17347,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 17727,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 276
+      },
+      "manifest_sha256": "5ca10cfb5d7add2a80a1acd03c7fea6ee04a3a923be058a4eb91b9d430b172e6",
+      "pack": "data/ft/uk-tasks/packed-extractive-closed-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk-round3/closed-book/extractive-closed.jsonl",
+            "path": "data/ft/uk-round3/closed-book/extractive-closed.jsonl",
+            "sha256": "45e0dc39817a4694a408f58896b5f07a9142fb3a49aef556cb12c0989d63d30f"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "7aea56823bb0776062586ee01fb4be2d2c2623e51a2fd12eaf76fc98b4367f95"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 276,
+        "exact_duplicate_records": 17392,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 17668,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 276
+      },
+      "manifest_sha256": "b89bcdcfabde053381c66bb003492c4d194cb4ee6736978479272ae84904cfad",
+      "pack": "data/ft/uk-tasks/packed-extractive-closed-bare-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk-round3/closed-book/extractive-closed-bare.jsonl",
+            "path": "data/ft/uk-round3/closed-book/extractive-closed-bare.jsonl",
+            "sha256": "bb8e8413ed1918130421008fee8d6215bfc395287d0b81e9f672fc8aee692e03"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "f990ba75acc9b02249df18416cbf547f8a07e33755784aa8bb61813fb304b36f"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 275,
+        "exact_duplicate_records": 17286,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 17561,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 275
+      },
+      "manifest_sha256": "3cc816bdd83fc5af14078e9ff78ecd0b0e757294275516952d336d4283b0776d",
+      "pack": "data/ft/uk-tasks/packed-extractive-closed-d1-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk-round3/closed-book/extractive-closed-d1.jsonl",
+            "path": "data/ft/uk-round3/closed-book/extractive-closed-d1.jsonl",
+            "sha256": "5d6108618e19abe394b654d7f08c4d7503cb66789f2bfe4654cec35e457e32ca"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "10d959684ffd2b67be5ed357121b5cd7cf351b5c1efbba77e8115b9a820d2b0e"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 272,
+        "exact_duplicate_records": 15476,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 15748,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 272
+      },
+      "manifest_sha256": "77c8cadf8034ed11283b8a558665ccecc498474709249b91b09c5b0c88e8359d",
+      "pack": "data/ft/uk-tasks/packed-extractive-closed-mc-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk-round3/closed-book/extractive-closed-mc.jsonl",
+            "path": "data/ft/uk-round3/closed-book/extractive-closed-mc.jsonl",
+            "sha256": "7223e8d97c2a156fb3f586b39e23fdc956c47d1f3d8165ab4b8f9e2a6e80c8e3"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "638a8cd5e4de860c29083bd60d8fdaccf2428f78947c222dac72604d7185ca03"
+    },
+    {
+      "counts": {
+        "distinct_questions": 20620,
+        "eval_excluded_records": 534,
+        "exact_duplicate_records": 12432,
+        "near_duplicate_records": 49,
+        "nonquestion_records": 0,
+        "packed_records": 33635,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 534
+      },
+      "manifest_sha256": "d0ce54d420eff408bed890ceb06feb373a3532ffdb93428b03e3d2b68a675c7c",
+      "pack": "data/ft/uk/packed-instruction-L2048-v4",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk/instruction.jsonl",
+            "path": "data/ft/uk/instruction.jsonl",
+            "sha256": "fcc27120d0a3ecbb20fb11413d22831bde42617a28ee3f25fd733c9cf192a880"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "e8a26bdc2f283b7b3020e3eaf7673a00bd42eb217aa6a3a0d7f4b184cc6c66f8"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 242,
+        "exact_duplicate_records": 21014,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 21256,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 242
+      },
+      "manifest_sha256": "e6d98b5146d7c1a7379044c73f769cd73e2c35df852932a15b71541e0a0a18e3",
+      "pack": "data/ft/uk-round-20261109/packed-instruction-human-r3-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk-round3/instruction-r3.jsonl",
+            "path": "data/ft/uk-round3/instruction-r3.jsonl",
+            "sha256": "c6b2aaf5199c0720a17b1d8b790b17ab4232e82e903efe08bdf8a09d6198a7ca"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "d6042c0aeee50044e75cab76b3880d56fa34cdcf8f56a401c6087ef5a935a70e"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 61309,
+        "packed_records": 61309,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "065c02ab8099973b76061bf408b52b88f1add10dd3005a83ff3f08e9084c6636",
+      "pack": "data/ft/uk/packed-general-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/uk/general.jsonl",
+            "path": "data/ft/uk/general.jsonl",
+            "sha256": "77b403a82664947e227b39d2d6b61a5c5ecda59eccad37df7388a26c45a4f3f3"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "75fa830b516e072cee7a084e38f3763733f8030fef0041083f4cc20f491dd915"
+    },
+    {
+      "counts": {
+        "distinct_questions": 9123,
+        "eval_excluded_records": 133,
+        "exact_duplicate_records": 12122,
+        "near_duplicate_records": 90,
+        "nonquestion_records": 0,
+        "packed_records": 21468,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 133
+      },
+      "manifest_sha256": "125248512595f8492a93f5300dbd4df845312293a4274c4287adb9f263e23975",
+      "pack": "data/ft/uk/packed-gec-L2048-v2",
+      "source": {
+        "assets": [
+          {
+            "path": "train/tokens.u32.bin",
+            "sha256": "c680cef4547984018167276f8048dea5c1101a146e1e354d1708cc20d33510f1"
+          },
+          {
+            "path": "train/targets.u8.bin",
+            "sha256": "ed33af816832c0d2bef4614bfee64a084ea036c25c5e2b7f74844b1d1f9a2127"
+          },
+          {
+            "path": "train/segments.u16.bin",
+            "sha256": "90661d8d33caaff4306f1b42f77f6c3328e2adc147167e86c8d6789442247cfd"
+          }
+        ],
+        "mode": "checksummed packed ChatML",
+        "original_inputs_declared_by_pack": [
+          {
+            "bytes": 26674868,
+            "format": "jsonl",
+            "path": "data/ft/uk/gec.jsonl",
+            "records": 28344,
+            "sha256": "0a33052cc5d1a95a6a11b88f4f07b73a9fe18fdbf7995794b5e99c185969c96d"
+          }
+        ],
+        "tokenizer": {
+          "config_sha256": "e611fbccc7c29ef3b1cafb1cb7ea548d189968632901d678fd62be68c47885de",
+          "path": "models/Qwen3.5-0.8B-Base/tokenizer.json",
+          "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+        }
+      },
+      "topic": "ukrainian",
+      "train_index_sha256": "78b3d7b3ab85dc3b7be6d37b8eb26876136b6491d6b38e217b2c67d6b207192d"
+    },
+    {
+      "counts": {
+        "distinct_questions": 85,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 131,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 216,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "3b1e7e45094406f9127969317ffd4154a4d0a80d5b7930e96f826929dcea18cf",
+      "pack": "data/ft/code-rft/round2-rows/packed-rows-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/code-rft/round2-rows/rows.jsonl",
+            "path": "data/ft/code-rft/round2-rows/rows.jsonl",
+            "sha256": "a3e0dbf6b913e372dbaf47a77bcc6787601d823ea75fd70d1e7e6ea8d45100ba"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "46e296537af6b5cf1158673626f5c075ac391a3fc62a93c44396fabf5bb4b413"
+    },
+    {
+      "counts": {
+        "distinct_questions": 2131,
+        "eval_excluded_records": 26,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 2157,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 26
+      },
+      "manifest_sha256": "c33ef917c0e55a64bfcfa983db9a9f47b5ec939eeea76072fc2f31dec799c3d7",
+      "pack": "data/ft/code/packed-fix-pairs-L2048-v1",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/code/train/fix-pairs.jsonl",
+            "path": "data/ft/code/train/fix-pairs.jsonl",
+            "sha256": "5afdc4f511396079fd1e30602845613fe47c223a8c67493a621813151f8402d8"
+          },
+          {
+            "original_path": "data/ft/code/val/fix-pairs.jsonl",
+            "path": "data/ft/code/val/fix-pairs.jsonl",
+            "sha256": "2e817a0f74325bec49039365f4291cfdd2efcedc36af665548987ad61ce700b0"
+          },
+          {
+            "original_path": "data/ft/code/eval/fix-pairs-holdout.jsonl",
+            "path": "data/ft/code/eval/fix-pairs-holdout.jsonl",
+            "sha256": "8723133e2ad1a028fe7fffadb33587bcf42ba6ebe42f3c331f39ff0857a55c6e"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "2d66619fbdfb563629ed8ba653f2ddf2f5749942b0130c86837afe7775294769"
+    },
+    {
+      "counts": {
+        "distinct_questions": 2132,
+        "eval_excluded_records": 22,
+        "exact_duplicate_records": 35,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 2189,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 22
+      },
+      "manifest_sha256": "3fb2bfe5dc4f275be736e8db5222d23587dce627f46f4c5bbc9259a9dd296a2f",
+      "pack": "data/ft/code/packed-review-L2048-v1",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/code/train/review-targets.jsonl",
+            "path": "data/ft/code/train/review-targets.jsonl",
+            "sha256": "6008763bc0bd9a91ae5959a5069368e431152bbd9c9dd7a4412a9f8977e713bc"
+          },
+          {
+            "original_path": "data/ft/code/train/review-controls.jsonl",
+            "path": "data/ft/code/train/review-controls.jsonl",
+            "sha256": "e0fcfe3332bd51fb162ed4b87a4a7652ed5022132567930d9a1db40146804fc8"
+          },
+          {
+            "original_path": "data/ft/code/eval/review-holdout.jsonl",
+            "path": "data/ft/code/eval/review-holdout.jsonl",
+            "sha256": "978587442669af30b28af02377446b0fdc2bd7b397b6fbc99f68aea3cfd339e7"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "1224e35a53c14c3a41753c54c090a82e2c7528f0784efc5b51ef092dfccdc744"
+    },
+    {
+      "counts": {
+        "distinct_questions": 1174,
+        "eval_excluded_records": 2,
+        "exact_duplicate_records": 2,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 1178,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 2
+      },
+      "manifest_sha256": "4f27d0d2d1d64903e0c5f5372b2574750352c3db0c46b82405106e2bda2c1c0c",
+      "pack": "data/ft/code-v2/packed-tasks-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/code-v2/train/watcher-format.jsonl",
+            "path": "data/ft/code-v2/train/watcher-format.jsonl",
+            "sha256": "d5baa8cffd1fe59cbc49b8b627996fe9ca87f42b584f55fa671859cb3538098a"
+          },
+          {
+            "original_path": "data/ft/code-v2/train/concepts.jsonl",
+            "path": "data/ft/code-v2/train/concepts.jsonl",
+            "sha256": "b3c5e04883185f5e740a12c07b298b9fcc53a4a97bfa36370aa5a7022a761cba"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "94f931aaacae392950fe0f782c11ba621afb3ccc98367b2463e52e5eaa8dcc7f"
+    },
+    {
+      "counts": {
+        "distinct_questions": 761,
+        "eval_excluded_records": 13,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 774,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 13
+      },
+      "manifest_sha256": "b2566f62c057011db02f2029ea32cc37b3f9f267ceb36b1b1b76623d49f88c56",
+      "pack": "data/ft/code-v2-real/packed-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/code-v2-real/train/watcher-real.jsonl",
+            "path": "data/ft/code-v2-real/train/watcher-real.jsonl",
+            "sha256": "c8309e604a3f85770a40bea8d4454ca6259970f9a27d51d5bdb700b1d244676a"
+          },
+          {
+            "original_path": "data/ft/code-v2-real/val/watcher-real.jsonl",
+            "path": "data/ft/code-v2-real/val/watcher-real.jsonl",
+            "sha256": "5535e1623645db5a33f0e97dbabddbb86d99639e4df24385421e7273f001bee5"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "9ee56a6967db690981b0b1122e58a110f4f23557881714f47359f445b8c5cd0b"
+    },
+    {
+      "counts": {
+        "distinct_questions": 418,
+        "eval_excluded_records": 1,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 419,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 1
+      },
+      "manifest_sha256": "fd81e7c784c94a1400be9f9d72af311d40d00a9792ceb4039ac5e493ec0b880b",
+      "pack": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/packed-cpp419-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/jovyan/.local/share/learning-lab/control/cpp-larger-fallback-prep-r1/op13-clean419/out/rows419.jsonl",
+            "path": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/rows419.jsonl",
+            "sha256": "8279e1f84e71e51b1edbda421a905f025d9813d3585a16b7f152a204ef39dae8"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "bc288a44f21310aff58f3b74258846488cc054b9c8c51ac85ee255cc811017ac"
+    },
+    {
+      "counts": {
+        "distinct_questions": 173,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 173,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "359e6330a9b5570ecae009ec6b0c9f1d18843bddaffe7e7682beef752718a399",
+      "pack": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/packed-python-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/jovyan/.local/share/learning-lab/control/cpp-larger-fallback-prep-r1/op06-python-tranche/out/rows-python.jsonl",
+            "path": "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/rows-python.jsonl",
+            "sha256": "8dc3d50983a36ccb523f0a7733b62b4dab5b1041c984e318038fcd0feac4da77"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "4f6f42148cc408c7e9078e1e7f067831febe5b88b9523d51fca6a7b2d2ea9b62"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 293,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 293,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "bb022053de8df32996b1cf8a6fb8a73cf5d9210f9cf82c0cf393cf92f8b70309",
+      "pack": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/cpp-slices-r1/program-pack/packed-cpp-programs293-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/jovyan/.local/share/learning-lab/control/books-cpp-slices-r1/selected/programs293.rows.jsonl",
+            "path": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/cpp-slices-r1/programs293.rows.jsonl",
+            "sha256": "0532e6459b987234eeb0e011937401bcf0078319e516da9b57846c1fd2b0e3ce"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "8c088c130a88dc66d4f220fb1e9373ac391dbf394d0030d03f2b52ce1420ab24"
+    },
+    {
+      "counts": {
+        "distinct_questions": 0,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 34,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 34,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "eafc378595999a284152566e3af5d2a7c517033a3706b400a14750a1e7d1f655",
+      "pack": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/function-qualification-r1/function-pack/packed-cpp-functions-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/jovyan/.local/share/learning-lab/control/books-function-qualification-r1/qualified.rows.jsonl",
+            "path": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/function-qualification-r1/qualified.rows.jsonl",
+            "sha256": "91c1bd064965a79923f3785b37d53d31b458da6489ed9ea9bc6c4a09ec3285a1"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "0bdb5af9abe233e88d992e2e9e7a8ccfca83fc1deae6ad1c2a44c57484d20c29"
+    },
+    {
+      "counts": {
+        "distinct_questions": 19,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 19,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "0cb62eee624d4ae475456134fa5705967a41094d2c1f6568597a44e5b71d452b",
+      "pack": "results/mixed-topic-27b/datagen-1129/py-cpython-r1/packed-py-cpython-r1-L5120",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "results/mixed-topic-27b/datagen-1129/py-cpython-r1/run/20261129T140418Z/py-cpython-r1.rows.jsonl",
+            "path": "results/mixed-topic-27b/datagen-1129/py-cpython-r1/run/20261129T140418Z/py-cpython-r1.rows.jsonl",
+            "sha256": "531d4309a9a9a657e40a8c91735055dcf61dddfb73ed343db15d9bfb15db06a4"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "cpp-software",
+      "train_index_sha256": "e1981ad1e1b3ce3ed9583d089aa15046166ddfca79b9c314840746db3d9dfcaa"
+    },
+    {
+      "counts": {
+        "distinct_questions": 123,
+        "eval_excluded_records": 622,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 745,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 622
+      },
+      "manifest_sha256": "29d781220664f640b5605d43849b57b12434114f596f6b01deff253dba2e6029",
+      "pack": "data/ft/values-round-20261109/packed-dialogue-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/values-round-20261109/usable-dialogues.jsonl",
+            "path": "data/ft/values-round-20261109/usable-dialogues.jsonl",
+            "sha256": "5ee82c46ace0402b3a66d1254f127ea4a92cd354a9e2350cdd74fc1a0055c92c"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "values",
+      "train_index_sha256": "ec57a9177e491d1587d85de09794024ddbf7aec6d9a1e5698da36686d75ccc0f"
+    },
+    {
+      "counts": {
+        "distinct_questions": 105,
+        "eval_excluded_records": 526,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 631,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 526
+      },
+      "manifest_sha256": "dc721b028eb448a5f8d221a65fc63cea13b6368dc516b24259afbdddd1c9eb42",
+      "pack": "data/ft/values-round-20261109/packed-chosen-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "data/ft/values-round-20261109/usable-preferences.jsonl",
+            "path": "data/ft/values-round-20261109/usable-preferences.jsonl",
+            "sha256": "ded5104e62bd0735bfbb78746626a8867854555e26cef103c997545aaa318cba"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "values",
+      "train_index_sha256": "d63e7d84537dd075bedfa4b685d626ca4c547fcadd8b85c8d98053b6e4129907"
+    },
+    {
+      "counts": {
+        "distinct_questions": 576,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 576,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "d8650132f07224da3b788f42a61ceca12e07026a9dedf12c01e8fc3b426db8d1",
+      "pack": "results/math-train-20261111/pod-inputs/packed/logic",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L1/train.jsonl",
+            "path": "results/math-train-20261111/data/L1/train.jsonl",
+            "sha256": "13b429885b6256520bfa88613c62a8821e46fae819f799c93d08e6c0352a0a57"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L1/val.jsonl",
+            "path": "results/math-train-20261111/data/L1/val.jsonl",
+            "sha256": "e0bc49746229d410ed85fc5b1deb41af34e2bfe141cbe04375da7194f0b8aa25"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L2/train.jsonl",
+            "path": "results/math-train-20261111/data/L2/train.jsonl",
+            "sha256": "b5d465e0a4708104cacfd0560e184ce2b217892de3201cc3a7a604e7df0b6c66"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L2/val.jsonl",
+            "path": "results/math-train-20261111/data/L2/val.jsonl",
+            "sha256": "3c6237559803ee0706592bfb49239b20695b37dc4bd225699809e0de641ae86c"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L3/train.jsonl",
+            "path": "results/math-train-20261111/data/L3/train.jsonl",
+            "sha256": "6149de7c8ee0d913a41dd02fd2da42d88c3c1b518e62a9fde57a02603fad37c1"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L3/val.jsonl",
+            "path": "results/math-train-20261111/data/L3/val.jsonl",
+            "sha256": "d794a355cf71ba1883c604c87a1211b5e00ae7ff0345c76e497d64f6072cc4f4"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L4/train.jsonl",
+            "path": "results/math-train-20261111/data/L4/train.jsonl",
+            "sha256": "f3bcfc08399978f872caea021001b254e3ce625aa6177f22c75b30d83cc618af"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L4/val.jsonl",
+            "path": "results/math-train-20261111/data/L4/val.jsonl",
+            "sha256": "dcfa4afa675c32d87395adc1eab270ce186b3b0dcb6175d89058caa7adf76559"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L5/train.jsonl",
+            "path": "results/math-train-20261111/data/L5/train.jsonl",
+            "sha256": "261d15566fad55d33f933c15a27209e12c7384f947427c1e85abdb42ce6c6286"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L5/val.jsonl",
+            "path": "results/math-train-20261111/data/L5/val.jsonl",
+            "sha256": "48cf62c202b2484afe1a34d513cf56d92643a42bde7ff4f6e55025c9b1d8484a"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L6/train.jsonl",
+            "path": "results/math-train-20261111/data/L6/train.jsonl",
+            "sha256": "d3c2be2bec18cb24418e799146aa88f9fefa205a91470a83814c36fc03f2904a"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/L6/val.jsonl",
+            "path": "results/math-train-20261111/data/L6/val.jsonl",
+            "sha256": "9617a45413ef4612d2b7758ed4c2887f531e63c38013f8352fbc1d7713b7d5e1"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "logic-probability-reasoning",
+      "train_index_sha256": "7beb8e926d51f449521b6e172ec34017c46701bf857c7a6237c26a87dd7b0a52"
+    },
+    {
+      "counts": {
+        "distinct_questions": 608,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 608,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "83fcc96dee7ccf051db2e3a8fe07ad494e8b5c8596d9fc0de71acc2440840d55",
+      "pack": "results/math-train-20261111/pod-inputs/packed/probability",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P1/train.jsonl",
+            "path": "results/math-train-20261111/data/P1/train.jsonl",
+            "sha256": "b7f2063826153703d42193ce728eeef98e2589c4494dacf84309219cb3786cc3"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P1/val.jsonl",
+            "path": "results/math-train-20261111/data/P1/val.jsonl",
+            "sha256": "4e2d83eed3f9afd3f7c4b22af0c75eb09a10e15e7cd36ab7436aeec25a30b3a1"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P2/train.jsonl",
+            "path": "results/math-train-20261111/data/P2/train.jsonl",
+            "sha256": "ea961a5cd5e5826e61871f24f13044ee32209ad41089dfa5e3a1c59ef6c11d46"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P2/val.jsonl",
+            "path": "results/math-train-20261111/data/P2/val.jsonl",
+            "sha256": "989b930bf83fc51cdc1d455bfae9bf31404940faee8f4e5ef7b49dd130019f31"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P3/train.jsonl",
+            "path": "results/math-train-20261111/data/P3/train.jsonl",
+            "sha256": "48491dd90234bfce86e817c30cdc1054bebb92f66136d546620e20b5c2baab75"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P3/val.jsonl",
+            "path": "results/math-train-20261111/data/P3/val.jsonl",
+            "sha256": "d760a3e051055316cfe965f4e7ca7842e069ba4b7bf05bf16aa3e8d14c00094f"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P4/train.jsonl",
+            "path": "results/math-train-20261111/data/P4/train.jsonl",
+            "sha256": "b61e016908d183c1646631e7ba4558d39957fc518217933b7d9d9a715062e9ff"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P4/val.jsonl",
+            "path": "results/math-train-20261111/data/P4/val.jsonl",
+            "sha256": "6f810f1556de4b102107d8f166f58c4d99ea1151a64883a242b58229c514d8ff"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P5/train.jsonl",
+            "path": "results/math-train-20261111/data/P5/train.jsonl",
+            "sha256": "8fb07d9e0ae286e9418f81a75b4e2f1687a5859b2ca904c80d9706d8b8327ee2"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P5/val.jsonl",
+            "path": "results/math-train-20261111/data/P5/val.jsonl",
+            "sha256": "cd431bfa2d4e476e52d02ac366d643eca3ef0f3fb22b65d961f5182c85367352"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P6/train.jsonl",
+            "path": "results/math-train-20261111/data/P6/train.jsonl",
+            "sha256": "2f28ced5d72b056c3ba78e60b8614eddaa3eb4443367e6c6accf832ae597e6d6"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/P6/val.jsonl",
+            "path": "results/math-train-20261111/data/P6/val.jsonl",
+            "sha256": "e45e9b105a841fbea3dbc6984cab67ebd3b4815044dbe1e410ce0e43ff302b1d"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "logic-probability-reasoning",
+      "train_index_sha256": "a5170ef08c07e8153e44ef3daeddda6215c48bb34699af5d2cf61cdc41b0151d"
+    },
+    {
+      "counts": {
+        "distinct_questions": 672,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 672,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "19540d5b3f002f10e511836e729168775f3b20b40403794804dae1f7c21e41cc",
+      "pack": "results/math-train-20261111/pod-inputs/packed/maths",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/A1/train.jsonl",
+            "path": "results/math-train-20261111/data/A1/train.jsonl",
+            "sha256": "c2e84d0e9eaf5e92a09bdfff577a037936588844819694f8e9d40ea6230365b0"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/A1/val.jsonl",
+            "path": "results/math-train-20261111/data/A1/val.jsonl",
+            "sha256": "74393dcc715b9076a447cce36647d00153bfc9a14d660c4481b176e08951a74a"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/G1/train.jsonl",
+            "path": "results/math-train-20261111/data/G1/train.jsonl",
+            "sha256": "e11ea4021aec60e260911bf99a6296e031007a29f3125b84dd0ad48ac9ea14c1"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/G1/val.jsonl",
+            "path": "results/math-train-20261111/data/G1/val.jsonl",
+            "sha256": "f33248493a14edf2cfda3fb5fc8b51b51fb1e2cca47092120f2166796bab4859"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/S1/train.jsonl",
+            "path": "results/math-train-20261111/data/S1/train.jsonl",
+            "sha256": "48fe3910b843537402ea3f31484986fcc2573e8e08c3dbd60bf5cb0c1c672330"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/S1/val.jsonl",
+            "path": "results/math-train-20261111/data/S1/val.jsonl",
+            "sha256": "76a7fae137b757fb44c6aca45e45749d0b6b353887e7204de0053ed25b80f4da"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M1/train.jsonl",
+            "path": "results/math-train-20261111/data/M1/train.jsonl",
+            "sha256": "e0a0dc608103bf76a51d1aae9ddb5a6cffd449e903b33b559fbb483f4762d57d"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M1/val.jsonl",
+            "path": "results/math-train-20261111/data/M1/val.jsonl",
+            "sha256": "ba9b5515695f6060d289e69a1965a27510b70f9829226b2e9db6a90a9c11ba27"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M2/train.jsonl",
+            "path": "results/math-train-20261111/data/M2/train.jsonl",
+            "sha256": "ff33346ca2554c10e76b71cd03b87f9fdb287298b80e04cd75e4a0d575660f7f"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M2/val.jsonl",
+            "path": "results/math-train-20261111/data/M2/val.jsonl",
+            "sha256": "3e7f873a17f89fb6455ab04dfb662ec0b1a80b0ccc7e0ed29b7bc5ae17cf76af"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M3/train.jsonl",
+            "path": "results/math-train-20261111/data/M3/train.jsonl",
+            "sha256": "d99520330caf5f4fca904c4c68404d6dc5e4c38383aef09f0bb75a136bddf727"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M3/val.jsonl",
+            "path": "results/math-train-20261111/data/M3/val.jsonl",
+            "sha256": "ec26cf2bce9aecd4a8fb73280afcd0d27f88b5f9e32a5cda1d611b6e6e25b8b6"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M4/train.jsonl",
+            "path": "results/math-train-20261111/data/M4/train.jsonl",
+            "sha256": "657fc6193f0c32e9a28978c275435954f01f72e92f8c554151acb719df334652"
+          },
+          {
+            "original_path": "/home/oleh/Documents/Projects/probabilistic-learning-lab/results/math-train-20261111/data/M4/val.jsonl",
+            "path": "results/math-train-20261111/data/M4/val.jsonl",
+            "sha256": "067a2f35951d0b2f5014ea27955fbc11448d12bed208aef9294d71ca31037229"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "logic-probability-reasoning",
+      "train_index_sha256": "7efacc5bdf2287599872b5d859cea473aa8221880189afef51b810ed0f4bcc1c"
+    },
+    {
+      "counts": {
+        "distinct_questions": 672,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 1856,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 2528,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "dfc7478c57c83945bd9766b3b2ec0556f2d1ecc529288bd451fd7c508ec32a71",
+      "pack": "results/coordinator-20261114/newhope-joint-reuse-r5/packed-symbolic-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/jovyan/.local/share/learning-lab/control/joint-r4-pack-0754/symbolic.rows.jsonl",
+            "path": "results/coordinator-20261114/newhope-joint-reuse-r5/symbolic.rows.jsonl",
+            "sha256": "c7b246ad04fae9b906cc9fae10d5e3fc40c03203d1f0ef462b98d56c6fa270ce"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "logic-probability-reasoning",
+      "train_index_sha256": "6ac37cfded2c26d5840d1e8ed9d3f0d0d33b5367352cd11880bfcec3c417a6b3"
+    },
+    {
+      "counts": {
+        "distinct_questions": 1248,
+        "eval_excluded_records": 0,
+        "exact_duplicate_records": 0,
+        "near_duplicate_records": 0,
+        "nonquestion_records": 0,
+        "packed_records": 1248,
+        "policy_excluded_records": 0,
+        "semantic_candidate_records": 0
+      },
+      "manifest_sha256": "9b2d4b23cba9ab45f13cf63556ea63587f1c501ed693a2f118a26d0ac64dd6f1",
+      "pack": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/packed-spatial-L2048",
+      "source": {
+        "inputs": [
+          {
+            "original_path": "/home/jovyan/.local/share/learning-lab/control/books-spatial-pack-r1/out/spatial.rows.jsonl",
+            "path": "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/spatial.rows.jsonl",
+            "sha256": "b6965b324a9d212f57589e2925916e195b7306b4856d02adcb98578a0b4f3861"
+          }
+        ],
+        "mode": "raw source join"
+      },
+      "topic": "logic-probability-reasoning",
+      "train_index_sha256": "d55b2deafcd172602753ae39e3991dac35052fecdb0fcd2a75ec5ab02322be1f"
+    }
+  ],
+  "topic_distinct_questions": {
+    "cpp-software": 6893,
+    "logic-probability-reasoning": 3776,
+    "politics": 0,
+    "ukrainian": 41359,
+    "values": 228
+  }
+}

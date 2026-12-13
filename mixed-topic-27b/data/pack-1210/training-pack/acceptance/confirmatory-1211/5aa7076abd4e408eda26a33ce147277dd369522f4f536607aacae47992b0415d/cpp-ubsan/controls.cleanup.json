@@ -1,0 +1,8 @@
+{
+  "inaccessible_process_entries": 1,
+  "recorded_count": 210,
+  "recorded_still_present_or_missing_start": [],
+  "root": "/home/jovyan/.local/share/learning-lab/control/cpp-train-ubsan-1211-2dn_m0uc",
+  "scope": "only recorded identities and visible proc entries; prior unrecorded child unresolved",
+  "visible_references": []
+}

@@ -1,0 +1,471 @@
+{
+  "complete": true,
+  "counts_by_topic": {
+    "logic-probability-reasoning": {
+      "right": 300
+    },
+    "ukrainian": {
+      "right": 274,
+      "unclear": 2,
+      "wrong": 24
+    }
+  },
+  "files": {
+    "logic-probability-reasoning/agreement-001.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "d5641bb035cc1a00115e66d8dd3732f08f234d7732366cbb0cb75ed090686a1e",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "f65d13824fe6feb02adf3c55c387237b0eb70fb8e2c8ebaf7258f19ac966808b",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "0e573a96d4acaf1e219667635bc38adf69eb63e5",
+      "sheet_sha256": "cc179a8397e1a8688af9dacbe42229e45407c3720cfc22a0d6ab889323007c55",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "logic-probability-reasoning/agreement-002.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "2c8fe64c3ed4c4db5be88a5abf6903193d09699566d803982075a81a8f8d8737",
+      "lane": "r2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "afd3ec8dbf96be9bcfd4e4040f7a9830b541b5a0a3bc24dc68970f92ddb4bb43",
+      "route": "data-grade-gpt-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "17383fa951dd4f38e15a786194e848eaea427bbc",
+      "sheet_sha256": "51d17ef59667216d308ab6584e734da739752cc3c4ffe83f4970a2c317e3c434",
+      "thread_id": "01a264b7-764a-71e1-8ce8-b7851c5d0f81"
+    },
+    "logic-probability-reasoning/agreement-003.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "92fa063e78ad84e49a4d873f23ae2def2136ed28db193694d88d225a801ff1c9",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "aa93021f29421cc6fc9cc71fcd97f4e6a318de70ffa57f344d41617131445d1c",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 10,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "1f44b27c94c6b160b8421653373b7797b6b6ddd1",
+      "sheet_sha256": "11e44e9e9eb038524cc73bc4b6ab7c356335e25d25973ed570e61b6246abde06",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "logic-probability-reasoning/sheet-001.grades.jsonl": {
+      "external_head": "8d9ba23b643616dfb1fd402fca8403113e0f9d29",
+      "external_pr": 46,
+      "grade_sha256": "f1474daee5378e2787a0531a298d15543bc6130eaf9f7d50d1dc4af09ef844b6",
+      "native_model": "GPT-6.2 as identified in PR46",
+      "raw_sha256": "f1474daee5378e2787a0531a298d15543bc6130eaf9f7d50d1dc4af09ef844b6",
+      "rows": 25,
+      "sheet_sha256": "de5e3d016d7288fd175bef810162311d1ccaa4b901576e10fd62f7e3550bc3e7"
+    },
+    "logic-probability-reasoning/sheet-002.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "6d2cf42b82851fe271e7b8a37c46c034ac81f53c6fe5685a17c1c268284f713f",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "0d529aee30ae403d55b311e67c02e5ad6eb34d7a9d7669fb9a96fbddc3e59b80",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "4c4bab13a6a1e6074a803665e833bc57374d20cc",
+      "sheet_sha256": "b694be7931bf85428b101976ac88fbd31284ba7aa4349b6795ef2b7622a1eb4b",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "logic-probability-reasoning/sheet-003.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "a9f4164eff6b3b17bc0ad12be96488656fa81b2bf2cec97dc21aa6621498b637",
+      "lane": "r2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "a60615d8b5c40d0399cb6c349478f6395498679c2767743208bcf2299d94d0a3",
+      "route": "data-grade-gpt-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "0829620eaaf6a7e02d1215deaeaf0be89604f593",
+      "sheet_sha256": "2b1e51d39b44a2a990f84268e4dd844a63c95a6e27f97b148c4300edd3a07bce",
+      "thread_id": "01a264b7-764a-71e1-8ce8-b7851c5d0f81"
+    },
+    "logic-probability-reasoning/sheet-004.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "2695131ddcdec3d9f75ca4d8443a7b7aabc9d6d6c240c9197519ac98a9fa99be",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "9d49720dbe9114359aa538a83cd869709a17acae970c87fa049c61a85cd634c9",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "60421aac6c6fe19358351b6a98f3b308008269e6",
+      "sheet_sha256": "0071789b3765da98274d4617a5ef90dba07a2032742f18a3f1b3584025f6be3f",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "logic-probability-reasoning/sheet-005.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "91b07cdfa41234dc3299c957f522dee36f3d714688a4c57a4286b9b3115aa90e",
+      "lane": "r2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "79966254fefb57eff74ccefb429e2676b6975b06bc10248d143b4f06bd1be4b1",
+      "route": "data-grade-gpt-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "0c62f46434aec642e1c4eedb4817bb1bf7fe3ae9",
+      "sheet_sha256": "f9e8e8f12b0fce9c2ccdce0bde80a246673e4eed69d202a94dbaab2e95ba5209",
+      "thread_id": "01a264b7-764a-71e1-8ce8-b7851c5d0f81"
+    },
+    "logic-probability-reasoning/sheet-006.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "9f4bc6f953d441a05dbe1f1cf83554bc53a393c79c4808e1db3116e4fabf6e2d",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "375c9e1d1a76808cf54a54c980d62a8b6a7c19fcf39bc53caa283406691b2826",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "b16f3ea294cfab48af35e48b4c83e9d46e47b5d6",
+      "sheet_sha256": "0acd94be6885e9e9a1f8faba12af41ecb703997abdb806f542e045f4d6caea32",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "logic-probability-reasoning/sheet-007.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "34e81f3e17f23d0b04a6e5354041af2a748737b8f99a5d6da1f7fa9e6f2f8e00",
+      "lane": "r2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "7caabb8041874b3fa48d2d65ceb24f9f872e348fbdf4331cb0ec5ab6b311a913",
+      "route": "data-grade-gpt-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "0e90519980874f5c05729b3f8f54ab0c834af6a2",
+      "sheet_sha256": "def88933ba32347a7e8057d0e9e3c1e9b68c46f8f8d5bd38c68bb2d8cda0b2ab",
+      "thread_id": "01a264b7-764a-71e1-8ce8-b7851c5d0f81"
+    },
+    "logic-probability-reasoning/sheet-008.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "87bdfd4b86874ff440a5c3fc2c805a06ad886a63c40bfee2273e30217a6d225b",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "e8ddf932b6617bb3966fdba0e88595aac3c36f50022defca6e1ddb183aefa4a6",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "bc8c82b6b6ead291a3c9f59795181e8b6dbd348a",
+      "sheet_sha256": "17447ff69a9146290feffa04ea9590cbc3361a95577d09c986dd8ac6c5a8e935",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "logic-probability-reasoning/sheet-009.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "c5a7507bd4c628aa157b2ccf679c85601adb461772064b87d0a999cbf7291f48",
+      "lane": "r2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "ad0e510cbfc61242ccdede0cb954f4102640f98a60541065da126ecff1e9771b",
+      "route": "data-grade-gpt-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "f997c7dd43b5f7d5ec5282f0b25a5a21e578dcda",
+      "sheet_sha256": "69916888bdf28c017de1c0981a21523e8bb6908f9656e0eddfcf4748ec2134a3",
+      "thread_id": "01a264b7-764a-71e1-8ce8-b7851c5d0f81"
+    },
+    "logic-probability-reasoning/sheet-010.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "918200963c92978531d4ac0fabdf386f13de2dc415c983a8b8b50d7abb19d525",
+      "lane": "r1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "20773edd97b523241689a65dc7dcecb0f8c6081ef4b55836307ee814e979603e",
+      "route": "data-grade-gpt-a-1211-r1",
+      "rows": 15,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "ab96f7491c2925fe0472fbb8f44a8112ad2eaf1a",
+      "sheet_sha256": "63931074b3f4b5ccaa3001ec0f88cf70f47aedb5da2e007cba04060168b787d2",
+      "thread_id": "01a264b7-75cf-7882-a708-3017f79143f3"
+    },
+    "ukrainian/agreement-001.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "8738b7e4f9b67d5ac75440855029e6dced63764436247b6a074094ce3c8cecdc",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "46ae43c933c3f7eec6837289da98ec71b4159eeca2a52b03000b5f2cf648fb7e",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "d464f83c62d508827883ef042ad9f3369ca92503",
+      "sheet_sha256": "238d52bbeeafdf89f47311b282238ea2f87f9713e073e520973487601c12acd2",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    },
+    "ukrainian/agreement-002.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "cd642c8e6733104d39f382925afb3b814bdaa2be5ecf81f339fdab3a7103ea19",
+      "lane": "u2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "e15570d336c00c53771dd12cf038267accd5199656620f913fbc129effc68ceb",
+      "route": "data-grade-gpt-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "0d276f9edfdeba9bf4aeb6f4ed073952838cf768",
+      "sheet_sha256": "c7512c41fa776f66d2fbb023f5c6464038ecfaba0e29527616ae156af1fb5bd2",
+      "thread_id": "01a264b7-75cf-7421-a7a0-d35466ae5acd"
+    },
+    "ukrainian/agreement-003.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "ba67eae9c025da818b49a3055c3b0a6285f2758e7bcad69fe24bf8c6f3cc088f",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "f8475c70104d13ff80968aa2d0aaa03ae1a93afa90795940c96c02a76c5e0708",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 10,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "fdcf20fe2d7deb63041aea5e0fee6e8afcb462a1",
+      "sheet_sha256": "8f8a610f0ae64cc1f66b34b0ddc24e3d358a1f117a050d2eee2a7ce9d2ea7bb8",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    },
+    "ukrainian/sheet-001.grades.jsonl": {
+      "external_head": "8d9ba23b643616dfb1fd402fca8403113e0f9d29",
+      "external_pr": 46,
+      "grade_sha256": "30d1effee40b40e7c551ee644f23f5a48e62a8979a8a2141415cb24d3a675232",
+      "native_model": "GPT-6.2 as identified in PR46",
+      "raw_sha256": "30d1effee40b40e7c551ee644f23f5a48e62a8979a8a2141415cb24d3a675232",
+      "rows": 25,
+      "sheet_sha256": "46b7d00d6632ad39eaeb4d075d8340a2303c04fab647e45e12286ef22ff5572a"
+    },
+    "ukrainian/sheet-002.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "8655adbc7fd32298e92c19fa7a4dbc312410e63283ee772625fb23f25a91e060",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "b8770a8c67be4209da0a0346d03ae053e7bdd119f8b35b584f33ba46315f8223",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "731fdbb4d74b2af2099b1e636fa2d8377b4ed4b7",
+      "sheet_sha256": "08eda987295e57f947152db3cabd0fc00f3ddcb40dae28f9d878150d57f12e19",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    },
+    "ukrainian/sheet-003.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "7852f7b0f28607d1f19a3325b55e7d3d93825bc9264db4dfc9efb0fc81394524",
+      "lane": "u2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "bf807d53f95b6bb409f146417cb1a06501d574a57a3f64070391d5e8ddae19d2",
+      "route": "data-grade-gpt-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "32aa01b46bf55d4a23de6a21207b30e706f29849",
+      "sheet_sha256": "9a18298c5d5ece6d916632d8645dda68f1589f901bd13ffceb911258d26a75f3",
+      "thread_id": "01a264b7-75cf-7421-a7a0-d35466ae5acd"
+    },
+    "ukrainian/sheet-004.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "51e420f1bb9b4d4d921bbcc17ea95022f95d866d60cfb789fd734a3aafb8f073",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "21f9b61ba145b6d58ee5598d38e071eaeb43708255dceeea30631574f2f9dde1",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "e87a62f90cc53422da924628aa887555bb5ce136",
+      "sheet_sha256": "55a2f0ffdf1be1f317f80b8706e5034ef64649e251731af471b179e4edb23f5e",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    },
+    "ukrainian/sheet-005.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "ad438d2fae7a629555bd68be7af504a20591c0698eea93cbe3057def3054cd47",
+      "lane": "u2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "a407f75c57f6a4a2494cb3ce0028605083d0ce728ce32b74bd8746b774a1a38f",
+      "route": "data-grade-gpt-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "62091de9251af9569b1170a9082a33dbda87facc",
+      "sheet_sha256": "25f3649eb8c4a92298d4c9ad7bdf5ec1b5049d6c9f4edd65025e546d2ab71f8d",
+      "thread_id": "01a264b7-75cf-7421-a7a0-d35466ae5acd"
+    },
+    "ukrainian/sheet-006.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "397adc7424bbf9b0e09a723761c1039795a4f45e2d4e924110f7a1dd678c4a1b",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "5adc81a14b3f888a05b1d18bdce7441bb2dce402a638d49b0115b894c9b9e42c",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "5555862ce6bd1be2d689a651ed9eeff770d8ef81",
+      "sheet_sha256": "9b2bdbfa7b57c530dcc8e72e01f463fc6e45300e9e143afa899dec3f4bf98ff8",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    },
+    "ukrainian/sheet-007.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "bbb8a1998605973651608cd0e6e97bb63409533d6d72b4b81b1feb7e65b65f2f",
+      "lane": "u2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "b23cff7948bc93435d83d784e31466b555a4394a3896d3d64e7d50609a7d80af",
+      "route": "data-grade-gpt-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "17aaeff2761740bbf20745bd7e44ccd8ae75c3c5",
+      "sheet_sha256": "bb8e5686aabb3add6703e37b4bccf617b7ff0099fb27a1386b1554305461aec6",
+      "thread_id": "01a264b7-75cf-7421-a7a0-d35466ae5acd"
+    },
+    "ukrainian/sheet-008.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "52df19e93b9f3e49ee1997890ead73379415504a5d816601a608de1a27f2fd07",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "7d1bc2dc5ab6cc65216700d311dcd3b0cde68d9c6e784af8a7031890b99dd89a",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "bf5bd8da646018f9985e4ec63d43a0d58b8b2c80",
+      "sheet_sha256": "d20842c65144699d3f1dc52559bd1f9b657388d9a77cd5d0f4e17331c5333353",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    },
+    "ukrainian/sheet-009.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "60f83dab0d03fa3796d427e79c51a52a8ee41fed17644800044277815062366a",
+      "lane": "u2",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "ae9896af793c2f0371b6ced8ad06cace5f781110a966f6e751dba930e7ac50d9",
+      "route": "data-grade-gpt-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "GPT-6",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "115e1cd4de865a1f58d33323c5eb17bce471eb76",
+      "sheet_sha256": "90061d87ebb11b14e5c1f8b937964cb26937e813386fab131323f9c5395a8d44",
+      "thread_id": "01a264b7-75cf-7421-a7a0-d35466ae5acd"
+    },
+    "ukrainian/sheet-010.grades.jsonl": {
+      "effort": "medium",
+      "grade_sha256": "d757524a99561dc9aa13ef36335bf0a86a31afed3b5ce55557fc9055565c4e2c",
+      "lane": "u1",
+      "native_model": "gpt-6.2-sol",
+      "raw_sha256": "e54179651426fd86da526e3e5d2cd7b3c246b21dfcbfd5aea7937620bdf9e11b",
+      "route": "data-grade-gpt-a-1211-u1",
+      "rows": 15,
+      "self_reported_labels": [
+        [
+          "GPT (gpt-6)",
+          "gpt-6"
+        ]
+      ],
+      "sheet_blob": "05d3a03c65d5c9cb1647bdf597f5a7c89d917ac7",
+      "sheet_sha256": "b3b764bac92bad6f91ef5a21afdafb15a8c0d580a7526a92e7301559d0dd0c32",
+      "thread_id": "01a264b7-75d0-75b3-a0d7-39f9444b8c35"
+    }
+  },
+  "frame_receipt_sha256": "5aa7076abd4e408eda26a33ce147277dd369522f4f536607aacae47992b0415d",
+  "identity_fields": "Raw grader/version retained. Bound files record the actual native route identifier.",
+  "kind": "sample-A-primary-return-v1",
+  "reserve_B": "closed",
+  "sample_A_pr_head": "afd5a0f581b695151150b0b4c06278c777a67875",
+  "unique_rows": 600
+}

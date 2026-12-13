@@ -1,0 +1,25 @@
+{
+  "acquisition_manifest_sha256": "2f8c8c0ed466db11f83b3d2dd377b9e502700892aaba1db7f1e32b2c7bc6ecbd",
+  "available_by_reason_family": {
+    "bw1": 75800,
+    "fld": 80311,
+    "reason": 58168
+  },
+  "cap_by_reason_family": {
+    "bw1": 14000,
+    "fld": 14000,
+    "reason": 14000
+  },
+  "distinct_questions": 102021,
+  "schema": "lab.question-acquisition.selection.v1",
+  "selection": "Keep all verified rows outside the reason-mix ID bank; within each reason-mix family retain the least recipe question hashes up to its cap.",
+  "sorted_id_lines_sha256": "0654014ad3ab6d5730912fda41020589057d71b531e8a0b058dca03c7a94245e",
+  "status": "counted candidate identities; content curation pending",
+  "topic_distinct_questions": {
+    "cpp-software": 10290,
+    "logic-probability-reasoning": 50144,
+    "politics": 0,
+    "ukrainian": 41359,
+    "values": 228
+  }
+}

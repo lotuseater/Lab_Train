@@ -1,0 +1,245 @@
+{
+  "branches": {
+    "instruction": {
+      "already-byte-equal": 13501,
+      "ambiguous-corpus-target": 722,
+      "exact_hf_pair": 19078,
+      "format-or-wrapper-only-change": 4855,
+      "gec-fluency_existing_byte_match": 14111,
+      "gec-fluency_existing_normalized_match": 19078,
+      "gec-only_existing_byte_match": 10112,
+      "gec-only_existing_normalized_match": 14788,
+      "official_annotator_a1": 18356,
+      "official_annotator_a2": 392,
+      "total": 19078
+    },
+    "packed-v2": {
+      "already-byte-equal": 3635,
+      "exact_native_pair_join": 9123,
+      "format-or-wrapper-only-change": 272,
+      "gec-fluency_existing_byte_match": 3635,
+      "gec-fluency_existing_normalized_match": 3907,
+      "gec-only_existing_byte_match": 2744,
+      "gec-only_existing_normalized_match": 2818,
+      "no-official-source-span": 5198,
+      "official_annotator_a1": 3909,
+      "official_annotator_a2": 16,
+      "substantive-official-target-change": 18,
+      "total": 9123
+    }
+  },
+  "canary": [
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "cc93b63f8127e7c1378b8411d546658973d4e943bc67d5ff823a37359d82524c",
+      "grade": "right",
+      "id": "14f7f2f4a89915a043f04c4f72d145d419ae33089dfcdfd5e095274d678ed7b4",
+      "locators": [
+        "0068.a1:sentence"
+      ],
+      "prior_answer_sha256": "cc93b63f8127e7c1378b8411d546658973d4e943bc67d5ff823a37359d82524c",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "8423c07cafddf0535ee6ca39701d2ea22d37cf6c45c7f100a8e8660b138fff1e",
+      "grade": "right",
+      "id": "17554ff4b97c97542322b40749323be3019e9a7f7924d4003d528f88bb1b7a11",
+      "locators": [
+        "0036.a1:sentence"
+      ],
+      "prior_answer_sha256": "79e96286ee85c2cd2b252dead786bc75312c95054af70b3a6e03df028873ad8f",
+      "status": "format-or-wrapper-only-change",
+      "strict_changed": true
+    },
+    {
+      "branch": "packed-v2",
+      "grade": "right",
+      "id": "202f65dfcaf0e8c36a6837dcad613d6facf0fbd8f2989b96175b3667f0602137",
+      "prior_answer_sha256": "5237aff906afc096a2d8ae84973e53d6f624d5b33891559a74295aeda224c716",
+      "status": "no-official-source-span"
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "200f8837288e5960cf5a969f4a0519cdfb844654690e95dc87265f29072aa07c",
+      "grade": "right",
+      "id": "41e06655a50d841a9c932e337f7f62cd7a059a1dbb3b28bf99989c22c390fd5c",
+      "locators": [
+        "1330.a1:sentence"
+      ],
+      "prior_answer_sha256": "200f8837288e5960cf5a969f4a0519cdfb844654690e95dc87265f29072aa07c",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "branch": "packed-v2",
+      "grade": "wrong",
+      "id": "60240c7e1de79974d3efe701500094571f6364d2cd1f667e1b4ceb67b96281e9",
+      "prior_answer_sha256": "68018e7ab2303254f05053b14132c23697b08863ea71d0befc77da2300115244",
+      "status": "no-official-source-span"
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "7bf0266950ea66e53cd348d659ed1edb05f87cdba9856d9cdb11f88b652fb3c3",
+      "grade": "wrong",
+      "id": "8692a294994de01b49b5a4ed88b7e589ca2a78cb73714a38e45ebd9e6a18c860",
+      "locators": [
+        "1339.a1:document"
+      ],
+      "prior_answer_sha256": "7bf0266950ea66e53cd348d659ed1edb05f87cdba9856d9cdb11f88b652fb3c3",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "75d43489cce160383a1e9179b1d2eb9030d4e89ff0dec96ddfd8c1ca732a9d52",
+      "grade": "right",
+      "id": "887606643f9bf8b61390e3b7bfaf1dcfaa7ee8060a94ad3dbbf75029b7d87e6a",
+      "locators": [
+        "1500.a1:sentence"
+      ],
+      "prior_answer_sha256": "75d43489cce160383a1e9179b1d2eb9030d4e89ff0dec96ddfd8c1ca732a9d52",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "659e58e48c88f7af27dfe106bc5cefebf089826d233004174ca812643801a0b0",
+      "grade": "wrong",
+      "id": "8c687f309524aa4abf305df1504c7a89164427cdb7c5ec6eea35c8f0182bdf03",
+      "locators": [
+        "1747.a1:sentence"
+      ],
+      "prior_answer_sha256": "be9090b49c617a95161d2c92567bc9e5f7e194848613159e160ee7653ca4798a",
+      "status": "format-or-wrapper-only-change",
+      "strict_changed": true
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "packed-v2",
+      "candidate_answer_sha256": "f7014abd992051cb45eb28edbe4765fe7e1d71b3ef64eb2f79116db27947e53f",
+      "grade": "right",
+      "id": "903ea1f4a60e864e54c926189c74f6d37c1479ba6fcb21a191fb031b679958f8",
+      "locators": [
+        "1645.a1:sentence"
+      ],
+      "prior_answer_sha256": "f7014abd992051cb45eb28edbe4765fe7e1d71b3ef64eb2f79116db27947e53f",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "branch": "packed-v2",
+      "grade": "unclear",
+      "id": "ae02175ec6660468eb543b417cdecf4fe5e9b7456c0da7d197bdd576d6e7afed",
+      "prior_answer_sha256": "dc7f77afa5b65f361147325bcecac944317b25083ceab5a2b4ec80750ccef3a1",
+      "status": "no-official-source-span"
+    },
+    {
+      "branch": "packed-v2",
+      "grade": "wrong",
+      "id": "b14a5f59c4ea4d230a50d574b7e2a6c3c0a4e5b6ff0efe3c6544511d38c9da73",
+      "prior_answer_sha256": "fa2ecc61b0ee9cf79f578845c777d76f3a9f9e7fa6f820e0a2f970d65b054e1d",
+      "status": "no-official-source-span"
+    },
+    {
+      "branch": "packed-v2",
+      "grade": "unclear",
+      "id": "c8aca2f263dfcf7b87a57c406177bb13b4349677cc024d9ba5a2799ae674e4b5",
+      "prior_answer_sha256": "78b8855c8575bae89f57c9acda6242b830e8ab6df9d8616f03569eb0b73c4956",
+      "status": "no-official-source-span"
+    },
+    {
+      "branch": "packed-v2",
+      "grade": "wrong",
+      "id": "d2dbb9d1bba6ca710e48319f74a2e170d2b20a0132a95d469624a83419ada50d",
+      "prior_answer_sha256": "e3f35b042986eed8e9da3ce0426e19628609ccc5757faf6cf8b8c3e534a73452",
+      "status": "no-official-source-span"
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "27be7c6292d781c0f10c6fccfed2f10cf5d929df96814e133756fbb69661e351",
+      "grade": "unclear",
+      "id": "d3e14b34ddf03ae70e60d618a5d65d0668c1d143f21dba3420c182505116b373",
+      "locators": [
+        "1705.a1:sentence"
+      ],
+      "prior_answer_sha256": "27be7c6292d781c0f10c6fccfed2f10cf5d929df96814e133756fbb69661e351",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "507a4459dd446192166e13cb08560397a1b211d7b34385e4768694036e355797",
+      "grade": "wrong",
+      "id": "e37849c1ccb4f04d8480f2dfadfcccbc3a59dd2701374b29c654aebd562535f8",
+      "locators": [
+        "0593.a1:sentence"
+      ],
+      "prior_answer_sha256": "507a4459dd446192166e13cb08560397a1b211d7b34385e4768694036e355797",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    },
+    {
+      "annotators": [
+        "a1"
+      ],
+      "branch": "instruction",
+      "candidate_answer_sha256": "b379029c7369beebe678a45fa65de758dcfd1f6857eb7238d5947fe241445330",
+      "grade": "wrong",
+      "id": "e4096d264c7130c6e62baedd02f7bc0e8096d52c3b89388fa798cab52664c51f",
+      "locators": [
+        "1736.a1:document"
+      ],
+      "prior_answer_sha256": "b379029c7369beebe678a45fa65de758dcfd1f6857eb7238d5947fe241445330",
+      "status": "already-byte-equal",
+      "strict_changed": false
+    }
+  ],
+  "converter_cache_sha256": "87831eef1c75768e8992e81c3c76f588859a8ba7770b247b08f660ee83679a1d",
+  "corpus_inventory": {
+    "gec-fluency": {
+      "aligned_sentences": 32294,
+      "documents": 1749
+    },
+    "gec-only": {
+      "aligned_sentences": 32306,
+      "documents": 1749
+    }
+  },
+  "native_parser_vs_fluency_files": {
+    "documents": 1749,
+    "matched_official_target_bytes": 0,
+    "matched_official_target_normalized": 1681,
+    "matched_source_normalized": 1745,
+    "parsed_markers": 38383,
+    "unexpanded_marker_artifacts": 0
+  },
+  "source_archive_sha256": "c99cb8bccec53382008ce3b35657b6105a044b4b0a0c831f5cfc6b078fe35549"
+}

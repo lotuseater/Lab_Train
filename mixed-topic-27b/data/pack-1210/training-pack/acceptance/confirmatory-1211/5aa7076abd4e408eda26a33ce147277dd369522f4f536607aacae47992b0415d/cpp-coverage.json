@@ -1,0 +1,57 @@
+{
+  "codecontest_requested": 418,
+  "codecontest_source_matched": 418,
+  "fix_pairs_requested": 2131,
+  "fix_pairs_source_matched": 2131,
+  "origins": {
+    "cpp-github-review": {
+      "held-archived-github-review": 2826
+    },
+    "cpp-human-codecontests": {
+      "sandbox-stdio": 418
+    },
+    "cpp-human-fix-pairs": {
+      "two-family-no-bound-fix-pair-tests": 2131
+    },
+    "cpp-multi-swe-rl": {
+      "two-family-other": 472
+    },
+    "cpp-rft-round2": {
+      "two-family-other": 85
+    },
+    "cpp-swe-rebench-v2": {
+      "two-family-other": 99
+    },
+    "cpp-v1-review-controls": {
+      "two-family-other": 1830
+    },
+    "cpp-v1-review-targets": {
+      "two-family-other": 302
+    },
+    "cpp-v2-concepts": {
+      "two-family-other": 273
+    },
+    "cpp-v2-formatted-watcher": {
+      "two-family-other": 901
+    },
+    "cpp-v2-real-watcher": {
+      "two-family-other": 761
+    },
+    "software-cpython-doc": {
+      "two-family-other": 19
+    },
+    "software-mbpp": {
+      "two-family-other": 173
+    }
+  },
+  "population": 10290,
+  "sandbox_items": 418,
+  "sandbox_items_sha256": "2c56123d9c4a4b3a235eece9595d93c8aa7fa6e5f509236f8f3e7bee0d2ffd8c",
+  "sandbox_test_cases": 12505,
+  "totals": {
+    "held-archived-github-review": 2826,
+    "sandbox-stdio": 418,
+    "two-family-no-bound-fix-pair-tests": 2131,
+    "two-family-other": 4915
+  }
+}

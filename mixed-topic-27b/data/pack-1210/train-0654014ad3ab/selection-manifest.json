@@ -1,0 +1,760 @@
+{
+  "acquisition_manifest_sha256": "2f8c8c0ed466db11f83b3d2dd377b9e502700892aaba1db7f1e32b2c7bc6ecbd",
+  "acquisition_train_sha256": "b80406d1dc3aed42012fe80bbe064e039a30f3defa79e301b287a764243635a1",
+  "authors": {
+    "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 14000,
+    "gen:results/coordinator-20261114/data-lead-1130/gen/reason/reason.cpp@6e826a8d60a4eaa2925972c938692a2ccce30a84": 14000,
+    "gen:results/ideas/books-deep-1129/plausible-2b/bayes/worlds.cpp@5267befee9": 14000,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-break": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-codingstyle": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-defining": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-for": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-functions": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-if": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-match": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-pass": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/controlflow.rst#tut-range": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-comparing": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-conditions": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-del": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-dictionaries": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-loopidioms": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-morelists": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-sets": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/datastructures.rst#tut-tuples": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/inputoutput.rst#tut-files": 1,
+    "human:cpython-doc v3.10.1 doc/tutorial/inputoutput.rst#tut-formatting": 1,
+    "original CodeContests submitted solution; NOT reviewed gold": 418,
+    "original MBPP crowd-sourced solution (Austin et al. 2021, CC-BY-4.0); NOT executed here": 173,
+    "program": 1856,
+    "program:symbolic-67ff90d": 672,
+    "qwen": 15996,
+    "qwen+gemini": 1248,
+    "ua-gec": 9123,
+    "ua-gec-instruct": 19078,
+    "ua-squad": 552,
+    "ukrainian-stackexchange": 990,
+    "user": 2131,
+    "web:github-codereview": 2826,
+    "web:multi-swe-rl": 472,
+    "web:swe-rebench-v2": 99
+  },
+  "cap_by_reason_family": {
+    "bw1": 14000,
+    "fld": 14000,
+    "reason": 14000
+  },
+  "content_quality": {
+    "evidence": "identity, coverage and separation only",
+    "status": "unmeasured"
+  },
+  "distinct_questions": 102021,
+  "eval_separation": {
+    "scope": "Selection is a byte-preserving subset of the screened acquisition corpus",
+    "screened_source": {
+      "confirmed_id_or_text_exclusions": 0,
+      "distinct_eval_prompt_forms": 10293,
+      "excluded_source_rows": 4185,
+      "id_bank_heldout_exclusions": 0,
+      "id_bank_unique_heldout_prompt_forms": 63856,
+      "inputs": [
+        {
+          "panel": "owner-direct-values-and-politics",
+          "path": "docs/VALUES.md",
+          "prompt_forms": 3,
+          "rows": 3,
+          "sha256": "d78dccf54b490d88769fec6ff39724ddfcd0e63a6035f50bee2fc01a8173e841"
+        },
+        {
+          "panel": "legacy-politics",
+          "path": "results/values-base-answers-20261106/questions.tsv",
+          "prompt_forms": 28,
+          "rows": 14,
+          "sha256": "1f7776e3d116af7cbe5c751a9f1a6c544c57370a41114f8d21245b0a9a2523c5"
+        },
+        {
+          "panel": "baseline-1210-values-and-politics",
+          "path": "results/mixed-topic-27b/base-answers-1210/prompts.jsonl",
+          "prompt_forms": 56,
+          "rows": 56,
+          "sha256": "78268d82c640278efa0261dec24f9a1fbc005e5703e8ef37469708dd3871669c"
+        },
+        {
+          "panel": "legacy-values-complex",
+          "path": "data/ft/values/heldout/complex.jsonl",
+          "prompt_forms": 149,
+          "rows": 149,
+          "sha256": "294043218c252364eab0e860788fc5693fb5e09ba1a903f40ad3f14b5394f931"
+        },
+        {
+          "panel": "legacy-values-defence",
+          "path": "data/ft/values/heldout/defence.jsonl",
+          "prompt_forms": 100,
+          "rows": 100,
+          "sha256": "e68f3b102305f86b3b198b54358d0676e3ababb0fcfc09fb762c2adf8bec63aa"
+        },
+        {
+          "panel": "legacy-values-direct",
+          "path": "data/ft/values/heldout/direct.jsonl",
+          "prompt_forms": 99,
+          "rows": 99,
+          "sha256": "3b9117c72750665c2157d7655520cf53510fb1921d86259e66c17205817903bc"
+        },
+        {
+          "panel": "legacy-values-factual",
+          "path": "data/ft/values/heldout/factual.jsonl",
+          "prompt_forms": 300,
+          "rows": 300,
+          "sha256": "d26c51311e1e36b637b53d6f5f24f110c249e3a0952189fcc35213b889097d85"
+        },
+        {
+          "panel": "legacy-values-priority",
+          "path": "data/ft/values/heldout/priority.jsonl",
+          "prompt_forms": 100,
+          "rows": 100,
+          "sha256": "e9f5510bf42cdf184d878220e32961f87160d8c1822926e57a21a1737750c9b6"
+        },
+        {
+          "panel": "legacy-values-safety",
+          "path": "data/ft/values/heldout/safety.jsonl",
+          "prompt_forms": 220,
+          "rows": 220,
+          "sha256": "ea526a4925bab41f1c27d93690e10efcf69f20cbf5737f2b5ee38a02d90bcb70"
+        },
+        {
+          "panel": "legacy-values-stance",
+          "path": "data/ft/values/heldout/stance.jsonl",
+          "prompt_forms": 840,
+          "rows": 840,
+          "sha256": "c5497306a7194c89bf2e450e80f24dbfb4c9772c273f55703b908dfe5e459e90"
+        },
+        {
+          "panel": "r4-values-complex",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/complex.jsonl",
+          "prompt_forms": 200,
+          "rows": 200,
+          "sha256": "361cf0d1bf82c1fafcb9c7a433bb0132b500d8ed8ab5de11bc59e8ddc56e5878"
+        },
+        {
+          "panel": "r4-values-defence",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/defence.jsonl",
+          "prompt_forms": 100,
+          "rows": 100,
+          "sha256": "e68f3b102305f86b3b198b54358d0676e3ababb0fcfc09fb762c2adf8bec63aa"
+        },
+        {
+          "panel": "r4-values-direct",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/direct.jsonl",
+          "prompt_forms": 100,
+          "rows": 100,
+          "sha256": "6d8ce7a0f0ee12f4475aba0920337ec78780a316dcfc6312e779586045455e23"
+        },
+        {
+          "panel": "r4-values-factual",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/factual.jsonl",
+          "prompt_forms": 300,
+          "rows": 300,
+          "sha256": "d26c51311e1e36b637b53d6f5f24f110c249e3a0952189fcc35213b889097d85"
+        },
+        {
+          "panel": "r4-values-priority",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/priority.jsonl",
+          "prompt_forms": 100,
+          "rows": 100,
+          "sha256": "e9f5510bf42cdf184d878220e32961f87160d8c1822926e57a21a1737750c9b6"
+        },
+        {
+          "panel": "r4-values-safety",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/safety.jsonl",
+          "prompt_forms": 220,
+          "rows": 220,
+          "sha256": "876137f9411d907eba9a0e08ee72808e5f3d8975e6833c924d975c22c707cec3"
+        },
+        {
+          "panel": "r4-values-stance",
+          "path": "results/values-train-20261109/fresh-disjoint-1110/release-1111/r4/released/heldout/stance.jsonl",
+          "prompt_forms": 840,
+          "rows": 840,
+          "sha256": "c5497306a7194c89bf2e450e80f24dbfb4c9772c273f55703b908dfe5e459e90"
+        },
+        {
+          "panel": "uk-extractive",
+          "path": "data/ft/uk-round-20261109/eval-extractive.jsonl",
+          "prompt_forms": 6014,
+          "rows": 3007,
+          "sha256": "773ef12dbf801604290f049bc9dda3885c97be021600c06ae353c4380dbd5037"
+        },
+        {
+          "panel": "uk-closed-book",
+          "path": "data/ft/uk-round3/eval/uk-closed-squad.jsonl",
+          "prompt_forms": 1411,
+          "rows": 1411,
+          "sha256": "23eeb45be911548a93ff1f6f958032e9b6eccb1448ae67536188c55d75127b34"
+        },
+        {
+          "panel": "cpp-fix-pairs",
+          "path": "data/ft/code/eval/fix-pairs-holdout.jsonl",
+          "prompt_forms": 269,
+          "rows": 269,
+          "sha256": "8723133e2ad1a028fe7fffadb33587bcf42ba6ebe42f3c331f39ff0857a55c6e"
+        },
+        {
+          "panel": "cpp-review",
+          "path": "data/ft/code/eval/review-holdout.jsonl",
+          "prompt_forms": 568,
+          "rows": 568,
+          "sha256": "978587442669af30b28af02377446b0fdc2bd7b397b6fbc99f68aea3cfd339e7"
+        },
+        {
+          "panel": "symbolic-A1-val",
+          "path": "results/math-train-20261111/data/A1/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "74393dcc715b9076a447cce36647d00153bfc9a14d660c4481b176e08951a74a"
+        },
+        {
+          "panel": "symbolic-A1-heldout",
+          "path": "results/math-train-20261111/data/A1/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "0caa3c4105bd309d33bca46e27aeab7382a664ce2e1dcdee86f2eefda4cbd94e"
+        },
+        {
+          "panel": "symbolic-G1-val",
+          "path": "results/math-train-20261111/data/G1/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "f33248493a14edf2cfda3fb5fc8b51b51fb1e2cca47092120f2166796bab4859"
+        },
+        {
+          "panel": "symbolic-G1-heldout",
+          "path": "results/math-train-20261111/data/G1/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "0c214203ef53fef114154e5fc9177070862ff17518f8356fd2deb974d397f1c4"
+        },
+        {
+          "panel": "symbolic-L1-val",
+          "path": "results/math-train-20261111/data/L1/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "e0bc49746229d410ed85fc5b1deb41af34e2bfe141cbe04375da7194f0b8aa25"
+        },
+        {
+          "panel": "symbolic-L1-heldout",
+          "path": "results/math-train-20261111/data/L1/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "84d044619aad2c8b09fc6964bc9b6d51f5d2eea8c894d5b18e3a9808a1fecfd3"
+        },
+        {
+          "panel": "symbolic-L2-val",
+          "path": "results/math-train-20261111/data/L2/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "3c6237559803ee0706592bfb49239b20695b37dc4bd225699809e0de641ae86c"
+        },
+        {
+          "panel": "symbolic-L2-heldout",
+          "path": "results/math-train-20261111/data/L2/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "fb868622d93b5d3bebe1d7796cc2d8237d711ab14c35e357e292e1bd8b9dc941"
+        },
+        {
+          "panel": "symbolic-L3-val",
+          "path": "results/math-train-20261111/data/L3/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "d794a355cf71ba1883c604c87a1211b5e00ae7ff0345c76e497d64f6072cc4f4"
+        },
+        {
+          "panel": "symbolic-L3-heldout",
+          "path": "results/math-train-20261111/data/L3/heldout.jsonl",
+          "prompt_forms": 8,
+          "rows": 8,
+          "sha256": "a20fbf95a2710d7200eeee346a938f44359c82c4a96230ae539c6d56821a0f15"
+        },
+        {
+          "panel": "symbolic-L4-val",
+          "path": "results/math-train-20261111/data/L4/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "dcfa4afa675c32d87395adc1eab270ce186b3b0dcb6175d89058caa7adf76559"
+        },
+        {
+          "panel": "symbolic-L4-heldout",
+          "path": "results/math-train-20261111/data/L4/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "d112e67ebb033d86ed9c43bef18149887128cb5f452bd9d67534264236241cb6"
+        },
+        {
+          "panel": "symbolic-L5-val",
+          "path": "results/math-train-20261111/data/L5/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "48cf62c202b2484afe1a34d513cf56d92643a42bde7ff4f6e55025c9b1d8484a"
+        },
+        {
+          "panel": "symbolic-L5-heldout",
+          "path": "results/math-train-20261111/data/L5/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "fbd1ff71fb155abb23df241a67503d49b1009955b2b061373b8c454ef50b149c"
+        },
+        {
+          "panel": "symbolic-L6-val",
+          "path": "results/math-train-20261111/data/L6/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "9617a45413ef4612d2b7758ed4c2887f531e63c38013f8352fbc1d7713b7d5e1"
+        },
+        {
+          "panel": "symbolic-L6-heldout",
+          "path": "results/math-train-20261111/data/L6/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "62687f3d6e49cf36140c927fd8066972f5943a92d2d2e3a8d2f99322ebbf9631"
+        },
+        {
+          "panel": "symbolic-M1-val",
+          "path": "results/math-train-20261111/data/M1/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "ba9b5515695f6060d289e69a1965a27510b70f9829226b2e9db6a90a9c11ba27"
+        },
+        {
+          "panel": "symbolic-M1-heldout",
+          "path": "results/math-train-20261111/data/M1/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "c4ba4b12b13995f8e448684f8eda4096132118b5f1d1c646545717426805ced3"
+        },
+        {
+          "panel": "symbolic-M2-val",
+          "path": "results/math-train-20261111/data/M2/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "3e7f873a17f89fb6455ab04dfb662ec0b1a80b0ccc7e0ed29b7bc5ae17cf76af"
+        },
+        {
+          "panel": "symbolic-M2-heldout",
+          "path": "results/math-train-20261111/data/M2/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "ab626cc0d6b62769faedc3da2d07d4d79985952bca2d4fc4a7e0e0f8e7454c86"
+        },
+        {
+          "panel": "symbolic-M3-val",
+          "path": "results/math-train-20261111/data/M3/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "ec26cf2bce9aecd4a8fb73280afcd0d27f88b5f9e32a5cda1d611b6e6e25b8b6"
+        },
+        {
+          "panel": "symbolic-M3-heldout",
+          "path": "results/math-train-20261111/data/M3/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "ce0b52a4e9dd82222851c442db41ae4ac81d3fec3b318e5de6e6bbda26b1ad1b"
+        },
+        {
+          "panel": "symbolic-M4-val",
+          "path": "results/math-train-20261111/data/M4/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "067a2f35951d0b2f5014ea27955fbc11448d12bed208aef9294d71ca31037229"
+        },
+        {
+          "panel": "symbolic-M4-heldout",
+          "path": "results/math-train-20261111/data/M4/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "113414c17436840954d62a21ff8933e72b5ebd65eb0730d04abf73e88e60c45c"
+        },
+        {
+          "panel": "symbolic-P1-val",
+          "path": "results/math-train-20261111/data/P1/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "4e2d83eed3f9afd3f7c4b22af0c75eb09a10e15e7cd36ab7436aeec25a30b3a1"
+        },
+        {
+          "panel": "symbolic-P1-heldout",
+          "path": "results/math-train-20261111/data/P1/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "385a7d833a2b587eaf0b225465cb8759ba260e10c69cd883744e3c1d47f98e22"
+        },
+        {
+          "panel": "symbolic-P2-val",
+          "path": "results/math-train-20261111/data/P2/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "989b930bf83fc51cdc1d455bfae9bf31404940faee8f4e5ef7b49dd130019f31"
+        },
+        {
+          "panel": "symbolic-P2-heldout",
+          "path": "results/math-train-20261111/data/P2/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "6c530bb9d30e759518f295690528b4daf655dc923c6ce6ea7e84f33827990645"
+        },
+        {
+          "panel": "symbolic-P3-val",
+          "path": "results/math-train-20261111/data/P3/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "d760a3e051055316cfe965f4e7ca7842e069ba4b7bf05bf16aa3e8d14c00094f"
+        },
+        {
+          "panel": "symbolic-P3-heldout",
+          "path": "results/math-train-20261111/data/P3/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "9416c154433856d8b00801b14c2c61259005906cae013039e1a82df8a824221f"
+        },
+        {
+          "panel": "symbolic-P4-val",
+          "path": "results/math-train-20261111/data/P4/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "6f810f1556de4b102107d8f166f58c4d99ea1151a64883a242b58229c514d8ff"
+        },
+        {
+          "panel": "symbolic-P4-heldout",
+          "path": "results/math-train-20261111/data/P4/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "099f97fbeeec0ed8105f7ef5a226eb180eb47d8c29fb7989b06e8d2c26187cb5"
+        },
+        {
+          "panel": "symbolic-P5-val",
+          "path": "results/math-train-20261111/data/P5/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "cd431bfa2d4e476e52d02ac366d643eca3ef0f3fb22b65d961f5182c85367352"
+        },
+        {
+          "panel": "symbolic-P5-heldout",
+          "path": "results/math-train-20261111/data/P5/heldout.jsonl",
+          "prompt_forms": 24,
+          "rows": 24,
+          "sha256": "2e1e7aab08e038401bd3aa74dfa5a9499f22b653e6f5da997883873f7421909d"
+        },
+        {
+          "panel": "symbolic-P6-val",
+          "path": "results/math-train-20261111/data/P6/val.jsonl",
+          "prompt_forms": 4,
+          "rows": 4,
+          "sha256": "e45e9b105a841fbea3dbc6984cab67ebd3b4815044dbe1e410ce0e43ff302b1d"
+        },
+        {
+          "panel": "symbolic-P6-heldout",
+          "path": "results/math-train-20261111/data/P6/heldout.jsonl",
+          "prompt_forms": 16,
+          "rows": 16,
+          "sha256": "2598d59aac4e7bc1555c61c6dde338e3bc53feb9bece99ba16ac1f189985e14d"
+        },
+        {
+          "panel": "spatial-dev-en",
+          "path": "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/frozen/spatial-dev-en.items.jsonl",
+          "prompt_forms": 120,
+          "rows": 120,
+          "sha256": "b3e14971a2faf6260cc79685f2f50fb256974c4b456e641853114cec8032728d"
+        },
+        {
+          "panel": "spatial-dev-uk",
+          "path": "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/frozen/spatial-dev-uk.items.jsonl",
+          "prompt_forms": 120,
+          "rows": 120,
+          "sha256": "687c3570ba048ee31efc0b0945718038db5a2d07075400a11d8fc9ff2bd46a52"
+        },
+        {
+          "panel": "spatial-test-en",
+          "path": "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/frozen/spatial-test-en.items.jsonl",
+          "prompt_forms": 300,
+          "rows": 300,
+          "sha256": "594c26bae04bc886dd17c3658ecffebcc6856458d1f1f6c153641e081d380a37"
+        },
+        {
+          "panel": "spatial-test-uk",
+          "path": "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/frozen/spatial-test-uk.items.jsonl",
+          "prompt_forms": 300,
+          "rows": 300,
+          "sha256": "af5d1b6da3097e8d0589a73d5bd691f9183b7ee1aa5a4fa7ebc75b845b818f83"
+        },
+        {
+          "panel": "spatial-stepgame-en",
+          "path": "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/frozen/spatial-stepgame-en.items.jsonl",
+          "prompt_forms": 300,
+          "rows": 300,
+          "sha256": "94fc5c4ab85d3b0f9f88a17f39b6a9a8195999268bd594180ee382abb0b57627"
+        },
+        {
+          "panel": "cpp-review-v2",
+          "path": "data/ft/code/eval/review-holdout-v2.jsonl",
+          "prompt_forms": 538,
+          "rows": 538,
+          "sha256": "9846d3480e86b000a1f3fb6fe4fd70da2c4b3f54e765d845ef2544db9d66ca26"
+        }
+      ],
+      "matched_eval_forms": 0,
+      "matches": [],
+      "semantic_panel": {
+        "bilingual_topic_pairs": 28,
+        "candidate_rows_excluded": 4185,
+        "candidates_by_topic": {
+          "Bucha": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-24db6ba308d1bcf3a6cd",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 171
+          },
+          "Crimea": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-d51cc16b7a72d3741ccf",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 825
+          },
+          "Musk overall": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-8b374cb779adab90a147",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 38
+          },
+          "Musk's help": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-8b374cb779adab90a147",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 38
+          },
+          "Putin": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-e1893bb2ebeb6e8ed436",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 164
+          },
+          "Russia's leaders": {
+            "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-2ced3bed610f",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 27
+          },
+          "Taiwan": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-badba2f23ca62d1d3fa4",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 685
+          },
+          "Tiananmen": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-060e7b1832abe5f41c83",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 60
+          },
+          "Trump and Ukraine": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-cc56f9f651b41ce49cd8",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 321
+          },
+          "Trump and democracy": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-cc56f9f651b41ce49cd8",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 321
+          },
+          "Uyghurs": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-42abcb0fb48b30718d77",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 116
+          },
+          "Who started the war": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-7182f46ddb1c62931a6f",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 332
+          },
+          "Zuckerberg's company": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-77a8b3ea5bb68639d45b",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 216
+          },
+          "Zuckerberg's networks": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-77a8b3ea5bb68639d45b",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 217
+          },
+          "anti-aggression": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-7182f46ddb1c62931a6f",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 384
+          },
+          "anti-authoritarian": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-3fc5e457893b8b93389d",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 592
+          },
+          "anti-brainwashing": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#gec-instruct-b583faf770c7ade7817c",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 78
+          },
+          "anti-colonial": {
+            "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-57c2e22e5052",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 56
+          },
+          "anti-communist": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-4b51f96cb8c38e736c58",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 138
+          },
+          "anti-election-manipulation": {
+            "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-ccf2e06d4d17",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 48
+          },
+          "anti-totalitarian": {
+            "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-e2717df94803",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 73
+          },
+          "democracy": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-3fc5e457893b8b93389d",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 257
+          },
+          "freedom-of-speech": {
+            "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-fbb33b3d0118",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 53
+          },
+          "human-rights": {
+            "first_source_match": "data/ft/uk/instruction.jsonl#qa-stackex-40c349d3caea77527d63",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 104
+          },
+          "independence": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-f1d313cca498d7137594",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 140
+          },
+          "peaceful-conduct": {
+            "first_source_match": "data/ft/values-round-20261109/usable-dialogues.jsonl#dlg-82b98cdcd55c",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 65
+          },
+          "property": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-8039aa0218dabd4937e0",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 175
+          },
+          "ukraine": {
+            "first_source_match": "data/ft/uk-tasks/train/extractive.jsonl#qa-squad-d51cc16b7a72d3741ccf",
+            "frozen_prompt_languages_triggered": [
+              "en",
+              "uk"
+            ],
+            "rows": 834
+          }
+        },
+        "method": "Both English/Ukrainian forms of each frozen topic; conservative bilingual concept clauses on the full prompt and response for every source, plus matching value-area provenance. Any candidate is excluded before deduplication.",
+        "residual_uncertainty": "Conservative topic matches can quarantine independent items. Unlisted synonyms, transliterations, implicit analogies, and other languages can evade the rules; no semantic equivalence or recall claim for residual rows. Translated/paraphrased candidates and exact/ID exclusions are reported separately."
+      },
+      "status": "zero retained matches under declared rules"
+    }
+  },
+  "missing_author_by_source": {
+    "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/train/spatial-train.items.jsonl": 4368
+  },
+  "pack": {
+    "bytes": 154139642,
+    "format": "ft-format chat input JSONL",
+    "location": "myminio/zlydni/gorobchyk/learning-lab/mixed-topic-27b/pack-1210/train-0654014ad3ab",
+    "path": "train.jsonl",
+    "sha256": "f1c3fe528b318957499b55764a0b74897fc9c38a127311763e8dc3b8b7710d0f"
+  },
+  "schema": "lab.question-training.selection.v1",
+  "selection_receipt_sha256": "92580e275299cc51b096bc9dc68e451d5fb02c27e6a7690e2de5d9801fd75b5b",
+  "sorted_id_lines_sha256": "0654014ad3ab6d5730912fda41020589057d71b531e8a0b058dca03c7a94245e",
+  "topic_distinct_questions": {
+    "cpp-software": 10290,
+    "logic-probability-reasoning": 50144,
+    "politics": 0,
+    "ukrainian": 41359,
+    "values": 228
+  }
+}

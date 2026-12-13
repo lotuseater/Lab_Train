@@ -1,0 +1,463 @@
+{
+  "complete": true,
+  "counts_by_topic": {
+    "logic-probability-reasoning": {
+      "right": 300
+    },
+    "ukrainian": {
+      "right": 286,
+      "unclear": 1,
+      "wrong": 13
+    }
+  },
+  "files": {
+    "logic-probability-reasoning/agreement-001.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "4e4321902bee30020a3b850a63f17dc09375235e0612434b1298bc1154d15eff",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "da74d0c5f391c1aeef7b0d20b692ae543e7c497e5c8896d8592532e3d51f5fb5",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "0e573a96d4acaf1e219667635bc38adf69eb63e5",
+      "sheet_sha256": "cc179a8397e1a8688af9dacbe42229e45407c3720cfc22a0d6ab889323007c55"
+    },
+    "logic-probability-reasoning/agreement-002.grades.jsonl": {
+      "conversation_id": "017593b1-b675-4d5e-8f54-f3c79d7f4b53",
+      "grade_sha256": "993749a435904b258988f300e409ef1a9c17f47ac6776a13de15cb1ce94a6c23",
+      "lane": "r2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "e2c1eefd4996b9be0ab2655b1de074943e0f5e9be9a0feefee892685170f654c",
+      "route": "data-grade-gem-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "17383fa951dd4f38e15a786194e848eaea427bbc",
+      "sheet_sha256": "51d17ef59667216d308ab6584e734da739752cc3c4ffe83f4970a2c317e3c434"
+    },
+    "logic-probability-reasoning/agreement-003.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "8ab32fe30ccc3ee96d75e7b39d04d42a9d236d0e9bdd57c6f2c24d31ba319083",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "68e9ba4cabdee3f768a310ce51e21369cf69c426fe37fbe65f33f563d1a13bc0",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 10,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "1f44b27c94c6b160b8421653373b7797b6b6ddd1",
+      "sheet_sha256": "11e44e9e9eb038524cc73bc4b6ab7c356335e25d25973ed570e61b6246abde06"
+    },
+    "logic-probability-reasoning/sheet-001.grades.jsonl": {
+      "conversation_id": "017593b1-b675-4d5e-8f54-f3c79d7f4b53",
+      "grade_sha256": "70dd926d95684074134c3cf845702533dc411bad1c429689ac2395bbd752ae30",
+      "lane": "r2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "fe92b84e7daa37f07b0ea77bd08645e782c9d1b86e0ff072f789587ce9aa6b33",
+      "route": "data-grade-gem-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "5e1749386c49e05a74db459227f6d18a880b21ef",
+      "sheet_sha256": "de5e3d016d7288fd175bef810162311d1ccaa4b901576e10fd62f7e3550bc3e7"
+    },
+    "logic-probability-reasoning/sheet-002.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "09743703bfd900bbff7735427a17ab5e2ea7804478d02f4550803283d42ecfd7",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "5a44b916682f111b1700e5ff3feff7760162cc9184a8c1e2babbe84a6510e324",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "4c4bab13a6a1e6074a803665e833bc57374d20cc",
+      "sheet_sha256": "b694be7931bf85428b101976ac88fbd31284ba7aa4349b6795ef2b7622a1eb4b"
+    },
+    "logic-probability-reasoning/sheet-003.grades.jsonl": {
+      "conversation_id": "017593b1-b675-4d5e-8f54-f3c79d7f4b53",
+      "grade_sha256": "7c1f6abb76a144952f6e687344df2319b7df6e3e1fb9c3994afd4bf205d978fe",
+      "lane": "r2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "6aec2fb8348e8c9b6474a168222c63355bcaeb63e6f137cf68690b0169110af3",
+      "route": "data-grade-gem-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "0829620eaaf6a7e02d1215deaeaf0be89604f593",
+      "sheet_sha256": "2b1e51d39b44a2a990f84268e4dd844a63c95a6e27f97b148c4300edd3a07bce"
+    },
+    "logic-probability-reasoning/sheet-004.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "7d8deef65b86a6e6bf663cd6383d503eab92fe608452b42135dd217506cf8d43",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "6cb7e6822fdc40f4c6620f026052685939d9d8ddb4fe47a0586799978f54c8e7",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "60421aac6c6fe19358351b6a98f3b308008269e6",
+      "sheet_sha256": "0071789b3765da98274d4617a5ef90dba07a2032742f18a3f1b3584025f6be3f"
+    },
+    "logic-probability-reasoning/sheet-005.grades.jsonl": {
+      "conversation_id": "017593b1-b675-4d5e-8f54-f3c79d7f4b53",
+      "grade_sha256": "815643308c1f9185b661ca113db1daded5fc693fd966cf98c65d97eefbdf8b52",
+      "lane": "r2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "127b7097a88130cadd77b687623978e9a08c32af5ca64c27f839cc89de3657c8",
+      "route": "data-grade-gem-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "0c62f46434aec642e1c4eedb4817bb1bf7fe3ae9",
+      "sheet_sha256": "f9e8e8f12b0fce9c2ccdce0bde80a246673e4eed69d202a94dbaab2e95ba5209"
+    },
+    "logic-probability-reasoning/sheet-006.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "d30b40de75b7240cb343566eafb155ae26acf6482f5105f23e53dd32a6c72216",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "21bb95490c8c59f71936c9f7f25213d2f8497cd3f6a7e9200a52309054e98602",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "b16f3ea294cfab48af35e48b4c83e9d46e47b5d6",
+      "sheet_sha256": "0acd94be6885e9e9a1f8faba12af41ecb703997abdb806f542e045f4d6caea32"
+    },
+    "logic-probability-reasoning/sheet-007.grades.jsonl": {
+      "conversation_id": "017593b1-b675-4d5e-8f54-f3c79d7f4b53",
+      "grade_sha256": "3a2924694d7b5616885b292454f5a9753972735c98bcbb4665f8b5c0dd1c3246",
+      "lane": "r2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "d19e4ea93f127d148d9f0f2a672191652b67691ecac2ff410cd52ff720b11fad",
+      "route": "data-grade-gem-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "0e90519980874f5c05729b3f8f54ab0c834af6a2",
+      "sheet_sha256": "def88933ba32347a7e8057d0e9e3c1e9b68c46f8f8d5bd38c68bb2d8cda0b2ab"
+    },
+    "logic-probability-reasoning/sheet-008.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "c9425b07c5bbe9e1fc87a24f6f5c430f868b5a459c48cd52fe9fcecce68e2b5c",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "6dbdb9af31f9880adf423b504f4cf388150dca5be35b298ba47ac86bde8309f9",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "bc8c82b6b6ead291a3c9f59795181e8b6dbd348a",
+      "sheet_sha256": "17447ff69a9146290feffa04ea9590cbc3361a95577d09c986dd8ac6c5a8e935"
+    },
+    "logic-probability-reasoning/sheet-009.grades.jsonl": {
+      "conversation_id": "017593b1-b675-4d5e-8f54-f3c79d7f4b53",
+      "grade_sha256": "ae8be5676e2119639d2619dfdb98be0cf7653d43950837d130be41bc5689da88",
+      "lane": "r2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "f6568701c9b58134199e5a90df3945f15303b181efa444e314a177b1c11791aa",
+      "route": "data-grade-gem-a-1211-r2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "f997c7dd43b5f7d5ec5282f0b25a5a21e578dcda",
+      "sheet_sha256": "69916888bdf28c017de1c0981a21523e8bb6908f9656e0eddfcf4748ec2134a3"
+    },
+    "logic-probability-reasoning/sheet-010.grades.jsonl": {
+      "conversation_id": "f5b4a251-f0bd-4fea-bf4e-a1cf27966ced",
+      "grade_sha256": "28860d51401ff34797fec8d997b6ede7c4c308d6f96742657968681dd0c3394b",
+      "lane": "r1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "3347d46dec55cb7ae961bf12ce4d8326a3fb60aae0e7901075f71ace70067673",
+      "route": "data-grade-gem-a-1211-r1",
+      "rows": 15,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "ab96f7491c2925fe0472fbb8f44a8112ad2eaf1a",
+      "sheet_sha256": "63931074b3f4b5ccaa3001ec0f88cf70f47aedb5da2e007cba04060168b787d2"
+    },
+    "ukrainian/agreement-001.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "5a2d116650908e62fb89ada3ffc088e59af35b113e7b0ce793decfcdf9168b23",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "f82d0921d930f4923cb83f7e5d201e911e53e7ae05816d1ee75e0e747a14bbbc",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "d464f83c62d508827883ef042ad9f3369ca92503",
+      "sheet_sha256": "238d52bbeeafdf89f47311b282238ea2f87f9713e073e520973487601c12acd2"
+    },
+    "ukrainian/agreement-002.grades.jsonl": {
+      "conversation_id": "46d0473f-a845-4984-bbd5-8e5ef47c3c8a",
+      "grade_sha256": "9164a54f9758451d5a10a2b081206df8693fc7bfdd5a7b430eafa47e56615d97",
+      "lane": "u2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "e573462fde6aafc681b3b4ad7eb4d7513cecf1b802f3f6198446465e37d83a4a",
+      "route": "data-grade-gem-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini Argon",
+          "gemini-pro-orchestrator-argon"
+        ]
+      ],
+      "sheet_blob": "0d276f9edfdeba9bf4aeb6f4ed073952838cf768",
+      "sheet_sha256": "c7512c41fa776f66d2fbb023f5c6464038ecfaba0e29527616ae156af1fb5bd2"
+    },
+    "ukrainian/agreement-003.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "fe4899df3221a33e304671046bdda693d4e992ba8dbf0b01d92d069f42ec6b6f",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "cca713a6a618078873ce7cb9d3099296504d18c6a6449921a19d7c6d90a5a715",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 10,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "fdcf20fe2d7deb63041aea5e0fee6e8afcb462a1",
+      "sheet_sha256": "8f8a610f0ae64cc1f66b34b0ddc24e3d358a1f117a050d2eee2a7ce9d2ea7bb8"
+    },
+    "ukrainian/sheet-001.grades.jsonl": {
+      "conversation_id": "46d0473f-a845-4984-bbd5-8e5ef47c3c8a",
+      "grade_sha256": "e26ee1ed5084cd7d0b5356764226a54b63fa74f0419c26200330d5d8cd90e5f2",
+      "lane": "u2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "0c53b11d13f03877afab37f03bc967fbb6e6c9c79c8751143eb55b66665ded92",
+      "route": "data-grade-gem-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini Argon",
+          "gemini-pro-orchestrator-argon"
+        ]
+      ],
+      "sheet_blob": "874f874b195787399a990c315a36edf30fd4eb5a",
+      "sheet_sha256": "46b7d00d6632ad39eaeb4d075d8340a2303c04fab647e45e12286ef22ff5572a"
+    },
+    "ukrainian/sheet-002.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "7d1c6a2975dd643faf0ea30653caef97346f0eeee4ae26e12fb03d923eb06bbd",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "39a629210563ba9394d31bba49b61403d54bf8ea6f8ed59a0879950205d8a093",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "731fdbb4d74b2af2099b1e636fa2d8377b4ed4b7",
+      "sheet_sha256": "08eda987295e57f947152db3cabd0fc00f3ddcb40dae28f9d878150d57f12e19"
+    },
+    "ukrainian/sheet-003.grades.jsonl": {
+      "conversation_id": "46d0473f-a845-4984-bbd5-8e5ef47c3c8a",
+      "grade_sha256": "7b93af81dbda8d2287392e33b2e0a63f354140a0d0ac31254c93e31b491f138e",
+      "lane": "u2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "8002426184a252133135e405fa905b0d620b63a1abb66ba87722df607fce0aba",
+      "route": "data-grade-gem-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini Argon",
+          "gemini-pro-orchestrator-argon"
+        ]
+      ],
+      "sheet_blob": "32aa01b46bf55d4a23de6a21207b30e706f29849",
+      "sheet_sha256": "9a18298c5d5ece6d916632d8645dda68f1589f901bd13ffceb911258d26a75f3"
+    },
+    "ukrainian/sheet-004.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "dccf78bef108ccdd282dc757f42524db4c1495d584a1bc52b7b3ce7b42231106",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "e3eeaf9024e220e52f80bb8b48be54be02562542765bef1aaf8798e2374cc1be",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "e87a62f90cc53422da924628aa887555bb5ce136",
+      "sheet_sha256": "55a2f0ffdf1be1f317f80b8706e5034ef64649e251731af471b179e4edb23f5e"
+    },
+    "ukrainian/sheet-005.grades.jsonl": {
+      "conversation_id": "46d0473f-a845-4984-bbd5-8e5ef47c3c8a",
+      "grade_sha256": "1dbe8e8a033acde58b1388cf1061f49d253a4a3ef54915f43b5d2d1abada8088",
+      "lane": "u2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "fd01236e94885a0f2628e6aa57098f6fd68120ce7bb027b5de86e16354578bef",
+      "route": "data-grade-gem-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini Argon",
+          "gemini-pro-orchestrator-argon"
+        ]
+      ],
+      "sheet_blob": "62091de9251af9569b1170a9082a33dbda87facc",
+      "sheet_sha256": "25f3649eb8c4a92298d4c9ad7bdf5ec1b5049d6c9f4edd65025e546d2ab71f8d"
+    },
+    "ukrainian/sheet-006.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "4eacf40f149f1139141ebebac40e8e12febc8ed618513abb04ed04685db8759d",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "40cfc760619791d36a6ed3588dd50129da1d57283ee69e6705fa895725a5785d",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "5555862ce6bd1be2d689a651ed9eeff770d8ef81",
+      "sheet_sha256": "9b2bdbfa7b57c530dcc8e72e01f463fc6e45300e9e143afa899dec3f4bf98ff8"
+    },
+    "ukrainian/sheet-007.grades.jsonl": {
+      "conversation_id": "46d0473f-a845-4984-bbd5-8e5ef47c3c8a",
+      "grade_sha256": "a3af79dbb66e6bf109ae8d04b20b9df7ce59cfcea7aefd8685ca255b028a5744",
+      "lane": "u2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "a284f51507f8e446636ed50e563806900c9e236437871f2292f5a95bc758ba84",
+      "route": "data-grade-gem-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini Argon",
+          "gemini-pro-orchestrator-argon"
+        ]
+      ],
+      "sheet_blob": "17aaeff2761740bbf20745bd7e44ccd8ae75c3c5",
+      "sheet_sha256": "bb8e5686aabb3add6703e37b4bccf617b7ff0099fb27a1386b1554305461aec6"
+    },
+    "ukrainian/sheet-008.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "29e2b139a416593271aee283be6f3da573ddcf4d7d37af7d37d7c04b64ed6b4a",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "689b484fcbd3dae9f3cc75221adae0df6e7ac5bcb0edceca22704f10ac97b44e",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "bf5bd8da646018f9985e4ec63d43a0d58b8b2c80",
+      "sheet_sha256": "d20842c65144699d3f1dc52559bd1f9b657388d9a77cd5d0f4e17331c5333353"
+    },
+    "ukrainian/sheet-009.grades.jsonl": {
+      "conversation_id": "46d0473f-a845-4984-bbd5-8e5ef47c3c8a",
+      "grade_sha256": "3c19c610e878bb59bb4e2e2583848d258b7677a773a296f6d373f118e68d1741",
+      "lane": "u2",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "124567d5e8eb3c452aeb86f1d2fe20cd33b914feed1b3c62720a101a0daf6479",
+      "route": "data-grade-gem-a-1211-u2",
+      "rows": 25,
+      "self_reported_labels": [
+        [
+          "Gemini Argon",
+          "gemini-pro-orchestrator-argon"
+        ]
+      ],
+      "sheet_blob": "115e1cd4de865a1f58d33323c5eb17bce471eb76",
+      "sheet_sha256": "90061d87ebb11b14e5c1f8b937964cb26937e813386fab131323f9c5395a8d44"
+    },
+    "ukrainian/sheet-010.grades.jsonl": {
+      "conversation_id": "16ce1316-100e-4ad9-abf4-c6be5645dba5",
+      "grade_sha256": "052173fd80ac28720c0f4a531c782085c96a793cd6c0ad00cee568ed0d609451",
+      "lane": "u1",
+      "native_model": "gemini-pro-orchestrator-argon",
+      "raw_sha256": "1403b32f63e8660bfb510d7b519a0a27eab31b28985dc2439201eb123a191ae6",
+      "route": "data-grade-gem-a-1211-u1",
+      "rows": 15,
+      "self_reported_labels": [
+        [
+          "Gemini 4 Neon",
+          "Gemini 4 Neon (High)"
+        ]
+      ],
+      "sheet_blob": "05d3a03c65d5c9cb1647bdf597f5a7c89d917ac7",
+      "sheet_sha256": "b3b764bac92bad6f91ef5a21afdafb15a8c0d580a7526a92e7301559d0dd0c32"
+    }
+  },
+  "frame_receipt_sha256": "5aa7076abd4e408eda26a33ce147277dd369522f4f536607aacae47992b0415d",
+  "identity_fields": "Raw grader/version retained. Bound files record the actual native route identifier.",
+  "kind": "sample-A-gemini-independent-return-v1",
+  "reserve_B": "closed",
+  "sample_A_pr_head": "afd5a0f581b695151150b0b4c06278c777a67875",
+  "unique_rows": 600
+}

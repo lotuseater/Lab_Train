@@ -1,0 +1,4 @@
+*.jsonl.gz -text
+*.tar.zst -text
+*.gz -text
+*.zst -text

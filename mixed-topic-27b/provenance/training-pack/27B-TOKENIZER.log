@@ -1,0 +1,15 @@
+exit=1 wall_s=0 peak_rss_mb=1 log=/home/jovyan/.local/share/learning-lab/control/pack27b-final/logs/run-20261210T154149Z-1508576.log
+0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3  /home/jovyan/lab-hub/data/tokenizers/qwen3.8-27b-37561816/tokenizer.json
+pod-run: disk free_before=30.02GB free_after=30.02GB change=+0.00GB folder=/home/jovyan/.local/share/learning-lab/control/pack27b-final
+exit=0 wall_s=0 peak_rss_mb=1 log=/home/jovyan/.local/share/learning-lab/control/pack27b-final/logs/run-20261210T154157Z-1515883.log
+tokenizer.json 12809320 B
+pod-run: disk free_before=30.01GB free_after=30.01GB change=+0.00GB folder=/home/jovyan/.local/share/learning-lab/control/pack27b-final
+exit=0 wall_s=1 peak_rss_mb=106 log=/home/jovyan/.local/share/learning-lab/control/pack27b-final/logs/run-20261210T154244Z-1543187.log
+0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3  /home/jovyan/lab-hub/data/tokenizers/qwen3.8-27b-37561816/tokenizer.json
+{"normalizer":{"type":"NFC"},"pre_tokenizer":{"type":"Sequence","pretokenizers":[{"type":"Split","pattern":{"Regex":"(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?[\\p{L}\\p{M}]+|\\p{N}| ?[^\\s\\
+encode: 1 lines, 10 tokens, load 0.58 s, encode 0.000 s, 7001 lines/s, 70010 tokens/s, decode(encode(x)) != NFC(x) on 0 lines
+814 20139 279 18356 13 37519 153032 194852 4669 13
+pod-run: disk free_before=29.96GB free_after=29.95GB change=-0.01GB folder=/home/jovyan/.local/share/learning-lab/control/pack27b-final
+exit=0 wall_s=1 peak_rss_mb=1 log=/home/jovyan/.local/share/learning-lab/control/pack27b-final/logs/run-20261210T154313Z-1557908.log
+0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3  /home/jovyan/lab-scratch/data-assembly-27b/pack27b-final-1796917104/models/Qwen3.8-27B/tokenizer.json
+pod-run: disk free_before=29.90GB free_after=29.89GB change=-0.01GB folder=/home/jovyan/.local/share/learning-lab/control/pack27b-final
