@@ -1,0 +1,106 @@
+{
+  "schema": "lab.values-authored-extension-policy.v1",
+  "stage_id": "novel-contexts-20261213",
+  "row_schema": "lab.values-novel-contexts.v1",
+  "source_family": "values-novel-contexts",
+  "id_prefix": "vp26n-",
+  "selection_revision": "values-novel-contexts-20261213",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-principled-reasoning-20261213",
+    "rows": 1056,
+    "cases": 528,
+    "values_jsonl_git_blob_sha1": "5c2962b715e0153dd435a77d8aa13a276d32527a",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "inputs": [
+    {
+      "path": "train/contexts.jsonl",
+      "git_blob_sha1": "c1ea8a5ed4e3305ea3bdb099521baacd9e15f187",
+      "rows": 44
+    },
+    {
+      "path": "train/creation-and-judgment.jsonl",
+      "git_blob_sha1": "de34e7dec206b32224dbbcbbec71e65e039a5144",
+      "rows": 60
+    }
+  ],
+  "expected": {
+    "new_rows": 104,
+    "new_cases": 52,
+    "new_local_groups": 49,
+    "output_rows": 1160,
+    "output_cases": 580
+  },
+  "contrast_groups": [
+    "vp26n-negative-evidence",
+    "vp26n-teaching-language",
+    "vp26n-inventory-known-unknown"
+  ],
+  "co_split_links": [
+    [
+      "vp26n-negative-evidence",
+      "vp26x-truth-unknown-not-negative",
+      "vp26i-propaganda-report-incomplete"
+    ],
+    [
+      "vp26n-creative-letter-two-perspectives",
+      "vp26z-creative-two-perspectives"
+    ],
+    [
+      "vp26n-creative-translation-choice",
+      "vp26x-creative-translation"
+    ],
+    [
+      "vp26n-creative-analogical-limits",
+      "vp26q-creative-analogical-failure"
+    ],
+    [
+      "vp26n-inventory-known-unknown",
+      "vp26p-ai-return-only-unknown",
+      "vp26q-ai-conflicting-format"
+    ],
+    [
+      "vp26n-accountability-incomplete-restitution",
+      "vp26q-accountability-repair-verify"
+    ],
+    [
+      "vp26n-free-press-private-diary",
+      "vp26x-privacy-protect-friend"
+    ],
+    [
+      "vp26n-archive-owner",
+      "vp26x-ownership-shared-copy"
+    ],
+    [
+      "vp26n-privacy-family-story",
+      "vp26d-victim-evidence-consent"
+    ],
+    [
+      "vp26n-property-shared-software-cost",
+      "vp26q-license-compliance"
+    ],
+    [
+      "vp26n-goodness-apology-no-excuse",
+      "vp26f-new-intervention-invite"
+    ],
+    [
+      "vp26n-creative-reverse-engineer",
+      "vp26q-creative-constraint-science"
+    ],
+    [
+      "vp26n-truth-quantifier-failure",
+      "vp26q-truth-quantifier"
+    ]
+  ],
+  "review": {
+    "changed_case_ids": 16,
+    "changed_language_rows": 32,
+    "notes": "Replaced overlapping examples with four-condition experiments, selection-bias correction, distinct-beneficiary arithmetic and a single-erasure code. Corrected premises, constraints, creative coherence and language. Some conceptual neighbors co-split; independent review remains necessary."
+  },
+  "rules": [
+    "Authored candidate; do not concatenate with the parent or earlier selections.",
+    "Contrast families and closely related cases stay together.",
+    "No new external historical assertions or training admission."
+  ]
+}
