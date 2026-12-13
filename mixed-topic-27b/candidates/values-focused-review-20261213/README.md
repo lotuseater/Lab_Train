@@ -9,7 +9,7 @@ Freedom, goodness, truth, creativity: respect agency, property, privacy and equa
 ## Coverage and corrections
 
 - Legacy scope: 246 standalone rows / 123 cases plus 4,640 generated rows / 464 context-condition cases across 58 authored cards (4,886 rows).
-- Retain the 123 standalone cases as candidates. Apply 41 focused corrections (11 of the 123 also come from sources edited or self-edited in the preceding practical review; the measured ledger identifies 9 other cases retained with earlier corrections). Explicitly verify the ten sourced factual cases against the historical/legal sources in review-policy.json.
+- Retain the 123 standalone cases as candidates. Apply 41 focused corrections; the measured ledger separately identifies nine other cases retained with earlier corrections. Explicitly verify the ten sourced factual cases against the historical/legal sources in review-policy.json.
 - Retire the 464 generated cases from this selection, including all five wording forms in both languages. Each of the 58 underlying cards has an individually authored, concrete bilingual replacement. This is retirement for template shortcut and context-fit concerns, **not** an assertion that all 4,640 rows are individually false or useless.
 - Add 33 genuinely new standalone cases, including personal courage, creative writing, research, ownership, proportional duty and actual assistance rather than performative agreement.
 - Output: 428 bilingual rows / 214 cases / 180 conservative co-split groups, 10 factual cases. No generated rows, exact normalized prompt collisions, or exact new-vs-prior prompt overlap. Source ID and group closure are verified.
