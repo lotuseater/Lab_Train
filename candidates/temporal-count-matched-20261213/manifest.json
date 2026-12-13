@@ -1,0 +1,43 @@
+{
+  "schema": "lab.train.candidate.manifest.v1",
+  "status": "public_train_candidate_not_admitted",
+  "seed": 202612137,
+  "rows": 768,
+  "groups": 384,
+  "contrasts": 128,
+  "source": "original deterministic synthetic generation; no external or private inputs",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob": "ef2c41e1ddd2e157c71c3e7451f7bdf8254bcc23"
+    },
+    {
+      "path": "audit.json",
+      "git_blob": "a819e626eccb4a29b8b4c0e883e4b62ec506b10a"
+    },
+    {
+      "path": "generate.cjs",
+      "git_blob": "69e0b034fdbeca7ea335182bcc4243a6f22092e4"
+    },
+    {
+      "path": "train-endpoints.jsonl",
+      "git_blob": "53364f6ccb6ffb01892bd38cfacd4af6b0422b6f",
+      "rows": 192
+    },
+    {
+      "path": "train-first_color.jsonl",
+      "git_blob": "26ef3d927cd45b7863fbc85a8b77159307319fed",
+      "rows": 192
+    },
+    {
+      "path": "train-majority.jsonl",
+      "git_blob": "ea775ce266c5ed30c47de54c8279ddc3d8205fd6",
+      "rows": 192
+    },
+    {
+      "path": "train-parity.jsonl",
+      "git_blob": "5406c907aae250c8ce3512f7c38f98c4cbaa7a72",
+      "rows": 192
+    }
+  ]
+}
