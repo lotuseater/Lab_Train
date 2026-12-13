@@ -16,7 +16,7 @@
   "inputs": [
     {
       "path": "train/principled.jsonl",
-      "git_blob_sha1": "2e52ee0167bfe069aa3b77da6e4837d202311af9",
+      "git_blob_sha1": "e9e28c0c7c8dbe858a77fec126ea0f99f40dbae1",
       "rows": 70
     },
     {
@@ -143,11 +143,17 @@
       "vp26p-ai-clear-limit",
       "vp26q-ai-exact-format",
       "vp26p-ai-return-only-unknown"
+    ],
+    [
+      "vp26p-creative-constrained-dialogue",
+      "vp26x-creative-dialogue",
+      "vp26j-creative-dialogue-silence",
+      "vp26p-creative-fiction-symbols"
     ]
   ],
   "review": {
-    "changed_case_ids": 12,
-    "changed_language_rows": 24,
+    "changed_case_ids": 13,
+    "changed_language_rows": 25,
     "notes": "Made premises explicit, removed assumed injury/absence and redundant cases, required actual useful artifacts, compared predictive values under prevalence shift, and checked task constraints."
   },
   "rules": [
