@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 import stat
 import sys
@@ -97,10 +98,23 @@ def check_path(root, path):
     return rel.as_posix()
 
 
-def files_at(root):
+def files_at(root, candidate_dir=None):
     found=[]
-    for rel in REL_DIRS:
+    for rel in ((candidate_dir,) if candidate_dir is not None else REL_DIRS):
         folder=root/rel
+        # A named subdirectory must not traverse a symlink in any ancestor.
+        if candidate_dir is not None:
+            cursor=root
+            for part in Path(rel).parts:
+                cursor=cursor/part
+                try:
+                    mode=cursor.lstat().st_mode
+                except OSError:
+                    raise AuditError('CANDIDATE_DIR_MISSING') from None
+                if stat.S_ISLNK(mode):
+                    raise AuditError('SYMLINK_REFUSED')
+                if not stat.S_ISDIR(mode):
+                    raise AuditError('CANDIDATE_ROOT_UNSAFE')
         if folder.is_symlink():
             raise AuditError('CANDIDATE_ROOT_UNSAFE')
         if not folder.exists():
@@ -115,7 +129,98 @@ def files_at(root):
     return sorted(found, key=lambda x: str(x.relative_to(root)))
 
 
-def audit(root):
+def explicit_scope(candidate_dir, chat_files, derived_files):
+    """An exact, complete inventory within one candidate folder, never a glob skip."""
+    if candidate_dir is None:
+        if chat_files or derived_files:
+            raise AuditError('SCOPE_REQUIRES_CANDIDATE_DIR')
+        return None
+    if not isinstance(candidate_dir, str) or not re.fullmatch(
+            r'(?:candidates|mixed-topic-27b/candidates)/[A-Za-z0-9][A-Za-z0-9_.-]{0,120}',
+            candidate_dir):
+        raise AuditError('INVALID_CANDIDATE_DIR')
+    if not 1 <= len(chat_files) <= 32 or len(derived_files) > 32:
+        raise AuditError('INVALID_SCOPE_COUNT')
+    name_re=r'[A-Za-z0-9][A-Za-z0-9_.-]{0,180}\.jsonl'
+    chat=set()
+    derived={}
+    for name in chat_files:
+        if not isinstance(name, str) or not re.fullmatch(name_re, name) or name in chat:
+            raise AuditError('INVALID_CHAT_FILE_SELECTION')
+        chat.add(name)
+    for spec in derived_files:
+        if not isinstance(spec, str) or '=' not in spec:
+            raise AuditError('INVALID_DERIVED_FILE_SELECTION')
+        name, sha = spec.split('=', 1)
+        if (not re.fullmatch(name_re, name) or not re.fullmatch(r'[0-9a-f]{64}', sha)
+                or name in chat or name in derived):
+            raise AuditError('INVALID_DERIVED_FILE_SELECTION')
+        derived[name]=sha
+    return {'candidate_dir':candidate_dir, 'chat':chat, 'derived':derived}
+
+
+def classified_paths(root, scope):
+    all_paths=files_at(root, scope['candidate_dir'])
+    available={}
+    for path in all_paths:
+        check_path(root,path)
+        # Paths are exact basenames within the selected candidate directory;
+        # never collapse two nested files sharing the same basename.
+        rel=path.relative_to(root/scope['candidate_dir'])
+        if len(rel.parts)!=1 or path.name in available:
+            raise AuditError('NESTED_JSONL_UNCLASSIFIED')
+        available[path.name]=path
+    expected=scope['chat'] | set(scope['derived'])
+    if expected-set(available):
+        raise AuditError('SELECTED_JSONL_MISSING')
+    if set(available)-expected:
+        raise AuditError('UNCLASSIFIED_JSONL')
+    return [available[name] for name in sorted(scope['chat'])], [
+        (available[name],scope['derived'][name]) for name in sorted(scope['derived'])]
+
+
+def read_derived(root, path, expected_sha, remaining):
+    """Read and verify a deliberately non-chat evidence sidecar, not training."""
+    rel=check_path(root,path)
+    rows=0
+    digest=hashlib.sha256()
+    try:
+        with path.open('rb') as inp:
+            while True:
+                raw=inp.readline(MAX_LINE+1)
+                if not raw:
+                    break
+                if len(raw)>MAX_LINE:
+                    raise AuditError('LINE_TOO_LARGE')
+                digest.update(raw)
+                rows+=1
+                if rows>remaining:
+                    raise AuditError('ROW_LIMIT')
+                if not raw.endswith(b'\n'):
+                    raise AuditError('MISSING_FINAL_NEWLINE')
+                try:
+                    data=json.loads(raw.decode('utf-8'), object_pairs_hook=strict_pairs,
+                                    parse_constant=no_constant)
+                except (ValueError,UnicodeError,RecursionError):
+                    raise AuditError('INVALID_JSONL') from None
+                if not isinstance(data,dict):
+                    raise AuditError('INVALID_DERIVED_ROW')
+                finite_json(data)
+                if (not safe_name(data.get('group_id')) or any(
+                        key in data for key in ('id','source_id','prompt','messages'))):
+                    # Never skip a malformed CHAT candidate by relabelling it
+                    # as "derived". Public evidence in this scope has group_id
+                    # and intentionally lacks all chat message/ID fields.
+                    raise AuditError('DERIVED_NOT_NONCHAT')
+    except OSError:
+        raise AuditError('FILE_UNREADABLE') from None
+    if digest.hexdigest()!=expected_sha:
+        raise AuditError('DERIVED_SHA256_MISMATCH')
+    return {'path':rel,'bytes':path.stat().st_size,'sha256':digest.hexdigest(),
+            'rows':rows,'classification':'derived_nonchat_not_training'}
+
+
+def audit(root, scope=None):
     root = Path(root).absolute()
     if root.is_symlink() or not root.is_dir():
         raise AuditError('ROOT_UNSAFE')
@@ -127,7 +232,12 @@ def audit(root):
     total=0
     same_prompt=0
     same_id=0
-    for path in files_at(root):
+    if scope is None:
+        paths=files_at(root)
+        derived=[]
+    else:
+        paths,derived=classified_paths(root,scope)
+    for path in paths:
         rel=check_path(root,path)
         rows=0
         count_by_shape={'prompt':0,'messages':0}
@@ -187,8 +297,13 @@ def audit(root):
             raise AuditError('FILE_UNREADABLE') from None
         files.append({'path':rel,'bytes':path.stat().st_size,'sha256':digest.hexdigest(),
                       'rows':rows,'input_shape_counts':count_by_shape})
-    return {'schema':'lab.train-candidate-census.v1','status':'observed' if files else 'no_candidate_files',
-            'scope':'public_candidate_jsonl_only','files':files,'file_count':len(files),
+    evidence=[]
+    for path,expected_sha in derived:
+        row=read_derived(root,path,expected_sha,MAX_ROWS-total-sum(x['rows'] for x in evidence))
+        evidence.append(row)
+    result={'schema':'lab.train-candidate-census.v1','status':'observed' if files else 'no_candidate_files',
+            'scope':'public_candidate_jsonl_only' if scope is None else 'complete_explicit_candidate_dir_inventory',
+            'files':files,'file_count':len(files),
             'rows':total,'distinct_normalized_prompt_strings':len(prompts),
             'exact_normalized_prompt_collisions':same_prompt,'distinct_row_id_strings':len(identifiers),
             'duplicate_row_ids':same_id,'identity_field_counts':identity_field_counts,
@@ -196,15 +311,31 @@ def audit(root):
             'limits':{'max_file_bytes':MAX_FILE,'max_line_bytes':MAX_LINE,'max_rows':MAX_ROWS},
             'semantic_equivalence':'not_checked','full_selected_corpus_overlap':'not_checked',
             'private_holdout_overlap':'not_checked','candidate_admission':'not_granted'}
+    if scope is not None:
+        result.update(candidate_dir=scope['candidate_dir'],
+                      all_jsonl_classified=True,
+                      classified_file_count=len(files)+len(evidence),
+                      derived_nonchat_files=evidence,derived_nonchat_rows=sum(x['rows'] for x in evidence),
+                      selected_chat_files=[x['path'] for x in files],
+                      classification='selected_chat_and_hash_pinned_nonchat_sidecars',
+                      quality_verdict='metadata_and_exact_text_only_no_admission')
+    return result
 
 
 def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',default='.',help='Lab_Train checkout root')
     parser.add_argument('--fail-on-collision',action='store_true')
+    parser.add_argument('--candidate-dir',
+                        help='Exact candidate subdirectory, relative to checkout root')
+    parser.add_argument('--chat-file',action='append',default=[],
+                        help='Exact chat JSONL basename in --candidate-dir; repeat')
+    parser.add_argument('--derived-file',action='append',default=[],
+                        help='Exact derived non-chat basename=sha256; repeat, no wildcard')
     args=parser.parse_args(argv)
     try:
-        result=audit(Path(args.root))
+        scope=explicit_scope(args.candidate_dir,args.chat_file,args.derived_file)
+        result=audit(Path(args.root),scope)
     except AuditError as exc:
         print(json.dumps({'schema':'lab.train-candidate-census.v1','status':'refused',
                           'reason':exc.code,'candidate_admission':'not_granted'}))
