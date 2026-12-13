@@ -1,0 +1,64 @@
+{
+  "schema": "lab.temporal-graph-inference-source-evidence.v1",
+  "date": "2026-12-13",
+  "scope": "Read-only exact reference; source/V8 tests, not trained model, not native Lab job, not a new pack",
+  "reviewed_source": {
+    "path": "graph_solver.cjs",
+    "git_blob": "9e2f72f6e72e6dca43c3e30f5108bb8a80a3486f",
+    "path_tests": "test_graph_solver.cjs",
+    "test_blob": "7ea708c2efb9603209b9a614544b40d4a5512a70",
+    "approved_v2_generator_revision": "327ce5cd925f24a383cecca2656e3ee9845e5511",
+    "approved_v2_generator_blob": "61fbef70dd20a57854f3ec359bcc64e8847425c0",
+    "v2_public_data_blobs": {
+      "first_color": "44d1fc0d1e0e46f7256868f59495cdaea38b00e0",
+      "parity": "d2d578b4768885453712b11192aeed24df93a081",
+      "endpoints": "bce8797c57a5b2be4a0616a447691423ae953d14",
+      "majority": "175969d0a6fc87db24fdd61edb01f363a35b6e58"
+    }
+  },
+  "executed": {
+    "environment": "functions.exec isolated ECMAScript V8; not Node CLI, not lab-cpu pod",
+    "original_v2_semantic_groups": 768,
+    "original_v2_exact_match": 768,
+    "actual_train_files_against_generated_bytes": "4/4 exact on pinned PR22 commit",
+    "randomized_cases": 4420,
+    "randomized_case_exact_match": 4420,
+    "randomized_seed": 114477,
+    "random_cases_by_label": {
+      "determined": 2570,
+      "unknown": 1850
+    },
+    "source_assertions": {
+      "passed": 10,
+      "failed": 0
+    },
+    "invalid_graph_cases_rejected": 6,
+    "hundred_thousand_interval_stress": {
+      "connected_equal_chain": {
+        "n": 100000,
+        "relations": 99999,
+        "root_assignments": 2,
+        "answer": "even",
+        "elapsed_ms": 143
+      },
+      "independent_unobserved": {
+        "n": 100000,
+        "relations": 0,
+        "compatible_histories_exponent": 100000,
+        "answer": "unknown",
+        "elapsed_ms": 45
+      }
+    },
+    "full_test_v8_wall_ms": 7328
+  },
+  "missing": {
+    "node_js_standalone_run": "not executed; test script contains original blob/Data SHA1 identity guards",
+    "native_lab_cpu_qualification": "not executed",
+    "full_memory_measurements": "not measured",
+    "model_accuracy_or_learning": "not measured",
+    "real_video_perception": "not measured",
+    "data_pack_training_admission": "not requested"
+  },
+  "decision": "Read-only reference to extend source-valid task lengths in a future, separately versioned training-data study. No alteration of immutable PR22 v2 generator or PR30 derived certificate data.",
+  "cleanup": "No Lab/native user files, pods, queues, experiments or models modified. Retain only small Git-backed source/test/report/evidence files."
+}
