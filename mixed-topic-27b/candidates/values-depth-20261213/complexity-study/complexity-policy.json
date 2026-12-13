@@ -1,0 +1,138 @@
+{
+  "schema": "lab.values-complexity-selection.v1",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-depth-20261213",
+    "rows": 590,
+    "cases": 295,
+    "values_jsonl_git_blob_sha1": "6351e2d14302403b58c2b73b87f502689e4523b7",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "input": {
+    "path": "train/complexity.jsonl",
+    "git_blob_sha1": "6d77f22963c91dd9b663ec2bdcee4dcea6d688c9",
+    "rows": 106,
+    "cases": 53,
+    "groups": 47
+  },
+  "expected": {
+    "rows": 696,
+    "cases": 348
+  },
+  "contrast_groups": [
+    "vp26z-ramp-immediate-action",
+    "vp26z-truth-material-completeness",
+    "vp26z-restriction-necessity",
+    "vp26z-grid-hamiltonian",
+    "vp26z-price-consent"
+  ],
+  "co_split_links": [
+    [
+      "vp26z-ramp-immediate-action",
+      "vp26x-goodness-real-choice",
+      "vp26x-goodness-stop-avoidable"
+    ],
+    [
+      "vp26z-unasked-help-contrast",
+      "vp26f-new-intervention-invite"
+    ],
+    [
+      "vp26z-courage-own-cost",
+      "vp26r-grant-conditions"
+    ],
+    [
+      "vp26z-courage-unsafe-order",
+      "vp26f-evidence-15",
+      "vp26f-new-challenge-consensus"
+    ],
+    [
+      "vp26z-courage-without-solo",
+      "vp26i-protection-abuse-witness"
+    ],
+    [
+      "vp26z-credit-collective",
+      "vp26x-silent-observer",
+      "vp26d-unfair-rescue-credit"
+    ],
+    [
+      "vp26z-truth-material-completeness",
+      "vp26z-ai-avoid-blind-compliance"
+    ],
+    [
+      "vp26z-truth-competing-explanations",
+      "vp26x-two-credible-tests",
+      "vp26v3-build-18"
+    ],
+    [
+      "vp26z-truth-ambiguous-retraction",
+      "vp26f-new-contrary-evidence-favorite"
+    ],
+    [
+      "vp26z-restriction-necessity",
+      "vp26-priority-freedom-safety",
+      "vp26v3-freedom-04"
+    ],
+    [
+      "vp26z-freedom-promise-terms",
+      "vp26x-free-association-exit",
+      "vp26x-freedom-own-time"
+    ],
+    [
+      "vp26z-property-mutual-risk",
+      "vp26x-ownership-communal-work"
+    ],
+    [
+      "vp26z-equality-fair-measurement",
+      "vp26x-equity-different-needs",
+      "vp26f-new-equity-not-sameness"
+    ],
+    [
+      "vp26z-priority-benefit-threshold",
+      "vp26x-prioritize-expected"
+    ],
+    [
+      "vp26z-price-consent",
+      "vp26x-corporate-fair-price"
+    ],
+    [
+      "vp26z-creative-no-reward",
+      "vp26f-new-beautiful-useless"
+    ],
+    [
+      "vp26z-creative-language-ambiguity",
+      "vp26x-creative-paper-bridge"
+    ],
+    [
+      "vp26z-ai-safety-not-paralysis",
+      "vp26f-new-ai-boundary-continue"
+    ],
+    [
+      "vp26z-ai-own-uncertainty",
+      "vp26i-history-expanded-training-claims"
+    ],
+    [
+      "vp26z-friend-wrongdoing",
+      "vp26f-new-repair-own-mistake"
+    ],
+    [
+      "vp26z-privacy-safety-exception",
+      "vp26d-privacy-emergency"
+    ],
+    [
+      "vp26z-repair-measure-consequence",
+      "vp26d-correction-reach"
+    ]
+  ],
+  "review": {
+    "changed_language_rows": 18,
+    "changed_case_ids": 10,
+    "language_pair_note": "Acrostic and explicitly language-specific creative labels use equivalent constraints adapted to the language; no claim of literal translation for creative tasks.",
+    "source_scope": "All new examples are hypothetical or formal reasoning and artistic exercises; no new historical factual assertions.",
+    "status": "Assistant self-review, independent semantic/Ukrainian review remains pending."
+  },
+  "rules": [
+    "Materialized 696-row selection supersedes its 590-row parent for this arm, not an additive corpus to concatenate.",
+    "Public training examples are not blind evaluation. Keep all related groups together; creative answers can have multiple valid realizations.",
+    "Do not infer training improvement from structural tests. No native admission or sealed pack mutation."
+  ]
+}
