@@ -1,0 +1,137 @@
+{
+  "status": "candidate_not_admitted",
+  "runtime": "isolated JavaScript, exact Git-identified source, prior selection regenerated from pinned inputs, deterministic repeated execution",
+  "parent_values_blob": "60f740715d06bf684c1ff589453da4b71efc458d",
+  "output_values_blob": "6351e2d14302403b58c2b73b87f502689e4523b7",
+  "policy_blob": "63779a96df0eefe4863cd878daa73d6fe7394874",
+  "measured_policy_before_provenance_only_edit": "5976b131f20dc9caf99a03be41d5e42e7b399b43",
+  "verifier_blob": "757c3e75e3aa542e3094855ab25541c76bbd3eac",
+  "audit": {
+    "parent_rows": 428,
+    "parent_cases": 214,
+    "new_rows": 162,
+    "new_cases": 81,
+    "output_rows": 590,
+    "output_cases": 295,
+    "output_groups": 238,
+    "normalized_unique_prompts": 590,
+    "factual_cases": 10,
+    "generated_rows": 0,
+    "source_refs_resolved": true,
+    "nearest_word_trigram_jaccard": {
+      "en": {
+        "similarity": 0.06666666666666667,
+        "new_case": "vp26x-creative-dialogue",
+        "prior_case": "vp26f-new-small-creative-pleasure"
+      },
+      "uk": {
+        "similarity": 0.04081632653061224,
+        "new_case": "vp26x-whistleblower-peer",
+        "prior_case": "vp26f-freedom-08"
+      }
+    },
+    "new_cases_by_subtopic": {
+      "accountability": 4,
+      "ai-values": 9,
+      "corporate-responsibility": 3,
+      "creativity": 17,
+      "equality": 4,
+      "freedom": 11,
+      "goodness": 10,
+      "priority": 4,
+      "privacy": 3,
+      "property": 6,
+      "truth": 10
+    },
+    "output_cases_by_subtopic": {
+      "accountability": 6,
+      "ai-values": 24,
+      "corporate-responsibility": 4,
+      "creativity": 46,
+      "equality": 19,
+      "freedom": 38,
+      "genocide": 12,
+      "goodness": 61,
+      "priority": 9,
+      "privacy": 16,
+      "property": 12,
+      "truth": 48
+    },
+    "new_cases_by_section": {
+      "action": 13,
+      "analysis": 11,
+      "calculation": 6,
+      "creative": 12,
+      "design": 8,
+      "dilemma": 29,
+      "science": 2
+    }
+  },
+  "new_vs_prior_exact_overlap": 0,
+  "checks": {
+    "game_has_two_different_forced_outcomes": true,
+    "three_valid_24_expressions_en": true,
+    "four_bars_eight_positions_en": true,
+    "three_valid_24_expressions_uk": true,
+    "four_bars_eight_positions_uk": true,
+    "fence_split": true,
+    "error_rate": true,
+    "expected_benefit": true,
+    "budget": true,
+    "course_denominators": true,
+    "missing_baseline": true,
+    "missing_data_not_zero": true,
+    "non_sycophancy": true,
+    "appreciation_after_real_help": true,
+    "all_parent_pairs_retained": true
+  },
+  "negative": {
+    "missing_new_pair": "PASS rejected: new cardinality",
+    "duplicate_prompt": "PASS rejected: output count or duplicate",
+    "repeated_language": "PASS rejected: invalid bilingual pair vp26x-contract-change",
+    "bad_group_link": "PASS rejected: invalid co-split link",
+    "wrong_topic": "PASS rejected: invalid row vp26x-contract-change-en",
+    "unresolved_source": "PASS rejected: unknown source missing",
+    "generated_origin": "PASS rejected: invalid row vp26x-contract-change-en",
+    "parent_case_collision": "PASS rejected: new cardinality",
+    "wrong_parent_count": "PASS rejected: parent cardinality"
+  },
+  "game": {
+    "initial": [
+      0,
+      1,
+      3
+    ],
+    "rounds": 3,
+    "first_moves": [
+      {
+        "position": [
+          0,
+          4,
+          3
+        ],
+        "white_can_force_win": true
+      },
+      {
+        "position": [
+          0,
+          2,
+          3
+        ],
+        "white_can_force_win": false
+      }
+    ],
+    "states": 31,
+    "choice_matters": true
+  },
+  "self_review": {
+    "changed_case_ids": 10,
+    "changed_language_rows": 17
+  },
+  "limitations": [
+    "Not independently human-reviewed or semantically decontaminated",
+    "Word-trigram similarity is lexical, not semantic",
+    "Node filesystem/crypto CLI wrapper not executed",
+    "No Qwen training result, rights or training admission"
+  ]
+}

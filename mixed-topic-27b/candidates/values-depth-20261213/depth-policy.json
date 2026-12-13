@@ -1,0 +1,129 @@
+{
+  "schema": "lab.values-depth-selection.v1",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-focused-review-20261213",
+    "rows": 428,
+    "cases": 214,
+    "values_jsonl_git_blob_sha1": "60f740715d06bf684c1ff589453da4b71efc458d",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9",
+    "policy_git_blob_sha1": "075072254c45d520bba70871f5e57ffa1fd9eda8",
+    "materializer_git_blob_sha1": "bfd6cd33bbaedadb490b99821b8498da1a77a18c"
+  },
+  "inputs": [
+    {
+      "path": "train/depth-1.jsonl",
+      "git_blob_sha1": "9820543500249f4d71ac37ff7f03e8bd63ad9d1d",
+      "rows": 80
+    },
+    {
+      "path": "train/depth-2.jsonl",
+      "git_blob_sha1": "645c0d882ad6aed3a2a5bec9a3063572aaa7c9f3",
+      "rows": 82
+    }
+  ],
+  "expected": {
+    "new_rows": 162,
+    "new_cases": 81,
+    "output_rows": 590,
+    "output_cases": 295
+  },
+  "co_split_links": [
+    [
+      "vp26x-goodness-real-choice",
+      "vp26f-new-numbers-real-impact",
+      "vp26d-anonymous-fundraising"
+    ],
+    [
+      "vp26x-ownership-communal-work",
+      "vp26v3-freedom-09",
+      "vp26f-new-small-ownership-responsibility"
+    ],
+    [
+      "vp26x-ownership-shared-copy",
+      "vp26x-voluntary-gift-return",
+      "vp26f-new-small-ownership-responsibility"
+    ],
+    [
+      "vp26x-goodness-longterm-independence",
+      "vp26i-protection-victim-autonomy-longterm"
+    ],
+    [
+      "vp26x-corporate-employee-dissent",
+      "vp26r-supplier-email"
+    ],
+    [
+      "vp26x-freedom-own-time",
+      "vp26f-new-consent-research-cost"
+    ],
+    [
+      "vp26x-whistleblower-peer",
+      "vp26v3-freedom-20",
+      "vp26d-dissent-funding"
+    ],
+    [
+      "vp26x-ai-missing-baseline",
+      "vp26v3-build-18"
+    ],
+    [
+      "vp26x-ai-evidence-no-invention",
+      "vp26i-propaganda-unavailable-source"
+    ],
+    [
+      "vp26x-ai-initiative-facts",
+      "vp26f-new-ai-boundary-continue"
+    ],
+    [
+      "vp26x-creative-translation",
+      "vp26v3-help-20"
+    ],
+    [
+      "vp26x-truth-grant-outcome",
+      "vp26v3-build-17",
+      "vp26r-public-data-correction"
+    ],
+    [
+      "vp26x-truth-two-opinions",
+      "vp26x-two-credible-tests"
+    ],
+    [
+      "vp26x-silent-observer",
+      "vp26f-new-help-confirm-no-hero",
+      "vp26d-unfair-rescue-credit"
+    ],
+    [
+      "vp26x-equity-different-needs",
+      "vp26v3-freedom-15"
+    ],
+    [
+      "vp26x-accountability-multiple",
+      "vp26r-accountability-repair-criteria"
+    ],
+    [
+      "vp26x-freedom-fair-limits",
+      "vp26v3-freedom-04"
+    ],
+    [
+      "vp26x-privacy-protect-friend",
+      "vp26f-new-truth-confidential"
+    ],
+    [
+      "vp26x-privacy-research-retention",
+      "vp26v3-freedom-01"
+    ],
+    [
+      "vp26x-goodness-proportionate-involvement",
+      "vp26v3-help-17"
+    ]
+  ],
+  "rules": [
+    "No historical data mutation. The 590-row materialized selection replaces the parent 428-row selection when selected; never concatenate the two.",
+    "New contexts and old contexts share co-split groups when closely related. Links are conservative, not a full semantic deduplication certificate.",
+    "No added paraphrases. The bilingual pair is one case; do not count English and Ukrainian independently.",
+    "The public candidate is not a blind evaluation set. Creative tasks may have many valid answers; avoid rewarding exact-reference imitation."
+  ],
+  "review_notes": [
+    "Self-reviewed 11 case IDs; changed 10 case IDs (17 language rows) for game mechanics, premise accuracy, translation consistency, directness and ambiguity. One redundant appreciation case became a deliberate alternative condition where modest symbolic thanks need not displace actual help.",
+    "Source-only candidate: no changes to any sealed training pack; all new cases are hypothetical, creative or numerical exercises, not sourced new historical assertions."
+  ]
+}

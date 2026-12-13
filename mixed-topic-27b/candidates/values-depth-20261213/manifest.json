@@ -1,0 +1,46 @@
+{
+  "schema": "lab.values-depth-manifest.v1",
+  "status": "candidate_not_admitted",
+  "dataset": "values-depth-20261213",
+  "parent": "values-focused-review-20261213",
+  "new_rows": 162,
+  "new_cases": 81,
+  "output_rows": 590,
+  "output_cases": 295,
+  "output_groups": 238,
+  "output_values_git_blob_sha1": "6351e2d14302403b58c2b73b87f502689e4523b7",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "aaa7db947f19a1c8b1f1ba3709815ab17dcbe9eb",
+      "bytes": 3607
+    },
+    {
+      "path": "depth-policy.json",
+      "git_blob_sha1": "63779a96df0eefe4863cd878daa73d6fe7394874",
+      "bytes": 3898
+    },
+    {
+      "path": "extend-values.cjs",
+      "git_blob_sha1": "757c3e75e3aa542e3094855ab25541c76bbd3eac",
+      "bytes": 12581
+    },
+    {
+      "path": "audit-results.json",
+      "git_blob_sha1": "8665ded4516db8fde8b656de53d9ff1f9206c1a3",
+      "bytes": 3990
+    },
+    {
+      "path": "train/depth-1.jsonl",
+      "git_blob_sha1": "9820543500249f4d71ac37ff7f03e8bd63ad9d1d",
+      "bytes": 87563,
+      "rows": 80
+    },
+    {
+      "path": "train/depth-2.jsonl",
+      "git_blob_sha1": "645c0d882ad6aed3a2a5bec9a3063572aaa7c9f3",
+      "bytes": 90410,
+      "rows": 82
+    }
+  ]
+}
