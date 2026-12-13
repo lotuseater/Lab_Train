@@ -1,0 +1,175 @@
+{
+  "schema": "lab.affine.public-cross-candidate-law-audit.v1",
+  "status": "observed_train_candidate_only",
+  "old_rows": 384,
+  "new_rows": 512,
+  "old_groups": 96,
+  "new_groups": 64,
+  "old_numeric_cases": 192,
+  "new_numeric_cases": 256,
+  "metrics": {
+    "ordered_input": {
+      "old_keys": 192,
+      "new_keys": 256,
+      "shared_keys": 0,
+      "old_groups_touched": 0,
+      "new_groups_touched": 0,
+      "components": 160,
+      "largest_component": 1,
+      "mixed_components": 0,
+      "mixed_group_count": 0,
+      "examples": []
+    },
+    "ordered_chain": {
+      "old_keys": 96,
+      "new_keys": 128,
+      "shared_keys": 0,
+      "old_groups_touched": 0,
+      "new_groups_touched": 0,
+      "components": 160,
+      "largest_component": 1,
+      "mixed_components": 0,
+      "mixed_group_count": 0,
+      "examples": []
+    },
+    "law_input": {
+      "old_keys": 192,
+      "new_keys": 256,
+      "shared_keys": 0,
+      "old_groups_touched": 0,
+      "new_groups_touched": 0,
+      "components": 160,
+      "largest_component": 1,
+      "mixed_components": 0,
+      "mixed_group_count": 0,
+      "examples": []
+    },
+    "law": {
+      "old_keys": 96,
+      "new_keys": 128,
+      "shared_keys": 1,
+      "old_groups_touched": 1,
+      "new_groups_touched": 1,
+      "components": 159,
+      "largest_component": 2,
+      "mixed_components": 1,
+      "mixed_group_count": 2,
+      "examples": [
+        {
+          "key": "-9/250,37/50",
+          "old": [
+            "old:affine-n3-same-003"
+          ],
+          "new": [
+            "new:phase-n3-pair-022"
+          ]
+        }
+      ]
+    },
+    "complement_law": {
+      "old_keys": 96,
+      "new_keys": 128,
+      "shared_keys": 1,
+      "old_groups_touched": 1,
+      "new_groups_touched": 1,
+      "components": 159,
+      "largest_component": 2,
+      "mixed_components": 1,
+      "mixed_group_count": 2,
+      "examples": [
+        {
+          "key": "-9/250,37/125",
+          "old": [
+            "old:affine-n3-same-003"
+          ],
+          "new": [
+            "new:phase-n3-pair-022"
+          ]
+        }
+      ]
+    },
+    "internal_state_relabel_chain": {
+      "old_keys": 96,
+      "new_keys": 128,
+      "shared_keys": 0,
+      "old_groups_touched": 0,
+      "new_groups_touched": 0,
+      "components": 160,
+      "largest_component": 1,
+      "mixed_components": 0,
+      "mixed_group_count": 0,
+      "examples": []
+    },
+    "slope_only": {
+      "old_keys": 70,
+      "new_keys": 44,
+      "shared_keys": 22,
+      "old_groups_touched": 41,
+      "new_groups_touched": 39,
+      "components": 92,
+      "largest_component": 8,
+      "mixed_components": 22,
+      "mixed_group_count": 80,
+      "examples": [
+        {
+          "key": "-9/100",
+          "old": [
+            "old:affine-n3-changed-001"
+          ],
+          "new": [
+            "new:phase-n3-pair-030"
+          ]
+        },
+        {
+          "key": "-27/500",
+          "old": [
+            "old:affine-n3-changed-005",
+            "old:affine-n3-same-012"
+          ],
+          "new": [
+            "new:phase-n3-pair-002"
+          ]
+        },
+        {
+          "key": "6/125",
+          "old": [
+            "old:affine-n3-changed-007"
+          ],
+          "new": [
+            "new:phase-n3-pair-003",
+            "new:phase-n3-pair-011"
+          ]
+        }
+      ]
+    }
+  },
+  "near": {
+    "3": {
+      "old_chains": 48,
+      "new_chains": 64,
+      "nearest_ordered_edge_hamming_counts": {
+        "1": 6,
+        "2": 54,
+        "3": 4
+      }
+    },
+    "5": {
+      "old_chains": 48,
+      "new_chains": 64,
+      "nearest_ordered_edge_hamming_counts": {
+        "3": 8,
+        "4": 55,
+        "5": 1
+      }
+    }
+  },
+  "controls": "4 exact map/gauge assertions and all row grammar, metadata, arithmetic, language, group checks",
+  "limitations": "Only two public affine candidates. Law equality is not identical prompt or worked trajectory. Complement law changes input/output coordinates. Slope-only and near-chain matches are relatedness diagnostics, not automatic leakage. No private or selected corpus checked, no model/admission.",
+  "source_revision": "39a893d0ab1b69b21cabc1971ef3a5515bb44d59",
+  "source_git_blobs": [
+    "7144c042af86347a5b77c9c43ea70cbb4eda1962",
+    "7ad6c371701ec0531457d4e3d701532948f10a24"
+  ],
+  "execution": "same JS audit body twice in isolated V8, identical result; Node wrapper and git SHA1 checks not executed",
+  "first_audit_ms": 44
+}
