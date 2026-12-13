@@ -46,7 +46,11 @@ def hash64(*parts) -> int:
     value = FNV_OFFSET
     for byte in "|".join(str(p) for p in parts).encode("utf-8"):
         value = ((value ^ byte) * FNV_PRIME) & MASK64
-    return value
+    # Final avalanche removes FNV's poor correlations across salted prefixes.
+    # This is deterministic, noncryptographic assignment for a public dataset.
+    value = ((value ^ (value >> 30)) * 0xBF58476D1CE4E5B9) & MASK64
+    value = ((value ^ (value >> 27)) * 0x94D049BB133111EB) & MASK64
+    return value ^ (value >> 31)
 
 
 def entity_name(seed: int, index: int) -> str:
@@ -165,7 +169,7 @@ def build(seed: int, out: Path):
             "template_heldout_per_fact": len(HELD),
             "training_rows_per_batch": BATCH_SIZE * len(ATTRS) * len(TRAIN),
             "split": "paraphrase-disjoint, NOT entity-disjoint or blinded",
-            "source": "synthetic original facility codes, deterministic FNV1a64 rank-balanced mappings",
+            "source": "synthetic original facility codes, deterministic FNV1a64+SplitMix avalanche rank-balanced mappings",
             "limitations": ["no model training", "no tokenizer costs", "not an independent sealed evaluation",
                             "native original Qwen runner format not yet qualified"],
             "files": [facts_output, train_output, heldout_output],
