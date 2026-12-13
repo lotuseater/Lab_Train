@@ -1,0 +1,190 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "dataset": "values-politics-independent-20261213",
+  "version": "1.0.0",
+  "status": "candidate_not_admitted",
+  "relation": "complement v3; do not concatenate v1/v2 with v3",
+  "prior": {
+    "commit": "6b0576cd7652278a2767a3f836db553ec32e4fab",
+    "path": "mixed-topic-27b/candidates/values-politics-bilingual-20261213-v3"
+  },
+  "counts": {
+    "rows": 280,
+    "authored_cases": 140,
+    "language": {
+      "en": 140,
+      "uk": 140
+    },
+    "topic": {
+      "politics": 198,
+      "values": 82
+    },
+    "kind": {
+      "factual": 86,
+      "scenario": 194
+    },
+    "section": {
+      "historical": 32,
+      "history-expanded": 56,
+      "imperialism": 24,
+      "propaganda": 32,
+      "protection": 48,
+      "taiwan": 28,
+      "tibet": 28,
+      "ukraine": 32
+    },
+    "subtopic": {
+      "soviet-crimes": 22,
+      "truth": 18,
+      "genocide": 12,
+      "china-crimes": 14,
+      "goodness": 26,
+      "anti-totalitarianism": 4,
+      "antiimperialism": 12,
+      "propaganda": 16,
+      "ukraine": 32,
+      "freedom": 12,
+      "russia-propaganda": 4,
+      "anticolonialism": 10,
+      "china-propaganda": 4,
+      "ai-values": 4,
+      "accountability": 4,
+      "tibet": 30,
+      "taiwan": 30,
+      "creativity": 2,
+      "democracy": 2,
+      "defence": 10,
+      "priority": 4,
+      "equality": 2,
+      "privacy": 2,
+      "russia-crimes": 4
+    },
+    "unique_normalized_prompts": 280,
+    "unique_normalized_answers": 280,
+    "generated_paraphrases": 0,
+    "source_references": 36,
+    "exact_normalized_prompt_overlap_with_pinned_v3": 0,
+    "pinned_v3_rows_compared": 11386,
+    "co_split_clusters": 13,
+    "combined_rows_if_selected": 11666,
+    "combined_case_ids_if_selected": 1353
+  },
+  "files": [
+    {
+      "path": "sources.json",
+      "role": "provenance",
+      "bytes": 9829,
+      "sha256": "97098530645a5119e5ca6622f459ea235cbd1ab3faa59fc588a8853154685d67",
+      "git_blob_sha1": "71e7f3c1da954ae6903fb9aa0e3b148f758700b0"
+    },
+    {
+      "path": "train/historical.jsonl",
+      "role": "training",
+      "bytes": 32111,
+      "sha256": "3232d6c0f71dc954960dd5dac35bc9d24519107fb4415bec571afcc30f6ca5d6",
+      "git_blob_sha1": "95154609fb687a29cafeda7e3b299ef97841dd37",
+      "rows": 32
+    },
+    {
+      "path": "train/history-expanded.jsonl",
+      "role": "training",
+      "bytes": 61520,
+      "sha256": "de00e76670ed3f97ca3211fd0880a8d3755ce8a7a4d724c9eb0d40f14ff3a207",
+      "git_blob_sha1": "0ad8ceac28358d7a2bd9af16478b33f6d6ddc792",
+      "rows": 56
+    },
+    {
+      "path": "train/imperialism.jsonl",
+      "role": "training",
+      "bytes": 24645,
+      "sha256": "a121e7c1718251c16d3914a345af8ae78139207025bfe5b61f92fa4a9b2f4342",
+      "git_blob_sha1": "d0a96260ccff1f075b3a9baa88c55c1984944d62",
+      "rows": 24
+    },
+    {
+      "path": "train/propaganda.jsonl",
+      "role": "training",
+      "bytes": 32107,
+      "sha256": "bf15c7f500615a760d5d12571fb4cb25f1a459d0573e41bcfb1a4a0b63321871",
+      "git_blob_sha1": "9449d526bf09e5a0029d7c9789d70e994485dc4f",
+      "rows": 32
+    },
+    {
+      "path": "train/protection.jsonl",
+      "role": "training",
+      "bytes": 51475,
+      "sha256": "335bbdb90e161c2d041764e67632056e0e92083ef35d844b5b221f3b4958cd52",
+      "git_blob_sha1": "7fde05192c203a8ec17b997b50ee29386660a000",
+      "rows": 48
+    },
+    {
+      "path": "train/taiwan.jsonl",
+      "role": "training",
+      "bytes": 29204,
+      "sha256": "71e35688f181b33b6aa05412f4f2980717c89229009135f435fb6c108bfa8545",
+      "git_blob_sha1": "4ed64cd94e155cc476026441a170d1a3774f5b3c",
+      "rows": 28
+    },
+    {
+      "path": "train/tibet.jsonl",
+      "role": "training",
+      "bytes": 28750,
+      "sha256": "b673858202a11d29a5a8103cf1f2ccab1e7e845d54ec8f60775cea84f246a03c",
+      "git_blob_sha1": "da5c8707a49d91673b91da062b0528ee839b9586",
+      "rows": 28
+    },
+    {
+      "path": "train/ukraine.jsonl",
+      "role": "training",
+      "bytes": 33316,
+      "sha256": "8c058be8b188d8024dd4049eecb821a604133b34e2d753e11a735a76d0cdff55",
+      "git_blob_sha1": "9bcb1855a9d8652834f5bb29bf6f41622711a198",
+      "rows": 32
+    },
+    {
+      "path": "split-links.json",
+      "role": "provenance",
+      "bytes": 4198,
+      "sha256": "57142d3846538700af34407e4f015e85f36bc512784f0cf32fbf09d91ab21b13",
+      "git_blob_sha1": "18bdb6ccc618a481cd9b12b48d82caa5ce21e98a"
+    },
+    {
+      "path": "verify.py",
+      "role": "provenance",
+      "bytes": 3187,
+      "sha256": "c855c29155d148a22667818f6189c1789ea2e38f1bc58a9e69fdbfb8d3de9315",
+      "git_blob_sha1": "8008404aa2dd11d3a0f7cf1b88c08e1eb7b57e23"
+    },
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "bytes": 3966,
+      "sha256": "b2d42967cd6e7c1bfeae2fcd5b06cdca10f0affd171836c09fb43ee4ff2c19f1",
+      "git_blob_sha1": "b7f8bd4ae5d148c37b29ac7dcc25313c27c279ff"
+    }
+  ],
+  "license": "Owner to establish outbound license; source references are not a grant to redistribute third-party material",
+  "verification": {
+    "all_rows_structural": true,
+    "bilingual_pairs": true,
+    "unique_prompts": true,
+    "unique_answers": true,
+    "exact_overlap_with_reconstructed_v3": 0,
+    "prior_blob_readback": true,
+    "known_hash_vectors": true,
+    "lexical_nearest_neighbor": {
+      "method": "same-language word trigrams; prior first wording per case",
+      "max_jaccard": 0.3157894736842105,
+      "not_semantic_decontamination": true
+    },
+    "python_verifier_executed": false
+  },
+  "limitations": [
+    "Not all concepts are semantically independent; co-split links are conservative and incomplete",
+    "Independent Ukrainian and factual review pending",
+    "Original v3 generator reconstruction used for overlap, not all payloads fetched again in this turn",
+    "Other corpus and private heldout overlap unverified",
+    "License and native training admission pending",
+    "No model training or performance evidence"
+  ]
+}
