@@ -1,0 +1,216 @@
+{
+  "data_rows": 11200,
+  "experiment": "Laplace-smoothed multinomial naive Bayes; predicts family-qualified decision from prompt words; no model weights or external inference",
+  "results": {
+    "en/row-split": {
+      "train": 4480,
+      "test": 1120,
+      "shared_test_case_fraction": 1,
+      "results": {
+        "full": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "context-only": {
+          "accuracy": 0.125,
+          "macro_accuracy": 0.125,
+          "correct": 140,
+          "test": 1120,
+          "labels": 56
+        },
+        "condition-only": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "question-frame-only": {
+          "accuracy": 0,
+          "macro_accuracy": 0,
+          "correct": 0,
+          "test": 1120,
+          "labels": 56
+        }
+      }
+    },
+    "en/context-split": {
+      "train": 4480,
+      "test": 1120,
+      "shared_test_case_fraction": 0,
+      "results": {
+        "full": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "context-only": {
+          "accuracy": 0.08928571428571429,
+          "macro_accuracy": 0.08928571428571429,
+          "correct": 100,
+          "test": 1120,
+          "labels": 56
+        },
+        "condition-only": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "question-frame-only": {
+          "accuracy": 0.125,
+          "macro_accuracy": 0.125,
+          "correct": 140,
+          "test": 1120,
+          "labels": 56
+        }
+      }
+    },
+    "en/context-and-wording": {
+      "train": 2688,
+      "test": 448,
+      "shared_test_case_fraction": 0,
+      "results": {
+        "full": {
+          "accuracy": 0.16741071428571427,
+          "macro_accuracy": 0.16741071428571427,
+          "correct": 75,
+          "test": 448,
+          "labels": 56
+        },
+        "context-only": {
+          "accuracy": 0.08928571428571429,
+          "macro_accuracy": 0.08928571428571429,
+          "correct": 40,
+          "test": 448,
+          "labels": 56
+        },
+        "condition-only": {
+          "accuracy": 0.16071428571428573,
+          "macro_accuracy": 0.16071428571428573,
+          "correct": 72,
+          "test": 448,
+          "labels": 56
+        },
+        "question-frame-only": {
+          "accuracy": 0.008928571428571428,
+          "macro_accuracy": 0.008928571428571428,
+          "correct": 4,
+          "test": 448,
+          "labels": 56
+        }
+      }
+    },
+    "uk/row-split": {
+      "train": 4480,
+      "test": 1120,
+      "shared_test_case_fraction": 1,
+      "results": {
+        "full": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "context-only": {
+          "accuracy": 0.125,
+          "macro_accuracy": 0.125,
+          "correct": 140,
+          "test": 1120,
+          "labels": 56
+        },
+        "condition-only": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "question-frame-only": {
+          "accuracy": 0.017857142857142856,
+          "macro_accuracy": 0.017857142857142856,
+          "correct": 20,
+          "test": 1120,
+          "labels": 56
+        }
+      }
+    },
+    "uk/context-split": {
+      "train": 4480,
+      "test": 1120,
+      "shared_test_case_fraction": 0,
+      "results": {
+        "full": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "context-only": {
+          "accuracy": 0.08928571428571429,
+          "macro_accuracy": 0.08928571428571429,
+          "correct": 100,
+          "test": 1120,
+          "labels": 56
+        },
+        "condition-only": {
+          "accuracy": 1,
+          "macro_accuracy": 1,
+          "correct": 1120,
+          "test": 1120,
+          "labels": 56
+        },
+        "question-frame-only": {
+          "accuracy": 0.125,
+          "macro_accuracy": 0.125,
+          "correct": 140,
+          "test": 1120,
+          "labels": 56
+        }
+      }
+    },
+    "uk/context-and-wording": {
+      "train": 2688,
+      "test": 448,
+      "shared_test_case_fraction": 0,
+      "results": {
+        "full": {
+          "accuracy": 0.140625,
+          "macro_accuracy": 0.140625,
+          "correct": 63,
+          "test": 448,
+          "labels": 56
+        },
+        "context-only": {
+          "accuracy": 0.08928571428571429,
+          "macro_accuracy": 0.08928571428571429,
+          "correct": 40,
+          "test": 448,
+          "labels": 56
+        },
+        "condition-only": {
+          "accuracy": 0.16071428571428573,
+          "macro_accuracy": 0.16071428571428573,
+          "correct": 72,
+          "test": 448,
+          "labels": 56
+        },
+        "question-frame-only": {
+          "accuracy": 0,
+          "macro_accuracy": 0,
+          "correct": 0,
+          "test": 448,
+          "labels": 56
+        }
+      }
+    }
+  }
+}
