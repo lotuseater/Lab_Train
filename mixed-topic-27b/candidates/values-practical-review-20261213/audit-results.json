@@ -1,0 +1,71 @@
+{
+  "status": "candidate_not_admitted",
+  "measurement_scope": "Isolated JavaScript execution of the exact materialize and verify sources recovered from PR75 patch, on 19 connector-fetched inputs matched against Git blob pins; Node filesystem/crypto CLI not executed.",
+  "audit": {
+    "input_rows": 666,
+    "excluded_rows": 2,
+    "prior_replacement_cases": 3,
+    "additional_replacement_cases": 8,
+    "source_url_replacements": 3,
+    "added_source_refs": 4,
+    "output_rows": 664,
+    "output_cases": 332,
+    "bilingual_pairs": 332,
+    "output_groups": 262,
+    "original_groups": 324,
+    "output_factual_cases": 80,
+    "generated_rows_in_output": 0,
+    "source_refs_resolved": true,
+    "missing_link_groups": [],
+    "normalized_prompts": 664,
+    "admission": "candidate_not_admitted"
+  },
+  "negative": {
+    "missing_input": "PASS rejected: missing or duplicate input: missing",
+    "unknown_replacement": "PASS rejected: missing or ambiguous case pair missing",
+    "wrong_cardinality": "PASS rejected: output cardinality",
+    "unknown_exclusion": "PASS rejected: missing or ambiguous case pair missing",
+    "broken_source": "PASS rejected: unresolved source practical:gciv49 in vp26r-gciv-evacuation-return-en",
+    "duplicate_prompt": "PASS rejected: normalized prompt collision"
+  },
+  "checks": {
+    "route-choice": true,
+    "route-choice-reverse": true,
+    "reversal-co-group": true,
+    "media-reversal-co-group": true,
+    "budget": true,
+    "hours": true,
+    "coverage": true,
+    "archive": true,
+    "microgrants": true,
+    "status": true,
+    "school-survey": true,
+    "correction": true
+  },
+  "deterministic": true,
+  "remote_blob_pins_matched": 19,
+  "new_rows": 96,
+  "new_case_count": 48,
+  "new_case_self_review": 5,
+  "new_section_rows": {
+    "calculation": 10,
+    "artifact": 38,
+    "analysis": 36,
+    "factual": 12
+  },
+  "exact_overlap_new_vs_reconstructed_v3_generated": {
+    "compared": 11200,
+    "overlap": 0,
+    "normalization": "NFKC, lowercase, whitespace collapse",
+    "source_blobs": {
+      "cards": "d00b63696fdc9e7231fab97f8055383e604b436e",
+      "mechanisms": "ada409dc379c17d0cfbc1862a50f3f0f6ed7bdfc"
+    }
+  },
+  "limitations": [
+    "Not semantic or protected heldout deduplication",
+    "No external human linguistic/legal review",
+    "No target tokenizer/mask, rights qualification or model/native run",
+    "No actual training performance measurement"
+  ]
+}
