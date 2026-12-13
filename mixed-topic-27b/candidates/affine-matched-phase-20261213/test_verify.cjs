@@ -21,6 +21,7 @@ function tests(text,verify,parse,coefficients){
   pass(v.slope_start_only_accuracy.correct===64&&v.slope_start_only_accuracy.total===128,"slope-only matched shortcut");
   pass(v.threshold_at_one_cent.correct===64&&v.threshold_at_one_cent.total===128,"threshold shortcut exactly half");
   pass(v.distinct_slope_start===64,"unique signed slope/start pairs");
+  pass(v.higher_shifted_h_rule.correct===31&&v.higher_shifted_h_rule.total===64,"nontrivial conditional-edge heuristic");
   pass(original.every(x=>!Object.hasOwn(x,"label")&&!Object.hasOwn(x,"contrast")&&!Object.hasOwn(x,"phase_role")),"no contrast label metadata");
   pass(parse(original[0].prompt).start===original[0].parameters.start_tenths,"visible numeric prompt binding");
   {
@@ -67,8 +68,8 @@ function tests(text,verify,parse,coefficients){
   let badJSON=text.replace(/^\{/, "{NOPE ");
   let code="";try{verify(badJSON)}catch(e){code=String(e.message)}
   pass(code.includes("malformed JSONL"),"invalid JSONL refused");
-  pass(n===23,"test assertion count");
-  return {passed:n,expected:24};
+  pass(n===24,"test assertion count");
+  return {passed:n,expected:25};
 }
 const api={tests};
 if(typeof module==="object"&&module.exports)module.exports=api;
