@@ -1,0 +1,1663 @@
+{
+  "checks": 69984,
+  "sink": 11059566,
+  "cells": [
+    {
+      "K": 64,
+      "N": 20,
+      "Q": 1,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 338,
+      "count": {
+        "deleted": 97,
+        "miss": 15,
+        "override": 5
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 416,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          82,
+          97,
+          84,
+          61,
+          103
+        ],
+        "index": [
+          85,
+          82,
+          84,
+          119,
+          141
+        ],
+        "online": [
+          60,
+          59,
+          60,
+          52,
+          64
+        ]
+      },
+      "median": {
+        "scan": 84,
+        "index": 85,
+        "online": 60
+      }
+    },
+    {
+      "K": 64,
+      "N": 20,
+      "Q": 1,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 338,
+      "count": {
+        "deleted": 101,
+        "miss": 8,
+        "override": 2
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 416,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          103,
+          108,
+          77,
+          74,
+          99
+        ],
+        "index": [
+          147,
+          152,
+          144,
+          85,
+          77
+        ],
+        "online": [
+          67,
+          72,
+          101,
+          80,
+          53
+        ]
+      },
+      "median": {
+        "scan": 99,
+        "index": 144,
+        "online": 72
+      }
+    },
+    {
+      "K": 64,
+      "N": 20,
+      "Q": 16,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 42,
+      "count": {
+        "deleted": 90,
+        "miss": 282,
+        "override": 60
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 416,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          18,
+          19,
+          16,
+          17,
+          19
+        ],
+        "index": [
+          15,
+          15,
+          13,
+          14,
+          14
+        ],
+        "online": [
+          11,
+          12,
+          12,
+          11,
+          12
+        ]
+      },
+      "median": {
+        "scan": 18,
+        "index": 14,
+        "online": 12
+      }
+    },
+    {
+      "K": 64,
+      "N": 20,
+      "Q": 16,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 42,
+      "count": {
+        "deleted": 87,
+        "miss": 123,
+        "override": 48
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 416,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          14,
+          14,
+          14,
+          21,
+          13
+        ],
+        "index": [
+          15,
+          15,
+          15,
+          19,
+          14
+        ],
+        "online": [
+          12,
+          13,
+          12,
+          12,
+          14
+        ]
+      },
+      "median": {
+        "scan": 14,
+        "index": 15,
+        "online": 12
+      }
+    },
+    {
+      "K": 64,
+      "N": 20,
+      "Q": 64,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 88,
+        "miss": 1209,
+        "override": 201
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 416,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          15,
+          16,
+          19,
+          22,
+          27
+        ],
+        "index": [
+          11,
+          12,
+          11,
+          19,
+          20
+        ],
+        "online": [
+          11,
+          11,
+          12,
+          10,
+          17
+        ]
+      },
+      "median": {
+        "scan": 19,
+        "index": 12,
+        "online": 11
+      }
+    },
+    {
+      "K": 64,
+      "N": 20,
+      "Q": 64,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 91,
+        "miss": 488,
+        "override": 196
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 416,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          17,
+          18,
+          16,
+          16,
+          14
+        ],
+        "index": [
+          16,
+          25,
+          13,
+          13,
+          14
+        ],
+        "online": [
+          15,
+          17,
+          11,
+          13,
+          12
+        ]
+      },
+      "median": {
+        "scan": 16,
+        "index": 14,
+        "online": 13
+      }
+    },
+    {
+      "K": 64,
+      "N": 500,
+      "Q": 1,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 42,
+      "count": {
+        "deleted": 2424,
+        "miss": 8,
+        "override": 3
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 4256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          138,
+          125,
+          144,
+          129,
+          143
+        ],
+        "index": [
+          134,
+          125,
+          131,
+          138,
+          154
+        ],
+        "online": [
+          127,
+          126,
+          130,
+          125,
+          136
+        ]
+      },
+      "median": {
+        "scan": 138,
+        "index": 134,
+        "online": 127
+      }
+    },
+    {
+      "K": 64,
+      "N": 500,
+      "Q": 1,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 42,
+      "count": {
+        "deleted": 2323,
+        "miss": 7,
+        "override": 3
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 4256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          138,
+          136,
+          126,
+          131,
+          124
+        ],
+        "index": [
+          143,
+          136,
+          129,
+          135,
+          128
+        ],
+        "online": [
+          116,
+          123,
+          116,
+          109,
+          122
+        ]
+      },
+      "median": {
+        "scan": 131,
+        "index": 135,
+        "online": 116
+      }
+    },
+    {
+      "K": 64,
+      "N": 500,
+      "Q": 16,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 23,
+      "count": {
+        "deleted": 2417,
+        "miss": 165,
+        "override": 42
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 4256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          81,
+          82,
+          82,
+          83,
+          85
+        ],
+        "index": [
+          76,
+          76,
+          77,
+          76,
+          78
+        ],
+        "online": [
+          66,
+          71,
+          69,
+          72,
+          70
+        ]
+      },
+      "median": {
+        "scan": 82,
+        "index": 76,
+        "online": 70
+      }
+    },
+    {
+      "K": 64,
+      "N": 500,
+      "Q": 16,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 23,
+      "count": {
+        "deleted": 2387,
+        "miss": 119,
+        "override": 60
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 4256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          71,
+          79,
+          69,
+          74,
+          70
+        ],
+        "index": [
+          79,
+          82,
+          106,
+          74,
+          75
+        ],
+        "online": [
+          65,
+          74,
+          66,
+          70,
+          75
+        ]
+      },
+      "median": {
+        "scan": 71,
+        "index": 79,
+        "online": 70
+      }
+    },
+    {
+      "K": 64,
+      "N": 500,
+      "Q": 64,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2450,
+        "miss": 576,
+        "override": 207
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 4256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          83,
+          133,
+          87,
+          91,
+          109
+        ],
+        "index": [
+          95,
+          64,
+          55,
+          66,
+          62
+        ],
+        "online": [
+          67,
+          56,
+          54,
+          87,
+          60
+        ]
+      },
+      "median": {
+        "scan": 91,
+        "index": 64,
+        "online": 60
+      }
+    },
+    {
+      "K": 64,
+      "N": 500,
+      "Q": 64,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2433,
+        "miss": 512,
+        "override": 158
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 4256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          62,
+          64,
+          57,
+          58,
+          61
+        ],
+        "index": [
+          58,
+          62,
+          56,
+          55,
+          58
+        ],
+        "online": [
+          54,
+          55,
+          51,
+          52,
+          58
+        ]
+      },
+      "median": {
+        "scan": 61,
+        "index": 58,
+        "online": 54
+      }
+    },
+    {
+      "K": 64,
+      "N": 2000,
+      "Q": 1,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9638,
+        "miss": 11,
+        "override": 1
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 16256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          192,
+          214,
+          202,
+          204,
+          200
+        ],
+        "index": [
+          223,
+          219,
+          222,
+          212,
+          205
+        ],
+        "online": [
+          173,
+          189,
+          180,
+          181,
+          230
+        ]
+      },
+      "median": {
+        "scan": 202,
+        "index": 219,
+        "online": 181
+      }
+    },
+    {
+      "K": 64,
+      "N": 2000,
+      "Q": 1,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9447,
+        "miss": 7,
+        "override": 5
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 16256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          184,
+          193,
+          232,
+          200,
+          192
+        ],
+        "index": [
+          200,
+          205,
+          196,
+          197,
+          227
+        ],
+        "online": [
+          176,
+          220,
+          196,
+          228,
+          186
+        ]
+      },
+      "median": {
+        "scan": 193,
+        "index": 200,
+        "online": 196
+      }
+    },
+    {
+      "K": 64,
+      "N": 2000,
+      "Q": 16,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9532,
+        "miss": 128,
+        "override": 40
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 16256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          216,
+          211,
+          217,
+          200,
+          210
+        ],
+        "index": [
+          196,
+          210,
+          213,
+          199,
+          233
+        ],
+        "online": [
+          171,
+          188,
+          186,
+          189,
+          191
+        ]
+      },
+      "median": {
+        "scan": 211,
+        "index": 210,
+        "online": 188
+      }
+    },
+    {
+      "K": 64,
+      "N": 2000,
+      "Q": 16,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9520,
+        "miss": 127,
+        "override": 42
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 16256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          232,
+          195,
+          207,
+          265,
+          255
+        ],
+        "index": [
+          219,
+          255,
+          208,
+          209,
+          215
+        ],
+        "online": [
+          205,
+          184,
+          190,
+          191,
+          198
+        ]
+      },
+      "median": {
+        "scan": 232,
+        "index": 215,
+        "online": 191
+      }
+    },
+    {
+      "K": 64,
+      "N": 2000,
+      "Q": 64,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9503,
+        "miss": 491,
+        "override": 182
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 16256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          280,
+          247,
+          240,
+          266,
+          249
+        ],
+        "index": [
+          209,
+          239,
+          204,
+          209,
+          206
+        ],
+        "online": [
+          205,
+          192,
+          235,
+          218,
+          209
+        ]
+      },
+      "median": {
+        "scan": 249,
+        "index": 209,
+        "online": 209
+      }
+    },
+    {
+      "K": 64,
+      "N": 2000,
+      "Q": 64,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9658,
+        "miss": 481,
+        "override": 172
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 16256,
+        "online": 256
+      },
+      "times": {
+        "scan": [
+          208,
+          210,
+          227,
+          234,
+          198
+        ],
+        "index": [
+          208,
+          220,
+          263,
+          208,
+          200
+        ],
+        "online": [
+          190,
+          223,
+          193,
+          185,
+          195
+        ]
+      },
+      "median": {
+        "scan": 210,
+        "index": 208,
+        "online": 193
+      }
+    },
+    {
+      "K": 4096,
+      "N": 20,
+      "Q": 1,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 22,
+      "count": {
+        "deleted": 105,
+        "miss": 19,
+        "override": 5
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 16544,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          5,
+          4,
+          4,
+          4,
+          5
+        ],
+        "index": [
+          11,
+          15,
+          180,
+          10,
+          10
+        ],
+        "online": [
+          9,
+          14,
+          12,
+          10,
+          9
+        ]
+      },
+      "median": {
+        "scan": 4,
+        "index": 11,
+        "online": 10
+      }
+    },
+    {
+      "K": 4096,
+      "N": 20,
+      "Q": 1,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 22,
+      "count": {
+        "deleted": 94,
+        "miss": 11,
+        "override": 2
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 16544,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          5,
+          5,
+          4,
+          4,
+          4
+        ],
+        "index": [
+          10,
+          11,
+          143,
+          11,
+          10
+        ],
+        "online": [
+          10,
+          10,
+          28,
+          9,
+          12
+        ]
+      },
+      "median": {
+        "scan": 4,
+        "index": 11,
+        "online": 10
+      }
+    },
+    {
+      "K": 4096,
+      "N": 20,
+      "Q": 16,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 96,
+        "miss": 336,
+        "override": 46
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 16544,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          7,
+          7,
+          6,
+          7,
+          7
+        ],
+        "index": [
+          14,
+          9,
+          77,
+          10,
+          10
+        ],
+        "online": [
+          9,
+          12,
+          25,
+          9,
+          9
+        ]
+      },
+      "median": {
+        "scan": 7,
+        "index": 10,
+        "online": 9
+      }
+    },
+    {
+      "K": 4096,
+      "N": 20,
+      "Q": 16,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 98,
+        "miss": 125,
+        "override": 52
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 16544,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          5,
+          7,
+          7,
+          9,
+          6
+        ],
+        "index": [
+          12,
+          10,
+          11,
+          114,
+          10
+        ],
+        "online": [
+          10,
+          9,
+          10,
+          8,
+          9
+        ]
+      },
+      "median": {
+        "scan": 7,
+        "index": 11,
+        "online": 9
+      }
+    },
+    {
+      "K": 4096,
+      "N": 20,
+      "Q": 64,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 104,
+        "miss": 1364,
+        "override": 168
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 16544,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          27,
+          24,
+          17,
+          18,
+          21
+        ],
+        "index": [
+          27,
+          15,
+          58,
+          28,
+          15
+        ],
+        "online": [
+          18,
+          18,
+          16,
+          16,
+          16
+        ]
+      },
+      "median": {
+        "scan": 21,
+        "index": 27,
+        "online": 16
+      }
+    },
+    {
+      "K": 4096,
+      "N": 20,
+      "Q": 64,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 106,
+        "miss": 495,
+        "override": 203
+      },
+      "bytes": {
+        "scan": 160,
+        "index": 16544,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          17,
+          14,
+          14,
+          25,
+          15
+        ],
+        "index": [
+          15,
+          19,
+          16,
+          16,
+          16
+        ],
+        "online": [
+          27,
+          27,
+          14,
+          16,
+          16
+        ]
+      },
+      "median": {
+        "scan": 15,
+        "index": 16,
+        "online": 16
+      }
+    },
+    {
+      "K": 4096,
+      "N": 500,
+      "Q": 1,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2401,
+        "miss": 17,
+        "override": 5
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 20384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          55,
+          51,
+          52,
+          52,
+          59
+        ],
+        "index": [
+          52,
+          54,
+          52,
+          52,
+          54
+        ],
+        "online": [
+          50,
+          50,
+          51,
+          47,
+          47
+        ]
+      },
+      "median": {
+        "scan": 52,
+        "index": 52,
+        "online": 50
+      }
+    },
+    {
+      "K": 4096,
+      "N": 500,
+      "Q": 1,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2468,
+        "miss": 5,
+        "override": 1
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 20384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          54,
+          50,
+          55,
+          53,
+          57
+        ],
+        "index": [
+          53,
+          59,
+          54,
+          74,
+          61
+        ],
+        "online": [
+          47,
+          51,
+          49,
+          51,
+          50
+        ]
+      },
+      "median": {
+        "scan": 54,
+        "index": 59,
+        "online": 50
+      }
+    },
+    {
+      "K": 4096,
+      "N": 500,
+      "Q": 16,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2365,
+        "miss": 319,
+        "override": 49
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 20384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          84,
+          87,
+          86,
+          81,
+          86
+        ],
+        "index": [
+          61,
+          57,
+          64,
+          57,
+          65
+        ],
+        "online": [
+          51,
+          61,
+          53,
+          51,
+          51
+        ]
+      },
+      "median": {
+        "scan": 86,
+        "index": 61,
+        "online": 51
+      }
+    },
+    {
+      "K": 4096,
+      "N": 500,
+      "Q": 16,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2443,
+        "miss": 147,
+        "override": 45
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 20384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          53,
+          57,
+          54,
+          50,
+          63
+        ],
+        "index": [
+          51,
+          59,
+          62,
+          69,
+          57
+        ],
+        "online": [
+          51,
+          52,
+          61,
+          49,
+          58
+        ]
+      },
+      "median": {
+        "scan": 54,
+        "index": 59,
+        "online": 52
+      }
+    },
+    {
+      "K": 4096,
+      "N": 500,
+      "Q": 64,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2407,
+        "miss": 1282,
+        "override": 201
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 20384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          180,
+          179,
+          190,
+          191,
+          194
+        ],
+        "index": [
+          59,
+          60,
+          65,
+          66,
+          61
+        ],
+        "online": [
+          58,
+          58,
+          63,
+          63,
+          56
+        ]
+      },
+      "median": {
+        "scan": 190,
+        "index": 61,
+        "online": 58
+      }
+    },
+    {
+      "K": 4096,
+      "N": 500,
+      "Q": 64,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 2420,
+        "miss": 498,
+        "override": 173
+      },
+      "bytes": {
+        "scan": 4000,
+        "index": 20384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          67,
+          63,
+          67,
+          60,
+          70
+        ],
+        "index": [
+          64,
+          65,
+          70,
+          67,
+          67
+        ],
+        "online": [
+          61,
+          63,
+          63,
+          61,
+          57
+        ]
+      },
+      "median": {
+        "scan": 67,
+        "index": 67,
+        "online": 61
+      }
+    },
+    {
+      "K": 4096,
+      "N": 2000,
+      "Q": 1,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9498,
+        "miss": 15,
+        "override": 1
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 32384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          204,
+          205,
+          205,
+          206,
+          207
+        ],
+        "index": [
+          204,
+          209,
+          206,
+          212,
+          204
+        ],
+        "online": [
+          180,
+          198,
+          186,
+          185,
+          177
+        ]
+      },
+      "median": {
+        "scan": 205,
+        "index": 206,
+        "online": 185
+      }
+    },
+    {
+      "K": 4096,
+      "N": 2000,
+      "Q": 1,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9597,
+        "miss": 4,
+        "override": 5
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 32384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          199,
+          204,
+          197,
+          189,
+          220
+        ],
+        "index": [
+          210,
+          215,
+          224,
+          203,
+          227
+        ],
+        "online": [
+          216,
+          201,
+          209,
+          185,
+          183
+        ]
+      },
+      "median": {
+        "scan": 199,
+        "index": 215,
+        "online": 201
+      }
+    },
+    {
+      "K": 4096,
+      "N": 2000,
+      "Q": 16,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9600,
+        "miss": 293,
+        "override": 40
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 32384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          308,
+          324,
+          314,
+          320,
+          331
+        ],
+        "index": [
+          203,
+          216,
+          217,
+          217,
+          202
+        ],
+        "online": [
+          184,
+          193,
+          196,
+          191,
+          183
+        ]
+      },
+      "median": {
+        "scan": 320,
+        "index": 216,
+        "online": 191
+      }
+    },
+    {
+      "K": 4096,
+      "N": 2000,
+      "Q": 16,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9583,
+        "miss": 125,
+        "override": 37
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 32384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          202,
+          210,
+          196,
+          202,
+          232
+        ],
+        "index": [
+          237,
+          227,
+          205,
+          215,
+          226
+        ],
+        "online": [
+          180,
+          220,
+          191,
+          194,
+          195
+        ]
+      },
+      "median": {
+        "scan": 202,
+        "index": 226,
+        "online": 194
+      }
+    },
+    {
+      "K": 4096,
+      "N": 2000,
+      "Q": 64,
+      "mix": "uniform",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9563,
+        "miss": 1140,
+        "override": 194
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 32384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          667,
+          639,
+          646,
+          689,
+          640
+        ],
+        "index": [
+          202,
+          227,
+          212,
+          207,
+          218
+        ],
+        "online": [
+          217,
+          190,
+          263,
+          247,
+          196
+        ]
+      },
+      "median": {
+        "scan": 646,
+        "index": 212,
+        "online": 217
+      }
+    },
+    {
+      "K": 4096,
+      "N": 2000,
+      "Q": 64,
+      "mix": "recent",
+      "episodes": 24,
+      "reps": 16,
+      "count": {
+        "deleted": 9674,
+        "miss": 505,
+        "override": 178
+      },
+      "bytes": {
+        "scan": 16000,
+        "index": 32384,
+        "online": 16384
+      },
+      "times": {
+        "scan": [
+          215,
+          207,
+          211,
+          210,
+          207
+        ],
+        "index": [
+          216,
+          224,
+          233,
+          198,
+          265
+        ],
+        "online": [
+          185,
+          183,
+          224,
+          191,
+          190
+        ]
+      },
+      "median": {
+        "scan": 210,
+        "index": 224,
+        "online": 190
+      }
+    }
+  ],
+  "clock": "Date.now ms; pre-parsed stream; every arm builds/reset state, processes every event, interleaves queries; 2 warmup and 5 rotating-order measured batches; output materialization counted; typed-array backing bytes only, excludes JS headers, input/output and runtime."
+}
