@@ -1,0 +1,299 @@
+{
+  "rows": 672,
+  "counts": {
+    "left": 224,
+    "right": 224,
+    "unknown": 224
+  },
+  "groups": 56,
+  "unordered_pair_components": 28,
+  "component_members": [
+    {
+      "pair": [
+        "amber",
+        "cyan"
+      ],
+      "groups": [
+        "continuity-0",
+        "continuity-49"
+      ]
+    },
+    {
+      "pair": [
+        "cyan",
+        "violet"
+      ],
+      "groups": [
+        "continuity-1",
+        "continuity-50"
+      ]
+    },
+    {
+      "pair": [
+        "green",
+        "violet"
+      ],
+      "groups": [
+        "continuity-2",
+        "continuity-51"
+      ]
+    },
+    {
+      "pair": [
+        "green",
+        "white"
+      ],
+      "groups": [
+        "continuity-3",
+        "continuity-52"
+      ]
+    },
+    {
+      "pair": [
+        "orange",
+        "white"
+      ],
+      "groups": [
+        "continuity-4",
+        "continuity-53"
+      ]
+    },
+    {
+      "pair": [
+        "blue",
+        "orange"
+      ],
+      "groups": [
+        "continuity-5",
+        "continuity-54"
+      ]
+    },
+    {
+      "pair": [
+        "blue",
+        "red"
+      ],
+      "groups": [
+        "continuity-55",
+        "continuity-6"
+      ]
+    },
+    {
+      "pair": [
+        "amber",
+        "red"
+      ],
+      "groups": [
+        "continuity-48",
+        "continuity-7"
+      ]
+    },
+    {
+      "pair": [
+        "amber",
+        "violet"
+      ],
+      "groups": [
+        "continuity-42",
+        "continuity-8"
+      ]
+    },
+    {
+      "pair": [
+        "cyan",
+        "green"
+      ],
+      "groups": [
+        "continuity-43",
+        "continuity-9"
+      ]
+    },
+    {
+      "pair": [
+        "violet",
+        "white"
+      ],
+      "groups": [
+        "continuity-10",
+        "continuity-44"
+      ]
+    },
+    {
+      "pair": [
+        "green",
+        "orange"
+      ],
+      "groups": [
+        "continuity-11",
+        "continuity-45"
+      ]
+    },
+    {
+      "pair": [
+        "blue",
+        "white"
+      ],
+      "groups": [
+        "continuity-12",
+        "continuity-46"
+      ]
+    },
+    {
+      "pair": [
+        "orange",
+        "red"
+      ],
+      "groups": [
+        "continuity-13",
+        "continuity-47"
+      ]
+    },
+    {
+      "pair": [
+        "amber",
+        "blue"
+      ],
+      "groups": [
+        "continuity-14",
+        "continuity-40"
+      ]
+    },
+    {
+      "pair": [
+        "cyan",
+        "red"
+      ],
+      "groups": [
+        "continuity-15",
+        "continuity-41"
+      ]
+    },
+    {
+      "pair": [
+        "amber",
+        "green"
+      ],
+      "groups": [
+        "continuity-16",
+        "continuity-35"
+      ]
+    },
+    {
+      "pair": [
+        "cyan",
+        "white"
+      ],
+      "groups": [
+        "continuity-17",
+        "continuity-36"
+      ]
+    },
+    {
+      "pair": [
+        "orange",
+        "violet"
+      ],
+      "groups": [
+        "continuity-18",
+        "continuity-37"
+      ]
+    },
+    {
+      "pair": [
+        "blue",
+        "green"
+      ],
+      "groups": [
+        "continuity-19",
+        "continuity-38"
+      ]
+    },
+    {
+      "pair": [
+        "red",
+        "white"
+      ],
+      "groups": [
+        "continuity-20",
+        "continuity-39"
+      ]
+    },
+    {
+      "pair": [
+        "amber",
+        "orange"
+      ],
+      "groups": [
+        "continuity-21",
+        "continuity-32"
+      ]
+    },
+    {
+      "pair": [
+        "blue",
+        "cyan"
+      ],
+      "groups": [
+        "continuity-22",
+        "continuity-33"
+      ]
+    },
+    {
+      "pair": [
+        "red",
+        "violet"
+      ],
+      "groups": [
+        "continuity-23",
+        "continuity-34"
+      ]
+    },
+    {
+      "pair": [
+        "amber",
+        "white"
+      ],
+      "groups": [
+        "continuity-24",
+        "continuity-28"
+      ]
+    },
+    {
+      "pair": [
+        "cyan",
+        "orange"
+      ],
+      "groups": [
+        "continuity-25",
+        "continuity-29"
+      ]
+    },
+    {
+      "pair": [
+        "blue",
+        "violet"
+      ],
+      "groups": [
+        "continuity-26",
+        "continuity-30"
+      ]
+    },
+    {
+      "pair": [
+        "green",
+        "red"
+      ],
+      "groups": [
+        "continuity-27",
+        "continuity-31"
+      ]
+    }
+  ],
+  "oracle_correct": [
+    448,
+    448,
+    672
+  ],
+  "original_git_blob": "3a7beda4e13a05a917a7dc3612b5a67d692a2020",
+  "negative_fixtures_rejected": 4
+}
