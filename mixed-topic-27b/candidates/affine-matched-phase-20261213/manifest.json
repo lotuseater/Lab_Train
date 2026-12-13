@@ -38,13 +38,13 @@
   "source_files": [
     {
       "path": "METRICS.json",
-      "git_blob_sha1": "d60f7514788ec5f788665aab81568829466aa9b0",
-      "size_bytes": 3765
+      "git_blob_sha1": "c7f7e7dcaf72442d496ce8220b5936ed2c526043",
+      "size_bytes": 4193
     },
     {
       "path": "README.md",
-      "git_blob_sha1": "3a66075c6372758c7c5938e719bc533a6f8cc995",
-      "size_bytes": 7741
+      "git_blob_sha1": "1d4b12902c89f2766faed64211050306c204e912",
+      "size_bytes": 8081
     },
     {
       "path": "generate.cjs",
@@ -53,8 +53,8 @@
     },
     {
       "path": "test_verify.cjs",
-      "git_blob_sha1": "adcd0a3f6193b92c8cd3200f6e9d9c211015bbe4",
-      "size_bytes": 4903
+      "git_blob_sha1": "724b46ebf293518ccaff87c3fa7441c7c43fb02b",
+      "size_bytes": 5025
     },
     {
       "path": "train.jsonl",
@@ -63,26 +63,28 @@
     },
     {
       "path": "verify.cjs",
-      "git_blob_sha1": "d459a6e98fbf64ac3bcf4703d0f1fe6e4f3a078b",
-      "size_bytes": 8486
+      "git_blob_sha1": "bc3a72e1983cda4ca40d22d8ae8947eeecc6f092",
+      "size_bytes": 8749
     }
   ],
   "tests": {
     "exact_reproducibility": "byte_equal",
     "independent_bigint_labels_and_traces": "512/512",
     "matched_set_constraints": "64/64",
-    "test_assertions": "24/24",
+    "test_assertions": "25/25",
     "runtime": "isolated_source-exact_V8",
     "node_suite": "not_run",
     "native_runtime": "not_run",
     "protected_eval_overlap": "not_checked",
-    "exact_numeric_inputs_overlap_previous_affine": "0 shared out of 256 new and 192 earlier; prior panel not checked"
+    "exact_numeric_inputs_overlap_previous_affine": "0 shared out of 256 new and 192 earlier; prior panel not checked",
+    "conditional_edge_shortcut": "larger h at shifted edge predicts changed in31/64 pairs; opposite33/64; source-only"
   },
   "baseline_controls": {
     "same_signed_slope_and_starts_classifier": "64/128 binary chain-change labels (50%) by construction",
     "one_cent_threshold": "64/128 binary chain-change labels (50%)",
     "exact_prompt_grammar_integer_oracle": "512/512 exact original answers",
-    "scope": "deterministic train-only source construction, NOT a model or heldout population"
+    "scope": "deterministic train-only source construction, NOT a model or heldout population",
+    "higher_shifted_h": "31/64 matched sets (48.44%); train-only heuristic"
   },
   "non_leakage_claims": [
     "No original sealed panel, S5, Memory200, FAN or Reason2B saved answers were accessed to generate rows.",
