@@ -1,0 +1,48 @@
+# Execute only the public, read-only candidate census regression. No GPU, pod or Lab API.
+name: Candidate auditor source regression
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/candidate-auditor.yml'
+      - 'tools/audit_candidate_prompts.py'
+      - 'tools/tests/test_audit_candidate_prompts.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/candidate-auditor.yml'
+      - 'tools/audit_candidate_prompts.py'
+      - 'tools/tests/test_audit_candidate_prompts.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: candidate-auditor-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  auditor-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read-only checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 / Node 24
+        with:
+          persist-credentials: false
+      - name: Python version
+        run: python3 --version
+      - name: Existing 21-method candidate auditor suite
+        run: python3 -B -m unittest discover -s tools/tests -p 'test_audit_candidate_prompts.py' -v
+      - name: Compile source and tests without writing pyc
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 - <<'PY'
+          import ast
+          from pathlib import Path
+          for path in ('tools/audit_candidate_prompts.py', 'tools/tests/test_audit_candidate_prompts.py'):
+              ast.parse(Path(path).read_text(encoding='utf-8'), filename=path)
+          print('source_parse=ok')
+          PY
