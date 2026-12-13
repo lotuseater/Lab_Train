@@ -1,0 +1,54 @@
+{
+  "schema": "lab.values-authored-extension-manifest.v1",
+  "stage_id": "principled-reasoning-20261213",
+  "status": "candidate_not_admitted",
+  "dataset": "values-principled-reasoning-20261213",
+  "parent": "values-independent-reasoning-20261213",
+  "new_rows": 120,
+  "new_cases": 60,
+  "new_local_groups": 57,
+  "output_rows": 1056,
+  "output_cases": 528,
+  "output_groups": 324,
+  "output_values_git_blob_sha1": "5c2962b715e0153dd435a77d8aa13a276d32527a",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "ef8f3882822c0cd85a84a75cd15c5a8c1c7ce2c1",
+      "bytes": 3435
+    },
+    {
+      "path": "policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "3121bf145966c17f8867eac35ca7cdb8b2741193",
+      "bytes": 4452
+    },
+    {
+      "path": "checks.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "15071691afc69d602fcc15899379b34df55f533b",
+      "bytes": 4324
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "4307ed23c6f8eddd7cf88f7f406ac180eb96ed0d",
+      "bytes": 5170
+    },
+    {
+      "path": "train/principled.jsonl",
+      "role": "training",
+      "git_blob_sha1": "e9e28c0c7c8dbe858a77fec126ea0f99f40dbae1",
+      "bytes": 81508,
+      "rows": 70
+    },
+    {
+      "path": "train/philosophy-and-design.jsonl",
+      "role": "training",
+      "git_blob_sha1": "7c587bd86c4c6d037791b5a0e404da2eed2ec922",
+      "bytes": 57007,
+      "rows": 50
+    }
+  ]
+}

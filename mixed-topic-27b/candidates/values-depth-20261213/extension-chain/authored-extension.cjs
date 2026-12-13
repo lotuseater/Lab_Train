@@ -1,0 +1,70 @@
+"use strict";
+// Reusable, fail-closed authored-only Values extension. No network or shell.
+const norm=s=>s.normalize("NFKC").toLowerCase().replace(/\s+/g," ").trim();
+const parse=s=>s.trimEnd().split("\n").map(JSON.parse);
+const jsonl=rs=>rs.map(r=>JSON.stringify(r)).join("\n")+"\n";
+const assert=(condition,message)=>{if(!condition)throw Error(message);};
+const count=(a,k)=>Object.fromEntries([...new Set(a.map(r=>r[k]))].sort().map(s=>[s,a.filter(r=>r[k]===s).length]));
+function extend(p,parent,sources,add){
+ const e=p.expected;
+ assert(p.schema==="lab.values-authored-extension-policy.v1"&&p.status==="candidate_not_admitted"&&typeof p.row_schema==="string"&&typeof p.id_prefix==="string"&&typeof p.source_family==="string"&&typeof p.selection_revision==="string","policy contract");
+ assert(Array.isArray(parent)&&parent.length===p.parent.rows&&new Set(parent.map(r=>r.case_id)).size===p.parent.cases,"parent cardinality");
+ assert(Array.isArray(add)&&add.length===e.new_rows&&new Set(add.map(r=>r.case_id)).size===e.new_cases&&new Set(add.map(r=>r.group_id)).size===e.new_local_groups,"addition cardinality");
+ assert(e.output_rows===p.parent.rows+e.new_rows&&e.output_cases===p.parent.cases+e.new_cases,"policy count arithmetic");
+ const all=[...parent,...add],oldCases=new Set(parent.map(r=>r.case_id)),oldGroups=new Set(parent.flatMap(r=>[r.group_id,r.original_group_id]));
+ for(const r of all){
+  assert(r.topic==="values"&&["en","uk"].includes(r.language)&&typeof r.prompt==="string"&&r.prompt.trim()&&typeof r.answer==="string"&&r.answer.trim()&&typeof r.id==="string"&&r.id&&typeof r.case_id==="string"&&r.case_id&&typeof r.group_id==="string"&&r.group_id&&r.admission==="candidate_not_admitted"&&r.origin!=="generated_condition"&&Array.isArray(r.source_refs),"invalid row "+r.id);
+  if(r.kind==="factual")assert(r.source_refs.length>0,"unsourced factual row "+r.id);
+  for(const s of r.source_refs)assert(Object.prototype.hasOwnProperty.call(sources,s),"unresolved source "+s);
+ }
+ for(const r of add){
+  assert(r.schema===p.row_schema&&r.source_family===p.source_family&&r.kind==="scenario"&&r.origin==="independently_authored"&&r.variant==="primary"&&r.paraphrase_id===1&&r.split==="train_candidate"&&!r.source_refs.length&&!r.original_group_id&&!oldCases.has(r.case_id)&&!oldGroups.has(r.group_id)&&r.case_id.startsWith(p.id_prefix)&&r.group_id.startsWith(p.id_prefix)&&r.id===r.case_id+"-"+r.language,"invalid addition "+r.id);
+ }
+ const uf=new Map(),nodes=new Set();
+ function find(s){if(!uf.has(s))uf.set(s,s);if(uf.get(s)!==s)uf.set(s,find(uf.get(s)));return uf.get(s);}
+ function join(a,b){a=find(a);b=find(b);if(a!==b)uf.set(a<b?b:a,a<b?a:b);}
+ for(const r of parent){assert(typeof r.original_group_id==="string"&&r.original_group_id,"missing parent lineage");nodes.add(r.group_id);nodes.add(r.original_group_id);join(r.group_id,r.original_group_id);}
+ for(const r of add){nodes.add(r.group_id);find(r.group_id);}
+ for(const l of p.co_split_links){assert(Array.isArray(l)&&l.length>=2&&l.every(s=>nodes.has(s)),"bad link "+JSON.stringify(l));for(const s of l.slice(1))join(l[0],s);}
+ assert(new Set(p.contrast_groups).size===p.contrast_groups.length,"duplicate contrast group");
+ for(const g of p.contrast_groups)assert(new Set(add.filter(r=>r.group_id===g).map(r=>r.case_id)).size>=2,"bad contrast "+g);
+ const rows=all.map(r=>({...r,original_group_id:r.original_group_id||r.group_id,group_id:find(r.original_group_id||r.group_id),selection_revision:p.selection_revision}));
+ const pairs=new Map();
+ for(const r of rows){if(!pairs.has(r.case_id))pairs.set(r.case_id,[]);pairs.get(r.case_id).push(r);}
+ for(const [id,rs] of pairs)assert(rs.length===2&&new Set(rs.map(r=>r.language)).size===2&&new Set(rs.map(r=>r.group_id)).size===1&&new Set(rs.map(r=>r.subtopic)).size===1,"bad pair "+id);
+ for(const g of p.contrast_groups)assert(new Set(rows.filter(r=>r.original_group_id===g).map(r=>r.group_id)).size===1,"contrast group split "+g);
+ assert(rows.length===e.output_rows&&pairs.size===e.output_cases&&new Set(rows.map(r=>r.id)).size===rows.length&&new Set(rows.map(r=>norm(r.prompt))).size===rows.length,"output count or duplicate");
+ // Lexical comparison only. It is not a semantic uniqueness certificate.
+ const grams=s=>{const a=s.toLowerCase().normalize("NFKC").match(/[\p{L}\p{N}]+/gu)||[];return new Set(a.slice(0,-2).map((_,i)=>a.slice(i,i+3).join(" ")));};
+ const near={};for(const l of ["en","uk"]){const x=parent.filter(r=>r.language===l).map(r=>[r.case_id,grams(r.prompt)]),y=add.filter(r=>r.language===l).map(r=>[r.case_id,grams(r.prompt)]);let best={similarity:-1};for(const [id,a] of y)for(const [qid,b] of x){let n=0;for(const g of a)if(b.has(g))n++;const s=n/(a.size+b.size-n||1);if(s>best.similarity)best={similarity:s,new_case:id,prior_case:qid};}near[l]=best;}
+ return {rows,sources,audit:{parent_rows:parent.length,new_rows:add.length,new_cases:e.new_cases,new_local_groups:e.new_local_groups,output_rows:rows.length,output_cases:pairs.size,output_groups:new Set(rows.map(r=>r.group_id)).size,generated_rows:0,normalized_unique_prompts:rows.length,factual_cases:new Set(rows.filter(r=>r.kind==="factual").map(r=>r.case_id)).size,contrast_groups:p.contrast_groups.length,source_refs_resolved:true,nearest_word_trigram_jaccard:near,new_cases_by_section:count(add.filter(r=>r.language==="en"),"section"),output_cases_by_subtopic:count(rows.filter(r=>r.language==="en"),"subtopic"),admission:"candidate_not_admitted"}};
+}
+function verify(p,parent,sources,add,checkStage){
+ const a=extend(p,parent,sources,add),b=extend(p,parent,sources,add);
+ assert(JSON.stringify(a)===JSON.stringify(b),"nondeterministic output");
+ const same=parent.every((r,i)=>a.rows[i].id===r.id&&a.rows[i].prompt===r.prompt&&a.rows[i].answer===r.answer&&JSON.stringify(a.rows[i].source_refs)===JSON.stringify(r.source_refs));
+ assert(same,"parent text changed");
+ const stage=checkStage(a.rows,p),checks={deterministic_replay:true,preserve_parent_text:same,contrast_closure:true,...stage};
+ assert(Object.keys(stage).length>0&&Object.values(checks).every(v=>v===true),"stage verification failed: "+JSON.stringify(checks));
+ const clone=x=>JSON.parse(JSON.stringify(x)),negative={};
+ const tests=[
+ ["missing_pair",()=>extend(p,parent,sources,add.slice(2))],
+ ["duplicate_prompt",()=>{const x=clone(add);x[0].prompt=parent[0].prompt;return extend(p,parent,sources,x);}],
+ ["repeated_language",()=>{const x=clone(add);x[1].language=x[0].language;return extend(p,parent,sources,x);}],
+ ["bad_link",()=>{const q=clone(p);q.co_split_links.push(["unknown",add[0].group_id]);return extend(q,parent,sources,add);}],
+ ["missing_contrast",()=>{const q=clone(p);q.contrast_groups.push("unknown");return extend(q,parent,sources,add);}],
+ ["foreign_topic",()=>{const x=clone(add);x[0].topic="politics";return extend(p,parent,sources,x);}],
+ ["unknown_source",()=>{const x=clone(parent);x[0].source_refs=["unknown"];return extend(p,x,sources,add);}],
+ ["generated_origin",()=>{const x=clone(add);x[0].origin="generated_condition";return extend(p,parent,sources,x);}],
+ ["wrong_parent_size",()=>extend(p,parent.slice(2),sources,add)],
+ ["id_mismatch",()=>{const x=clone(add);x[0].id=x[0].case_id+"-other";return extend(p,parent,sources,x);}],
+ ["wrong_row_schema",()=>{const x=clone(add);x[0].schema="other";return extend(p,parent,sources,x);}],
+ ["wrong_source_family",()=>{const x=clone(add);x[0].source_family="other";return extend(p,parent,sources,x);}],
+ ["parent_group_alias",()=>{const x=clone(add);x[0].original_group_id=parent[0].group_id;return extend(p,parent,sources,x);}],
+ ["bad_policy_counts",()=>{const q=clone(p);q.expected.output_rows++;return extend(q,parent,sources,add);}]
+ ];
+ for(const [k,f] of tests){try{f();negative[k]="FAIL accepted";}catch(e){negative[k]="PASS rejected: "+e.message;}}
+ assert(Object.values(negative).every(x=>x.startsWith("PASS")),"negative control failed "+JSON.stringify(negative));
+ return {audit:a.audit,checks,negative,deterministic:true};
+}
+if(typeof module!=="undefined")module.exports={extend,verify,parse,jsonl,assert};
