@@ -1,0 +1,749 @@
+{
+  "checks": 96548,
+  "rows": [
+    {
+      "K": 64,
+      "N": 256,
+      "B": 64,
+      "lag": 8,
+      "total": 1536,
+      "known": 839,
+      "unknown": 697,
+      "backingBytes": 1536,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 839,
+          "unknownAnswered": 697
+        },
+        "perkey": {
+          "answered": 1533,
+          "correct": 1533,
+          "knownAnswered": 837,
+          "unknownAnswered": 696
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 839,
+          "unknownAnswered": 697
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 256,
+      "B": 64,
+      "lag": 64,
+      "total": 1536,
+      "known": 856,
+      "unknown": 680,
+      "backingBytes": 1536,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 856,
+          "unknownAnswered": 680
+        },
+        "perkey": {
+          "answered": 1289,
+          "correct": 1289,
+          "knownAnswered": 680,
+          "unknownAnswered": 609
+        },
+        "hybrid": {
+          "answered": 1423,
+          "correct": 1423,
+          "knownAnswered": 763,
+          "unknownAnswered": 660
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 256,
+      "B": 64,
+      "lag": 512,
+      "total": 1536,
+      "known": 0,
+      "unknown": 1536,
+      "backingBytes": 1536,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 507,
+          "correct": 507,
+          "knownAnswered": 0,
+          "unknownAnswered": 507
+        },
+        "perkey": {
+          "answered": 555,
+          "correct": 555,
+          "knownAnswered": 0,
+          "unknownAnswered": 555
+        },
+        "hybrid": {
+          "answered": 532,
+          "correct": 532,
+          "knownAnswered": 0,
+          "unknownAnswered": 532
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 256,
+      "B": 256,
+      "lag": 8,
+      "total": 1536,
+      "known": 908,
+      "unknown": 628,
+      "backingBytes": 4608,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 908,
+          "unknownAnswered": 628
+        },
+        "perkey": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 908,
+          "unknownAnswered": 628
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 908,
+          "unknownAnswered": 628
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 256,
+      "B": 256,
+      "lag": 64,
+      "total": 1536,
+      "known": 928,
+      "unknown": 608,
+      "backingBytes": 4608,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 928,
+          "unknownAnswered": 608
+        },
+        "perkey": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 928,
+          "unknownAnswered": 608
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 928,
+          "unknownAnswered": 608
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 256,
+      "B": 256,
+      "lag": 512,
+      "total": 1536,
+      "known": 0,
+      "unknown": 1536,
+      "backingBytes": 4608,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 0,
+          "unknownAnswered": 1536
+        },
+        "perkey": {
+          "answered": 1260,
+          "correct": 1260,
+          "knownAnswered": 0,
+          "unknownAnswered": 1260
+        },
+        "hybrid": {
+          "answered": 1412,
+          "correct": 1412,
+          "knownAnswered": 0,
+          "unknownAnswered": 1412
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 2048,
+      "B": 64,
+      "lag": 8,
+      "total": 1536,
+      "known": 905,
+      "unknown": 631,
+      "backingBytes": 1536,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 905,
+          "unknownAnswered": 631
+        },
+        "perkey": {
+          "answered": 1531,
+          "correct": 1531,
+          "knownAnswered": 900,
+          "unknownAnswered": 631
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 905,
+          "unknownAnswered": 631
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 2048,
+      "B": 64,
+      "lag": 64,
+      "total": 1536,
+      "known": 870,
+      "unknown": 666,
+      "backingBytes": 1536,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 870,
+          "unknownAnswered": 666
+        },
+        "perkey": {
+          "answered": 1335,
+          "correct": 1335,
+          "knownAnswered": 711,
+          "unknownAnswered": 624
+        },
+        "hybrid": {
+          "answered": 1452,
+          "correct": 1452,
+          "knownAnswered": 793,
+          "unknownAnswered": 659
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 2048,
+      "B": 64,
+      "lag": 512,
+      "total": 1536,
+      "known": 968,
+      "unknown": 568,
+      "backingBytes": 1536,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 386,
+          "correct": 386,
+          "knownAnswered": 1,
+          "unknownAnswered": 385
+        },
+        "perkey": {
+          "answered": 426,
+          "correct": 426,
+          "knownAnswered": 39,
+          "unknownAnswered": 387
+        },
+        "hybrid": {
+          "answered": 403,
+          "correct": 403,
+          "knownAnswered": 18,
+          "unknownAnswered": 385
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 2048,
+      "B": 256,
+      "lag": 8,
+      "total": 1536,
+      "known": 931,
+      "unknown": 605,
+      "backingBytes": 4608,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 931,
+          "unknownAnswered": 605
+        },
+        "perkey": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 931,
+          "unknownAnswered": 605
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 931,
+          "unknownAnswered": 605
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 2048,
+      "B": 256,
+      "lag": 64,
+      "total": 1536,
+      "known": 943,
+      "unknown": 593,
+      "backingBytes": 4608,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 943,
+          "unknownAnswered": 593
+        },
+        "perkey": {
+          "answered": 1532,
+          "correct": 1532,
+          "knownAnswered": 941,
+          "unknownAnswered": 591
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 943,
+          "unknownAnswered": 593
+        }
+      }
+    },
+    {
+      "K": 64,
+      "N": 2048,
+      "B": 256,
+      "lag": 512,
+      "total": 1536,
+      "known": 852,
+      "unknown": 684,
+      "backingBytes": 4608,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 478,
+          "correct": 478,
+          "knownAnswered": 68,
+          "unknownAnswered": 410
+        },
+        "perkey": {
+          "answered": 618,
+          "correct": 618,
+          "knownAnswered": 186,
+          "unknownAnswered": 432
+        },
+        "hybrid": {
+          "answered": 549,
+          "correct": 549,
+          "knownAnswered": 126,
+          "unknownAnswered": 423
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 256,
+      "B": 64,
+      "lag": 8,
+      "total": 1536,
+      "known": 539,
+      "unknown": 997,
+      "backingBytes": 5120,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 539,
+          "unknownAnswered": 997
+        },
+        "perkey": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 539,
+          "unknownAnswered": 997
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 539,
+          "unknownAnswered": 997
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 256,
+      "B": 64,
+      "lag": 64,
+      "total": 1536,
+      "known": 480,
+      "unknown": 1056,
+      "backingBytes": 5120,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 480,
+          "unknownAnswered": 1056
+        },
+        "perkey": {
+          "answered": 1494,
+          "correct": 1494,
+          "knownAnswered": 455,
+          "unknownAnswered": 1039
+        },
+        "hybrid": {
+          "answered": 1527,
+          "correct": 1527,
+          "knownAnswered": 477,
+          "unknownAnswered": 1050
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 256,
+      "B": 64,
+      "lag": 512,
+      "total": 1536,
+      "known": 0,
+      "unknown": 1536,
+      "backingBytes": 5120,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1259,
+          "correct": 1259,
+          "knownAnswered": 0,
+          "unknownAnswered": 1259
+        },
+        "perkey": {
+          "answered": 1256,
+          "correct": 1256,
+          "knownAnswered": 0,
+          "unknownAnswered": 1256
+        },
+        "hybrid": {
+          "answered": 1266,
+          "correct": 1266,
+          "knownAnswered": 0,
+          "unknownAnswered": 1266
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 256,
+      "B": 256,
+      "lag": 8,
+      "total": 1536,
+      "known": 572,
+      "unknown": 964,
+      "backingBytes": 8192,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 572,
+          "unknownAnswered": 964
+        },
+        "perkey": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 572,
+          "unknownAnswered": 964
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 572,
+          "unknownAnswered": 964
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 256,
+      "B": 256,
+      "lag": 64,
+      "total": 1536,
+      "known": 514,
+      "unknown": 1022,
+      "backingBytes": 8192,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 514,
+          "unknownAnswered": 1022
+        },
+        "perkey": {
+          "answered": 1531,
+          "correct": 1531,
+          "knownAnswered": 513,
+          "unknownAnswered": 1018
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 514,
+          "unknownAnswered": 1022
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 256,
+      "B": 256,
+      "lag": 512,
+      "total": 1536,
+      "known": 0,
+      "unknown": 1536,
+      "backingBytes": 8192,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 0,
+          "unknownAnswered": 1536
+        },
+        "perkey": {
+          "answered": 1412,
+          "correct": 1412,
+          "knownAnswered": 0,
+          "unknownAnswered": 1412
+        },
+        "hybrid": {
+          "answered": 1502,
+          "correct": 1502,
+          "knownAnswered": 0,
+          "unknownAnswered": 1502
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 2048,
+      "B": 64,
+      "lag": 8,
+      "total": 1536,
+      "known": 862,
+      "unknown": 674,
+      "backingBytes": 5120,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 862,
+          "unknownAnswered": 674
+        },
+        "perkey": {
+          "answered": 1533,
+          "correct": 1533,
+          "knownAnswered": 861,
+          "unknownAnswered": 672
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 862,
+          "unknownAnswered": 674
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 2048,
+      "B": 64,
+      "lag": 64,
+      "total": 1536,
+      "known": 866,
+      "unknown": 670,
+      "backingBytes": 5120,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 866,
+          "unknownAnswered": 670
+        },
+        "perkey": {
+          "answered": 1513,
+          "correct": 1513,
+          "knownAnswered": 847,
+          "unknownAnswered": 666
+        },
+        "hybrid": {
+          "answered": 1528,
+          "correct": 1528,
+          "knownAnswered": 861,
+          "unknownAnswered": 667
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 2048,
+      "B": 64,
+      "lag": 512,
+      "total": 1536,
+      "known": 912,
+      "unknown": 624,
+      "backingBytes": 5120,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 962,
+          "correct": 962,
+          "knownAnswered": 474,
+          "unknownAnswered": 488
+        },
+        "perkey": {
+          "answered": 935,
+          "correct": 935,
+          "knownAnswered": 444,
+          "unknownAnswered": 491
+        },
+        "hybrid": {
+          "answered": 997,
+          "correct": 997,
+          "knownAnswered": 492,
+          "unknownAnswered": 505
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 2048,
+      "B": 256,
+      "lag": 8,
+      "total": 1536,
+      "known": 953,
+      "unknown": 583,
+      "backingBytes": 8192,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 953,
+          "unknownAnswered": 583
+        },
+        "perkey": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 953,
+          "unknownAnswered": 583
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 953,
+          "unknownAnswered": 583
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 2048,
+      "B": 256,
+      "lag": 64,
+      "total": 1536,
+      "known": 925,
+      "unknown": 611,
+      "backingBytes": 8192,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 925,
+          "unknownAnswered": 611
+        },
+        "perkey": {
+          "answered": 1515,
+          "correct": 1515,
+          "knownAnswered": 906,
+          "unknownAnswered": 609
+        },
+        "hybrid": {
+          "answered": 1536,
+          "correct": 1536,
+          "knownAnswered": 925,
+          "unknownAnswered": 611
+        }
+      }
+    },
+    {
+      "K": 512,
+      "N": 2048,
+      "B": 256,
+      "lag": 512,
+      "total": 1536,
+      "known": 907,
+      "unknown": 629,
+      "backingBytes": 8192,
+      "scalarCounterBytesExcluded": 8,
+      "arms": {
+        "global": {
+          "answered": 1289,
+          "correct": 1289,
+          "knownAnswered": 697,
+          "unknownAnswered": 592
+        },
+        "perkey": {
+          "answered": 1238,
+          "correct": 1238,
+          "knownAnswered": 683,
+          "unknownAnswered": 555
+        },
+        "hybrid": {
+          "answered": 1274,
+          "correct": 1274,
+          "knownAnswered": 688,
+          "unknownAnswered": 586
+        }
+      }
+    }
+  ]
+}
