@@ -1,0 +1,53 @@
+{
+  "schema": "lab.values-independent-reasoning-manifest.v1",
+  "status": "candidate_not_admitted",
+  "dataset": "values-independent-reasoning-20261213",
+  "parent": "values-judgment-20261213",
+  "new_rows": 128,
+  "new_cases": 64,
+  "new_local_groups": 58,
+  "output_rows": 936,
+  "output_cases": 468,
+  "output_groups": 299,
+  "output_values_git_blob_sha1": "f74b24a5f8c298b7c69aea28b4b9d4cde12649fc",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "611bc837641a77ad2a0a6db9162d27f0358cdd84",
+      "bytes": 3469
+    },
+    {
+      "path": "reasoning-policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "2257755000a3d08cc07df89f86ca317a512db86c",
+      "bytes": 4298
+    },
+    {
+      "path": "extend-reasoning.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "cac12b96e0b93d9c8162794a61871769a9a5acac",
+      "bytes": 11409
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "e1b9b11723520120d6e38e80a164c9588cde1eeb",
+      "bytes": 4069
+    },
+    {
+      "path": "train/reasoning.jsonl",
+      "role": "training",
+      "git_blob_sha1": "f27d94451df1e6fa55cb4e991bdba3f08088901b",
+      "bytes": 99553,
+      "rows": 88
+    },
+    {
+      "path": "train/creative-and-care.jsonl",
+      "role": "training",
+      "git_blob_sha1": "3fe0e386a7c8f2fed5767847a414d638a1884d6d",
+      "bytes": 45996,
+      "rows": 40
+    }
+  ]
+}
