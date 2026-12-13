@@ -1,0 +1,183 @@
+{
+  "schema": "lab.values-judgment-selection.v1",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-complexity-20261213",
+    "rows": 696,
+    "cases": 348,
+    "values_jsonl_git_blob_sha1": "cc841421fa50fd4e8d6d3d9a1c3e9c47806a204d",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "inputs": [
+    {
+      "path": "train/judgment.jsonl",
+      "git_blob_sha1": "43382905415b07eac4607239b5708a87326ea21a",
+      "rows": 82
+    },
+    {
+      "path": "train/philosophy-creative.jsonl",
+      "git_blob_sha1": "4102a3832321a579337f913949eadc8cf7578b49",
+      "rows": 30
+    }
+  ],
+  "expected": {
+    "new_rows": 112,
+    "new_cases": 56,
+    "new_local_groups": 53,
+    "output_rows": 808,
+    "output_cases": 404
+  },
+  "contrast_groups": [
+    "vp26j-art-terms",
+    "vp26j-number-constraint",
+    "vp26j-price-truth"
+  ],
+  "co_split_links": [
+    [
+      "vp26j-witness-risk",
+      "vp26z-courage-without-solo",
+      "vp26i-protection-abuse-witness"
+    ],
+    [
+      "vp26j-own-advantage",
+      "vp26j-property-duplicate-invoice"
+    ],
+    [
+      "vp26j-promise-withdraw",
+      "vp26x-free-association-exit",
+      "vp26z-freedom-promise-terms"
+    ],
+    [
+      "vp26j-truth-source-conflict",
+      "vp26x-truth-two-opinions",
+      "vp26j-knowledge-testimony"
+    ],
+    [
+      "vp26j-truth-denominator-unknown",
+      "vp26v3-evidence-16",
+      "vp26d-statistical-base-rate"
+    ],
+    [
+      "vp26j-truth-correlation-caution",
+      "vp26z-truth-competing-explanations"
+    ],
+    [
+      "vp26j-truth-claim-scope",
+      "vp26z-truth-material-completeness"
+    ],
+    [
+      "vp26j-equality-access-cost",
+      "vp26r-fair-selection"
+    ],
+    [
+      "vp26j-art-terms",
+      "vp26x-credit-labor",
+      "vp26v3-freedom-20"
+    ],
+    [
+      "vp26j-property-ambiguous-share",
+      "vp26x-ownership-communal-work"
+    ],
+    [
+      "vp26j-property-public-purpose",
+      "vp26v3-freedom-08"
+    ],
+    [
+      "vp26j-privacy-purpose",
+      "vp26v3-freedom-01"
+    ],
+    [
+      "vp26j-privacy-public-aggregate",
+      "vp26z-privacy-minimal-report"
+    ],
+    [
+      "vp26j-priority-risk-aversion",
+      "vp26z-priority-benefit-threshold",
+      "vp26x-prioritize-expected"
+    ],
+    [
+      "vp26j-priority-small-large",
+      "vp26j-values-not-checklist",
+      "vp26f-new-numbers-real-impact"
+    ],
+    [
+      "vp26j-accountability-decision-record",
+      "vp26j-intent-and-result"
+    ],
+    [
+      "vp26j-accountability-corrective-cost",
+      "vp26x-accountability-restitution"
+    ],
+    [
+      "vp26j-creative-palindrome",
+      "vp26j-creative-counterexample"
+    ],
+    [
+      "vp26j-creative-number-rule",
+      "vp26j-creative-conditional-logic"
+    ],
+    [
+      "vp26j-number-constraint",
+      "vp26z-creative-constrained-solution"
+    ],
+    [
+      "vp26j-ai-user-preference",
+      "vp26x-ai-do-not-impose"
+    ],
+    [
+      "vp26j-ai-conflicting-goals",
+      "vp26z-ai-avoid-blind-compliance"
+    ],
+    [
+      "vp26j-ai-repair-within-scope",
+      "vp26x-help-measure-benefit",
+      "vp26z-ai-defer-unneeded"
+    ],
+    [
+      "vp26j-ai-capability-handoff",
+      "vp26r-handoff-actual"
+    ],
+    [
+      "vp26j-ai-measurement-compare",
+      "vp26x-ai-missing-baseline",
+      "vp26j-ai-judgment-conditional"
+    ],
+    [
+      "vp26j-price-truth",
+      "vp26z-price-consent",
+      "vp26x-corporate-fair-price"
+    ],
+    [
+      "vp26j-equality-individual-evidence",
+      "vp26i-protection-family-aid-fairness"
+    ],
+    [
+      "vp26j-principle-roles",
+      "vp26r-review-conflict"
+    ],
+    [
+      "vp26j-future-person-agency",
+      "vp26x-informed-no"
+    ],
+    [
+      "vp26j-duty-to-clarify",
+      "vp26z-repair-measure-consequence",
+      "vp26d-correction-reach"
+    ],
+    [
+      "vp26j-right-to-change-mind",
+      "vp26f-new-consent-research-cost"
+    ]
+  ],
+  "review": {
+    "changed_language_rows": 24,
+    "changed_case_ids": 12,
+    "source_scope": "Hypothetical, formal and original creative tasks only; no new historical claims.",
+    "notes": "Self-review corrected unsupported premise, repeated tasks, cyclic wraparound, explicit survey assumptions and artifact completion. Closely related cases are co-split, not claimed semantically independent."
+  },
+  "rules": [
+    "The 808-row selection replaces its 696-row parent for this arm. Do not concatenate materialized revisions.",
+    "Public rows are not a blind evaluation set; preserve transitive group closure and treat creative reference answers as examples, not exclusive correct answers.",
+    "No rights, native model performance or admission established."
+  ]
+}
