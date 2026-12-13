@@ -79,7 +79,7 @@ jobs:
           else
             echo "Values focused candidate absent: no test required"
           fi
-      - name: Verify public Values depth supplement against materialized parent
+      - name: Verify public Values extension chain against materialized parents
         shell: bash
         run: |
           focused=mixed-topic-27b/candidates/values-focused-review-20261213
@@ -90,7 +90,23 @@ jobs:
             tmp=$(mktemp -d "${RUNNER_TEMP}/values-depth.XXXXXXXX")
             trap 'rm -rf -- "$tmp"' EXIT
             node "$focused/materialize-values.cjs" "$tmp/parent"
-            node "$depth/extend-values.cjs" --verify "$tmp/parent"
+            node "$depth/extend-values.cjs" "$tmp/parent" "$tmp/depth"
+            complexity="$depth/complexity-study"
+            judgment="$complexity/judgment-study"
+            reasoning="$depth/independent-reasoning-study"
+            if [[ -d "$complexity" ]]; then
+              node "$complexity/extend-complexity.cjs" "$tmp/depth" "$tmp/complexity"
+            fi
+            if [[ -d "$judgment" ]]; then
+              test -f "$tmp/complexity/values.jsonl"
+              node "$judgment/extend-judgment.cjs" "$tmp/complexity" "$tmp/judgment"
+            fi
+            if [[ -d "$reasoning" ]]; then
+              test -f "$tmp/judgment/values.jsonl"
+              node "$reasoning/extend-reasoning.cjs" "$tmp/judgment" "$tmp/reasoning"
+              expected=$(node -e 'process.stdout.write(require("./"+process.argv[1]+"/manifest.json").output_values_git_blob_sha1)' "$reasoning")
+              test "$(git hash-object "$tmp/reasoning/values.jsonl")" = "$expected"
+            fi
           else
             echo "Values depth candidate absent: no test required"
           fi
