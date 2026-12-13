@@ -4,6 +4,7 @@ from __future__ import annotations
 from collections import Counter
 import hashlib
 import json
+import math
 from pathlib import Path
 import tempfile
 import unittest
@@ -18,7 +19,7 @@ class SecondFactMixTests(unittest.TestCase):
         self.assertEqual(bank, b.anchor_tsv(0))
         self.assertEqual(len(bank.splitlines()), 601)
         self.assertEqual(hashlib.sha256(bank).hexdigest(),
-                         "7ff06634c48458bb95e2ba87d038266a403d44cd0450d668b889b3f432f7c930")
+                         "6132184cff7e57c66d4aa884f9d21f7ef17e2d37b60fcdcba04fbe9d956dcc62")
 
     def test_balanced_fact_assignments_per_batch_and_attribute(self):
         for seed in (0, 1, 2):
@@ -33,6 +34,25 @@ class SecondFactMixTests(unittest.TestCase):
                 matched = next(a for a in b.ATTRS if a[0] == x["attribute"])
                 self.assertIn(x["answer"], b.candidate_values(matched))
             self.assertTrue(all(x["entity"].startswith("Unit-") for x in facts))
+
+    def test_cross_attribute_shortcut_correlation_guard(self):
+        # A flat per-attribute class distribution alone is not enough.
+        # The prior plain FNV ordering was highly correlated between some
+        # attribute pairs (empirical MI > 0.7 nats); reject that shortcut.
+        for seed in (0, 1, 2):
+            by_entity = {}
+            for r in b.facts(seed):
+                by_entity.setdefault(r["entity"], {})[r["attribute"]] = int(r["answer"][-2:])
+            rows = list(by_entity.values())
+            for i, aa in enumerate(b.ATTRS):
+                for bb in b.ATTRS[i+1:]:
+                    observed = Counter((r[aa[0]], r[bb[0]]) for r in rows)
+                    # Each marginal is exactly 60/600 for every value.
+                    info_nats = sum((n / 600) * math.log(n * 100 / 600)
+                                    for n in observed.values())
+                    matching_code = sum(observed.get((v, v), 0) for v in range(10))
+                    self.assertLess(info_nats, 0.15, (seed, aa[0], bb[0], info_nats))
+                    self.assertLess(matching_code, 150, (seed, aa[0], bb[0], matching_code))
 
     def test_train_vs_heldout_templates_and_oracle(self):
         rows = list(b.records(0))
@@ -78,7 +98,7 @@ class SecondFactMixTests(unittest.TestCase):
                                  {x["entity"] for x in each[j]})
                 self.assertFalse({x["fact_id"] for x in each[i]} &
                                  {x["fact_id"] for x in each[j]})
-        self.assertEqual(b.hash64("hello"), 0xA430D84680AABD0B)
+        self.assertEqual(b.hash64("hello"), 0x16FE05A1C75BCD0F)
 
     def test_seed_range_is_rejected(self):
         for seed in (-1, 65536, "0", True):
