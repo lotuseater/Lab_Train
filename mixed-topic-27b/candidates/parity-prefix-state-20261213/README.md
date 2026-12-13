@@ -1,0 +1,19 @@
+# Derived parity-state supervision, public TRAIN candidate only
+
+13 Dec 2026 · PEER-CONTINUATION-2 · scope [Learning Lab #132](https://github.com/lotuseater/probabilistic-learning-lab/issues/132#issuecomment-7665377642).
+
+This is a **strictly derived auxiliary target representation**, not new questions, not a selected pack, and **not** the private or blind evaluation. It converts the already public [Lab_Train PR5](https://github.com/lotuseater/Lab_Train/pull/5) train-only parity candidate into step-by-step state labels for learning/research. The source set has 768 bilingual prompt rows representing 384 mathematical strings in 96 counterfactual/permutation groups. This directory adds **zero new mathematical identities** and no evaluation items. The source files are unchanged.
+
+Each output record contains one mathematical bit string, its two existing EN/UK source IDs, its unchanged group, all prefix parity bits (0 for even, 1 for odd), and the final parity label. Each label is computed only from input bits. It is a candidate auxiliary training target, **not an extra input feature at inference time**. An LLM-oriented renderer must preserve this distinction, choose a target format and verify tokenizer/loss masks before any fit; do not combine this with PR5 count-based worked targets as independent questions.
+
+## Reproduction and provenance
+
+At a pinned Lab_Train checkout, use `python3 generate.py --source ../parity-counterfactual-20261213/train-candidates.jsonl --out /path/to/new-output.jsonl`. It refuses any source whose *stored bytes* fail SHA-256 `b15f38fdefccad56b995e46f77f847c8dd0857b9db67dac9f1f4bf0f5e5dc96d`, rejects corrupted math, absent bilingual pairs, duplicate IDs, unbalanced/invalid groups, nontrain flags and unexpected lengths. It refuses to overwrite output. `python3 -m unittest -q test_generate.py` exercises eight positive/adversarial cases against the unchanged sibling PR5 input. For an isolated source checkout, set `LAB_TRAIN_PARITY_SOURCE=/absolute/path/to/train-candidates.jsonl` when testing.
+
+Output SHA-256: `54036c44d8ff73f8556aa2a0b9e8be03ae6a02e168755d0483a4bdd235be0fff`; stored UTF-8 bytes **182,736**; exactly **384 JSONL lines**. Expected Git blob IDs for local generated Python source `712f07e8d8ba305c6e5b63187578bc07bf476ba8`, target data `1c2fb521e41ccfc65214e408bf412ca9f89528ce`, test `12337b35df4eb889fc41781cb5b42549f0c46fcb`; validate against actual Git merge. The original PR5 stored source blob is `578d842d3753a2776f7b489f553293503e22004e`.
+
+## Scientific interpretation and limitations
+
+The companion actually executed local Torch pilot [Learning Lab PR327](https://github.com/lotuseater/probabilistic-learning-lab/pull/327) found raw-bit final-only 12-unit SiLU/FAN-style/activation-mix networks near 50% balanced accuracy, while models given ground-truth prefix state losses reached 100% on fresh synthetic lengths 9–60 in three seeds. This **does not** show that any specific nonlinear function is generally preferable. Prefix supervision provided roughly 22x additional target positions; it is not compute/target-matched, and these public source strings are not a blind benchmark. The selected history's FANformer pre-attention question remains separate.
+
+The existing Exp owner alone chooses/qualifies future pack composition, source rights, public/private evaluation disjointness, bilingual handling and actual model targets. Do not report these 384 derived records as 384 additional unique training questions, do not add them to the original immutable pack or native jobs, and do not copy private results into this public repo. No new native API requests or GPU experiments accompany this dataset. Future valid tests require private group-disjoint evaluation, matched updates, supervised target count, total processed tokens, actual CPU/GPU time and independent tasks outside parity.
