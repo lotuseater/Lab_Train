@@ -1,0 +1,54 @@
+{
+  "schema": "lab.cpp-contract-contrast.manifest.v1",
+  "status": "train_candidate_not_admitted",
+  "source": "original deterministic authored code and prompts, no external corpus",
+  "counts": {
+    "rows": 960,
+    "semantic_code_input_cases": 480,
+    "groups": 120,
+    "families": 5,
+    "groups_per_family": 24,
+    "by_language": {
+      "en": 480,
+      "uk": 480
+    },
+    "match": 480,
+    "mismatch": 480
+  },
+  "checks": {
+    "v8_arithmetic_assertions": 5641,
+    "exact_generator_replay": true,
+    "unique_ids": 960,
+    "unique_prompts": 960,
+    "compiled_cpp": {
+      "status": "PASS",
+      "semantic_cases": 480,
+      "executed_calls": 960,
+      "compiler": "GCC 14.2.0",
+      "sanitizer": "UBSan",
+      "node": "22.16.0",
+      "python": "3.13.5",
+      "elapsed_seconds": 3.25,
+      "maxrss_kib": 233860,
+      "negative_controls": [
+        "changed target refused",
+        "deleted row refused",
+        "appended duplicate refused"
+      ],
+      "scope": "isolated local container, exact Git blob matches; no native Lab run"
+    },
+    "cross_corpus_overlap": "not_checked",
+    "model_quality": "unmeasured"
+  },
+  "git_blobs": {
+    "generate.cjs": "60ad3923c653b9aabca85e990314cf99f8231d63",
+    "verify.py": "c9023e3ec3cef22ea173f4225c9b0910452ef49c",
+    "train.jsonl": "f66f2f99bb34cc7c5e62484acf2565dfbc47f81a",
+    "README.md": "4fc689baffcedd750704ada3e052fc4754dc0697"
+  },
+  "sha256": {
+    "generate.cjs": "b5cf2be9f329c9aba6e2ed4d4d75bccd4094c9d22524ea76b4ca87ce93853f3a",
+    "train.jsonl": "19c8c6720ad7b69fb7b65e9b4c04f09208308f1fc763be5ffc67931a2eae8001",
+    "verify.py": "2df39ea060efec450d382a0d26388f6d00075851b3d27112718c6a0b30975c62"
+  }
+}
