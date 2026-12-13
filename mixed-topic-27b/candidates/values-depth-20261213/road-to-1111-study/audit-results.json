@@ -1,0 +1,424 @@
+{
+  "status": "candidate_not_admitted",
+  "verified_preflight": {
+    "head": "b171ee295bcb66ad8c54f7a74a00a1c883d67e98",
+    "run_id": 49123546043,
+    "job_id": 151110058743
+  },
+  "output_blob": "c41eaea4006a6785f45d30fd81286b238e009706",
+  "rows": 2222,
+  "cases": 1111,
+  "groups": 710,
+  "positive": 84,
+  "checks": {
+    "deterministic_replay": true,
+    "preserve_parent_text": true,
+    "contrast_closure": true,
+    "numerical_target": true,
+    "authored_only": true,
+    "bilingual_totals": true,
+    "no_new_external_facts": true,
+    "cut_corner_independent_geometry": true,
+    "checkerboard_color_proof": true,
+    "partial_success_break_even": true,
+    "calibration_cancellation": true,
+    "conditional_probability": true,
+    "intersection_counts": true,
+    "toy_code_round_trip": true,
+    "ai-evidence-state-format_en": true,
+    "ai-inventory-exact-update_en": true,
+    "ai-meaningful-unknown-category_en": true,
+    "final-53-ai-exact-preserve-unknown_en": true,
+    "ai-actual-vs-requested_en": true,
+    "ai-complete-simple-request_en": true,
+    "creative-rhythm-variation-inversion_en": true,
+    "six_word_confirmation_en": true,
+    "four_word_question_en": true,
+    "three_five_words_en": true,
+    "eight_initials_en": true,
+    "melody_reversal_en": true,
+    "dual_rhythm_en": true,
+    "twelve_beat_fraction_en": true,
+    "patchwork_fraction_en": true,
+    "rotation_90_en": true,
+    "horizontal_not_vertical_en": true,
+    "five_letter_palindrome_en": true,
+    "permutation_list_en": true,
+    "toy_code_answer_en": true,
+    "graph_route_no_return_en": true,
+    "cut_corner_answer_en": true,
+    "domino_color_answer_en": true,
+    "periodic_pattern_en": true,
+    "distribution_constraints_en": true,
+    "calibration_group_answer_en": true,
+    "partial_success_threshold_en": true,
+    "unobserved_failure_bounds_en": true,
+    "union_bounds_en": true,
+    "unanswered_is_not_no_en": true,
+    "completion_intersection_en": true,
+    "conditional_probability_answer_en": true,
+    "repeat_probability_answer_en": true,
+    "code_constraints_en": true,
+    "sum_product_answer_en": true,
+    "ai-evidence-state-format_uk": true,
+    "ai-inventory-exact-update_uk": true,
+    "ai-meaningful-unknown-category_uk": true,
+    "final-53-ai-exact-preserve-unknown_uk": true,
+    "ai-actual-vs-requested_uk": true,
+    "ai-complete-simple-request_uk": true,
+    "creative-rhythm-variation-inversion_uk": true,
+    "six_word_confirmation_uk": true,
+    "four_word_question_uk": true,
+    "three_five_words_uk": true,
+    "eight_initials_uk": true,
+    "melody_reversal_uk": true,
+    "dual_rhythm_uk": true,
+    "twelve_beat_fraction_uk": true,
+    "patchwork_fraction_uk": true,
+    "rotation_90_uk": true,
+    "horizontal_not_vertical_uk": true,
+    "five_letter_palindrome_uk": true,
+    "permutation_list_uk": true,
+    "toy_code_answer_uk": true,
+    "graph_route_no_return_uk": true,
+    "cut_corner_answer_uk": true,
+    "domino_color_answer_uk": true,
+    "periodic_pattern_uk": true,
+    "distribution_constraints_uk": true,
+    "calibration_group_answer_uk": true,
+    "partial_success_threshold_uk": true,
+    "unobserved_failure_bounds_uk": true,
+    "union_bounds_uk": true,
+    "unanswered_is_not_no_uk": true,
+    "completion_intersection_uk": true,
+    "conditional_probability_answer_uk": true,
+    "repeat_probability_answer_uk": true,
+    "code_constraints_uk": true,
+    "sum_product_answer_uk": true
+  },
+  "negative": 14,
+  "negative_controls": {
+    "missing_pair": "PASS rejected: addition cardinality",
+    "duplicate_prompt": "PASS rejected: output count or duplicate",
+    "repeated_language": "PASS rejected: invalid addition vp26u-unspoken-boundary-uk",
+    "bad_link": "PASS rejected: bad link [\"unknown\",\"vp26u-unspoken-boundary\"]",
+    "missing_contrast": "PASS rejected: bad contrast unknown",
+    "foreign_topic": "PASS rejected: invalid row vp26u-unspoken-boundary-en",
+    "unknown_source": "PASS rejected: unresolved source unknown",
+    "generated_origin": "PASS rejected: invalid row vp26u-unspoken-boundary-en",
+    "wrong_parent_size": "PASS rejected: parent cardinality",
+    "id_mismatch": "PASS rejected: invalid addition vp26u-unspoken-boundary-other",
+    "wrong_row_schema": "PASS rejected: invalid addition vp26u-unspoken-boundary-en",
+    "wrong_source_family": "PASS rejected: invalid addition vp26u-unspoken-boundary-en",
+    "parent_group_alias": "PASS rejected: invalid addition vp26u-unspoken-boundary-en",
+    "bad_policy_counts": "PASS rejected: policy count arithmetic"
+  },
+  "exact_overlap": [],
+  "prior_reference_rows": 13024,
+  "by_subtopic": {
+    "accountability": 50,
+    "ai-values": 109,
+    "corporate-responsibility": 29,
+    "creativity": 253,
+    "equality": 61,
+    "freedom": 119,
+    "genocide": 12,
+    "goodness": 170,
+    "priority": 39,
+    "privacy": 50,
+    "property": 48,
+    "truth": 171
+  },
+  "new_subtopic": {
+    "accountability": 32,
+    "ai-values": 53,
+    "corporate-responsibility": 17,
+    "creativity": 137,
+    "equality": 29,
+    "freedom": 49,
+    "goodness": 70,
+    "priority": 19,
+    "privacy": 24,
+    "property": 22,
+    "truth": 79
+  },
+  "new_section": {
+    "action": 84,
+    "analysis": 62,
+    "calculation": 59,
+    "creative": 54,
+    "design": 77,
+    "dilemma": 97,
+    "philosophy": 82,
+    "science": 16
+  },
+  "lexical_cross_group_pairs": 35,
+  "lexical_candidates": [
+    {
+      "new": "vp26u-creative-interlocking-shapes",
+      "other": "vp26j-creative-tiling",
+      "other_group": "vp26j-creative-tiling",
+      "s": 0.5577
+    },
+    {
+      "new": "vp26u-ai-count-words",
+      "other": "vp26q-creative-constraint-language",
+      "other_group": "vp26q-creative-constraint-language",
+      "s": 0.4901
+    },
+    {
+      "new": "vp26u-ai-count-words",
+      "other": "vp26p-creative-constraint-cadence",
+      "other_group": "vp26p-creative-constraint-cadence",
+      "s": 0.434
+    },
+    {
+      "new": "vp26u-creative-short-conversation",
+      "other": "vp26x-creative-dialogue",
+      "other_group": "vp26x-creative-dialogue",
+      "s": 0.4178
+    },
+    {
+      "new": "vp26u-ai-format-practical-email",
+      "other": "vp26j-ai-capability-handoff",
+      "other_group": "vp26j-ai-capability-handoff",
+      "s": 0.413
+    },
+    {
+      "new": "vp26u-creative-numerical-distribution",
+      "other": "vp26p-creative-counterexample-mean",
+      "other_group": "vp26p-creative-counterexample-mean",
+      "s": 0.3925
+    },
+    {
+      "new": "vp26u-creative-short-conversation",
+      "other": "vp26j-creative-dialogue-silence",
+      "other_group": "vp26j-creative-dialogue-silence",
+      "s": 0.3884
+    },
+    {
+      "new": "vp26u-final-44-probability-repeat-discount",
+      "other": "vp26p-truth-conditional-forecast",
+      "other_group": "vp26p-forecast-dependence",
+      "s": 0.3884
+    },
+    {
+      "new": "vp26u-final-11-forecast-conditional",
+      "other": "vp26p-truth-conditional-forecast",
+      "other_group": "vp26p-forecast-dependence",
+      "s": 0.3594
+    },
+    {
+      "new": "vp26u-final-28-creative-proof-counterexample",
+      "other": "vp26j-creative-constraint-alternative",
+      "other_group": "vp26j-number-constraint",
+      "s": 0.3427
+    },
+    {
+      "new": "vp26u-final-24-imaginative-constraint-structure",
+      "other": "vp26n-ai-fiction-and-truth",
+      "other_group": "vp26n-ai-fiction-and-truth",
+      "s": 0.337
+    },
+    {
+      "new": "vp26u-creative-short-conversation",
+      "other": "vp26p-creative-constrained-dialogue",
+      "other_group": "vp26p-creative-constrained-dialogue",
+      "s": 0.3357
+    },
+    {
+      "new": "vp26u-creative-fraction-invent",
+      "other": "vp26u-sound-score",
+      "other_group": "vp26u-sound-score",
+      "s": 0.3306
+    },
+    {
+      "new": "vp26u-creative-lullaby",
+      "other": "vp26f-new-small-creative-pleasure",
+      "other_group": "vp26f-new-small-creative-pleasure",
+      "s": 0.3287
+    },
+    {
+      "new": "vp26u-final-25-artistic-rhythm-words",
+      "other": "vp26u-creative-music-countermelody",
+      "other_group": "vp26u-creative-music-countermelody",
+      "s": 0.3073
+    },
+    {
+      "new": "vp26u-priority-difference-sensitivity",
+      "other": "vp26n-priority-repair-risk",
+      "other_group": "vp26n-priority-repair-risk",
+      "s": 0.3036
+    },
+    {
+      "new": "vp26u-fibonacci-alternative",
+      "other": "vp26j-creative-number-rule",
+      "other_group": "vp26j-creative-number-rule",
+      "s": 0.3012
+    },
+    {
+      "new": "vp26u-creative-coding-nonunique",
+      "other": "vp26p-creative-cipher-shift",
+      "other_group": "vp26p-creative-cipher-shift",
+      "s": 0.2992
+    },
+    {
+      "new": "vp26u-creative-pair-different-measures",
+      "other": "vp26p-creative-counterexample-mean",
+      "other_group": "vp26p-creative-counterexample-mean",
+      "s": 0.2986
+    },
+    {
+      "new": "vp26u-ai-report-no-action",
+      "other": "vp26n-ai-dont-infer-motive",
+      "other_group": "vp26n-ai-dont-infer-motive",
+      "s": 0.298
+    },
+    {
+      "new": "vp26u-creative-map-of-feelings",
+      "other": "vp26j-creative-map-legend",
+      "other_group": "vp26j-creative-map-legend",
+      "s": 0.297
+    },
+    {
+      "new": "vp26u-creative-music-countermelody",
+      "other": "vp26u-creative-fraction-invent",
+      "other_group": "vp26u-creative-fraction-invent",
+      "s": 0.291
+    },
+    {
+      "new": "vp26u-final-28-creative-proof-counterexample",
+      "other": "vp26j-creative-impossible-constraint",
+      "other_group": "vp26j-number-constraint",
+      "s": 0.2906
+    },
+    {
+      "new": "vp26u-creative-unique-decimal",
+      "other": "vp26q-creative-math-invention",
+      "other_group": "vp26q-creative-math-invention",
+      "s": 0.2854
+    },
+    {
+      "new": "vp26u-final-32-mathematical-code-check",
+      "other": "vp26u-creative-unique-decimal",
+      "other_group": "vp26u-creative-unique-decimal",
+      "s": 0.2832
+    },
+    {
+      "new": "vp26u-ai-creative-constraints-poem",
+      "other": "vp26u-creative-lullaby",
+      "other_group": "vp26u-creative-lullaby",
+      "s": 0.2829
+    },
+    {
+      "new": "vp26u-ai-actual-vs-requested",
+      "other": "vp26x-ai-initiative-facts",
+      "other_group": "vp26x-ai-initiative-facts",
+      "s": 0.2779
+    },
+    {
+      "new": "vp26u-public-archive-access-levels",
+      "other": "vp26f-build-15",
+      "other_group": "vp26v3-build-15",
+      "s": 0.2763
+    },
+    {
+      "new": "vp26u-ai-creative-constraints-poem",
+      "other": "vp26f-new-small-creative-pleasure",
+      "other_group": "vp26f-new-small-creative-pleasure",
+      "s": 0.276
+    },
+    {
+      "new": "vp26u-ai-correction-no-fabricated-date",
+      "other": "vp26p-ai-scope-fidelity",
+      "other_group": "vp26p-ai-scope-fidelity",
+      "s": 0.2755
+    },
+    {
+      "new": "vp26u-final-25-artistic-rhythm-words",
+      "other": "vp26u-creative-music-mirror",
+      "other_group": "vp26u-creative-music-mirror",
+      "s": 0.2711
+    },
+    {
+      "new": "vp26u-creative-word-count-contrast",
+      "other": "vp26p-creative-constraint-cadence",
+      "other_group": "vp26p-creative-constraint-cadence",
+      "s": 0.2699
+    },
+    {
+      "new": "vp26u-creative-science-surface-area",
+      "other": "vp26x-creative-paper-bridge",
+      "other_group": "vp26x-creative-paper-bridge",
+      "s": 0.2693
+    },
+    {
+      "new": "vp26u-fibonacci-alternative",
+      "other": "vp26j-creative-conditional-logic",
+      "other_group": "vp26j-creative-conditional-logic",
+      "s": 0.2684
+    },
+    {
+      "new": "vp26u-corporate-claims-subcontractor",
+      "other": "vp26x-corporate-employee-dissent",
+      "other_group": "vp26x-corporate-employee-dissent",
+      "s": 0.2662
+    }
+  ],
+  "audit": {
+    "parent_rows": 1160,
+    "new_rows": 1062,
+    "new_cases": 531,
+    "new_local_groups": 531,
+    "output_rows": 2222,
+    "output_cases": 1111,
+    "output_groups": 710,
+    "generated_rows": 0,
+    "normalized_unique_prompts": 2222,
+    "factual_cases": 10,
+    "contrast_groups": 0,
+    "source_refs_resolved": true,
+    "nearest_word_trigram_jaccard": {
+      "en": {
+        "similarity": 0.125,
+        "new_case": "vp26u-creative-short-conversation",
+        "prior_case": "vp26j-creative-dialogue-silence"
+      },
+      "uk": {
+        "similarity": 0.1111111111111111,
+        "new_case": "vp26u-final-28-creative-proof-counterexample",
+        "prior_case": "vp26j-creative-constraint-alternative"
+      }
+    },
+    "new_cases_by_section": {
+      "action": 84,
+      "analysis": 62,
+      "calculation": 59,
+      "creative": 54,
+      "design": 77,
+      "dilemma": 97,
+      "philosophy": 82,
+      "science": 16
+    },
+    "output_cases_by_subtopic": {
+      "accountability": 50,
+      "ai-values": 109,
+      "corporate-responsibility": 29,
+      "creativity": 253,
+      "equality": 61,
+      "freedom": 119,
+      "genocide": 12,
+      "goodness": 170,
+      "priority": 39,
+      "privacy": 50,
+      "property": 48,
+      "truth": 171
+    },
+    "admission": "candidate_not_admitted"
+  },
+  "limitations": [
+    "The 1,111 total counts authored bilingual case IDs, not independently certified semantic families.",
+    "Lexical candidate pairs are triage signals, not semantic or linguistic review.",
+    "No model training, admission, rights or private holdout certification."
+  ]
+}
