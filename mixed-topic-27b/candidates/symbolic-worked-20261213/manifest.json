@@ -1,0 +1,62 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "replacement alternatives for previously answer-only source targets; not new question identities",
+  "source_repository": "lotuseater/probabilistic-learning-lab",
+  "source_commit": "ad57327bdb4a7b8bd06a1307e65946dcada27f00",
+  "source_directory": "results/reviews/edu27-symbolic-data-1213/",
+  "source_data_commit": "cdf0d0047cf3a892394db74b5c16f78461424ade",
+  "target_files": [
+    {
+      "path": "worked-logic-matrix.jsonl",
+      "git_blob_sha1": "c61b913b5762a0f32af23ada6d2965fab5ca4e1c",
+      "rows": 560
+    },
+    {
+      "path": "worked-probability-spatial.jsonl",
+      "git_blob_sha1": "c2aef0a4136631f758bfbe77e16da58bad10e6d1",
+      "rows": 256
+    }
+  ],
+  "counts": {
+    "alternative_targets": 816,
+    "additional_distinct_questions": 0,
+    "language": {
+      "en": 408,
+      "uk": 408
+    },
+    "family": {
+      "L1": 112,
+      "L2": 112,
+      "L3": 16,
+      "L4": 112,
+      "L6": 112,
+      "M1": 96,
+      "P2": 112,
+      "P6": 48,
+      "S1": 96
+    }
+  },
+  "evidence": {
+    "source_review_pr": 291,
+    "independent_target_check": "https://github.com/lotuseater/probabilistic-learning-lab/issues/132#issuecomment-7664164217",
+    "logic_overlap_census": "https://github.com/lotuseater/probabilistic-learning-lab/issues/132#issuecomment-7664426899",
+    "arithmetic_trace_closeout": "https://github.com/lotuseater/probabilistic-learning-lab/issues/132#issuecomment-7664722271"
+  },
+  "limitations": [
+    "no selected pack application or private corpus join verified",
+    "no new training or admission",
+    "original semantic overlap predates replacement targets",
+    "public data candidates must not be repurposed as blind test items"
+  ],
+  "integration": {
+    "existing_apply_script": "https://github.com/lotuseater/probabilistic-learning-lab/blob/ad57327bdb4a7b8bd06a1307e65946dcada27f00/results/reviews/edu27-symbolic-data-1213/apply.cjs",
+    "owner": "existing Exp data assembly",
+    "required": [
+      "selected train input SHA256 and exact source IDs/prompt/target join",
+      "existing heldout separation and dedup",
+      "actual tokenizer and target mask",
+      "new output manifest and pack identity; do not mutate pack-1210"
+    ]
+  }
+}
