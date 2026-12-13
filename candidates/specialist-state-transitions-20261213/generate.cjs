@@ -102,7 +102,8 @@ const generate = function generate(){
         check(eq(ind,traces[order]),"every prefix matches independent oracle");
         check(!seenPrompt.has(prompt),"duplicate prompt");seenPrompt.add(prompt);
         const worked=ind.map((q,i)=>`${i+1}: ${point(q)}`).join("\n")+"\n"+(lang==="en"?"Final: ":"Відповідь: ")+point(final[order]);
-        rows.push({id:`${gid}-o${order}-${lang}-v${view}`,group_id:gid,case_id:`${gid}-o${order}`,family,depth,lang,order,view,order_changes_final:changed,prompt,answer:point(final[order]),worked_response:worked,structured:{initial:p,operations:steps,prefix_states:ind,final:final[order]},split:"train_candidate"});
+        const worked_prompt=prompt.replace(lang==="en"?"Return only the final ordered pair (x, y).":"Поверніть лише кінцеву впорядковану пару (x, y).",lang==="en"?"Show the ordered pair after each numbered operation, then give the final ordered pair (x, y).":"Покажіть впорядковану пару після кожної пронумерованої операції, а потім наведіть кінцеву впорядковану пару (x, y).");check(worked_prompt!==prompt,"worked instruction");
+        rows.push({id:`${gid}-o${order}-${lang}-v${view}`,group_id:gid,case_id:`${gid}-o${order}`,family,depth,lang,order,view,order_changes_final:changed,prompt,worked_prompt,answer:point(final[order]),worked_response:worked,structured:{initial:p,operations:steps,prefix_states:ind,final:final[order]},split:"train_candidate"});
       }
       made++;
     }
