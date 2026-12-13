@@ -1,0 +1,104 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "bilingual matched operation selection and invariance/sensitivity training examples; not blind evaluation",
+  "generator": {
+    "path": "generate.cjs",
+    "git_blob_sha1": "a2af960a06598e2f45492d6d53a3177d81cfac81",
+    "seed": "0x4b17c9d3",
+    "group_count_per_family": 64,
+    "method": "deterministic xorshift32, closed symbolic arithmetic and authored bilingual templates"
+  },
+  "target_files": [
+    {
+      "path": "conditional.jsonl",
+      "git_blob_sha1": "f93db3a8617b720ce6f5e9601528a37b9d220ab2",
+      "rows": 512
+    },
+    {
+      "path": "polynomial.jsonl",
+      "git_blob_sha1": "8365f8e2d51262eb4cbd1949fd81a39a022681c8",
+      "rows": 512
+    },
+    {
+      "path": "limit.jsonl",
+      "git_blob_sha1": "3b1ad9d11d4fbd61241dc8a232f95d2fc43c9d31",
+      "rows": 512
+    }
+  ],
+  "counts": {
+    "rows": 1536,
+    "groups": 192,
+    "counts": {
+      "conditional": {
+        "rows": 512,
+        "groups": 64,
+        "lang": {
+          "en": 256,
+          "uk": 256
+        }
+      },
+      "polynomial": {
+        "rows": 512,
+        "groups": 64,
+        "lang": {
+          "en": 256,
+          "uk": 256
+        }
+      },
+      "limit": {
+        "rows": 512,
+        "groups": 64,
+        "lang": {
+          "en": 256,
+          "uk": 256
+        }
+      }
+    },
+    "langs": {
+      "en": 768,
+      "uk": 768
+    },
+    "assertions": 17220,
+    "groupChecks": 192
+  },
+  "verification": {
+    "deterministic_repeat": true,
+    "negative_controls": [
+      "conditional: wrong answer refused",
+      "polynomial: wrong answer refused",
+      "limit: wrong answer refused",
+      "conditional: changed trace refused",
+      "polynomial: changed trace refused",
+      "limit: changed trace refused"
+    ],
+    "elapsed_ms_local_v8": 39,
+    "proposals": {
+      "conditional": 65,
+      "polynomial": 64,
+      "limit": 64
+    },
+    "scope": "all 1536 records checked using closed prompt parsing, enumeration or independent polynomial evaluation, exact target rendering and matched-group assertions"
+  },
+  "baseline_notes": {
+    "conditional": "always use same ratio for both conditions fails entire group; answer changes only if conditioning switches",
+    "polynomial": "always derivative fails value examples; constant-term change leaves derivative invariant",
+    "limit": "always use removable-limit derivative shortcut fails both poles per group; two finite and two nonfinite per group"
+  },
+  "integration": {
+    "owner": "existing Exp data assembly",
+    "required": [
+      "verify rights and selected corpus exact and semantic duplicates",
+      "keep all group variants/languages together across split",
+      "create fresh private confirmation groups with independently varied wording, parameter ranges, operators and structures; no public candidate as blind test",
+      "verify actual template, tokenizer and response masks, selected pack identity and exposure",
+      "compare small-model equal supervised-token and exposure-matched controls before 27B expansion"
+    ],
+    "limitations": [
+      "not joined to the full original pack; not 1536 proven new distinct questions",
+      "templated bilingual phrasing not independently human-reviewed",
+      "public training candidate; not sealed holdout",
+      "no model training or evidence of performance gain"
+    ]
+  }
+}
