@@ -1,0 +1,54 @@
+{
+  "schema": "lab.values-authored-extension-manifest.v1",
+  "stage_id": "novel-contexts-20261213",
+  "status": "candidate_not_admitted",
+  "dataset": "values-novel-contexts-20261213",
+  "parent": "values-principled-reasoning-20261213",
+  "new_rows": 104,
+  "new_cases": 52,
+  "new_local_groups": 49,
+  "output_rows": 1160,
+  "output_cases": 580,
+  "output_groups": 358,
+  "output_values_git_blob_sha1": "549aae1bca3f20b2c8f97d460776ba699d716c77",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "098ed9f3ceb75344c2d7c63f59cca760c8ef102e",
+      "bytes": 3208
+    },
+    {
+      "path": "policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "d15b310e7000a42a792d18c28d383d882007f23a",
+      "bytes": 3064
+    },
+    {
+      "path": "checks.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "c692c7e72f900bb709ba19fe8df0004021182145",
+      "bytes": 4030
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "494d31e468bbc5d8ac4389134829a81e5ef3f6a1",
+      "bytes": 5219
+    },
+    {
+      "path": "train/contexts.jsonl",
+      "role": "training",
+      "git_blob_sha1": "c1ea8a5ed4e3305ea3bdb099521baacd9e15f187",
+      "bytes": 53177,
+      "rows": 44
+    },
+    {
+      "path": "train/creation-and-judgment.jsonl",
+      "role": "training",
+      "git_blob_sha1": "de34e7dec206b32224dbbcbbec71e65e039a5144",
+      "bytes": 68373,
+      "rows": 60
+    }
+  ]
+}
