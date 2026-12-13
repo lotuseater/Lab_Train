@@ -1,0 +1,68 @@
+{
+  "source_merge": "327ce5cd925f24a383cecca2656e3ee9845e5511",
+  "source_blobs": {
+    "train-first_color.jsonl": "44d1fc0d1e0e46f7256868f59495cdaea38b00e0",
+    "train-parity.jsonl": "d2d578b4768885453712b11192aeed24df93a081",
+    "train-endpoints.jsonl": "bce8797c57a5b2be4a0616a447691423ae953d14",
+    "train-majority.jsonl": "175969d0a6fc87db24fdd61edb01f363a35b6e58"
+  },
+  "groups": 768,
+  "known": 512,
+  "unknown": 256,
+  "known_direct_only": 23,
+  "known_relations_only": 171,
+  "known_needs_both": 320,
+  "known_multiple_histories": 101,
+  "known_full_clause_count": 2850,
+  "known_min_clause_count": 1215,
+  "prefix_positions": 3884,
+  "strict_prefix_positions": 3116,
+  "strict_prefix_unknown": 2423,
+  "strict_prefix_known": 693,
+  "known_min_hist": {
+    "1": 69,
+    "2": 236,
+    "3": 160,
+    "4": 41,
+    "5": 6
+  },
+  "by_task": {
+    "first_color": {
+      "groups": 192,
+      "known": 128,
+      "known_direct_only": 0,
+      "known_relations_only": 0,
+      "known_needs_both": 128,
+      "known_min_clause_count": 277,
+      "known_full_clause_count": 711
+    },
+    "parity": {
+      "groups": 192,
+      "known": 128,
+      "known_direct_only": 0,
+      "known_relations_only": 50,
+      "known_needs_both": 78,
+      "known_min_clause_count": 352,
+      "known_full_clause_count": 742
+    },
+    "endpoints": {
+      "groups": 192,
+      "known": 128,
+      "known_direct_only": 0,
+      "known_relations_only": 113,
+      "known_needs_both": 15,
+      "known_min_clause_count": 219,
+      "known_full_clause_count": 693
+    },
+    "majority": {
+      "groups": 192,
+      "known": 128,
+      "known_direct_only": 23,
+      "known_relations_only": 8,
+      "known_needs_both": 99,
+      "known_min_clause_count": 367,
+      "known_full_clause_count": 704
+    }
+  },
+  "negative_fixtures_rejected": 4
+}
