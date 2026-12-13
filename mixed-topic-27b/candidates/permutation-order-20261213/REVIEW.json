@@ -1,0 +1,23 @@
+{
+  "schema": "lab.train-candidate-review.v1",
+  "status": "synthetic_candidate_verified_not_admitted",
+  "reviewed_commit": "89359e29dc754dcb0496ce18e1d465ba5530fbcc",
+  "scope": "All five files read back through GitHub at exact commit. Separate SHA-256 implementation checked empty and abc vectors. Separate 6x6 integer permutation-matrix multiplication verified all row targets and prefixes after parsing prompt operands/order, and group counterfactual final outputs.",
+  "observed": {
+    "checks": 2183,
+    "rows": 256,
+    "groups": 64,
+    "prefix_targets_checked": 896,
+    "ordered_cases": 128,
+    "reverse_entire_order_wrong": 125,
+    "distinct_answers": 120,
+    "generator_assertions": 1798,
+    "generator_elapsed_ms": 363
+  },
+  "limits": [
+    "Generation and audit ran in separate bounded JavaScript invocations, not a native Node command or model run.",
+    "Selected noncommuting adjacent-order contrasts guarantee 64/64 distinct paired answers; 125/128 reverse-entire-order errors are selection-biased and not a general benchmark.",
+    "First output position is not balanced: depth 3 has no first-position value 3 and depth 4 has 13 of 32 first-position value 3. Do not infer balanced class exposure or use these candidates as a representative test; consider more stratified candidate groups at a future expansion.",
+    "Full cross-corpus overlap, independent Ukrainian language review, tokenizer, target masks, pack acceptance, native execution and training effectiveness are not established."
+  ]
+}
