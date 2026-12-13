@@ -1,0 +1,12 @@
+# Direct class-targeted construction: complementary coverage diagnostic
+
+Independent BFS orbit closure under input flips, adjacent variable swaps and output complement confirms the exact 222 NPN classes and all 208 essential class representatives in the previously published partition. Verify every prior selected role belongs to its assigned partition. Instead of hoping a random expression realizes a desired truth table, target each of the 208 classes in each task; find a matched distinct-class negative using exact cardinality and per-variable marginal-count buckets. For entailment enumerate strict supersets and choose an eligible matched non-entailing response. Render premises as complete CNF, positive and negative as complete DNF with independent deterministic order, shape and literal bag matched. Fold 0 uses a right comb and fold 1 balanced joins (this does NOT guarantee shape-disjointness; actual shared canonical shapes 0). All chosen witnesses are exact-parser verified with full sixteen-assignment evaluation. Direct coverage is deliberately separate from natural-expression learning: canonical truth-table expansion can enable simpler set matching and longer prompts; its completeness is not evidence of difficult logical generalization. No training/eval admission.
+
+| Fold | Family | Accepted / target classes | Mean premise characters | Mean response characters |
+|---|---|---:|---:|---:|
+| 0 | equivalence | 81/104 | 143.4 | 138.6 |
+| 0 | entailment | 104/104 | 154.6 | 198.0 |
+| 1 | equivalence | 80/104 | 145.1 | 137.0 |
+| 1 | entailment | 104/104 | 148.0 | 204.3 |
+
+Trigram-overlap stump trained only on fold0: equivalence 80/160, entailment 102/208. This is one simple syntax-only baseline, not an exhaustive shortcut audit. Role classes 104/104 with zero cross-fold overlap; within-fold reuse is expected and groups are dependent. Two actual V8 runs 1240/1208 ms, deterministic output; 460509 checks each. Node CLI not executed here. Reproduce via node direct.cjs RESULTS.json > direct-reproduced.json. Direct results include each selected mask, class, lengths and grammar shape. Generated examples are public design witnesses, not secret tests. Exact negative selection and representation choice may have further label cues; use direct construction as a controlled coverage/oracle curriculum alongside diverse independent grammar, not a replacement for it. Exp retains data selection.
