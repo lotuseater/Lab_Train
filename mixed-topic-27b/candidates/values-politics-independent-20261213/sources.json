@@ -1,0 +1,117 @@
+{
+  "genocide": {
+    "title": "UN, 1948 Genocide Convention and definition of genocide",
+    "url": "https://www.un.org/en/genocide-prevention/1948-convention",
+    "scope": "Articles I–IV"
+  },
+  "holodomor": {
+    "title": "European Parliament, resolution on 90 years after the Holodomor, 15 December 2022",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1728089",
+    "scope": "recognition, Soviet policies, archives"
+  },
+  "katyn": {
+    "title": "Polish Institute of National Remembrance, The Katyń Massacre",
+    "url": "https://eng.ipn.gov.pl/en/digital-resources/publications/7407%2CThe-Katyn-Massacre.html",
+    "scope": "1940 NKVD responsibility, Politburo decision, later acknowledgment"
+  },
+  "katyn_nara": {
+    "title": "US National Archives, Records Relating to the Katyn Forest Massacre",
+    "url": "https://www.archives.gov/research/foreign-policy/katyn-massacre",
+    "scope": "archival context and wartime propaganda"
+  },
+  "holocaust": {
+    "title": "US Holocaust Memorial Museum, Combating Holocaust Denial: Evidence presented at Nuremberg",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/combating-holocaust-denial-evidence-of-the-holocaust-presented-at-nuremberg",
+    "scope": "documentary and testimonial evidence"
+  },
+  "xinjiang": {
+    "title": "OHCHR assessment, 31 August 2022 (UN Digital Library record)",
+    "url": "https://digitallibrary.un.org/record/3985699",
+    "scope": "assessment methodology, government materials and dialogue; not a court judgment"
+  },
+  "xinjiang_summary": {
+    "title": "OHCHR assessment, 31 August 2022 (ecoi metadata)",
+    "url": "https://www.ecoi.net/en/document/2078213.html",
+    "scope": "coverage of liberty, religion, language, privacy, family separation"
+  },
+  "charter": {
+    "title": "UN Charter, Articles 1, 2 and 51",
+    "url": "https://www.un.org/en/about-us/un-charter/full-text",
+    "scope": "equality, force, self-defence and reporting"
+  },
+  "colonial": {
+    "title": "UN General Assembly resolution 1514(XV), 14 December 1960",
+    "url": "https://mandates.un.org/mandate/A/RES/1514%28XV%29",
+    "scope": "decolonization, political self-determination"
+  },
+  "es114": {
+    "title": "UN General Assembly resolution ES-11/4, 12 October 2022",
+    "url": "https://mandates.un.org/mandate/A/RES/ES-11/4",
+    "scope": "Ukraine's territorial integrity, withdrawal demand"
+  },
+  "es114_vote": {
+    "title": "UN Digital Library record for ES-11/4",
+    "url": "https://digitallibrary.un.org/record/3990673",
+    "scope": "date and voting record"
+  },
+  "ukr2026": {
+    "title": "UN Commission of Inquiry on Ukraine, 12 March 2026 press release",
+    "url": "https://ukraine.un.org/en/311741-un-commission-concludes-deportation-and-forcible-transfer-ukrainian-children-russian",
+    "scope": "Commission findings on children, return, enforced disappearance, fair trials, scope of collaboration law"
+  },
+  "ukr2022": {
+    "title": "UN Commission of Inquiry on Ukraine, 23 September 2022 press release",
+    "url": "https://ukraine.un.org/en/200623-un-commission-concludes-war-crimes-have-been-committed-ukraine-expresses-concern-about",
+    "scope": "early war-crimes findings and protection of civilians"
+  },
+  "budapest": {
+    "title": "UN Treaty Collection, Budapest Memorandum, 5 December 1994",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280401fbb",
+    "scope": "title, date, participants, security assurances"
+  },
+  "r2p": {
+    "title": "UN, Responsibility to Protect; 2005 World Summit Outcome paragraphs 138–139",
+    "url": "https://www.un.org/en/genocide-prevention/responsibility-protect/about",
+    "scope": "prevention, assistance, Charter-based collective action"
+  },
+  "distinction": {
+    "title": "ICRC, Principle of distinction",
+    "url": "https://casebook.icrc.org/law/principle-distinction",
+    "scope": "civilian protection under humanitarian law"
+  },
+  "taiwan_crs": {
+    "title": "CRS, Taiwan and the International Community, 25 August 2025 edition",
+    "url": "https://www.everycrsreport.com/reports/IF12646.html",
+    "scope": "de facto administration, US unofficial relations, UN representation"
+  },
+  "un2758": {
+    "title": "UN Treaty Collection, historical information; text of Resolution 2758, 25 October 1971",
+    "url": "https://treaties.un.org/Pages/HistoricalInfo.aspx?clang=_en",
+    "scope": "representation of China at the UN"
+  },
+  "taiwan_ep": {
+    "title": "European Parliament resolution on misinterpretation of UN resolution 2758, 24 October 2024",
+    "url": "https://eur-lex.europa.eu/eli/C/2025/487/oj/eng",
+    "scope": "Parliament's interpretation of 2758 and international participation"
+  },
+  "taiwan_mofa": {
+    "title": "Taiwan Ministry of Foreign Affairs, 29 May 2025 statement",
+    "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=119980",
+    "scope": "Taiwan government's own sovereignty position"
+  },
+  "tibet_school": {
+    "title": "UN experts, 6 February 2023 statement on Tibetan residential schools (ecoi mirror)",
+    "url": "https://www.ecoi.net/en/document/2086632.html",
+    "scope": "language, family separation, cultural assimilation concerns"
+  },
+  "tibet_tyc": {
+    "title": "Tibetan Youth Congress, About Us",
+    "url": "https://www.tibetanyouthcongress.org/about-us/",
+    "scope": "organization's independence goal and founding date"
+  },
+  "tibet_middle": {
+    "title": "Dalai Lama, Middle Way Approach",
+    "url": "https://www.dalailama.com/messages/tibet/middle-way-approach",
+    "scope": "genuine autonomy proposal, distribution of competencies"
+  }
+}
