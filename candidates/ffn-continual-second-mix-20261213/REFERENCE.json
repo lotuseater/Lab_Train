@@ -1,31 +1,31 @@
 {
   "schema": "lab.train.ffn-continual-second-mix.reference.v1",
   "status": "public_candidate_not_admitted",
-  "generator_git_blob_sha1": "06734859092562b1c9b078fbf054b1df04f83e28",
-  "anchor_git_blob_sha1": "f857a4902455f4719f78889a1f56a6c26aeebf11",
-  "anchor_sha256": "7ff06634c48458bb95e2ba87d038266a403d44cd0450d668b889b3f432f7c930",
-  "scope": "uncompressed UTF-8 newline-terminated JSONL generated with Python3; not an installed model or blind evaluation",
+  "generator_git_blob_sha1": "fa926eb9418ead1bc2cf25f51b9c2506a73bae14",
+  "anchor_git_blob_sha1": "9d5c596ecd11eea65eb0bfaed16ed88bd020c21e",
+  "anchor_sha256": "6132184cff7e57c66d4aa884f9d21f7ef17e2d37b60fcdcba04fbe9d956dcc62",
+  "scope": "uncompressed UTF-8 newline-terminated JSONL generated with Python3; FNV1a64 + SplitMix64 final avalanche; not an installed model or blind evaluation",
   "seeds": [
     {
       "seed": 0,
       "files": [
         {
           "path": "facts.jsonl",
-          "bytes": 594000,
           "rows": 3600,
-          "sha256": "ca32b0535857f9ece84c0eee581b450905087b2d8b0c7d4183ce83b5fb5dc212"
+          "bytes": 594000,
+          "sha256": "3109338ebfdd7d5cad12b4955a1895b17196cf89807e53e8dfa3d26cc4cc9690"
         },
         {
           "path": "train.jsonl",
-          "bytes": 10197600,
           "rows": 28800,
-          "sha256": "20c559c5ac34dbe69443826b08710666c24e33d15594643022d87094638c65df"
+          "bytes": 10197600,
+          "sha256": "952457633cba2d0b5479a148f21602bef203495e7aa2606a02227eecee417b57"
         },
         {
           "path": "template-heldout.jsonl",
-          "bytes": 4330800,
           "rows": 10800,
-          "sha256": "7a42df39e95b2ae88626674be9c594c7edef1da35d27b1c1df83837083255086"
+          "bytes": 4330800,
+          "sha256": "c2a11f908492f6ef8e7550a739e980312b1af1887ffb889d658e049e48db2b23"
         }
       ]
     },
@@ -34,21 +34,21 @@
       "files": [
         {
           "path": "facts.jsonl",
-          "bytes": 594000,
           "rows": 3600,
-          "sha256": "8c85cc73ebe9c1d42df1eeda400d55194c2b481d17211810eb8448c008c734e4"
+          "bytes": 594000,
+          "sha256": "63020b2f5c39144aaa283c0c348dde387385a39a0aeb700e6f5d9861eca3d8b9"
         },
         {
           "path": "train.jsonl",
-          "bytes": 10197600,
           "rows": 28800,
-          "sha256": "b1bf8c2249df57d696dc32faa88c884468ae1f053617c35ad431455aa87bdc9e"
+          "bytes": 10197600,
+          "sha256": "343435518200b06dbfadfe47b5e56dab972bb5ac43f3bc805b525bacc3666856"
         },
         {
           "path": "template-heldout.jsonl",
-          "bytes": 4330800,
           "rows": 10800,
-          "sha256": "b3ccbe4473f82289053744b8f29102c6e8ff0c658df804e83c100b3770c24405"
+          "bytes": 4330800,
+          "sha256": "9e26b3c376a9961770d597884daa6553ac1a7f5254f9337b08e16c6698759fa4"
         }
       ]
     },
@@ -57,21 +57,21 @@
       "files": [
         {
           "path": "facts.jsonl",
-          "bytes": 594000,
           "rows": 3600,
-          "sha256": "ff19f66f606ed969463af44f3df989bff214f63b086ef2078c2071f763a322fd"
+          "bytes": 594000,
+          "sha256": "18a73169452da476a08aa6064bccc19b545f988eb527ed136acbc0e619b2ef37"
         },
         {
           "path": "train.jsonl",
-          "bytes": 10197600,
           "rows": 28800,
-          "sha256": "c3356814e61ce22d9d99157171a48215ea840b1d7073b5e43fd15a4c6921f54e"
+          "bytes": 10197600,
+          "sha256": "024b9a0ac67248cc59e2678438757998445152e074bc7ac7da29f3b1ce70549d"
         },
         {
           "path": "template-heldout.jsonl",
-          "bytes": 4330800,
           "rows": 10800,
-          "sha256": "15a454ff8581d5eac4120f7dc4405a029e817d7ca29d64cb892e9eac18e8d5ab"
+          "bytes": 4330800,
+          "sha256": "a7eef35f705c373c2459b0e89f6c716ab24e283d52e26476a93e504743192034"
         }
       ]
     }
