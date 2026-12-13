@@ -1,0 +1,158 @@
+{
+  "schema": "lab.values-authored-extension-policy.v1",
+  "stage_id": "principled-reasoning-20261213",
+  "row_schema": "lab.values-principled-reasoning.v1",
+  "source_family": "values-principled-reasoning",
+  "id_prefix": "vp26p-",
+  "selection_revision": "values-principled-reasoning-20261213",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-independent-reasoning-20261213",
+    "rows": 936,
+    "cases": 468,
+    "values_jsonl_git_blob_sha1": "f74b24a5f8c298b7c69aea28b4b9d4cde12649fc",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "inputs": [
+    {
+      "path": "train/principled.jsonl",
+      "git_blob_sha1": "2e52ee0167bfe069aa3b77da6e4837d202311af9",
+      "rows": 70
+    },
+    {
+      "path": "train/philosophy-and-design.jsonl",
+      "git_blob_sha1": "7c587bd86c4c6d037791b5a0e404da2eed2ec922",
+      "rows": 50
+    }
+  ],
+  "expected": {
+    "new_rows": 120,
+    "new_cases": 60,
+    "new_local_groups": 57,
+    "output_rows": 1056,
+    "output_cases": 528
+  },
+  "contrast_groups": [
+    "vp26p-complaint-evidence",
+    "vp26p-allocation-objective",
+    "vp26p-forecast-dependence"
+  ],
+  "co_split_links": [
+    [
+      "vp26p-promise-two-duties",
+      "vp26z-help-competing-promise"
+    ],
+    [
+      "vp26p-favor-return-benefit",
+      "vp26f-new-proportionate-duty"
+    ],
+    [
+      "vp26p-help-disabled-process",
+      "vp26x-goodness-longterm-independence"
+    ],
+    [
+      "vp26p-help-positive-feedback",
+      "vp26z-equality-fair-measurement"
+    ],
+    [
+      "vp26p-truth-test-not-representative",
+      "vp26j-truth-denominator-unknown"
+    ],
+    [
+      "vp26p-truth-forecast-probability",
+      "vp26x-forecast-calibration"
+    ],
+    [
+      "vp26p-truth-qualitative-evidence",
+      "vp26q-truth-repeated-copy"
+    ],
+    [
+      "vp26p-truth-conflicting-measurement",
+      "vp26q-interval-order",
+      "vp26p-truth-contradictory-predictions"
+    ],
+    [
+      "vp26p-freedom-research-withdrawal",
+      "vp26j-right-to-change-mind"
+    ],
+    [
+      "vp26p-freedom-voluntary-collaboration",
+      "vp26r-cooperative-disagreement"
+    ],
+    [
+      "vp26p-freedom-boundary-offer",
+      "vp26f-new-intervention-invite"
+    ],
+    [
+      "vp26p-property-restoration-cost",
+      "vp26f-new-repair-own-mistake"
+    ],
+    [
+      "vp26p-property-license-unknown",
+      "vp26q-license-compliance",
+      "vp26p-property-permission-scope"
+    ],
+    [
+      "vp26p-privacy-minimum-identity",
+      "vp26q-privacy-sensitive-aggregation"
+    ],
+    [
+      "vp26p-allocation-objective",
+      "vp26j-priority-small-large",
+      "vp26q-budget-options"
+    ],
+    [
+      "vp26p-freedom-majority-boundary",
+      "vp26f-new-small-ownership-responsibility"
+    ],
+    [
+      "vp26p-freedom-own-work",
+      "vp26j-art-terms"
+    ],
+    [
+      "vp26p-goodness-ambiguous-beneficiary",
+      "vp26v3-help-18"
+    ],
+    [
+      "vp26p-goodness-teach-boundaries",
+      "vp26z-unasked-help-contrast"
+    ],
+    [
+      "vp26p-truth-base-rate-change",
+      "vp26z-truth-bayesian",
+      "vp26q-truth-probability-distinction"
+    ],
+    [
+      "vp26p-privacy-disclosure-to-helper",
+      "vp26q-goodness-recipient-privacy"
+    ],
+    [
+      "vp26p-accountability-remedy-multiple",
+      "vp26q-accountability-repair-verify"
+    ],
+    [
+      "vp26p-creative-counterfactual-cipher",
+      "vp26p-creative-cipher-shift"
+    ],
+    [
+      "vp26p-creative-geometry-counterexample",
+      "vp26q-creative-geometry-area",
+      "vp26q-creative-optimization"
+    ],
+    [
+      "vp26p-ai-clear-limit",
+      "vp26q-ai-exact-format",
+      "vp26p-ai-return-only-unknown"
+    ]
+  ],
+  "review": {
+    "changed_case_ids": 12,
+    "changed_language_rows": 24,
+    "notes": "Made premises explicit, removed assumed injury/absence and redundant cases, required actual useful artifacts, compared predictive values under prevalence shift, and checked task constraints."
+  },
+  "rules": [
+    "Candidate only; do not concatenate with the parent or earlier selections.",
+    "All local contrast groups and explicit related groups must stay together; lexical uniqueness is not semantic uniqueness.",
+    "No new real-world historical assertions, no model launch, no training admission."
+  ]
+}
