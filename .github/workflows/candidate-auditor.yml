@@ -7,12 +7,18 @@ on:
       - '.github/workflows/candidate-auditor.yml'
       - 'tools/audit_candidate_prompts.py'
       - 'tools/tests/test_audit_candidate_prompts.py'
+      - 'tools/verify_temporal_v2_scoped.py'
+      - 'tools/reviews/temporal-v2-sidecar-intake-20261213.json'
+      - 'candidates/temporal-evidence-constraints-v2-20261213/*.jsonl'
   push:
     branches: [main]
     paths:
       - '.github/workflows/candidate-auditor.yml'
       - 'tools/audit_candidate_prompts.py'
       - 'tools/tests/test_audit_candidate_prompts.py'
+      - 'tools/verify_temporal_v2_scoped.py'
+      - 'tools/reviews/temporal-v2-sidecar-intake-20261213.json'
+      - 'candidates/temporal-evidence-constraints-v2-20261213/*.jsonl'
   workflow_dispatch:
 
 permissions:
@@ -35,6 +41,8 @@ jobs:
         run: python3 --version
       - name: Existing 21-method candidate auditor suite
         run: python3 -B -m unittest discover -s tools/tests -p 'test_audit_candidate_prompts.py' -v
+      - name: Verify real public temporal-v2 chat/evidence scope (8 pinned JSONL files)
+        run: python3 -I -B tools/verify_temporal_v2_scoped.py
       - name: Compile source and tests without writing pyc
         env:
           PYTHONDONTWRITEBYTECODE: '1'
