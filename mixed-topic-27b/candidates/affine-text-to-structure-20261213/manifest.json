@@ -1,0 +1,128 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "title": "Bilingual exact affine conditional-probability chains with paired initial-state counterfactuals",
+  "candidate_kind": "new_synthetic_training_questions_not_replacements",
+  "dataset_root": "mixed-topic-27b/candidates/affine-text-to-structure-20261213",
+  "source": {
+    "type": "original_deterministic_synthetic",
+    "seed": 45027859,
+    "law": "p_next=h*p+l*(1-p)",
+    "h_l_grid": "tenths 0..10 with abs(h-l)>=3",
+    "start_grid": "tenths 1..9",
+    "rounding": "exact integer half-up to 2 decimals",
+    "third_party_text_used": false,
+    "benchmark_reproduction": false
+  },
+  "files": [
+    {
+      "path": "generate.cjs",
+      "git_blob_sha1": "b3783798e1c593244376fc273c38a6e44c9d9b8a",
+      "bytes": 5584
+    },
+    {
+      "path": "train.jsonl",
+      "git_blob_sha1": "7144c042af86347a5b77c9c43ea70cbb4eda1962",
+      "bytes": 515778
+    },
+    {
+      "path": "verify.cjs",
+      "git_blob_sha1": "9d138011f256d04fc29af73f77ed15e15e251274",
+      "bytes": 5881
+    },
+    {
+      "path": "test_verify.cjs",
+      "git_blob_sha1": "de7d3f2f3338021fbc748fd8b97dae2a164cbfc5",
+      "bytes": 2487
+    },
+    {
+      "path": "audit_shortcuts.cjs",
+      "git_blob_sha1": "01c9b7aa418fc4fcbcebc25aab07a74f796e6f58",
+      "bytes": 2581
+    },
+    {
+      "path": "SHORTCUTS.json",
+      "git_blob_sha1": "82f8071db2a59644c138d2ef992fcda75584112c",
+      "bytes": 3250
+    }
+  ],
+  "counts": {
+    "new_candidate_rows": 384,
+    "linked_groups": 96,
+    "by_language": {
+      "en": 192,
+      "uk": 192
+    },
+    "by_depth": {
+      "3": 192,
+      "5": 192
+    },
+    "groups_by_depth_contrast": {
+      "3_changed": 24,
+      "3_same": 24,
+      "5_changed": 24,
+      "5_same": 24
+    },
+    "changed_answer_groups": 48,
+    "same_rounded_answer_groups": 48,
+    "distinct_rounded_targets": 65,
+    "additional_verified_pack_questions": 0,
+    "admitted_training_questions": 0,
+    "selected_pack_mutations": 0
+  },
+  "verification": {
+    "independent_bigint_affine_coefficient_check": "384/384",
+    "source_trace_exactness": "384/384",
+    "paired_bilingual_groups": "96/96",
+    "deterministic_text_replay": "byte_equal",
+    "negative_controls": 10,
+    "positive_controls": 1,
+    "runtime": "isolated_v8_source_evaluation_not_full_node_runner",
+    "private_benchmark_leakage": "not_checked",
+    "selected_27b_pack_dedup": "not_checked",
+    "target_mask_tokenizer": "not_checked",
+    "final_native_quality": "not_checked",
+    "shortcut_diagnostic": "four exact training-only baselines, verified 192 English variant examples and 96 linked groups, no trained model"
+  },
+  "provenance": {
+    "original_code": "new generated examples for Lab_Train; not copied from original Reason2B or native saved answers",
+    "fixed_source_file": "generate.cjs",
+    "first_commits": {
+      "generator": "e2c0aea03c7ec7a5cc83e00623a3fe786e22d17f",
+      "data": "4ac5a49aa5ed1c09e6c7193f42ca0f5a7191888d",
+      "independent_verifier": "a990a8fe18851cfa1c335808b8c5ccc9c8c7cf96",
+      "negative_tests": "ef826c32617ae91537ba5708d8e154b6dbf6fb4e"
+    }
+  },
+  "scientific_target": {
+    "benefit_hypothesis": "teach extraction of initial probability and conditional transitions plus exact compositional arithmetic",
+    "shortcut_control": "half groups require a changed rounded result after p0 change; half preserve it",
+    "not_an_evaluation_set": true,
+    "preregistered_claim": false,
+    "original_study_identity_unchanged": true,
+    "shortcut_results": {
+      "exact_oracle_both_correct": "96/96",
+      "fixed_start_0_5_both_correct": "26/96",
+      "last_two_links_only_both_correct": "6/96",
+      "always_0_50_both_correct": "1/96",
+      "validity": "train_only_stratified_not_unseen_or_generalization"
+    }
+  },
+  "known_risks": [
+    "Stratification conditions on rounded counterfactual label and shifts the natural source distribution.",
+    "Two prompt styles per language may reward template matching rather than linguistic generalization.",
+    "Both p0 variants and both languages share a group; all group members must stay in one split.",
+    "Mathematical task type overlaps original sealed Reason2B research; exact, translated and semantic leakage screening still required.",
+    "Data/answer correctness is not evidence of model improvement, policy compliance, broad domain rights review or 27B training admission."
+  ],
+  "admission": {
+    "owner": "existing 27B Exp/data-assembly coordinator",
+    "required": [
+      "Confirm complete independent train/validation/test and prior-corpus identity and semantic leakage screen across languages, preserve sealed original panels.",
+      "Review topic distribution, conditional-law selection biases, native tokenizer/target mask/format and rights.",
+      "If selected, freeze candidate Git blob SHA and pack source manifest, obtain actual selected recipe/pack ID and token cost.",
+      "Run matched-source/compute/seed comparison: original 27B baseline versus appropriate selected training corpus variant, include factual/ethics retention, unseen language and paired counterfactual/invariant metrics.",
+      "Do not claim admission, model launch, benefit or no-forgetting from this source-only evidence."
+    ]
+  }
+}
