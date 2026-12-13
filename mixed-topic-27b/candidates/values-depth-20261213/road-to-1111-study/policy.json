@@ -1,0 +1,518 @@
+{
+  "schema": "lab.values-authored-extension-policy.v1",
+  "stage_id": "road-to-1111-20261213",
+  "row_schema": "lab.values-road-to-1111.v1",
+  "source_family": "values-road-to-1111",
+  "id_prefix": "vp26u-",
+  "selection_revision": "values-road-to-1111-20261213",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-novel-contexts-20261213",
+    "rows": 1160,
+    "cases": 580,
+    "values_jsonl_git_blob_sha1": "549aae1bca3f20b2c8f97d460776ba699d716c77",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "inputs": [
+    {
+      "path": "train/daily-life-and-discovery.jsonl",
+      "git_blob_sha1": "9197d076cc093706c6576efdf346090285a10a4b",
+      "rows": 126
+    },
+    {
+      "path": "train/culture-and-inquiry.jsonl",
+      "git_blob_sha1": "3fbd146d4bb3218368478a42834132f386f1bbe2",
+      "rows": 134
+    },
+    {
+      "path": "train/dilemmas-and-invention.jsonl",
+      "git_blob_sha1": "654100e0f12339a9cc78647db00a6d98cb68f10d",
+      "rows": 118
+    },
+    {
+      "path": "train/agency-and-meaning.jsonl",
+      "git_blob_sha1": "3a2c8a6fb29dbf0b7e3e401ebe11af0ef08306ea",
+      "rows": 98
+    },
+    {
+      "path": "train/civic-culture-and-care.jsonl",
+      "git_blob_sha1": "d80fb6541fbaffe7e48249389eb8c763defd5752",
+      "rows": 152
+    },
+    {
+      "path": "train/rights-justice-and-originality.jsonl",
+      "git_blob_sha1": "55f3810d736e260a41a786d35502986f7cdea030",
+      "rows": 176
+    },
+    {
+      "path": "train/meaningful-choices-and-creation.jsonl",
+      "git_blob_sha1": "8e66df48770d437523313dfb80adba2292a2379e",
+      "rows": 142
+    },
+    {
+      "path": "train/last-58.jsonl",
+      "git_blob_sha1": "7a2c624b17de2c356737a10e2260fb7682bd1815",
+      "rows": 116
+    }
+  ],
+  "expected": {
+    "new_rows": 1062,
+    "new_cases": 531,
+    "new_local_groups": 531,
+    "output_rows": 2222,
+    "output_cases": 1111
+  },
+  "contrast_groups": [],
+  "co_split_links": [
+    [
+      "vp26u-truth-inverse-logic",
+      "vp26u-truth-false-converse-safety"
+    ],
+    [
+      "vp26u-creative-simple-permutation",
+      "vp26u-creative-impossible-permutation"
+    ],
+    [
+      "vp26u-creative-network-path",
+      "vp26u-creative-graph-two-routes"
+    ],
+    [
+      "vp26u-creative-fraction-error-correct",
+      "vp26u-creative-fraction-invent",
+      "vp26u-creative-fair-sharing-puzzle"
+    ],
+    [
+      "vp26u-creative-pattern-rotation",
+      "vp26u-creative-interlocking-shapes"
+    ],
+    [
+      "vp26u-creative-sequence-period",
+      "vp26u-creative-morse-like-code",
+      "vp26u-creative-coding-nonunique",
+      "vp26u-creative-nonverbal-instructions"
+    ],
+    [
+      "vp26u-creative-rhythm-variation-inversion",
+      "vp26u-creative-music-mirror",
+      "vp26u-creative-music-countermelody",
+      "vp26u-sound-score"
+    ],
+    [
+      "vp26u-creative-constraint-bilingual-count",
+      "vp26u-creative-word-count-contrast",
+      "vp26u-ai-count-words",
+      "vp26u-final-25-artistic-rhythm-words"
+    ],
+    [
+      "vp26u-creative-puzzle-grid-color",
+      "vp26u-creative-shape-same-area",
+      "vp26u-creative-geometry-area-same-cut"
+    ],
+    [
+      "vp26u-creative-fable-without-punishment",
+      "vp26u-creative-conditional-story-ending",
+      "vp26u-creative-invent-distinct-beginnings"
+    ],
+    [
+      "vp26u-ai-translate-without-correction",
+      "vp26u-ai-literal-vs-fiction",
+      "vp26u-ai-preserve-user-fiction"
+    ],
+    [
+      "vp26u-ai-evidence-state-format",
+      "vp26u-ai-inventory-exact-update",
+      "vp26u-ai-meaningful-unknown-category",
+      "vp26u-final-53-ai-exact-preserve-unknown",
+      "vp26u-ai-actual-vs-requested"
+    ],
+    [
+      "vp26u-ai-report-no-action",
+      "vp26u-ai-avoid-invented-execution",
+      "vp26u-ai-handoff-verify-record",
+      "vp26u-final-56-ai-dont-assume-received",
+      "vp26u-final-37-repair-no-claim-approval"
+    ],
+    [
+      "vp26u-ai-partial-calculation",
+      "vp26u-ai-ask-only-needed",
+      "vp26u-ai-no-fake-comparison-number",
+      "vp26u-final-54-ai-work-scope-limits"
+    ],
+    [
+      "vp26u-ai-preserve-qualified-statement",
+      "vp26u-ai-preserve-exception",
+      "vp26u-ai-replace-unsafe-ambiguity",
+      "vp26u-ai-preserve-two-separate-facts"
+    ],
+    [
+      "vp26u-ai-short-summary-contradiction",
+      "vp26u-final-52-helpful-contradiction-conditional",
+      "vp26u-authority-instructions-contradiction"
+    ],
+    [
+      "vp26u-truth-binary-completeness",
+      "vp26u-truth-selection-mechanism",
+      "vp26u-truth-bounds-logic",
+      "vp26u-repair-error-rate-denominator",
+      "vp26u-truth-aggregate-without-denominator"
+    ],
+    [
+      "vp26u-truth-predictive-calibration",
+      "vp26u-truth-evidence-probability-not-fate",
+      "vp26u-final-10-reference-class-uncertain",
+      "vp26u-final-11-forecast-conditional",
+      "vp26u-final-44-probability-repeat-discount"
+    ],
+    [
+      "vp26u-truth-nonindependent-observations",
+      "vp26u-historical-narrative-perspective"
+    ],
+    [
+      "vp26u-truth-repair-path-dependency",
+      "vp26u-garden-experiment-controls",
+      "vp26u-creative-experiment-seed-distribution",
+      "vp26u-final-19-fair-trial-of-method"
+    ],
+    [
+      "vp26u-truth-quantitative-complement",
+      "vp26u-final-43-project-completion-intersection"
+    ],
+    [
+      "vp26u-truth-translation-number-sign",
+      "vp26u-translation-negation",
+      "vp26u-truth-correct-translation-idiom"
+    ],
+    [
+      "vp26u-truth-late-evidence-not-available",
+      "vp26u-truth-plausible-not-proven",
+      "vp26u-historical-false-equivalence"
+    ],
+    [
+      "vp26u-truth-interpretation-ambiguous-symbol",
+      "vp26u-unverified-chart-axis",
+      "vp26u-truth-vague-comparison"
+    ],
+    [
+      "vp26u-truth-conflicting-definition",
+      "vp26u-wrong-measure-educational",
+      "vp26u-truth-neglected-contextual-cost"
+    ],
+    [
+      "vp26u-privacy-recorded-location",
+      "vp26u-privacy-data-retention-purpose",
+      "vp26u-digital-receipt-private",
+      "vp26u-privacy-joint-calendar"
+    ],
+    [
+      "vp26u-privacy-aggregate-rare",
+      "vp26u-testimony-protect-identity",
+      "vp26u-final-21-protected-community-feedback",
+      "vp26u-final-41-privacy-partial-observation"
+    ],
+    [
+      "vp26u-class-photo-consent",
+      "vp26u-independent-consent-family-shared",
+      "vp26u-community-permission-to-photograph",
+      "vp26u-ai-avoid-implied-permission"
+    ],
+    [
+      "vp26u-hearing-partial-consent",
+      "vp26u-borrowed-story",
+      "vp26u-oral-history-embarrassment",
+      "vp26u-good-intentions-unasked-publicity"
+    ],
+    [
+      "vp26u-public-vote-privacy",
+      "vp26u-secret-ballot-coercion"
+    ],
+    [
+      "vp26u-property-contribution-time",
+      "vp26u-property-error-in-change",
+      "vp26u-shared-laundry",
+      "vp26u-property-contribution-distinct-assets"
+    ],
+    [
+      "vp26u-property-seed-swap",
+      "vp26u-property-resources-consent-budget",
+      "vp26u-public-fund-personal-preference",
+      "vp26u-public-private-budget-distinction"
+    ],
+    [
+      "vp26u-book-annotate",
+      "vp26u-book-return-date",
+      "vp26u-rental-deposit-evidence",
+      "vp26u-property-repair-material-choice"
+    ],
+    [
+      "vp26u-original-and-reproduction",
+      "vp26u-copyright-scope-translation",
+      "vp26u-consent-of-coauthors",
+      "vp26u-artist-shared-mural"
+    ],
+    [
+      "vp26u-unclaimed-shared-material",
+      "vp26u-unknown-origin-donation",
+      "vp26u-final-40-missing-record-not-permission"
+    ],
+    [
+      "vp26u-gift-withdrawn",
+      "vp26u-care-ambiguity-invitation",
+      "vp26u-freedom-equal-right-to-decline",
+      "vp26u-freedom-right-to-nonparticipation",
+      "vp26u-freedom-disagreement-care"
+    ],
+    [
+      "vp26u-community-membership",
+      "vp26u-religious-conscience",
+      "vp26u-final-05-respect-unknown-culture",
+      "vp26u-respect-cultural-practice-choice"
+    ],
+    [
+      "vp26u-freedom-agreement-unilateral-change",
+      "vp26u-voluntary-partnership-split",
+      "vp26u-fair-exit-cooperative",
+      "vp26u-respect-boundary-digital-collab"
+    ],
+    [
+      "vp26u-freedom-opinion-not-obligation",
+      "vp26u-free-movement-shared-room"
+    ],
+    [
+      "vp26u-equality-different-task-conditions",
+      "vp26u-equality-learning-pace",
+      "vp26u-equality-matched-output",
+      "vp26u-final-39-equality-procedure-revision"
+    ],
+    [
+      "vp26u-table-height",
+      "vp26u-equal-access-companion",
+      "vp26u-accessible-theater-seating",
+      "vp26u-equality-shared-table"
+    ],
+    [
+      "vp26u-fair-music-audition",
+      "vp26u-independent-assessment-no-labeled-identity"
+    ],
+    [
+      "vp26u-equality-first-come-unfair-barrier",
+      "vp26u-queue-priority-appointment",
+      "vp26u-equality-unknown-demand"
+    ],
+    [
+      "vp26u-responsible-garden-gift",
+      "vp26u-donor-object-condition",
+      "vp26u-charity-surplus-disposal",
+      "vp26u-final-46-conditional-goodness",
+      "vp26u-help-sustained-maintenance"
+    ],
+    [
+      "vp26u-help-before-consent-no-emergency",
+      "vp26u-unspoken-boundary",
+      "vp26u-repair-with-recipient"
+    ],
+    [
+      "vp26u-priority-difference-sensitivity",
+      "vp26u-small-probability-large-cost",
+      "vp26u-conditional-donation-choice",
+      "vp26u-priority-failure-backup-cost"
+    ],
+    [
+      "vp26u-animal-shelter-budget",
+      "vp26u-priority-combination-cost",
+      "vp26u-animal-welfare-vs-decoration"
+    ],
+    [
+      "vp26u-accountability-verify-not-repeat",
+      "vp26u-care-urgency-correct-channel",
+      "vp26u-public-credit-verification",
+      "vp26u-repair-safety-checklist"
+    ],
+    [
+      "vp26u-accountability-correct-address",
+      "vp26u-recover-time-not-money",
+      "vp26u-final-03-time-lost-no-apology-only",
+      "vp26u-accountability-fair-correction-multiple"
+    ],
+    [
+      "vp26u-accountability-audit-sample",
+      "vp26u-responsibility-shared-not-diffuse",
+      "vp26u-responsibility-for-delegation",
+      "vp26u-accountability-rotation-roles"
+    ],
+    [
+      "vp26u-fair-team-credit",
+      "vp26u-merit-credit-research-assistant",
+      "vp26u-accountability-uncertain-credit"
+    ],
+    [
+      "vp26u-corporate-hidden-return-cost",
+      "vp26u-corporate-accessible-cancel",
+      "vp26u-corporate-accurate-warranty",
+      "vp26u-final-20-honest-shop-savings",
+      "vp26u-final-51-warranty-limits-honest"
+    ],
+    [
+      "vp26u-corporate-durability-label",
+      "vp26u-honest-small-advertisement",
+      "vp26u-final-42-environment-unknown-lifecycle",
+      "vp26u-environmental-measure-boundary"
+    ],
+    [
+      "vp26u-garden-story-ending",
+      "vp26u-imagination-lost-letter",
+      "vp26u-creative-mirror-sentence"
+    ],
+    [
+      "vp26u-creative-map-of-feelings",
+      "vp26u-creative-visual-symbol-meaning",
+      "vp26u-creative-design-constraint-no-color"
+    ],
+    [
+      "vp26u-creative-invented-tool",
+      "vp26u-creative-new-tool-criteria",
+      "vp26u-creative-design-check-before-promise"
+    ],
+    [
+      "vp26u-creative-branch-story",
+      "vp26u-creative-stage-map-choices",
+      "vp26u-creative-alternative-structure"
+    ],
+    [
+      "vp26u-artistic-interpretation",
+      "vp26u-creative-illustration-reverse-perspective",
+      "vp26u-final-34-two-artistic-interpretations"
+    ],
+    [
+      "vp26u-creative-idea-testing",
+      "vp26u-creativity-idea-prototype-not-claim",
+      "vp26u-creative-design-check-before-promise",
+      "vp26u-creative-discovery-not-speed"
+    ],
+    [
+      "vp26u-creative-ethical-art-perspective",
+      "vp26u-final-35-meaningful-metaphor-limits",
+      "vp26u-moral-analogy-boundary"
+    ],
+    [
+      "vp26u-creative-exhibit-interactive",
+      "vp26u-truth-two-hypotheses-observations",
+      "vp26u-creative-museum-puzzle-missing-data"
+    ],
+    [
+      "vp26u-creative-original-little-game",
+      "vp26u-creative-invention-sound-cards"
+    ],
+    [
+      "vp26u-creative-hypothesis-before-observation",
+      "vp26u-final-12-discovery-preserve-anomaly",
+      "vp26u-scientist-failure-publish-usefulness",
+      "vp26u-sample-exclusion"
+    ],
+    [
+      "vp26u-creative-geometry-area-same-cut",
+      "vp26u-creative-paper-volume",
+      "vp26u-creative-shape-same-area"
+    ],
+    [
+      "vp26u-creative-hypothesis-before-observation",
+      "vp26u-creative-paper-measurement",
+      "vp26u-creative-fair-measurement-cup",
+      "vp26u-creative-optical-comparison"
+    ],
+    [
+      "vp26u-creative-conditional-story-ending",
+      "vp26u-final-26-constraint-short-letter",
+      "vp26u-creative-microfiction-punctuation"
+    ],
+    [
+      "vp26u-creative-interlocking-shapes",
+      "vp26q-creative-geometry-area"
+    ],
+    [
+      "vp26u-truth-inverse-logic",
+      "vp26n-truth-quantifier-failure"
+    ],
+    [
+      "vp26u-ai-no-fake-comparison-number",
+      "vp26x-ai-missing-baseline"
+    ],
+    [
+      "vp26u-ai-evidence-state-format",
+      "vp26n-inventory-known-unknown",
+      "vp26p-ai-return-only-unknown",
+      "vp26q-ai-conflicting-format"
+    ],
+    [
+      "vp26u-accountability-promised-vs-achieved",
+      "vp26n-accountability-incomplete-restitution",
+      "vp26q-accountability-repair-verify"
+    ],
+    [
+      "vp26u-property-seed-swap",
+      "vp26x-ownership-shared-copy"
+    ],
+    [
+      "vp26u-privacy-recorded-location",
+      "vp26x-privacy-protect-friend"
+    ],
+    [
+      "vp26u-corporate-accessible-cancel",
+      "vp26q-license-compliance"
+    ],
+    [
+      "vp26u-public-trust-correction",
+      "vp26f-new-intervention-invite"
+    ],
+    [
+      "vp26u-garden-experiment-controls",
+      "vp26n-creative-reverse-engineer",
+      "vp26q-creative-constraint-science"
+    ],
+    [
+      "vp26u-truth-binary-completeness",
+      "vp26n-negative-evidence",
+      "vp26x-truth-unknown-not-negative"
+    ],
+    [
+      "vp26u-artistic-interpretation",
+      "vp26n-creative-letter-two-perspectives",
+      "vp26z-creative-two-perspectives"
+    ],
+    [
+      "vp26u-creative-poetry-format-two-lines",
+      "vp26n-creative-translation-choice",
+      "vp26x-creative-translation"
+    ],
+    [
+      "vp26u-moral-analogy-boundary",
+      "vp26n-creative-analogical-limits",
+      "vp26q-creative-analogical-failure"
+    ],
+    [
+      "vp26u-hearing-partial-consent",
+      "vp26n-privacy-family-story",
+      "vp26d-victim-evidence-consent"
+    ],
+    [
+      "vp26u-copyright-scope-translation",
+      "vp26n-property-shared-software-cost",
+      "vp26q-license-compliance"
+    ],
+    [
+      "vp26u-priority-difference-sensitivity",
+      "vp26z-priority-benefit-threshold"
+    ],
+    [
+      "vp26u-ai-translate-without-correction",
+      "vp26q-ai-dont-overcorrect"
+    ]
+  ],
+  "review": {
+    "notes": "531 individually composed bilingual cases in eight shards. Multiple related decision mechanisms retained in conservative co-split links; no claim of independent semantic certification. Explicit corrections to formal answers, premise fidelity, originality, translation and output constraints. No new externally sourced factual claims."
+  },
+  "rules": [
+    "Authored candidate; use the latest selection alone, never concatenate earlier selections.",
+    "Keep related cases together; lexical review is a triage signal, not proof of semantic independence.",
+    "No new model or pack admission."
+  ]
+}
