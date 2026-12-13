@@ -1,0 +1,2707 @@
+{
+  "checks": 700713,
+  "sink": 1568151,
+  "rows": [
+    {
+      "K": 64,
+      "B": 128,
+      "mode": "uniform",
+      "bytes": 2560,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1295,
+          "unknown": 2801
+        },
+        {
+          "total": 4096,
+          "known": 2826,
+          "unknown": 1270
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3089,
+              "known": 1081,
+              "unknown": 2008
+            },
+            {
+              "answered": 2353,
+              "known": 1512,
+              "unknown": 841
+            }
+          ],
+          "scored": 0,
+          "changes": 13156,
+          "retained": 13156,
+          "times": [
+            18,
+            18,
+            18
+          ],
+          "median": 18
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3338,
+              "known": 1148,
+              "unknown": 2190
+            },
+            {
+              "answered": 2783,
+              "known": 1832,
+              "unknown": 951
+            }
+          ],
+          "scored": 1385380,
+          "changes": 13156,
+          "retained": 11344,
+          "times": [
+            237,
+            236,
+            238
+          ],
+          "median": 237
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3320,
+              "known": 1127,
+              "unknown": 2193
+            },
+            {
+              "answered": 2691,
+              "known": 1769,
+              "unknown": 922
+            }
+          ],
+          "scored": 58612,
+          "changes": 13156,
+          "retained": 10885,
+          "times": [
+            33,
+            33,
+            32
+          ],
+          "median": 33
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3316,
+              "known": 1142,
+              "unknown": 2174
+            },
+            {
+              "answered": 2750,
+              "known": 1812,
+              "unknown": 938
+            }
+          ],
+          "scored": 104068,
+          "changes": 13156,
+          "retained": 11218,
+          "times": [
+            44,
+            44,
+            44
+          ],
+          "median": 44
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3334,
+              "known": 1150,
+              "unknown": 2184
+            },
+            {
+              "answered": 2764,
+              "known": 1819,
+              "unknown": 945
+            }
+          ],
+          "scored": 194980,
+          "changes": 13156,
+          "retained": 11319,
+          "times": [
+            66,
+            67,
+            66
+          ],
+          "median": 66
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "mode": "aligned-hot",
+      "bytes": 2560,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1349,
+          "unknown": 2747
+        },
+        {
+          "total": 4096,
+          "known": 2739,
+          "unknown": 1357
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 2887,
+              "known": 1016,
+              "unknown": 1871
+            },
+            {
+              "answered": 2277,
+              "known": 1352,
+              "unknown": 925
+            }
+          ],
+          "scored": 0,
+          "changes": 13159,
+          "retained": 13159,
+          "times": [
+            21,
+            21,
+            21
+          ],
+          "median": 21
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3085,
+              "known": 1093,
+              "unknown": 1992
+            },
+            {
+              "answered": 2504,
+              "known": 1533,
+              "unknown": 971
+            }
+          ],
+          "scored": 1385719,
+          "changes": 13159,
+          "retained": 12766,
+          "times": [
+            239,
+            240,
+            238
+          ],
+          "median": 239
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3076,
+              "known": 1065,
+              "unknown": 2011
+            },
+            {
+              "answered": 2487,
+              "known": 1518,
+              "unknown": 969
+            }
+          ],
+          "scored": 58627,
+          "changes": 13159,
+          "retained": 12572,
+          "times": [
+            35,
+            36,
+            36
+          ],
+          "median": 36
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3088,
+              "known": 1087,
+              "unknown": 2001
+            },
+            {
+              "answered": 2484,
+              "known": 1514,
+              "unknown": 970
+            }
+          ],
+          "scored": 104095,
+          "changes": 13159,
+          "retained": 12697,
+          "times": [
+            46,
+            47,
+            46
+          ],
+          "median": 46
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3062,
+              "known": 1078,
+              "unknown": 1984
+            },
+            {
+              "answered": 2500,
+              "known": 1530,
+              "unknown": 970
+            }
+          ],
+          "scored": 195031,
+          "changes": 13159,
+          "retained": 12759,
+          "times": [
+            85,
+            72,
+            70
+          ],
+          "median": 72
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "mode": "opposed-hot",
+      "bytes": 2560,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 696,
+          "unknown": 3400
+        },
+        {
+          "total": 4096,
+          "known": 2127,
+          "unknown": 1969
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3679,
+              "known": 649,
+              "unknown": 3030
+            },
+            {
+              "answered": 3246,
+              "known": 1706,
+              "unknown": 1540
+            }
+          ],
+          "scored": 0,
+          "changes": 13080,
+          "retained": 13080,
+          "times": [
+            12,
+            12,
+            12
+          ],
+          "median": 12
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 4049,
+              "known": 686,
+              "unknown": 3363
+            },
+            {
+              "answered": 4006,
+              "known": 2058,
+              "unknown": 1948
+            }
+          ],
+          "scored": 1376792,
+          "changes": 13080,
+          "retained": 12222,
+          "times": [
+            234,
+            228,
+            229
+          ],
+          "median": 229
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 4043,
+              "known": 682,
+              "unknown": 3361
+            },
+            {
+              "answered": 4000,
+              "known": 2057,
+              "unknown": 1943
+            }
+          ],
+          "scored": 58232,
+          "changes": 13080,
+          "retained": 11333,
+          "times": [
+            26,
+            28,
+            26
+          ],
+          "median": 26
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 4049,
+              "known": 686,
+              "unknown": 3363
+            },
+            {
+              "answered": 4005,
+              "known": 2056,
+              "unknown": 1949
+            }
+          ],
+          "scored": 103384,
+          "changes": 13080,
+          "retained": 11908,
+          "times": [
+            38,
+            38,
+            38
+          ],
+          "median": 38
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 4049,
+              "known": 686,
+              "unknown": 3363
+            },
+            {
+              "answered": 4006,
+              "known": 2058,
+              "unknown": 1948
+            }
+          ],
+          "scored": 193688,
+          "changes": 13080,
+          "retained": 12124,
+          "times": [
+            60,
+            60,
+            60
+          ],
+          "median": 60
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "mode": "query-shift",
+      "bytes": 2560,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1360,
+          "unknown": 2736
+        },
+        {
+          "total": 4096,
+          "known": 2222,
+          "unknown": 1874
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 2907,
+              "known": 1030,
+              "unknown": 1877
+            },
+            {
+              "answered": 3217,
+              "known": 1762,
+              "unknown": 1455
+            }
+          ],
+          "scored": 0,
+          "changes": 13098,
+          "retained": 13098,
+          "times": [
+            18,
+            16,
+            17
+          ],
+          "median": 17
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3117,
+              "known": 1124,
+              "unknown": 1993
+            },
+            {
+              "answered": 3630,
+              "known": 2006,
+              "unknown": 1624
+            }
+          ],
+          "scored": 1378826,
+          "changes": 13098,
+          "retained": 12814,
+          "times": [
+            239,
+            249,
+            235
+          ],
+          "median": 239
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3175,
+              "known": 1107,
+              "unknown": 2068
+            },
+            {
+              "answered": 3586,
+              "known": 1985,
+              "unknown": 1601
+            }
+          ],
+          "scored": 58322,
+          "changes": 13098,
+          "retained": 12432,
+          "times": [
+            30,
+            31,
+            31
+          ],
+          "median": 31
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3121,
+              "known": 1122,
+              "unknown": 1999
+            },
+            {
+              "answered": 3639,
+              "known": 2015,
+              "unknown": 1624
+            }
+          ],
+          "scored": 103546,
+          "changes": 13098,
+          "retained": 12683,
+          "times": [
+            42,
+            41,
+            43
+          ],
+          "median": 42
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3096,
+              "known": 1113,
+              "unknown": 1983
+            },
+            {
+              "answered": 3631,
+              "known": 2006,
+              "unknown": 1625
+            }
+          ],
+          "scored": 193994,
+          "changes": 13098,
+          "retained": 12787,
+          "times": [
+            67,
+            64,
+            65
+          ],
+          "median": 65
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "mode": "write-query-shift",
+      "bytes": 2560,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1367,
+          "unknown": 2729
+        },
+        {
+          "total": 4096,
+          "known": 2204,
+          "unknown": 1892
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 2885,
+              "known": 1027,
+              "unknown": 1858
+            },
+            {
+              "answered": 2588,
+              "known": 1402,
+              "unknown": 1186
+            }
+          ],
+          "scored": 0,
+          "changes": 13077,
+          "retained": 13077,
+          "times": [
+            20,
+            21,
+            20
+          ],
+          "median": 20
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3102,
+              "known": 1126,
+              "unknown": 1976
+            },
+            {
+              "answered": 3242,
+              "known": 1656,
+              "unknown": 1586
+            }
+          ],
+          "scored": 1376453,
+          "changes": 13077,
+          "retained": 12256,
+          "times": [
+            242,
+            267,
+            238
+          ],
+          "median": 242
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3119,
+              "known": 1098,
+              "unknown": 2021
+            },
+            {
+              "answered": 3204,
+              "known": 1638,
+              "unknown": 1566
+            }
+          ],
+          "scored": 58217,
+          "changes": 13077,
+          "retained": 12058,
+          "times": [
+            34,
+            34,
+            34
+          ],
+          "median": 34
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3101,
+              "known": 1117,
+              "unknown": 1984
+            },
+            {
+              "answered": 3254,
+              "known": 1675,
+              "unknown": 1579
+            }
+          ],
+          "scored": 103357,
+          "changes": 13077,
+          "retained": 12198,
+          "times": [
+            47,
+            45,
+            45
+          ],
+          "median": 45
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3119,
+              "known": 1126,
+              "unknown": 1993
+            },
+            {
+              "answered": 3259,
+              "known": 1672,
+              "unknown": 1587
+            }
+          ],
+          "scored": 193637,
+          "changes": 13077,
+          "retained": 12234,
+          "times": [
+            68,
+            67,
+            66
+          ],
+          "median": 67
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "mode": "uniform",
+      "bytes": 4608,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1275,
+          "unknown": 2821
+        },
+        {
+          "total": 4096,
+          "known": 2776,
+          "unknown": 1320
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3854,
+              "known": 1275,
+              "unknown": 2579
+            },
+            {
+              "answered": 3148,
+              "known": 2097,
+              "unknown": 1051
+            }
+          ],
+          "scored": 0,
+          "changes": 13041,
+          "retained": 13041,
+          "times": [
+            24,
+            24,
+            24
+          ],
+          "median": 24
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3901,
+              "known": 1254,
+              "unknown": 2647
+            },
+            {
+              "answered": 3526,
+              "known": 2336,
+              "unknown": 1190
+            }
+          ],
+          "scored": 2680161,
+          "changes": 13041,
+          "retained": 12837,
+          "times": [
+            436,
+            436,
+            437
+          ],
+          "median": 436
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3905,
+              "known": 1231,
+              "unknown": 2674
+            },
+            {
+              "answered": 3429,
+              "known": 2264,
+              "unknown": 1165
+            }
+          ],
+          "scored": 49845,
+          "changes": 13041,
+          "retained": 12496,
+          "times": [
+            38,
+            37,
+            36
+          ],
+          "median": 37
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3912,
+              "known": 1248,
+              "unknown": 2664
+            },
+            {
+              "answered": 3506,
+              "known": 2329,
+              "unknown": 1177
+            }
+          ],
+          "scored": 86649,
+          "changes": 13041,
+          "retained": 12678,
+          "times": [
+            45,
+            45,
+            46
+          ],
+          "median": 45
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3911,
+              "known": 1252,
+              "unknown": 2659
+            },
+            {
+              "answered": 3526,
+              "known": 2336,
+              "unknown": 1190
+            }
+          ],
+          "scored": 160257,
+          "changes": 13041,
+          "retained": 12802,
+          "times": [
+            63,
+            63,
+            63
+          ],
+          "median": 63
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "mode": "aligned-hot",
+      "bytes": 4608,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1370,
+          "unknown": 2726
+        },
+        {
+          "total": 4096,
+          "known": 2745,
+          "unknown": 1351
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3769,
+              "known": 1370,
+              "unknown": 2399
+            },
+            {
+              "answered": 3191,
+              "known": 2042,
+              "unknown": 1149
+            }
+          ],
+          "scored": 0,
+          "changes": 13122,
+          "retained": 13122,
+          "times": [
+            27,
+            27,
+            28
+          ],
+          "median": 27
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3837,
+              "known": 1351,
+              "unknown": 2486
+            },
+            {
+              "answered": 3237,
+              "known": 2085,
+              "unknown": 1152
+            }
+          ],
+          "scored": 2699682,
+          "changes": 13122,
+          "retained": 12962,
+          "times": [
+            451,
+            451,
+            449
+          ],
+          "median": 451
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3822,
+              "known": 1307,
+              "unknown": 2515
+            },
+            {
+              "answered": 3140,
+              "known": 2000,
+              "unknown": 1140
+            }
+          ],
+          "scored": 50250,
+          "changes": 13122,
+          "retained": 12935,
+          "times": [
+            41,
+            42,
+            41
+          ],
+          "median": 41
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3850,
+              "known": 1342,
+              "unknown": 2508
+            },
+            {
+              "answered": 3198,
+              "known": 2047,
+              "unknown": 1151
+            }
+          ],
+          "scored": 87378,
+          "changes": 13122,
+          "retained": 12945,
+          "times": [
+            49,
+            50,
+            50
+          ],
+          "median": 50
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3821,
+              "known": 1345,
+              "unknown": 2476
+            },
+            {
+              "answered": 3244,
+              "known": 2093,
+              "unknown": 1151
+            }
+          ],
+          "scored": 161634,
+          "changes": 13122,
+          "retained": 12964,
+          "times": [
+            68,
+            68,
+            67
+          ],
+          "median": 68
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "mode": "opposed-hot",
+      "bytes": 4608,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 634,
+          "unknown": 3462
+        },
+        {
+          "total": 4096,
+          "known": 1961,
+          "unknown": 2135
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 4009,
+              "known": 634,
+              "unknown": 3375
+            },
+            {
+              "answered": 3701,
+              "known": 1806,
+              "unknown": 1895
+            }
+          ],
+          "scored": 0,
+          "changes": 13023,
+          "retained": 13023,
+          "times": [
+            15,
+            15,
+            15
+          ],
+          "median": 15
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 4078,
+              "known": 634,
+              "unknown": 3444
+            },
+            {
+              "answered": 4059,
+              "known": 1936,
+              "unknown": 2123
+            }
+          ],
+          "scored": 2675823,
+          "changes": 13023,
+          "retained": 13023,
+          "times": [
+            436,
+            434,
+            434
+          ],
+          "median": 434
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 4076,
+              "known": 632,
+              "unknown": 3444
+            },
+            {
+              "answered": 4054,
+              "known": 1935,
+              "unknown": 2119
+            }
+          ],
+          "scored": 49755,
+          "changes": 13023,
+          "retained": 12890,
+          "times": [
+            27,
+            27,
+            27
+          ],
+          "median": 27
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 4078,
+              "known": 634,
+              "unknown": 3444
+            },
+            {
+              "answered": 4061,
+              "known": 1935,
+              "unknown": 2126
+            }
+          ],
+          "scored": 86487,
+          "changes": 13023,
+          "retained": 13010,
+          "times": [
+            36,
+            36,
+            36
+          ],
+          "median": 36
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 4077,
+              "known": 634,
+              "unknown": 3443
+            },
+            {
+              "answered": 4059,
+              "known": 1936,
+              "unknown": 2123
+            }
+          ],
+          "scored": 159951,
+          "changes": 13023,
+          "retained": 13023,
+          "times": [
+            55,
+            54,
+            55
+          ],
+          "median": 55
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "mode": "query-shift",
+      "bytes": 4608,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1392,
+          "unknown": 2704
+        },
+        {
+          "total": 4096,
+          "known": 2194,
+          "unknown": 1902
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3772,
+              "known": 1392,
+              "unknown": 2380
+            },
+            {
+              "answered": 3683,
+              "known": 1996,
+              "unknown": 1687
+            }
+          ],
+          "scored": 0,
+          "changes": 13089,
+          "retained": 13089,
+          "times": [
+            20,
+            20,
+            20
+          ],
+          "median": 20
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3829,
+              "known": 1370,
+              "unknown": 2459
+            },
+            {
+              "answered": 3933,
+              "known": 2110,
+              "unknown": 1823
+            }
+          ],
+          "scored": 2691729,
+          "changes": 13089,
+          "retained": 13037,
+          "times": [
+            440,
+            442,
+            444
+          ],
+          "median": 442
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3842,
+              "known": 1339,
+              "unknown": 2503
+            },
+            {
+              "answered": 3874,
+              "known": 2090,
+              "unknown": 1784
+            }
+          ],
+          "scored": 50085,
+          "changes": 13089,
+          "retained": 12976,
+          "times": [
+            32,
+            33,
+            35
+          ],
+          "median": 33
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3839,
+              "known": 1373,
+              "unknown": 2466
+            },
+            {
+              "answered": 3913,
+              "known": 2102,
+              "unknown": 1811
+            }
+          ],
+          "scored": 87081,
+          "changes": 13089,
+          "retained": 13024,
+          "times": [
+            42,
+            41,
+            42
+          ],
+          "median": 42
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3827,
+              "known": 1367,
+              "unknown": 2460
+            },
+            {
+              "answered": 3929,
+              "known": 2110,
+              "unknown": 1819
+            }
+          ],
+          "scored": 161073,
+          "changes": 13089,
+          "retained": 13036,
+          "times": [
+            61,
+            59,
+            59
+          ],
+          "median": 59
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "mode": "write-query-shift",
+      "bytes": 4608,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1360,
+          "unknown": 2736
+        },
+        {
+          "total": 4096,
+          "known": 2394,
+          "unknown": 1702
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3769,
+              "known": 1360,
+              "unknown": 2409
+            },
+            {
+              "answered": 3478,
+              "known": 2079,
+              "unknown": 1399
+            }
+          ],
+          "scored": 0,
+          "changes": 13118,
+          "retained": 13118,
+          "times": [
+            26,
+            27,
+            26
+          ],
+          "median": 26
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3817,
+              "known": 1336,
+              "unknown": 2481
+            },
+            {
+              "answered": 3791,
+              "known": 2217,
+              "unknown": 1574
+            }
+          ],
+          "scored": 2698718,
+          "changes": 13118,
+          "retained": 12811,
+          "times": [
+            448,
+            448,
+            451
+          ],
+          "median": 448
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3821,
+              "known": 1304,
+              "unknown": 2517
+            },
+            {
+              "answered": 3703,
+              "known": 2167,
+              "unknown": 1536
+            }
+          ],
+          "scored": 50230,
+          "changes": 13118,
+          "retained": 12701,
+          "times": [
+            40,
+            39,
+            39
+          ],
+          "median": 39
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3821,
+              "known": 1323,
+              "unknown": 2498
+            },
+            {
+              "answered": 3751,
+              "known": 2195,
+              "unknown": 1556
+            }
+          ],
+          "scored": 87342,
+          "changes": 13118,
+          "retained": 12769,
+          "times": [
+            48,
+            48,
+            51
+          ],
+          "median": 48
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3804,
+              "known": 1329,
+              "unknown": 2475
+            },
+            {
+              "answered": 3790,
+              "known": 2229,
+              "unknown": 1561
+            }
+          ],
+          "scored": 161566,
+          "changes": 13118,
+          "retained": 12793,
+          "times": [
+            66,
+            66,
+            90
+          ],
+          "median": 66
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "mode": "uniform",
+      "bytes": 4096,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 795,
+          "unknown": 3301
+        },
+        {
+          "total": 4096,
+          "known": 2350,
+          "unknown": 1746
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3639,
+              "known": 748,
+              "unknown": 2891
+            },
+            {
+              "answered": 3135,
+              "known": 1827,
+              "unknown": 1308
+            }
+          ],
+          "scored": 0,
+          "changes": 13191,
+          "retained": 13191,
+          "times": [
+            13,
+            12,
+            13
+          ],
+          "median": 13
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3467,
+              "known": 720,
+              "unknown": 2747
+            },
+            {
+              "answered": 3011,
+              "known": 1743,
+              "unknown": 1268
+            }
+          ],
+          "scored": 824135,
+          "changes": 13191,
+          "retained": 10412,
+          "times": [
+            149,
+            149,
+            148
+          ],
+          "median": 149
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3466,
+              "known": 718,
+              "unknown": 2748
+            },
+            {
+              "answered": 2992,
+              "known": 1727,
+              "unknown": 1265
+            }
+          ],
+          "scored": 61859,
+          "changes": 13191,
+          "retained": 10245,
+          "times": [
+            34,
+            33,
+            34
+          ],
+          "median": 34
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3460,
+              "known": 718,
+              "unknown": 2742
+            },
+            {
+              "answered": 3010,
+              "known": 1739,
+              "unknown": 1271
+            }
+          ],
+          "scored": 110527,
+          "changes": 13191,
+          "retained": 10384,
+          "times": [
+            45,
+            45,
+            45
+          ],
+          "median": 45
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3472,
+              "known": 722,
+              "unknown": 2750
+            },
+            {
+              "answered": 3002,
+              "known": 1734,
+              "unknown": 1268
+            }
+          ],
+          "scored": 207863,
+          "changes": 13191,
+          "retained": 10373,
+          "times": [
+            69,
+            69,
+            68
+          ],
+          "median": 69
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "mode": "aligned-hot",
+      "bytes": 4096,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1191,
+          "unknown": 2905
+        },
+        {
+          "total": 4096,
+          "known": 2516,
+          "unknown": 1580
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3091,
+              "known": 936,
+              "unknown": 2155
+            },
+            {
+              "answered": 2471,
+              "known": 1288,
+              "unknown": 1183
+            }
+          ],
+          "scored": 0,
+          "changes": 13092,
+          "retained": 13092,
+          "times": [
+            18,
+            18,
+            18
+          ],
+          "median": 18
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 2885,
+              "known": 859,
+              "unknown": 2026
+            },
+            {
+              "answered": 2456,
+              "known": 1286,
+              "unknown": 1170
+            }
+          ],
+          "scored": 817700,
+          "changes": 13092,
+          "retained": 10094,
+          "times": [
+            172,
+            153,
+            152
+          ],
+          "median": 153
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 2874,
+              "known": 861,
+              "unknown": 2013
+            },
+            {
+              "answered": 2444,
+              "known": 1280,
+              "unknown": 1164
+            }
+          ],
+          "scored": 61364,
+          "changes": 13092,
+          "retained": 9783,
+          "times": [
+            36,
+            37,
+            37
+          ],
+          "median": 37
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 2890,
+              "known": 864,
+              "unknown": 2026
+            },
+            {
+              "answered": 2443,
+              "known": 1270,
+              "unknown": 1173
+            }
+          ],
+          "scored": 109636,
+          "changes": 13092,
+          "retained": 10013,
+          "times": [
+            49,
+            48,
+            48
+          ],
+          "median": 48
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 2894,
+              "known": 865,
+              "unknown": 2029
+            },
+            {
+              "answered": 2440,
+              "known": 1277,
+              "unknown": 1163
+            }
+          ],
+          "scored": 206180,
+          "changes": 13092,
+          "retained": 10069,
+          "times": [
+            72,
+            72,
+            73
+          ],
+          "median": 72
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "mode": "opposed-hot",
+      "bytes": 4096,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 246,
+          "unknown": 3850
+        },
+        {
+          "total": 4096,
+          "known": 956,
+          "unknown": 3140
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3951,
+              "known": 235,
+              "unknown": 3716
+            },
+            {
+              "answered": 3839,
+              "known": 893,
+              "unknown": 2946
+            }
+          ],
+          "scored": 0,
+          "changes": 13097,
+          "retained": 13097,
+          "times": [
+            9,
+            8,
+            8
+          ],
+          "median": 8
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 4014,
+              "known": 233,
+              "unknown": 3781
+            },
+            {
+              "answered": 4013,
+              "known": 914,
+              "unknown": 3099
+            }
+          ],
+          "scored": 818025,
+          "changes": 13097,
+          "retained": 8190,
+          "times": [
+            148,
+            150,
+            148
+          ],
+          "median": 148
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 4002,
+              "known": 229,
+              "unknown": 3773
+            },
+            {
+              "answered": 3997,
+              "known": 909,
+              "unknown": 3088
+            }
+          ],
+          "scored": 61389,
+          "changes": 13097,
+          "retained": 8064,
+          "times": [
+            31,
+            31,
+            31
+          ],
+          "median": 31
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 4009,
+              "known": 230,
+              "unknown": 3779
+            },
+            {
+              "answered": 4010,
+              "known": 917,
+              "unknown": 3093
+            }
+          ],
+          "scored": 109681,
+          "changes": 13097,
+          "retained": 8223,
+          "times": [
+            43,
+            43,
+            44
+          ],
+          "median": 43
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 4010,
+              "known": 232,
+              "unknown": 3778
+            },
+            {
+              "answered": 4013,
+              "known": 914,
+              "unknown": 3099
+            }
+          ],
+          "scored": 206265,
+          "changes": 13097,
+          "retained": 8209,
+          "times": [
+            68,
+            67,
+            66
+          ],
+          "median": 67
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "mode": "query-shift",
+      "bytes": 4096,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1192,
+          "unknown": 2904
+        },
+        {
+          "total": 4096,
+          "known": 937,
+          "unknown": 3159
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3097,
+              "known": 929,
+              "unknown": 2168
+            },
+            {
+              "answered": 3795,
+              "known": 852,
+              "unknown": 2943
+            }
+          ],
+          "scored": 0,
+          "changes": 13085,
+          "retained": 13085,
+          "times": [
+            15,
+            12,
+            13
+          ],
+          "median": 13
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 2859,
+              "known": 834,
+              "unknown": 2025
+            },
+            {
+              "answered": 3911,
+              "known": 873,
+              "unknown": 3038
+            }
+          ],
+          "scored": 817245,
+          "changes": 13085,
+          "retained": 9216,
+          "times": [
+            149,
+            149,
+            148
+          ],
+          "median": 149
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 2869,
+              "known": 833,
+              "unknown": 2036
+            },
+            {
+              "answered": 3885,
+              "known": 866,
+              "unknown": 3019
+            }
+          ],
+          "scored": 61329,
+          "changes": 13085,
+          "retained": 9029,
+          "times": [
+            34,
+            33,
+            34
+          ],
+          "median": 34
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 2851,
+              "known": 830,
+              "unknown": 2021
+            },
+            {
+              "answered": 3899,
+              "known": 870,
+              "unknown": 3029
+            }
+          ],
+          "scored": 109573,
+          "changes": 13085,
+          "retained": 9241,
+          "times": [
+            46,
+            45,
+            45
+          ],
+          "median": 45
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 2861,
+              "known": 840,
+              "unknown": 2021
+            },
+            {
+              "answered": 3910,
+              "known": 875,
+              "unknown": 3035
+            }
+          ],
+          "scored": 206061,
+          "changes": 13085,
+          "retained": 9240,
+          "times": [
+            68,
+            69,
+            68
+          ],
+          "median": 68
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "mode": "write-query-shift",
+      "bytes": 4096,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1227,
+          "unknown": 2869
+        },
+        {
+          "total": 4096,
+          "known": 1654,
+          "unknown": 2442
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3088,
+              "known": 963,
+              "unknown": 2125
+            },
+            {
+              "answered": 2921,
+              "known": 1190,
+              "unknown": 1731
+            }
+          ],
+          "scored": 0,
+          "changes": 13059,
+          "retained": 13059,
+          "times": [
+            16,
+            16,
+            17
+          ],
+          "median": 16
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 2885,
+              "known": 894,
+              "unknown": 1991
+            },
+            {
+              "answered": 3025,
+              "known": 1060,
+              "unknown": 1965
+            }
+          ],
+          "scored": 815555,
+          "changes": 13059,
+          "retained": 9529,
+          "times": [
+            158,
+            182,
+            150
+          ],
+          "median": 158
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 2857,
+              "known": 872,
+              "unknown": 1985
+            },
+            {
+              "answered": 2941,
+              "known": 1066,
+              "unknown": 1875
+            }
+          ],
+          "scored": 61199,
+          "changes": 13059,
+          "retained": 9324,
+          "times": [
+            44,
+            43,
+            36
+          ],
+          "median": 43
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 2872,
+              "known": 891,
+              "unknown": 1981
+            },
+            {
+              "answered": 2988,
+              "known": 1057,
+              "unknown": 1931
+            }
+          ],
+          "scored": 109339,
+          "changes": 13059,
+          "retained": 9412,
+          "times": [
+            58,
+            59,
+            47
+          ],
+          "median": 58
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 2882,
+              "known": 894,
+              "unknown": 1988
+            },
+            {
+              "answered": 3019,
+              "known": 1067,
+              "unknown": 1952
+            }
+          ],
+          "scored": 205619,
+          "changes": 13059,
+          "retained": 9518,
+          "times": [
+            87,
+            72,
+            71
+          ],
+          "median": 72
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "mode": "uniform",
+      "bytes": 6144,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 767,
+          "unknown": 3329
+        },
+        {
+          "total": 4096,
+          "known": 2312,
+          "unknown": 1784
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3988,
+              "known": 767,
+              "unknown": 3221
+            },
+            {
+              "answered": 3625,
+              "known": 2107,
+              "unknown": 1518
+            }
+          ],
+          "scored": 0,
+          "changes": 13136,
+          "retained": 13136,
+          "times": [
+            16,
+            16,
+            16
+          ],
+          "median": 16
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3937,
+              "known": 752,
+              "unknown": 3185
+            },
+            {
+              "answered": 3594,
+              "known": 2047,
+              "unknown": 1547
+            }
+          ],
+          "scored": 2238800,
+          "changes": 13136,
+          "retained": 12228,
+          "times": [
+            371,
+            372,
+            371
+          ],
+          "median": 371
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3901,
+              "known": 742,
+              "unknown": 3159
+            },
+            {
+              "answered": 3533,
+              "known": 2014,
+              "unknown": 1519
+            }
+          ],
+          "scored": 53392,
+          "changes": 13136,
+          "retained": 12049,
+          "times": [
+            36,
+            37,
+            36
+          ],
+          "median": 36
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3920,
+              "known": 746,
+              "unknown": 3174
+            },
+            {
+              "answered": 3569,
+              "known": 2035,
+              "unknown": 1534
+            }
+          ],
+          "scored": 93648,
+          "changes": 13136,
+          "retained": 12179,
+          "times": [
+            46,
+            46,
+            46
+          ],
+          "median": 46
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3933,
+              "known": 751,
+              "unknown": 3182
+            },
+            {
+              "answered": 3587,
+              "known": 2042,
+              "unknown": 1545
+            }
+          ],
+          "scored": 174160,
+          "changes": 13136,
+          "retained": 12224,
+          "times": [
+            66,
+            66,
+            65
+          ],
+          "median": 66
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "mode": "aligned-hot",
+      "bytes": 6144,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1188,
+          "unknown": 2908
+        },
+        {
+          "total": 4096,
+          "known": 2479,
+          "unknown": 1617
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3822,
+              "known": 1188,
+              "unknown": 2634
+            },
+            {
+              "answered": 3246,
+              "known": 1846,
+              "unknown": 1400
+            }
+          ],
+          "scored": 0,
+          "changes": 13049,
+          "retained": 13049,
+          "times": [
+            23,
+            23,
+            23
+          ],
+          "median": 23
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3753,
+              "known": 1131,
+              "unknown": 2622
+            },
+            {
+              "answered": 3223,
+              "known": 1810,
+              "unknown": 1413
+            }
+          ],
+          "scored": 2222009,
+          "changes": 13049,
+          "retained": 12808,
+          "times": [
+            403,
+            377,
+            376
+          ],
+          "median": 377
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3735,
+              "known": 1109,
+              "unknown": 2626
+            },
+            {
+              "answered": 3195,
+              "known": 1778,
+              "unknown": 1417
+            }
+          ],
+          "scored": 52957,
+          "changes": 13049,
+          "retained": 12471,
+          "times": [
+            42,
+            42,
+            41
+          ],
+          "median": 42
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3754,
+              "known": 1121,
+              "unknown": 2633
+            },
+            {
+              "answered": 3189,
+              "known": 1790,
+              "unknown": 1399
+            }
+          ],
+          "scored": 92865,
+          "changes": 13049,
+          "retained": 12675,
+          "times": [
+            51,
+            51,
+            51
+          ],
+          "median": 51
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3740,
+              "known": 1122,
+              "unknown": 2618
+            },
+            {
+              "answered": 3209,
+              "known": 1803,
+              "unknown": 1406
+            }
+          ],
+          "scored": 172681,
+          "changes": 13049,
+          "retained": 12779,
+          "times": [
+            70,
+            71,
+            71
+          ],
+          "median": 71
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "mode": "opposed-hot",
+      "bytes": 6144,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 265,
+          "unknown": 3831
+        },
+        {
+          "total": 4096,
+          "known": 913,
+          "unknown": 3183
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 4059,
+              "known": 265,
+              "unknown": 3794
+            },
+            {
+              "answered": 3959,
+              "known": 877,
+              "unknown": 3082
+            }
+          ],
+          "scored": 0,
+          "changes": 13084,
+          "retained": 13084,
+          "times": [
+            9,
+            9,
+            9
+          ],
+          "median": 9
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 4071,
+              "known": 264,
+              "unknown": 3807
+            },
+            {
+              "answered": 4068,
+              "known": 892,
+              "unknown": 3176
+            }
+          ],
+          "scored": 2228764,
+          "changes": 13084,
+          "retained": 12759,
+          "times": [
+            367,
+            366,
+            372
+          ],
+          "median": 367
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 4073,
+              "known": 264,
+              "unknown": 3809
+            },
+            {
+              "answered": 4065,
+              "known": 892,
+              "unknown": 3173
+            }
+          ],
+          "scored": 53132,
+          "changes": 13084,
+          "retained": 12271,
+          "times": [
+            31,
+            30,
+            30
+          ],
+          "median": 30
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 4070,
+              "known": 262,
+              "unknown": 3808
+            },
+            {
+              "answered": 4068,
+              "known": 894,
+              "unknown": 3174
+            }
+          ],
+          "scored": 93180,
+          "changes": 13084,
+          "retained": 12576,
+          "times": [
+            39,
+            40,
+            40
+          ],
+          "median": 40
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 4072,
+              "known": 264,
+              "unknown": 3808
+            },
+            {
+              "answered": 4069,
+              "known": 893,
+              "unknown": 3176
+            }
+          ],
+          "scored": 173276,
+          "changes": 13084,
+          "retained": 12737,
+          "times": [
+            60,
+            59,
+            59
+          ],
+          "median": 59
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "mode": "query-shift",
+      "bytes": 6144,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1247,
+          "unknown": 2849
+        },
+        {
+          "total": 4096,
+          "known": 1071,
+          "unknown": 3025
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3833,
+              "known": 1247,
+              "unknown": 2586
+            },
+            {
+              "answered": 3954,
+              "known": 1044,
+              "unknown": 2910
+            }
+          ],
+          "scored": 0,
+          "changes": 13124,
+          "retained": 13124,
+          "times": [
+            15,
+            14,
+            14
+          ],
+          "median": 14
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3729,
+              "known": 1184,
+              "unknown": 2545
+            },
+            {
+              "answered": 4040,
+              "known": 1046,
+              "unknown": 2994
+            }
+          ],
+          "scored": 2236484,
+          "changes": 13124,
+          "retained": 12777,
+          "times": [
+            375,
+            372,
+            372
+          ],
+          "median": 372
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3716,
+              "known": 1158,
+              "unknown": 2558
+            },
+            {
+              "answered": 4028,
+              "known": 1045,
+              "unknown": 2983
+            }
+          ],
+          "scored": 53332,
+          "changes": 13124,
+          "retained": 12419,
+          "times": [
+            35,
+            34,
+            34
+          ],
+          "median": 34
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3718,
+              "known": 1181,
+              "unknown": 2537
+            },
+            {
+              "answered": 4029,
+              "known": 1049,
+              "unknown": 2980
+            }
+          ],
+          "scored": 93540,
+          "changes": 13124,
+          "retained": 12658,
+          "times": [
+            45,
+            45,
+            45
+          ],
+          "median": 45
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3719,
+              "known": 1183,
+              "unknown": 2536
+            },
+            {
+              "answered": 4039,
+              "known": 1045,
+              "unknown": 2994
+            }
+          ],
+          "scored": 173956,
+          "changes": 13124,
+          "retained": 12750,
+          "times": [
+            65,
+            64,
+            64
+          ],
+          "median": 64
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "mode": "write-query-shift",
+      "bytes": 6144,
+      "denom": [
+        {
+          "total": 4096,
+          "known": 1181,
+          "unknown": 2915
+        },
+        {
+          "total": 4096,
+          "known": 1645,
+          "unknown": 2451
+        }
+      ],
+      "stats": {
+        "fifo": {
+          "phase": [
+            {
+              "answered": 3846,
+              "known": 1181,
+              "unknown": 2665
+            },
+            {
+              "answered": 3737,
+              "known": 1553,
+              "unknown": 2184
+            }
+          ],
+          "scored": 0,
+          "changes": 13129,
+          "retained": 13129,
+          "times": [
+            22,
+            22,
+            22
+          ],
+          "median": 22
+        },
+        "full": {
+          "phase": [
+            {
+              "answered": 3739,
+              "known": 1101,
+              "unknown": 2638
+            },
+            {
+              "answered": 3828,
+              "known": 1442,
+              "unknown": 2386
+            }
+          ],
+          "scored": 2237449,
+          "changes": 13129,
+          "retained": 12707,
+          "times": [
+            377,
+            377,
+            432
+          ],
+          "median": 377
+        },
+        "sample4": {
+          "phase": [
+            {
+              "answered": 3728,
+              "known": 1074,
+              "unknown": 2654
+            },
+            {
+              "answered": 3772,
+              "known": 1426,
+              "unknown": 2346
+            }
+          ],
+          "scored": 53357,
+          "changes": 13129,
+          "retained": 12319,
+          "times": [
+            40,
+            40,
+            40
+          ],
+          "median": 40
+        },
+        "sample8": {
+          "phase": [
+            {
+              "answered": 3738,
+              "known": 1096,
+              "unknown": 2642
+            },
+            {
+              "answered": 3817,
+              "known": 1447,
+              "unknown": 2370
+            }
+          ],
+          "scored": 93585,
+          "changes": 13129,
+          "retained": 12598,
+          "times": [
+            49,
+            50,
+            49
+          ],
+          "median": 49
+        },
+        "sample16": {
+          "phase": [
+            {
+              "answered": 3749,
+              "known": 1100,
+              "unknown": 2649
+            },
+            {
+              "answered": 3835,
+              "known": 1452,
+              "unknown": 2383
+            }
+          ],
+          "scored": 174041,
+          "changes": 13129,
+          "retained": 12655,
+          "times": [
+            69,
+            69,
+            69
+          ],
+          "median": 69
+        }
+      }
+    }
+  ],
+  "clock": "Date.now ms, 3 rotated timed batches after correctness warmup; pre-generated inputs, arm-only replay including state allocation, output and demand decay; excludes oracle and generation"
+}
