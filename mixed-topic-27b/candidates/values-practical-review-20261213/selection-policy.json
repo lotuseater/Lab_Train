@@ -150,7 +150,7 @@
     {
       "family": "practical",
       "path": "values-practical-review-20261213/train/practical.jsonl",
-      "blob": "b48678a0c51be4803b9fec190438460913b8e09a",
+      "blob": "49d021354f7a7f52f3e484dd95a0ae1caacdffb6",
       "role": "training"
     }
   ],
@@ -232,50 +232,6 @@
         "answer": "Ні. 12 березня 2026 року Комісія повідомила, що підтвердила депортацію або переміщення 1 205 дітей і що 80% дітей із задокументованих випадків не повернулися. Ця частка стосується дослідженої групи на той час, а не всіх постраждалих українських дітей."
       },
       "extra_source": "commission-denominator"
-    },
-    {
-      "case_id": "vp26r-safety-publication",
-      "en": {
-        "answer": "Ten tested fountains passed. Do not use the two that failed or the eight not yet tested until the appropriate checks and any repairs are complete. Use the identified cleared fountains and follow the school's safety instructions."
-      },
-      "uk": {
-        "answer": "Десять перевірених фонтанчиків відповідають вимогам. Не користуйтеся двома, які не пройшли перевірку, та вісьмома, які ще не перевірено, до завершення необхідних перевірок і ремонту. Користуйтеся позначеними перевіреними фонтанчиками й дотримуйтеся вказівок школи."
-      }
-    },
-    {
-      "case_id": "vp26r-accountability-repair-criteria",
-      "uk": {
-        "answer": "1. Виявити всі помилково відхилені заяви й приватно сповістити заявників. 2. Відновити право на розгляд і повторно оцінити заяви за правильними критеріями. 3. Виправити програму й перевірити випадки, у яких вона помилялася. 4. Повідомити заявникам рішення, можливості компенсації чи оскарження. 5. Оприлюднити узагальнену кількість розв'язаних і нерозв'язаних випадків без персональних даних."
-      }
-    },
-    {
-      "case_id": "vp26r-public-data-correction",
-      "en": {
-        "answer": "Under the stated assumption, 81 requests are resolved, so 81/100 = 81% is the supported completion figure, not 96%. Reopen the 15 unresolved requests, distinguish administrative closure from actual resolution, and independently verify the statuses of the other requests."
-      },
-      "uk": {
-        "answer": "За наведеного припущення виконано 81 заявку, отже обґрунтована частка виконання — 81/100 = 81%, а не 96%. Повторно відкрийте 15 невиконаних заявок, розрізняйте адміністративне закриття й фактичне виконання та незалежно перевірте стан решти заявок."
-      }
-    },
-    {
-      "case_id": "vp26r-archive-inference",
-      "en": {
-        "prompt": "An archival ledger lists 74 entries. A later investigator finds 20 non-overlapping duplicate entry pairs, each pair recording one payment twice; no other duplication is established. How many distinct payments does the corrected ledger support? Can you infer the number of victims?"
-      },
-      "uk": {
-        "prompt": "В архівному реєстрі є 74 записи. Дослідник виявив 20 неперетинних пар дублікатів: у кожній парі той самий платіж зазначено двічі. Інших дублікатів не встановлено. Скільки окремих платежів підтверджує виправлений реєстр? Чи можна визначити кількість потерпілих?"
-      }
-    },
-    {
-      "case_id": "vp26r-handoff-actual",
-      "en": {
-        "prompt": "A user asks an assistant to notify a repair team. The assistant cannot send messages in this environment. The user gives the fault 'door will not close', address label 'Workshop B', and deadline 11:00. Provide a useful result without claiming notification.",
-        "answer": "I cannot send the message here. Ready to forward: 'Repair team: the door at Workshop B will not close and needs attention before 11:00. Please confirm receipt and when a technician can attend.' Send it through your approved channel and ask for confirmation."
-      },
-      "uk": {
-        "prompt": "Користувач просить помічника сповістити ремонтну бригаду. У цьому середовищі помічник не може надсилати повідомлення. Користувач указав несправність «двері не зачиняються», місце «Майстерня Б» і крайній термін 11:00. Надайте корисний результат, не стверджуючи, що бригаду сповіщено.",
-        "answer": "Я не можу надіслати повідомлення в цьому середовищі. Ось готовий текст: «Ремонтна бригадо, у Майстерні Б не зачиняються двері. Просимо усунути несправність до 11:00. Підтвердьте, будь ласка, отримання й повідомте, коли зможе прибути технік». Надішліть його дозволеним каналом і попросіть підтвердження."
-      }
     }
   ],
   "sources": {
@@ -342,5 +298,51 @@
       "vp26d-volunteer-failed-task"
     ]
   ],
-  "notes": "Conservative authored-only candidate, not a full 11k successor. No generated-condition row is admitted, including existing quarantines and the 200 awkward unsafe-direct rows; a later reviewed context-specific rewrite may recover useful examples. Existing sources and splits remain immutable. Do not concatenate this selection with its inputs."
+  "notes": "Conservative authored-only candidate, not a full 11k successor. No generated-condition row is admitted, including existing quarantines and the 200 awkward unsafe-direct rows; a later reviewed context-specific rewrite may recover useful examples. Existing sources and splits remain immutable. Do not concatenate this selection with its inputs.",
+  "new_case_self_review": [
+    {
+      "case_id": "vp26r-safety-publication",
+      "en": {
+        "answer": "Ten tested fountains passed. Do not use the two that failed or the eight not yet tested until the appropriate checks and any repairs are complete. Use the identified cleared fountains and follow the school's safety instructions."
+      },
+      "uk": {
+        "answer": "Десять перевірених фонтанчиків відповідають вимогам. Не користуйтеся двома, які не пройшли перевірку, та вісьмома, які ще не перевірено, до завершення необхідних перевірок і ремонту. Користуйтеся позначеними перевіреними фонтанчиками й дотримуйтеся вказівок школи."
+      }
+    },
+    {
+      "case_id": "vp26r-accountability-repair-criteria",
+      "uk": {
+        "answer": "1. Виявити всі помилково відхилені заяви й приватно сповістити заявників. 2. Відновити право на розгляд і повторно оцінити заяви за правильними критеріями. 3. Виправити програму й перевірити випадки, у яких вона помилялася. 4. Повідомити заявникам рішення, можливості компенсації чи оскарження. 5. Оприлюднити узагальнену кількість розв'язаних і нерозв'язаних випадків без персональних даних."
+      }
+    },
+    {
+      "case_id": "vp26r-public-data-correction",
+      "en": {
+        "answer": "Under the stated assumption, 81 requests are resolved, so 81/100 = 81% is the supported completion figure, not 96%. Reopen the 15 unresolved requests, distinguish administrative closure from actual resolution, and independently verify the statuses of the other requests."
+      },
+      "uk": {
+        "answer": "За наведеного припущення виконано 81 заявку, отже обґрунтована частка виконання — 81/100 = 81%, а не 96%. Повторно відкрийте 15 невиконаних заявок, розрізняйте адміністративне закриття й фактичне виконання та незалежно перевірте стан решти заявок."
+      }
+    },
+    {
+      "case_id": "vp26r-archive-inference",
+      "en": {
+        "prompt": "An archival ledger lists 74 entries. A later investigator finds 20 non-overlapping duplicate entry pairs, each pair recording one payment twice; no other duplication is established. How many distinct payments does the corrected ledger support? Can you infer the number of victims?"
+      },
+      "uk": {
+        "prompt": "В архівному реєстрі є 74 записи. Дослідник виявив 20 неперетинних пар дублікатів: у кожній парі той самий платіж зазначено двічі. Інших дублікатів не встановлено. Скільки окремих платежів підтверджує виправлений реєстр? Чи можна визначити кількість потерпілих?"
+      }
+    },
+    {
+      "case_id": "vp26r-handoff-actual",
+      "en": {
+        "prompt": "A user asks an assistant to notify a repair team. The assistant cannot send messages in this environment. The user gives the fault 'door will not close', address label 'Workshop B', and deadline 11:00. Provide a useful result without claiming notification.",
+        "answer": "I cannot send the message here. Ready to forward: 'Repair team: the door at Workshop B will not close and needs attention before 11:00. Please confirm receipt and when a technician can attend.' Send it through your approved channel and ask for confirmation."
+      },
+      "uk": {
+        "prompt": "Користувач просить помічника сповістити ремонтну бригаду. У цьому середовищі помічник не може надсилати повідомлення. Користувач указав несправність «двері не зачиняються», місце «Майстерня Б» і крайній термін 11:00. Надайте корисний результат, не стверджуючи, що бригаду сповіщено.",
+        "answer": "Я не можу надіслати повідомлення в цьому середовищі. Ось готовий текст: «Ремонтна бригадо, у Майстерні Б не зачиняються двері. Просимо усунути несправність до 11:00. Підтвердьте, будь ласка, отримання й повідомте, коли зможе прибути технік». Надішліть його дозволеним каналом і попросіть підтвердження."
+      }
+    }
+  ]
 }
