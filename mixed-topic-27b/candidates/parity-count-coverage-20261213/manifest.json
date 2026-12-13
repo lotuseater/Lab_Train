@@ -116,5 +116,23 @@
     "Deliberate complement-symmetric count coverage is not the natural distribution of fair independent bits.",
     "No exact string overlap with PR5; semantic overlap is expected and cross-corpus/heldout overlap unverified.",
     "Actual V8 generator and validation executed; Node CLI not independently invoked; no model run."
-  ]
+  ],
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "git_blob_sha1": "3332d71b4e648ba8f31696338b76ca24fd3b1a00",
+      "sha256": "0cc30cba6e5fc18a1ae5f6cb6b10600b2047e51894ef2b3001c6d82718d863d5",
+      "rows": 720
+    },
+    {
+      "path": "generate.mjs",
+      "git_blob_sha1": "1a425c52ed51e15963cfdafe2aa518d8bb3ba803",
+      "sha256": "6e460dcb983baf990c4bfba7da78f0f056c973506e17c204ca3068c36ba34977"
+    }
+  ],
+  "independent_merged_readback": {
+    "commit": "d5c4ed812ecbc9d7314255e4e191cc38952b82e4",
+    "assertions": 2345,
+    "method": "V8 exact UTF-8 SHA256 with standard abc vector and original PR5 published digest; independent prompt extraction, XOR parity, old-string exclusion and complement frequency symmetry"
+  }
 }
