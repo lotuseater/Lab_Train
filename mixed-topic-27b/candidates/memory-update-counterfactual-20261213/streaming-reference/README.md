@@ -1,0 +1,3 @@
+# Interleaved reference memory
+
+Synthetic stream with 16/128/1024 keys, 100/2000 writes and 1/8/32 queries per eight writes. Three exact reference designs: append+backscan, append values+latest-position index, dense current value. Deletion is -1; query override bypasses memory. All allocations and writes charged. Timed output checksum compared per episode; not a collision-free per-query proof. Typed array backing bytes counted exactly, excluding input, JS overhead and physical RSS. Index discards historical keys but retains values. Dense state assumes bounded known key universe. Local V8 only; no model, GPU, pack selection or native inference. Clock granularity limits small cells.

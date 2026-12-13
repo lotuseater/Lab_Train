@@ -1,0 +1,745 @@
+{
+  "checks": 576,
+  "sink": -513036151,
+  "cells": [
+    {
+      "keys": 16,
+      "writes": 100,
+      "queries_per_8_writes": 1,
+      "queries_per_episode": 12,
+      "episodes": 16,
+      "repeats": 67,
+      "median": {
+        "scan": 30,
+        "indexed": 25,
+        "dense": 21
+      },
+      "samples": {
+        "scan": [
+          30,
+          30,
+          30,
+          30,
+          29
+        ],
+        "indexed": [
+          24,
+          25,
+          25,
+          25,
+          25
+        ],
+        "dense": [
+          21,
+          21,
+          21,
+          21,
+          21
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 464,
+        "dense": 64
+      }
+    },
+    {
+      "keys": 16,
+      "writes": 100,
+      "queries_per_8_writes": 8,
+      "queries_per_episode": 96,
+      "episodes": 16,
+      "repeats": 38,
+      "median": {
+        "scan": 42,
+        "indexed": 26,
+        "dense": 22
+      },
+      "samples": {
+        "scan": [
+          42,
+          41,
+          42,
+          42,
+          42
+        ],
+        "indexed": [
+          26,
+          25,
+          26,
+          26,
+          26
+        ],
+        "dense": [
+          22,
+          22,
+          23,
+          22,
+          23
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 464,
+        "dense": 64
+      }
+    },
+    {
+      "keys": 16,
+      "writes": 100,
+      "queries_per_8_writes": 32,
+      "queries_per_episode": 384,
+      "episodes": 16,
+      "repeats": 15,
+      "median": {
+        "scan": 50,
+        "indexed": 25,
+        "dense": 23
+      },
+      "samples": {
+        "scan": [
+          50,
+          50,
+          50,
+          51,
+          50
+        ],
+        "indexed": [
+          25,
+          25,
+          26,
+          25,
+          24
+        ],
+        "dense": [
+          22,
+          23,
+          22,
+          23,
+          23
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 464,
+        "dense": 64
+      }
+    },
+    {
+      "keys": 16,
+      "writes": 2000,
+      "queries_per_8_writes": 1,
+      "queries_per_episode": 250,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 66,
+        "indexed": 55,
+        "dense": 50
+      },
+      "samples": {
+        "scan": [
+          66,
+          65,
+          66,
+          67,
+          66
+        ],
+        "indexed": [
+          55,
+          55,
+          56,
+          55,
+          55
+        ],
+        "dense": [
+          51,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 8064,
+        "dense": 64
+      }
+    },
+    {
+      "keys": 16,
+      "writes": 2000,
+      "queries_per_8_writes": 8,
+      "queries_per_episode": 2000,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 183,
+        "indexed": 105,
+        "dense": 97
+      },
+      "samples": {
+        "scan": [
+          183,
+          182,
+          183,
+          184,
+          181
+        ],
+        "indexed": [
+          105,
+          134,
+          105,
+          105,
+          106
+        ],
+        "dense": [
+          98,
+          112,
+          96,
+          97,
+          95
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 8064,
+        "dense": 64
+      }
+    },
+    {
+      "keys": 16,
+      "writes": 2000,
+      "queries_per_8_writes": 32,
+      "queries_per_episode": 8000,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 621,
+        "indexed": 297,
+        "dense": 255
+      },
+      "samples": {
+        "scan": [
+          650,
+          621,
+          668,
+          620,
+          619
+        ],
+        "indexed": [
+          297,
+          296,
+          303,
+          298,
+          296
+        ],
+        "dense": [
+          265,
+          254,
+          253,
+          255,
+          257
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 8064,
+        "dense": 64
+      }
+    },
+    {
+      "keys": 128,
+      "writes": 100,
+      "queries_per_8_writes": 1,
+      "queries_per_episode": 12,
+      "episodes": 16,
+      "repeats": 67,
+      "median": {
+        "scan": 37,
+        "indexed": 25,
+        "dense": 23
+      },
+      "samples": {
+        "scan": [
+          37,
+          36,
+          37,
+          37,
+          37
+        ],
+        "indexed": [
+          25,
+          26,
+          25,
+          25,
+          25
+        ],
+        "dense": [
+          22,
+          22,
+          23,
+          23,
+          24
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 912,
+        "dense": 512
+      }
+    },
+    {
+      "keys": 128,
+      "writes": 100,
+      "queries_per_8_writes": 8,
+      "queries_per_episode": 96,
+      "episodes": 16,
+      "repeats": 38,
+      "median": {
+        "scan": 72,
+        "indexed": 26,
+        "dense": 23
+      },
+      "samples": {
+        "scan": [
+          73,
+          71,
+          72,
+          72,
+          72
+        ],
+        "indexed": [
+          26,
+          26,
+          25,
+          25,
+          26
+        ],
+        "dense": [
+          23,
+          23,
+          23,
+          23,
+          23
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 912,
+        "dense": 512
+      }
+    },
+    {
+      "keys": 128,
+      "writes": 100,
+      "queries_per_8_writes": 32,
+      "queries_per_episode": 384,
+      "episodes": 16,
+      "repeats": 15,
+      "median": {
+        "scan": 96,
+        "indexed": 25,
+        "dense": 23
+      },
+      "samples": {
+        "scan": [
+          99,
+          96,
+          111,
+          96,
+          96
+        ],
+        "indexed": [
+          25,
+          26,
+          25,
+          25,
+          25
+        ],
+        "dense": [
+          23,
+          23,
+          24,
+          24,
+          23
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 912,
+        "dense": 512
+      }
+    },
+    {
+      "keys": 128,
+      "writes": 2000,
+      "queries_per_8_writes": 1,
+      "queries_per_episode": 250,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 132,
+        "indexed": 56,
+        "dense": 51
+      },
+      "samples": {
+        "scan": [
+          132,
+          131,
+          133,
+          133,
+          132
+        ],
+        "indexed": [
+          57,
+          56,
+          57,
+          55,
+          56
+        ],
+        "dense": [
+          51,
+          51,
+          51,
+          51,
+          51
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 8512,
+        "dense": 512
+      }
+    },
+    {
+      "keys": 128,
+      "writes": 2000,
+      "queries_per_8_writes": 8,
+      "queries_per_episode": 2000,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 698,
+        "indexed": 109,
+        "dense": 99
+      },
+      "samples": {
+        "scan": [
+          690,
+          746,
+          715,
+          697,
+          698
+        ],
+        "indexed": [
+          108,
+          110,
+          106,
+          112,
+          109
+        ],
+        "dense": [
+          97,
+          97,
+          99,
+          100,
+          100
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 8512,
+        "dense": 512
+      }
+    },
+    {
+      "keys": 128,
+      "writes": 2000,
+      "queries_per_8_writes": 32,
+      "queries_per_episode": 8000,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 2618,
+        "indexed": 297,
+        "dense": 256
+      },
+      "samples": {
+        "scan": [
+          2618,
+          2647,
+          2588,
+          2612,
+          2639
+        ],
+        "indexed": [
+          301,
+          295,
+          303,
+          292,
+          297
+        ],
+        "dense": [
+          258,
+          256,
+          255,
+          260,
+          255
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 8512,
+        "dense": 512
+      }
+    },
+    {
+      "keys": 1024,
+      "writes": 100,
+      "queries_per_8_writes": 1,
+      "queries_per_episode": 12,
+      "episodes": 16,
+      "repeats": 67,
+      "median": {
+        "scan": 40,
+        "indexed": 28,
+        "dense": 24
+      },
+      "samples": {
+        "scan": [
+          40,
+          41,
+          41,
+          39,
+          38
+        ],
+        "indexed": [
+          27,
+          28,
+          28,
+          30,
+          30
+        ],
+        "dense": [
+          26,
+          28,
+          24,
+          24,
+          23
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 4496,
+        "dense": 4096
+      }
+    },
+    {
+      "keys": 1024,
+      "writes": 100,
+      "queries_per_8_writes": 8,
+      "queries_per_episode": 96,
+      "episodes": 16,
+      "repeats": 38,
+      "median": {
+        "scan": 82,
+        "indexed": 26,
+        "dense": 24
+      },
+      "samples": {
+        "scan": [
+          82,
+          82,
+          82,
+          83,
+          82
+        ],
+        "indexed": [
+          26,
+          26,
+          26,
+          26,
+          26
+        ],
+        "dense": [
+          24,
+          24,
+          23,
+          25,
+          23
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 4496,
+        "dense": 4096
+      }
+    },
+    {
+      "keys": 1024,
+      "writes": 100,
+      "queries_per_8_writes": 32,
+      "queries_per_episode": 384,
+      "episodes": 16,
+      "repeats": 15,
+      "median": {
+        "scan": 112,
+        "indexed": 24,
+        "dense": 23
+      },
+      "samples": {
+        "scan": [
+          113,
+          112,
+          113,
+          112,
+          112
+        ],
+        "indexed": [
+          24,
+          24,
+          25,
+          24,
+          25
+        ],
+        "dense": [
+          23,
+          23,
+          23,
+          24,
+          24
+        ]
+      },
+      "backing_bytes": {
+        "scan": 800,
+        "indexed": 4496,
+        "dense": 4096
+      }
+    },
+    {
+      "keys": 1024,
+      "writes": 2000,
+      "queries_per_8_writes": 1,
+      "queries_per_episode": 250,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 412,
+        "indexed": 57,
+        "dense": 51
+      },
+      "samples": {
+        "scan": [
+          445,
+          412,
+          414,
+          412,
+          411
+        ],
+        "indexed": [
+          58,
+          57,
+          56,
+          56,
+          57
+        ],
+        "dense": [
+          51,
+          51,
+          50,
+          52,
+          53
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 12096,
+        "dense": 4096
+      }
+    },
+    {
+      "keys": 1024,
+      "writes": 2000,
+      "queries_per_8_writes": 8,
+      "queries_per_episode": 2000,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 2860,
+        "indexed": 107,
+        "dense": 97
+      },
+      "samples": {
+        "scan": [
+          2851,
+          2905,
+          2869,
+          2860,
+          2844
+        ],
+        "indexed": [
+          118,
+          108,
+          104,
+          107,
+          106
+        ],
+        "dense": [
+          97,
+          97,
+          96,
+          97,
+          96
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 12096,
+        "dense": 4096
+      }
+    },
+    {
+      "keys": 1024,
+      "writes": 2000,
+      "queries_per_8_writes": 32,
+      "queries_per_episode": 8000,
+      "episodes": 16,
+      "repeats": 8,
+      "median": {
+        "scan": 11480,
+        "indexed": 281,
+        "dense": 257
+      },
+      "samples": {
+        "scan": [
+          11464,
+          11440,
+          11521,
+          11480,
+          11521
+        ],
+        "indexed": [
+          294,
+          278,
+          281,
+          284,
+          278
+        ],
+        "dense": [
+          257,
+          259,
+          257,
+          267,
+          255
+        ]
+      },
+      "backing_bytes": {
+        "scan": 16000,
+        "indexed": 12096,
+        "dense": 4096
+      }
+    }
+  ],
+  "clock": "local V8 Date.now; 2 warmup, 5 rotated batches; pre-parsed input resident for all arms; allocated typed-array bytes only; checksum equality is not per-query validation."
+}
