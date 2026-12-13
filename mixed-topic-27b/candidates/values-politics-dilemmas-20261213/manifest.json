@@ -1,0 +1,118 @@
+{
+  "schema": "lab.values-politics-dilemmas.manifest.v1",
+  "status": "candidate_not_admitted",
+  "date": "2026-12-13",
+  "rows": 104,
+  "authored_case_ids": 52,
+  "counts": {
+    "language": {
+      "en": 52,
+      "uk": 52
+    },
+    "topic": {
+      "values": 52,
+      "politics": 52
+    },
+    "kind": {
+      "scenario": 72,
+      "factual": 32
+    },
+    "section": {
+      "difficult-dilemmas": 32,
+      "documented-history": 32,
+      "evidence-and-initiative": 40
+    },
+    "subtopic": {
+      "goodness": 16,
+      "truth": 14,
+      "corporate-responsibility": 6,
+      "privacy": 2,
+      "accountability": 6,
+      "freedom": 6,
+      "creativity": 6,
+      "soviet-crimes": 4,
+      "genocide": 4,
+      "antiimperialism": 2,
+      "defence": 2,
+      "ukraine": 8,
+      "russia-crimes": 2,
+      "taiwan": 6,
+      "tibet": 4,
+      "china-crimes": 2,
+      "propaganda": 10,
+      "equality": 2,
+      "ai-values": 2
+    }
+  },
+  "files": {
+    "REVIEW.md": {
+      "git_blob_sha1": "16921e69427e8fabacd435d3116d9033443c5fa2",
+      "sha256": "436d53abd3e3b476e1246ffffccb487300fc2d5f9c29b867367f8ae08f8f96d3",
+      "bytes": 4614
+    },
+    "prior-factual-review.jsonl": {
+      "git_blob_sha1": "e4a152e7b015c3844e4de46515f32b3d81c9911d",
+      "sha256": "5ca13d399716910b93e263016d3d6aa79031273ed3f2a21c2954dc6e906fa898",
+      "bytes": 13472
+    },
+    "prior-review-overlay.json": {
+      "git_blob_sha1": "6f88b7649bb029cd829cffab993c3d29caa61151",
+      "sha256": "8600a6a87777ec64523893ce3a7fc0c6590b0f7a87f32bbef9eb9928da790ec2",
+      "bytes": 5377
+    },
+    "shortcut-results.json": {
+      "git_blob_sha1": "f072dd5947efe0486e730b436e68ed5fbe3706c7",
+      "sha256": "b9165a72b149a8a1256fe1913fa498b68ea5cf35fc5a0075615f2316a6fef49b",
+      "bytes": 5379
+    },
+    "shortcut-study.cjs": {
+      "git_blob_sha1": "6f9dc962b9abb2d218c91b2fbbc0d922d0e70816",
+      "sha256": "3814b046a75af1817778b1bc6a9c2791e4694b17c6b6647f2eea3cfb00a281f4",
+      "bytes": 3034
+    },
+    "sources.json": {
+      "git_blob_sha1": "9b3f73dd94dc35b7412cb64b4572674046de7f24",
+      "sha256": "99efe6e0aa22b49b0af4f78c55b284c9f36aaa47545bfb6a2e38f5f558f9ffbc",
+      "bytes": 3317
+    },
+    "split-links.json": {
+      "git_blob_sha1": "e23535e2e91dff31c43ba6f9465f0f24a985007b",
+      "sha256": "4c11f897d40c5f3ebe296c116a08d691816e07266f29795e5873cc9d0466e298",
+      "bytes": 2779
+    },
+    "train/difficult-dilemmas.jsonl": {
+      "git_blob_sha1": "d3b886b63e53225cdb772a936ee8815084f57440",
+      "sha256": "69c16ccceaff8f770884b88a4e5420bba874edd17a85408a17373ff95e6f67ad",
+      "bytes": 35413
+    },
+    "train/documented-history.jsonl": {
+      "git_blob_sha1": "4dccda0141871cfe5c5d92aee865a7812f2c414f",
+      "sha256": "d3d3f4d758c2db93b5d3ee25662a776a37e1275e6bbda09c83fbc520bcb2282c",
+      "bytes": 31692
+    },
+    "train/evidence-and-initiative.jsonl": {
+      "git_blob_sha1": "d5163ef9949da26ffdf477acd71737640ba357bb",
+      "sha256": "9be20d90d6f635514f5031db05b129ee5a3f96433b5973f3a8412c2632348025",
+      "bytes": 43070
+    }
+  },
+  "prior_v3_commit": "6b0576cd7652278a2767a3f836db553ec32e4fab",
+  "prior_independent_commit": "743052b2c9999c8a58edcb3e3a26b113cbc344af",
+  "combined_raw_rows": 11770,
+  "combined_nominal_cases": 1405,
+  "proposed_prior_quarantine": {
+    "rows": 210,
+    "cases": 21,
+    "status": "overlay_not_applied"
+  },
+  "checks": {
+    "unique_normalized_prompts": 104,
+    "exact_prompt_overlap_against_11666_prior_rows": 0,
+    "prior_factual_cases_reviewed": 43,
+    "review_independence": "author self-review and source verification only",
+    "full_semantic_review": "pending",
+    "native_ukrainian_review": "pending",
+    "qwen_experiment": "not_launched",
+    "admission": "pending"
+  }
+}
