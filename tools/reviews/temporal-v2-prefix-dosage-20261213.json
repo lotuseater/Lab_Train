@@ -1,0 +1,636 @@
+{
+  "schema": "lab.temporal-v2.sparse-prefix-dosage.v1",
+  "revision": "4947894b83f43f208394952f1946b0919a05743f",
+  "source_pins": [
+    {
+      "name": "evidence-endpoints.jsonl",
+      "git_blob": "7c70058b4fbead747ae3fb4ec03ad52479adf50c",
+      "bytes": 188420,
+      "sha256": "008233dc707c2e2cca1eb5a86b9eff73f00ba413727ad4033cffa4351ffae8a9"
+    },
+    {
+      "name": "evidence-first_color.jsonl",
+      "git_blob": "5769f78d831e147423173ea1d97d5415899b4ef4",
+      "bytes": 178740,
+      "sha256": "d707af1937d0e88a8927f9392e2f6eb8879ec0456b1ec1d23c7b3b32709ae2a7"
+    },
+    {
+      "name": "evidence-majority.jsonl",
+      "git_blob": "bced8695cd44620aea11781988bc1832502c52d8",
+      "bytes": 173370,
+      "sha256": "e056ea9e1854f2ca5363121d9f61bb3818e17f39247af8ff161f455b98d343ed"
+    },
+    {
+      "name": "evidence-parity.jsonl",
+      "git_blob": "ba88c392c2d9b1e96d75760151cfeeb8daaae100",
+      "bytes": 181811,
+      "sha256": "9c44a6b0c023232848ab80c7a767a94a8f32c882815e429b3c0755e409d64d64"
+    }
+  ],
+  "execution": "Actual isolated V8 on all four pinned connector files, matched Git tree metadata + ASCII byte counts; SHA256 previously independently verified by PR50, not recomputed in this run. Exact uniform expectations by enumeration, repeated results identical; three negative controls. Node wrapper not executed.",
+  "elapsed_ms": 164,
+  "controls": [
+    {
+      "name": "duplicate group",
+      "reason": "duplicate group"
+    },
+    {
+      "name": "wrong prefix length",
+      "reason": "prefix length"
+    },
+    {
+      "name": "premature decisive reversal",
+      "reason": "nonmonotone answer"
+    }
+  ],
+  "interpretation": "Every arm includes the same one final label per group (excluded from extra_labels). Prefix zero excluded. One/two strict prefix arms select up to one/two positions per group, each bilingual view may repeat them (counts semantic groups, not tokens). Uniform averages are exact expected counts over per-group choices, not measured model outcomes. Immediate transition includes a free final label when decisive only at final. Clause-type heuristic selects adjacent positions at the observation/relation boundary, clamped to legal strict positions. Oracle policies explicitly use target information in training sampling only; no oracle hints at inference. Compare per-language supervised tokens, compute, heldout unknown recall and task-specific accuracy before adoption.",
+  "facts": {
+    "groups": 768,
+    "known_final": 512,
+    "unknown_final": 256,
+    "known_first_at_final": 195,
+    "known_first_at_first": 0,
+    "known_first_interior": 317,
+    "strict_both_labels_possible": 317,
+    "groups_no_strict": 0,
+    "groups_one_strict": 78,
+    "known_label_regressions": 0
+  },
+  "strict_prefix_count_histogram": {
+    "1": 78,
+    "2": 175,
+    "3": 122,
+    "4": 111,
+    "5": 81,
+    "6": 70,
+    "7": 61,
+    "8": 40,
+    "9": 12,
+    "10": 9,
+    "11": 3,
+    "12": 3,
+    "13": 3
+  },
+  "total": {
+    "first": {
+      "groups": 768,
+      "extra_labels": 768,
+      "unknown_labels": 768,
+      "known_labels": 0,
+      "wrong_if_final_repeated": 512,
+      "known_group_unknown_covered": 512,
+      "both_strict_labels_covered": 0,
+      "immediate_transition_covered": 21
+    },
+    "middle": {
+      "groups": 768,
+      "extra_labels": 768,
+      "unknown_labels": 713,
+      "known_labels": 55,
+      "wrong_if_final_repeated": 457,
+      "known_group_unknown_covered": 457,
+      "both_strict_labels_covered": 0,
+      "immediate_transition_covered": 21
+    },
+    "last": {
+      "groups": 768,
+      "extra_labels": 768,
+      "unknown_labels": 451,
+      "known_labels": 317,
+      "wrong_if_final_repeated": 195,
+      "known_group_unknown_covered": 195,
+      "both_strict_labels_covered": 0,
+      "immediate_transition_covered": 195
+    },
+    "uniform_one": {
+      "groups": 768,
+      "extra_labels": 768,
+      "unknown_labels": 642.612024,
+      "known_labels": 125.387976,
+      "wrong_if_final_repeated": 386.612024,
+      "known_group_unknown_covered": 386.612024,
+      "both_strict_labels_covered": 0,
+      "immediate_transition_covered": 83.734524
+    },
+    "oracle_predecision_one": {
+      "groups": 768,
+      "extra_labels": 768,
+      "unknown_labels": 768,
+      "known_labels": 0,
+      "wrong_if_final_repeated": 512,
+      "known_group_unknown_covered": 512,
+      "both_strict_labels_covered": 0,
+      "immediate_transition_covered": 195
+    },
+    "spread_two": {
+      "groups": 768,
+      "extra_labels": 1458,
+      "unknown_labels": 1141,
+      "known_labels": 317,
+      "wrong_if_final_repeated": 686,
+      "known_group_unknown_covered": 512,
+      "both_strict_labels_covered": 317,
+      "immediate_transition_covered": 227
+    },
+    "uniform_two": {
+      "groups": 768,
+      "extra_labels": 1458,
+      "unknown_labels": 1207.224048,
+      "known_labels": 250.775952,
+      "wrong_if_final_repeated": 752.224048,
+      "known_group_unknown_covered": 477.541964,
+      "both_strict_labels_covered": 181.859879,
+      "immediate_transition_covered": 211.415446
+    },
+    "uniform_adjacent_two": {
+      "groups": 768,
+      "extra_labels": 1458,
+      "unknown_labels": 1224.646284,
+      "known_labels": 233.353716,
+      "wrong_if_final_repeated": 769.646284,
+      "known_group_unknown_covered": 447.255339,
+      "both_strict_labels_covered": 103.864394,
+      "immediate_transition_covered": 234.873918
+    },
+    "clause_type_boundary_two": {
+      "groups": 768,
+      "extra_labels": 1458,
+      "unknown_labels": 1305,
+      "known_labels": 153,
+      "wrong_if_final_repeated": 850,
+      "known_group_unknown_covered": 490,
+      "both_strict_labels_covered": 109,
+      "immediate_transition_covered": 246
+    },
+    "oracle_adjacent_two": {
+      "groups": 768,
+      "extra_labels": 1458,
+      "unknown_labels": 1141,
+      "known_labels": 317,
+      "wrong_if_final_repeated": 686,
+      "known_group_unknown_covered": 512,
+      "both_strict_labels_covered": 317,
+      "immediate_transition_covered": 512
+    },
+    "dense": {
+      "groups": 768,
+      "extra_labels": 3116,
+      "unknown_labels": 2423,
+      "known_labels": 693,
+      "wrong_if_final_repeated": 1645,
+      "known_group_unknown_covered": 512,
+      "both_strict_labels_covered": 317,
+      "immediate_transition_covered": 512
+    }
+  },
+  "by_task": {
+    "endpoints": {
+      "first": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 5
+      },
+      "middle": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 178,
+        "known_labels": 14,
+        "wrong_if_final_repeated": 114,
+        "known_group_unknown_covered": 114,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 5
+      },
+      "last": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 106,
+        "known_labels": 86,
+        "wrong_if_final_repeated": 42,
+        "known_group_unknown_covered": 42,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 42
+      },
+      "uniform_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 157.307043,
+        "known_labels": 34.692957,
+        "wrong_if_final_repeated": 93.307043,
+        "known_group_unknown_covered": 93.307043,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 18.4
+      },
+      "oracle_predecision_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 42
+      },
+      "spread_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 277,
+        "known_labels": 86,
+        "wrong_if_final_repeated": 165,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 86,
+        "immediate_transition_covered": 52
+      },
+      "uniform_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 293.614086,
+        "known_labels": 69.385914,
+        "wrong_if_final_repeated": 181.614086,
+        "known_group_unknown_covered": 119.118548,
+        "both_strict_labels_covered": 51.62301,
+        "immediate_transition_covered": 51.865923
+      },
+      "uniform_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 298.609524,
+        "known_labels": 64.390476,
+        "wrong_if_final_repeated": 186.609524,
+        "known_group_unknown_covered": 111.165079,
+        "both_strict_labels_covered": 30.720635,
+        "immediate_transition_covered": 58.987302
+      },
+      "clause_type_boundary_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 322,
+        "known_labels": 41,
+        "wrong_if_final_repeated": 210,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 41,
+        "immediate_transition_covered": 71
+      },
+      "oracle_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 277,
+        "known_labels": 86,
+        "wrong_if_final_repeated": 165,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 86,
+        "immediate_transition_covered": 128
+      },
+      "dense": {
+        "groups": 192,
+        "extra_labels": 757,
+        "unknown_labels": 575,
+        "known_labels": 182,
+        "wrong_if_final_repeated": 383,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 86,
+        "immediate_transition_covered": 128
+      }
+    },
+    "first_color": {
+      "first": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 7
+      },
+      "middle": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 182,
+        "known_labels": 10,
+        "wrong_if_final_repeated": 118,
+        "known_group_unknown_covered": 118,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 7
+      },
+      "last": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 122,
+        "known_labels": 70,
+        "wrong_if_final_repeated": 58,
+        "known_group_unknown_covered": 58,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 58
+      },
+      "uniform_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 165.827628,
+        "known_labels": 26.172372,
+        "wrong_if_final_repeated": 101.827628,
+        "known_group_unknown_covered": 101.827628,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 25.336905
+      },
+      "oracle_predecision_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 58
+      },
+      "spread_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 293,
+        "known_labels": 70,
+        "wrong_if_final_repeated": 179,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 70,
+        "immediate_transition_covered": 62
+      },
+      "uniform_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 310.655256,
+        "known_labels": 52.344744,
+        "wrong_if_final_repeated": 196.655256,
+        "known_group_unknown_covered": 121.168792,
+        "both_strict_labels_covered": 38.682329,
+        "immediate_transition_covered": 55.052431
+      },
+      "uniform_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 315.520238,
+        "known_labels": 47.479762,
+        "wrong_if_final_repeated": 201.520238,
+        "known_group_unknown_covered": 114.388095,
+        "both_strict_labels_covered": 20.255952,
+        "immediate_transition_covered": 59.465476
+      },
+      "clause_type_boundary_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 348,
+        "known_labels": 15,
+        "wrong_if_final_repeated": 234,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 15,
+        "immediate_transition_covered": 59
+      },
+      "oracle_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 363,
+        "unknown_labels": 293,
+        "known_labels": 70,
+        "wrong_if_final_repeated": 179,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 70,
+        "immediate_transition_covered": 128
+      },
+      "dense": {
+        "groups": 192,
+        "extra_labels": 768,
+        "unknown_labels": 611,
+        "known_labels": 157,
+        "wrong_if_final_repeated": 426,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 70,
+        "immediate_transition_covered": 128
+      }
+    },
+    "majority": {
+      "first": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 5
+      },
+      "middle": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 162,
+        "known_labels": 30,
+        "wrong_if_final_repeated": 98,
+        "known_group_unknown_covered": 98,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 5
+      },
+      "last": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 106,
+        "known_labels": 86,
+        "wrong_if_final_repeated": 42,
+        "known_group_unknown_covered": 42,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 42
+      },
+      "uniform_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 151.197772,
+        "known_labels": 40.802228,
+        "wrong_if_final_repeated": 87.197772,
+        "known_group_unknown_covered": 87.197772,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 18.992857
+      },
+      "oracle_predecision_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 42
+      },
+      "spread_two": {
+        "groups": 192,
+        "extra_labels": 362,
+        "unknown_labels": 276,
+        "known_labels": 86,
+        "wrong_if_final_repeated": 165,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 86,
+        "immediate_transition_covered": 56
+      },
+      "uniform_two": {
+        "groups": 192,
+        "extra_labels": 362,
+        "unknown_labels": 280.395543,
+        "known_labels": 81.604457,
+        "wrong_if_final_repeated": 169.395543,
+        "known_group_unknown_covered": 113.069703,
+        "both_strict_labels_covered": 51.743862,
+        "immediate_transition_covered": 54.585981
+      },
+      "uniform_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 362,
+        "unknown_labels": 281.183911,
+        "known_labels": 80.816089,
+        "wrong_if_final_repeated": 170.183911,
+        "known_group_unknown_covered": 103.30588,
+        "both_strict_labels_covered": 31.42785,
+        "immediate_transition_covered": 61.57785
+      },
+      "clause_type_boundary_two": {
+        "groups": 192,
+        "extra_labels": 362,
+        "unknown_labels": 285,
+        "known_labels": 77,
+        "wrong_if_final_repeated": 174,
+        "known_group_unknown_covered": 106,
+        "both_strict_labels_covered": 33,
+        "immediate_transition_covered": 61
+      },
+      "oracle_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 362,
+        "unknown_labels": 276,
+        "known_labels": 86,
+        "wrong_if_final_repeated": 165,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 86,
+        "immediate_transition_covered": 128
+      },
+      "dense": {
+        "groups": 192,
+        "extra_labels": 766,
+        "unknown_labels": 550,
+        "known_labels": 216,
+        "wrong_if_final_repeated": 360,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 86,
+        "immediate_transition_covered": 128
+      }
+    },
+    "parity": {
+      "first": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 4
+      },
+      "middle": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 191,
+        "known_labels": 1,
+        "wrong_if_final_repeated": 127,
+        "known_group_unknown_covered": 127,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 4
+      },
+      "last": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 117,
+        "known_labels": 75,
+        "wrong_if_final_repeated": 53,
+        "known_group_unknown_covered": 53,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 53
+      },
+      "uniform_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 168.279582,
+        "known_labels": 23.720418,
+        "wrong_if_final_repeated": 104.279582,
+        "known_group_unknown_covered": 104.279582,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 21.004762
+      },
+      "oracle_predecision_one": {
+        "groups": 192,
+        "extra_labels": 192,
+        "unknown_labels": 192,
+        "known_labels": 0,
+        "wrong_if_final_repeated": 128,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 0,
+        "immediate_transition_covered": 53
+      },
+      "spread_two": {
+        "groups": 192,
+        "extra_labels": 370,
+        "unknown_labels": 295,
+        "known_labels": 75,
+        "wrong_if_final_repeated": 177,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 75,
+        "immediate_transition_covered": 57
+      },
+      "uniform_two": {
+        "groups": 192,
+        "extra_labels": 370,
+        "unknown_labels": 322.559163,
+        "known_labels": 47.440837,
+        "wrong_if_final_repeated": 204.559163,
+        "known_group_unknown_covered": 124.184921,
+        "both_strict_labels_covered": 39.810678,
+        "immediate_transition_covered": 49.911111
+      },
+      "uniform_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 370,
+        "unknown_labels": 329.332612,
+        "known_labels": 40.667388,
+        "wrong_if_final_repeated": 211.332612,
+        "known_group_unknown_covered": 118.396284,
+        "both_strict_labels_covered": 21.459957,
+        "immediate_transition_covered": 54.84329
+      },
+      "clause_type_boundary_two": {
+        "groups": 192,
+        "extra_labels": 370,
+        "unknown_labels": 350,
+        "known_labels": 20,
+        "wrong_if_final_repeated": 232,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 20,
+        "immediate_transition_covered": 55
+      },
+      "oracle_adjacent_two": {
+        "groups": 192,
+        "extra_labels": 370,
+        "unknown_labels": 295,
+        "known_labels": 75,
+        "wrong_if_final_repeated": 177,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 75,
+        "immediate_transition_covered": 128
+      },
+      "dense": {
+        "groups": 192,
+        "extra_labels": 825,
+        "unknown_labels": 687,
+        "known_labels": 138,
+        "wrong_if_final_repeated": 476,
+        "known_group_unknown_covered": 128,
+        "both_strict_labels_covered": 75,
+        "immediate_transition_covered": 128
+      }
+    }
+  }
+}
