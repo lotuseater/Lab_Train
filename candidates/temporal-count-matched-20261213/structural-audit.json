@@ -1,0 +1,1296 @@
+{
+  "schema": "lab.temporal-count-matched.structural-audit.v1",
+  "revision": "f83f6cfae286f6376d773cfc2df717e995df7462",
+  "pins": [
+    {
+      "path": "train-endpoints.jsonl",
+      "git_blob": "53364f6ccb6ffb01892bd38cfacd4af6b0422b6f",
+      "rows": 192,
+      "bytes": 294269
+    },
+    {
+      "path": "train-first_color.jsonl",
+      "git_blob": "26ef3d927cd45b7863fbc85a8b77159307319fed",
+      "rows": 192,
+      "bytes": 283343
+    },
+    {
+      "path": "train-majority.jsonl",
+      "git_blob": "ea775ce266c5ed30c47de54c8279ddc3d8205fd6",
+      "rows": 192,
+      "bytes": 289830
+    },
+    {
+      "path": "train-parity.jsonl",
+      "git_blob": "5406c907aae250c8ce3512f7c38f98c4cbaa7a72",
+      "rows": 192,
+      "bytes": 287927
+    }
+  ],
+  "elapsed_ms": 591,
+  "negative": "language group",
+  "execution": "Two deterministic isolated V8 passes and one negative, exact pinned Git tree metadata and UTF8 sizes; Git hashes not independently recomputed in this execution; Node wrapper not run.",
+  "interpretation": "Count-matched triplet labels are balanced. Ceilings are in-sample feature-key ceilings, not trained models. Binary balanced ceiling weights known and unknown classes separately. Transfer lookup trained on other three lengths, fixed discrete features with no query labels or hidden oracle state; binary threshold 2/3 accounts for known/unknown class balance. Unsigned analytic rule is true structural reasoning about this restricted graph family, not necessarily undesirable shortcut; it cannot determine sign-dependent label and guesses first known label only for illustration. Exact signed component algebra verified on all groups. No protected eval or pack selection.",
+  "groups": 384,
+  "rows": 768,
+  "triplets": 128,
+  "exact_component_formula_checks": 384,
+  "by_task": {
+    "endpoints": {
+      "ceiling": {
+        "matched": {
+          "rows": 96,
+          "keys": 31,
+          "mixed_keys": 31,
+          "full_correct_ceiling": 32,
+          "full_accuracy_ceiling": 0.3333333333333333,
+          "binary_balanced_ceiling": 0.5,
+          "triplets_with_three_distinct_keys": 0
+        },
+        "component_sizes": {
+          "rows": 96,
+          "keys": 68,
+          "mixed_keys": 23,
+          "full_correct_ceiling": 69,
+          "full_accuracy_ceiling": 0.71875,
+          "binary_balanced_ceiling": 0.828125,
+          "triplets_with_three_distinct_keys": 9
+        },
+        "unsigned_connectivity": {
+          "rows": 96,
+          "keys": 89,
+          "mixed_keys": 6,
+          "full_correct_ceiling": 90,
+          "full_accuracy_ceiling": 0.9375,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 26
+        },
+        "unsigned_partition": {
+          "rows": 96,
+          "keys": 96,
+          "mixed_keys": 0,
+          "full_correct_ceiling": 96,
+          "full_accuracy_ceiling": 1,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 32
+        },
+        "component_sign_counts": {
+          "rows": 96,
+          "keys": 91,
+          "mixed_keys": 4,
+          "full_correct_ceiling": 92,
+          "full_accuracy_ceiling": 0.9583333333333334,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 28
+        }
+      },
+      "unsigned_analytic": {
+        "n": 96,
+        "full": 64,
+        "known": 64,
+        "unknown": 32,
+        "known_correct": 64,
+        "unknown_correct": 32,
+        "hits": 96,
+        "accuracy": 0.6666666666666666,
+        "known_recall": 1,
+        "unknown_recall": 1,
+        "balanced_accuracy": 1,
+        "all_three_correct": 0
+      },
+      "transferable": {
+        "base": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 6,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 4,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.25,
+              "known_recall": 0.25,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.4375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 3,
+              "unknown_correct": 6,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.1875,
+              "unknown_recall": 0.75,
+              "balanced_accuracy": 0.46875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 7,
+              "unknown_correct": 6,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.4375,
+              "unknown_recall": 0.75,
+              "balanced_accuracy": 0.59375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 4,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.5,
+              "balanced_accuracy": 0.53125,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.5078125,
+          "mean_full_accuracy": 0.28125000000000006,
+          "total_triplets_all_correct": 0
+        },
+        "size_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 5,
+              "unknown_correct": 6,
+              "hits": 22,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.3125,
+              "unknown_recall": 0.75,
+              "balanced_accuracy": 0.53125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 3,
+              "hits": 24,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.46875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 5,
+              "unknown_correct": 4,
+              "hits": 11,
+              "accuracy": 0.375,
+              "known_recall": 0.3125,
+              "unknown_recall": 0.5,
+              "balanced_accuracy": 0.40625,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 6,
+              "hits": 17,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.375,
+              "unknown_recall": 0.75,
+              "balanced_accuracy": 0.5625,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.4921875,
+          "mean_full_accuracy": 0.3333333333333333,
+          "total_triplets_all_correct": 0
+        },
+        "connectivity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 15,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 22,
+              "accuracy": 0.625,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 2
+            },
+            {
+              "n": 24,
+              "full": 12,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 20,
+              "accuracy": 0.5,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 1
+            },
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 15,
+              "unknown_correct": 8,
+              "hits": 22,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 0.9375,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.96875,
+              "all_three_correct": 3
+            },
+            {
+              "n": 24,
+              "full": 12,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 14,
+              "unknown_correct": 8,
+              "hits": 19,
+              "accuracy": 0.5,
+              "known_recall": 0.875,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.9375,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.9765625,
+          "mean_full_accuracy": 0.5729166666666666,
+          "total_triplets_all_correct": 6
+        },
+        "sign_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 10,
+              "unknown_correct": 8,
+              "hits": 16,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 0.625,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.8125,
+              "all_three_correct": 2
+            },
+            {
+              "n": 24,
+              "full": 10,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 7,
+              "unknown_correct": 8,
+              "hits": 10,
+              "accuracy": 0.4166666666666667,
+              "known_recall": 0.4375,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.71875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 15,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 12,
+              "unknown_correct": 8,
+              "hits": 17,
+              "accuracy": 0.625,
+              "known_recall": 0.75,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.875,
+              "all_three_correct": 4
+            },
+            {
+              "n": 24,
+              "full": 10,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 5,
+              "unknown_correct": 8,
+              "hits": 9,
+              "accuracy": 0.4166666666666667,
+              "known_recall": 0.3125,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.65625,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.765625,
+          "mean_full_accuracy": 0.53125,
+          "total_triplets_all_correct": 6
+        }
+      }
+    },
+    "first_color": {
+      "ceiling": {
+        "matched": {
+          "rows": 96,
+          "keys": 32,
+          "mixed_keys": 32,
+          "full_correct_ceiling": 32,
+          "full_accuracy_ceiling": 0.3333333333333333,
+          "binary_balanced_ceiling": 0.5,
+          "triplets_with_three_distinct_keys": 0
+        },
+        "component_sizes": {
+          "rows": 96,
+          "keys": 66,
+          "mixed_keys": 23,
+          "full_correct_ceiling": 66,
+          "full_accuracy_ceiling": 0.6875,
+          "binary_balanced_ceiling": 0.8046875,
+          "triplets_with_three_distinct_keys": 9
+        },
+        "unsigned_connectivity": {
+          "rows": 96,
+          "keys": 84,
+          "mixed_keys": 12,
+          "full_correct_ceiling": 84,
+          "full_accuracy_ceiling": 0.875,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 20
+        },
+        "unsigned_partition": {
+          "rows": 96,
+          "keys": 93,
+          "mixed_keys": 3,
+          "full_correct_ceiling": 93,
+          "full_accuracy_ceiling": 0.96875,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 29
+        },
+        "component_sign_counts": {
+          "rows": 96,
+          "keys": 84,
+          "mixed_keys": 12,
+          "full_correct_ceiling": 84,
+          "full_accuracy_ceiling": 0.875,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 20
+        }
+      },
+      "unsigned_analytic": {
+        "n": 96,
+        "full": 64,
+        "known": 64,
+        "unknown": 32,
+        "known_correct": 64,
+        "unknown_correct": 32,
+        "hits": 96,
+        "accuracy": 0.6666666666666666,
+        "known_recall": 1,
+        "unknown_recall": 1,
+        "balanced_accuracy": 1,
+        "all_three_correct": 0
+      },
+      "transferable": {
+        "base": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 11,
+              "unknown_correct": 2,
+              "hits": 24,
+              "accuracy": 0.375,
+              "known_recall": 0.6875,
+              "unknown_recall": 0.25,
+              "balanced_accuracy": 0.46875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 5,
+              "unknown_correct": 4,
+              "hits": 24,
+              "accuracy": 0.375,
+              "known_recall": 0.3125,
+              "unknown_recall": 0.5,
+              "balanced_accuracy": 0.40625,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 3,
+              "hits": 24,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.375,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 10,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 12,
+              "unknown_correct": 1,
+              "hits": 24,
+              "accuracy": 0.4166666666666667,
+              "known_recall": 0.75,
+              "unknown_recall": 0.125,
+              "balanced_accuracy": 0.4375,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.421875,
+          "mean_full_accuracy": 0.375,
+          "total_triplets_all_correct": 0
+        },
+        "size_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 11,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 4,
+              "hits": 24,
+              "accuracy": 0.4583333333333333,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.5,
+              "balanced_accuracy": 0.53125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 4,
+              "hits": 24,
+              "accuracy": 0.375,
+              "known_recall": 0.375,
+              "unknown_recall": 0.5,
+              "balanced_accuracy": 0.4375,
+              "all_three_correct": 1
+            },
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 3,
+              "unknown_correct": 8,
+              "hits": 8,
+              "accuracy": 0.375,
+              "known_recall": 0.1875,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.59375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 10,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 3,
+              "unknown_correct": 7,
+              "hits": 17,
+              "accuracy": 0.4166666666666667,
+              "known_recall": 0.1875,
+              "unknown_recall": 0.875,
+              "balanced_accuracy": 0.53125,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.5234375,
+          "mean_full_accuracy": 0.40625,
+          "total_triplets_all_correct": 1
+        },
+        "connectivity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 19,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.7916666666666666,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 4
+            },
+            {
+              "n": 24,
+              "full": 12,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 21,
+              "accuracy": 0.5,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 1
+            },
+            {
+              "n": 24,
+              "full": 17,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.7083333333333334,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 2
+            },
+            {
+              "n": 24,
+              "full": 12,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 22,
+              "accuracy": 0.5,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 1,
+          "mean_full_accuracy": 0.625,
+          "total_triplets_all_correct": 7
+        },
+        "sign_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 11,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 8,
+              "hits": 9,
+              "accuracy": 0.4583333333333333,
+              "known_recall": 0.375,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.6875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 13,
+              "unknown_correct": 8,
+              "hits": 14,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.8125,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.90625,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 13,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 8,
+              "unknown_correct": 8,
+              "hits": 12,
+              "accuracy": 0.5416666666666666,
+              "known_recall": 0.5,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.75,
+              "all_three_correct": 2
+            },
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 14,
+              "unknown_correct": 8,
+              "hits": 16,
+              "accuracy": 0.375,
+              "known_recall": 0.875,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.9375,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.8203125,
+          "mean_full_accuracy": 0.4270833333333333,
+          "total_triplets_all_correct": 2
+        }
+      }
+    },
+    "majority": {
+      "ceiling": {
+        "matched": {
+          "rows": 96,
+          "keys": 31,
+          "mixed_keys": 31,
+          "full_correct_ceiling": 32,
+          "full_accuracy_ceiling": 0.3333333333333333,
+          "binary_balanced_ceiling": 0.5,
+          "triplets_with_three_distinct_keys": 0
+        },
+        "component_sizes": {
+          "rows": 96,
+          "keys": 69,
+          "mixed_keys": 23,
+          "full_correct_ceiling": 71,
+          "full_accuracy_ceiling": 0.7395833333333334,
+          "binary_balanced_ceiling": 0.8671875,
+          "triplets_with_three_distinct_keys": 9
+        },
+        "unsigned_connectivity": {
+          "rows": 96,
+          "keys": 69,
+          "mixed_keys": 23,
+          "full_correct_ceiling": 71,
+          "full_accuracy_ceiling": 0.7395833333333334,
+          "binary_balanced_ceiling": 0.8671875,
+          "triplets_with_three_distinct_keys": 9
+        },
+        "unsigned_partition": {
+          "rows": 96,
+          "keys": 96,
+          "mixed_keys": 0,
+          "full_correct_ceiling": 96,
+          "full_accuracy_ceiling": 1,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 32
+        },
+        "component_sign_counts": {
+          "rows": 96,
+          "keys": 71,
+          "mixed_keys": 21,
+          "full_correct_ceiling": 73,
+          "full_accuracy_ceiling": 0.7604166666666666,
+          "binary_balanced_ceiling": 0.8828125,
+          "triplets_with_three_distinct_keys": 11
+        }
+      },
+      "unsigned_analytic": null,
+      "transferable": {
+        "base": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 11,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 10,
+              "unknown_correct": 6,
+              "hits": 24,
+              "accuracy": 0.4583333333333333,
+              "known_recall": 0.625,
+              "unknown_recall": 0.75,
+              "balanced_accuracy": 0.6875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 12,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 4,
+              "hits": 24,
+              "accuracy": 0.5,
+              "known_recall": 1,
+              "unknown_recall": 0.5,
+              "balanced_accuracy": 0.75,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 11,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 10,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.4583333333333333,
+              "known_recall": 0.625,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.625,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 13,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 13,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.5416666666666666,
+              "known_recall": 0.8125,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.71875,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.6953125,
+          "mean_full_accuracy": 0.48958333333333326,
+          "total_triplets_all_correct": 0
+        },
+        "size_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 8,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.5,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.5625,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.59375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 5,
+              "hits": 13,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.375,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.5,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 5,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 7,
+              "unknown_correct": 5,
+              "hits": 17,
+              "accuracy": 0.20833333333333334,
+              "known_recall": 0.4375,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.53125,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.546875,
+          "mean_full_accuracy": 0.29166666666666663,
+          "total_triplets_all_correct": 0
+        },
+        "connectivity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 2,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.375,
+              "unknown_recall": 0.25,
+              "balanced_accuracy": 0.3125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 3,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.46875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 1,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.125,
+              "balanced_accuracy": 0.34375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 5,
+              "unknown_correct": 3,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.3125,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.34375,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.3671875,
+          "mean_full_accuracy": 0.2916666666666667,
+          "total_triplets_all_correct": 0
+        },
+        "sign_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 5,
+              "unknown_correct": 2,
+              "hits": 23,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.3125,
+              "unknown_recall": 0.25,
+              "balanced_accuracy": 0.28125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 7,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 3,
+              "hits": 24,
+              "accuracy": 0.2916666666666667,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.46875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 6,
+              "unknown_correct": 3,
+              "hits": 18,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.375,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 3,
+              "unknown_correct": 5,
+              "hits": 10,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0.1875,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.40625,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.3828125,
+          "mean_full_accuracy": 0.3125,
+          "total_triplets_all_correct": 0
+        }
+      }
+    },
+    "parity": {
+      "ceiling": {
+        "matched": {
+          "rows": 96,
+          "keys": 30,
+          "mixed_keys": 30,
+          "full_correct_ceiling": 32,
+          "full_accuracy_ceiling": 0.3333333333333333,
+          "binary_balanced_ceiling": 0.5,
+          "triplets_with_three_distinct_keys": 0
+        },
+        "component_sizes": {
+          "rows": 96,
+          "keys": 70,
+          "mixed_keys": 21,
+          "full_correct_ceiling": 74,
+          "full_accuracy_ceiling": 0.7708333333333334,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 10
+        },
+        "unsigned_connectivity": {
+          "rows": 96,
+          "keys": 70,
+          "mixed_keys": 21,
+          "full_correct_ceiling": 74,
+          "full_accuracy_ceiling": 0.7708333333333334,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 10
+        },
+        "unsigned_partition": {
+          "rows": 96,
+          "keys": 96,
+          "mixed_keys": 0,
+          "full_correct_ceiling": 96,
+          "full_accuracy_ceiling": 1,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 32
+        },
+        "component_sign_counts": {
+          "rows": 96,
+          "keys": 75,
+          "mixed_keys": 16,
+          "full_correct_ceiling": 79,
+          "full_accuracy_ceiling": 0.8229166666666666,
+          "binary_balanced_ceiling": 1,
+          "triplets_with_three_distinct_keys": 15
+        }
+      },
+      "unsigned_analytic": {
+        "n": 96,
+        "full": 64,
+        "known": 64,
+        "unknown": 32,
+        "known_correct": 64,
+        "unknown_correct": 32,
+        "hits": 96,
+        "accuracy": 0.6666666666666666,
+        "known_recall": 1,
+        "unknown_recall": 1,
+        "balanced_accuracy": 1,
+        "all_three_correct": 0
+      },
+      "transferable": {
+        "base": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 8,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 0,
+              "unknown_correct": 3,
+              "hits": 24,
+              "accuracy": 0.3333333333333333,
+              "known_recall": 0,
+              "unknown_recall": 0.375,
+              "balanced_accuracy": 0.1875,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 5,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 0,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.20833333333333334,
+              "known_recall": 0,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.3125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 11,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.4583333333333333,
+              "known_recall": 0.5625,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.59375,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 9,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 7,
+              "unknown_correct": 5,
+              "hits": 24,
+              "accuracy": 0.375,
+              "known_recall": 0.4375,
+              "unknown_recall": 0.625,
+              "balanced_accuracy": 0.53125,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.40625,
+          "mean_full_accuracy": 0.34375,
+          "total_triplets_all_correct": 0
+        },
+        "size_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 15,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 10,
+              "unknown_correct": 8,
+              "hits": 17,
+              "accuracy": 0.625,
+              "known_recall": 0.625,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.8125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 13,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 9,
+              "unknown_correct": 8,
+              "hits": 14,
+              "accuracy": 0.5416666666666666,
+              "known_recall": 0.5625,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.78125,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 7,
+              "unknown_correct": 8,
+              "hits": 15,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 0.4375,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.71875,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 0.828125,
+          "mean_full_accuracy": 0.6249999999999999,
+          "total_triplets_all_correct": 0
+        },
+        "connectivity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 16,
+              "unknown_correct": 8,
+              "hits": 24,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 1,
+              "unknown_recall": 1,
+              "balanced_accuracy": 1,
+              "all_three_correct": 0
+            }
+          ],
+          "mean_balanced_accuracy": 1,
+          "mean_full_accuracy": 0.6666666666666666,
+          "total_triplets_all_correct": 0
+        },
+        "sign_parity": {
+          "folds": [
+            {
+              "n": 24,
+              "full": 15,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 13,
+              "unknown_correct": 8,
+              "hits": 19,
+              "accuracy": 0.625,
+              "known_recall": 0.8125,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.90625,
+              "all_three_correct": 0
+            },
+            {
+              "n": 24,
+              "full": 12,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 11,
+              "unknown_correct": 8,
+              "hits": 14,
+              "accuracy": 0.5,
+              "known_recall": 0.6875,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.84375,
+              "all_three_correct": 1
+            },
+            {
+              "n": 24,
+              "full": 17,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 15,
+              "unknown_correct": 8,
+              "hits": 23,
+              "accuracy": 0.7083333333333334,
+              "known_recall": 0.9375,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.96875,
+              "all_three_correct": 2
+            },
+            {
+              "n": 24,
+              "full": 16,
+              "known": 16,
+              "unknown": 8,
+              "known_correct": 13,
+              "unknown_correct": 8,
+              "hits": 19,
+              "accuracy": 0.6666666666666666,
+              "known_recall": 0.8125,
+              "unknown_recall": 1,
+              "balanced_accuracy": 0.90625,
+              "all_three_correct": 2
+            }
+          ],
+          "mean_balanced_accuracy": 0.90625,
+          "mean_full_accuracy": 0.625,
+          "total_triplets_all_correct": 5
+        }
+      }
+    }
+  },
+  "unconditional_signed_component_oracle_correct": 384
+}
