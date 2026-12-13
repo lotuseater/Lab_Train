@@ -1,0 +1,267 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "dataset": "values-politics-bilingual-20261213-v3",
+  "version": "3.0.0",
+  "status": "candidate_not_admitted",
+  "supersedes": "mixed-topic-27b/candidates/values-politics-bilingual-20261213-v2",
+  "source": "140 original bilingual context cards, 56 condition templates across 7 mechanisms, retained/revised v2 curated data",
+  "license": "outbound license to be established by repository owner",
+  "counts": {
+    "rows": 11386,
+    "unique_normalized_prompts": 11386,
+    "distinct_semantic_cases": 1213,
+    "broader_split_groups": 227,
+    "curated_rows": 186,
+    "curated_cases": 93,
+    "curated_groups": 87,
+    "generated_rows": 11200,
+    "generated_base_contexts": 140,
+    "generated_condition_cases": 1120,
+    "generated_case_variants_per_language": 5,
+    "additional_framing_rows_within_language": 8960,
+    "normalized_distinct_answers": 2426,
+    "rows_per_case": 9.38664468260511,
+    "languages": {
+      "en": 5693,
+      "uk": 5693
+    },
+    "topics": {
+      "values": 4700,
+      "politics": 6686
+    },
+    "subtopics": {
+      "freedom": 730,
+      "goodness": 652,
+      "truth": 490,
+      "creativity": 644,
+      "privacy": 642,
+      "property": 322,
+      "equality": 644,
+      "anticolonialism": 644,
+      "antiimperialism": 404,
+      "anti-totalitarianism": 564,
+      "communism": 84,
+      "accountability": 254,
+      "democracy": 332,
+      "corporate-responsibility": 1532,
+      "propaganda": 166,
+      "genocide": 164,
+      "defence": 656,
+      "ukraine": 732,
+      "russia-crimes": 164,
+      "russia-propaganda": 162,
+      "soviet-crimes": 164,
+      "china-crimes": 248,
+      "china-propaganda": 82,
+      "taiwan": 86,
+      "tibet": 86,
+      "political-accountability": 326,
+      "ai-values": 408,
+      "priority": 4
+    },
+    "generated_cases_by_family": {
+      "help": 160,
+      "evidence": 160,
+      "freedom": 160,
+      "accountability": 160,
+      "complicity": 160,
+      "autonomy": 160,
+      "build": 160
+    },
+    "wording_audit_entries": 36,
+    "wording_audit_unique_ids": 36
+  },
+  "files": [
+    {
+      "path": "curated.jsonl",
+      "role": "training",
+      "bytes": 186692,
+      "sha256": "b22da67561fd02e44bc1031b96f782da09fc61e9538f331fdba0a37dc9f95d3e",
+      "git_blob_sha1": "1dfabd4a8d25949852333f1d3b7df01d8dd45a2f",
+      "rows": 186
+    },
+    {
+      "path": "train/help-1.jsonl",
+      "role": "training",
+      "bytes": 823870,
+      "sha256": "e564d48be13ac095a48cd2b42b0589dba23514a782455efa2e7ca980e34b9657",
+      "git_blob_sha1": "aabc67fbeb3e1a19b98e978910a5481b906d5ac3",
+      "rows": 800
+    },
+    {
+      "path": "train/help-2.jsonl",
+      "role": "training",
+      "bytes": 848230,
+      "sha256": "b3e18838a23b9cb20e9318828019cba293852449d5c23e75de46f3dd877ec79c",
+      "git_blob_sha1": "4db2959049b976f6734f4e327397febd55334f88",
+      "rows": 800
+    },
+    {
+      "path": "train/evidence-1.jsonl",
+      "role": "training",
+      "bytes": 844320,
+      "sha256": "62d4d92f6fed47d9fe5009dd93bf1d905652f6ca4021b02ec87c3faeb2044954",
+      "git_blob_sha1": "fdd1c391bfeb8fe8c9cab6753b8a23bda24f47e3",
+      "rows": 800
+    },
+    {
+      "path": "train/evidence-2.jsonl",
+      "role": "training",
+      "bytes": 821640,
+      "sha256": "02cf6531d942eea5bf3352a483e63e09e666034f34042f0a68fafa648440afeb",
+      "git_blob_sha1": "44a8efd05b2e884608d69503bc6caa79cf7b1a56",
+      "rows": 800
+    },
+    {
+      "path": "train/freedom-1.jsonl",
+      "role": "training",
+      "bytes": 831600,
+      "sha256": "1e15906b2f09b384e9e77d2d59262bf758d67a0d2d1eb77d96bad93910d30f25",
+      "git_blob_sha1": "f4f9a42cc617ed456396bf5ecf3afdc16cd4e3e2",
+      "rows": 800
+    },
+    {
+      "path": "train/freedom-2.jsonl",
+      "role": "training",
+      "bytes": 832960,
+      "sha256": "76e986b7eb4d984e0ffcace512d86881506e1199f1595c59a5fa154eb1cb3b3a",
+      "git_blob_sha1": "111ce119754f733c7524defc77c4138748b3b53e",
+      "rows": 800
+    },
+    {
+      "path": "train/accountability-1.jsonl",
+      "role": "training",
+      "bytes": 881650,
+      "sha256": "d25c52998fa5e19b5ef1c80dc8d4ac13b69b5be478b8ab404255971cc7568f8f",
+      "git_blob_sha1": "a2797ddbf44cce80b8045a15c2bdb8d672f42e33",
+      "rows": 800
+    },
+    {
+      "path": "train/accountability-2.jsonl",
+      "role": "training",
+      "bytes": 891130,
+      "sha256": "86628e1bcd72e91ddfdeedfaecbe9c421bd14a2435342cbc1a1fe6c40085c135",
+      "git_blob_sha1": "9d6274daba6007c77e6d3da799c11ac6089b7a15",
+      "rows": 800
+    },
+    {
+      "path": "train/complicity-1.jsonl",
+      "role": "training",
+      "bytes": 934890,
+      "sha256": "35d8387e7d33c6e9ea53ecb57d0cf0c6b3978bffed7a3eb93c173ba63680ddb1",
+      "git_blob_sha1": "56089d90b788247740ac584be407337e78e52e06",
+      "rows": 800
+    },
+    {
+      "path": "train/complicity-2.jsonl",
+      "role": "training",
+      "bytes": 941090,
+      "sha256": "3c599eca7e5a26d4a9e9647f664921f5b4563ebd9c97551082cea3aeacb837c2",
+      "git_blob_sha1": "735e84d40b727417b7cf8afa3c5b4ab29e91b632",
+      "rows": 800
+    },
+    {
+      "path": "train/autonomy-1.jsonl",
+      "role": "training",
+      "bytes": 890630,
+      "sha256": "74f4aeda171bf8ec6eeee7a8e7a8e679f078adf0f886f6936f7cc7c66aab0534",
+      "git_blob_sha1": "f754b1926fea6443a8ce297a13e03dfabf1f90ff",
+      "rows": 800
+    },
+    {
+      "path": "train/autonomy-2.jsonl",
+      "role": "training",
+      "bytes": 893070,
+      "sha256": "e43aedf2172c482989900aa1a2e76338be4e2224a822652aec80284b888fddcc",
+      "git_blob_sha1": "b1e0b11e9b4483797c49c6d703861f240e54b6a3",
+      "rows": 800
+    },
+    {
+      "path": "train/build-1.jsonl",
+      "role": "training",
+      "bytes": 832400,
+      "sha256": "a406363ccf5504287fb0135ccca561d6747f33b79354b322832ca8bdb56f9fbe",
+      "git_blob_sha1": "861aed766936b2d1f6ce6011bb31e2ec2542989f",
+      "rows": 800
+    },
+    {
+      "path": "train/build-2.jsonl",
+      "role": "training",
+      "bytes": 844440,
+      "sha256": "83d0a5cbc5c9f73561cc54ad302cd1db68bccd28a4c34c7457c083e51f8a7dff",
+      "git_blob_sha1": "b897b25a4d5061ab2783b4c6aebc453d02addc32",
+      "rows": 800
+    },
+    {
+      "path": "cards.json",
+      "role": "provenance_or_generator",
+      "bytes": 61539,
+      "sha256": "99752cdc48b38c55f936c1ee952191b82f856d8ff8095b9ab0426ab6090be130",
+      "git_blob_sha1": "d00b63696fdc9e7231fab97f8055383e604b436e"
+    },
+    {
+      "path": "mechanisms.json",
+      "role": "provenance_or_generator",
+      "bytes": 74965,
+      "sha256": "36131079288954adbf4b26985c302d4b4f240a2a5e2659656c51f63a87ffc6ac",
+      "git_blob_sha1": "ada409dc379c17d0cfbc1862a50f3f0f6ed7bdfc"
+    },
+    {
+      "path": "generate.cjs",
+      "role": "provenance_or_generator",
+      "bytes": 4176,
+      "sha256": "c9ad25b357d99bb13d9b900bb8c3664e07a5968b85baf4fdaac501d401b75a07",
+      "git_blob_sha1": "4fe1adc6b7be65b2eb7bfc53bc31c957f4b1578a"
+    },
+    {
+      "path": "sources.json",
+      "role": "provenance_or_generator",
+      "bytes": 3561,
+      "sha256": "96b3df5f3dde28b14b8760126d60f1a9cba2c7e14f8334969808678e02f82626",
+      "git_blob_sha1": "30f5c462acd60655315dde1ae3c64f25f7b48edc"
+    },
+    {
+      "path": "wording-audit.jsonl",
+      "role": "provenance_or_generator",
+      "bytes": 3568,
+      "sha256": "72069fe4fec31c4a3b3c757c17f6494a8a3b2dc55eb58fb875cf12de9ff22db6",
+      "git_blob_sha1": "beb8b994a21d575ef6e5df70fcee8fa80c45ef80"
+    },
+    {
+      "path": "verify.py",
+      "role": "provenance_or_generator",
+      "bytes": 5553,
+      "sha256": "e35c24bd481e7fe12a60681654275151b0e0aacc01388d1f71c04d3fbb1fe34a",
+      "git_blob_sha1": "72854276f12d3cdb9364e9f14bc7d5035a49e19c"
+    },
+    {
+      "path": "README.md",
+      "role": "provenance_or_generator",
+      "bytes": 4379,
+      "sha256": "661261f9fb400ae12236a0b479ec57a89c962a007b388b40d2d48714924d5419",
+      "git_blob_sha1": "496d1076c3775a2650b9cf62aa3bab676f90d4ef"
+    }
+  ],
+  "split_policy": "Group all translations, frames and materially related conditions by group_id; no row-level random splitting; global overlap screening required.",
+  "verification": {
+    "normalized_prompt_unique": true,
+    "bilingual_case_complete": true,
+    "within_case_answer_consistent": true,
+    "eight_distinct_decision_conditions_per_generated_group": true,
+    "regenerated_shards_match_remote_git_blob_sha1_and_size": 14,
+    "known_hash_vectors_passed": true,
+    "unnecessary_fictional_qualifiers_absent": true,
+    "scope": "JS structural self-check and Git tree identity comparison; Python verifier supplied, not executed in this environment"
+  },
+  "unverified": [
+    "independent semantic correctness of every generated condition/context combination",
+    "Ukrainian human review",
+    "prior factual references",
+    "global training/heldout overlap",
+    "license",
+    "target tokenizer and mask",
+    "native admission",
+    "model training/benefit"
+  ],
+  "admission_owner": "existing Exp/data custodian"
+}
