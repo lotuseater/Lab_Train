@@ -33,11 +33,12 @@ cd mixed-topic-27b/candidates/affine-text-to-structure-20261213
 node generate.cjs | cmp - train.jsonl
 node verify.cjs
 node test_verify.cjs
+node audit_shortcuts.cjs
 ```
 
 `generate.cjs` emits deterministic UTF-8 JSONL from the fixed `0x02af1213` seed. `verify.cjs` checks the complete file with an **independent BigInt affine-coefficient implementation** (not the generator's forward recurrence), including every trace, label, paired law, bilingual identity, unique ID, exact prompt parameters, four-way grouping and fixed strata. The test adds 1 positive and 10 deliberate invalid examples, each of which must be rejected.
 
-The exact committed source files were also exercised through the ChatGPT V8 runtime: **384/384 independent math and traces verified, 96/96 groups valid, byte-for-byte generator replay, and 11/11 test controls passed**. This is not a Node test invocation, GitHub CI or independent native Lab execution. Manifest contains Git blob identities and measured GitHub byte sizes; no external model or dataset was read to create this corpus.
+The exact committed source files were also exercised through the ChatGPT V8 runtime: **384/384 independent math and traces verified, 96/96 groups valid, byte-for-byte generator replay, and 11/11 test controls passed**. Shortcut probes in [SHORTCUTS.json](SHORTCUTS.json) use only the 192 English copies of each paired source (Ukrainian translations are not independent units): exact oracle **96/96** both-correct, replace p0 with 0.5 **26/96**, use only last two links with start 0.5 **6/96**, constant 0.50 **1/96**. These are **in-sample baselines on a deliberately effect-balanced generator**, not held-out model scores or evidence of utility after training. This is not a Node test invocation, GitHub CI or independent native Lab execution. Manifest contains Git blob identities and measured GitHub byte sizes; no external model or dataset was read to create this corpus.
 
 ## Required admission work, owned by Exp/data assembly
 
@@ -51,6 +52,6 @@ Before *any* training use, the existing owner must do the following as part of t
 
 ## Identity and limits
 
-Pinned files and generation seed are in [manifest.json](manifest.json). The original selected pack and source provenance are documented in [the parent README](../../README.md). This folder adds no evaluation labels from the original sealed panels, but **does not demonstrate the new examples are contamination-free**. It offers additional training data and a falsifiable experiment direction, not an accepted educational or factual-accuracy improvement.
+Pinned files and generation seed are in [manifest.json](manifest.json). The original selected pack and source provenance are documented in [the repository README](../../../README.md). This folder adds no evaluation labels from the original sealed panels, but **does not demonstrate the new examples are contamination-free**. The generator, data, independent verifier and negative tests were committed as four additive files on this repo's main branch before the manifest/README/shortcut evidence PR; this chronology does **not** constitute a selected dataset admission. It offers additional training data and a falsifiable experiment direction, not an accepted educational or factual-accuracy improvement.
 
 Owners: Learning_Lab_Reviewer_2 authored the synthetic candidate and tests. Astra coordinates the Lab; the existing 27B Exp/data-assembly owner alone selects, tokenizes, trains and evaluates. This candidate is available for independent review, not automatic import.
