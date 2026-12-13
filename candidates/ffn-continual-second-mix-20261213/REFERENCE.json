@@ -1,0 +1,79 @@
+{
+  "schema": "lab.train.ffn-continual-second-mix.reference.v1",
+  "status": "public_candidate_not_admitted",
+  "generator_git_blob_sha1": "fa926eb9418ead1bc2cf25f51b9c2506a73bae14",
+  "anchor_git_blob_sha1": "9d5c596ecd11eea65eb0bfaed16ed88bd020c21e",
+  "anchor_sha256": "6132184cff7e57c66d4aa884f9d21f7ef17e2d37b60fcdcba04fbe9d956dcc62",
+  "scope": "uncompressed UTF-8 newline-terminated JSONL generated with Python3; FNV1a64 + SplitMix64 final avalanche; not an installed model or blind evaluation",
+  "seeds": [
+    {
+      "seed": 0,
+      "files": [
+        {
+          "path": "facts.jsonl",
+          "rows": 3600,
+          "bytes": 594000,
+          "sha256": "3109338ebfdd7d5cad12b4955a1895b17196cf89807e53e8dfa3d26cc4cc9690"
+        },
+        {
+          "path": "train.jsonl",
+          "rows": 28800,
+          "bytes": 10197600,
+          "sha256": "952457633cba2d0b5479a148f21602bef203495e7aa2606a02227eecee417b57"
+        },
+        {
+          "path": "template-heldout.jsonl",
+          "rows": 10800,
+          "bytes": 4330800,
+          "sha256": "c2a11f908492f6ef8e7550a739e980312b1af1887ffb889d658e049e48db2b23"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "files": [
+        {
+          "path": "facts.jsonl",
+          "rows": 3600,
+          "bytes": 594000,
+          "sha256": "63020b2f5c39144aaa283c0c348dde387385a39a0aeb700e6f5d9861eca3d8b9"
+        },
+        {
+          "path": "train.jsonl",
+          "rows": 28800,
+          "bytes": 10197600,
+          "sha256": "343435518200b06dbfadfe47b5e56dab972bb5ac43f3bc805b525bacc3666856"
+        },
+        {
+          "path": "template-heldout.jsonl",
+          "rows": 10800,
+          "bytes": 4330800,
+          "sha256": "9e26b3c376a9961770d597884daa6553ac1a7f5254f9337b08e16c6698759fa4"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "files": [
+        {
+          "path": "facts.jsonl",
+          "rows": 3600,
+          "bytes": 594000,
+          "sha256": "18a73169452da476a08aa6064bccc19b545f988eb527ed136acbc0e619b2ef37"
+        },
+        {
+          "path": "train.jsonl",
+          "rows": 28800,
+          "bytes": 10197600,
+          "sha256": "024b9a0ac67248cc59e2678438757998445152e074bc7ac7da29f3b1ce70549d"
+        },
+        {
+          "path": "template-heldout.jsonl",
+          "rows": 10800,
+          "bytes": 4330800,
+          "sha256": "a7eef35f705c373c2459b0e89f6c716ab24e283d52e26476a93e504743192034"
+        }
+      ]
+    }
+  ]
+}
