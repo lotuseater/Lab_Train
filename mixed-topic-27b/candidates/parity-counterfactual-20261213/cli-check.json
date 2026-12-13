@@ -1,0 +1,29 @@
+{
+  "checks": 3099,
+  "negative_cli_cases": 6,
+  "node_version": "v22.16.0",
+  "timings": {
+    "generate_seconds": 0.21672043299997767,
+    "answer_seconds": 0.19740781799998786,
+    "worked_response_seconds": 0.15315317600001777
+  },
+  "target_cost_by_language": {
+    "en": {
+      "examples": 384,
+      "answer_utf8_bytes": 1344,
+      "worked_utf8_bytes": 11870,
+      "answer_codepoints": 1344,
+      "worked_codepoints": 11870
+    },
+    "uk": {
+      "examples": 384,
+      "answer_utf8_bytes": 4608,
+      "worked_utf8_bytes": 27038,
+      "answer_codepoints": 2304,
+      "worked_codepoints": 15134
+    }
+  },
+  "answer_message_file_sha256": "147e92b83854d8bd30c91a622cde568813040da298b6a198b38be247859baec7",
+  "worked_message_file_sha256": "6033154792c07a58d8d4dc60ed791152852e9587f0b390e9adf48305661e91d4",
+  "limitations": "UTF-8 bytes and Unicode codepoints are not tokenizer tokens or GPU costs; local subprocess timing is not a Lab runtime benchmark."
+}
