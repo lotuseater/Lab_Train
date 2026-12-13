@@ -1,0 +1,60 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Original generated paired 4-variable bilingual logical training contrasts; never blind eval",
+  "source": {
+    "method": "original authored templates and deterministic synthetic formulas; no external text or original sealed panel",
+    "rights": "original synthetic mathematical examples; no third-party source material; repository owner controls candidate licensing"
+  },
+  "generator": {
+    "path": "generate.cjs",
+    "git_blob_sha1": "3b09d485cec08daae94e9fba400e19cbbab0716a",
+    "seed": "0x91f6b4ac"
+  },
+  "target_files": [
+    {
+      "path": "train-candidates.jsonl",
+      "git_blob_sha1": "c86cf00a41e1651bf537fc66229096c9e30025bd",
+      "rows": 384
+    }
+  ],
+  "counts": {
+    "seed": "0x91f6b4ac",
+    "groups_per_family": 32,
+    "rows": 384,
+    "groups": 96,
+    "proposals": {
+      "equivalence": 369,
+      "entailment": 1466,
+      "satisfiability": 242
+    },
+    "assertions": 430,
+    "unique_signatures": {
+      "equivalence": 64,
+      "entailment": 64,
+      "satisfiability": 64
+    }
+  },
+  "verification": {
+    "deterministic_repeat": true,
+    "independent_scalar_AST_vs_bitmask_parsed_formula": true,
+    "unique_prompts_and_ids": true,
+    "balanced_family_language": true,
+    "scope": "All records generated and independently checked, 16 assignments per formula, all four variables essential to equivalence/entailment formulas and satisfiable CNF. Unsatisfiable formula necessarily constant; both signs of every variable appear in all CNFs. Pair canonicalized under simultaneous variable permutations; SAT clause signatures canonicalized under variable/clause order, not claiming distinct truth functions."
+  },
+  "integration": {
+    "owner": "existing Exp data assembly",
+    "required": [
+      "keep groups intact across languages and contrasts",
+      "exact and semantic dedup against selected corpus and all private evaluation groups",
+      "fresh disjoint independent blind evaluation",
+      "verify render, tokenizer, masks and actual target exposure; compare matched supervision and compute"
+    ]
+  },
+  "limitations": [
+    "templated language not independently reviewed",
+    "constructive equivalence/entailment positives may expose transformation shortcut",
+    "not compared to full selected corpus; no claim of additional selected identities",
+    "no model training, admission or measured benefit"
+  ]
+}
