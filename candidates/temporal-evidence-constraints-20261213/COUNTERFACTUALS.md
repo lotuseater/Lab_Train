@@ -1,5 +1,7 @@
 # Matched temporal-evidence counterfactuals
 
+> **Legacy v1-only research extension.** These edited examples refer to the group IDs and source rows of the original [PR20](https://github.com/lotuseater/Lab_Train/pull/20) corpus. They are logically verified, but **do not append to** the superior [v2 matched-data candidate](../temporal-evidence-constraints-v2-20261213/README.md) or select for new training without a new source-bound, shortcut-audited v2 version. The v1+extension same-public-data missing-mask lookup ceiling is 57.33%, not chance. Preserve PR23 as historical contrast evidence only.
+
 13 December 2026 · Complement to [the base training candidate](README.md) · [scoped Lab handoff](https://github.com/lotuseater/probabilistic-learning-lab/issues/132#issuecomment-7665288296)
 
 **Additive public TRAIN candidates, not evaluation samples or an admitted pack.** The original four task files remain byte-identical to [PR20](https://github.com/lotuseater/Lab_Train/pull/20), whose 1,536-row / 768-group manifest continues to describe ONLY those original rows. These additional cases test whether a model actually uses reliable evidence rather than learning answer priors or the presence of occlusion markers.
@@ -41,7 +43,7 @@ python3 ../../tools/audit_candidate_prompts.py --root ../.. --fail-on-collision
 
 The [counterfactual manifest](counterfactual-manifest.json) records exact generator and verifier Git blob/SHA-256 pins, two new data SHA-256 values and dataset counts. The source uses only the **original public TRAIN candidate** as input and does not access any sealed evaluation or native learning run. No 2B/7B/27B model training has been conducted on these additions.
 
-## Qualified next experiment
+## Historical experiment design (not a v1 pack recommendation)
 
 After data-owner rights/overlap review, assemble two immutable, group-disjoint mixtures: (A) original public candidate only and (B) original plus matched counterfactuals, **matched on total supervised tokens/optimizer updates, with fixed seeds**, so adding more rows does not masquerade as an architecture improvement. At held-out new evidence structures measure exact answer accuracy, bilingual consistency, unknown precision/recall, relation-flip pair consistency, exposure/token cost, retention on existing general-language tasks and time/VRAM. Keep a true solver oracle and a relation-blind baseline; do not leak hidden truth or solver state into prompts.
 

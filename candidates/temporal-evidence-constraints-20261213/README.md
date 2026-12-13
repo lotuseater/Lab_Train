@@ -1,5 +1,7 @@
 # Temporal evidence and constrained event order: bilingual training candidate
 
+> **Historical v1 only, not for new pack selection (13 Dec 2026).** [Temporal-evidence v2](../temporal-evidence-constraints-v2-20261213/README.md) from [PR22](https://github.com/lotuseater/Lab_Train/pull/22) supersedes PR20 for new intake. Do **not** combine this v1 training data, its PR23 extension and v2. A model-free, *same-public-data* missing-mask/queried-index lookup scored 68.49% on original v1, 57.33% on v1 plus the legacy extension, versus 33.33% on the independently balanced v2. These are retrospective shortcut diagnostics, not learned or held-out scores. V2 itself still has relational and observation-value shortcuts and only 19 graph/history-equivalence closed components, so generate independent held-out structures rather than randomly splitting public rows. Preserve the immutable v1 data for provenance and source comparisons.
+
 13 December 2026 · Crossmodal support to VISION-PRIMARY-2 · [coordination claim](https://github.com/lotuseater/probabilistic-learning-lab/issues/132#issuecomment-7665212917)
 
 **Not an evaluation set. Not an admitted training pack.** These are newly generated public text examples teaching how to reason about red/blue flash order under occlusion and reliable inter-window relations. They are complementary to existing Lab_Train object-continuity, parity and permutation-order candidates, not replacements. They contain **no pixels, real videos, pretrained model outputs, external excerpts or private/blind tests**.
