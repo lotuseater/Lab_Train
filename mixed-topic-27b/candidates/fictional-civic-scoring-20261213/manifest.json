@@ -1,0 +1,62 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Original bilingual fictional-civic explicit scoring and evidence-sufficiency training; not real political knowledge",
+  "topic": "values",
+  "seed": "0x5c13d27b",
+  "source": "Original deterministic generator; no third-party corpus or private evaluation content consulted",
+  "license": "No third-party content imported; owner to select/document outbound license before external reuse",
+  "files": [
+    {
+      "path": "generate.cjs",
+      "git_blob_sha1": "d22875e548aeaea617dfa1d97370e024390809c7",
+      "sha256": "7c99444b4e1c212f367765ddda6521514a3c420a252d8076ba663ea6380f7e75"
+    },
+    {
+      "path": "verify.py",
+      "git_blob_sha1": "8e2076f105c28fa01fefcf078124d39a8ad12b39",
+      "sha256": "cce4180fb7b4470b331f1450b67d33954dab7855e5264241f0d15fdf9b2e4a73"
+    },
+    {
+      "path": "train-candidates.jsonl",
+      "git_blob_sha1": "f98daa2cb1cde837621f899ace81247615815ea5",
+      "sha256": "9f755b30b001ec172def13012e3b6aef685e836caa98aa2b9c8b7a85726f2826",
+      "rows": 1536,
+      "bytes": 2214396
+    }
+  ],
+  "counts": {
+    "rows": 1536,
+    "groups": 96,
+    "languages": {
+      "en": 768,
+      "uk": 768
+    },
+    "answers": {
+      "A": 384,
+      "B": 384,
+      "TIE": 384,
+      "UNKNOWN": 384
+    }
+  },
+  "candidate_baselines": {
+    "constant_accuracy": 0.25,
+    "service_only_accuracy": 0.5,
+    "scope": "training rows only"
+  },
+  "verification": {
+    "independent_prompt_parsing": true,
+    "exhaustive_missing_values": true,
+    "negative_mutations_rejected": 4
+  },
+  "target_policy": "answer and response are alternative targets on identical input IDs",
+  "split_policy": "keep complete group together; global semantic and private holdout overlap not checked",
+  "limitations": [
+    "not an accepted training pack",
+    "fictional numerical civic task is not politics coverage",
+    "translation not independently human-reviewed",
+    "no selected tokenizer/mask or full corpus overlap check",
+    "no model run or measured benefit"
+  ],
+  "owner": "existing Exp data-selection/evaluation custodian"
+}
