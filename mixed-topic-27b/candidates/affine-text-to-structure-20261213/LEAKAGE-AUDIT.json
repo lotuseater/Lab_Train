@@ -1,0 +1,109 @@
+{
+  "schema": "lab.affine-group-leakage-audit.v1",
+  "source": "actual_committed_training_candidate",
+  "method": "one memorized PROMPT-DERIVED numeric signature per semantic example; fallback to fold-majority answer",
+  "scope": "descriptive train-only partition diagnostic, not a trained model or unseen scientific evaluation",
+  "rows": 384,
+  "semantic_signatures": 192,
+  "prompt_only_integer_oracle": {
+    "correct": 384,
+    "total": 384,
+    "limitation": "privileged hardcoded grammar, not learned language understanding"
+  },
+  "linked_groups": 96,
+  "bilingual_duplicate_pairs": 192,
+  "splits": {
+    "five_fold_row_id": {
+      "total": 384,
+      "correct": 332,
+      "covered": 332,
+      "uncovered": 52,
+      "accuracy": 0.8645833333333334,
+      "lookup_coverage": 0.8645833333333334,
+      "by_stratum": {
+        "n3_changed": {
+          "total": 96,
+          "covered": 82,
+          "correct": 82
+        },
+        "n3_same": {
+          "total": 96,
+          "covered": 86,
+          "correct": 86
+        },
+        "n5_changed": {
+          "total": 96,
+          "covered": 82,
+          "correct": 82
+        },
+        "n5_same": {
+          "total": 96,
+          "covered": 82,
+          "correct": 82
+        }
+      }
+    },
+    "five_fold_group_id": {
+      "total": 384,
+      "correct": 8,
+      "covered": 0,
+      "uncovered": 384,
+      "accuracy": 0.020833333333333332,
+      "lookup_coverage": 0,
+      "by_stratum": {
+        "n3_changed": {
+          "total": 96,
+          "covered": 0,
+          "correct": 2
+        },
+        "n3_same": {
+          "total": 96,
+          "covered": 0,
+          "correct": 0
+        },
+        "n5_changed": {
+          "total": 96,
+          "covered": 0,
+          "correct": 2
+        },
+        "n5_same": {
+          "total": 96,
+          "covered": 0,
+          "correct": 4
+        }
+      }
+    },
+    "english_train_ukrainian_test": {
+      "train_rows": 192,
+      "test_rows": 192,
+      "lookup_covered": 192,
+      "correct": 192
+    }
+  },
+  "safeguards": {
+    "group_disjoint_required_for_future_eval": true,
+    "translated_variant_disjoint_not_an_independent_test": true,
+    "cross_corpus_semantic_leakage": "not_checked",
+    "heldout_accuracy": "not_measured",
+    "selected_training_pack": "unchanged"
+  },
+  "producer_evidence": {
+    "train_blob_sha1": "7144c042af86347a5b77c9c43ea70cbb4eda1962",
+    "independent_verifier_blob_sha1": "9d138011f256d04fc29af73f77ed15e15e251274",
+    "audit_source_blob_sha1": "9a1a493891e8164beed028939c8b7df63d618515",
+    "negative_test_blob_sha1": "d7f3fa4f213def7ca8ac0a89f9b9b26a265c1486",
+    "independent_checks": "16/16",
+    "fixed_generator_seed": 45027859,
+    "data_unchanged": true
+  },
+  "methodological_caveats": [
+    "A trivial memorizer uses a prompt-derived numeric signature, not a learned language model.",
+    "For row folds, a test question with its language duplicate in training is counted covered, even though exact UTF-8 prompt strings differ.",
+    "Group-fold accuracy counts the five individual fold-majority fallback responses; coverage is zero.",
+    "English and Ukrainian copies are translation aliases of the SAME numeric item and cannot serve as independent cross-language evaluation.",
+    "FNV-1a32 modulo five gives a reproducible partition, not a representative statistical uncertainty interval.",
+    "The dataset is intentionally balanced by whether an initial-state counterfactual changes a two-decimal answer; absolute rates do not generalize to natural user prompts.",
+    "The prompt-only exact oracle uses privileged grammar knowledge, not a general learned semantic parser.",
+    "No selected Lab training pack, model, native job, hidden benchmark, scoring/adjudication or protected evaluation was opened or modified."
+  ]
+}

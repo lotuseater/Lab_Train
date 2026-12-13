@@ -44,6 +44,26 @@
       "path": "SHORTCUTS.json",
       "git_blob_sha1": "82f8071db2a59644c138d2ef992fcda75584112c",
       "bytes": 3250
+    },
+    {
+      "path": "audit_group_leakage.cjs",
+      "git_blob_sha1": "9a1a493891e8164beed028939c8b7df63d618515",
+      "bytes": 6153
+    },
+    {
+      "path": "test_group_leakage.cjs",
+      "git_blob_sha1": "d7f3fa4f213def7ca8ac0a89f9b9b26a265c1486",
+      "bytes": 3481
+    },
+    {
+      "path": "LEAKAGE-AUDIT.json",
+      "git_blob_sha1": "61dff12d59389c132c4aaab6aac81dca1e3461af",
+      "bytes": 3818
+    },
+    {
+      "path": "SPLIT-LEAKAGE.md",
+      "git_blob_sha1": "79540fd0b60ab4946b3207c94d6df858640b862a",
+      "bytes": 6229
     }
   ],
   "counts": {
@@ -82,7 +102,13 @@
     "selected_27b_pack_dedup": "not_checked",
     "target_mask_tokenizer": "not_checked",
     "final_native_quality": "not_checked",
-    "shortcut_diagnostic": "four exact training-only baselines, verified 192 English variant examples and 96 linked groups, no trained model"
+    "shortcut_diagnostic": "four exact training-only baselines, verified 192 English variant examples and 96 linked groups, no trained model",
+    "split_leakage_audit": "actual committed 384 rows; 192 prompt-only numeric signatures duplicated across EN/UK",
+    "row_fold_lookup": "332/384 correct and covered, FNV1a32(row ID)%5",
+    "group_fold_lookup": "0/384 covered; 8/384 majority fallback correct, FNV1a32(group ID)%5",
+    "cross_language_shortcut": "train EN / eval UK 192/192 lookup and correct, NOT transfer",
+    "prompt_only_privileged_oracle": "384/384 with hard-coded template parser and exact BigInt arithmetic",
+    "split_leakage_negative_controls": "16/16 isolated V8 controls PASS, full Node suite not run"
   },
   "provenance": {
     "original_code": "new generated examples for Lab_Train; not copied from original Reason2B or native saved answers",
@@ -122,7 +148,8 @@
       "Review topic distribution, conditional-law selection biases, native tokenizer/target mask/format and rights.",
       "If selected, freeze candidate Git blob SHA and pack source manifest, obtain actual selected recipe/pack ID and token cost.",
       "Run matched-source/compute/seed comparison: original 27B baseline versus appropriate selected training corpus variant, include factual/ethics retention, unseen language and paired counterfactual/invariant metrics.",
-      "Do not claim admission, model launch, benefit or no-forgetting from this source-only evidence."
+      "Do not claim admission, model launch, benefit or no-forgetting from this source-only evidence.",
+      "Keep EN/UK translation twins and both p0 counterfactual variants in the SAME group-disjoint train/dev/test partition; audit prompt-derived numeric signatures, near-paraphrases and correlated source family against previous packs and private eval."
     ]
   }
 }

@@ -2,6 +2,12 @@
 
 **Status: NOT ADMITTED / NOT IN ANY SELECTED TRAINING PACK.** These are original programmatically generated **training examples**. No model was trained and no Lab job was submitted. `pack-1210`, the original Reason2B/FAN/Memory200 studies, and all hidden evaluation panels remain unchanged.
 
+## Measured validation-leakage warning
+
+[An independent source-bound audit](SPLIT-LEAKAGE.md) of all 384 committed training-candidate rows finds **192 unique numeric questions, each duplicated in English and Ukrainian**. A prompt-number memorizer (not a model) scores **332/384 (86.46%)** under five-fold splitting by row; a five-fold split by the four-member group has **0/384 lookup coverage** and only **8/384** fold-majority guesses correct. Training on English and testing on Ukrainian duplicates gives a spurious **192/192** without translation learning. The privileged prompt-to-integer oracle scores 384/384, but uses a hardcoded grammar.
+
+**Never use row-level, language-level or bilingual-twin-separated validation as independent transfer evidence.** Keep each numeric signature, both translations, both counterfactual starts and all paraphrases in the same train/dev/test partition. Group-disjoint splitting is only a minimum; true evaluation also needs independent template/law/data-source and prior-panel leakage screening. These observations do not admit training data or establish a learned model gain.
+
 ## Scientific question
 
 Past small-model Reason2B and CPU numerical probes showed that getting an ordinary chain answer right can coexist with failing **linked counterfactuals**. Exact arithmetic wins with accurately extracted inputs, but noisy/misread conditional parameters erase much of the benefit. A useful next controlled test is whether bilingual text-to-structure examples improve extraction of **start probability, conditional high/low transition values and chain direction**, followed by compositional arithmetic, rather than teaching a last-two-links shortcut.
