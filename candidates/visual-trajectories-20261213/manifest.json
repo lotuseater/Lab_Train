@@ -1,0 +1,25 @@
+{
+  "schema": "visual-trajectories-v1",
+  "status": "train_candidate",
+  "generator": "fa2db80dccdccfd5462ce68db35259a0a8d38f844bbb52311db76eaa6b14479f",
+  "files": {
+    "clear.json": "fc0dd1dbc70c02f6b536f8014c98dd45845c4d7dd6a1bf0939fb831e51bb4bb6",
+    "crowd.json": "2f7d19957328912ea713a41210e64c1bf2bd8e84d3b3ce7e9238ec92c22f21d6",
+    "edge.json": "29cdfebe45245a3636ed3736c8258d14c1ff54bc607c9dabe615ef07e6924ad6",
+    "stripe.json": "e896658f7c33089c6c631953a9439cbc0007562ea79c3372f7507b56cc8dcec9",
+    "tiny.json": "4a012c5bd05728ec26cf62b8cc86e8aa213aeccf3cbdb1ca10135d22c3d98806"
+  },
+  "source": "Original synthetic scenes. No imported assets.",
+  "license": "No separate license granted. External redistribution review pending.",
+  "groups": 60,
+  "clips": 120,
+  "dimensions": [
+    18,
+    32,
+    32,
+    3
+  ],
+  "seed": "21510000 + 1000 * cell_index + group_index",
+  "task": "Count the first visible disk run, the intervening gap and the second run in frames.",
+  "format": "Non-chat JSON arrays of paired instance planes and RGB reconstruction parameters"
+}
