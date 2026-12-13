@@ -34,6 +34,16 @@
       "path": "test_verify.cjs",
       "git_blob_sha1": "de7d3f2f3338021fbc748fd8b97dae2a164cbfc5",
       "bytes": 2487
+    },
+    {
+      "path": "audit_shortcuts.cjs",
+      "git_blob_sha1": "01c9b7aa418fc4fcbcebc25aab07a74f796e6f58",
+      "bytes": 2581
+    },
+    {
+      "path": "SHORTCUTS.json",
+      "git_blob_sha1": "82f8071db2a59644c138d2ef992fcda75584112c",
+      "bytes": 3250
     }
   ],
   "counts": {
@@ -71,7 +81,8 @@
     "private_benchmark_leakage": "not_checked",
     "selected_27b_pack_dedup": "not_checked",
     "target_mask_tokenizer": "not_checked",
-    "final_native_quality": "not_checked"
+    "final_native_quality": "not_checked",
+    "shortcut_diagnostic": "four exact training-only baselines, verified 192 English variant examples and 96 linked groups, no trained model"
   },
   "provenance": {
     "original_code": "new generated examples for Lab_Train; not copied from original Reason2B or native saved answers",
@@ -88,7 +99,14 @@
     "shortcut_control": "half groups require a changed rounded result after p0 change; half preserve it",
     "not_an_evaluation_set": true,
     "preregistered_claim": false,
-    "original_study_identity_unchanged": true
+    "original_study_identity_unchanged": true,
+    "shortcut_results": {
+      "exact_oracle_both_correct": "96/96",
+      "fixed_start_0_5_both_correct": "26/96",
+      "last_two_links_only_both_correct": "6/96",
+      "always_0_50_both_correct": "1/96",
+      "validity": "train_only_stratified_not_unseen_or_generalization"
+    }
   },
   "known_risks": [
     "Stratification conditions on rounded counterfactual label and shifts the natural source distribution.",
