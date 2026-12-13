@@ -1,0 +1,12 @@
+# Legacy fact-data conversion (source-only)
+
+The existing public JSONL candidate is immutable. This optional converter consumes its three generated files, matches all bytes against the trusted pinned REFERENCE.json (Git blob acc72069565d420e7b6131b5ab142ecf9dde682f), and emits legacy people/facts/train/questions TSV, manifest and SHA256SUMS to a **new** directory. Do not substitute a generated or untrusted reference for the committed pin. No model, private test material, or experiment admission is included.
+
+From this directory, choose a new scratch root and generate all three seeds with build.py --seed N --out ROOT/sN. Then use:
+
+    python3 -I -B convert.py --source ROOT/s0 --out ROOT/legacy0
+    FFN_CANDIDATE_ROOT=ROOT python3 -B -m unittest -v test_convert.py
+
+Repeat conversion for s1/s2 if needed. Entity identifiers are indexed from zero; template IDs are converted from zero-based to one-based; candidate values have no added leading space (the historical scorer adds it). Correct index is recalculated after a deterministic permutation independent of the target, shared across paraphrases of each fact. Training full text, prompts, golds, order and batch membership are preserved. The selection formula 1+(person+attribute_index)%3 returns 3600 questions per seed. A *new* prospective protocol must bind the six new ordered attributes, three converted SHA256SUMS hashes, and actual code/model/tokenizer/heldout provenance. Do not change the historical protocol or call this installed/runtime-compatible merely from this test.
+
+Actual isolated Python tests used independently reconstructed input bytes matching all nine published hashes (reference file also matched the exact Git blob). Three methods PASS, 4.494s unittest / 5.40s process, 244312 KiB peak RSS. All 118800 train/question rows matched under independent CSV/JSON readback; three deterministic rerenders byte-identical; changed input and existing destination refused. Exact converter/test blobs: 44427e34723904459401b263c553f097ff260107 / b26824845c6ed5f5f07deeef3c61d5b8ee17cfc3. The three generated SHA256SUMS digests are a90622c1ea633cc10169f323b9a9a527eb6ead3174e573e04b57f9dc1ac8e23c, 400d79f8276ca1d3aefb834d2833531ec7ccb35011ad69dfb3fa5e90591fff68, e44ef82deb5421452a3b50f63992546cf5aced2ebb5e7ea9697fb4353a3ab6eb. Largest observed global correct-position frequency 1203/10800 (11.14%); no claim of all shortcut absence. This checks data representation, not actual tokenizer prefix/length behavior, native installation, training, or model performance.
