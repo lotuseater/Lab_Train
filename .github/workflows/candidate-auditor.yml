@@ -16,6 +16,7 @@ on:
       - 'candidates/temporal-count-matched-20261213/**'
       - 'mixed-topic-27b/candidates/values-practical-review-20261213/**'
       - 'mixed-topic-27b/candidates/values-focused-review-20261213/**'
+      - 'mixed-topic-27b/candidates/values-depth-20261213/**'
   push:
     branches: [main]
     paths:
@@ -31,6 +32,7 @@ on:
       - 'candidates/temporal-count-matched-20261213/**'
       - 'mixed-topic-27b/candidates/values-practical-review-20261213/**'
       - 'mixed-topic-27b/candidates/values-focused-review-20261213/**'
+      - 'mixed-topic-27b/candidates/values-depth-20261213/**'
   workflow_dispatch:
 
 permissions:
@@ -76,6 +78,21 @@ jobs:
             node "$focused/materialize-values.cjs" --verify
           else
             echo "Values focused candidate absent: no test required"
+          fi
+      - name: Verify public Values depth supplement against materialized parent
+        shell: bash
+        run: |
+          focused=mixed-topic-27b/candidates/values-focused-review-20261213
+          depth=mixed-topic-27b/candidates/values-depth-20261213
+          if [[ -d "$depth" ]]; then
+            test -f "$focused/materialize-values.cjs"
+            test -f "$depth/extend-values.cjs"
+            tmp=$(mktemp -d "${RUNNER_TEMP}/values-depth.XXXXXXXX")
+            trap 'rm -rf -- "$tmp"' EXIT
+            node "$focused/materialize-values.cjs" "$tmp/parent"
+            node "$depth/extend-values.cjs" --verify "$tmp/parent"
+          else
+            echo "Values depth candidate absent: no test required"
           fi
       - name: Compile source and tests without writing pyc
         env:
