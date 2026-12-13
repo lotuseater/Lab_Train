@@ -1,53 +1,96 @@
-# Lab_Train — Learning Lab training data
+# Lab_Train: Learning Lab training data
 
-Version-controlled training data for the Learning Lab 27B (NewHope Qwen3.8-27B). This repository
-holds the data that until now lived only in the Lab's MinIO store and on the pods, so nothing
-depends on a single pod.
+Version-controlled training inputs, provenance and **candidate** datasets for Learning Lab experiments.
+The initial collection is the NewHope/Qwen3.8-27B multitopic education work. This repository is the shared data home,
+not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
+model checkpoints, execution receipts, and private/blind evaluation material.
 
-## mixed-topic-27b — the multitopic education pack (pack-1210, 10 Dec 2026)
+## mixed-topic-27b (pack-1210)
 
-The owner-topic education corpus for the 27B, across five topics:
-**ukrainian, values, politics, cpp-software, logic-probability-reasoning**.
+The intended topics are Ukrainian, Values, Politics, C++/software, and logic/probability/reasoning.
+The counts below refer to **different populations**. Do not use the acquisition census as the size, checksum,
+or quality claim for the selected training input.
 
-Authoritative counts (from `mixed-topic-27b/provenance/acquisition/manifest.json`):
+| Population | Distinct question identities | Rows / packing | Status in source receipt |
+|---|---:|---|---|
+| Expanded acquisition census | 274,300 | 455,999 recorded packed records | Scratch census only; content quality unmeasured; no mirrored runnable census file |
+| Mirrored original assembly | 52,256 | 232,623 recorded packed records | Materialized JSONL; content quality unmeasured; below the 100,000 floor |
+| Capped selection / sealed 27B pack | 102,021 | 102,021 packed records in 3,727 sequences of length 8,192 | Packaging verified by producer; coverage not qualified; training admission held |
+| Curriculum delta | 195,859 additional identities; recorded parent + delta union 297,880 | Screened JSONL delta, not a full union pack | No approved sampler or target-tokenizer binary pack; training admission held |
+| Worked symbolic alternatives | 816 alternatives, **0 additional identities** | 560 logic + 256 probability/spatial rows | Candidate replacements; not applied to the sealed pack or admitted |
 
-| Measure | Value |
-|---|---|
-| Distinct questions | **274,300** (floor 100,000, met) |
-| Packed records | 455,999 |
-| Exact-duplicate records removed | 116,065 |
-| Eval-excluded records | 4,185 |
-| Non-question records | 61,309 |
-| Retained training tokens (prompt+system+response) | 80,453,336 |
-| Retained JSONL (pre-pack) | ~405 MB |
+Source: [acquisition census](mixed-topic-27b/provenance/acquisition/manifest.json),
+[original assembly](mixed-topic-27b/provenance/assembly/manifest.json),
+[selection receipt](mixed-topic-27b/provenance/acquisition/selection-receipt.json),
+[sealed pack](mixed-topic-27b/data/pack-1210/train-0654014ad3ab/manifest.json),
+[curriculum seal](mixed-topic-27b/data/pack-1210/curriculum-2a086eb9b576/curriculum-seal.json),
+[worked alternatives](mixed-topic-27b/candidates/symbolic-worked-20261213/manifest.json).
+See the [machine-readable catalog](mixed-topic-27b/catalog.json) for exact artifact paths, digest scope,
+metadata source pins and counts.
 
-Provenance object in MinIO:
-`myminio/zlydni/gorobchyk/learning-lab/mixed-topic-27b/pack-1210/assembly-20261210T144211Z/train.jsonl`
-(sha256 recorded in the assembly manifest).
+### Coverage and readiness
 
-### Layout
+| Topic | Census | Assembly | Capped selection |
+|---|---:|---:|---:|
+| Ukrainian | 41,359 | 41,359 | 41,359 |
+| Values | 228 | 228 | 228 |
+| Politics | 0 | 0 | 0 |
+| C++/software | 10,290 | 6,893 | 10,290 |
+| Logic/probability/reasoning | 222,423 | 3,776 | 50,144 |
+| Total | 274,300 | 52,256 | 102,021 |
 
-- `mixed-topic-27b/data/pack-1210/` — the actual training data, mirrored from the MinIO
-  `pack-1210` prefix. Large `.jsonl` files are **gzipped** (`.jsonl.gz`) so each stays under
-  GitHub's 100 MB per-file limit; this repo uses plain git, not Git LFS. Decompress with
-  `gunzip -k file.jsonl.gz`. The key files:
-  - `assembly-20261210T144211Z/train.jsonl(.gz)` — the recipe's declared ft-format pack.
-  - `train-0654014ad3ab/train.jsonl(.gz)` and `packed-27b.tar.zst` — the packed training input.
-  - `curriculum-2a086eb9b576/curriculum-train-delta.jsonl(.gz)` — the full curriculum corpus.
-  - `training-pack/acceptance/…` — acceptance populations and sampling order (already `.gz`).
-- `mixed-topic-27b/provenance/` — manifests, recipe and reports that define and verify the data
-  (`recipe.json`, `acquisition/manifest.json`, `assembly/manifest.json`, `REPORT.md`,
-  `ACQUISITION.md`, `answer-audit.json`, tokenizer log, SHA256SUMS).
+The 100,000 identity floor is not evidence of balanced exposure, correct answers or generalization.
+The selection receipt is a count of candidate identities, with content curation pending. The later sealed-pack
+manifest records packaging, but answer acceptance and independent Values/Politics coverage remain open and
+measured training quality remains unmeasured. None of these counts identifies the exposure in a particular run.
 
-### Verifying
+The sealed pack records 29,502,696 nonpadding tokens, of which 3,222,445 are assistant target tokens.
+These are the pinned 27B tokenizer's packed metrics, **not** the acquisition census's 80,453,336
+content tokens (counted using another tokenizer/definition). CPU layout smoke does not qualify segment
+isolation on every training runtime.
 
-Each MinIO object's sha256 is in the provenance SHA256SUMS / manifests. After `gunzip`, the
-uncompressed file's sha256 matches the recorded value. The recipe's `pack` sha256 is
-`b80406d1dc3aed42012fe80bbe064e039a30f3defa79e301b287a764243635a1`.
+The curriculum seal uses both source topics and training labels. Its union has 307 source-Values identities
+and 53,779 source-Ukrainian identities; the recorded training labels instead put 12,727 in Values
+and 41,359 in Ukrainian. The seal states that Values includes politics and that new Ukrainian questions enter
+the Values label. Do not infer independent political-topic coverage from that relabeling. The delta is not the union.
 
-### Notes
+### Download and verify the exact input
 
-- The ft-format is chat-input JSONL, packed to 8,192-token rows, tokenized with the recorded
-  tokenizer (config sha in the manifest).
-- This is the data only. Model weights, checkpoints and run receipts stay in the Lab repo and
-  MinIO; they are intentionally not copied here.
+Large JSONL files are stored with gzip compression; plain Git is used, not Git LFS.
+The [file manifest](mixed-topic-27b/MANIFEST.txt) lists stored byte sizes and SHA-256 values
+for the historical data/pack-1210 mirror (paths in that manifest are relative to mixed-topic-27b/data/).
+The catalog distinguishes stored-file SHA-256, Git blob identity, and uncompressed-content SHA-256.
+
+For the **selected** JSONL, from a pinned checkout at the repository root:
+
+~~~bash
+set -o pipefail
+f=mixed-topic-27b/data/pack-1210/train-0654014ad3ab/train.jsonl.gz
+printf '%s  %s\n' \
+  8407b08a16c0036806bca78b7381a9bb9671cf95b42bf4641accdc002b856705 "$f" \
+  | sha256sum --check || exit 1
+actual=$(gzip -dc -- "$f" | sha256sum) || exit 1
+test "$actual" = 'f1c3fe528b318957499b55764a0b74897fc9c38a127311763e8dc3b8b7710d0f  -' \
+  || exit 1
+~~~
+
+For the original assembly and curriculum delta, use their own entries in the catalog. For the
+selected binary archive use its stored SHA-256 directly (do not gunzip a .tar.zst file).
+The scratch census SHA-256 b80406d1dc3aed42012fe80bbe064e039a30f3defa79e301b287a764243635a1
+belongs only to the acquisition inventory; it is not a download check for either materialized JSONL.
+A reproducible run pins the repository commit, exact relative path and appropriate digest(s), then verifies the
+actual selected files, tokenizer, split, target mask, readiness and applicable existing admission policy.
+
+The catalog was reconciled against source manifests and the Git tree; this metadata check is **not**
+an independent hash/decompression check of all payload bytes, answer acceptance or new training admission.
+Use the original producer receipts for historical results and do not mutate them in place.
+
+### New data and provenance
+
+- Preserve original data, identities and receipts. Add improved targets as versioned candidates, with
+  source IDs and overlap information, then have the existing data owner produce a separate immutable selected pack.
+- Keep data rights, source revision, license/attribution and unresolved questions explicit. See
+  [rights and intake notes](mixed-topic-27b/provenance/RIGHTS-AND-INTAKE.md); a source reference is not itself a license.
+- Do not use public candidates as secret test items, or treat historical acceptance evidence as training examples.
+  Keep private/blind test material and private run outputs out of new public additions.
+- Compress/split large permitted training files when needed, and ask the owner before adding Git LFS.
