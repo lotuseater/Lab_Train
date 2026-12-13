@@ -1,0 +1,103 @@
+{
+  "generator_checks": {
+    "tests": [
+      "expected_four_operation_files",
+      "expected_group_count",
+      "ends_with_lf_train-first_color.jsonl",
+      "ends_with_lf_train-parity.jsonl",
+      "ends_with_lf_train-endpoints.jsonl",
+      "ends_with_lf_train-majority.jsonl",
+      "total_rows",
+      "groups_with_language_pair",
+      "each_task_length_language_class_bucket_has_sixteen",
+      "known_targets_remain_determinable_with_multiple_histories",
+      "relation_clues_are_needed_for_each_task",
+      "deterministic_byte_for_byte_replay",
+      "independent_seed_changes_content",
+      "ids_do_not_contain_labels"
+    ],
+    "rows": 1536,
+    "groups": 768,
+    "known_with_multiple_histories": 202,
+    "relation_needed_for_determination": {
+      "first_color": 256,
+      "parity": 256,
+      "endpoints": 256,
+      "majority": 210
+    },
+    "observation_only_correct": 558,
+    "unknown_with_visible": 512,
+    "source_seed": 20261213,
+    "attempts": 3907,
+    "output_files": {
+      "train-first_color.jsonl": {
+        "rows": 384,
+        "characters": 438524
+      },
+      "train-parity.jsonl": {
+        "rows": 384,
+        "characters": 450015
+      },
+      "train-endpoints.jsonl": {
+        "rows": 384,
+        "characters": 456231
+      },
+      "train-majority.jsonl": {
+        "rows": 384,
+        "characters": 443446
+      }
+    }
+  },
+  "graph_and_shortcut_audit": {
+    "rows": 1536,
+    "groups": 768,
+    "graph_oracle_verified": 1536,
+    "known_with_multiple_histories_rows": 202,
+    "contrast_triplets": 256,
+    "observable_history_sets": 333,
+    "contrast_and_evidence_closed_components": 19,
+    "largest_closed_component_groups": 192,
+    "history_sets_shared_across_nominal_groups": 136,
+    "groups_in_shared_sets": 571,
+    "max_groups_in_one_history_set": 18,
+    "in_sample_lookup_ceilings": {
+      "task_only": {
+        "correct": 512,
+        "rows": 1536,
+        "accuracy": 0.3333333333333333,
+        "keys": 4
+      },
+      "missing_count": {
+        "correct": 512,
+        "rows": 1536,
+        "accuracy": 0.3333333333333333,
+        "keys": 52
+      },
+      "missing_mask": {
+        "correct": 512,
+        "rows": 1536,
+        "accuracy": 0.3333333333333333,
+        "keys": 187
+      },
+      "background": {
+        "correct": 512,
+        "rows": 1536,
+        "accuracy": 0.3333333333333333,
+        "keys": 48
+      },
+      "relation_count": {
+        "correct": 946,
+        "rows": 1536,
+        "accuracy": 0.6158854166666666,
+        "keys": 92
+      },
+      "observations_only": {
+        "correct": 1110,
+        "rows": 1536,
+        "accuracy": 0.72265625,
+        "keys": 484
+      }
+    },
+    "split_note": "Keep matched contrasts, both languages and all groups with identical complete compatible-history sets together. Use connected closure of those constraints for a strictly evidence-equivalence-disjoint split. This is not a private heldout overlap check."
+  }
+}
