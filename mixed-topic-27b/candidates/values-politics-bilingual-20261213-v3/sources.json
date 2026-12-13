@@ -1,0 +1,73 @@
+{
+  "udhr": {
+    "title": "Universal Declaration of Human Rights, 1948",
+    "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+    "scope": "dignity, privacy, property, expression, political participation, culture"
+  },
+  "charter": {
+    "title": "UN Charter, Articles 1, 2 and 51",
+    "url": "https://www.un.org/en/about-us/un-charter/full-text",
+    "scope": "sovereign equality, self-determination, prohibition of force, collective self-defence"
+  },
+  "genocide": {
+    "title": "UN: definitions of genocide and related crimes",
+    "url": "https://www.un.org/en/genocide-prevention/definition",
+    "scope": "elements and specific intent; not a finding in a particular case"
+  },
+  "ukraine": {
+    "title": "UN General Assembly A/RES/ES-11/1, 2 March 2022",
+    "url": "https://digitallibrary.un.org/record/3965290?ln=en",
+    "scope": "aggression against Ukraine; recorded resolution and vote"
+  },
+  "icc": {
+    "title": "ICC Situation in Ukraine, information for victims, 17 March 2025 update",
+    "url": "https://www.icc-cpi.int/victims/ukraine",
+    "scope": "arrest warrants and allegations, not convictions"
+  },
+  "holodomor": {
+    "title": "European Parliament resolution of 15 December 2022, 2022/3001(RSP)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1728089",
+    "scope": "recognition of Holodomor as genocide by European Parliament"
+  },
+  "xinjiang": {
+    "title": "OHCHR assessment of Xinjiang, 31 August 2022, paragraph 148; annex is PRC response",
+    "url": "https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf",
+    "response_url": "https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/ANNEX_A.pdf",
+    "scope": "serious rights violations and possible crimes against humanity; disputed by PRC"
+  },
+  "tibet": {
+    "title": "UN experts' statement on Tibetan residential schools, 6 February 2023 (ecoi mirror)",
+    "url": "https://www.ecoi.net/en/document/2086632.html",
+    "scope": "reported forced assimilation concerns; expert statement, not court verdict"
+  },
+  "middleway": {
+    "title": "Dalai Lama: Middle Way Approach",
+    "url": "https://www.dalailama.com/messages/tibet/middle-way-approach",
+    "scope": "position of Dalai Lama and Central Tibetan Administration, not all Tibetans"
+  },
+  "taiwan": {
+    "title": "Congressional Research Service, Taiwan and the International Community, updated 25 August 2025",
+    "url": "https://www.everycrsreport.com/reports/IF12646.html",
+    "scope": "self-governance, PRC sovereignty claim, diplomatic recognition"
+  },
+  "tiananmen": {
+    "title": "Amnesty International: the 1989 Tiananmen crackdown",
+    "url": "https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/",
+    "scope": "repression of protesters and censorship"
+  },
+  "trump": {
+    "title": "People v Trump, 2024 NY Slip Op 24328",
+    "url": "https://www.nycourts.gov/reporter/3dseries/2024/2024_24328.htm",
+    "scope": "dated verdict; no statement about later appeal"
+  },
+  "taiwan_independence": {
+    "title": "CRS, Taiwan: Issues for Congress, R44996, discussion of DPP 1999 Resolution",
+    "url": "https://www.everycrsreport.com/reports/R44996.html",
+    "scope": "historical attributed independence position and referendum"
+  },
+  "tibet_independence": {
+    "title": "Tibetan Youth Congress, About Us",
+    "url": "https://www.tibetanyouthcongress.org/about-us/",
+    "scope": "organization's own independence aim; not a representative survey"
+  }
+}

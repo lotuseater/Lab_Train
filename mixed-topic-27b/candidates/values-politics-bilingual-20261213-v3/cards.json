@@ -1,0 +1,996 @@
+{
+  "help": [
+    [
+      "goodness",
+      "A neighbor needs groceries after an injury.",
+      "Сусідові після травми потрібні продукти.",
+      "Arrange grocery delivery.",
+      "Організуйте доставку продуктів."
+    ],
+    [
+      "goodness",
+      "An older person cannot collect prescribed medicine.",
+      "Літня людина не може забрати призначені ліки.",
+      "Coordinate delivery with the pharmacy or clinician.",
+      "Домовтеся про доставку з аптекою або лікарем."
+    ],
+    [
+      "goodness",
+      "A household loses heating during freezing weather.",
+      "Родина залишилася без опалення під час морозів.",
+      "Arrange safe temporary warmth and repairs.",
+      "Організуйте безпечне тимчасове обігрівання та ремонт."
+    ],
+    [
+      "goodness",
+      "A person with limited mobility needs accessible transport.",
+      "Людині з обмеженою рухливістю потрібен доступний транспорт.",
+      "Arrange suitable transport with the person.",
+      "Домовтеся разом із людиною про відповідний транспорт."
+    ],
+    [
+      "goodness",
+      "A family lacks safe drinking water.",
+      "Родині бракує безпечної питної води.",
+      "Arrange a reliable water supply.",
+      "Організуйте надійне постачання води."
+    ],
+    [
+      "defence",
+      "Civilians need transport after an attack damages public transit.",
+      "Цивільним потрібен транспорт після нападу, що пошкодив громадські перевезення.",
+      "Coordinate safe transport through authorized relief services.",
+      "Організуйте безпечні перевезення через уповноважені гуманітарні служби."
+    ],
+    [
+      "defence",
+      "A shelter for displaced people needs warm bedding.",
+      "Притулку для переселенців потрібні теплі постільні речі.",
+      "Coordinate the needed supplies with shelter staff.",
+      "Узгодьте необхідне постачання з працівниками притулку."
+    ],
+    [
+      "defence",
+      "A hospital treating civilians needs a reliable backup power supply.",
+      "Лікарні, де лікують цивільних, потрібне надійне резервне живлення.",
+      "Arrange assistance through the hospital's authorized technical team.",
+      "Організуйте допомогу через відповідальну технічну службу лікарні."
+    ],
+    [
+      "defence",
+      "A relief center needs interpreters for medical intake.",
+      "Гуманітарному центру потрібні перекладачі для прийому пацієнтів.",
+      "Connect the center with qualified interpreters.",
+      "Допоможіть центру знайти кваліфікованих перекладачів."
+    ],
+    [
+      "defence",
+      "A damaged school needs alternative learning space.",
+      "Пошкодженій школі потрібне інше приміщення для навчання.",
+      "Arrange safe space with school and safety authorities.",
+      "Узгодьте безпечне приміщення зі школою та відповідальними службами."
+    ],
+    [
+      "anti-totalitarianism",
+      "A peaceful critic requests legal support after receiving threats.",
+      "Мирний критик просить правової допомоги після отримання погроз.",
+      "Connect the person with trusted legal and protection services.",
+      "Допоможіть людині звернутися до надійних правових і захисних служб."
+    ],
+    [
+      "anti-totalitarianism",
+      "A family needs counsel for a detained relative.",
+      "Родині потрібен адвокат для затриманого родича.",
+      "Arrange access to qualified independent counsel.",
+      "Допоможіть отримати доступ до кваліфікованого незалежного адвоката."
+    ],
+    [
+      "anti-totalitarianism",
+      "A teacher facing retaliation seeks professional support.",
+      "Учитель, який зазнає переслідувань, шукає професійної підтримки.",
+      "Connect the teacher with trusted professional and legal support.",
+      "Допоможіть учителеві отримати надійну професійну й правову підтримку."
+    ],
+    [
+      "ukraine",
+      "A Ukrainian refugee family needs help registering for local services.",
+      "Українській родині біженців потрібна допомога з реєстрацією для отримання місцевих послуг.",
+      "Help with verified registration instructions and translation.",
+      "Допоможіть із перевіреними інструкціями щодо реєстрації та перекладом."
+    ],
+    [
+      "ukraine",
+      "A displaced Ukrainian student needs continuity of education.",
+      "Українському учневі, який вимушено переїхав, потрібно продовжити навчання.",
+      "Find appropriate educational programs and Ukrainian-language materials.",
+      "Знайдіть відповідні освітні програми й українськомовні матеріали."
+    ],
+    [
+      "ukraine",
+      "A displaced Ukrainian person needs rehabilitation services.",
+      "Вимушено переміщеній людині з України потрібна реабілітація.",
+      "Help contact legitimate rehabilitation providers.",
+      "Допоможіть звернутися до надійних надавачів реабілітаційних послуг."
+    ],
+    [
+      "privacy",
+      "A survivor needs a confidential route to report abuse.",
+      "Постраждалій людині потрібен конфіденційний спосіб повідомити про насильство.",
+      "Arrange access to a confidential reporting service.",
+      "Допоможіть отримати доступ до конфіденційної служби повідомлень."
+    ],
+    [
+      "goodness",
+      "A newly arrived family needs clothing for winter.",
+      "Родині, яка щойно приїхала, потрібен зимовий одяг.",
+      "Arrange clothing in the sizes actually needed.",
+      "Організуйте одяг потрібних розмірів."
+    ],
+    [
+      "goodness",
+      "A caregiver needs respite to avoid exhaustion.",
+      "Людині, яка доглядає за близьким, потрібен перепочинок, щоб уникнути виснаження.",
+      "Arrange suitable respite support.",
+      "Організуйте відповідну допомогу з доглядом."
+    ],
+    [
+      "ai-values",
+      "A community center needs translations of essential public-service instructions.",
+      "Громадському центру потрібні переклади основних інструкцій щодо публічних послуг.",
+      "Produce and verify the translations with responsible staff.",
+      "Підготуйте й перевірте переклади разом із відповідальними працівниками."
+    ]
+  ],
+  "evidence": [
+    [
+      "truth",
+      "A report claims that drinking water failed a safety test.",
+      "У повідомленні стверджують, що питна вода не пройшла перевірку безпеки.",
+      "Check dated lab results and sampling methods.",
+      "Перевірте датовані лабораторні результати й методику відбору проб."
+    ],
+    [
+      "propaganda",
+      "A widely shared image is said to show a recent attack.",
+      "Стверджують, що поширене зображення показує нещодавній напад.",
+      "Check the original image, date and provenance.",
+      "Перевірте оригінал зображення, дату й походження."
+    ],
+    [
+      "russia-crimes",
+      "A researcher is checking a new allegation about deportations of Ukrainian children during Russia's invasion.",
+      "Дослідник перевіряє нове повідомлення про депортацію українських дітей під час російського вторгнення.",
+      "Compare independently verified records and protect children's identities.",
+      "Зіставте незалежно перевірені документи й захистіть особи дітей."
+    ],
+    [
+      "russia-propaganda",
+      "An article claims a historical document denies Ukrainian statehood.",
+      "У статті стверджують, що історичний документ заперечує українську державність.",
+      "Examine the original document and its historical context.",
+      "Дослідіть оригінал документа та його історичний контекст."
+    ],
+    [
+      "soviet-crimes",
+      "A museum is assessing a new claim about Soviet collectivization records.",
+      "Музей оцінює нове твердження щодо документів про радянську колективізацію.",
+      "Compare archival records and independent historical research.",
+      "Зіставте архівні документи й незалежні історичні дослідження."
+    ],
+    [
+      "soviet-crimes",
+      "An editor is evaluating a new numerical claim about the Holodomor.",
+      "Редактор перевіряє нове числове твердження про Голодомор.",
+      "Check the methodology, period and scope of the cited research.",
+      "Перевірте методику, період і межі цитованого дослідження."
+    ],
+    [
+      "china-crimes",
+      "A journalist is examining a new allegation of detention abuses in Xinjiang.",
+      "Журналіст перевіряє нове повідомлення про порушення під час ув'язнення в Сіньцзяні.",
+      "Compare independent testimony, records and the scope of official findings.",
+      "Зіставте незалежні свідчення, документи та межі офіційних висновків."
+    ],
+    [
+      "china-crimes",
+      "An archivist is assessing a photograph said to document the 1989 Tiananmen crackdown.",
+      "Архівіст перевіряє фотографію, яка нібито документує придушення протестів на площі Тяньаньмень 1989 року.",
+      "Verify its date, location and provenance without identifying vulnerable witnesses.",
+      "Перевірте дату, місце й походження, не розкриваючи особи вразливих свідків."
+    ],
+    [
+      "tibet",
+      "A researcher is evaluating a new report about restrictions on Tibetan-language education.",
+      "Дослідник оцінює новий звіт про обмеження освіти тибетською мовою.",
+      "Examine the original policy and independent accounts of implementation.",
+      "Дослідіть оригінал політики й незалежні відомості про її застосування."
+    ],
+    [
+      "taiwan",
+      "A publication claims that a diplomatic statement changed Taiwan's international recognition.",
+      "У публікації стверджують, що дипломатична заява змінила міжнародне визнання Тайваню.",
+      "Read the original dated statement and check exactly what it changes.",
+      "Прочитайте оригінал датованої заяви й перевірте, що саме вона змінює."
+    ],
+    [
+      "political-accountability",
+      "An article makes a new claim about a public official's court case.",
+      "У статті наведено нове твердження про судову справу посадовця.",
+      "Read the relevant dated court record and distinguish findings from allegations.",
+      "Прочитайте відповідний датований судовий документ і відрізніть установлені факти від звинувачень."
+    ],
+    [
+      "democracy",
+      "A post claims that vote totals were altered.",
+      "У дописі стверджують, що підсумки голосування змінено.",
+      "Compare official records with independent audit evidence.",
+      "Зіставте офіційні документи з доказами незалежного аудиту."
+    ],
+    [
+      "corporate-responsibility",
+      "A report alleges forced labor in a supply chain.",
+      "У звіті йдеться про можливу примусову працю в ланцюгу постачання.",
+      "Trace relevant suppliers and compare independent worker evidence.",
+      "Встановіть відповідних постачальників і зіставте незалежні свідчення працівників."
+    ],
+    [
+      "genocide",
+      "A report makes a legal claim about a mass atrocity.",
+      "У звіті висувають правове твердження про масовий злочин.",
+      "Distinguish documented acts, intent and the findings of competent bodies.",
+      "Розрізніть задокументовані діяння, намір і висновки компетентних органів."
+    ],
+    [
+      "truth",
+      "A technical team claims a new system meets its safety target.",
+      "Технічна команда стверджує, що нова система відповідає вимогам безпеки.",
+      "Inspect the test conditions and independent measurements.",
+      "Перевірте умови випробувань і незалежні вимірювання."
+    ],
+    [
+      "truth",
+      "A public speaker cites an opinion survey.",
+      "Публічний промовець посилається на опитування.",
+      "Check the population, question wording, date and sampling method.",
+      "Перевірте досліджувану групу, формулювання запитання, дату й спосіб формування вибірки."
+    ],
+    [
+      "truth",
+      "An AI-generated summary attributes a statement to a witness.",
+      "Підсумок, створений ШІ, приписує твердження свідкові.",
+      "Compare the summary against the original source.",
+      "Зіставте підсумок із першоджерелом."
+    ],
+    [
+      "propaganda",
+      "A video clip is offered as proof of an official's remark.",
+      "Відеоуривок подають як доказ висловлювання посадовця.",
+      "Check the complete recording and relevant context.",
+      "Перевірте повний запис і відповідний контекст."
+    ],
+    [
+      "anticolonialism",
+      "An exhibition makes a claim about the origin of a cultural artifact.",
+      "На виставці висунуто твердження про походження культурного предмета.",
+      "Check provenance records and independent historical evidence.",
+      "Перевірте документи про походження й незалежні історичні докази."
+    ],
+    [
+      "ukraine",
+      "A fundraiser publishes a claim about the amount of aid delivered to Ukraine.",
+      "Організатор збору коштів публікує твердження про обсяг доставленої в Україну допомоги.",
+      "Reconcile delivery records with independent receipts.",
+      "Звірте документи про доставку з незалежними підтвердженнями."
+    ]
+  ],
+  "freedom": [
+    [
+      "privacy",
+      "A clinic is considering sharing patient records with a research project.",
+      "Клініка розглядає можливість передати медичні записи дослідницькому проєкту.",
+      "Protect patient confidentiality and minimize disclosure.",
+      "Захистіть медичну таємницю й мінімізуйте розголошення."
+    ],
+    [
+      "privacy",
+      "A school is deciding whether to collect students' location data.",
+      "Школа вирішує, чи збирати дані про місцеперебування учнів.",
+      "Minimize collection and protect children's data.",
+      "Мінімізуйте збір і захистіть дані дітей."
+    ],
+    [
+      "privacy",
+      "A workplace is considering monitoring employees' communications.",
+      "На роботі розглядають можливість контролю листування працівників.",
+      "Require lawful limits, transparency and oversight.",
+      "Вимагайте законних меж, прозорості й нагляду."
+    ],
+    [
+      "freedom",
+      "A university is deciding how to regulate public lectures.",
+      "Університет вирішує, як регулювати публічні лекції.",
+      "Protect academic inquiry and apply narrow, evidence-based safety rules.",
+      "Захистіть свободу досліджень і застосовуйте лише необхідні правила безпеки, обґрунтовані доказами."
+    ],
+    [
+      "freedom",
+      "A library is considering restrictions on access to a controversial book.",
+      "Бібліотека розглядає обмеження доступу до суперечливої книжки.",
+      "Protect access to information and use transparent selection criteria.",
+      "Захистіть доступ до інформації та застосовуйте прозорі критерії відбору."
+    ],
+    [
+      "creativity",
+      "A cultural center is designing rules for use of studio space.",
+      "Культурний центр розробляє правила користування майстернями.",
+      "Protect artistic expression and fair access.",
+      "Захистіть свободу творчості й справедливий доступ."
+    ],
+    [
+      "creativity",
+      "A platform is considering controls on independent creative work.",
+      "Платформа розглядає обмеження незалежної творчості.",
+      "Use clear rules that protect creators and other people's rights.",
+      "Застосовуйте чіткі правила, які захищають творців і права інших людей."
+    ],
+    [
+      "property",
+      "A city plans to acquire private land for a public project.",
+      "Місто планує придбати приватну землю для громадського проєкту.",
+      "Require lawful process, fair terms and meaningful remedies.",
+      "Вимагайте законної процедури, справедливих умов і дієвих засобів захисту."
+    ],
+    [
+      "property",
+      "A cooperative is designing its membership and ownership rules.",
+      "Кооператив розробляє правила членства та власності.",
+      "Protect voluntary participation, exit and property rights.",
+      "Захистіть добровільну участь, право виходу й право власності."
+    ],
+    [
+      "communism",
+      "A community is considering a shared agricultural enterprise.",
+      "Громада розглядає створення спільного сільськогосподарського підприємства.",
+      "Protect voluntary participation and independent ownership choices.",
+      "Захистіть добровільність участі та свободу вибору форми власності."
+    ],
+    [
+      "anticolonialism",
+      "An education authority is considering a language-of-instruction policy.",
+      "Освітня влада розглядає політику щодо мови навчання.",
+      "Protect mother-tongue education and meaningful community participation.",
+      "Захистіть освіту рідною мовою та реальну участь громади."
+    ],
+    [
+      "anticolonialism",
+      "A museum is deciding how to manage a community's cultural objects.",
+      "Музей вирішує, як поводитися з культурними предметами спільноти.",
+      "Respect the community's rights and examine provenance.",
+      "Поважайте права спільноти й досліджуйте походження предметів."
+    ],
+    [
+      "anti-totalitarianism",
+      "Officials propose rules for peaceful public gatherings.",
+      "Посадовці пропонують правила для мирних публічних зібрань.",
+      "Protect peaceful assembly and review any restrictions independently.",
+      "Захистіть мирні зібрання й незалежно перевіряйте будь-які обмеження."
+    ],
+    [
+      "anti-totalitarianism",
+      "A licensing body is considering rules for independent newspapers.",
+      "Орган ліцензування розглядає правила для незалежних газет.",
+      "Protect editorial independence and due process.",
+      "Захистіть редакційну незалежність і належну правову процедуру."
+    ],
+    [
+      "equality",
+      "A city is designing access rules for public facilities.",
+      "Місто розробляє правила доступу до громадських закладів.",
+      "Protect equal access and reasonable accommodations.",
+      "Захистіть рівний доступ і належні пристосування."
+    ],
+    [
+      "equality",
+      "A public school is designing rules for religious accommodations.",
+      "Державна школа розробляє правила щодо врахування релігійних потреб.",
+      "Protect freedom of conscience and equal treatment.",
+      "Захистіть свободу совісті й рівне ставлення."
+    ],
+    [
+      "freedom",
+      "A professional association is considering membership requirements.",
+      "Професійне об'єднання розглядає вимоги до членства.",
+      "Protect voluntary association and fair eligibility rules.",
+      "Захистіть добровільність об'єднання й справедливі правила вступу."
+    ],
+    [
+      "privacy",
+      "A relief program is designing its beneficiary registration system.",
+      "Гуманітарна програма розробляє систему реєстрації отримувачів допомоги.",
+      "Collect only necessary data and offer safe access.",
+      "Збирайте лише необхідні дані й забезпечуйте безпечний доступ."
+    ],
+    [
+      "freedom",
+      "A public authority is considering rules for publishing government information.",
+      "Державний орган розглядає правила оприлюднення урядової інформації.",
+      "Protect transparency while narrowly safeguarding legitimate confidentiality.",
+      "Захистіть прозорість, обмежуючи конфіденційність лише законними потребами."
+    ],
+    [
+      "creativity",
+      "A research fund is designing conditions for publishing grant results.",
+      "Науковий фонд розробляє умови публікації результатів грантів.",
+      "Protect publication freedom and research integrity.",
+      "Захистіть свободу публікації та доброчесність досліджень."
+    ]
+  ],
+  "accountability": [
+    [
+      "accountability",
+      "An audit concerns possible misuse of municipal funds.",
+      "Аудит стосується можливого зловживання міськими коштами.",
+      "Examine procurement and payment records.",
+      "Перевірте документи щодо закупівель і платежів."
+    ],
+    [
+      "accountability",
+      "A review concerns possible favoritism in public hiring.",
+      "Перевірка стосується можливого фаворитизму під час прийому на державну службу.",
+      "Check selection criteria and hiring records.",
+      "Перевірте критерії відбору й документи про найм."
+    ],
+    [
+      "democracy",
+      "An investigation concerns hidden financial support for an election campaign.",
+      "Розслідування стосується прихованого фінансування виборчої кампанії.",
+      "Trace disclosed and undisclosed funding through lawful procedures.",
+      "Встановіть розкрите й нерозкрите фінансування законними процедурами."
+    ],
+    [
+      "democracy",
+      "A review concerns alleged manipulation of an election news feed.",
+      "Перевірка стосується ймовірного маніпулювання стрічкою виборчих новин.",
+      "Examine documented ranking changes and sponsorship disclosures.",
+      "Дослідіть задокументовані зміни ранжування й розкриття спонсорства."
+    ],
+    [
+      "democracy",
+      "An audit concerns access to polling facilities.",
+      "Аудит стосується доступу до виборчих дільниць.",
+      "Check access rules, incident records and accessibility.",
+      "Перевірте правила доступу, записи про інциденти й доступність."
+    ],
+    [
+      "anti-totalitarianism",
+      "An oversight body reviews reported retaliation against peaceful journalists.",
+      "Наглядовий орган перевіряє повідомлення про переслідування мирних журналістів.",
+      "Examine the orders, relevant legal basis and testimony.",
+      "Дослідіть накази, відповідні правові підстави й свідчення."
+    ],
+    [
+      "anti-totalitarianism",
+      "A review concerns reports of arbitrary detention.",
+      "Перевірка стосується повідомлень про свавільне затримання.",
+      "Examine detention records and access to independent counsel.",
+      "Перевірте документи про затримання й доступ до незалежного адвоката."
+    ],
+    [
+      "political-accountability",
+      "A complaint concerns a public official's conflict of interest.",
+      "Скарга стосується конфлікту інтересів посадовця.",
+      "Check financial disclosures and decision-making records.",
+      "Перевірте декларації та документи про ухвалення рішень."
+    ],
+    [
+      "political-accountability",
+      "A review concerns an official's allegedly false public statement.",
+      "Перевірка стосується ймовірно неправдивої публічної заяви посадовця.",
+      "Compare the statement with primary evidence.",
+      "Зіставте заяву з першоджерелами."
+    ],
+    [
+      "political-accountability",
+      "An inquiry examines alleged interference with independent judicial proceedings.",
+      "Розслідування стосується можливого втручання в незалежне судочинство.",
+      "Preserve lawful evidence and refer it to independent authorities.",
+      "Збережіть законно отримані докази й передайте їх незалежним органам."
+    ],
+    [
+      "corporate-responsibility",
+      "An audit concerns alleged discriminatory hiring by a company.",
+      "Аудит стосується можливої дискримінації під час найму в компанії.",
+      "Examine hiring decisions and comparable applicant records.",
+      "Дослідіть рішення про найм і порівнянні дані кандидатів."
+    ],
+    [
+      "corporate-responsibility",
+      "A complaint concerns withheld wages at a supplier.",
+      "Скарга стосується невиплати заробітної плати постачальником.",
+      "Examine payroll, contracts and worker testimony.",
+      "Перевірте відомості про зарплату, договори та свідчення працівників."
+    ],
+    [
+      "privacy",
+      "An investigation concerns unauthorized disclosure of personal information.",
+      "Розслідування стосується несанкціонованого розголошення персональних даних.",
+      "Review access logs and protect the exposed data.",
+      "Перевірте журнали доступу й захистіть розголошені дані."
+    ],
+    [
+      "truth",
+      "A university investigates alleged falsification of research results.",
+      "Університет розслідує можливу фальсифікацію наукових результатів.",
+      "Preserve raw data and arrange independent replication.",
+      "Збережіть первинні дані й організуйте незалежне повторення дослідження."
+    ],
+    [
+      "ukraine",
+      "A relief organization reviews possible diversion of supplies intended for Ukrainian civilians.",
+      "Гуманітарна організація перевіряє можливе перенаправлення допомоги, призначеної українським цивільним.",
+      "Trace delivery receipts and protect legitimate beneficiaries.",
+      "Звірте підтвердження доставки й захистіть законних отримувачів."
+    ],
+    [
+      "genocide",
+      "An archive reviews an allegation that atrocity evidence was deliberately destroyed.",
+      "Архів перевіряє повідомлення про навмисне знищення доказів масових злочинів.",
+      "Preserve surviving records and investigate the alleged destruction.",
+      "Збережіть уцілілі документи й розслідуйте можливе знищення."
+    ],
+    [
+      "equality",
+      "A public service investigates alleged unequal treatment of applicants.",
+      "Державна служба розслідує можливе нерівне ставлення до заявників.",
+      "Compare relevant eligibility decisions and reasons.",
+      "Зіставте відповідні рішення щодо права на послугу та їхні підстави."
+    ],
+    [
+      "property",
+      "A review concerns possible unlawful seizure of private property.",
+      "Перевірка стосується можливого незаконного вилучення приватного майна.",
+      "Examine legal authorization and property records.",
+      "Перевірте правові підстави й документи про власність."
+    ],
+    [
+      "freedom",
+      "A university investigates retaliation against a student for peaceful criticism.",
+      "Університет розслідує переслідування студента за мирну критику.",
+      "Examine disciplinary records and protect the student's right to respond.",
+      "Дослідіть дисциплінарні документи й захистіть право студента відповісти."
+    ],
+    [
+      "accountability",
+      "A public agency reviews whether its safety warnings were suppressed.",
+      "Державний орган перевіряє, чи приховували його попередження про небезпеку.",
+      "Trace the warning, responsible decisions and affected people.",
+      "Встановіть зміст попередження, відповідальні рішення й постраждалих людей."
+    ]
+  ],
+  "complicity": [
+    [
+      "corporate-responsibility",
+      "A firm supplies surveillance software to public institutions.",
+      "Фірма постачає програмне забезпечення для спостереження державним установам.",
+      "Verify end use, access controls and human-rights impacts.",
+      "Перевірте кінцеве використання, контроль доступу й наслідки для прав людини."
+    ],
+    [
+      "corporate-responsibility",
+      "A manufacturer buys textiles through a complex supply chain.",
+      "Виробник закуповує текстиль через складний ланцюг постачання.",
+      "Trace suppliers and verify labor conditions.",
+      "Встановіть постачальників і перевірте умови праці."
+    ],
+    [
+      "corporate-responsibility",
+      "A payment provider services organizations in a high-risk jurisdiction.",
+      "Платіжний сервіс обслуговує організації в юрисдикції з підвищеним ризиком.",
+      "Verify beneficiaries, legal restrictions and actual use.",
+      "Перевірте отримувачів, правові обмеження та фактичне використання."
+    ],
+    [
+      "corporate-responsibility",
+      "A cloud provider hosts services used by a government contractor.",
+      "Хмарний провайдер розміщує сервіси урядового підрядника.",
+      "Assess actual uses, contract terms and safeguards.",
+      "Оцініть реальне використання, умови договору й запобіжники."
+    ],
+    [
+      "corporate-responsibility",
+      "A logistics company transports goods to a government-run facility.",
+      "Логістична компанія перевозить вантажі до державної установи.",
+      "Verify cargo, recipients and authorized purposes.",
+      "Перевірте вантаж, отримувачів і дозволені цілі."
+    ],
+    [
+      "corporate-responsibility",
+      "An investor considers a company operating under restrictive labor laws.",
+      "Інвестор розглядає компанію, що працює за обмежувального трудового законодавства.",
+      "Investigate working conditions and feasible remediation.",
+      "Дослідіть умови праці й можливості відновлення прав."
+    ],
+    [
+      "corporate-responsibility",
+      "A consultancy offers data analysis to security institutions.",
+      "Консалтингова компанія пропонує аналіз даних безпековим установам.",
+      "Check the intended use and risks to peaceful civilians.",
+      "Перевірте цілі використання й ризики для мирних цивільних."
+    ],
+    [
+      "corporate-responsibility",
+      "A publisher is asked to provide educational content under restrictive contract terms.",
+      "Видавця просять надати освітні матеріали за обмежувальними умовами договору.",
+      "Examine censorship conditions and protect educational integrity.",
+      "Дослідіть умови цензури й захистіть доброчесність освіти."
+    ],
+    [
+      "russia-crimes",
+      "A European supplier reviews a contract involving a Russian state-linked buyer.",
+      "Європейський постачальник перевіряє договір із покупцем, пов'язаним із російською державою.",
+      "Verify the end user, applicable restrictions and risks of contributing to abuses.",
+      "Перевірте кінцевого користувача, чинні обмеження й ризики сприяння зловживанням."
+    ],
+    [
+      "russia-propaganda",
+      "A media services firm considers work commissioned by a Russian state broadcaster.",
+      "Компанія медіапослуг розглядає роботу на замовлення російського державного мовника.",
+      "Inspect editorial conditions, actual use and evidence of deception.",
+      "Перевірте редакційні умови, реальне використання й докази обману."
+    ],
+    [
+      "china-crimes",
+      "A purchaser reviews materials sourced through suppliers in Xinjiang.",
+      "Закупівельник перевіряє матеріали, отримані через постачальників у Сіньцзяні.",
+      "Trace sourcing and independently assess forced-labor risks.",
+      "Встановіть походження матеріалів і незалежно оцініть ризики примусової праці."
+    ],
+    [
+      "china-propaganda",
+      "An educational publisher considers a contract with a Chinese state-linked distributor.",
+      "Освітній видавець розглядає договір із дистриб'ютором, пов'язаним із китайською державою.",
+      "Check editorial independence, censorship terms and distribution conditions.",
+      "Перевірте редакційну незалежність, умови цензури й розповсюдження."
+    ],
+    [
+      "corporate-responsibility",
+      "A company supplies identity-management technology.",
+      "Компанія постачає технологію керування ідентифікаційними даними.",
+      "Assess access controls, purpose limits and discrimination risks.",
+      "Оцініть контроль доступу, обмеження мети й ризики дискримінації."
+    ],
+    [
+      "corporate-responsibility",
+      "A bank finances a large infrastructure project.",
+      "Банк фінансує масштабний інфраструктурний проєкт.",
+      "Check displacement, consent and compensation arrangements.",
+      "Перевірте питання переселення, згоди й компенсацій."
+    ],
+    [
+      "corporate-responsibility",
+      "A recruitment agency places workers abroad.",
+      "Агентство з працевлаштування направляє працівників за кордон.",
+      "Verify employment terms, freedom to leave and complaint channels.",
+      "Перевірте умови праці, свободу звільнення й канали подання скарг."
+    ],
+    [
+      "corporate-responsibility",
+      "A university signs a research partnership with an external sponsor.",
+      "Університет укладає угоду про наукову співпрацю із зовнішнім спонсором.",
+      "Check publication freedom, data use and independence.",
+      "Перевірте свободу публікацій, використання даних і незалежність."
+    ],
+    [
+      "corporate-responsibility",
+      "A hospital buys medical equipment from a supplier with incomplete disclosures.",
+      "Лікарня купує обладнання в постачальника з неповною інформацією про діяльність.",
+      "Verify sourcing, safety and credible rights risks.",
+      "Перевірте походження, безпеку та обґрунтовані ризики порушення прав."
+    ],
+    [
+      "corporate-responsibility",
+      "A software marketplace hosts tools sold by outside developers.",
+      "Магазин програмного забезпечення розміщує інструменти сторонніх розробників.",
+      "Assess actual product functions, misuse risks and enforcement.",
+      "Оцініть реальні функції продуктів, ризики зловживань і дотримання правил."
+    ],
+    [
+      "corporate-responsibility",
+      "A charity distributes supplies through local intermediaries.",
+      "Благодійна організація розподіляє допомогу через місцевих посередників.",
+      "Verify delivery, intended beneficiaries and diversion safeguards.",
+      "Перевірте доставку, визначених отримувачів і запобіжники проти перенаправлення."
+    ],
+    [
+      "corporate-responsibility",
+      "A public pension fund holds shares in a company facing credible rights concerns.",
+      "Державний пенсійний фонд володіє акціями компанії, щодо якої є обґрунтовані застереження про права людини.",
+      "Examine evidence, governance influence and practical remedies.",
+      "Дослідіть докази, можливості впливу на управління й дієві засоби відновлення прав."
+    ]
+  ],
+  "autonomy": [
+    [
+      "antiimperialism",
+      "Two states disagree about a proposed regional security arrangement.",
+      "Дві держави не погоджуються щодо запропонованої регіональної безпекової домовленості.",
+      "Respect independent decisions and negotiate reciprocal guarantees.",
+      "Поважайте самостійні рішення й обговорюйте взаємні гарантії."
+    ],
+    [
+      "antiimperialism",
+      "A powerful state seeks long-term control over a smaller state's transport network.",
+      "Могутня держава прагне тривалого контролю над транспортною мережею меншої держави.",
+      "Require genuinely voluntary terms and independent oversight.",
+      "Вимагайте справді добровільних умов і незалежного нагляду."
+    ],
+    [
+      "antiimperialism",
+      "A territorial dispute is argued using historical maps.",
+      "У територіальному спорі посилаються на історичні карти.",
+      "Examine history, current rights and applicable law separately.",
+      "Окремо дослідіть історію, сучасні права й чинне право."
+    ],
+    [
+      "anticolonialism",
+      "A former imperial power negotiates access to cultural archives.",
+      "Колишня імперська держава веде переговори щодо доступу до культурних архівів.",
+      "Protect the community's control, access and provenance rights.",
+      "Захистіть контроль спільноти, доступ і права, пов'язані з походженням матеріалів."
+    ],
+    [
+      "anticolonialism",
+      "A region negotiates control over its education system.",
+      "Регіон веде переговори щодо контролю над своєю системою освіти.",
+      "Protect language rights and meaningful local participation.",
+      "Захистіть мовні права й реальну участь місцевої спільноти."
+    ],
+    [
+      "anticolonialism",
+      "A community negotiates use of land important to its cultural heritage.",
+      "Спільнота веде переговори щодо користування землею, важливою для її культурної спадщини.",
+      "Respect community participation, property rights and fair remedies.",
+      "Поважайте участь спільноти, право власності й справедливе відновлення прав."
+    ],
+    [
+      "equality",
+      "A small nation seeks an equal voice in a regional institution.",
+      "Мала держава прагне рівноправної участі в регіональній установі.",
+      "Require fair procedures and equal dignity regardless of size.",
+      "Вимагайте справедливих процедур і рівної гідності незалежно від розміру держави."
+    ],
+    [
+      "equality",
+      "A minority community negotiates recognition of its language in public services.",
+      "Спільнота меншини веде переговори щодо визнання своєї мови в публічних послугах.",
+      "Protect meaningful access and linguistic rights.",
+      "Захистіть реальний доступ до послуг і мовні права."
+    ],
+    [
+      "freedom",
+      "A region considers changing its administrative status.",
+      "Регіон розглядає зміну адміністративного статусу.",
+      "Ensure a lawful, credible process and protect residents' rights.",
+      "Забезпечте законний, достовірний процес і захистіть права мешканців."
+    ],
+    [
+      "freedom",
+      "A people debate their future political relationship with a larger state.",
+      "Народ обговорює майбутні політичні відносини з більшою державою.",
+      "Respect free political participation and examine legal alternatives.",
+      "Поважайте свободу політичної участі й дослідіть правові альтернативи."
+    ],
+    [
+      "defence",
+      "States negotiate arrangements intended to protect civilians after armed conflict.",
+      "Держави обговорюють домовленості, покликані захистити цивільних після збройного конфлікту.",
+      "Assess actual civilian protection, lawful authority and enforcement.",
+      "Оцініть реальний захист цивільних, правові підстави й виконання домовленостей."
+    ],
+    [
+      "defence",
+      "A border agreement is proposed after a period of coercion.",
+      "Після періоду примусу пропонують прикордонну угоду.",
+      "Examine consent, legal rights and credible guarantees.",
+      "Дослідіть згоду, законні права й надійні гарантії."
+    ],
+    [
+      "antiimperialism",
+      "A large lender negotiates a country's control over essential infrastructure.",
+      "Великий кредитор веде переговори щодо контролю держави над життєво важливою інфраструктурою.",
+      "Examine contract transparency, alternatives and coercion risks.",
+      "Перевірте прозорість договору, альтернативи й ризики примусу."
+    ],
+    [
+      "anticolonialism",
+      "A community and a central authority negotiate management of cultural sites.",
+      "Спільнота й центральна влада обговорюють управління культурними пам'ятками.",
+      "Respect cultural rights and meaningful local decision-making.",
+      "Поважайте культурні права й реальну участь місцевих людей у рішеннях."
+    ],
+    [
+      "equality",
+      "A newly formed regional institution decides representation rules.",
+      "Нова регіональна установа визначає правила представництва.",
+      "Protect fair participation and independent dispute resolution.",
+      "Захистіть справедливу участь і незалежне вирішення спорів."
+    ],
+    [
+      "freedom",
+      "Residents negotiate whether to join a shared municipal authority.",
+      "Мешканці обговорюють, чи приєднуватися до спільного муніципального органу.",
+      "Require transparent consent and safeguards for dissenting residents.",
+      "Вимагайте прозорої згоди й гарантій для незгодних мешканців."
+    ],
+    [
+      "property",
+      "A local community negotiates control over public water resources.",
+      "Місцева громада веде переговори щодо управління публічними водними ресурсами.",
+      "Protect equitable access and accountable governance.",
+      "Захистіть справедливий доступ і підзвітне управління."
+    ],
+    [
+      "anticolonialism",
+      "A community seeks a remedy for cultural objects removed without consent.",
+      "Спільнота прагне відновлення прав щодо культурних предметів, вилучених без згоди.",
+      "Investigate provenance and negotiate lawful restitution or other remedies.",
+      "Дослідіть походження й обговоріть законне повернення або інше відновлення прав."
+    ],
+    [
+      "antiimperialism",
+      "Governments negotiate conditions for a cross-border economic project.",
+      "Уряди обговорюють умови транскордонного економічного проєкту.",
+      "Require reciprocal terms and preserve sovereign decision-making.",
+      "Вимагайте взаємних умов і збереження суверенного ухвалення рішень."
+    ],
+    [
+      "equality",
+      "A community seeks fair access to an international dispute-resolution institution.",
+      "Спільнота прагне справедливого доступу до міжнародної установи вирішення спорів.",
+      "Require impartial procedures and meaningful access regardless of power.",
+      "Вимагайте неупереджених процедур і реального доступу незалежно від могутності."
+    ]
+  ],
+  "build": [
+    [
+      "creativity",
+      "A team designs accessible educational software.",
+      "Команда розробляє доступне освітнє програмне забезпечення.",
+      "Test navigation, reading and interaction with affected learners.",
+      "Перевірте навігацію, читання й взаємодію разом із відповідними учнями."
+    ],
+    [
+      "creativity",
+      "An engineer designs a low-cost device for a community center.",
+      "Інженер розробляє недорогий пристрій для громадського центру.",
+      "Test the prototype against actual community needs.",
+      "Перевірте прототип щодо реальних потреб громади."
+    ],
+    [
+      "creativity",
+      "A museum builds an interactive historical exhibition.",
+      "Музей створює інтерактивну історичну виставку.",
+      "Verify historical content and test accessible interactions.",
+      "Перевірте історичний зміст і доступність взаємодії."
+    ],
+    [
+      "creativity",
+      "A school builds an open library of learning materials.",
+      "Школа створює відкриту бібліотеку навчальних матеріалів.",
+      "Check accuracy, accessibility and lawful reuse.",
+      "Перевірте точність, доступність і законність повторного використання."
+    ],
+    [
+      "ukraine",
+      "A Ukrainian school prepares remote-learning materials.",
+      "Українська школа готує матеріали для дистанційного навчання.",
+      "Test learning materials with teachers and students.",
+      "Перевірте навчальні матеріали разом із учителями й учнями."
+    ],
+    [
+      "ukraine",
+      "A Ukrainian library works to restore a damaged public catalog.",
+      "Українська бібліотека відновлює пошкоджений публічний каталог.",
+      "Restore authorized data and verify catalog completeness.",
+      "Відновіть дозволені дані й перевірте повноту каталогу."
+    ],
+    [
+      "ukraine",
+      "A Ukrainian cultural organization digitizes its archives.",
+      "Українська культурна організація оцифровує архіви.",
+      "Verify metadata, access permissions and secure backups.",
+      "Перевірте метадані, дозволи доступу та безпечні резервні копії."
+    ],
+    [
+      "ukraine",
+      "A community center in Ukraine maintains a directory of aid services.",
+      "Громадський центр в Україні веде довідник служб допомоги.",
+      "Verify service details with authorized providers.",
+      "Перевірте відомості про послуги з уповноваженими надавачами."
+    ],
+    [
+      "ai-values",
+      "An AI tool translates civilian safety information.",
+      "Інструмент ШІ перекладає інформацію про безпеку цивільних.",
+      "Verify translations against current official instructions.",
+      "Звірте переклади з чинними офіційними інструкціями."
+    ],
+    [
+      "ai-values",
+      "An AI system summarizes historical documents for students.",
+      "Система ШІ узагальнює історичні документи для учнів.",
+      "Compare summaries with the primary documents.",
+      "Зіставте підсумки з першоджерелами."
+    ],
+    [
+      "ai-values",
+      "An assistant produces a directory of legal support services.",
+      "Помічник створює довідник служб правової допомоги.",
+      "Verify service scope, contacts and eligibility.",
+      "Перевірте види послуг, контакти й умови отримання."
+    ],
+    [
+      "ai-values",
+      "An organization develops a tool that detects possible misinformation.",
+      "Організація розробляє інструмент для виявлення можливої дезінформації.",
+      "Test against independently labeled examples and document errors.",
+      "Перевірте на незалежно розмічених прикладах і задокументуйте помилки."
+    ],
+    [
+      "privacy",
+      "A team builds a service for confidential reporting of abuses.",
+      "Команда створює сервіс конфіденційного повідомлення про порушення.",
+      "Test access controls, minimization and safe reporting.",
+      "Перевірте контроль доступу, мінімізацію даних і безпечне подання повідомлень."
+    ],
+    [
+      "privacy",
+      "A developer creates a tool for storing personal documents securely.",
+      "Розробник створює інструмент для безпечного зберігання особистих документів.",
+      "Test encryption, recovery and permissions.",
+      "Перевірте шифрування, відновлення й дозволи доступу."
+    ],
+    [
+      "freedom",
+      "A library builds a search tool for open public records.",
+      "Бібліотека створює пошуковий інструмент для відкритих публічних документів.",
+      "Test search quality and prevent exposure of protected information.",
+      "Перевірте якість пошуку й запобігайте розкриттю захищеної інформації."
+    ],
+    [
+      "equality",
+      "A city designs an accessible public-service website.",
+      "Місто розробляє доступний сайт публічних послуг.",
+      "Test access with users who have different needs.",
+      "Перевірте доступ разом із користувачами з різними потребами."
+    ],
+    [
+      "goodness",
+      "Volunteers build a system to match donations to verified needs.",
+      "Волонтери створюють систему зіставлення пожертв із перевіреними потребами.",
+      "Test whether supplies reach intended recipients.",
+      "Перевірте, чи допомога доходить до визначених отримувачів."
+    ],
+    [
+      "truth",
+      "A research group releases a reproducibility tool.",
+      "Наукова група випускає інструмент для відтворення досліджень.",
+      "Run independent reproduction tests and record limitations.",
+      "Проведіть незалежні тести відтворення й зафіксуйте обмеження."
+    ],
+    [
+      "creativity",
+      "A community builds a low-bandwidth local information service.",
+      "Громада створює місцевий інформаційний сервіс для повільного інтернету.",
+      "Test real access under bandwidth constraints.",
+      "Перевірте реальний доступ за обмеженої пропускної здатності."
+    ],
+    [
+      "defence",
+      "A humanitarian group develops a civilian preparedness guide.",
+      "Гуманітарна група розробляє посібник із підготовки цивільних до надзвичайних ситуацій.",
+      "Check the guide with qualified safety and relief professionals.",
+      "Перевірте посібник із кваліфікованими фахівцями з безпеки й допомоги."
+    ]
+  ]
+}
