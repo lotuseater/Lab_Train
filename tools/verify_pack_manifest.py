@@ -17,7 +17,6 @@ import sys
 import time
 
 ROW = re.compile(r"^(0|[1-9][0-9]*)\s+([0-9a-f]{64})\s+(.+)$")
-HEX64 = re.compile(r"^[0-9a-f]{64}$")
 MAX_MANIFEST_BYTES = 2 * 1024 * 1024
 MAX_ROWS = 100000
 CHUNK = 1024 * 1024
