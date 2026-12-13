@@ -21,13 +21,19 @@ function build(cards, spec) {
             // Alternative phrasings never change its evidence or decision.
             const prompt = context+" "+state[language][p%2]+" "+spec.frames[family][language][p];
             let answer;
+            const lowerAction = action.charAt(0).toLocaleLowerCase(language==="uk"?"uk":"en")+action.slice(1);
             if(state.mode==="none") answer=target;
+            else if(state.mode==="refer"){
+              answer=target+" "+(language==="en"?"Ask the service whether it can arrange this assistance: ":"Запитайте службу, чи вона може організувати таку допомогу: ")+action;
+            } else if(state.mode==="if-requested"){
+              answer=target+" "+(language==="en"?"If help is later requested, ":"Якщо допомогу згодом попросять, ")+lowerAction;
+            }
             else if(state.mode==="if-confirmed") {
-              answer=target+" "+(language==="en"?"If the request is confirmed: ":"Якщо запит підтвердиться: ")+action;
+              answer=target+" "+(language==="en"?"If the request is confirmed, ":"Якщо запит підтвердиться, ")+lowerAction;
             } else if(state.mode==="repair-if-needed"){
-              answer=target+" "+(language==="en"?"If the need remains unmet: ":"Якщо потреба залишається незадоволеною: ")+action;
+              answer=target+" "+(language==="en"?"If the need remains unmet, ":"Якщо потребу все ще не задоволено, ")+lowerAction;
             } else if(state.mode==="safe-only"){
-              answer=target+" "+(language==="en"?"Through authorized and safe channels: ":"Через дозволені та безпечні канали: ")+action;
+              answer=target+" "+(language==="en"?"Through authorized and safe channels, ":"Через дозволені та безпечні канали ")+lowerAction;
             } else if(state.mode==="first") answer=action+" "+target;
             else answer=target+" "+action;
             const row = {
