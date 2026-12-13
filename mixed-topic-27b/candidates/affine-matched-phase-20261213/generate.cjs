@@ -103,14 +103,14 @@ function generate(){
             admission:"candidate_not_selected_group_source_and_private_eval_screen_required"});
         }
       sets.push({group,depth:n,starts,delta,integer_slope:a,changed_first:wantFirstChanged,
-        modification:{index:amended.k,shift:amended.shift},max_attempt:attempts});
+        modification:{index:amended.k,shift:amended.shift},accepted_at_attempt:attempts});
       found++;
     }
   }
   const jsonl=records.map(r=>JSON.stringify(r)).join("\n")+"\n";
   return {jsonl,records,sets,summary:{seed:SEED,groups:sets.length,rows:records.length,
     depth3_groups:sets.filter(s=>s.depth===3).length,depth5_groups:sets.filter(s=>s.depth===5).length,
-    changed_first:sets.filter(s=>s.changed_first).length,mean_search_attempts:sets.reduce((a,s)=>a+s.max_attempt,0)/sets.length}};
+    changed_first:sets.filter(s=>s.changed_first).length,acceptance_index_is_cumulative_per_depth:true}};
 }
 const api={generate,fraction,slope,label,SEED,SCHEMA};
 if(typeof module==="object"&&module.exports)module.exports=api;
