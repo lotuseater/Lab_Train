@@ -31,7 +31,7 @@ All 1,536 labels were rechecked by a *separate independently implemented* full-h
 
 ## Files and exact publication
 
-Four `train-*.jsonl` files divide tasks without shuffling labels into long contiguous blocks; group IDs are assigned **after** globally shuffling the groups. All are line-delimited UTF-8 JSON. The generated data total **2,205,876 UTF-8 bytes**; the largest line is 2,604 bytes, below the repository's existing 128-KiB audit bound. Individual files are 541,499–562,275 bytes, below the 12-MiB candidate audit bound.
+The four original task-specific `train-*.jsonl` files divide tasks without shuffling labels into long contiguous blocks; group IDs are assigned **after** globally shuffling the groups. A separate [matched counterfactual extension](COUNTERFACTUALS.md) adds new rows without overwriting these four original files. All are line-delimited UTF-8 JSON. The generated data total **2,205,876 UTF-8 bytes**; the largest line is 2,604 bytes, below the repository's existing 128-KiB audit bound. Individual files are 541,499–562,275 bytes, below the 12-MiB candidate audit bound.
 
 - `generate.cjs`: pure deterministic generator and complete-history solver, default seed **20261213**, 16 groups per task/length/answer.
 - `test_generate.cjs`: independent finite solver and 14 exact deterministic dataset and leak checks.
@@ -55,12 +55,16 @@ The final Python audit invocation must be run from the checkout path context you
 
 The existing experiment/data owner can run a **paired source-pinned training comparison** on a small text model or the available multimodal student's language interface, conditional on normal current Lab preflight and actual execution ability:
 
-1. Train a control on the same prompts **without** relational clues versus a matched arm with the full reliable evidence, holding tokens, steps and model/optimizer seeds constant. The former must not silently receive answer-verifier metadata.
+1. Compare an unmodified model against a fine-tuned model on **the same full reliable evidence**, with matched prompts, held-out groups and compute reporting. For a relation-removed ablation, **recompute every target** with the finite solver; many previously known answers become `unknown`. Never reuse the original target after hiding evidence that justified it, because this creates inconsistent supervision. Train on the [matched counterfactual extension](COUNTERFACTUALS.md) only after independent candidate selection.
 2. Evaluate on separately generated, **group-disjoint** new graphs and interval lengths, with entirely new observation patterns and deliberately held-out composition structures. Do not evaluate on these public candidate rows or use the same latent generator seed as a blind test.
 3. Report exact answer accuracy per task/length/class, unknown precision/recall and coverage versus abstention, contradictory-evidence refusal, bilingual consistency, wall time, output tokens, training compute and possible retention regressions.
 4. Include a finite exact-solver oracle, a relation-blind solver and a question-only/answer-prior baseline. Evaluate real model answers without correcting format errors silently, and retain all original execution receipts.
 
 In a later vision/video experiment, the event observations would come from a **fallible learned detector with confidence and provenance**, not from these perfect textual statements. Detecting events, remembering object identity and composing known logical constraints are separate subtasks. A gain on this candidate alone does not imply better pixel tracking or general multimodal reasoning.
+
+## Group-bound counterfactual follow-up
+
+The optional [counterfactual extension](COUNTERFACTUALS.md) derives 277 matched same/different-relation flips and 169 incomplete-visibility-to-identified reveals, each paired in English and Ukrainian (892 new rows). It reuses each original `group_id`, so related prompts may never be split across training and evaluation. The extension is **not** included in the four-file base manifest's 1,536-row totals or already admitted to any selected pack. Its own manifest records new files and hashes. Do not treat one added clue or changed relation as a freely mutable label: the new answer is independently recomputed from the edited evidence.
 
 ## Admission and rights
 
