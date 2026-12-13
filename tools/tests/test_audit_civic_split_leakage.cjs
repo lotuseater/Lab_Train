@@ -4,7 +4,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const {spawnSync} = require("node:child_process");
-const tool = require("./audit_civic_split_leakage.cjs");
+const tool = require("../audit_civic_split_leakage.cjs");
 const LABELS = ["A", "B", "TIE", "TIE", "UNKNOWN", "UNKNOWN", "A", "B"];
 function fixture() {
   const rows=[];
@@ -63,10 +63,10 @@ check("actual public dataset pin is mandatory on CLI",()=>{
   try {
     const file=path.join(folder,"candidate.jsonl");
     fs.writeFileSync(file,fixture().map(x=>JSON.stringify(x)).join("\n")+"\n");
-    const result=spawnSync(process.execPath,[path.join(__dirname,"audit_civic_split_leakage.cjs"),file],{encoding:"utf8",timeout:3500});
+    const result=spawnSync(process.execPath,[path.join(__dirname,"..","audit_civic_split_leakage.cjs"),file],{encoding:"utf8",timeout:3500});
     assert.equal(result.status,2); assert.match(result.stderr,/PINNED_GIT_BLOB_MISMATCH/);
     const sym=path.join(folder,"symlink.jsonl");fs.symlinkSync(file,sym);
-    const denied=spawnSync(process.execPath,[path.join(__dirname,"audit_civic_split_leakage.cjs"),sym],{encoding:"utf8",timeout:3500});
+    const denied=spawnSync(process.execPath,[path.join(__dirname,"..","audit_civic_split_leakage.cjs"),sym],{encoding:"utf8",timeout:3500});
     assert.equal(denied.status,2);assert.match(denied.stderr,/INPUT_NOT_REGULAR_OR_TOO_LARGE/);
   } finally {fs.rmSync(folder,{recursive:true,force:true});}
 });
