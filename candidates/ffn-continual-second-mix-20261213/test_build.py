@@ -103,6 +103,21 @@ class SecondFactMixTests(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 b.build(0, root / "first")
 
+    def test_pinned_three_seed_outputs(self):
+        ref = json.loads(Path(__file__).with_name("REFERENCE.json").read_text())
+        self.assertEqual(ref["schema"], "lab.train.ffn-continual-second-mix.reference.v1")
+        def git_blob_sha(data):
+            return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\0" + data).hexdigest()
+        self.assertEqual(git_blob_sha(Path(b.__file__).read_bytes()),
+                         ref["generator_git_blob_sha1"])
+        self.assertEqual(git_blob_sha(Path(__file__).with_name("facts-s0.tsv").read_bytes()),
+                         ref["anchor_git_blob_sha1"])
+        with tempfile.TemporaryDirectory() as temp:
+            for item in ref["seeds"]:
+                with self.subTest(seed=item["seed"]):
+                    outcome = b.build(item["seed"], Path(temp) / f"s{item['seed']}")
+                    self.assertEqual(outcome["files"], item["files"])
+
     def test_modified_source_bank_refused_before_outputs(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
