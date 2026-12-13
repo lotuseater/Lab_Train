@@ -1,0 +1,232 @@
+{
+  "schema": "lab.train.catalog.v1",
+  "source_commit": "05e1b74e6640044ec55ee1b07333be5cc8b1cfb8",
+  "scope": "Historical pack-1210 artifacts and symbolic candidate at the pinned source snapshot; not runtime admission or full repository inventory.",
+  "file_manifest": {
+    "path": "mixed-topic-27b/MANIFEST.txt",
+    "git_blob_sha1": "7b36bcdb1d1c3cc06935b1dca3c3cdee672e4a38"
+  },
+  "verification": {
+    "method": "metadata cross-check against complete Git tree and named source manifests",
+    "data_entries": 67,
+    "data_bytes": 199077580,
+    "independent_payload_sha256": "not_checked",
+    "redistribution_rights": "not_verified",
+    "training_quality": "unmeasured",
+    "training_admission": "not_granted_by_catalog"
+  },
+  "populations": [
+    {
+      "id": "expanded-acquisition",
+      "role": "census_only",
+      "source": {
+        "path": "mixed-topic-27b/provenance/acquisition/manifest.json",
+        "git_blob_sha1": "a3946cdac47c244afaa12668634634a0754ed8fe"
+      },
+      "counts": {
+        "distinct_questions": 274300,
+        "recorded_packed_records": 455999,
+        "topic_distinct_questions": {
+          "cpp-software": 10290,
+          "logic-probability-reasoning": 222423,
+          "politics": 0,
+          "ukrainian": 41359,
+          "values": 228
+        }
+      },
+      "content_tokens": {
+        "count": 80453336,
+        "definition": "content fields separately, no ChatML delimiters or padding",
+        "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+      },
+      "scratch_content_sha256": "b80406d1dc3aed42012fe80bbe064e039a30f3defa79e301b287a764243635a1",
+      "artifacts": [],
+      "readiness": "census_only_not_runnable",
+      "quality": "unmeasured"
+    },
+    {
+      "id": "original-assembly",
+      "role": "mirrored_assembly",
+      "source": {
+        "path": "mixed-topic-27b/provenance/assembly/manifest.json",
+        "git_blob_sha1": "5b33619345087ee5610d28552f2d620a1be4dcd3"
+      },
+      "counts": {
+        "distinct_questions": 52256,
+        "recorded_packed_records": 232623,
+        "topic_distinct_questions": {
+          "cpp-software": 6893,
+          "logic-probability-reasoning": 3776,
+          "politics": 0,
+          "ukrainian": 41359,
+          "values": 228
+        }
+      },
+      "artifacts": [
+        {
+          "path": "mixed-topic-27b/data/pack-1210/assembly-20261210T144211Z/train.jsonl.gz",
+          "bytes": 13050645,
+          "sha256": "72c46db63fd7ee792403ccde8a6f34389fde2e9547e0a65d9fb3b54de2a98e82",
+          "git_blob_sha1": "30632d211b20fcf11462819152d4f422efb37f39",
+          "uncompressed_bytes": 73144452,
+          "uncompressed_sha256": "9b53a4edad6e14cb66992836dd8fc3e7ece45b6562b1395d707df11d945276c1"
+        }
+      ],
+      "minimum_distinct_questions": 100000,
+      "minimum_met": false,
+      "quality": "unmeasured",
+      "readiness": "materialized_not_admitted_by_catalog"
+    },
+    {
+      "id": "train-0654014ad3ab",
+      "role": "selected_sealed_pack",
+      "source": {
+        "path": "mixed-topic-27b/data/pack-1210/train-0654014ad3ab/manifest.json",
+        "git_blob_sha1": "142276539dea89e9df57a4c2c9d3b5699f9fcdb1"
+      },
+      "selection_source": {
+        "path": "mixed-topic-27b/data/pack-1210/train-0654014ad3ab/selection-manifest.json",
+        "git_blob_sha1": "8964f691d0b347dfdd981890492ac19c922bbd50"
+      },
+      "selection_receipt": {
+        "path": "mixed-topic-27b/provenance/acquisition/selection-receipt.json",
+        "git_blob_sha1": "d33614469cdf92e1ac81488c0bf60df76756a661"
+      },
+      "packing_source": {
+        "path": "mixed-topic-27b/data/pack-1210/train-0654014ad3ab/ft-format-manifest.json",
+        "git_blob_sha1": "ff40e76dbbf81ae6dcf5e638864ed877de069232"
+      },
+      "counts": {
+        "distinct_questions": 102021,
+        "packed_records": 102021,
+        "packed_sequences": 3727,
+        "sequence_length": 8192,
+        "nonpadding_tokens": 29502696,
+        "assistant_target_tokens": 3222445,
+        "topic_distinct_questions": {
+          "cpp-software": 10290,
+          "logic-probability-reasoning": 50144,
+          "politics": 0,
+          "ukrainian": 41359,
+          "values": 228
+        }
+      },
+      "sorted_id_lines_sha256": "0654014ad3ab6d5730912fda41020589057d71b531e8a0b058dca03c7a94245e",
+      "tokenizer": {
+        "sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "config_sha256": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e"
+      },
+      "artifacts": [
+        {
+          "path": "mixed-topic-27b/data/pack-1210/train-0654014ad3ab/train.jsonl.gz",
+          "bytes": 28067979,
+          "sha256": "8407b08a16c0036806bca78b7381a9bb9671cf95b42bf4641accdc002b856705",
+          "git_blob_sha1": "b7818bed8a6ac65f50eee3c0888ecef7fc4e09a4",
+          "uncompressed_bytes": 154139642,
+          "uncompressed_sha256": "f1c3fe528b318957499b55764a0b74897fc9c38a127311763e8dc3b8b7710d0f"
+        },
+        {
+          "path": "mixed-topic-27b/data/pack-1210/train-0654014ad3ab/packed-27b.tar.zst",
+          "bytes": 26858606,
+          "sha256": "0a81c5b16f0d3be6958678854498c18f47b63a24d3afe3407fc8f484d724f7ee",
+          "git_blob_sha1": "2a43c65b48767bb1b5b057766705534e84a47e22"
+        }
+      ],
+      "minimum_distinct_questions": 100000,
+      "minimum_met": true,
+      "readiness": {
+        "packaging": "materialized and verified",
+        "coverage": "not qualified",
+        "training_admission": "held",
+        "run_submitted": false
+      },
+      "quality": {
+        "answer_acceptance": "open",
+        "independent_values_and_politics_coverage_acceptance": "open",
+        "measured_training_quality": "unmeasured"
+      }
+    },
+    {
+      "id": "curriculum-2a086eb9b576",
+      "role": "delta_only",
+      "source": {
+        "path": "mixed-topic-27b/data/pack-1210/curriculum-2a086eb9b576/curriculum-seal.json",
+        "git_blob_sha1": "fd831f06bf8eb68647772714b174e492802e6297"
+      },
+      "parent": "train-0654014ad3ab",
+      "counts": {
+        "delta_distinct_questions": 195859,
+        "parent_distinct_questions": 102021,
+        "recorded_union_distinct_questions": 297880,
+        "delta_by_source_topic": {
+          "cpp-software": 11081,
+          "logic-probability-reasoning": 172279,
+          "ukrainian": 12420,
+          "values": 79
+        },
+        "delta_by_training_label": {
+          "cpp-software": 11081,
+          "logic-probability-reasoning": 172279,
+          "values": 12499
+        },
+        "union_by_source_topic": {
+          "cpp-software": 21371,
+          "logic-probability-reasoning": 222423,
+          "ukrainian": 53779,
+          "values": 307
+        },
+        "union_by_training_label": {
+          "cpp-software": 21371,
+          "logic-probability-reasoning": 222423,
+          "ukrainian": 41359,
+          "values": 12727
+        }
+      },
+      "topic_scope": "Values includes politics; new Ukrainian questions enter the Values label with source topic retained. Independent politics coverage not established.",
+      "artifacts": [
+        {
+          "path": "mixed-topic-27b/data/pack-1210/curriculum-2a086eb9b576/curriculum-train-delta.jsonl.gz",
+          "bytes": 60271063,
+          "sha256": "81fe7844972ae76efb7259b492a48d5ebf0aeb9fae1b5b93766add7bc4b04d0f",
+          "git_blob_sha1": "a8845756dc3cf45b098f32baa0801728153e0352",
+          "uncompressed_bytes": 354335927,
+          "uncompressed_sha256": "2a086eb9b5762075c08c60ea1436c8f3bf1d9524fe2bd39561c31ac4337879b7"
+        }
+      ],
+      "readiness": {
+        "format": "screened JSONL delta; no target-tokenizer binary pack or approved sampler",
+        "training_admission": "held"
+      },
+      "quality": "full independent answer, target assignment, case diversity and per-topic adequacy open"
+    },
+    {
+      "id": "symbolic-worked-20261213",
+      "role": "replacement_candidate",
+      "source": {
+        "path": "mixed-topic-27b/candidates/symbolic-worked-20261213/manifest.json",
+        "git_blob_sha1": "412fe77338839407d1e0e1cb48f636694c0b0091"
+      },
+      "counts": {
+        "alternative_targets": 816,
+        "additional_distinct_questions": 0,
+        "language": {
+          "en": 408,
+          "uk": 408
+        }
+      },
+      "artifacts": [
+        {
+          "path": "mixed-topic-27b/candidates/symbolic-worked-20261213/worked-logic-matrix.jsonl",
+          "git_blob_sha1": "c61b913b5762a0f32af23ada6d2965fab5ca4e1c",
+          "rows": 560
+        },
+        {
+          "path": "mixed-topic-27b/candidates/symbolic-worked-20261213/worked-probability-spatial.jsonl",
+          "git_blob_sha1": "c2aef0a4136631f758bfbe77e16da58bad10e6d1",
+          "rows": 256
+        }
+      ],
+      "readiness": "candidate_not_admitted"
+    }
+  ]
+}
