@@ -143,12 +143,17 @@ class ManifestVerifierTests(unittest.TestCase):
         good = subprocess.run(cmd, capture_output=True, text=True, check=False)
         self.assertEqual(good.returncode, 0, good.stderr)
         self.assertTrue(json.loads(good.stdout)["content_sha256_verified"])
-        (self.root / "a.bin").write_bytes(b"bad bad")
+        (self.root / "a.bin").write_bytes(b"bad bad!")
         bad = subprocess.run(cmd, capture_output=True, text=True, check=False)
         self.assertEqual(bad.returncode, 2, bad.stderr)
         obj = json.loads(bad.stdout)
         self.assertFalse(obj["ok"])
         self.assertEqual(obj["errors"][0]["reason"], "SIZE_MISMATCH")
+        (self.root / "a.bin").write_bytes(b"bad bad")  # same 7 bytes
+        mutated = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        self.assertEqual(mutated.returncode, 2, mutated.stderr)
+        self.assertEqual(json.loads(mutated.stdout)["errors"][0]["reason"],
+                         "SHA256_MISMATCH")
 
 
 if __name__ == "__main__":
