@@ -63,7 +63,7 @@ function verify(jsonl){
   ensure(grouped.size===64,"incorrect matched set population");
   const uniqueMatches=new Set(),stats={schema:"lab.affine-matched-phase-verified.v1",rows:rows.length,matched_sets:grouped.size,
     chain_pairs:128,changed_chains:0,unchanged_chains:0,
-    depth3_groups:0,depth5_groups:0,changed_chain0:0,
+    depth3_groups:0,depth5_groups:0,changed_chain0:0,higher_shifted_h_changed:0,
     translations:{"en":256,"uk":256},distinct_slope_start:0,
     min_probability_displacement:null,max_probability_displacement:null,
     correctness:"512/512 independent exact labels and rational traces",training_admitted:false};
@@ -104,6 +104,7 @@ function verify(jsonl){
     ensure(differing===1 && (shift===1||shift===-1),"expected one offset modification");
     stats.changed_chains+=1;stats.unchanged_chains+=1;
     stats.changed_chain0+=chains[0].changed?1:0;
+    stats.higher_shifted_h_changed+=chains[shift>0?1:0].changed?1:0;
     const magnitude=Number(delta)/Number(1000n*D); // exact BigInt gate above; this is probability, NOT cents
     stats.min_probability_displacement=stats.min_probability_displacement===null?
       magnitude:Math.min(stats.min_probability_displacement,magnitude);
@@ -113,6 +114,8 @@ function verify(jsonl){
   ensure(stats.depth3_groups===32&&stats.depth5_groups===32&&stats.changed_chain0===32,
     "depth or index shortcut control not balanced");
   stats.distinct_slope_start=uniqueMatches.size;
+  stats.higher_shifted_h_rule={correct:stats.higher_shifted_h_changed,total:64,
+    scope:"source-only matched pairs; larger h at the shifted edge predicts changed"};
   stats.slope_start_only_accuracy={correct:64,total:128,
     explanation:"each matched pair has identical start endpoints and signed slope, with exactly one changed and one invariant chain"};
   stats.threshold_at_one_cent={correct:64,total:128,
