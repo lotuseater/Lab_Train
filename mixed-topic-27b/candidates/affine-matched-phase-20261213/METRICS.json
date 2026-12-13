@@ -1,0 +1,97 @@
+{
+  "schema": "lab.train-phase-matched-metrics.v1",
+  "status": "source_only_train_candidate_not_admitted",
+  "source": {
+    "path": "mixed-topic-27b/candidates/affine-matched-phase-20261213/train.jsonl",
+    "blob_sha1": "7ad6c371701ec0531457d4e3d701532948f10a24",
+    "generator_blob_sha1": "847e0a929faead23d93a85f7699addc4ab462cb1",
+    "verifier_blob_sha1": "bc3a72e1983cda4ca40d22d8ae8947eeecc6f092",
+    "regression_blob_sha1": "724b46ebf293518ccaff87c3fa7441c7c43fb02b",
+    "seed": 16404755
+  },
+  "values": {
+    "schema": "lab.affine-matched-phase-verified.v1",
+    "rows": 512,
+    "matched_sets": 64,
+    "chain_pairs": 128,
+    "changed_chains": 64,
+    "unchanged_chains": 64,
+    "depth3_groups": 32,
+    "depth5_groups": 32,
+    "changed_chain0": 32,
+    "higher_shifted_h_changed": 31,
+    "translations": {
+      "en": 256,
+      "uk": 256
+    },
+    "distinct_slope_start": 64,
+    "min_probability_displacement": 0.002268,
+    "max_probability_displacement": 0.0096,
+    "correctness": "512/512 independent exact labels and rational traces",
+    "training_admitted": false,
+    "higher_shifted_h_rule": {
+      "correct": 31,
+      "total": 64,
+      "scope": "source-only matched pairs; larger h at the shifted edge predicts changed"
+    },
+    "slope_start_only_accuracy": {
+      "correct": 64,
+      "total": 128,
+      "explanation": "each matched pair has identical start endpoints and signed slope, with exactly one changed and one invariant chain"
+    },
+    "threshold_at_one_cent": {
+      "correct": 64,
+      "total": 128,
+      "explanation": "all 128 chain displacements are strictly below one cent; threshold predicts unchanged every time"
+    }
+  },
+  "signed_slope_distribution": {
+    "positive_signed_slope": 28,
+    "negative_signed_slope": 36
+  },
+  "no_original_affine_exact_numeric_tuple_overlap": {
+    "original_source": "mixed-topic-27b/candidates/affine-text-to-structure-20261213/train.jsonl",
+    "original_blob_sha1": "7144c042af86347a5b77c9c43ea70cbb4eda1962",
+    "current_numeric_variants": 256,
+    "original_numeric_variants": 192,
+    "common_exact_numeric_tuples": 0,
+    "scope": "NFC prompt roles bound to integer parameters; not paraphrase or protected eval clearance"
+  },
+  "validation": {
+    "exact_generator_regeneration": true,
+    "isolated_V8_assertions": 25,
+    "isolated_V8_expected": 25,
+    "node_full_suite": "not_run",
+    "native_model": "not_run",
+    "training_pack_selection": "not_checked",
+    "protected_eval_leakage": "not_checked",
+    "rights": "not_checked"
+  },
+  "comparison": {
+    "earlier_candidate_displacement_threshold": {
+      "correct": 91,
+      "total": 96,
+      "source": "Lab_Train affine-text-to-structure-20261213/ROUNDING-CONTRAST.md",
+      "meaning": "prior unpaired train-only groups, not same distribution"
+    },
+    "matched_new_threshold": {
+      "correct": 64,
+      "total": 128,
+      "meaning": "new source 128 chains, strictly sub-cent displacement and exactly balanced opposite phase labels"
+    },
+    "caution": "These figures come from DIFFERENT intentionally constructed train populations; do not interpret 94.79% vs 50% as a learned or causal gain.",
+    "higher_shifted_h_baseline": {
+      "correct": 31,
+      "total": 64,
+      "meaning": "within matched pair, predict the chain with the larger shifted-edge h as the changed one; source-only heuristic, not model"
+    }
+  },
+  "constraints": [
+    "All eight rows (both chains, both p0 starts, both languages) of one matched pair must stay in the same split.",
+    "Training record metadata chain,start_variant,group,parameters and answer are audit context, not independent evaluation labels or model prompt features.",
+    "Only prompt/response should be considered for a trusted trainer after source/rights/mask checks.",
+    "Exact role/slope matching is source-validated, but data are selected on the rounded outcome and are not a natural task distribution.",
+    "No overlap with one earlier numeric candidate does not screen hidden panels, translations, new templates or prior sealed packs.",
+    "Original FAN/Memory200/S5/Reason2B scientific packets remain unchanged, and no new run is authorized."
+  ]
+}

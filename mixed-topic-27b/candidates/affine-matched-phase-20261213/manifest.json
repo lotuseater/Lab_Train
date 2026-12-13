@@ -1,0 +1,105 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "candidate": "affine-matched-phase-20261213",
+  "type": "original_synthetic_train_examples_not_eval",
+  "purpose": "Contrast two conditional probability chains with identical signed slope and p0 starts but opposite rounded-change labels, defeating slope-only threshold heuristics.",
+  "source_repository": "lotuseater/Lab_Train",
+  "source_branch": "review/main2-affine-matched-phase-20261213",
+  "source_seed": 16404755,
+  "source_math": {
+    "law": "p_next = h*p+l*(1-p)",
+    "source_grid": "one-decimal h,l with abs(h-l)>=0.3",
+    "rounding": "half_up_two_decimals",
+    "depth": [
+      3,
+      5
+    ],
+    "exact_matching": "both chains share same signed A and p0 endpoints; single earlier h,l shifted equally by 0.1 modifies B"
+  },
+  "counts": {
+    "rows": 512,
+    "matched_sets": 64,
+    "indivisible_rows_per_set": 8,
+    "chain_counters": 128,
+    "changed_chains": 64,
+    "unchanged_chains": 64,
+    "depth3_sets": 32,
+    "depth5_sets": 32,
+    "chain0_changed_sets": 32,
+    "language": {
+      "en": 256,
+      "uk": 256
+    },
+    "unique_numeric_inputs": 256,
+    "distinct_signed_slope_start_tuples": 64,
+    "new_admitted_questions": 0
+  },
+  "source_files": [
+    {
+      "path": "METRICS.json",
+      "git_blob_sha1": "c7f7e7dcaf72442d496ce8220b5936ed2c526043",
+      "size_bytes": 4193
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "1d4b12902c89f2766faed64211050306c204e912",
+      "size_bytes": 8081
+    },
+    {
+      "path": "generate.cjs",
+      "git_blob_sha1": "847e0a929faead23d93a85f7699addc4ab462cb1",
+      "size_bytes": 7122
+    },
+    {
+      "path": "test_verify.cjs",
+      "git_blob_sha1": "724b46ebf293518ccaff87c3fa7441c7c43fb02b",
+      "size_bytes": 5025
+    },
+    {
+      "path": "train.jsonl",
+      "git_blob_sha1": "7ad6c371701ec0531457d4e3d701532948f10a24",
+      "size_bytes": 696426
+    },
+    {
+      "path": "verify.cjs",
+      "git_blob_sha1": "bc3a72e1983cda4ca40d22d8ae8947eeecc6f092",
+      "size_bytes": 8749
+    }
+  ],
+  "tests": {
+    "exact_reproducibility": "byte_equal",
+    "independent_bigint_labels_and_traces": "512/512",
+    "matched_set_constraints": "64/64",
+    "test_assertions": "25/25",
+    "runtime": "isolated_source-exact_V8",
+    "node_suite": "not_run",
+    "native_runtime": "not_run",
+    "protected_eval_overlap": "not_checked",
+    "exact_numeric_inputs_overlap_previous_affine": "0 shared out of 256 new and 192 earlier; prior panel not checked",
+    "conditional_edge_shortcut": "larger h at shifted edge predicts changed in31/64 pairs; opposite33/64; source-only"
+  },
+  "baseline_controls": {
+    "same_signed_slope_and_starts_classifier": "64/128 binary chain-change labels (50%) by construction",
+    "one_cent_threshold": "64/128 binary chain-change labels (50%)",
+    "exact_prompt_grammar_integer_oracle": "512/512 exact original answers",
+    "scope": "deterministic train-only source construction, NOT a model or heldout population",
+    "higher_shifted_h": "31/64 matched sets (48.44%); train-only heuristic"
+  },
+  "non_leakage_claims": [
+    "No original sealed panel, S5, Memory200, FAN or Reason2B saved answers were accessed to generate rows.",
+    "Exact numeric tuple disjointness from one public candidate does not demonstrate private eval, semantic or translation disjointness."
+  ],
+  "admission": {
+    "owner": "existing Exp/data-assembly",
+    "policy": "nothing automatically selected or trainable",
+    "required": [
+      "Split each eight-member paired set and near-duplicate/translated paraphrases as an indivisible group.",
+      "Run independent source/template/law and prior-pack/private-evaluation identity/semantic overlap screens.",
+      "Review rights, translations, complete exact formula, tokenizer, output prompts/target mask and excluded metadata.",
+      "Freeze a selected pack with immutable versioned manifest, independent holdout and model/optimizer dose.",
+      "Compare host-only, learned extractor+exact composer, matched learned combiner and gold parse on both-answer pairs, invariants, retention and compute.",
+      "Preserve current 27B blind grading, ethics and factual knowledge retention, no contaminated test metrics."
+    ]
+  }
+}
