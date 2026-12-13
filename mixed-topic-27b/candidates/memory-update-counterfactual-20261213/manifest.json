@@ -1,0 +1,43 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "source": "Original synthetic generated from scratch; no third-party/private material",
+  "license": "Original generated material; owner records applicable release license",
+  "counts": {
+    "rows": 1536,
+    "groups": 96,
+    "unique_prompts": 1536,
+    "checks": 27745,
+    "labels": {
+      "D": 260,
+      "A": 336,
+      "UNKNOWN": 384,
+      "C": 270,
+      "B": 286
+    },
+    "variants": {
+      "retain": 192,
+      "update": 192,
+      "delete": 192,
+      "irrelevant-delete": 192,
+      "query-other": 192,
+      "current-override": 192,
+      "never-written": 192,
+      "current-only": 192
+    },
+    "constant_best": 384,
+    "first_set_correct": 524,
+    "last_set_correct": 256,
+    "ignore_delete_current_correct": 960,
+    "changed_pairs": 192
+  },
+  "attempts": 96,
+  "skipped": 0,
+  "negative_rejected": 5,
+  "split_policy": "Public TRAIN ONLY. Keep group_id together. Shared templates are not independent. Fresh private evaluation must vary key alphabet, event length and wording.",
+  "files": [
+    "generate.cjs",
+    "verify.cjs",
+    "train-candidates.jsonl"
+  ]
+}
