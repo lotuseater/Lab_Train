@@ -65,7 +65,7 @@ function verify(jsonl){
     chain_pairs:128,changed_chains:0,unchanged_chains:0,
     depth3_groups:0,depth5_groups:0,changed_chain0:0,
     translations:{"en":256,"uk":256},distinct_slope_start:0,
-    max_subcent_delta_numerator:null,min_subcent_delta_numerator:null,
+    min_probability_displacement:null,max_probability_displacement:null,
     correctness:"512/512 independent exact labels and rational traces",training_admitted:false};
   for(const [group,items] of grouped){
     ensure(items.length===8,"unpaired records in "+group);
@@ -104,11 +104,11 @@ function verify(jsonl){
     ensure(differing===1 && (shift===1||shift===-1),"expected one offset modification");
     stats.changed_chains+=1;stats.unchanged_chains+=1;
     stats.changed_chain0+=chains[0].changed?1:0;
-    const magnitude=Number(delta)/Number(10n*D); // for descriptive range only
-    stats.min_subcent_delta_numerator=stats.min_subcent_delta_numerator===null?
-      magnitude:Math.min(stats.min_subcent_delta_numerator,magnitude);
-    stats.max_subcent_delta_numerator=stats.max_subcent_delta_numerator===null?
-      magnitude:Math.max(stats.max_subcent_delta_numerator,magnitude);
+    const magnitude=Number(delta)/Number(1000n*D); // exact BigInt gate above; this is probability, NOT cents
+    stats.min_probability_displacement=stats.min_probability_displacement===null?
+      magnitude:Math.min(stats.min_probability_displacement,magnitude);
+    stats.max_probability_displacement=stats.max_probability_displacement===null?
+      magnitude:Math.max(stats.max_probability_displacement,magnitude);
   }
   ensure(stats.depth3_groups===32&&stats.depth5_groups===32&&stats.changed_chain0===32,
     "depth or index shortcut control not balanced");
