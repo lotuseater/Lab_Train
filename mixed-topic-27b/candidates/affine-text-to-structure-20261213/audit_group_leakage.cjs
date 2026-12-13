@@ -12,6 +12,25 @@ function promptSignature(prompt) {
   invariant(links.length===3 || links.length===5,"transition count not parsed");
   return m[1]+"/"+links.join("/");
 }
+function solvePrompt(prompt) {
+  // Privileged grammar-aware integer oracle, solely from the visible prompt.
+  // It does NOT use row.parameters, answer, metadata, IDs or the known contrast.
+  const [initial,...links]=promptSignature(prompt).split("/");
+  const tenths=v=>{
+    invariant(/^[01]\.[0-9]$/.test(v),"invalid fraction in numeric parser");
+    const n=Number(v.replace(".",""));
+    invariant(n>=0&&n<=10,"invalid conditional value");
+    return BigInt(n);
+  };
+  let numerator=tenths(initial),denominator=10n;
+  for(const edge of links){
+    const [h,l]=edge.split(":").map(tenths);
+    numerator=l*denominator+(h-l)*numerator;
+    denominator*=10n;
+  }
+  const rounded=(200n*numerator+denominator)/(2n*denominator);
+  return String(rounded/100n)+"."+String(rounded%100n).padStart(2,"0");
+}
 function fnv32(text) {
   let hash=2166136261>>>0;
   for(let i=0;i<text.length;i++)hash=Math.imul(hash^text.charCodeAt(i),16777619)>>>0;
@@ -24,6 +43,9 @@ function audit(text,verifyText) {
   const records=rows.map(r=>({id:r.id,group:r.group,lang:r.language,
     depth:r.depth,contrast:r.contrast,answer:r.answer,signature:promptSignature(r.prompt)}));
   const keyCopies=new Map(),groups=new Map();
+  let prompt_oracle_correct=0;
+  for(const r of rows)if(solvePrompt(r.prompt)===r.answer)prompt_oracle_correct++;
+  invariant(prompt_oracle_correct===rows.length,"visible-prompt integer oracle mismatch");
   for(const r of records) {
     const seq=keyCopies.get(r.signature)||[];seq.push(r);keyCopies.set(r.signature,seq);
     const g=groups.get(r.group)||[];g.push(r);groups.set(r.group,g);
@@ -70,6 +92,8 @@ function audit(text,verifyText) {
     method:"one memorized PROMPT-DERIVED numeric signature per semantic example; fallback to fold-majority answer",
     scope:"descriptive train-only partition diagnostic, not a trained model or unseen scientific evaluation",
     rows:records.length,semantic_signatures:keyCopies.size,
+    prompt_only_integer_oracle:{correct:prompt_oracle_correct,total:records.length,
+      limitation:"privileged hardcoded grammar, not learned language understanding"},
     linked_groups:groups.size,bilingual_duplicate_pairs:matched,
     splits:{
       five_fold_row_id:evalSplit("row"),
@@ -86,7 +110,7 @@ function audit(text,verifyText) {
   invariant(result.splits.five_fold_group_id.covered===0,"group-fold leakage");
   return result;
 }
-const api={audit,promptSignature,fnv32};
+const api={audit,promptSignature,solvePrompt,fnv32};
 if(typeof module==="object"&&module.exports)module.exports=api;
 if(typeof require==="function"&&require.main===module) {
   const fs=require("node:fs"),path=require("node:path");
