@@ -102,7 +102,12 @@ if(typeof require!=="undefined"&&require.main===module){
  const prior=require(path.join(repoRoot,pRoot,"materialize.cjs")).select(p,src);
  const g=require(path.join(repoRoot,vRoot,"generate.cjs")).build(JSON.parse(files[vRoot+"cards.json"]),JSON.parse(files[vRoot+"mechanisms.json"])).all;
  const result=selectValues(policy,prior,g,files[fRoot+"train/context-replacements.jsonl"],files[fRoot+"train/new-values.jsonl"],p);
- const out=process.argv[2];if(!out||fs.existsSync(out))throw Error("Usage: node materialize-values.cjs NEW_OUTPUT_DIRECTORY");
+ if(process.argv[2]==="--verify"){
+  const {verifyValues}=require("./verify-values.cjs");
+  console.log(JSON.stringify(verifyValues(selectValues,policy,prior,g,files[fRoot+"train/context-replacements.jsonl"],files[fRoot+"train/new-values.jsonl"],p),null,2));
+  process.exit(0);
+ }
+ const out=process.argv[2];if(!out||fs.existsSync(out))throw Error("Usage: node materialize-values.cjs --verify | NEW_OUTPUT_DIRECTORY");
  fs.mkdirSync(out);
  const jsonl=xs=>xs.map(r=>JSON.stringify(r)).join("\n")+"\n";
  const data=jsonl(result.output),ledger=jsonl(result.ledger),sources=JSON.stringify(result.sources,null,2)+"\n";
