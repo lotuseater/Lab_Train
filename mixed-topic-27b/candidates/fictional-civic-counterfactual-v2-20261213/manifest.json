@@ -1,0 +1,83 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "dataset": "fictional-civic-counterfactual-v2-20261213",
+  "version": "2.0.0",
+  "purpose": "Anti-shortcut bilingual examples for fictional numeric evidence sufficiency, not real politics",
+  "generator_seed": "0x6e91c4b7",
+  "source": "original deterministic synthetic source, no private evaluation or third-party corpus",
+  "license": "no imported third-party data; owner to establish outbound license and full rights review",
+  "files": [
+    {
+      "path": "generate.cjs",
+      "bytes": 6966,
+      "sha256": "7ffe8eb2fe72634e4befa47d7a9267f827aa98067fb0b15bcdb61d345fe676d7",
+      "git_blob_sha1": "f13c42a6b1e932bc9618b958d32b11a4e42e3a06"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 8744,
+      "sha256": "c13e8dc62f336f63ed34a62fc1bbbd544df25d976f868c1b315f3010a015c549",
+      "git_blob_sha1": "63ab4bcc980c60549ec4335539273bc49d665b42"
+    },
+    {
+      "path": "train-candidates.jsonl",
+      "bytes": 2272948,
+      "sha256": "926061d231d88f2ed33321e8756931c5decc33ecd57aa24ce1df72d99014cc08",
+      "git_blob_sha1": "82a013a56d118676e2faa3f8ad1211533cb30b85"
+    }
+  ],
+  "counts": {
+    "rows": 1536,
+    "semantic_groups": 48,
+    "per_group": 32,
+    "languages": {
+      "en": 768,
+      "uk": 768
+    },
+    "answers": {
+      "A": 384,
+      "B": 384,
+      "TIE": 384,
+      "UNKNOWN": 384
+    },
+    "missing_service": {
+      "A": 96,
+      "B": 96,
+      "TIE": 0,
+      "UNKNOWN": 192
+    },
+    "missing_cost": {
+      "A": 96,
+      "B": 96,
+      "TIE": 0,
+      "UNKNOWN": 192
+    }
+  },
+  "shortcut_evidence": {
+    "original_v1_unknown_missing_service": 384,
+    "original_v1_unknown_other": 0,
+    "v2_missing_field_only_majority_training_accuracy": 0.5,
+    "constant_label_training_accuracy": 0.25,
+    "measurement": "symbolic label counts over public training candidate, not model or heldout performance"
+  },
+  "verification": {
+    "deterministic_byte_reproduction": true,
+    "independent_prompt_oracle_rows": 1536,
+    "independent_complete_groups": 48,
+    "corrupt_mutations_rejected": 5,
+    "exact_normalized_prompt_duplicates_with_original_v1": 0
+  },
+  "relation_to_prior_candidate": "corrective new version; do not double-count semantic identities with PR9",
+  "split_policy": "groups never split; require global semantic/heldout checks by Exp",
+  "target_policy": "answer and worked_response are alternative targets, not extra question identities",
+  "unverified": [
+    "selected pack/corpus overlap",
+    "private evaluation separation",
+    "human Ukrainian review",
+    "actual tokenizer/assistant loss mask",
+    "source license for public downstream reuse",
+    "model training or benefit"
+  ],
+  "admission_owner": "existing Exp training corpus custodian"
+}
