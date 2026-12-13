@@ -1,0 +1,251 @@
+{
+  "source_commit": "4a4a13b70cf8b51e94010ed35333749cf13e2714",
+  "source_blob": "335e295c8a4bf47e2821a6c80e51011d7eb73167",
+  "source_sha256": "e6eb2822232a0609891f66adf3a84257fc58122ae43914118dc73fdce279be9e",
+  "execution": "isolated V8 exact BigInt arithmetic, CLI wrapper not separately executed",
+  "groups": 72,
+  "cases": 144,
+  "assertions": 3749,
+  "order_invariant_groups": {
+    "same_function": 34,
+    "same_at_start_but_different_function": 2
+  },
+  "strata": {
+    "periodic/2/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 8,
+      "reversed_correct": 8
+    },
+    "periodic/2/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 8,
+      "reversed_correct": 0
+    },
+    "periodic/3/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 8,
+      "reversed_correct": 8
+    },
+    "periodic/3/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 8,
+      "reversed_correct": 6
+    },
+    "periodic/4/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 8,
+      "reversed_correct": 8
+    },
+    "periodic/4/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 8,
+      "reversed_correct": 6
+    },
+    "polynomial/2/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 2,
+      "reversed_correct": 8
+    },
+    "polynomial/2/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 1,
+      "reversed_correct": 0
+    },
+    "polynomial/3/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 0,
+      "reversed_correct": 4
+    },
+    "polynomial/3/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 2,
+      "reversed_correct": 3
+    },
+    "polynomial/4/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 0,
+      "reversed_correct": 2
+    },
+    "polynomial/4/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 2,
+      "reversed_correct": 1
+    },
+    "mixed/2/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 6,
+      "reversed_correct": 8
+    },
+    "mixed/2/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 6,
+      "reversed_correct": 0
+    },
+    "mixed/3/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 4,
+      "reversed_correct": 2
+    },
+    "mixed/3/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 2,
+      "reversed_correct": 1
+    },
+    "mixed/4/false": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 6,
+      "reversed_correct": 4
+    },
+    "mixed/4/true": {
+      "cases": 8,
+      "ignoring_quadratic_correct": 2,
+      "reversed_correct": 0
+    }
+  },
+  "collision_summary": {
+    "exact": {
+      "distinct_functions_or_start_keys": 81,
+      "cross_group_collision_buckets": 8,
+      "cases_in_cross_group_buckets": 50,
+      "components": 52,
+      "largest_component": 7,
+      "component_members": [
+        [
+          "st-001",
+          "st-002",
+          "st-003",
+          "st-013",
+          "st-014",
+          "st-015",
+          "st-021"
+        ],
+        [
+          "st-005",
+          "st-006",
+          "st-007",
+          "st-008",
+          "st-016",
+          "st-023"
+        ],
+        [
+          "st-004",
+          "st-009",
+          "st-019",
+          "st-022",
+          "st-024"
+        ],
+        [
+          "st-011",
+          "st-012",
+          "st-017",
+          "st-065"
+        ],
+        [
+          "st-010",
+          "st-018",
+          "st-020"
+        ]
+      ]
+    },
+    "conj": {
+      "distinct_functions_or_start_keys": 63,
+      "cross_group_collision_buckets": 13,
+      "cases_in_cross_group_buckets": 72,
+      "components": 44,
+      "largest_component": 7,
+      "component_members": [
+        [
+          "st-001",
+          "st-002",
+          "st-003",
+          "st-013",
+          "st-014",
+          "st-015",
+          "st-021"
+        ],
+        [
+          "st-005",
+          "st-006",
+          "st-007",
+          "st-008",
+          "st-016",
+          "st-023"
+        ],
+        [
+          "st-004",
+          "st-009",
+          "st-019",
+          "st-022",
+          "st-024"
+        ],
+        [
+          "st-011",
+          "st-012",
+          "st-017",
+          "st-065"
+        ],
+        [
+          "st-010",
+          "st-018",
+          "st-020"
+        ],
+        [
+          "st-032",
+          "st-047",
+          "st-048"
+        ],
+        [
+          "st-026",
+          "st-028"
+        ],
+        [
+          "st-029",
+          "st-030"
+        ],
+        [
+          "st-039",
+          "st-046"
+        ],
+        [
+          "st-055",
+          "st-066"
+        ],
+        [
+          "st-061",
+          "st-068"
+        ],
+        [
+          "st-064",
+          "st-072"
+        ]
+      ]
+    },
+    "withStart": {
+      "distinct_functions_or_start_keys": 97,
+      "cross_group_collision_buckets": 6,
+      "cases_in_cross_group_buckets": 20,
+      "components": 66,
+      "largest_component": 3,
+      "component_members": [
+        [
+          "st-005",
+          "st-006",
+          "st-016"
+        ],
+        [
+          "st-013",
+          "st-014",
+          "st-015"
+        ],
+        [
+          "st-011",
+          "st-017"
+        ],
+        [
+          "st-018",
+          "st-020"
+        ]
+      ]
+    }
+  }
+}
