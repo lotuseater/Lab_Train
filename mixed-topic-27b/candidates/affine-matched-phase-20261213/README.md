@@ -49,7 +49,7 @@ The `group`, `chain`, `start_variant`, `parameters` and `answer` fields are audi
 
 `test_verify.cjs` includes successful-source checks and deliberate corruptions, including an entire individually-valid chain swapped into an incompatible matched group: each row's arithmetic remains correct, but the **joint slope-matching** test must refuse it. `METRICS.json` records fixed-source counts, blob identities, and evidence limits.
 
-**Observed isolated JavaScript source checks:** 512/512 exact answers and intermediate traces, 64/64 matched sets, 24/24 regression assertions, and byte-identical regenerated JSONL. This was run with exact GitHub source code in a bounded V8 environment, **not** as a full Node CI suite, native model or training job.
+**Observed isolated JavaScript source checks:** 512/512 exact answers and intermediate traces, 64/64 matched sets, 25/25 regression assertions, and byte-identical regenerated JSONL. This was run with exact GitHub source code in a bounded V8 environment, **not** as a full Node CI suite, native model or training job.
 
 For a normal Node checkout, reproduce using:
 
@@ -63,6 +63,8 @@ node test_verify.cjs
 ### Stronger shortcut control, not evidence of model success
 
 Each of 64 pairs contains one chain whose start change alters its two-decimal answer and another whose answer stays the same. The exact signed `A` and both starting probabilities are identical within the pair. Therefore any deterministic rule that sees **only these shared attributes** must give the same prediction for both and score exactly **64/128**. The older one-cent displacement threshold also predicts "unchanged" for every new chain, yielding **64/128 (50%)**.
+
+A further cheap within-pair heuristic guesses that the chain with the **larger h at the shifted edge** is the changed-answer one. It gets **31/64 matched pairs** (the opposite guess gets 33/64), again using TRAIN examples only. This is one additional shortcut screen, not an exhaustive proof that the candidate has no other spurious cues.
 
 The old **91/96** and new **64/128** results are on deliberately different synthetic TRAIN populations. Their difference does **not** show better model capability or estimate natural task frequencies. Even this stronger set may contain other template or answer-position cues.
 
