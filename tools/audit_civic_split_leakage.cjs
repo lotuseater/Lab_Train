@@ -10,6 +10,16 @@ function numeric(prompt){
   requireThat(lines.length===6,"unexpected prompt line count");
   const w=lines[1].match(/^(?:Score|Бал) = ([1-9]\d*)\*service \+ ([1-9]\d*)\*reliability - ([1-9]\d*)\*cost\. /);
   requireThat(w,"invalid scoring rule");
+  // The oracle below assumes exactly the published integer domain and decision rule.
+  // A changed domain or task must be re-reviewed, not scored using stale assumptions.
+  const english=lines[1].startsWith("Score");
+  const caveat=english?
+    "Values are integers from 0 to 20; ? indicates an unreported value. All missing values may independently take ANY integer in that range.":
+    "Значення є цілими від 0 до 20; ? позначає невідоме значення. Кожне невідоме значення може незалежно бути БУДЬ-ЯКИМ цілим у цьому діапазоні.";
+  const tail=english?
+    "Which option is higher under the rule? Reply exactly A, B, TIE, or UNKNOWN if different permitted values lead to different comparisons. Briefly justify the result.":
+    "Який варіант має вищий бал за правилом? Дайте рівно A, B, TIE або UNKNOWN, якщо різні допустимі невідомі значення дають різні порівняння. Коротко поясніть.";
+  requireThat(lines[1].slice(w[0].length)===caveat&&lines[5]===tail,"unexpected domain or task");
   const weights=w.slice(1).map(Number);
   requireThat(weights.every((x,i)=>Number.isSafeInteger(x)&&x>=1&&x<=[3,4,3][i]),"weights out of range");
   function option(i,name){
