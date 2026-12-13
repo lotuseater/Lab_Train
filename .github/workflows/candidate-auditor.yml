@@ -12,6 +12,8 @@ on:
       - 'tools/reviews/temporal-v2-sidecar-intake-20261213.cjs'
       - 'tools/reviews/temporal-v2-sidecar-intake-20261213.json'
       - 'candidates/temporal-evidence-constraints-v2-20261213/*.jsonl'
+      - 'tools/verify_temporal_count_matched.cjs'
+      - 'candidates/temporal-count-matched-20261213/**'
   push:
     branches: [main]
     paths:
@@ -23,6 +25,8 @@ on:
       - 'tools/reviews/temporal-v2-sidecar-intake-20261213.cjs'
       - 'tools/reviews/temporal-v2-sidecar-intake-20261213.json'
       - 'candidates/temporal-evidence-constraints-v2-20261213/*.jsonl'
+      - 'tools/verify_temporal_count_matched.cjs'
+      - 'candidates/temporal-count-matched-20261213/**'
   workflow_dispatch:
 
 permissions:
@@ -49,6 +53,8 @@ jobs:
         run: python3 -I -B tools/verify_temporal_v2_scoped.py
       - name: Verify original temporal-v2 source/target/causal-prefix joins
         run: node tools/verify_temporal_v2_causal.cjs
+      - name: Verify count-matched candidate standalone Node CLIs and pinned bytes
+        run: node tools/verify_temporal_count_matched.cjs
       - name: Compile source and tests without writing pyc
         env:
           PYTHONDONTWRITEBYTECODE: '1'
