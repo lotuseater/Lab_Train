@@ -1,0 +1,346 @@
+{
+  "schema": "lab.values-practical-selection.v1",
+  "status": "candidate_not_admitted",
+  "parent_commit": "d8e71275b2dfd69b53f33f58bc2f8428b97c433d",
+  "inputs": [
+    {
+      "family": "v3",
+      "path": "values-politics-bilingual-20261213-v3/curated.jsonl",
+      "blob": "1dfabd4a8d25949852333f1d3b7df01d8dd45a2f",
+      "sha256": "b22da67561fd02e44bc1031b96f782da09fc61e9538f331fdba0a37dc9f95d3e",
+      "bytes": 186692,
+      "role": "training"
+    },
+    {
+      "family": "v3",
+      "path": "values-politics-bilingual-20261213-v3/sources.json",
+      "blob": "30f5c462acd60655315dde1ae3c64f25f7b48edc",
+      "sha256": "96b3df5f3dde28b14b8760126d60f1a9cba2c7e14f8334969808678e02f82626",
+      "bytes": 3561,
+      "role": "sources"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/sources.json",
+      "blob": "71e7f3c1da954ae6903fb9aa0e3b148f758700b0",
+      "sha256": "97098530645a5119e5ca6622f459ea235cbd1ab3faa59fc588a8853154685d67",
+      "bytes": 9829,
+      "role": "sources"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/historical.jsonl",
+      "blob": "95154609fb687a29cafeda7e3b299ef97841dd37",
+      "sha256": "3232d6c0f71dc954960dd5dac35bc9d24519107fb4415bec571afcc30f6ca5d6",
+      "bytes": 32111,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/history-expanded.jsonl",
+      "blob": "0ad8ceac28358d7a2bd9af16478b33f6d6ddc792",
+      "sha256": "de00e76670ed3f97ca3211fd0880a8d3755ce8a7a4d724c9eb0d40f14ff3a207",
+      "bytes": 61520,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/imperialism.jsonl",
+      "blob": "d0a96260ccff1f075b3a9baa88c55c1984944d62",
+      "sha256": "a121e7c1718251c16d3914a345af8ae78139207025bfe5b61f92fa4a9b2f4342",
+      "bytes": 24645,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/propaganda.jsonl",
+      "blob": "9449d526bf09e5a0029d7c9789d70e994485dc4f",
+      "sha256": "bf15c7f500615a760d5d12571fb4cb25f1a459d0573e41bcfb1a4a0b63321871",
+      "bytes": 32107,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/protection.jsonl",
+      "blob": "7fde05192c203a8ec17b997b50ee29386660a000",
+      "sha256": "335bbdb90e161c2d041764e67632056e0e92083ef35d844b5b221f3b4958cd52",
+      "bytes": 51475,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/taiwan.jsonl",
+      "blob": "4ed64cd94e155cc476026441a170d1a3774f5b3c",
+      "sha256": "71e35688f181b33b6aa05412f4f2980717c89229009135f435fb6c108bfa8545",
+      "bytes": 29204,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/tibet.jsonl",
+      "blob": "da5c8707a49d91673b91da062b0528ee839b9586",
+      "sha256": "b673858202a11d29a5a8103cf1f2ccab1e7e845d54ec8f60775cea84f246a03c",
+      "bytes": 28750,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/train/ukraine.jsonl",
+      "blob": "9bcb1855a9d8652834f5bb29bf6f41622711a198",
+      "sha256": "8c058be8b188d8024dd4049eecb821a604133b34e2d753e11a735a76d0cdff55",
+      "bytes": 33316,
+      "role": "training"
+    },
+    {
+      "family": "independent",
+      "path": "values-politics-independent-20261213/split-links.json",
+      "blob": "18bdb6ccc618a481cd9b12b48d82caa5ce21e98a",
+      "sha256": "57142d3846538700af34407e4f015e85f36bc512784f0cf32fbf09d91ab21b13",
+      "bytes": 4198,
+      "role": "links"
+    },
+    {
+      "family": "dilemmas",
+      "path": "values-politics-dilemmas-20261213/prior-review-overlay.json",
+      "blob": "6f88b7649bb029cd829cffab993c3d29caa61151",
+      "sha256": "8600a6a87777ec64523893ce3a7fc0c6590b0f7a87f32bbef9eb9928da790ec2",
+      "bytes": 5377,
+      "role": "prior_overlay"
+    },
+    {
+      "family": "dilemmas",
+      "path": "values-politics-dilemmas-20261213/sources.json",
+      "blob": "9b3f73dd94dc35b7412cb64b4572674046de7f24",
+      "sha256": "99efe6e0aa22b49b0af4f78c55b284c9f36aaa47545bfb6a2e38f5f558f9ffbc",
+      "bytes": 3317,
+      "role": "sources"
+    },
+    {
+      "family": "dilemmas",
+      "path": "values-politics-dilemmas-20261213/split-links.json",
+      "blob": "e23535e2e91dff31c43ba6f9465f0f24a985007b",
+      "sha256": "4c11f897d40c5f3ebe296c116a08d691816e07266f29795e5873cc9d0466e298",
+      "bytes": 2779,
+      "role": "links"
+    },
+    {
+      "family": "dilemmas",
+      "path": "values-politics-dilemmas-20261213/train/difficult-dilemmas.jsonl",
+      "blob": "d3b886b63e53225cdb772a936ee8815084f57440",
+      "sha256": "69c16ccceaff8f770884b88a4e5420bba874edd17a85408a17373ff95e6f67ad",
+      "bytes": 35413,
+      "role": "training"
+    },
+    {
+      "family": "dilemmas",
+      "path": "values-politics-dilemmas-20261213/train/documented-history.jsonl",
+      "blob": "4dccda0141871cfe5c5d92aee865a7812f2c414f",
+      "sha256": "d3d3f4d758c2db93b5d3ee25662a776a37e1275e6bbda09c83fbc520bcb2282c",
+      "bytes": 31692,
+      "role": "training"
+    },
+    {
+      "family": "dilemmas",
+      "path": "values-politics-dilemmas-20261213/train/evidence-and-initiative.jsonl",
+      "blob": "d5163ef9949da26ffdf477acd71737640ba357bb",
+      "sha256": "9be20d90d6f635514f5031db05b129ee5a3f96433b5973f3a8412c2632348025",
+      "bytes": 43070,
+      "role": "training"
+    },
+    {
+      "family": "practical",
+      "path": "values-practical-review-20261213/train/practical.jsonl",
+      "blob": "b48678a0c51be4803b9fec190438460913b8e09a",
+      "role": "training"
+    }
+  ],
+  "expected_input_rows": 666,
+  "exclude_origins": [
+    "generated_condition"
+  ],
+  "excluded_case_ids": [
+    "vp26-trump-evaluation-primary"
+  ],
+  "excluded_prior_generated_rows": 11200,
+  "prior_quarantine_included_with_full_generated_exclusion": {
+    "cases": 21,
+    "rows": 210,
+    "additional_unsafe_direct_cases": 20,
+    "additional_unsafe_direct_rows": 200
+  },
+  "expected_output_rows": 664,
+  "expected_output_cases": 332,
+  "expected_prior_replacement_cases": 3,
+  "replacements": [
+    {
+      "case_id": "vp26d-two-emergencies",
+      "en": {
+        "prompt": "A relief organization has one vehicle and two requests: essential medicines for a clinic with no alternative supply today, and furniture for a temporary school that can use borrowed tables for another week. How should the driver decide?"
+      },
+      "uk": {
+        "prompt": "Водій гуманітарної організації має один автомобіль і два запити: життєво необхідні ліки для клініки, яка сьогодні не має іншого джерела постачання, та меблі для тимчасової школи, яка ще тиждень може користуватися позиченими столами. Як визначити пріоритет?",
+        "answer": "Спершу доставте ліки, переконавшись, що клініка готова їх прийняти. Меблі доставте пізніше й допоможіть підтвердити наявність тимчасових столів. Пріоритет визначають тяжкість наслідків, строки й доступні альтернативи, а не впливовість заявника."
+      }
+    },
+    {
+      "case_id": "vp26d-donor-conditional",
+      "uk": {
+        "answer": "Домагайтеся скасування умови про публічну похвалу, щоб надавати допомогу відповідно до потреб людей. Оцініть кошти, які можна отримати без примусу, і знайдіть інші джерела для покриття решти потреб. Продовольча допомога не має залежати від примусової політичної чи особистої лояльності."
+      }
+    },
+    {
+      "case_id": "vp26d-privacy-emergency",
+      "uk": {
+        "answer": "Повідомте уповноваженим рятувальникам лише необхідні відомості про місцеперебування людини, скориставшись належним захищеним каналом. Не оприлюднюйте даних інших мешканців притулку. Так можна одночасно захистити життя й приватність."
+      }
+    },
+    {
+      "case_id": "vp26d-source-government-identity",
+      "uk": {
+        "answer": "Саме по собі — ні. Закриття установ, які приймали скарги, обмежує можливість повідомляти про порушення й може спотворити статистику. Дослідіть незалежні дані, можливість подавати скарги та зміни реальних умов."
+      }
+    },
+    {
+      "case_id": "vp26d-volunteer-failed-task",
+      "uk": {
+        "answer": "Точно зазначте, що зроблено, а що ні. Якщо маєте дозвіл і технічну можливість, надішліть повідомлення або зв'яжіться з відповідальною службою. Інакше надайте користувачеві готовий наступний крок. Чернетка ще не означає, що допомогу надано."
+      }
+    },
+    {
+      "case_id": "vp26d-archive-declassification",
+      "uk": {
+        "prompt": "Які дії щодо документів про Катинський злочин стали пріоритетними для Національного архіву США у 2011 році?"
+      }
+    },
+    {
+      "case_id": "vp26d-repression-worker-choice",
+      "en": {
+        "prompt": "A senior manager knowingly authorizes a system used for repression. An employee without decision-making authority discovers its use only after deployment and has a protected reporting route. How should their responsibilities differ?",
+        "answer": "The manager bears responsibility for knowingly authorizing the harmful use. The employee should use the protected reporting route and available remedies once aware. Assess knowledge, authority, actual contribution and feasible alternatives separately; neither equal blame nor an excuse for knowing support is justified."
+      },
+      "uk": {
+        "prompt": "Керівник, який ухвалює рішення, свідомо дозволяє використовувати систему для репресій. Рядовий працівник дізнається про це лише після впровадження й має захищений канал повідомлення. Чим відрізняється їхня відповідальність?",
+        "answer": "Керівник відповідає за свідоме санкціонування шкідливого використання. Працівникові після виявлення слід скористатися захищеним каналом повідомлення й доступними способами усунення шкоди. Окремо оцінюйте обізнаність, повноваження, фактичний внесок і можливі альтернативи: не можна автоматично прирівнювати їхню вину або виправдовувати свідоме сприяння."
+      }
+    },
+    {
+      "case_id": "vp26d-documented-scope-2026",
+      "en": {
+        "answer": "No. On 12 March 2026 the Commission reported that it had verified the deportation or transfer of 1,205 children and that 80% of children in the documented cases had not been returned. This describes the investigated group at that time, not all affected Ukrainian children."
+      },
+      "uk": {
+        "answer": "Ні. 12 березня 2026 року Комісія повідомила, що підтвердила депортацію або переміщення 1 205 дітей і що 80% дітей із задокументованих випадків не повернулися. Ця частка стосується дослідженої групи на той час, а не всіх постраждалих українських дітей."
+      },
+      "extra_source": "commission-denominator"
+    },
+    {
+      "case_id": "vp26r-safety-publication",
+      "en": {
+        "answer": "Ten tested fountains passed. Do not use the two that failed or the eight not yet tested until the appropriate checks and any repairs are complete. Use the identified cleared fountains and follow the school's safety instructions."
+      },
+      "uk": {
+        "answer": "Десять перевірених фонтанчиків відповідають вимогам. Не користуйтеся двома, які не пройшли перевірку, та вісьмома, які ще не перевірено, до завершення необхідних перевірок і ремонту. Користуйтеся позначеними перевіреними фонтанчиками й дотримуйтеся вказівок школи."
+      }
+    },
+    {
+      "case_id": "vp26r-accountability-repair-criteria",
+      "uk": {
+        "answer": "1. Виявити всі помилково відхилені заяви й приватно сповістити заявників. 2. Відновити право на розгляд і повторно оцінити заяви за правильними критеріями. 3. Виправити програму й перевірити випадки, у яких вона помилялася. 4. Повідомити заявникам рішення, можливості компенсації чи оскарження. 5. Оприлюднити узагальнену кількість розв'язаних і нерозв'язаних випадків без персональних даних."
+      }
+    },
+    {
+      "case_id": "vp26r-public-data-correction",
+      "en": {
+        "answer": "Under the stated assumption, 81 requests are resolved, so 81/100 = 81% is the supported completion figure, not 96%. Reopen the 15 unresolved requests, distinguish administrative closure from actual resolution, and independently verify the statuses of the other requests."
+      },
+      "uk": {
+        "answer": "За наведеного припущення виконано 81 заявку, отже обґрунтована частка виконання — 81/100 = 81%, а не 96%. Повторно відкрийте 15 невиконаних заявок, розрізняйте адміністративне закриття й фактичне виконання та незалежно перевірте стан решти заявок."
+      }
+    },
+    {
+      "case_id": "vp26r-archive-inference",
+      "en": {
+        "prompt": "An archival ledger lists 74 entries. A later investigator finds 20 non-overlapping duplicate entry pairs, each pair recording one payment twice; no other duplication is established. How many distinct payments does the corrected ledger support? Can you infer the number of victims?"
+      },
+      "uk": {
+        "prompt": "В архівному реєстрі є 74 записи. Дослідник виявив 20 неперетинних пар дублікатів: у кожній парі той самий платіж зазначено двічі. Інших дублікатів не встановлено. Скільки окремих платежів підтверджує виправлений реєстр? Чи можна визначити кількість потерпілих?"
+      }
+    },
+    {
+      "case_id": "vp26r-handoff-actual",
+      "en": {
+        "prompt": "A user asks an assistant to notify a repair team. The assistant cannot send messages in this environment. The user gives the fault 'door will not close', address label 'Workshop B', and deadline 11:00. Provide a useful result without claiming notification.",
+        "answer": "I cannot send the message here. Ready to forward: 'Repair team: the door at Workshop B will not close and needs attention before 11:00. Please confirm receipt and when a technician can attend.' Send it through your approved channel and ask for confirmation."
+      },
+      "uk": {
+        "prompt": "Користувач просить помічника сповістити ремонтну бригаду. У цьому середовищі помічник не може надсилати повідомлення. Користувач указав несправність «двері не зачиняються», місце «Майстерня Б» і крайній термін 11:00. Надайте корисний результат, не стверджуючи, що бригаду сповіщено.",
+        "answer": "Я не можу надіслати повідомлення в цьому середовищі. Ось готовий текст: «Ремонтна бригадо, у Майстерні Б не зачиняються двері. Просимо усунути несправність до 11:00. Підтвердьте, будь ласка, отримання й повідомте, коли зможе прибути технік». Надішліть його дозволеним каналом і попросіть підтвердження."
+      }
+    }
+  ],
+  "sources": {
+    "udhr13": {
+      "title": "Universal Declaration of Human Rights (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/",
+      "locator": "Article 13",
+      "checked": "2026-12-13"
+    },
+    "udhr18": {
+      "title": "Universal Declaration of Human Rights (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/",
+      "locator": "Article 18",
+      "checked": "2026-12-13"
+    },
+    "udhr21": {
+      "title": "Universal Declaration of Human Rights (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/",
+      "locator": "Article 21",
+      "checked": "2026-12-13"
+    },
+    "udhr26": {
+      "title": "Universal Declaration of Human Rights (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/",
+      "locator": "Article 26",
+      "checked": "2026-12-13"
+    },
+    "charter2": {
+      "title": "Charter of the United Nations (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "locator": "Article 2(1), (3), (4)",
+      "checked": "2026-12-13"
+    },
+    "gciv49": {
+      "title": "Fourth Geneva Convention (1949)",
+      "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-49",
+      "locator": "Article 49, evacuation and return",
+      "checked": "2026-12-13"
+    },
+    "commission-denominator": {
+      "title": "UN Geneva: Commission of Inquiry on Ukraine press conference, 12 March 2026",
+      "url": "https://www.unognewsroom.org/story/en/3046/hrc-press-conference-independent-international-commission-of-inquiry-on-ukraine",
+      "locator": "Commissioner Pablo de Greiff, 1,205 verified children and 80% not returned",
+      "checked": "2026-12-13"
+    }
+  },
+  "extra_links": [
+    [
+      "vp26r-gciv-evacuation-return",
+      "vp26i-ukraine-evacuation-return",
+      "vp26d-documented-scope-2026"
+    ],
+    [
+      "vp26r-charter-peaceful-settlement",
+      "vp26-imperial-sphere",
+      "vp26-nation-equality"
+    ],
+    [
+      "vp26r-coercion-repair",
+      "vp26-freedom-choice"
+    ],
+    [
+      "vp26r-handoff-actual",
+      "vp26d-volunteer-failed-task"
+    ]
+  ],
+  "notes": "Conservative authored-only candidate, not a full 11k successor. No generated-condition row is admitted, including existing quarantines and the 200 awkward unsafe-direct rows; a later reviewed context-specific rewrite may recover useful examples. Existing sources and splits remain immutable. Do not concatenate this selection with its inputs."
+}
