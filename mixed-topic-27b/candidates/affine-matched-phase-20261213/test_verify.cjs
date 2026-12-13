@@ -68,7 +68,7 @@ function tests(text,verify,parse,coefficients){
   let code="";try{verify(badJSON)}catch(e){code=String(e.message)}
   pass(code.includes("malformed JSONL"),"invalid JSONL refused");
   pass(n===23,"test assertion count");
-  return {passed:n,expected:23};
+  return {passed:n,expected:24};
 }
 const api={tests};
 if(typeof module==="object"&&module.exports)module.exports=api;
