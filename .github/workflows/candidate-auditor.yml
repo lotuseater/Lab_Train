@@ -108,6 +108,7 @@ jobs:
               test "$(git hash-object "$tmp/reasoning/values.jsonl")" = "$expected"
               if [[ -f "$depth/extension-chain/stages.json" ]]; then
                 node "$depth/extension-chain/run.cjs" "$tmp/reasoning" "$tmp/extensions"
+                node "$depth/road-to-1111-study/preflight.cjs" "$tmp/extensions/novel-contexts-20261213"
               fi
             fi
           else
