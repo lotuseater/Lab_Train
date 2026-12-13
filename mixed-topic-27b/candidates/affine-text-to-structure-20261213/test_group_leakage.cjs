@@ -13,6 +13,7 @@ function testAudit(actual,verifyText,audit,signature){
   check("exact population",report.rows===384&&report.semantic_signatures===192&&report.linked_groups===96);
   check("English→Ukrainian semantic duplication",report.splits.english_train_ukrainian_test.correct===192);
   check("deterministic five-fold row metrics",report.splits.five_fold_row_id.covered===332&&report.splits.five_fold_row_id.correct===332);
+  check("visible-prompt exact integer oracle",report.prompt_only_integer_oracle.correct===384);
   check("disjoint group fold no lookup coverage",report.splits.five_fold_group_id.covered===0);
   check("group-fold majority is not skill",report.splits.five_fold_group_id.correct===8);
   check("train-only evidence/no admission",report.safeguards.selected_training_pack==="unchanged"&&
@@ -45,7 +46,7 @@ function testAudit(actual,verifyText,audit,signature){
   check("report does not echo prompts, raw IDs or answers",
     !JSON.stringify(report).includes(en.prompt) && !JSON.stringify(report).includes(en.id) &&
     !Object.hasOwn(report,"rows_raw"));
-  return {passed,expected:15};
+  return {passed,expected:16};
 }
 const api={testAudit};
 if(typeof module==="object"&&module.exports)module.exports=api;
