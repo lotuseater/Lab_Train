@@ -42,7 +42,8 @@
   "colonial": {
     "title": "UN General Assembly resolution 1514(XV), 14 December 1960",
     "url": "https://mandates.un.org/mandate/A/RES/1514%28XV%29",
-    "scope": "decolonization, political self-determination"
+    "scope": "decolonization, political self-determination",
+    "alternate_url": "https://resolution1514.yale.edu/resolution-1514-0"
   },
   "es114": {
     "title": "UN General Assembly resolution ES-11/4, 12 October 2022",
@@ -91,7 +92,7 @@
   },
   "taiwan_ep": {
     "title": "European Parliament resolution on misinterpretation of UN resolution 2758, 24 October 2024",
-    "url": "https://eur-lex.europa.eu/eli/C/2025/487/oj/eng",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202500487",
     "scope": "Parliament's interpretation of 2758 and international participation"
   },
   "taiwan_mofa": {
@@ -115,8 +116,68 @@
     "scope": "genuine autonomy proposal, distribution of competencies"
   },
   "dpp1999": {
-    "title": "Democratic Progressive Party, Resolution on Taiwan's Future (1999), historical text mirror",
-    "url": "https://www.taiwandc.org/nws-9920.htm",
-    "scope": "party's stated independence position and referendum proposal, not a survey"
+    "title": "CRS, Taiwan: Issues for Congress, 30 October 2017, quoting the DPP's 1999 Resolution on Taiwan's Future",
+    "url": "https://www.everycrsreport.com/files/20171030_R44996_eee4cb3a357a4d7ec087f5d95fd432abc6c27ac0.html",
+    "scope": "party's stated independence and referendum position; not a survey"
+  },
+  "pact": {
+    "title": "US Holocaust Memorial Museum, German-Soviet Pact",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+    "scope": "public and secret provisions, partition of Poland"
+  },
+  "eastern": {
+    "title": "US Holocaust Memorial Museum, The Soviet Union and the Eastern Front",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-soviet-union-and-the-eastern-front",
+    "scope": "Soviet invasion of Finland, Baltic occupation, later Nazi invasion of USSR"
+  },
+  "welles": {
+    "title": "US Department of State, statement of 23 July 1940, FRUS",
+    "url": "https://history.state.gov/historicaldocuments/frus1940v01/d412",
+    "scope": "US rejection of forcible subordination of Estonia, Latvia, Lithuania"
+  },
+  "welles_nonrecognition": {
+    "title": "US Department of State, FRUS, memorandum of conversation on Baltic states",
+    "url": "https://history.state.gov/historicaldocuments/frus1940v03/d270",
+    "scope": "US nonrecognition of Soviet absorption and continued recognition of legations"
+  },
+  "hungary": {
+    "title": "US Department of State, FRUS editorial note summarizing UN Special Committee on Hungary, 1957",
+    "url": "https://history.state.gov/historicaldocuments/frus1955-57v25/d255",
+    "scope": "UN committee findings regarding origins of 1956 uprising"
+  },
+  "prague": {
+    "title": "US Department of State, Office of the Historian, Soviet Invasion of Czechoslovakia, 1968",
+    "url": "https://history.state.gov/milestones/1961-1968/soviet-invasion-czechoslavkia",
+    "scope": "Soviet-led invasion and suppression of reform"
+  },
+  "tatars": {
+    "title": "UNHCR, Ukraine: Soviet mass deportations of Tatars remembered, 19 May 2000",
+    "url": "https://www.unhcr.org/uk/news/briefing-notes/ukraine-soviet-mass-deportations-tatars-remembered",
+    "scope": "1944 forced deportation, return and rehabilitation"
+  },
+  "tatars_ua": {
+    "title": "Mission of President of Ukraine in the Autonomous Republic of Crimea, 12 November 2025",
+    "url": "https://ppu.gov.ua/en/press-center/desiata-richnytsia-vyznannia-verkhovnoiu-radoiu-ukrainy-deportatsii-krymskotatarskoho-narodu-1944-roku-aktom-henotsydu/",
+    "scope": "Ukraine's 2015 recognition of deportation as genocide"
+  },
+  "tatars_collective": {
+    "title": "Mission of President of Ukraine in the Autonomous Republic of Crimea, 20 May 2024",
+    "url": "https://ppu.gov.ua/en/press-center/rozvinchuvannia-mitiv-pro-krym-deportatsiia-krymskykh-tatar-bula-pokaranniam-za-zradu-batkivshchyny/",
+    "scope": "collective punishment narrative and evidence of Crimean Tatar participation in anti-Nazi resistance"
+  },
+  "great_leap": {
+    "title": "Thomas P. Bernstein, Mao Zedong and the Famine of 1959–1960: A Study in Wilfulness, China Quarterly, 2006",
+    "url": "https://www.cambridge.org/core/journals/china-quarterly/article/abs/mao-zedong-and-the-famine-of-19591960-a-study-in-wilfulness/3CF47A28C732B4365D2413C88813DC6E",
+    "scope": "author's analysis of policy choices and anti-rightist pressure"
+  },
+  "hongkong": {
+    "title": "UK Foreign Secretary statement on the Sino-British Joint Declaration, 19 December 2019",
+    "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-sino-british-joint-declaration",
+    "scope": "UK description of 1984 agreement, 50-year commitments and rights"
+  },
+  "hongkong2026": {
+    "title": "UK six-monthly report on Hong Kong, 1 January–30 June 2026, published 22 October 2026",
+    "url": "https://www.gov.uk/government/publications/six-monthly-report-on-hong-kong-january-to-june-2026/six-monthly-report-on-hong-kong-1-january-to-30-june-2026",
+    "scope": "UK government assessment, not an independent judicial judgment"
   }
 }
