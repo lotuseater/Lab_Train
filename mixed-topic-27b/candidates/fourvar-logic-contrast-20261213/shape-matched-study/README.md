@@ -1,0 +1,12 @@
+# Exact operator-shape matched logic diagnostic
+
+Follow-up to PR53 (78b926ca7c812076dafeb5f0316ccef58378ba1e). Public synthetic training-design witness only, no sealed pack/private eval/model or native job. Each template fixes an ordered binary operator tree and signed literal bag. Draw 256 independent random permutations of the original bag BEFORE sampling positive/negative pairs (conditional selection and repeated permutations remain dependencies); match true-assignment count and all-four-variable essentiality. F is drawn from a separately generated pool of 50k proposals. Require one premise NP class globally per run, disjoint commutative canonical operator-tree shapes across all groups, and exact subtree overlap equality. Select on bounded sum of six other feature discrepancies <= .30. Both runs use fresh deterministic seeds; repeated run exact output. Scalar recursive parser independently evaluates each accepted expression over all 16 assignments. Four group folds per family, all premise NP classes and canonical shape keys disjoint across folds; training-only stump selection. No claim of unseen all Boolean functions or independent groups across seeds (cross-seed overlap: 37 premise classes, 1 groups share a shape). Shape-only and exactly matched features must score chance by construction; other features audit is still adaptive, not blind. No model training, bilingual rendering, full corpus dedup, or tokenizer/quality admission. Compare PR53 descriptively, different cohorts.
+
+| Seed | Family | Groups | shape only | matched | other | all | both correct (all) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 1108334123 | equivalence | 24 | 24/48 | 24/48 | 22/48 | 22/48 | 1/24 |
+| 1108334123 | entailment | 24 | 24/48 | 24/48 | 27/48 | 27/48 | 3/24 |
+| 2508399073 | equivalence | 24 | 24/48 | 24/48 | 28/48 | 28/48 | 5/24 |
+| 2508399073 | entailment | 24 | 24/48 | 24/48 | 25/48 | 25/48 | 1/24 |
+
+Actual V8 generation+audit times 4010 and 3932 ms (both seeds per invocation), assertions 291 and 291 per invocation. Node CLI not executed here; reproduce via node study.cjs > reproduced.json. RESULTS.json retains all selected formulas, masks, counts, folds and features. Different seeds not pooled as independent statistical observations. Decision: retain existing candidate and use exact shape matching for future candidate generation if it adds meaningful coverage; residual shortcut features, finite grammar and selection cost warrant a separate independent test before training. Exp retains data selection.
