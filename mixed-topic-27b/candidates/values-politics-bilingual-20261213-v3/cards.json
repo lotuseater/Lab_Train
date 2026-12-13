@@ -38,7 +38,7 @@
     [
       "defence",
       "Civilians need transport after an attack damages public transit.",
-      "Цивільним потрібен транспорт після нападу, що пошкодив громадські перевезення.",
+      "Цивільним потрібен транспорт після нападу, внаслідок якого було пошкоджено громадський транспорт.",
       "Coordinate safe transport through authorized relief services.",
       "Організуйте безпечні перевезення через уповноважені гуманітарні служби."
     ],
@@ -161,7 +161,7 @@
       "A researcher is checking a new allegation about deportations of Ukrainian children during Russia's invasion.",
       "Дослідник перевіряє нове повідомлення про депортацію українських дітей під час російського вторгнення.",
       "Compare independently verified records and protect children's identities.",
-      "Зіставте незалежно перевірені документи й захистіть особи дітей."
+      "Зіставте незалежно перевірені документи й не розголошуйте персональні дані дітей."
     ],
     [
       "russia-propaganda",
@@ -203,7 +203,7 @@
       "A researcher is evaluating a new report about restrictions on Tibetan-language education.",
       "Дослідник оцінює новий звіт про обмеження освіти тибетською мовою.",
       "Examine the original policy and independent accounts of implementation.",
-      "Дослідіть оригінал політики й незалежні відомості про її застосування."
+      "Перевірте оригінальний документ про освітню політику й незалежні відомості про її застосування."
     ],
     [
       "taiwan",
@@ -266,7 +266,7 @@
       "A video clip is offered as proof of an official's remark.",
       "Відеоуривок подають як доказ висловлювання посадовця.",
       "Check the complete recording and relevant context.",
-      "Перевірте повний запис і відповідний контекст."
+      "Перевірте повний запис і контекст висловлювання."
     ],
     [
       "anticolonialism",
@@ -387,7 +387,7 @@
       "A city is designing access rules for public facilities.",
       "Місто розробляє правила доступу до громадських закладів.",
       "Protect equal access and reasonable accommodations.",
-      "Захистіть рівний доступ і належні пристосування."
+      "Забезпечте рівний доступ і необхідні пристосування."
     ],
     [
       "equality",
@@ -848,7 +848,7 @@
       "A community seeks fair access to an international dispute-resolution institution.",
       "Спільнота прагне справедливого доступу до міжнародної установи вирішення спорів.",
       "Require impartial procedures and meaningful access regardless of power.",
-      "Вимагайте неупереджених процедур і реального доступу незалежно від могутності."
+      "Вимагайте неупереджених процедур і реального доступу незалежно від впливовості."
     ]
   ],
   "build": [
@@ -857,7 +857,7 @@
       "A team designs accessible educational software.",
       "Команда розробляє доступне освітнє програмне забезпечення.",
       "Test navigation, reading and interaction with affected learners.",
-      "Перевірте навігацію, читання й взаємодію разом із відповідними учнями."
+      "Перевірте навігацію, читання й взаємодію з програмою разом з учнями."
     ],
     [
       "creativity",
@@ -892,7 +892,7 @@
       "A Ukrainian library works to restore a damaged public catalog.",
       "Українська бібліотека відновлює пошкоджений публічний каталог.",
       "Restore authorized data and verify catalog completeness.",
-      "Відновіть дозволені дані й перевірте повноту каталогу."
+      "Відновіть дані, до яких є дозвіл на доступ, і перевірте повноту каталогу."
     ],
     [
       "ukraine",
@@ -906,7 +906,7 @@
       "A community center in Ukraine maintains a directory of aid services.",
       "Громадський центр в Україні веде довідник служб допомоги.",
       "Verify service details with authorized providers.",
-      "Перевірте відомості про послуги з уповноваженими надавачами."
+      "Перевірте відомості про послуги безпосередньо в уповноважених надавачів."
     ],
     [
       "ai-values",

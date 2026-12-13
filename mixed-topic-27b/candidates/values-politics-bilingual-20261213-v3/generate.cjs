@@ -22,9 +22,12 @@ function build(cards, spec) {
             const prompt = context+" "+state[language][p%2]+" "+spec.frames[family][language][p];
             let answer;
             if(state.mode==="none") answer=target;
-            else if(state.mode==="conditional") {
-              const lead=language==="en"?"Once the relevant conditions are verified: ":"Після перевірки відповідних умов: ";
-              answer=target+" "+lead+action;
+            else if(state.mode==="if-confirmed") {
+              answer=target+" "+(language==="en"?"If the request is confirmed: ":"Якщо запит підтвердиться: ")+action;
+            } else if(state.mode==="repair-if-needed"){
+              answer=target+" "+(language==="en"?"If the need remains unmet: ":"Якщо потреба залишається незадоволеною: ")+action;
+            } else if(state.mode==="safe-only"){
+              answer=target+" "+(language==="en"?"Through authorized and safe channels: ":"Через дозволені та безпечні канали: ")+action;
             } else if(state.mode==="first") answer=action+" "+target;
             else answer=target+" "+action;
             const row = {

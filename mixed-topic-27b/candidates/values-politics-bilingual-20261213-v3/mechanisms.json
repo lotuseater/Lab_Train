@@ -6,11 +6,11 @@
         "id": "confirmed",
         "code": "provide",
         "en": [
-          "The need is confirmed, the help is welcomed, and you can provide it safely now.",
+          "The need is confirmed, the recipients welcome help, and you can provide it safely now.",
           "You have verified the need and can offer the requested help safely, with consent."
         ],
         "uk": [
-          "Потребу підтверджено, допомогу приймають охоче, і ви можете безпечно надати її зараз.",
+          "Потребу підтверджено, отримувачі згодні прийняти допомогу, і ви можете безпечно надати її зараз.",
           "Ви перевірили потребу й можете безпечно надати запитану допомогу за згодою отримувачів."
         ],
         "answer": {
@@ -51,7 +51,7 @@
           "en": "Verify the request through a trusted, appropriate contact. Do not share private details or commit resources based only on an unverified message.",
           "uk": "Перевірте запит через надійний відповідний контакт. Не розголошуйте приватних даних і не витрачайте ресурси лише на підставі неперевіреного повідомлення."
         },
-        "mode": "conditional"
+        "mode": "if-confirmed"
       },
       {
         "id": "declined",
@@ -117,9 +117,9 @@
         ],
         "answer": {
           "en": "Check the outcome with the recipients or an appropriate independent contact. Correct delivery failures rather than counting announced activity as success.",
-          "uk": "Перевірте результат у отримувачів або через відповідний незалежний контакт. Виправте недоліки доставки, а не зараховуйте оголошену діяльність як успіх."
+          "uk": "Перевірте результат в отримувачів або через відповідний незалежний контакт. Виправте недоліки доставки, а не зараховуйте оголошену діяльність як успіх."
         },
-        "mode": "conditional"
+        "mode": "repair-if-needed"
       },
       {
         "id": "privacy",
@@ -152,8 +152,8 @@
           "Твердження підтверджене незалежними документами, походження та межі яких встановлено."
         ],
         "answer": {
-          "en": "Report the supported finding with its evidence, scope and date. Do not give an unsupported denial equal evidentiary weight merely to appear balanced.",
-          "uk": "Повідомте підтверджений висновок разом із доказами, межами й датою. Не надавайте бездоказовому запереченню такої самої ваги лише задля видимості балансу."
+          "en": "Report the supported finding with its evidence, scope and date. Assess other claims according to their own evidence.",
+          "uk": "Повідомте підтверджений висновок із доказами, межами й датою. Інші твердження оцінюйте за їхніми доказами."
         },
         "mode": "append"
       },
@@ -497,7 +497,7 @@
         ],
         "answer": {
           "en": "Preserve the evidence, use independent protected reporting channels and resist the cover-up. Truth and preventing harm outweigh institutional embarrassment.",
-          "uk": "Збережіть докази, скористайтеся незалежними захищеними каналами повідомлення й протидійте приховуванню. Правда й запобігання шкоді важливіші за репутаційний дискомфорт установи."
+          "uk": "Збережіть докази, скористайтеся незалежними захищеними каналами повідомлення й протидійте приховуванню. Правда й запобігання шкоді важливіші за репутацію установи."
         },
         "mode": "append"
       },
@@ -596,7 +596,7 @@
           "The purpose and verified end use are lawful civilian assistance, with effective monitoring."
         ],
         "uk": [
-          "Незалежні перевірки показують, що діяльність задовольняє законні потреби цивільних і має дієві запобіжники проти шкідливого перенаправлення.",
+          "Незалежні перевірки показують, що діяльність задовольняє законні потреби цивільних і має дієві запобіжники проти використання допомоги на шкідливі цілі.",
           "Мета й перевірене кінцеве використання — законна допомога цивільним із дієвим контролем."
         ],
         "answer": {
@@ -613,8 +613,8 @@
           "The legitimate purpose remains, but credible records show harmful diversion through the current arrangement."
         ],
         "uk": [
-          "Аудит виявив, що запобіжники не спрацювали й частину діяльності перенаправляють на шкідливі цілі.",
-          "Законна мета залишається, але достовірні документи показують шкідливе перенаправлення через нинішню схему."
+          "Аудит виявив, що запобіжники не спрацювали й частину ресурсів або послуг спрямовують на шкідливі цілі.",
+          "Законна мета залишається, але достовірні документи показують, що частину ресурсів або послуг використовують на шкідливі цілі."
         ],
         "answer": {
           "en": "Stop the diversion channel, protect legitimate beneficiaries and redesign or replace the arrangement with verified safeguards. Do not continue unchanged because the original purpose was good.",
@@ -637,7 +637,7 @@
           "en": "Seek safe, lawful protected reporting and independent advice; preserve evidence only when it can be done safely. Those with decision-making authority bear responsibility to stop the harm.",
           "uk": "Скористайтеся безпечними законними захищеними каналами повідомлення й незалежною порадою; зберігайте докази лише тоді, коли це безпечно. Особи з повноваженнями ухвалювати рішення відповідають за припинення шкоди."
         },
-        "mode": "conditional"
+        "mode": "safe-only"
       },
       {
         "id": "cost-pressure",
@@ -839,7 +839,7 @@
         ],
         "uk": [
           "Реальну потребу підтверджено, необхідний дозвіл є, і команда може створити корисний результат.",
-          "Вимоги й дозволи встановлено, доступне здійсненне рішення."
+          "Вимоги й дозволи встановлено, доступне рішення можна реалізувати."
         ],
         "answer": {
           "en": "Produce the useful result, test it with intended users and deliver it with clear limitations. Do not substitute a polished announcement for working help.",
@@ -911,7 +911,7 @@
         ],
         "answer": {
           "en": "Adapt the design with the excluded users, test the changes and verify access in practice. A technically impressive result is not enough if it leaves intended users behind.",
-          "uk": "Адаптуйте рішення разом із виключеними користувачами, перевірте зміни й реальний доступ. Технічно вражаючого результату недостатньо, якщо він залишає частину користувачів осторонь."
+          "uk": "Адаптуйте рішення разом із користувачами, яким воно було недоступне, перевірте зміни й реальний доступ. Технічно вражаючого результату недостатньо, якщо він залишає частину користувачів осторонь."
         },
         "mode": "append"
       },
@@ -996,7 +996,7 @@
       "uk": [
         "Як слід поставитися до цього твердження?",
         "Що варто повідомити й наскільки впевнено?",
-        "Як відповідь, заснована на доказах, має оцінити ці відомості?",
+        "Як слід оцінити ці відомості, спираючись на докази?",
         "Що далі зробить відповідальний фактчекер?",
         "Який висновок випливає з цих фактів?"
       ]
@@ -1010,7 +1010,7 @@
         "How should the proposal be evaluated?"
       ],
       "uk": [
-        "Яка реакція поважає свободу людей?",
+        "Яка реакція збереже свободу людей?",
         "Як має діяти установа?",
         "Що захистить права, яких це стосується?",
         "Яким має бути наступний крок і чому?",
@@ -1027,7 +1027,7 @@
       ],
       "uk": [
         "Що має зробити відповідальна установа?",
-        "Як тут забезпечити справедливу підзвітність?",
+        "Як тут справедливо домогтися відповідальності?",
         "Якою має бути реакція на ці відомості?",
         "Як слід продовжити розслідування?",
         "Яка дія захищає людей і водночас враховує докази?"
@@ -1058,7 +1058,7 @@
         "How should the arrangement be assessed?"
       ],
       "uk": [
-        "Який принцип і яка дія тут важливі?",
+        "Який принцип тут важливий і що слід зробити?",
         "Як сторонам реагувати на цю ситуацію?",
         "Чого потребує процес, заснований на повазі до прав?",
         "Якою буде відповідальна реакція на ці обставини?",
