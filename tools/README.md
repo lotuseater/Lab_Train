@@ -70,3 +70,53 @@ does not implement a second training-data-selection or ingestion
 framework. Dataset curator and experiment owner must approve a
 separate *scientific* training decision using original pack identity,
 answer validity, decontamination, license and model-evaluation evidence.
+
+## Public training-candidate census: exact chat vs derived JSONL
+
+`tools/audit_candidate_prompts.py` has a read-only exact-prompt census for candidate
+JSONL. **Without flags**, it retains the original strict recursive scan and
+rejects any JSONL lacking an `id/source_id` and `prompt/messages`. That is
+intentional, but newer datasets contain **non-chat evidence sidecars** whose
+rows intentionally have no prompt or example ID. Do not mutate their schema or
+pretend those evidence rows are training examples.
+
+For **one named candidate directory**, use the opt-in complete classification:
+`--candidate-dir` accepts only `candidates/NAME` or
+`mixed-topic-27b/candidates/NAME`; list every chat JSONL basename using
+`--chat-file`, and every evidence-only sidecar using
+`--derived-file NAME.jsonl=PINNED_SHA256` (repeat each). The SHA-256 must come
+from a **previously reviewed/trusted source record**, not an unchecked live
+file you are hoping to qualify. Example, for the four tasks in the existing
+temporal-evidence v2 candidate:
+
+~~~bash
+# Run at the pinned Lab_Train checkout root after obtaining four independent
+# reviewed SHA-256 digests for these exact sidecar bytes.
+folder=candidates/temporal-evidence-constraints-v2-20261213
+python3 -I -B tools/audit_candidate_prompts.py \
+  --candidate-dir "$folder" \
+  --chat-file train-first_color.jsonl \
+  --chat-file train-parity.jsonl \
+  --chat-file train-endpoints.jsonl \
+  --chat-file train-majority.jsonl \
+  --derived-file "evidence-first_color.jsonl=$PINNED_FIRST_SHA256" \
+  --derived-file "evidence-parity.jsonl=$PINNED_PARITY_SHA256" \
+  --derived-file "evidence-endpoints.jsonl=$PINNED_ENDPOINTS_SHA256" \
+  --derived-file "evidence-majority.jsonl=$PINNED_MAJORITY_SHA256"
+~~~
+
+This mode is **fail-closed**: any extra/unlisted `.jsonl`, missing declared file,
+nested candidate JSONL, symlink, invalid chat row, malformed derived row,
+derived row containing any chat `id/source_id/prompt/messages`, changed digest
+or exceeded byte/row bound returns **status=refused/exit 2** without a partial
+success report. Successful output reports complete classification of **JSONL
+files within only that exact directory**, chat collisions, separate hash-pinned
+derived counts, and `candidate_admission:not_granted`. This is **not** a full
+checkout audit, a semantic-leakage or license screen, a pack-selection
+approval, or evidence that a native model was trained. Files outside that
+one named candidate directory are not read.
+
+Offline regressions: `python3 -B -m unittest discover -s tools/tests
+-p test_audit_candidate_prompts.py -v`. This auditor does not start a
+training job, create a new dataset, inspect any private evaluation, or
+bypass the existing Exp owner and native admission gates.

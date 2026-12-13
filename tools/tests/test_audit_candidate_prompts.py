@@ -95,4 +95,139 @@ class CandidateCensusTests(unittest.TestCase):
         with self.assertRaisesRegex(A.AuditError,'INVALID_ROW_ID'):A.audit(self.root)
         with self.assertRaisesRegex(A.AuditError,'ROOT_UNSAFE'):A.audit(self.root/'nonexistent')
 
+    def scoped(self):
+        chat='candidates/temporal-evidence-v2/train-endpoints.jsonl'
+        side='candidates/temporal-evidence-v2/evidence-endpoints.jsonl'
+        self.file(chat,[{'id':'te-000001-en','group_id':'te-000001',
+                         'messages':[{'role':'user','content':'What is observed?'},
+                                     {'role':'assistant','content':'unknown'}]}])
+        derived=self.file(side,[{'group_id':'te-000001',
+                                'source_ids':['te-000001-en'],'prefix':[{'worlds':2}]}])
+        import hashlib
+        sha=hashlib.sha256(derived.read_bytes()).hexdigest()
+        return chat,side,sha
+
+    def test_scoped_chat_and_hash_bound_nonchat_evidence(self):
+        chat,side,sha=self.scoped()
+        scope=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],['evidence-endpoints.jsonl='+sha])
+        r=A.audit(self.root,scope)
+        self.assertEqual((r['rows'],r['file_count'],r['derived_nonchat_rows'],
+                          r['classified_file_count'],r['all_jsonl_classified']), (1,1,1,2,True))
+        self.assertEqual(r['scope'],'complete_explicit_candidate_dir_inventory')
+        self.assertEqual([x['path'] for x in r['files']],[chat])
+        self.assertEqual([x['path'] for x in r['derived_nonchat_files']],[side])
+        self.assertNotIn('unknown',str(r['derived_nonchat_files']))
+        self.assertEqual(r['candidate_admission'],'not_granted')
+        self.assertEqual(A.main(['--root',str(self.root),'--candidate-dir',
+                                 'candidates/temporal-evidence-v2',
+                                 '--chat-file','train-endpoints.jsonl',
+                                 '--derived-file','evidence-endpoints.jsonl='+sha]),0)
+
+    def test_scope_remains_complete_and_rejects_extra_unknown_jsonl(self):
+        self.scoped()
+        self.file('candidates/temporal-evidence-v2/extra.jsonl',
+                  [{'id':'extra','prompt':'This cannot be silently skipped'}])
+        import hashlib
+        p=self.root/'candidates/temporal-evidence-v2/evidence-endpoints.jsonl'
+        sha=hashlib.sha256(p.read_bytes()).hexdigest()
+        scope=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],['evidence-endpoints.jsonl='+sha])
+        with self.assertRaisesRegex(A.AuditError,'UNCLASSIFIED_JSONL'):
+            A.audit(self.root,scope)
+
+    def test_derived_pin_mismatch_and_malformed_selected_chat(self):
+        self.scoped()
+        scope=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],['evidence-endpoints.jsonl='+'0'*64])
+        with self.assertRaisesRegex(A.AuditError,'DERIVED_SHA256_MISMATCH'):
+            A.audit(self.root,scope)
+        p=self.root/'candidates/temporal-evidence-v2/train-endpoints.jsonl'
+        p.write_text('{"group_id":"te-000001","prefix":[]}\n')
+        import hashlib
+        side=self.root/'candidates/temporal-evidence-v2/evidence-endpoints.jsonl'
+        valid=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],
+                              ['evidence-endpoints.jsonl='+hashlib.sha256(side.read_bytes()).hexdigest()])
+        with self.assertRaisesRegex(A.AuditError,'INVALID_ROW_ID'):
+            A.audit(self.root,valid)
+
+    def test_derived_cannot_mask_a_chat_row_or_lack_group(self):
+        chat,side,sha=self.scoped()
+        p=self.root/side
+        p.write_text('{"group_id":"te-000001","id":"chat-1","prompt":"hidden"}\n')
+        import hashlib
+        valid=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],
+                              ['evidence-endpoints.jsonl='+hashlib.sha256(p.read_bytes()).hexdigest()])
+        with self.assertRaisesRegex(A.AuditError,'DERIVED_NOT_NONCHAT'):
+            A.audit(self.root,valid)
+        p.write_text('{"source_ids":["te-000001-en"],"prefix":[]}\n')
+        valid=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],
+                              ['evidence-endpoints.jsonl='+hashlib.sha256(p.read_bytes()).hexdigest()])
+        with self.assertRaisesRegex(A.AuditError,'DERIVED_NOT_NONCHAT'):
+            A.audit(self.root,valid)
+
+    def test_scope_invalid_paths_duplicates_and_missing(self):
+        with self.assertRaisesRegex(A.AuditError,'INVALID_CANDIDATE_DIR'):
+            A.explicit_scope('../outside',['train.jsonl'],[])
+        for args in [(['train.jsonl','train.jsonl'],[]),
+                     (['train.jsonl'],['train.jsonl='+'a'*64]),
+                     (['../x.jsonl'],[])]:
+            with self.assertRaises(A.AuditError):
+                A.explicit_scope('candidates/x',args[0],args[1])
+        with self.assertRaisesRegex(A.AuditError,'SCOPE_REQUIRES_CANDIDATE_DIR'):
+            A.explicit_scope(None,['train.jsonl'],[])
+        with self.assertRaisesRegex(A.AuditError,'INVALID_SCOPE_COUNT'):
+            A.explicit_scope('candidates/x',[],[])
+        with self.assertRaisesRegex(A.AuditError,'CANDIDATE_DIR_MISSING'):
+            A.audit(self.root,A.explicit_scope('candidates/missing',['train.jsonl'],[]))
+        self.scoped()
+        with self.assertRaisesRegex(A.AuditError,'SELECTED_JSONL_MISSING'):
+            A.audit(self.root,A.explicit_scope('candidates/temporal-evidence-v2',
+                                              ['other.jsonl'],['evidence-endpoints.jsonl='+'0'*64]))
+
+    def test_scoped_symlink_nested_and_row_bound_refusals(self):
+        chat,side,sha=self.scoped()
+        scope=A.explicit_scope('candidates/temporal-evidence-v2',
+                              ['train-endpoints.jsonl'],['evidence-endpoints.jsonl='+sha])
+        folder=self.root/'candidates/temporal-evidence-v2'
+        (folder/'link.jsonl').symlink_to(folder/'train-endpoints.jsonl')
+        with self.assertRaisesRegex(A.AuditError,'SYMLINK_REFUSED'):
+            A.audit(self.root,scope)
+        (folder/'link.jsonl').unlink()
+        nested=folder/'nested';nested.mkdir()
+        self.file('candidates/temporal-evidence-v2/nested/surprise.jsonl',
+                  [{'id':'bad','prompt':'unexpected nested file'}])
+        with self.assertRaisesRegex(A.AuditError,'NESTED_JSONL_UNCLASSIFIED'):
+            A.audit(self.root,scope)
+        (nested/'surprise.jsonl').unlink();nested.rmdir()
+        with mock.patch.object(A,'MAX_ROWS',1):
+            with self.assertRaisesRegex(A.AuditError,'ROW_LIMIT'):
+                A.audit(self.root,scope)
+
+    def test_scope_preserves_legacy_no_flag_refusal(self):
+        self.scoped()
+        # A bare full checkout still refuses evidence as a candidate.
+        with self.assertRaisesRegex(A.AuditError,'INVALID_ROW_ID'):
+            A.audit(self.root)
+        x=A.explicit_scope(None,[],[])
+        self.assertIsNone(x)
+
+    def test_derived_bad_json_and_missing_final_newline_refuse(self):
+        self.scoped()
+        side=self.root/'candidates/temporal-evidence-v2/evidence-endpoints.jsonl'
+        import hashlib
+        for bad,reason in [('{"group_id":"ok","group_id":"other"}\n','DUPLICATE_JSON_KEY'),
+                           ('{"group_id":"ok"}','MISSING_FINAL_NEWLINE'),
+                           ('{"group_id":"ok","n":NaN}\n','NONFINITE_JSON')]:
+            side.write_text(bad)
+            pin=hashlib.sha256(side.read_bytes()).hexdigest()
+            scope=A.explicit_scope('candidates/temporal-evidence-v2',
+                                  ['train-endpoints.jsonl'],
+                                  ['evidence-endpoints.jsonl='+pin])
+            with self.assertRaisesRegex(A.AuditError,reason):
+                A.audit(self.root,scope)
+
 if __name__=='__main__':unittest.main(verbosity=2)
