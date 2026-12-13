@@ -1,0 +1,1668 @@
+{
+  "checks": 392442,
+  "rows": [
+    {
+      "K": 64,
+      "B": 128,
+      "N": 1024,
+      "mode": "uniform",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 2560,
+      "adaptiveSlots": 112,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1295,
+          "unknown": 2801
+        },
+        {
+          "total": 4096,
+          "known": 2826,
+          "unknown": 1270
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3089,
+            "correct": 3089,
+            "knownAnswered": 1081,
+            "unknownAnswered": 2008
+          },
+          {
+            "answered": 2353,
+            "correct": 2353,
+            "knownAnswered": 1512,
+            "unknownAnswered": 841
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3023,
+            "correct": 3023,
+            "knownAnswered": 1075,
+            "unknownAnswered": 1948
+          },
+          {
+            "answered": 2423,
+            "correct": 2423,
+            "knownAnswered": 1559,
+            "unknownAnswered": 864
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3338,
+            "correct": 3338,
+            "knownAnswered": 1148,
+            "unknownAnswered": 2190
+          },
+          {
+            "answered": 2783,
+            "correct": 2783,
+            "knownAnswered": 1832,
+            "unknownAnswered": 951
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13156,
+          "scored": 0,
+          "retained": 13156
+        },
+        "partition": {
+          "candidates": 13156,
+          "scored": 0,
+          "retained": 13156
+        },
+        "adaptive": {
+          "candidates": 13156,
+          "scored": 1385380,
+          "retained": 11344
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "N": 1024,
+      "mode": "aligned-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 2560,
+      "adaptiveSlots": 112,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1349,
+          "unknown": 2747
+        },
+        {
+          "total": 4096,
+          "known": 2739,
+          "unknown": 1357
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 2887,
+            "correct": 2887,
+            "knownAnswered": 1016,
+            "unknownAnswered": 1871
+          },
+          {
+            "answered": 2277,
+            "correct": 2277,
+            "knownAnswered": 1352,
+            "unknownAnswered": 925
+          }
+        ],
+        "partition": [
+          {
+            "answered": 1754,
+            "correct": 1754,
+            "knownAnswered": 495,
+            "unknownAnswered": 1259
+          },
+          {
+            "answered": 1598,
+            "correct": 1598,
+            "knownAnswered": 751,
+            "unknownAnswered": 847
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3085,
+            "correct": 3085,
+            "knownAnswered": 1093,
+            "unknownAnswered": 1992
+          },
+          {
+            "answered": 2504,
+            "correct": 2504,
+            "knownAnswered": 1533,
+            "unknownAnswered": 971
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13159,
+          "scored": 0,
+          "retained": 13159
+        },
+        "partition": {
+          "candidates": 13159,
+          "scored": 0,
+          "retained": 13159
+        },
+        "adaptive": {
+          "candidates": 13159,
+          "scored": 1385719,
+          "retained": 12766
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "N": 1024,
+      "mode": "opposed-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 2560,
+      "adaptiveSlots": 112,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 696,
+          "unknown": 3400
+        },
+        {
+          "total": 4096,
+          "known": 2127,
+          "unknown": 1969
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3679,
+            "correct": 3679,
+            "knownAnswered": 649,
+            "unknownAnswered": 3030
+          },
+          {
+            "answered": 3246,
+            "correct": 3246,
+            "knownAnswered": 1706,
+            "unknownAnswered": 1540
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3975,
+            "correct": 3975,
+            "knownAnswered": 667,
+            "unknownAnswered": 3308
+          },
+          {
+            "answered": 3843,
+            "correct": 3843,
+            "knownAnswered": 1982,
+            "unknownAnswered": 1861
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 4049,
+            "correct": 4049,
+            "knownAnswered": 686,
+            "unknownAnswered": 3363
+          },
+          {
+            "answered": 4006,
+            "correct": 4006,
+            "knownAnswered": 2058,
+            "unknownAnswered": 1948
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13080,
+          "scored": 0,
+          "retained": 13080
+        },
+        "partition": {
+          "candidates": 13080,
+          "scored": 0,
+          "retained": 13080
+        },
+        "adaptive": {
+          "candidates": 13080,
+          "scored": 1376792,
+          "retained": 12222
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "N": 1024,
+      "mode": "query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 2560,
+      "adaptiveSlots": 112,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1360,
+          "unknown": 2736
+        },
+        {
+          "total": 4096,
+          "known": 2222,
+          "unknown": 1874
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 2907,
+            "correct": 2907,
+            "knownAnswered": 1030,
+            "unknownAnswered": 1877
+          },
+          {
+            "answered": 3217,
+            "correct": 3217,
+            "knownAnswered": 1762,
+            "unknownAnswered": 1455
+          }
+        ],
+        "partition": [
+          {
+            "answered": 1718,
+            "correct": 1718,
+            "knownAnswered": 484,
+            "unknownAnswered": 1234
+          },
+          {
+            "answered": 3839,
+            "correct": 3839,
+            "knownAnswered": 2083,
+            "unknownAnswered": 1756
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3117,
+            "correct": 3117,
+            "knownAnswered": 1124,
+            "unknownAnswered": 1993
+          },
+          {
+            "answered": 3630,
+            "correct": 3630,
+            "knownAnswered": 2006,
+            "unknownAnswered": 1624
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13098,
+          "scored": 0,
+          "retained": 13098
+        },
+        "partition": {
+          "candidates": 13098,
+          "scored": 0,
+          "retained": 13098
+        },
+        "adaptive": {
+          "candidates": 13098,
+          "scored": 1378826,
+          "retained": 12814
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 128,
+      "N": 1024,
+      "mode": "write-query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 2560,
+      "adaptiveSlots": 112,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1367,
+          "unknown": 2729
+        },
+        {
+          "total": 4096,
+          "known": 2204,
+          "unknown": 1892
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 2885,
+            "correct": 2885,
+            "knownAnswered": 1027,
+            "unknownAnswered": 1858
+          },
+          {
+            "answered": 2588,
+            "correct": 2588,
+            "knownAnswered": 1402,
+            "unknownAnswered": 1186
+          }
+        ],
+        "partition": [
+          {
+            "answered": 1748,
+            "correct": 1748,
+            "knownAnswered": 501,
+            "unknownAnswered": 1247
+          },
+          {
+            "answered": 1604,
+            "correct": 1604,
+            "knownAnswered": 744,
+            "unknownAnswered": 860
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3102,
+            "correct": 3102,
+            "knownAnswered": 1126,
+            "unknownAnswered": 1976
+          },
+          {
+            "answered": 3242,
+            "correct": 3242,
+            "knownAnswered": 1656,
+            "unknownAnswered": 1586
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13077,
+          "scored": 0,
+          "retained": 13077
+        },
+        "partition": {
+          "candidates": 13077,
+          "scored": 0,
+          "retained": 13077
+        },
+        "adaptive": {
+          "candidates": 13077,
+          "scored": 1376453,
+          "retained": 12256
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "N": 1024,
+      "mode": "uniform",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4608,
+      "adaptiveSlots": 240,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1275,
+          "unknown": 2821
+        },
+        {
+          "total": 4096,
+          "known": 2776,
+          "unknown": 1320
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3854,
+            "correct": 3854,
+            "knownAnswered": 1275,
+            "unknownAnswered": 2579
+          },
+          {
+            "answered": 3148,
+            "correct": 3148,
+            "knownAnswered": 2097,
+            "unknownAnswered": 1051
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3668,
+            "correct": 3668,
+            "knownAnswered": 1217,
+            "unknownAnswered": 2451
+          },
+          {
+            "answered": 3081,
+            "correct": 3081,
+            "knownAnswered": 2036,
+            "unknownAnswered": 1045
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3901,
+            "correct": 3901,
+            "knownAnswered": 1254,
+            "unknownAnswered": 2647
+          },
+          {
+            "answered": 3526,
+            "correct": 3526,
+            "knownAnswered": 2336,
+            "unknownAnswered": 1190
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13041,
+          "scored": 0,
+          "retained": 13041
+        },
+        "partition": {
+          "candidates": 13041,
+          "scored": 0,
+          "retained": 13041
+        },
+        "adaptive": {
+          "candidates": 13041,
+          "scored": 2680161,
+          "retained": 12837
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "N": 1024,
+      "mode": "aligned-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4608,
+      "adaptiveSlots": 240,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1370,
+          "unknown": 2726
+        },
+        {
+          "total": 4096,
+          "known": 2745,
+          "unknown": 1351
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3769,
+            "correct": 3769,
+            "knownAnswered": 1370,
+            "unknownAnswered": 2399
+          },
+          {
+            "answered": 3191,
+            "correct": 3191,
+            "knownAnswered": 2042,
+            "unknownAnswered": 1149
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2036,
+            "correct": 2036,
+            "knownAnswered": 644,
+            "unknownAnswered": 1392
+          },
+          {
+            "answered": 1891,
+            "correct": 1891,
+            "knownAnswered": 986,
+            "unknownAnswered": 905
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3837,
+            "correct": 3837,
+            "knownAnswered": 1351,
+            "unknownAnswered": 2486
+          },
+          {
+            "answered": 3237,
+            "correct": 3237,
+            "knownAnswered": 2085,
+            "unknownAnswered": 1152
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13122,
+          "scored": 0,
+          "retained": 13122
+        },
+        "partition": {
+          "candidates": 13122,
+          "scored": 0,
+          "retained": 13122
+        },
+        "adaptive": {
+          "candidates": 13122,
+          "scored": 2699682,
+          "retained": 12962
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "N": 1024,
+      "mode": "opposed-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4608,
+      "adaptiveSlots": 240,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 634,
+          "unknown": 3462
+        },
+        {
+          "total": 4096,
+          "known": 1961,
+          "unknown": 2135
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 4009,
+            "correct": 4009,
+            "knownAnswered": 634,
+            "unknownAnswered": 3375
+          },
+          {
+            "answered": 3701,
+            "correct": 3701,
+            "knownAnswered": 1806,
+            "unknownAnswered": 1895
+          }
+        ],
+        "partition": [
+          {
+            "answered": 4029,
+            "correct": 4029,
+            "knownAnswered": 618,
+            "unknownAnswered": 3411
+          },
+          {
+            "answered": 4021,
+            "correct": 4021,
+            "knownAnswered": 1912,
+            "unknownAnswered": 2109
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 4078,
+            "correct": 4078,
+            "knownAnswered": 634,
+            "unknownAnswered": 3444
+          },
+          {
+            "answered": 4059,
+            "correct": 4059,
+            "knownAnswered": 1936,
+            "unknownAnswered": 2123
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13023,
+          "scored": 0,
+          "retained": 13023
+        },
+        "partition": {
+          "candidates": 13023,
+          "scored": 0,
+          "retained": 13023
+        },
+        "adaptive": {
+          "candidates": 13023,
+          "scored": 2675823,
+          "retained": 13023
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "N": 1024,
+      "mode": "query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4608,
+      "adaptiveSlots": 240,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1392,
+          "unknown": 2704
+        },
+        {
+          "total": 4096,
+          "known": 2194,
+          "unknown": 1902
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3772,
+            "correct": 3772,
+            "knownAnswered": 1392,
+            "unknownAnswered": 2380
+          },
+          {
+            "answered": 3683,
+            "correct": 3683,
+            "knownAnswered": 1996,
+            "unknownAnswered": 1687
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2103,
+            "correct": 2103,
+            "knownAnswered": 688,
+            "unknownAnswered": 1415
+          },
+          {
+            "answered": 4024,
+            "correct": 4024,
+            "knownAnswered": 2140,
+            "unknownAnswered": 1884
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3829,
+            "correct": 3829,
+            "knownAnswered": 1370,
+            "unknownAnswered": 2459
+          },
+          {
+            "answered": 3933,
+            "correct": 3933,
+            "knownAnswered": 2110,
+            "unknownAnswered": 1823
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13089,
+          "scored": 0,
+          "retained": 13089
+        },
+        "partition": {
+          "candidates": 13089,
+          "scored": 0,
+          "retained": 13089
+        },
+        "adaptive": {
+          "candidates": 13089,
+          "scored": 2691729,
+          "retained": 13037
+        }
+      }
+    },
+    {
+      "K": 64,
+      "B": 256,
+      "N": 1024,
+      "mode": "write-query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4608,
+      "adaptiveSlots": 240,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1360,
+          "unknown": 2736
+        },
+        {
+          "total": 4096,
+          "known": 2394,
+          "unknown": 1702
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3769,
+            "correct": 3769,
+            "knownAnswered": 1360,
+            "unknownAnswered": 2409
+          },
+          {
+            "answered": 3478,
+            "correct": 3478,
+            "knownAnswered": 2079,
+            "unknownAnswered": 1399
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2127,
+            "correct": 2127,
+            "knownAnswered": 689,
+            "unknownAnswered": 1438
+          },
+          {
+            "answered": 2002,
+            "correct": 2002,
+            "knownAnswered": 1031,
+            "unknownAnswered": 971
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3817,
+            "correct": 3817,
+            "knownAnswered": 1336,
+            "unknownAnswered": 2481
+          },
+          {
+            "answered": 3791,
+            "correct": 3791,
+            "knownAnswered": 2217,
+            "unknownAnswered": 1574
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13118,
+          "scored": 0,
+          "retained": 13118
+        },
+        "partition": {
+          "candidates": 13118,
+          "scored": 0,
+          "retained": 13118
+        },
+        "adaptive": {
+          "candidates": 13118,
+          "scored": 2698718,
+          "retained": 12811
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "N": 1024,
+      "mode": "uniform",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4096,
+      "adaptiveSlots": 64,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 795,
+          "unknown": 3301
+        },
+        {
+          "total": 4096,
+          "known": 2350,
+          "unknown": 1746
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3639,
+            "correct": 3639,
+            "knownAnswered": 748,
+            "unknownAnswered": 2891
+          },
+          {
+            "answered": 3135,
+            "correct": 3135,
+            "knownAnswered": 1827,
+            "unknownAnswered": 1308
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3549,
+            "correct": 3549,
+            "knownAnswered": 735,
+            "unknownAnswered": 2814
+          },
+          {
+            "answered": 3117,
+            "correct": 3117,
+            "knownAnswered": 1799,
+            "unknownAnswered": 1318
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3467,
+            "correct": 3467,
+            "knownAnswered": 720,
+            "unknownAnswered": 2747
+          },
+          {
+            "answered": 3011,
+            "correct": 3011,
+            "knownAnswered": 1743,
+            "unknownAnswered": 1268
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13191,
+          "scored": 0,
+          "retained": 13191
+        },
+        "partition": {
+          "candidates": 13191,
+          "scored": 0,
+          "retained": 13191
+        },
+        "adaptive": {
+          "candidates": 13191,
+          "scored": 824135,
+          "retained": 10412
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "N": 1024,
+      "mode": "aligned-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4096,
+      "adaptiveSlots": 64,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1191,
+          "unknown": 2905
+        },
+        {
+          "total": 4096,
+          "known": 2516,
+          "unknown": 1580
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3091,
+            "correct": 3091,
+            "knownAnswered": 936,
+            "unknownAnswered": 2155
+          },
+          {
+            "answered": 2471,
+            "correct": 2471,
+            "knownAnswered": 1288,
+            "unknownAnswered": 1183
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2377,
+            "correct": 2377,
+            "knownAnswered": 702,
+            "unknownAnswered": 1675
+          },
+          {
+            "answered": 2052,
+            "correct": 2052,
+            "knownAnswered": 947,
+            "unknownAnswered": 1105
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 2885,
+            "correct": 2885,
+            "knownAnswered": 859,
+            "unknownAnswered": 2026
+          },
+          {
+            "answered": 2456,
+            "correct": 2456,
+            "knownAnswered": 1286,
+            "unknownAnswered": 1170
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13092,
+          "scored": 0,
+          "retained": 13092
+        },
+        "partition": {
+          "candidates": 13092,
+          "scored": 0,
+          "retained": 13092
+        },
+        "adaptive": {
+          "candidates": 13092,
+          "scored": 817700,
+          "retained": 10094
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "N": 1024,
+      "mode": "opposed-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4096,
+      "adaptiveSlots": 64,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 246,
+          "unknown": 3850
+        },
+        {
+          "total": 4096,
+          "known": 956,
+          "unknown": 3140
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3951,
+            "correct": 3951,
+            "knownAnswered": 235,
+            "unknownAnswered": 3716
+          },
+          {
+            "answered": 3839,
+            "correct": 3839,
+            "knownAnswered": 893,
+            "unknownAnswered": 2946
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3838,
+            "correct": 3838,
+            "knownAnswered": 221,
+            "unknownAnswered": 3617
+          },
+          {
+            "answered": 3746,
+            "correct": 3746,
+            "knownAnswered": 860,
+            "unknownAnswered": 2886
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 4014,
+            "correct": 4014,
+            "knownAnswered": 233,
+            "unknownAnswered": 3781
+          },
+          {
+            "answered": 4013,
+            "correct": 4013,
+            "knownAnswered": 914,
+            "unknownAnswered": 3099
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13097,
+          "scored": 0,
+          "retained": 13097
+        },
+        "partition": {
+          "candidates": 13097,
+          "scored": 0,
+          "retained": 13097
+        },
+        "adaptive": {
+          "candidates": 13097,
+          "scored": 818025,
+          "retained": 8190
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "N": 1024,
+      "mode": "query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4096,
+      "adaptiveSlots": 64,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1192,
+          "unknown": 2904
+        },
+        {
+          "total": 4096,
+          "known": 937,
+          "unknown": 3159
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3097,
+            "correct": 3097,
+            "knownAnswered": 929,
+            "unknownAnswered": 2168
+          },
+          {
+            "answered": 3795,
+            "correct": 3795,
+            "knownAnswered": 852,
+            "unknownAnswered": 2943
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2372,
+            "correct": 2372,
+            "knownAnswered": 690,
+            "unknownAnswered": 1682
+          },
+          {
+            "answered": 3694,
+            "correct": 3694,
+            "knownAnswered": 807,
+            "unknownAnswered": 2887
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 2859,
+            "correct": 2859,
+            "knownAnswered": 834,
+            "unknownAnswered": 2025
+          },
+          {
+            "answered": 3911,
+            "correct": 3911,
+            "knownAnswered": 873,
+            "unknownAnswered": 3038
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13085,
+          "scored": 0,
+          "retained": 13085
+        },
+        "partition": {
+          "candidates": 13085,
+          "scored": 0,
+          "retained": 13085
+        },
+        "adaptive": {
+          "candidates": 13085,
+          "scored": 817245,
+          "retained": 9216
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 128,
+      "N": 1024,
+      "mode": "write-query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 4096,
+      "adaptiveSlots": 64,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1227,
+          "unknown": 2869
+        },
+        {
+          "total": 4096,
+          "known": 1654,
+          "unknown": 2442
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3088,
+            "correct": 3088,
+            "knownAnswered": 963,
+            "unknownAnswered": 2125
+          },
+          {
+            "answered": 2921,
+            "correct": 2921,
+            "knownAnswered": 1190,
+            "unknownAnswered": 1731
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2354,
+            "correct": 2354,
+            "knownAnswered": 725,
+            "unknownAnswered": 1629
+          },
+          {
+            "answered": 2258,
+            "correct": 2258,
+            "knownAnswered": 876,
+            "unknownAnswered": 1382
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 2885,
+            "correct": 2885,
+            "knownAnswered": 894,
+            "unknownAnswered": 1991
+          },
+          {
+            "answered": 3025,
+            "correct": 3025,
+            "knownAnswered": 1060,
+            "unknownAnswered": 1965
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13059,
+          "scored": 0,
+          "retained": 13059
+        },
+        "partition": {
+          "candidates": 13059,
+          "scored": 0,
+          "retained": 13059
+        },
+        "adaptive": {
+          "candidates": 13059,
+          "scored": 815555,
+          "retained": 9529
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "N": 1024,
+      "mode": "uniform",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 6144,
+      "adaptiveSlots": 192,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 767,
+          "unknown": 3329
+        },
+        {
+          "total": 4096,
+          "known": 2312,
+          "unknown": 1784
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3988,
+            "correct": 3988,
+            "knownAnswered": 767,
+            "unknownAnswered": 3221
+          },
+          {
+            "answered": 3625,
+            "correct": 3625,
+            "knownAnswered": 2107,
+            "unknownAnswered": 1518
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3723,
+            "correct": 3723,
+            "knownAnswered": 730,
+            "unknownAnswered": 2993
+          },
+          {
+            "answered": 3357,
+            "correct": 3357,
+            "knownAnswered": 1917,
+            "unknownAnswered": 1440
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3937,
+            "correct": 3937,
+            "knownAnswered": 752,
+            "unknownAnswered": 3185
+          },
+          {
+            "answered": 3594,
+            "correct": 3594,
+            "knownAnswered": 2047,
+            "unknownAnswered": 1547
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13136,
+          "scored": 0,
+          "retained": 13136
+        },
+        "partition": {
+          "candidates": 13136,
+          "scored": 0,
+          "retained": 13136
+        },
+        "adaptive": {
+          "candidates": 13136,
+          "scored": 2238800,
+          "retained": 12228
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "N": 1024,
+      "mode": "aligned-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 6144,
+      "adaptiveSlots": 192,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1188,
+          "unknown": 2908
+        },
+        {
+          "total": 4096,
+          "known": 2479,
+          "unknown": 1617
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3822,
+            "correct": 3822,
+            "knownAnswered": 1188,
+            "unknownAnswered": 2634
+          },
+          {
+            "answered": 3246,
+            "correct": 3246,
+            "knownAnswered": 1846,
+            "unknownAnswered": 1400
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2372,
+            "correct": 2372,
+            "knownAnswered": 675,
+            "unknownAnswered": 1697
+          },
+          {
+            "answered": 2085,
+            "correct": 2085,
+            "knownAnswered": 932,
+            "unknownAnswered": 1153
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3753,
+            "correct": 3753,
+            "knownAnswered": 1131,
+            "unknownAnswered": 2622
+          },
+          {
+            "answered": 3223,
+            "correct": 3223,
+            "knownAnswered": 1810,
+            "unknownAnswered": 1413
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13049,
+          "scored": 0,
+          "retained": 13049
+        },
+        "partition": {
+          "candidates": 13049,
+          "scored": 0,
+          "retained": 13049
+        },
+        "adaptive": {
+          "candidates": 13049,
+          "scored": 2222009,
+          "retained": 12808
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "N": 1024,
+      "mode": "opposed-hot",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 6144,
+      "adaptiveSlots": 192,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 265,
+          "unknown": 3831
+        },
+        {
+          "total": 4096,
+          "known": 913,
+          "unknown": 3183
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 4059,
+            "correct": 4059,
+            "knownAnswered": 265,
+            "unknownAnswered": 3794
+          },
+          {
+            "answered": 3959,
+            "correct": 3959,
+            "knownAnswered": 877,
+            "unknownAnswered": 3082
+          }
+        ],
+        "partition": [
+          {
+            "answered": 3992,
+            "correct": 3992,
+            "knownAnswered": 251,
+            "unknownAnswered": 3741
+          },
+          {
+            "answered": 3999,
+            "correct": 3999,
+            "knownAnswered": 872,
+            "unknownAnswered": 3127
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 4071,
+            "correct": 4071,
+            "knownAnswered": 264,
+            "unknownAnswered": 3807
+          },
+          {
+            "answered": 4068,
+            "correct": 4068,
+            "knownAnswered": 892,
+            "unknownAnswered": 3176
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13084,
+          "scored": 0,
+          "retained": 13084
+        },
+        "partition": {
+          "candidates": 13084,
+          "scored": 0,
+          "retained": 13084
+        },
+        "adaptive": {
+          "candidates": 13084,
+          "scored": 2228764,
+          "retained": 12759
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "N": 1024,
+      "mode": "query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 6144,
+      "adaptiveSlots": 192,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1247,
+          "unknown": 2849
+        },
+        {
+          "total": 4096,
+          "known": 1071,
+          "unknown": 3025
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3833,
+            "correct": 3833,
+            "knownAnswered": 1247,
+            "unknownAnswered": 2586
+          },
+          {
+            "answered": 3954,
+            "correct": 3954,
+            "knownAnswered": 1044,
+            "unknownAnswered": 2910
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2333,
+            "correct": 2333,
+            "knownAnswered": 703,
+            "unknownAnswered": 1630
+          },
+          {
+            "answered": 3980,
+            "correct": 3980,
+            "knownAnswered": 1018,
+            "unknownAnswered": 2962
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3729,
+            "correct": 3729,
+            "knownAnswered": 1184,
+            "unknownAnswered": 2545
+          },
+          {
+            "answered": 4040,
+            "correct": 4040,
+            "knownAnswered": 1046,
+            "unknownAnswered": 2994
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13124,
+          "scored": 0,
+          "retained": 13124
+        },
+        "partition": {
+          "candidates": 13124,
+          "scored": 0,
+          "retained": 13124
+        },
+        "adaptive": {
+          "candidates": 13124,
+          "scored": 2236484,
+          "retained": 12777
+        }
+      }
+    },
+    {
+      "K": 256,
+      "B": 256,
+      "N": 1024,
+      "mode": "write-query-shift",
+      "episodes": 16,
+      "queriesPerEpisode": 512,
+      "backingBytes": 6144,
+      "adaptiveSlots": 192,
+      "denominators": [
+        {
+          "total": 4096,
+          "known": 1181,
+          "unknown": 2915
+        },
+        {
+          "total": 4096,
+          "known": 1645,
+          "unknown": 2451
+        }
+      ],
+      "tallies": {
+        "fifo": [
+          {
+            "answered": 3846,
+            "correct": 3846,
+            "knownAnswered": 1181,
+            "unknownAnswered": 2665
+          },
+          {
+            "answered": 3737,
+            "correct": 3737,
+            "knownAnswered": 1553,
+            "unknownAnswered": 2184
+          }
+        ],
+        "partition": [
+          {
+            "answered": 2422,
+            "correct": 2422,
+            "knownAnswered": 708,
+            "unknownAnswered": 1714
+          },
+          {
+            "answered": 2345,
+            "correct": 2345,
+            "knownAnswered": 911,
+            "unknownAnswered": 1434
+          }
+        ],
+        "adaptive": [
+          {
+            "answered": 3739,
+            "correct": 3739,
+            "knownAnswered": 1101,
+            "unknownAnswered": 2638
+          },
+          {
+            "answered": 3828,
+            "correct": 3828,
+            "knownAnswered": 1442,
+            "unknownAnswered": 2386
+          }
+        ]
+      },
+      "costs": {
+        "fifo": {
+          "candidates": 13129,
+          "scored": 0,
+          "retained": 13129
+        },
+        "partition": {
+          "candidates": 13129,
+          "scored": 0,
+          "retained": 13129
+        },
+        "adaptive": {
+          "candidates": 13129,
+          "scored": 2237449,
+          "retained": 12707
+        }
+      }
+    }
+  ],
+  "score": "(1+decayed observed query count)*(1+min(interval length,256)/32)/(1+age/128); fixed prospectively, no tuning",
+  "memory": "FIFO/partition 8K+16B; adaptive 12K+16*(B-K/4), equal backing bytes; scalar overhead excluded",
+  "oracle": "forward replay through requested t; query arms have bounded arrays only"
+}
