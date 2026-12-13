@@ -1,0 +1,92 @@
+{
+  "status": "candidate_not_admitted",
+  "measurement_scope": "Exact pinned-source selection and verifier executed twice deterministically in isolated JavaScript. 26 source/data blob hashes independently recomputed, including patch-derived content. The Node filesystem/crypto CLI wrapper was not executed.",
+  "audited_legacy_values_rows": 4886,
+  "audited_legacy_cases": 587,
+  "audit": {
+    "prior_values_rows": 246,
+    "prior_values_cases": 123,
+    "generated_values_rows": 4640,
+    "generated_values_cases": 464,
+    "generated_values_cards": 58,
+    "replacement_rows": 116,
+    "fresh_rows": 66,
+    "output_rows": 428,
+    "output_cases": 214,
+    "output_groups": 180,
+    "edited_prior_cases": 41,
+    "prior_factual_cases_checked": 10,
+    "generated_rows_selected": 0,
+    "new_exact_overlap": 0,
+    "normalized_unique_prompts": 428,
+    "prior_review_dispositions": {
+      "edited": 41,
+      "retained_candidate": 73,
+      "retained_with_previous_correction": 9
+    },
+    "ledger_entries": 678,
+    "ledger_dispositions": {
+      "edited": 41,
+      "new_context_replacement": 58,
+      "new_distinct_case": 33,
+      "retained_candidate": 73,
+      "retained_with_previous_correction": 9,
+      "retired_template": 464
+    },
+    "output_cases_by_subtopic": {
+      "accountability": 2,
+      "ai-values": 15,
+      "corporate-responsibility": 1,
+      "creativity": 29,
+      "equality": 15,
+      "freedom": 27,
+      "genocide": 12,
+      "goodness": 51,
+      "priority": 5,
+      "privacy": 13,
+      "property": 6,
+      "truth": 38
+    },
+    "admission": "candidate_not_admitted"
+  },
+  "checks": {
+    "ledger_old_row_coverage": true,
+    "ledger_new_row_coverage": true,
+    "all_58_parent_cards": true,
+    "all_factual_records_have_sources": true,
+    "reversal_group": true,
+    "old_reversal_group": true,
+    "quantitative_safety_gap": true,
+    "survey_denominator": true,
+    "distinct_aid_outcomes": true,
+    "not_claiming_unsent_work": true,
+    "co_split_closure": true,
+    "creative_output_not_moralizing": true,
+    "property_rights": true,
+    "no_generated_rows": true
+  },
+  "negative": {
+    "missing_parent_replacement": "PASS rejected: new row count",
+    "unknown_parent": "PASS rejected: unmapped parent vp26f-help-01-en",
+    "missing_factual_review": "PASS rejected: factual review cardinality",
+    "unknown_correction": "PASS rejected: unknown correction unknown",
+    "missing_link_node": "PASS rejected: unknown link node unknown",
+    "duplicate_prompt": "PASS rejected: output count or duplicate",
+    "missing_bilingual_pair": "PASS rejected: bilingual pair mismatch vp26f-new-courage-friend",
+    "broken_source_reference": "PASS rejected: unresolved source unknown:source",
+    "generated_count_mismatch": "PASS rejected: prior or generated cardinality",
+    "non_values_input": "PASS rejected: invalid output vp26f-new-courage-friend-en"
+  },
+  "deterministic": true,
+  "verified_input_blobs": 26,
+  "measured_core_before_cli_only_change": "0080f7a88bd9722ae4bd6b829241883bd0e95042",
+  "final_core_with_verify_cli": "bfd6cd33bbaedadb490b99821b8498da1a77a18c",
+  "policy_blob": "075072254c45d520bba70871f5e57ffa1fd9eda8",
+  "verifier_blob": "ee4fa7920479c18c175574336a9ff183f96b7f97",
+  "limitations": [
+    "Coverage means an explicit disposition for each legacy case, not 4,886 independent human semantic judgments.",
+    "All ten existing factual Values case IDs were checked against cited sources; this is not independent professional legal or Ukrainian language review.",
+    "Exact string deduplication does not prove semantic uniqueness or private holdout disjointness.",
+    "No native model run, tokenizer/mask verification, rights clearance or pack admission."
+  ]
+}
