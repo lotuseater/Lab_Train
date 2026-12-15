@@ -7,7 +7,7 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 
 ## English–Ukrainian Values candidate
 
-The [applied Values revision](mixed-topic-27b/candidates/values-depth-20261213/applied-values-study/README.md) contains 1,142 cases in 786 groups, with 2,284 rows across the two languages. It is separate from the sealed training input below. To rebuild the full candidate in a new directory from this checkout, run
+The [active help and self-determination revision](mixed-topic-27b/candidates/values-depth-20261213/active-help-study/README.md) contains 1,180 cases in 795 groups, with 2,360 rows across the two languages. It includes a case-by-case review, 86 revised cases and 38 additions. It is separate from the sealed training input below. To rebuild the full candidate in a new directory from this checkout, run
 
 ```sh
 node mixed-topic-27b/candidates/values-depth-20261213/materialize-latest.cjs /tmp/values-en-uk

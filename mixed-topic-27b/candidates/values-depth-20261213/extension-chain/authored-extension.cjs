@@ -21,6 +21,19 @@ function reviewParent(parent,edits=[]){
  }
  return rows;
 }
+// Sources support the premises of a judgment. The policy recommendation
+// remains separate from any claim about what a source requires.
+function withSources(parent,policy){
+ const sources={...parent};
+ for(const [key,s] of Object.entries(policy.supplemental_sources??{})){
+  assert(/^[a-z0-9-]+:[a-z0-9-]+$/.test(key)&&!Object.hasOwn(parent,key),"invalid or existing source "+key);
+  assert(s&&typeof s.title==="string"&&s.title.trim()&&typeof s.scope==="string"&&s.scope.trim()&&
+    typeof s.url==="string"&&new URL(s.url).protocol==="https:","invalid source "+key);
+  assert(policy.normative_reviews?.some(v=>v.refs.includes(key)),"unused supplemental source "+key);
+  sources[key]=s;
+ }
+ return sources;
+}
 function extend(p,parent,sources,add){
  const e=p.expected;
  assert(p.schema==="lab.values-authored-extension-policy.v1"&&p.status==="candidate_not_admitted"&&typeof p.row_schema==="string"&&typeof p.id_prefix==="string"&&typeof p.source_family==="string"&&typeof p.selection_revision==="string","policy contract");
@@ -42,11 +55,21 @@ function extend(p,parent,sources,add){
   assert(item&&addedIds.has(item.case_id)&&!reviewed.has(item.case_id),"unknown or repeated factual review");
   assert(typeof item.source==="string"&&Object.hasOwn(sources,item.source)&&
    typeof item.locator==="string"&&item.locator.trim(),"missing factual source or locator");
-  reviewed.set(item.case_id,item.source);
+  reviewed.set(item.case_id,{kind:"factual",refs:[item.source]});
+ }
+ const normative=p.normative_reviews===undefined?[]:p.normative_reviews;
+ assert(Array.isArray(normative),"bad normative review registry");
+ for(const item of normative){
+  assert(item&&addedIds.has(item.case_id)&&!reviewed.has(item.case_id),"unknown or repeated normative review");
+  assert(Array.isArray(item.refs)&&item.refs.length>0&&new Set(item.refs).size===item.refs.length&&
+   item.refs.every(k=>typeof k==="string"&&Object.hasOwn(sources,k))&&
+   typeof item.locator==="string"&&item.locator.trim(),"missing normative source or locator");
+  reviewed.set(item.case_id,{kind:"normative",refs:item.refs});
  }
  for(const r of add){
-  const supported=reviewed.has(r.case_id)
-   ? r.kind==="factual"&&r.source_refs.length===1&&r.source_refs[0]===reviewed.get(r.case_id)
+  const spec=reviewed.get(r.case_id);
+  const supported=spec
+   ? r.kind===spec.kind&&JSON.stringify(r.source_refs)===JSON.stringify(spec.refs)
    : r.kind==="scenario"&&!r.source_refs.length;
   assert(supported,"mismatched factual review "+r.id);
   assert(r.schema===p.row_schema&&r.source_family===p.source_family&&r.origin==="independently_authored"&&r.variant==="primary"&&r.paraphrase_id===1&&r.split==="train_candidate"&&!r.original_group_id&&!oldCases.has(r.case_id)&&!oldGroups.has(r.group_id)&&r.case_id.startsWith(p.id_prefix)&&r.group_id.startsWith(p.id_prefix)&&r.id===r.case_id+"-"+r.language,"invalid addition "+r.id);
@@ -122,8 +145,22 @@ function verify(p,parent,sources,add,checkStage){
   edit("downgraded_translation",(_,row)=>{row.kind="scenario";row.source_refs=[];});
   edit("different_source",(_,row)=>{row.source_refs=[Object.keys(sources).find(s=>s!==row.source_refs[0])];});
  }
+ if(p.normative_reviews?.length){
+  const change=(key,mutate)=>tests.push([key,()=>{
+   const q=clone(p),x=clone(add),id=q.normative_reviews[0].case_id;
+   mutate(q.normative_reviews,x.find(r=>r.case_id===id&&r.language==="uk"));
+   return extend(q,parent,sources,x);
+  }]);
+  change("missing_normative_review",list=>list.shift());
+  change("duplicate_normative_review",list=>list.push(list[0]));
+  change("lost_premise_source",(_,row)=>row.source_refs.pop());
+  change("normative_as_fact",(_,row)=>{row.kind="factual";});
+  change("empty_normative_locator",list=>{list[0].locator="";});
+  if(Object.keys(p.supplemental_sources||{}).length)
+   tests.push(["source_overwrite",()=>withSources(sources,p)]);
+ }
  for(const [k,f] of tests){try{f();negative[k]="FAIL accepted";}catch(e){negative[k]="PASS rejected: "+e.message;}}
  assert(Object.values(negative).every(x=>x.startsWith("PASS")),"negative control failed "+JSON.stringify(negative));
  return {audit:a.audit,checks,negative,deterministic:true};
 }
-if(typeof module!=="undefined")module.exports={extend,verify,parse,jsonl,assert};
+if(typeof module!=="undefined")module.exports={extend,verify,parse,jsonl,assert,withSources};
