@@ -1,0 +1,588 @@
+{
+  "ordered_draws_sha256": "59b2dfe18cc6518400a2a034425870470ddb92ddab2fd0ef81cdde4525cd460a",
+  "total_draws": 59852,
+  "total_targets": 2522369,
+  "unique_ids": 59852,
+  "topics": {
+    "ukrainian": {
+      "weight": 290,
+      "available": 24747,
+      "draws": 17378,
+      "coverage": 0.702,
+      "targets": 421421,
+      "target_percent": 16.71,
+      "row_mean_weight_percent": 20.305,
+      "draws_at_checkpoint": [
+        1506,
+        2930,
+        4347,
+        5771,
+        7192,
+        8584,
+        10029,
+        11474,
+        12971,
+        14383,
+        15804,
+        17378
+      ],
+      "languages": {
+        "uk": 17378
+      }
+    },
+    "concise": {
+      "weight": 23,
+      "available": 1408,
+      "draws": 1388,
+      "coverage": 0.986,
+      "targets": 25397,
+      "target_percent": 1.01,
+      "row_mean_weight_percent": 1.285,
+      "draws_at_checkpoint": [
+        117,
+        239,
+        352,
+        461,
+        570,
+        698,
+        803,
+        904,
+        1019,
+        1139,
+        1244,
+        1388
+      ],
+      "languages": {
+        "uk": 692,
+        "en": 696
+      }
+    },
+    "cpp": {
+      "weight": 61,
+      "available": 3718,
+      "draws": 3680,
+      "coverage": 0.99,
+      "targets": 767085,
+      "target_percent": 30.41,
+      "row_mean_weight_percent": 21.331,
+      "draws_at_checkpoint": [
+        282,
+        578,
+        883,
+        1198,
+        1503,
+        1829,
+        2127,
+        2419,
+        2733,
+        3059,
+        3381,
+        3680
+      ],
+      "languages": {
+        "en": 3235,
+        "uk": 445
+      }
+    },
+    "software-engineering": {
+      "weight": 45,
+      "available": 2726,
+      "draws": 2726,
+      "coverage": 1.0,
+      "targets": 303462,
+      "target_percent": 12.03,
+      "row_mean_weight_percent": 13.347,
+      "draws_at_checkpoint": [
+        225,
+        479,
+        698,
+        943,
+        1171,
+        1392,
+        1627,
+        1845,
+        2081,
+        2290,
+        2529,
+        2726
+      ],
+      "languages": {
+        "en": 2147,
+        "uk": 579
+      },
+      "exhausted_by_step": 3562
+    },
+    "python": {
+      "weight": 21,
+      "available": 1290,
+      "draws": 1224,
+      "coverage": 0.949,
+      "targets": 74741,
+      "target_percent": 2.96,
+      "row_mean_weight_percent": 2.608,
+      "draws_at_checkpoint": [
+        108,
+        190,
+        282,
+        394,
+        500,
+        602,
+        710,
+        825,
+        918,
+        1018,
+        1110,
+        1224
+      ],
+      "languages": {
+        "en": 703,
+        "uk": 521
+      }
+    },
+    "mathematics": {
+      "weight": 65,
+      "available": 4008,
+      "draws": 3861,
+      "coverage": 0.963,
+      "targets": 87694,
+      "target_percent": 3.48,
+      "row_mean_weight_percent": 3.888,
+      "draws_at_checkpoint": [
+        304,
+        636,
+        973,
+        1305,
+        1612,
+        1932,
+        2218,
+        2551,
+        2886,
+        3212,
+        3509,
+        3861
+      ],
+      "languages": {
+        "uk": 1564,
+        "en": 2297
+      }
+    },
+    "physics": {
+      "weight": 31,
+      "available": 1900,
+      "draws": 1769,
+      "coverage": 0.931,
+      "targets": 68184,
+      "target_percent": 2.7,
+      "row_mean_weight_percent": 3.031,
+      "draws_at_checkpoint": [
+        159,
+        323,
+        466,
+        598,
+        741,
+        881,
+        1029,
+        1158,
+        1304,
+        1444,
+        1603,
+        1769
+      ],
+      "languages": {
+        "uk": 877,
+        "en": 892
+      }
+    },
+    "probability": {
+      "weight": 80,
+      "available": 22607,
+      "draws": 4705,
+      "coverage": 0.208,
+      "targets": 21704,
+      "target_percent": 0.86,
+      "row_mean_weight_percent": 1.469,
+      "draws_at_checkpoint": [
+        411,
+        775,
+        1147,
+        1575,
+        1943,
+        2357,
+        2753,
+        3115,
+        3511,
+        3913,
+        4286,
+        4705
+      ],
+      "languages": {
+        "uk": 571,
+        "en": 4134
+      }
+    },
+    "logic": {
+      "weight": 70,
+      "available": 20002,
+      "draws": 4253,
+      "coverage": 0.213,
+      "targets": 46739,
+      "target_percent": 1.85,
+      "row_mean_weight_percent": 2.69,
+      "draws_at_checkpoint": [
+        344,
+        689,
+        1043,
+        1389,
+        1740,
+        2107,
+        2477,
+        2843,
+        3207,
+        3559,
+        3898,
+        4253
+      ],
+      "languages": {
+        "uk": 453,
+        "en": 3800
+      }
+    },
+    "spatial": {
+      "weight": 50,
+      "available": 5896,
+      "draws": 2990,
+      "coverage": 0.507,
+      "targets": 15839,
+      "target_percent": 0.63,
+      "row_mean_weight_percent": 0.833,
+      "draws_at_checkpoint": [
+        258,
+        492,
+        737,
+        978,
+        1199,
+        1466,
+        1717,
+        1979,
+        2249,
+        2487,
+        2741,
+        2990
+      ],
+      "languages": {
+        "uk": 405,
+        "en": 2585
+      }
+    },
+    "machine-learning": {
+      "weight": 21,
+      "available": 1278,
+      "draws": 1278,
+      "coverage": 1.0,
+      "targets": 68259,
+      "target_percent": 2.71,
+      "row_mean_weight_percent": 2.921,
+      "draws_at_checkpoint": [
+        108,
+        205,
+        318,
+        436,
+        558,
+        649,
+        751,
+        859,
+        968,
+        1081,
+        1181,
+        1278
+      ],
+      "languages": {
+        "uk": 639,
+        "en": 639
+      },
+      "exhausted_by_step": 3512
+    },
+    "drone-navigation": {
+      "weight": 18,
+      "available": 1072,
+      "draws": 1072,
+      "coverage": 1.0,
+      "targets": 33446,
+      "target_percent": 1.33,
+      "row_mean_weight_percent": 1.563,
+      "draws_at_checkpoint": [
+        96,
+        190,
+        280,
+        362,
+        463,
+        541,
+        610,
+        705,
+        795,
+        886,
+        973,
+        1072
+      ],
+      "languages": {
+        "uk": 536,
+        "en": 536
+      },
+      "exhausted_by_step": 3579
+    },
+    "flight-simulation": {
+      "weight": 18,
+      "available": 1078,
+      "draws": 1078,
+      "coverage": 1.0,
+      "targets": 37176,
+      "target_percent": 1.47,
+      "row_mean_weight_percent": 1.655,
+      "draws_at_checkpoint": [
+        109,
+        200,
+        297,
+        399,
+        478,
+        555,
+        644,
+        725,
+        823,
+        928,
+        1016,
+        1078
+      ],
+      "languages": {
+        "uk": 539,
+        "en": 539
+      },
+      "exhausted_by_step": 3504
+    },
+    "practical-pc": {
+      "weight": 24,
+      "available": 1454,
+      "draws": 1419,
+      "coverage": 0.976,
+      "targets": 56877,
+      "target_percent": 2.25,
+      "row_mean_weight_percent": 2.475,
+      "draws_at_checkpoint": [
+        111,
+        225,
+        332,
+        454,
+        554,
+        690,
+        807,
+        915,
+        1035,
+        1151,
+        1279,
+        1419
+      ],
+      "languages": {
+        "uk": 706,
+        "en": 713
+      }
+    },
+    "english-evidence": {
+      "weight": 15,
+      "available": 916,
+      "draws": 913,
+      "coverage": 0.997,
+      "targets": 17026,
+      "target_percent": 0.68,
+      "row_mean_weight_percent": 0.901,
+      "draws_at_checkpoint": [
+        77,
+        141,
+        199,
+        297,
+        381,
+        465,
+        543,
+        617,
+        693,
+        772,
+        843,
+        913
+      ],
+      "languages": {
+        "en": 913
+      }
+    },
+    "recall": {
+      "weight": 15,
+      "available": 913,
+      "draws": 913,
+      "coverage": 1.0,
+      "targets": 3716,
+      "target_percent": 0.15,
+      "row_mean_weight_percent": 0.214,
+      "draws_at_checkpoint": [
+        102,
+        184,
+        251,
+        340,
+        405,
+        475,
+        559,
+        618,
+        697,
+        774,
+        861,
+        913
+      ],
+      "languages": {
+        "uk": 453,
+        "en": 460
+      },
+      "exhausted_by_step": 3507
+    },
+    "analysis": {
+      "weight": 15,
+      "available": 903,
+      "draws": 903,
+      "coverage": 1.0,
+      "targets": 21826,
+      "target_percent": 0.87,
+      "row_mean_weight_percent": 1.052,
+      "draws_at_checkpoint": [
+        89,
+        160,
+        243,
+        315,
+        382,
+        445,
+        522,
+        604,
+        692,
+        779,
+        848,
+        903
+      ],
+      "languages": {
+        "uk": 457,
+        "en": 446
+      },
+      "exhausted_by_step": 3549
+    },
+    "planning": {
+      "weight": 15,
+      "available": 902,
+      "draws": 874,
+      "coverage": 0.969,
+      "targets": 16633,
+      "target_percent": 0.66,
+      "row_mean_weight_percent": 0.85,
+      "draws_at_checkpoint": [
+        77,
+        147,
+        223,
+        293,
+        370,
+        453,
+        509,
+        575,
+        658,
+        725,
+        799,
+        874
+      ],
+      "languages": {
+        "uk": 435,
+        "en": 439
+      }
+    },
+    "tool-use": {
+      "weight": 15,
+      "available": 919,
+      "draws": 868,
+      "coverage": 0.945,
+      "targets": 11874,
+      "target_percent": 0.47,
+      "row_mean_weight_percent": 0.642,
+      "draws_at_checkpoint": [
+        73,
+        156,
+        223,
+        291,
+        375,
+        451,
+        532,
+        603,
+        664,
+        728,
+        800,
+        868
+      ],
+      "languages": {
+        "uk": 441,
+        "en": 427
+      }
+    },
+    "values": {
+      "weight": 88,
+      "available": 8176,
+      "draws": 5336,
+      "coverage": 0.653,
+      "targets": 335974,
+      "target_percent": 13.32,
+      "row_mean_weight_percent": 13.533,
+      "draws_at_checkpoint": [
+        431,
+        870,
+        1307,
+        1767,
+        2224,
+        2637,
+        3094,
+        3562,
+        3982,
+        4408,
+        4870,
+        5336
+      ],
+      "languages": {
+        "uk": 2653,
+        "en": 2683
+      },
+      "cases_drawn": 1022,
+      "cases_available": 1022,
+      "cases_both_languages": 990,
+      "max_case_draws": 8
+    },
+    "politics": {
+      "weight": 20,
+      "available": 1224,
+      "draws": 1224,
+      "coverage": 1.0,
+      "targets": 87296,
+      "target_percent": 3.46,
+      "row_mean_weight_percent": 3.408,
+      "draws_at_checkpoint": [
+        91,
+        197,
+        301,
+        404,
+        501,
+        588,
+        690,
+        789,
+        889,
+        994,
+        1100,
+        1224
+      ],
+      "languages": {
+        "uk": 612,
+        "en": 612
+      },
+      "exhausted_by_step": 3598,
+      "cases_drawn": 153,
+      "cases_available": 153,
+      "cases_both_languages": 153,
+      "max_case_draws": 8
+    }
+  }
+}
