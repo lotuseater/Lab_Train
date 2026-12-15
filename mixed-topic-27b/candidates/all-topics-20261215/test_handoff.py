@@ -1,0 +1,83 @@
+"""Offline integration test against the actual 21-topic release. No Lab or network writes."""
+from pathlib import Path
+import hashlib, os, shutil, subprocess, sys, tempfile
+
+HERE = Path(__file__).resolve().parent
+REL = HERE / 'release'
+NAME = 'edu27-multitopic-1215-s0'
+
+
+def test_handoff(lab):
+    if not __debug__:
+        raise RuntimeError('Assertions must be enabled')
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        home = root / 'home'
+        commands = home / '.local/bin'
+        commands.mkdir(parents=True)
+        store = home / 'store'
+        store.mkdir()
+        fake = root / 'lab'
+        manifest = Path('results/mixed-topic-27b/pack-1215/manifest.json')
+        reader = Path('tools/lab-jobs/blocks/kinds/direct27b/code/pack_input.py')
+        plan = fake / 'tools/lab-coord/plan/PLAN.tsv'
+        for file in [fake / manifest, fake / reader, plan]:
+            file.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(lab/reader,fake/reader)
+        shutil.copyfile(REL/'manifest.json',fake/manifest)
+        pin = hashlib.sha256((fake/manifest).read_bytes()).hexdigest()
+        plan.write_text('id\tkind\targs\n')
+        subprocess.run(['git','init','-q'],cwd=fake,check=True)
+        subprocess.run(['git','add',str(manifest)],cwd=fake,check=True)
+        subprocess.run(['git','-c','user.name=Test','-c','user.email=test@example.invalid',
+                        'commit','-qm','local test only'],cwd=fake,check=True)
+        (commands/'mc').write_text('''#!/bin/bash
+set -eu
+f="$HOME/store/$(basename "${!#}")"
+case "$1" in
+stat) if [[ ! -e "$f" ]]; then echo '{"error":{"cause":{"message":"Object does not exist"}}}'; exit 1; fi ;;
+cp) cp --no-clobber "$3" "$f";;
+cat) cat "$f";;
+*) exit 2;;
+esac
+''')
+        (commands/'labctl').write_text('#!/bin/bash\necho "$*" >> "$HOME/requests"\n')
+        for tool in commands.iterdir():
+            tool.chmod(0o700)
+        env = dict(HOME=str(home), PATH=str(commands)+':/usr/bin:/bin')
+        def run(folder,*argv,fail=None):
+            proc = subprocess.run([sys.executable,'-IB',folder/'handoff.py','--lab',fake,
+                                   '--sha256',pin,*argv],cwd=root,env=env,capture_output=True,text=True)
+            if fail:
+                assert proc.returncode and fail in proc.stderr, proc.stderr
+            else:
+                assert not proc.returncode,proc.stderr
+        pc=root/'pc'
+        (pc/'release').mkdir(parents=True)
+        for f in ['seal.py','weights.json','handoff.py']:
+            shutil.copyfile(HERE/f,pc/f)
+        for f in REL.glob('*.json'):
+            shutil.copyfile(f,pc/'release'/f.name)
+        submit=['--submit-published','--owner','test']
+        run(pc,*submit,fail='missing or unreadable')
+        assert not list(store.iterdir())
+        run(HERE,'--publish-only')
+        assert len(list(store.iterdir()))==5 and not (home/'requests').exists()
+        plan.write_text('id\tkind\targs\n'+NAME+'\tdirect27b\t{}\n')
+        run(pc,*submit,fail='same identity')
+        plan.write_text('id\tkind\targs\n')
+        (store/'manifest.json').write_text('invalid')
+        run(pc,*submit,fail='conflicting store')
+        assert (store/'manifest.json').read_text()=='invalid'
+        shutil.copyfile(REL/'manifest.json',store/'manifest.json')
+        run(pc,*submit)
+        run(pc,*submit,fail='prior submit attempt')
+        run(HERE,'--submit','--owner','test',fail='prior submit attempt')
+        requests=(home/'requests').read_text().splitlines()
+        assert len(requests)==1 and 'job submit '+NAME+' --kind direct27b' in requests[0]
+        assert pin in requests[0] and 'updates=3600' in requests[0]
+        print('PASS: split publication, readback, no local archive, conflict and replay checks')
+
+
+if __name__ == '__main__':
+    test_handoff(Path(sys.argv[1]).resolve())

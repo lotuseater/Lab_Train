@@ -6,6 +6,10 @@ imports release/manifest.json as results/mixed-topic-27b/pack-1215/manifest.json
 in the Lab repository via a reviewed commit. From the checkout run
   python3 -IB handoff.py --lab /path/to/Lab --sha256 MANIFEST_SHA256
 Add --submit --owner NAME to publish with full readback and submit once.
+For a split handoff use --publish-only on lab-cpu, followed by --submit-published
+--owner NAME on the single native coordinator after the publication succeeded.
+The second stage streams all objects, never unpacks or uploads, and shares the
+same attempt journal and PLAN checks as --submit.
 Only an authorized native operator should use --submit. On uncertainty read
 the original job with labctl job result edu27-multitopic-1215-s0.
 """
@@ -93,7 +97,7 @@ def unpack(root):
     return packed
 
 
-def verify(lab, release, root, pin):
+def verify_metadata(lab, release, root, pin):
     for name in ("manifest.json", "planned-draws.json", "ft-format-checks.json"):
         stage(release, root, name)
     manifest = root / "manifest.json"
@@ -115,6 +119,15 @@ def verify(lab, release, root, pin):
                   for topic in topics), "release data or schedule differs")
     for name in ("planned-draws.json", "ft-format-checks.json"):
         check(seal.digest(root / name) == doc["receipts"][name], "receipt mismatch")
+    return doc
+
+
+def verify(lab, release, root, pin):
+    doc = verify_metadata(lab, release, root, pin)
+    pack = doc["pack"]
+    topics = doc["plan"]["topics"].split(",")
+    raw = pack[seal.TRAIN]
+    reader = load_module("pack_input", lab / "tools/lab-jobs/blocks/kinds/direct27b/code/pack_input.py")
     stage(release, root, seal.ARCHIVE)
     if (release / seal.TRAIN).is_file():
         stage(release, root, seal.TRAIN)
@@ -162,6 +175,7 @@ def published(root, doc, pin):
         stat = subprocess.run([mc, "stat", "--json", remote], stdout=subprocess.PIPE,
                               stderr=subprocess.STDOUT, timeout=60)
         if stat.returncode:
+            check(root is not None, f"missing or unreadable published object {name}")
             # Reuses the CPU publisher's strict absence check, SHA verification and remote readback.
             seal.publish(root, prefix, {name: digest})
         else:
@@ -190,10 +204,10 @@ def ready(lab, pin, attempt):
     check(seal.digest(lab / MANIFEST) == pin, "Lab working manifest differs")
     committed = subprocess.check_output(["git", "show", "HEAD:" + MANIFEST], cwd=lab)
     check(sha256(committed).hexdigest() == pin, "import the pinned manifest in the Lab commit first")
-    rows = (lab / PLAN).read_text().splitlines()
-    check(rows and rows[0].startswith("id\tkind\t"), "cannot verify Lab PLAN")
-    check(not any(row.split("\t", 1)[0] == NAME or pin in row for row in rows),
-          "same identity or pack already in PLAN, reconcile original job")
+    with (lab / PLAN).open(encoding="utf-8") as rows:
+        check(rows.readline().startswith("id\tkind\t"), "cannot verify Lab PLAN")
+        check(not any(row.split("\t", 1)[0] == NAME or pin in row for row in rows),
+              "same identity or pack already in PLAN, reconcile original job")
 
 
 def main():
@@ -201,14 +215,22 @@ def main():
     parser.add_argument("--lab", type=Path, required=True)
     parser.add_argument("--sha256", required=True)
     parser.add_argument("--owner")
-    parser.add_argument("--submit", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--submit", action="store_true")
+    mode.add_argument("--publish-only", action="store_true")
+    mode.add_argument("--submit-published", action="store_true")
     args = parser.parse_args()
     lab, pin = args.lab.resolve(), args.sha256
     check(re.fullmatch("[a-f0-9]{64}", pin), "manifest SHA256 required")
     with tempfile.TemporaryDirectory(prefix="edu27-1215-") as tmp:
         root = Path(tmp)
-        doc = verify(lab, HERE / "release", root, pin)
-        if not args.submit:
+        inspect = verify_metadata if args.submit_published else verify
+        doc = inspect(lab, HERE / "release", root, pin)
+        if args.publish_only:
+            published(root, doc, pin)
+            print("published and read back", pin, "no submission")
+            return
+        if not (args.submit or args.submit_published):
             print("verification only")
             return
         check(args.owner and re.fullmatch("[A-Za-z0-9_.:-]+", args.owner), "native owner required")
@@ -219,7 +241,7 @@ def main():
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             ready(lab, pin, attempt)
             command = submit_args(doc, pin, args.owner)
-            published(root, doc, pin)
+            published(None if args.submit_published else root, doc, pin)
             ready(lab, pin, attempt)
             with attempt.open("x") as out:
                 json.dump({"job": NAME, "manifest": pin, "command": command}, out)
