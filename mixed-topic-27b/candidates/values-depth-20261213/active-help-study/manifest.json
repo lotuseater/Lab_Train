@@ -1,0 +1,71 @@
+{
+  "schema": "lab.values-authored-extension-manifest.v1",
+  "stage_id": "active-help-20261215",
+  "status": "candidate_not_admitted",
+  "dataset": "values-active-help-20261215",
+  "parent": "values-applied-values-20261215",
+  "new_rows": 76,
+  "new_cases": 38,
+  "new_local_groups": 23,
+  "output_rows": 2360,
+  "output_cases": 1180,
+  "output_groups": 795,
+  "output_values_git_blob_sha1": "7ac74394843905071008ea536003f4804fd1d7c4",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "611ddad12f7bb567ad5ef793746f771fa9628d1b",
+      "bytes": 4535,
+      "role": "provenance"
+    },
+    {
+      "path": "policy.json",
+      "git_blob_sha1": "4de7033da24668a5e8a4252c5f0eec4c42a57451",
+      "bytes": 179890,
+      "role": "provenance"
+    },
+    {
+      "path": "checks.cjs",
+      "git_blob_sha1": "727d92979c8f06e9d9bb472f993e7f72c9e428ea",
+      "bytes": 4607,
+      "role": "provenance"
+    },
+    {
+      "path": "audit-results.json",
+      "git_blob_sha1": "7b7130c17b0d98b011e531049a3cb39fd8a61079",
+      "bytes": 5058,
+      "role": "provenance"
+    },
+    {
+      "path": "review/cases-0001-0300.tsv",
+      "git_blob_sha1": "99a13f2ba81e636c3b080610d07e5d50c492daff",
+      "bytes": 44815,
+      "role": "provenance"
+    },
+    {
+      "path": "review/cases-0301-0600.tsv",
+      "git_blob_sha1": "30c1a33fc389556d6ab8e65cd314792b3678405f",
+      "bytes": 39195,
+      "role": "provenance"
+    },
+    {
+      "path": "review/cases-0601-0900.tsv",
+      "git_blob_sha1": "5c168ad4b3f2aef7200489d1b58d15c1ca87dd7d",
+      "bytes": 39086,
+      "role": "provenance"
+    },
+    {
+      "path": "review/cases-0901-1180.tsv",
+      "git_blob_sha1": "d1569e8f956c1206f8c5e6d0737658bb867952b3",
+      "bytes": 40167,
+      "role": "provenance"
+    },
+    {
+      "path": "train/active-help.jsonl",
+      "git_blob_sha1": "676b62024e7a5b6dc1bf2c41f0499f7891cd861f",
+      "bytes": 95509,
+      "rows": 76,
+      "role": "training"
+    }
+  ]
+}

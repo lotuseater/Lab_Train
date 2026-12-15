@@ -1,7 +1,7 @@
 "use strict";
 // Read-only input chain, output exclusively into a new directory. Paths are local and pinned.
 const fs=require("fs"),path=require("path"),crypto=require("crypto");
-const {extend,verify,parse,jsonl,assert}=require("./authored-extension.cjs");
+const {extend,verify,parse,jsonl,assert,withSources}=require("./authored-extension.cjs");
 const depth=path.resolve(__dirname,"..");
 const blob=b=>crypto.createHash("sha1").update(Buffer.from("blob "+b.length+"\0")).update(b).digest("hex");
 const sha=s=>crypto.createHash("sha256").update(s).digest("hex");
@@ -34,9 +34,11 @@ function run(parentDir,outRoot){
   const p=JSON.parse(files.get("policy.json"));
   assert(p.stage_id===s.id&&p.expected.output_rows===m.output_rows&&p.expected.output_cases===m.output_cases,"manifest policy mismatch");
   const parent=parse(pinned(path.join(parentDir,"values.jsonl"),p.parent.values_jsonl_git_blob_sha1));
-  const sources=JSON.parse(pinned(path.join(parentDir,"sources.json"),p.parent.sources_json_git_blob_sha1));
+  const sources=withSources(JSON.parse(pinned(path.join(parentDir,"sources.json"),p.parent.sources_json_git_blob_sha1)),p);
   assert(Array.isArray(p.inputs)&&p.inputs.length>0&&new Set(p.inputs.map(x=>x.path)).size===p.inputs.length,"input registry");
   const add=p.inputs.flatMap(x=>{assert(files.has(x.path),"unmanifested input "+x.path);const r=parse(pinned(within(dir,x.path),x.git_blob_sha1));assert(r.length===x.rows,"shard rows");return r;});
+  if(p.review_files!==undefined)
+   assert(Array.isArray(p.review_files)&&p.review_files.length>0&&p.review_files.every(f=>files.has(f)),"unmanifested review file");
   const check=require(within(dir,"checks.cjs")).checks;assert(typeof check==="function","missing stage checks");
   const evidence=verify(p,parent,sources,add,check),a=extend(p,parent,sources,add),data=jsonl(a.rows),src=JSON.stringify(sources,null,2)+"\n";
   const outputBlob=blob(Buffer.from(data,"utf8"));
