@@ -1,0 +1,304 @@
+{
+  "check": {
+    "rows": 1472,
+    "sha256": "dcf7dad0b2d61c0d895f68bf0e6d5eafe35c4df66f105e92c2bea9678c3d1f34",
+    "topics": {
+      "analysis": 57,
+      "concise": 128,
+      "cpp": 64,
+      "drone-navigation": 80,
+      "english-evidence": 44,
+      "flight-simulation": 74,
+      "logic": 45,
+      "machine-learning": 82,
+      "mathematics": 94,
+      "physics": 52,
+      "planning": 58,
+      "politics": 24,
+      "practical-pc": 82,
+      "probability": 44,
+      "python": 54,
+      "recall": 47,
+      "software-engineering": 52,
+      "spatial": 8,
+      "tool-use": 41,
+      "ukrainian": 6,
+      "values": 336
+    }
+  },
+  "groups": 91406,
+  "normalized_prompts": 108609,
+  "parent_audit": {
+    "legacy_values_superseded": 228,
+    "parent": 102021,
+    "revised_cpp": 108,
+    "revised_logic": 2939,
+    "revised_mathematics": 1436,
+    "revised_physics": 672,
+    "revised_probability": 14532,
+    "software_excluded": 5650,
+    "uk_exclude_closed_book_pending": 104,
+    "uk_exclude_contact_or_link": 2,
+    "uk_exclude_discussion_review": 12,
+    "uk_exclude_edit_length_shift": 56,
+    "uk_exclude_edit_typography_or_language": 1861,
+    "uk_exclude_explicit_word_limit": 745,
+    "uk_exclude_identity_subsample": 4185,
+    "uk_exclude_invented_dialogue": 551,
+    "uk_exclude_long_discussion": 880,
+    "uk_exclude_long_for_short_answer": 292,
+    "uk_exclude_long_or_multiline_edit": 1539,
+    "uk_exclude_numerals_changed": 38,
+    "uk_exclude_other_stock_status": 1873,
+    "uk_exclude_partial_word_or_number": 140,
+    "uk_exclude_possible_fragment": 1334,
+    "uk_exclude_rewrite_status": 2757,
+    "uk_exclude_span_typography_or_link": 10,
+    "uk_exclude_stock_preamble": 337,
+    "worked_targets": 816
+  },
+  "parent_sha256": "f1c3fe528b318957499b55764a0b74897fc9c38a127311763e8dc3b8b7710d0f",
+  "schema": "lab.education-selection.1215.v1",
+  "source_counts": {
+    "analysis": {
+      "skills.py": 903
+    },
+    "concise": {
+      "concise.py": 1408
+    },
+    "cpp": {
+      "cpp-contract": 896,
+      "data/ft/code-v2/train/concepts.jsonl": 273,
+      "data/ft/code/train/fix-pairs.jsonl": 2131,
+      "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op13-clean419/op13-clean419/out/rows419.jsonl": 418
+    },
+    "drone-navigation": {
+      "flight.py": 1072
+    },
+    "english-evidence": {
+      "skills.py": 916
+    },
+    "flight-simulation": {
+      "flight.py": 1078
+    },
+    "logic": {
+      "reason-mix-ids/2b-writer-1203/train.jsonl": 18511,
+      "results/math-train-20261111/data/L1/train.jsonl": 112,
+      "results/math-train-20261111/data/L2/train.jsonl": 112,
+      "results/math-train-20261111/data/L3/train.jsonl": 16,
+      "results/math-train-20261111/data/L4/train.jsonl": 112,
+      "results/math-train-20261111/data/L5/train.jsonl": 112,
+      "results/math-train-20261111/data/L6/train.jsonl": 112,
+      "skills.py": 915
+    },
+    "machine-learning": {
+      "science.py": 1278
+    },
+    "mathematics": {
+      "reason-mix-ids/2b-writer-1203/train.jsonl": 2086,
+      "results/math-train-20261111/data/A1/train.jsonl": 96,
+      "results/math-train-20261111/data/G1/train.jsonl": 96,
+      "results/math-train-20261111/data/M1/train.jsonl": 96,
+      "results/math-train-20261111/data/M2/train.jsonl": 96,
+      "results/math-train-20261111/data/M3/train.jsonl": 96,
+      "results/math-train-20261111/data/M4/train.jsonl": 96,
+      "science.py": 1346
+    },
+    "physics": {
+      "results/coordinator-20261114/newhope-joint-reuse-r5/symbolic.rows.jsonl": 672,
+      "science.py": 1228
+    },
+    "planning": {
+      "skills.py": 902
+    },
+    "politics": {
+      "values-10x": 1224
+    },
+    "practical-pc": {
+      "pc.py": 1454
+    },
+    "probability": {
+      "chance.py": 596,
+      "reason-mix-ids/2b-writer-1203/train.jsonl": 21403,
+      "results/math-train-20261111/data/P1/train.jsonl": 112,
+      "results/math-train-20261111/data/P2/train.jsonl": 112,
+      "results/math-train-20261111/data/P3/train.jsonl": 112,
+      "results/math-train-20261111/data/P4/train.jsonl": 112,
+      "results/math-train-20261111/data/P5/train.jsonl": 112,
+      "results/math-train-20261111/data/P6/train.jsonl": 48
+    },
+    "python": {
+      "pc.py": 1098,
+      "results/coordinator-20261114/cpp-larger-fallback-prep-r1/pod-receipts/op06-python-tranche/out/rows-python.jsonl": 173,
+      "results/mixed-topic-27b/datagen-1129/py-cpython-r1/run/20261129T140418Z/py-cpython-r1.rows.jsonl": 19
+    },
+    "recall": {
+      "skills.py": 913
+    },
+    "software-engineering": {
+      "data/ft/code-v2-real/train/watcher-real.jsonl": 761,
+      "data/ft/code-v2/train/watcher-format.jsonl": 294,
+      "data/ft/hf-cpp-staging/filtered-v2/issue-fix.jsonl": 571,
+      "pc.py": 1100
+    },
+    "spatial": {
+      "flight.py": 184,
+      "results/coordinator-20261114/mixed-rerun-r1/eval-sets-r2/train/spatial-train.items.jsonl": 4368,
+      "results/coordinator-20261114/takeover-20261121/programming-next/multitopic-books-inclusion/spatial-pack-r1/spatial.rows.jsonl": 1248,
+      "results/math-train-20261111/data/S1/train.jsonl": 96
+    },
+    "tool-use": {
+      "skills.py": 919
+    },
+    "ukrainian": {
+      "data/ft/uk-tasks/train/extractive.jsonl": 10329,
+      "data/ft/uk/instruction.jsonl": 9026,
+      "data/ft/uk/packed-gec-L2048-v2": 5288,
+      "uk-authored": 104
+    },
+    "values": {
+      "values-10x": 8176
+    }
+  },
+  "status": "assembled_not_native_receipt",
+  "train": {
+    "rows": 107137,
+    "sha256": "9c1d5eda74f47f1d7180ea0ef8ca153e0b8c9f48c8e6c0c1472205710a8e378c",
+    "topics": {
+      "analysis": 903,
+      "concise": 1408,
+      "cpp": 3718,
+      "drone-navigation": 1072,
+      "english-evidence": 916,
+      "flight-simulation": 1078,
+      "logic": 20002,
+      "machine-learning": 1278,
+      "mathematics": 4008,
+      "physics": 1900,
+      "planning": 902,
+      "politics": 1224,
+      "practical-pc": 1454,
+      "probability": 22607,
+      "python": 1290,
+      "recall": 913,
+      "software-engineering": 2726,
+      "spatial": 5896,
+      "tool-use": 919,
+      "ukrainian": 24747,
+      "values": 8176
+    }
+  },
+  "train_languages": {
+    "analysis": {
+      "en": 446,
+      "uk": 457
+    },
+    "concise": {
+      "en": 704,
+      "uk": 704
+    },
+    "cpp": {
+      "en": 3269,
+      "uk": 449
+    },
+    "drone-navigation": {
+      "en": 536,
+      "uk": 536
+    },
+    "english-evidence": {
+      "en": 916
+    },
+    "flight-simulation": {
+      "en": 539,
+      "uk": 539
+    },
+    "logic": {
+      "en": 17985,
+      "uk": 2017
+    },
+    "machine-learning": {
+      "en": 639,
+      "uk": 639
+    },
+    "mathematics": {
+      "en": 2388,
+      "uk": 1620
+    },
+    "physics": {
+      "en": 950,
+      "uk": 950
+    },
+    "planning": {
+      "en": 455,
+      "uk": 447
+    },
+    "politics": {
+      "en": 612,
+      "uk": 612
+    },
+    "practical-pc": {
+      "en": 727,
+      "uk": 727
+    },
+    "probability": {
+      "en": 19881,
+      "uk": 2726
+    },
+    "python": {
+      "en": 741,
+      "uk": 549
+    },
+    "recall": {
+      "en": 460,
+      "uk": 453
+    },
+    "software-engineering": {
+      "en": 2147,
+      "uk": 579
+    },
+    "spatial": {
+      "en": 5132,
+      "uk": 764
+    },
+    "tool-use": {
+      "en": 453,
+      "uk": 466
+    },
+    "ukrainian": {
+      "uk": 24747
+    },
+    "values": {
+      "en": 4088,
+      "uk": 4088
+    }
+  },
+  "values_cases": {
+    "check": 45,
+    "train": 1175
+  },
+  "values_export_sha256": "eb4575f8fa22dd092e61b754696cc4181a662bfa36ebb72fef86ae84ba13c3fb",
+  "weights": {
+    "analysis": 15,
+    "concise": 23,
+    "cpp": 61,
+    "drone-navigation": 18,
+    "english-evidence": 15,
+    "flight-simulation": 18,
+    "logic": 70,
+    "machine-learning": 21,
+    "mathematics": 65,
+    "physics": 31,
+    "planning": 15,
+    "politics": 20,
+    "practical-pc": 24,
+    "probability": 80,
+    "python": 21,
+    "recall": 15,
+    "software-engineering": 45,
+    "spatial": 50,
+    "tool-use": 15,
+    "ukrainian": 290,
+    "values": 88
+  },
+  "worked_sha256": "53f009ee9b127288a57160686573716b155418de19f040948ad58a40f6d2f392"
+}
