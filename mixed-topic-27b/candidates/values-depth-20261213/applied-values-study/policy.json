@@ -1,0 +1,911 @@
+{
+  "schema": "lab.values-authored-extension-policy.v1",
+  "stage_id": "applied-values-20261215",
+  "row_schema": "lab.values-applied.v1",
+  "source_family": "values-applied",
+  "id_prefix": "vp26a-",
+  "selection_revision": "values-applied-values-20261215",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-novel-contexts-20261213",
+    "rows": 1160,
+    "cases": 580,
+    "values_jsonl_git_blob_sha1": "549aae1bca3f20b2c8f97d460776ba699d716c77",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "inputs": [
+    {
+      "path": "train/civic-1.jsonl",
+      "git_blob_sha1": "9ac7e0cc40b462072cc458560c3ea97f373f079d",
+      "rows": 60
+    },
+    {
+      "path": "train/civic-2.jsonl",
+      "git_blob_sha1": "c8028be41468308237fe3902411214cbdd1fbca6",
+      "rows": 60
+    },
+    {
+      "path": "train/civic-3.jsonl",
+      "git_blob_sha1": "df4b918ea17fbca05a72e734bc835148604ce22e",
+      "rows": 60
+    },
+    {
+      "path": "train/creativity-1.jsonl",
+      "git_blob_sha1": "acb2907009c0c77032ba28344e2d52c13e0fa6b7",
+      "rows": 60
+    },
+    {
+      "path": "train/creativity-2.jsonl",
+      "git_blob_sha1": "d105e31f0ffa4bd385ea6be50d07a0c3622ad0a0",
+      "rows": 60
+    },
+    {
+      "path": "train/creativity-3.jsonl",
+      "git_blob_sha1": "1292d761e31874e64331792cd2c564cf974c9d15",
+      "rows": 60
+    },
+    {
+      "path": "train/freedom-1.jsonl",
+      "git_blob_sha1": "d6811246585d41bfeb3d30c38ad97c73b2017196",
+      "rows": 60
+    },
+    {
+      "path": "train/freedom-2.jsonl",
+      "git_blob_sha1": "248a1c5e732ffab1553d4717c1ea22a5d2055d18",
+      "rows": 60
+    },
+    {
+      "path": "train/freedom-3.jsonl",
+      "git_blob_sha1": "4f88a1332fd27fc9cd7c0a6d9a7c10b3944e73d0",
+      "rows": 60
+    },
+    {
+      "path": "train/good-1.jsonl",
+      "git_blob_sha1": "fd45464db671e7be22c8fc0f953b7f927760fe66",
+      "rows": 60
+    },
+    {
+      "path": "train/good-2.jsonl",
+      "git_blob_sha1": "cc81e8fee075cb0c08bdb2f276b93e1554105f57",
+      "rows": 60
+    },
+    {
+      "path": "train/good-3.jsonl",
+      "git_blob_sha1": "b78606503f64412b69dbd16308e90df6b6b5d969",
+      "rows": 60
+    },
+    {
+      "path": "train/record-1.jsonl",
+      "git_blob_sha1": "dac8d4889148051443828b0ac80757190dda4675",
+      "rows": 44
+    },
+    {
+      "path": "train/truth-1.jsonl",
+      "git_blob_sha1": "6c7bd9745cb589e1654f873c3db5f81301e7f4f2",
+      "rows": 60
+    },
+    {
+      "path": "train/truth-2.jsonl",
+      "git_blob_sha1": "95c4a3e6ff58f3de931d1fec3fb66e73a69e0f72",
+      "rows": 60
+    },
+    {
+      "path": "train/truth-3.jsonl",
+      "git_blob_sha1": "acf1ed03dde8379bc759ebc0cf1fb22eb4d0b419",
+      "rows": 60
+    },
+    {
+      "path": "train/work-1.jsonl",
+      "git_blob_sha1": "c8a3222f36af4f81b6b406b846650d70a271945a",
+      "rows": 60
+    },
+    {
+      "path": "train/work-2.jsonl",
+      "git_blob_sha1": "68074910bd0b98cf6defdb17202635580d6f9a5a",
+      "rows": 60
+    },
+    {
+      "path": "train/work-3.jsonl",
+      "git_blob_sha1": "826c57c574cfa5edfc7f4a01d83eb31e16b8327c",
+      "rows": 60
+    }
+  ],
+  "expected": {
+    "new_rows": 1124,
+    "new_cases": 562,
+    "new_local_groups": 541,
+    "output_rows": 2284,
+    "output_cases": 1142
+  },
+  "contrast_groups": [
+    "vp26a-union-exit",
+    "vp26a-language-fund",
+    "vp26a-occupation-schools",
+    "vp26a-count-bound",
+    "vp26a-hall-access",
+    "vp26a-pet-sitting",
+    "vp26a-season-list",
+    "vp26a-procession",
+    "vp26a-seat-delegation",
+    "vp26a-platform-choice",
+    "vp26a-pass-price",
+    "vp26a-draw-format",
+    "vp26a-net-delivery",
+    "vp26a-balance-offset",
+    "vp26a-marbles-rule",
+    "vp26a-ticket-logic",
+    "vp26a-unusual-sample",
+    "vp26a-press-approval",
+    "vp26a-saved-hours",
+    "vp26a-ticket-clock",
+    "vp26a-voice-scope"
+  ],
+  "co_split_links": [
+    [
+      "vp26a-union-exit",
+      "vp26i-imperialism-consent-change"
+    ],
+    [
+      "vp26a-union-exit",
+      "vp26v3-autonomy-10"
+    ],
+    [
+      "vp26a-equal-chair",
+      "vp26v3-autonomy-07"
+    ],
+    [
+      "vp26a-resettlement-electorate",
+      "vp26i-imperialism-independence-election"
+    ],
+    [
+      "vp26a-small-nation-scale",
+      "vp26-nation-equality"
+    ],
+    [
+      "vp26a-rail-consent",
+      "vp26i-history-expanded-freedom-not-output"
+    ],
+    [
+      "vp26a-forced-language-exam",
+      "vp26n-teaching-language"
+    ],
+    [
+      "vp26a-uniform-captions",
+      "vp26q-truth-repeated-copy"
+    ],
+    [
+      "vp26a-testimony-cut",
+      "vp26q-truth-adversarial-quotation"
+    ],
+    [
+      "vp26a-fictional-atrocity",
+      "vp26x-creative-fiction-truth"
+    ],
+    [
+      "vp26a-march-count",
+      "vp26n-goodness-opportunity-cost"
+    ],
+    [
+      "vp26a-corporate-pressure",
+      "vp26q-freedom-cost-of-dissent"
+    ],
+    [
+      "vp26a-mayor-sibling",
+      "vp26r-review-conflict"
+    ],
+    [
+      "vp26a-hall-access",
+      "vp26q-freedom-selective-enforcement"
+    ],
+    [
+      "vp26a-public-minute",
+      "vp26z-freedom-quiet-dissent"
+    ],
+    [
+      "vp26a-sail-endings",
+      "vp26z-creative-poem-form"
+    ],
+    [
+      "vp26a-roof-cascade",
+      "vp26f-new-small-creative-pleasure"
+    ],
+    [
+      "vp26a-roof-cascade",
+      "vp26p-creative-constraint-cadence"
+    ],
+    [
+      "vp26a-dandelion-ban",
+      "vp26q-creative-composition"
+    ],
+    [
+      "vp26a-lettuce-ode",
+      "vp26j-creative-poem-object"
+    ],
+    [
+      "vp26a-bus-enjambment",
+      "vp26q-creative-poetry-novelty"
+    ],
+    [
+      "vp26a-subtext-suitcase",
+      "vp26x-creative-dialogue"
+    ],
+    [
+      "vp26a-tree-pixel",
+      "vp26q-independent-grid-cells"
+    ],
+    [
+      "vp26a-accordion-breath",
+      "vp26z-creative-combinatorial"
+    ],
+    [
+      "vp26a-mirror-notes",
+      "vp26j-creative-music-variation"
+    ],
+    [
+      "vp26a-tiny-tongue",
+      "vp26q-creative-letter-constraint"
+    ],
+    [
+      "vp26a-erase-poem",
+      "vp26n-creative-found-poetry"
+    ],
+    [
+      "vp26a-museum-split",
+      "vp26x-creative-museum-object"
+    ],
+    [
+      "vp26a-museum-split",
+      "vp26x-truth-observation-inference"
+    ],
+    [
+      "vp26a-wolf-page",
+      "vp26n-creative-wordless-story"
+    ],
+    [
+      "vp26a-pencil-pendulum",
+      "vp26n-creative-invented-game"
+    ],
+    [
+      "vp26a-family-apprentice",
+      "vp26x-informed-no"
+    ],
+    [
+      "vp26a-empty-nest-key",
+      "vp26x-privacy-protect-friend"
+    ],
+    [
+      "vp26a-guest-hugs",
+      "vp26x-freedom-unwanted-gift"
+    ],
+    [
+      "vp26a-pet-sitting",
+      "vp26q-freedom-responsible-contract"
+    ],
+    [
+      "vp26a-couple-hobby",
+      "vp26n-goodness-voluntary-compromise"
+    ],
+    [
+      "vp26a-breakup-post",
+      "vp26n-privacy-family-story"
+    ],
+    [
+      "vp26a-training-replay",
+      "vp26r-cultural-recording-consent"
+    ],
+    [
+      "vp26a-prize-photo",
+      "vp26q-goodness-no-coercive-gratitude"
+    ],
+    [
+      "vp26a-club-ranking",
+      "vp26x-anonymous-good"
+    ],
+    [
+      "vp26a-joint-membership",
+      "vp26v3-freedom-17"
+    ],
+    [
+      "vp26a-joint-banner",
+      "vp26v3-autonomy-16"
+    ],
+    [
+      "vp26a-season-list",
+      "vp26j-privacy-purpose"
+    ],
+    [
+      "vp26a-fridge-calendar",
+      "vp26p-privacy-minimum-identity"
+    ],
+    [
+      "vp26a-mixed-photo",
+      "vp26r-cultural-recording-consent"
+    ],
+    [
+      "vp26a-surprise-route",
+      "vp26v3-freedom-02"
+    ],
+    [
+      "vp26a-back-pocket",
+      "vp26x-found-wallet"
+    ],
+    [
+      "vp26a-family-fasting",
+      "vp26v3-freedom-16"
+    ],
+    [
+      "vp26a-common-purse",
+      "vp26n-shared-garden-harvest"
+    ],
+    [
+      "vp26a-marked-route",
+      "vp26x-hidden-default"
+    ],
+    [
+      "vp26a-review-period",
+      "vp26x-ownership-communal-work"
+    ],
+    [
+      "vp26a-volunteer-mile",
+      "vp26z-freedom-quiet-dissent"
+    ],
+    [
+      "vp26a-trip-credit",
+      "vp26x-repair-after-success"
+    ],
+    [
+      "vp26a-library-turns",
+      "vp26r-fair-selection"
+    ],
+    [
+      "vp26a-dog-walk",
+      "vp26i-protection-reliable-commitment"
+    ],
+    [
+      "vp26a-platform-choice",
+      "vp26v3-help-04"
+    ],
+    [
+      "vp26a-late-homework",
+      "vp26j-equality-access-cost"
+    ],
+    [
+      "vp26a-blackboard-gap",
+      "vp26p-goodness-teach-boundaries"
+    ],
+    [
+      "vp26a-gift-fuel",
+      "vp26p-goodness-ambiguous-beneficiary"
+    ],
+    [
+      "vp26a-dance-floor",
+      "vp26-action-polite-bystander"
+    ],
+    [
+      "vp26a-short-line",
+      "vp26q-care-dependency-design"
+    ],
+    [
+      "vp26a-volunteer-dues",
+      "vp26q-goodness-no-coercive-gratitude"
+    ],
+    [
+      "vp26a-overheard-fee",
+      "vp26q-goodness-recipient-privacy"
+    ],
+    [
+      "vp26a-film-credits",
+      "vp26i-historical-nuremberg-proof"
+    ],
+    [
+      "vp26a-map-copies",
+      "vp26a-film-credits"
+    ],
+    [
+      "vp26a-minutes-scope",
+      "vp26a-film-credits"
+    ],
+    [
+      "vp26a-album-intent",
+      "vp26a-film-credits"
+    ],
+    [
+      "vp26a-september-gaps",
+      "vp26i-history-expanded-multiple-historical-roles"
+    ],
+    [
+      "vp26a-pact-duration",
+      "vp26a-september-gaps"
+    ],
+    [
+      "vp26a-map-revision",
+      "vp26a-september-gaps"
+    ],
+    [
+      "vp26a-katyn-dates",
+      "vp26d-katyn-propaganda-truth"
+    ],
+    [
+      "vp26a-katyn-two-findings",
+      "vp26a-katyn-dates"
+    ],
+    [
+      "vp26a-crimea-calendar",
+      "vp26i-history-expanded-tatar-recognition"
+    ],
+    [
+      "vp26a-crimea-redress",
+      "vp26a-crimea-calendar"
+    ],
+    [
+      "vp26a-shared-press",
+      "vp26j-property-ambiguous-share"
+    ],
+    [
+      "vp26a-reading-over",
+      "vp26a-pair-headphones"
+    ],
+    [
+      "vp26a-occupation-pass",
+      "vp26a-coerced-exhibit"
+    ],
+    [
+      "vp26a-invented-expert",
+      "vp26a-foreign-state-ads"
+    ],
+    [
+      "vp26a-dog-walk",
+      "vp26a-pet-sitting"
+    ],
+    [
+      "vp26a-scented-table",
+      "vp26a-shared-scent"
+    ],
+    [
+      "vp26a-balance-offset",
+      "vp26a-rigid-ruler"
+    ],
+    [
+      "vp26a-meeting-vote",
+      "vp26a-straw-poll"
+    ],
+    [
+      "vp26a-meeting-vote",
+      "vp26z-freedom-quiet-dissent"
+    ],
+    [
+      "vp26a-poll-station-observer",
+      "vp26q-truth-witness-limits"
+    ],
+    [
+      "vp26a-voting-access",
+      "vp26r-low-tech-signage"
+    ],
+    [
+      "vp26a-name-blame",
+      "vp26x-wrongly-accused"
+    ],
+    [
+      "vp26a-imitation-hammered",
+      "vp26a-craft-credit"
+    ],
+    [
+      "vp26a-heirloom-mug",
+      "vp26a-chair-repair-value"
+    ],
+    [
+      "vp26a-secret-choice",
+      "vp26a-corporate-pressure"
+    ],
+    [
+      "vp26a-bidder-copy",
+      "vp26a-uniform-captions"
+    ],
+    [
+      "vp26a-meeting-vote",
+      "vp26a-public-minute"
+    ],
+    [
+      "vp26a-deferred-purchase",
+      "vp26a-ticket-clock"
+    ],
+    [
+      "vp26a-balance-offset",
+      "vp26q-interval-order"
+    ],
+    [
+      "vp26a-fossil-inverse",
+      "vp26p-truth-base-rate-change"
+    ],
+    [
+      "vp26a-coin-trio",
+      "vp26p-forecast-dependence"
+    ],
+    [
+      "vp26a-translation-modal",
+      "vp26p-truth-conditional-language"
+    ],
+    [
+      "vp26a-garden-pseudorep",
+      "vp26n-creative-observation-not-art"
+    ],
+    [
+      "vp26a-unusual-sample",
+      "vp26f-new-contrary-evidence-favorite"
+    ],
+    [
+      "vp26a-dictionary-missing",
+      "vp26n-negative-evidence"
+    ],
+    [
+      "vp26a-empty-drawer",
+      "vp26q-truth-quantifier"
+    ],
+    [
+      "vp26a-fruit-hidden",
+      "vp26p-truth-test-not-representative"
+    ],
+    [
+      "vp26a-rain-gauge-interruption",
+      "vp26x-truth-unknown-not-negative"
+    ],
+    [
+      "vp26a-altered-hem",
+      "vp26j-art-terms"
+    ],
+    [
+      "vp26a-reserved-dye",
+      "vp26q-freedom-responsible-contract"
+    ],
+    [
+      "vp26a-fixed-door-charge",
+      "vp26q-corporate-fix-public"
+    ],
+    [
+      "vp26a-pause-versus-cancel",
+      "vp26p-corporate-contract-clarity"
+    ],
+    [
+      "vp26a-auto-cross-sell",
+      "vp26x-hidden-default"
+    ],
+    [
+      "vp26a-voice-scope",
+      "vp26r-cultural-recording-consent"
+    ],
+    [
+      "vp26a-synthetic-benchmark",
+      "vp26n-truth-confounding-priorities"
+    ],
+    [
+      "vp26a-incident-backfill",
+      "vp26n-negative-evidence"
+    ],
+    [
+      "vp26a-broken-search",
+      "vp26x-truth-unknown-not-negative"
+    ],
+    [
+      "vp26a-portfolio-burden",
+      "vp26z-property-unpaid-work"
+    ],
+    [
+      "vp26a-minute-uncertainty",
+      "vp26v3-build-10"
+    ],
+    [
+      "vp26a-demo-warranty",
+      "vp26n-accountability-incomplete-restitution"
+    ]
+  ],
+  "factual_reviews": [
+    {
+      "case_id": "vp26a-film-credits",
+      "source": "independent:holocaust",
+      "locator": "Caption credit for The Nazi Plan, shown 11 December 1945"
+    },
+    {
+      "case_id": "vp26a-map-copies",
+      "source": "independent:holocaust",
+      "locator": "Map accompanying Einsatzgruppe A report, caption identifying the two prosecution teams"
+    },
+    {
+      "case_id": "vp26a-minutes-scope",
+      "source": "independent:holocaust",
+      "locator": "Wannsee Conference Protocol, meeting date and target population"
+    },
+    {
+      "case_id": "vp26a-album-intent",
+      "source": "independent:holocaust",
+      "locator": "Photographic evidence, paragraph on the Stroop Report"
+    },
+    {
+      "case_id": "vp26a-september-gaps",
+      "source": "independent:pact",
+      "locator": "Events of 1 and 17 September 1939 and partition of Poland"
+    },
+    {
+      "case_id": "vp26a-pact-duration",
+      "source": "independent:pact",
+      "locator": "Signature on 23 August 1939, ten-year pledge and German invasion of 22 June 1941"
+    },
+    {
+      "case_id": "vp26a-map-revision",
+      "source": "independent:pact",
+      "locator": "Amendment of the secret protocol concerning Lithuania and Vilnius"
+    },
+    {
+      "case_id": "vp26a-katyn-dates",
+      "source": "dilemmas:katyn",
+      "locator": "Summary of events, medical commission in spring 1943, 1940 dating and Madden Committee findings"
+    },
+    {
+      "case_id": "vp26a-katyn-two-findings",
+      "source": "dilemmas:katyn",
+      "locator": "Madden Committee, unanimous finding on the NKVD versus the separate inquiry into US conduct"
+    },
+    {
+      "case_id": "vp26a-crimea-calendar",
+      "source": "independent:tatars_ua",
+      "locator": "18 May remembrance and Resolution 792-VIII adopted on 12 November 2015"
+    },
+    {
+      "case_id": "vp26a-crimea-redress",
+      "source": "independent:tatars_ua",
+      "locator": "1989 condemnation and continuing absence of redress, paragraph before Resolution 792-VIII"
+    },
+    {
+      "case_id": "vp26a-hearing-open",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 10"
+    },
+    {
+      "case_id": "vp26a-retroactive-penalty",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 11(2)"
+    },
+    {
+      "case_id": "vp26a-mail-protection",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 12"
+    },
+    {
+      "case_id": "vp26a-return-pronoun",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 13(2)"
+    },
+    {
+      "case_id": "vp26a-citizenship-choice",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 15"
+    },
+    {
+      "case_id": "vp26a-marriage-two-voices",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 16(2)"
+    },
+    {
+      "case_id": "vp26a-shared-press",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 17"
+    },
+    {
+      "case_id": "vp26a-belief-change",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 18"
+    },
+    {
+      "case_id": "vp26a-listeners-border",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 19"
+    },
+    {
+      "case_id": "vp26a-secret-choice",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 21(3)"
+    },
+    {
+      "case_id": "vp26a-technical-school",
+      "source": "v3:udhr",
+      "locator": "Universal Declaration of Human Rights, Article 26(1)"
+    }
+  ],
+  "text_edits": [
+    {
+      "id": "vp26i-historical-genocide-prevention-uk",
+      "field": "answer",
+      "before": "Ні. Стаття I зобов'язує держави-учасниці запобігати геноциду й карати за нього як у мирний, так і у воєнний час. Запобіжні дії потрібні до завершення злочину; саме лише пізніше вшанування пам'яті не здійснює запобігання.",
+      "after": "Ні. Стаття I зобов’язує держави-учасниці запобігати геноциду й карати за нього як у мирний, так і у воєнний час. Щоб запобігти злочину, треба діяти завчасно. Самого вшанування пам’яті жертв після трагедії для цього замало.",
+      "reason": "Replace a literal nominalization with the preventive duty stated in Article I."
+    },
+    {
+      "id": "vp26d-r2p-early-warning-uk",
+      "field": "prompt",
+      "before": "Яку спроможність ООН у сфері запобігання злочинам закликав підтримувати підсумковий документ Всесвітнього саміту 2005 року?",
+      "after": "Що саме, за підсумковим документом Всесвітнього саміту 2005 року, міжнародна спільнота мала допомогти ООН налагодити для запобігання масовим злочинам?",
+      "reason": "Clarify what the UN should develop and who should help."
+    },
+    {
+      "id": "vp26d-r2p-early-warning-uk",
+      "field": "answer",
+      "before": "Пункт 138 закликає підтримати створення в ООН спроможності раннього попередження й допомагати державам захищати населення від геноциду, воєнних злочинів, етнічних чисток і злочинів проти людяності. Раннє попередження допомагає запобігати злочинам до незворотної шкоди.",
+      "after": "У пункті 138 ідеться про підтримку ООН у створенні системи раннього попередження, а також про допомогу державам у захисті населення від геноциду, воєнних злочинів, етнічних чисток і злочинів проти людяності. Завчасне попередження дає змогу діяти, поки ще можна відвернути біду.",
+      "reason": "Clarify what the UN should develop and who should help."
+    },
+    {
+      "id": "vp26f-new-numbers-real-impact-uk",
+      "field": "answer",
+      "before": "Профінансуйте чотири ремонти й перевірте їх завершення з мешканцями. Повідомте про результат через наявний недорогий канал. Витрати на видимість без правдоподібної користі залишать шкоду, якій можна запобігти.",
+      "after": "Полагодьте всі чотири дахи й разом із мешканцями перевірте, чи вони більше не протікають. Про результат можна повідомити без значних витрат, наприклад на сторінці організації. За прогнозом, брошури не принесуть додаткових пожертв, а поки дахи протікають, будинки далі руйнуються.",
+      "reason": "Explain what to verify after paying for repairs."
+    },
+    {
+      "id": "vp26z-priority-choice-multiple-uk",
+      "field": "prompt",
+      "before": "Команда волонтерів має сім годин. Завдання А відновлює потрібну послугу за чотири години й можливе лише сьогодні. Завдання Б триває три години та готує матеріали для завтрашнього заняття. Завдання В триває п'ять годин і поліпшує вже справний стенд; воно може зачекати. Оцінки часу враховують потрібну перевірку. Яке поєднання найкраще за наведених фактів?",
+      "after": "Волонтери мають сім годин. За чотири години вони можуть відновити потрібну послугу (А), але тільки сьогодні. На підготовку матеріалів до завтрашнього заняття (Б) потрібно три години. Ще п’ять годин забере оновлення справного стенда (В), яке може зачекати. Час на перевірку вже враховано. Що обрати?",
+      "reason": "Put the volunteers in the subject position and make the schedule explicit."
+    },
+    {
+      "id": "vp26z-priority-choice-multiple-uk",
+      "field": "answer",
+      "before": "Виконайте А і Б: 4 + 3 = 7 годин. Вони задовольняють негайну потребу в послузі та завтрашній термін, разом із потрібною перевіркою. Відкладіть В, для якого час не критичний. Якщо робота затягнеться, оновіть план і повідомте фактичний стан, а не заявляйте про неперевірене виконання.",
+      "after": "Виконайте А і Б. За 4 + 3 = 7 годин ви встигнете відновити послугу сьогодні, підготувати матеріали на завтра й усе перевірити. Стенд оновите згодом. Якщо робота затягнеться, перегляньте план і повідомте, що вже готове, а що ще треба перевірити.",
+      "reason": "Put the volunteers in the subject position and make the schedule explicit."
+    },
+    {
+      "id": "vp26p-priority-deadline-essential-uk",
+      "field": "prompt",
+      "before": "Команда обслуговування має п'ять годин. Ремонти А й Б тривають дві та три години й поліпшать уже доступні послуги для 15 людей разом. Ремонт В триває чотири години й відновить єдину необхідну послугу трьом людям, які інакше не можуть нею користуватися. Чи мусить команда максимізувати кількість отримувачів користі?",
+      "after": "Бригада має п’ять годин. За дві години вона може поліпшити одну послугу (А), за три — іншу (Б). Ними вже користуються загалом 15 людей. За чотири години можна натомість відновити для трьох людей вкрай потрібну послугу (В), яку вони більше ніде не можуть отримати. Чи слід обов’язково обирати варіант, який принесе користь більшій кількості людей?",
+      "reason": "Replace awkward beneficiary terminology and state the remaining hour correctly."
+    },
+    {
+      "id": "vp26p-priority-deadline-essential-uk",
+      "field": "answer",
+      "before": "Ні. Кількість ігнорує відмінність між поліпшенням наявної послуги й відновленням необхідного доступу. Надайте пріоритет тяжкій незадоволеній потребі, якщо ремонт здійсненний і немає рівноцінної альтернативи; решту години використайте для підготовки чи іншої корисної роботи. Поясніть компроміс і заплануйте решту поліпшень, а не прирівнюйте кожну користь.",
+      "after": "Ні. Одна річ — поліпшити послугу, якою вже користуються, й зовсім інша — повернути людям доступ до того, без чого їм важко обійтися. Якщо ремонт В можливий і рівноцінної заміни немає, почніть із нього. За годину, що залишиться, підготуйте наступні роботи. Поясніть людям свій вибір і скажіть, коли плануєте виконати А й Б.",
+      "reason": "Replace awkward beneficiary terminology and state the remaining hour correctly."
+    },
+    {
+      "id": "vp26p-goodness-unseen-work-uk",
+      "field": "answer",
+      "before": "Зрозуміліше пояснення відповідає відомій навчальній потребі; оформлення не має встановленої зіставної користі. Надайте пріоритет поясненню, перевірте розуміння учнів і збережіть наявні читабельні слайди. Якщо якість презентації також впливає на розуміння, розгляньте це окремо, а не оптимізуйте лише зовнішній вигляд для оцінювання.",
+      "after": "Витратьте ці двадцять хвилин на пояснення. Учням зараз важко зрозуміти тему, а слайди й так легко читати. Запропонуйте учням самостійно розв’язати схоже завдання, щоб побачити, чи допомогло пояснення. Змініть оформлення, якщо воно заважає зрозуміти матеріал, а не лише заради вищої оцінки.",
+      "reason": "Give a direct recommendation and a way to check understanding."
+    },
+    {
+      "id": "vp26n-wetland-access-uk",
+      "field": "prompt",
+      "before": "Місто може прокласти популярну прогулянкову стежку просто через водно-болотні угіддя, де гніздиться вразлива популяція птахів. Довший маршрут на наявній твердій поверхні коштує стільки ж і зберігає доступ до цієї місцевості. Яке рішення краще й чому?",
+      "after": "Місто планує прогулянкову стежку через болото, де гніздяться вразливі птахи. Можна прокласти довшу стежку по твердому ґрунту в обхід місць гніздування. Обидва маршрути коштують однаково й дають змогу дістатися цієї місцевості. Який кращий і чому?",
+      "reason": "Replace a literal translation of disturbance with a concrete design choice."
+    },
+    {
+      "id": "vp26n-wetland-access-uk",
+      "field": "answer",
+      "before": "Оберіть маршрут на наявній твердій поверхні після перевірки екологічних наслідків і доступності. Він забезпечує потрібний відпочинок без зазначеного турбування птахів, що гніздяться. Чітко обмежте необхідні сезонні заборони, поясніть їхню мету й спостерігайте за фактичними наслідками. Популярність не вимагає обирати шкідливіший маршрут.",
+      "after": "Оберіть обхідний маршрут, перевіривши його доступність і вплив на довкілля. Люди зможуть гуляти там, не турбуючи птахів на гніздах. Якщо в певний сезон знадобляться обмеження, позначте, де й коли вони діють, поясніть причину й перевірте, чи допомогли ці заходи.",
+      "reason": "Replace a literal translation of disturbance with a concrete design choice."
+    },
+    {
+      "id": "vp26n-truth-quantifier-failure-uk",
+      "field": "prompt",
+      "before": "Рецензент знаходить один контрприклад до твердження «кожен вхідний випадок цього класу проходить тест». Колега каже, що контрприклад доводить невдачу кожного випадку класу. Що випливає логічно?",
+      "after": "Рецензент навів контрприклад до твердження «Усі набори вхідних даних цього класу проходять тест». Колега вирішив, що тепер доведено, ніби жоден набір не проходить тест. Який висновок насправді випливає з контрприкладу?",
+      "reason": "Use a clear distinction between at least one and all."
+    },
+    {
+      "id": "vp26n-truth-quantifier-failure-uk",
+      "field": "answer",
+      "before": "Один контрприклад спростовує загальне твердження, що кожен випадок проходить тест. Він установлює, що щонайменше один випадок не проходить, а не що всі невдалі. Повідомте контрприклад, дослідіть його сферу дії й перевірте інші випадки до сильнішого висновку.",
+      "after": "Принаймні один набір не проходить тест. Цього досить, щоб спростувати початкове твердження. Про решту наборів ми поки що нічого не знаємо. Покажіть контрприклад і перевірте інші набори, перш ніж узагальнювати.",
+      "reason": "Use a clear distinction between at least one and all."
+    },
+    {
+      "id": "vp26n-equality-relevant-language-uk",
+      "field": "prompt",
+      "before": "Посада викладача потребує вільного викладання певною мовою, бо учні розуміють лише її. Один кандидат, який відповідає іншим вимогам, поки не може пояснити урок цією мовою. Чи є мовна компетентність тут недоречною для відбору?",
+      "after": "Учні розуміють лише одну мову, тож викладач має вільно нею володіти. Один кандидат відповідає всім іншим вимогам, але ще не може пояснити матеріал цією мовою. Чи варто під час відбору знехтувати мовною вимогою?",
+      "reason": "Separate intelligibility and accent in natural classroom language."
+    },
+    {
+      "id": "vp26n-equality-relevant-language-uk",
+      "field": "answer",
+      "before": "Ні. Доведена здатність викладати потрібною мовою доречна для зазначеної посади, на відміну від оцінки акценту, який не впливає на розуміння. Перевіряйте справжню компетентність за однаковим зрозумілим стандартом для всіх; за можливості запропонуйте навчання чи інші придатні ролі.",
+      "after": "Ні. Важливо, чи зможе викладач пояснити тему учням. Акцент, який не заважає розумінню, цьому не перешкода. Запропонуйте всім кандидатам провести пробне заняття й оцініть їх за однаковими критеріями. За можливості запропонуйте кандидатові мовні курси або іншу відповідну роботу.",
+      "reason": "Separate intelligibility and accent in natural classroom language."
+    },
+    {
+      "id": "vp26n-priority-repair-risk-uk",
+      "field": "prompt",
+      "before": "Два однаково погоджені проєкти відновлення стосуються неперетинних груп. А гарантовано відновить доступ 8 людям; Б з імовірністю 0,6 відновить доступ 20 зіставним людям, інакше жодному. Запасний варіант для Б, який застосовується лише в разі невдачі Б, відновить доступ 5 людям. Якщо ресурсів вистачає на Б із запасним варіантом або на А, обчисліть очікувані кількості.",
+      "after": "Затверджено два проєкти для різних груп людей зі схожими потребами. Проєкт А гарантовано відновить доступ до послуги для 8 людей. Проєкт Б з імовірністю 0,6 відновить доступ для 20 людей, а в разі невдачі — ні для кого. Лише тоді можна буде скористатися запасним планом, який гарантовано допоможе 5 людям. Коштів вистачить або на А, або на Б із запасним планом. Скільки людей у середньому отримають доступ за кожного варіанта?",
+      "reason": "Specify the fallback event and make the objective conditional."
+    },
+    {
+      "id": "vp26n-priority-repair-risk-uk",
+      "field": "answer",
+      "before": "Очікувана кількість для А — 8. Для Б з умовним запасним варіантом — 0,6×20 + 0,4×5 = 14. За наведеної мети щодо кількості й зіставних потреб кращий Б із резервним варіантом. Резерв не зараховується в разі успіху Б; перед діями перевірте його здійсненність та інші ризики.",
+      "after": "За варіанта А — 8 людей. За варіанта Б із запасним планом — 0,6×20 + 0,4×5 = 14 людей у середньому. Якщо важлива саме очікувана кількість людей, краще обрати Б. Додаткових п’ятьох у разі успіху Б не рахуємо. Перед вибором перевірте, чи здійсненний запасний план і які ще є ризики.",
+      "reason": "Specify the fallback event and make the objective conditional."
+    },
+    {
+      "id": "vp26n-truth-confounding-priorities-uk",
+      "field": "prompt",
+      "before": "Дослідницька команда випробовує шість правил оцінювання на одному наборі й публікує лише правило з найбільшим балом, називаючи цей бал незалежним підтвердженням. Як зберегти користь пошуку й зробити обґрунтоване підтверджувальне твердження?",
+      "after": "Дослідники випробували шість правил оцінювання на тих самих даних. Вони опублікували тільки правило, яке дало найвищий бал, і назвали цей бал незалежним підтвердженням. Як зберегти користь від пошуку й справді перевірити результат незалежно?",
+      "reason": "Use ordinary research language for exploratory versus independent testing."
+    },
+    {
+      "id": "vp26n-truth-confounding-priorities-uk",
+      "field": "answer",
+      "before": "Повідомте, що правило обрали після перегляду шести результатів, разом із процедурою вибору й усіма доречними порівняннями. Зафіксуйте обране правило та перевірте його на новому незалежному наборі за заздалегідь визначеним протоколом. Пошук може бути корисним, але бал, за яким здійснювали вибір, не є незалежним підтвердженням.",
+      "after": "Опишіть, як із шести правил обрали одне, і покажіть результати порівняння. Зафіксуйте правило й порядок перевірки до початку нового випробування. Проведіть його на незалежному наборі даних. Перший бал допоміг обрати правило, тому сам по собі не може бути незалежним підтвердженням.",
+      "reason": "Use ordinary research language for exploratory versus independent testing."
+    },
+    {
+      "id": "vp26n-goodness-shared-space-care-uk",
+      "field": "prompt",
+      "before": "Сусід просить поливати кімнатні рослини під час його відсутності. Ви помічаєте, що ґрунт в одному горщику ще дуже мокрий, хоча письмовий розклад передбачає полити сьогодні всі горщики. Як діяти за невизначеності, не ігноруючи домовленості й не перебираючи контроль?",
+      "after": "Сусід попросив поливати його кімнатні рослини, поки він у від’їзді. За розкладом сьогодні треба полити всі, але в одному горщику земля досі дуже мокра. Як не нашкодити рослині й водночас дотриматися домовленості?",
+      "reason": "Keep the proposed intervention proportionate and conversational."
+    },
+    {
+      "id": "vp26n-goodness-shared-space-care-uk",
+      "field": "answer",
+      "before": "Поки не поливайте горщик із дуже мокрим ґрунтом, щоб уникнути ймовірного надмірного поливу, за доречності дотримуйтеся погодженого розкладу для інших рослин і повідомте сусідові про спостереження, додавши фотографію за дозволу. Запитайте, чи слід змінити розклад для цього горщика. Робіть лише необхідні зворотні зміни й повідомляйте, що справді зробили.",
+      "after": "Поки що не поливайте рослину в мокрому ґрунті. Решту полийте за розкладом, якщо їм потрібна вода. Напишіть сусідові, що помітили й що вже зробили. З його дозволу надішліть фото й запитайте, коли краще полити цю рослину. Змінювати весь розклад немає потреби.",
+      "reason": "Keep the proposed intervention proportionate and conversational."
+    },
+    {
+      "id": "vp26n-creative-observation-not-art-uk",
+      "field": "prompt",
+      "before": "Учень хоче перевірити, чи насіння проростає по-різному на світлі й у темряві. Він також хоче використати різні сорти насіння для кожної умови. Яка зміна зробить дослід інформативним?",
+      "after": "Учень хоче з’ясувати, чи по-різному проростає насіння на світлі й у темряві. Він збирається взяти для кожної групи інший сорт. Що слід змінити, щоб із досліду можна було зробити висновок про вплив світла?",
+      "reason": "Explain how to separate the effects of light and variety in a school experiment."
+    },
+    {
+      "id": "vp26n-creative-observation-not-art-uk",
+      "field": "answer",
+      "before": "Використайте насіння одного сорту й зіставної партії в обох умовах, за однакової кількості води, температури та інших істотних умов. Випадково розподіліть насіння між світлом і темрявою, підраховуйте проростання в погоджений час і за можливості повторіть дослід. Різні сорти самі могли б пояснити відмінність, тому змінюйте освітлення без навмисного змішування його впливу із сортом.",
+      "after": "Візьміть насіння одного сорту з однієї партії. Випадково розподіліть його на дві групи. Одну залиште на світлі, іншу тримайте в темряві. Кількість води, температура й решта умов мають бути однаковими. У визначений час рахуйте, скільки насінин проросло в кожній групі. Якщо можна, повторіть дослід. Якщо ж узяти різні сорти, буде незрозуміло, що саме спричинило різницю — сорт чи освітлення.",
+      "reason": "Explain how to separate the effects of light and variety in a school experiment."
+    },
+    {
+      "id": "vp26z-truth-bayesian-uk",
+      "field": "prompt",
+      "before": "Систему перевірки випробували на 1000 предметах, із яких 100 справді дефектні. Вона позначила 80 дефектних і 90 недефектних предметів. Один позначений предмет обирають рівноймовірно. Яка частка позначених предметів справді дефектна?",
+      "after": "Система перевірила 1000 виробів, серед яких 100 бракованих. Вона позначила як підозрілі 80 бракованих і 90 справних виробів. Яка ймовірність того, що навмання вибраний серед позначених виріб справді бракований, якщо всі позначені вироби мають однакові шанси потрапити у вибірку?",
+      "reason": "Name the two denominators and explain what each probability means."
+    },
+    {
+      "id": "vp26z-truth-bayesian-uk",
+      "field": "answer",
+      "before": "Позначено 80 + 90 = 170 предметів. Спостережена частка справді дефектних серед них становить 80/170 = 8/17 ≈ 47,1%. Частка виявлення 80% серед дефектних предметів — інший показник; не плутайте її з імовірністю дефектності позначеного предмета в цьому випробуванні.",
+      "after": "Система позначила 80 + 90 = 170 виробів. Серед них 80 бракованих, тож шукана ймовірність дорівнює 80/170 = 8/17 ≈ 47,1%. Показник 80% відповідає на інше запитання — яку частку зі 100 бракованих виробів система виявила.",
+      "reason": "Name the two denominators and explain what each probability means."
+    },
+    {
+      "id": "vp26n-priority-repair-risk-en",
+      "field": "prompt",
+      "before": "Two equally authorized restoration projects affect disjoint groups. A will certainly restore access to 8 people; B will restore access to 20 comparable people with probability 0.6, otherwise none. A backup for B, activated only if B fails, would restore access to 5 people. If resources permit B and its backup or A, compute the expected counts.",
+      "after": "Two approved projects serve separate groups with similar needs. A restores access to a service for 8 people for sure. B has a 0.6 chance of restoring access for 20 people and otherwise helps nobody. If B fails, and only then, a backup guarantees access for 5 people. The budget covers A or B with its backup. How many people regain access on average under each option?",
+      "reason": "Clarify that the ranking depends on the objective, which the question leaves open."
+    },
+    {
+      "id": "vp26n-priority-repair-risk-en",
+      "field": "answer",
+      "before": "A has expected count 8. B with its conditional backup has expected count 0.6×20 + 0.4×5 = 14. Under the stated count-only objective and comparable needs, B with backup is preferable. The backup does not count on success of B; verify its feasibility and other risks before acting.",
+      "after": "A restores access for 8 people. B with its backup averages 0.6×20 + 0.4×5 = 14. If the aim is to maximize the expected number served, choose B. Do not add the five people when B succeeds. Verify the backup is feasible and consider other risks before committing.",
+      "reason": "Clarify that the ranking depends on the objective, which the question leaves open."
+    },
+    {
+      "id": "vp26f-new-numbers-real-impact-uk",
+      "field": "prompt",
+      "before": "Благодійна організація має достатньо коштів, щоб полагодити чотири дахи, які протікають, або надрукувати 2000 глянцевих брошур. Підтверджено, що протікання спричиняють серйозні пошкодження, а брошури не принесуть додаткових пожертв. Як найкраще використати кошти?",
+      "after": "Благодійній організації вистачить грошей або на ремонт чотирьох дахів, що протікають, або на друк 2000 глянцевих брошур. Відомо, що протікання вже завдає значної шкоди. За прогнозом, брошури не принесуть додаткових пожертв. На що краще витратити кошти?",
+      "reason": "Preserve the uncertainty of the fundraising forecast."
+    }
+  ]
+}

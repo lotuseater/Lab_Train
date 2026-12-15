@@ -5,6 +5,16 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## English–Ukrainian Values candidate
+
+The [applied Values revision](mixed-topic-27b/candidates/values-depth-20261213/applied-values-study/README.md) contains 1,142 cases in 786 groups, with 2,284 rows across the two languages. It is separate from the sealed training input below. To rebuild the full candidate in a new directory from this checkout, run
+
+```sh
+node mixed-topic-27b/candidates/values-depth-20261213/materialize-latest.cjs /tmp/values-en-uk
+```
+
+Use only the exported selection. Earlier revisions contain overlapping examples. Keep both translations and all related cases in each final `group_id` together.
+
 ## mixed-topic-27b (pack-1210)
 
 The intended topics are Ukrainian, Values, Politics, C++/software, and logic/probability/reasoning.
