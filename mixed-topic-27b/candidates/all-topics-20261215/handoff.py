@@ -35,6 +35,10 @@ HERE = Path(__file__).resolve().parent
 NAME = "edu27-multitopic-1215-s0"
 MANIFEST = "results/mixed-topic-27b/pack-1215/manifest.json"
 PLAN = "tools/lab-coord/plan/PLAN.tsv"
+GOALS = "tools/lab-coord/lead-gather/goals.tsv"
+GOAL = "27B training rows"  # direct27b goal used for edu27-multitopic-1212d-s0
+CAUSE = (MANIFEST + ":34 Replace the card:434 three-topic mix with 21 positive topic weights "
+         "including Values and Politics")
 MASK = "b8f2a105c86be68d484e34baec78fb10b4c460ec67f98fb0b574e7c29ff72ad3"
 
 
@@ -228,13 +232,24 @@ def submit_args(doc, pin, owner):
     command = ["labctl", "job", "submit", NAME, "--kind", "direct27b"]
     for key, value in settings.items():
         command.extend(["--set", key + "=" + json.dumps(value, separators=(",", ":"))])
-    return command + ["--device", "card", "--rank", "3", "--goal", "27B multitopic education rerun",
-                      "--owner", owner, "--cause", "User-requested replacement mix for card:434, "
-                      "same model, mask and updates, explicit per-topic draws"]
+    return command + ["--device", "card", "--rank", "3", "--goal", GOAL,
+                      "--owner", owner, "--cause", CAUSE]
+
+
+def check_goal_and_cause(lab):
+    # Match the goal table and the job API's cause grammar before recording an attempt.
+    path = lab / GOALS
+    table = (path.read_text(encoding="utf-8") if path.is_file()
+             else subprocess.check_output(["git", "show", "HEAD:" + GOALS], cwd=lab, text=True))
+    check(GOAL in {line.split("\t")[0] for line in table.splitlines()
+                   if line and not line.startswith("#")}, "training goal absent from " + GOALS)
+    check(len(CAUSE) <= 400 and re.fullmatch(r"[^\s:]+:[0-9]+ \S.*", CAUSE),
+          "invalid cause, expected file:line explanation")
 
 
 def ready(lab, pin, attempt):
     check(not attempt.exists(), "prior submit attempt recorded, reconcile original job")
+    check_goal_and_cause(lab)
     check(seal.digest(lab / MANIFEST) == pin, "Lab working manifest differs")
     committed = subprocess.check_output(["git", "show", "HEAD:" + MANIFEST], cwd=lab)
     check(sha256(committed).hexdigest() == pin, "import the pinned manifest in the Lab commit first")
