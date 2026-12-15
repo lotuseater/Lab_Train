@@ -36,6 +36,8 @@ The 21 labels separate subjects that previously shared one weight. In particular
 
 The row mean gives each of two logical rows half the update weight and divides that half over the supervised tokens in that row. It does not measure gradient magnitude. Programming gets 45.4% of answer tokens and 37.3% of this weight. Ukrainian gets 20.3% of the weight on its own, plus the Ukrainian examples under other labels. Probability has many short answers. Its 4,705 draws get only 1.47% of the weight. Track derivation quality separately from final answers.
 
+The small Ukrainian and spatial check splits have a [public evaluation supplement](diagnostics/README.md) with another 50 and 48 questions respectively. The 98 questions have separate rubrics and are excluded from the counts and training files above.
+
 ## What changed
 
 - **Ukrainian and concise writing.** The screen retains 24,643 of 41,359 older examples. It removes 2,757 rewrite requests answered with an error-status message, 1,873 related stock replies, 745 explicit word-limit violations, and other suspect or overrepresented examples. The [selection audit](selection.json) separates exclusions by reason. New prompts cover editing, clarifying, short replies, numerical details, dates, preserving conditions and output structure. Extractive span checks cannot prove semantic correctness. Some missing-information labels remain unverified.
