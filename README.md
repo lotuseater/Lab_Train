@@ -5,6 +5,14 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## 27B multitopic release • 15 December 2026
+
+The [new training selection and topic review](mixed-topic-27b/candidates/all-topics-20261215/README.md)
+covers 21 topics with 107,137 distinct training prompts and 1,472 separate diagnostic prompts.
+The [sampler replay](mixed-topic-27b/candidates/all-topics-20261215/dose.json) projects 59,852 distinct
+draws for a 3,600-update pass. The [breakdown by source and exercise family](mixed-topic-27b/candidates/all-topics-20261215/coverage.tsv)
+reports supervised tokens as well as questions. The historical counts below continue to describe pack-1210.
+
 ## English–Ukrainian Values candidate
 
 The [Values augmentation](mixed-topic-27b/candidates/values-depth-20261213/values-augmentation/README.md) contains 1,220 underlying cases in 800 groups. Each has ten English and ten Ukrainian questions. The 24,400-row export includes the original wordings. Two new sections cover AI company accountability and Russian imperialism, repression and cultural propaganda.
