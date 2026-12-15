@@ -21,6 +21,9 @@ def test_handoff(lab, via_cpu=False):
         manifest = Path('results/mixed-topic-27b/pack-1215/manifest.json')
         reader = Path('tools/lab-jobs/blocks/kinds/direct27b/code/pack_input.py')
         plan = fake / 'tools/lab-coord/plan/PLAN.tsv'
+        goals = fake / 'tools/lab-coord/lead-gather/goals.tsv'
+        goals.parent.mkdir(parents=True)
+        goals.write_text('# tools-first-proof-only\t27B training rows\n')
         helper = fake / 'tools/lab-helper/pod-run.sh'
         helper.parent.mkdir(parents=True)
         helper.write_text('''#!/bin/bash
@@ -68,6 +71,8 @@ esac
         for f in REL.glob('*.json'):
             shutil.copyfile(f,pc/'release'/f.name)
         submit=['--submit-published','--owner','test']
+        run(pc,*submit,fail='training goal absent')
+        goals.write_text('27B training rows\t6\tresults/sample\n')
         run(pc,*submit,fail='missing or unreadable')
         assert not list(store.iterdir())
         run(HERE,'--publish-only')
@@ -96,6 +101,7 @@ esac
         requests=(home/'requests').read_text().splitlines()
         assert len(requests)==1 and 'job submit '+NAME+' --kind direct27b' in requests[0]
         assert pin in requests[0] and 'updates=3600' in requests[0]
+        assert '--goal 27B training rows --owner test --cause results/mixed-topic-27b/pack-1215/manifest.json:34 ' in requests[0]
         print('PASS: split publication, readback, no local archive, conflict and replay checks')
 
 
