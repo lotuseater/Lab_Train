@@ -14,6 +14,10 @@ Use --store-reader lab-cpu with --submit-published when only the CPU pod can
 reach the store. The existing bounded pod-run helper reads, never submits.
 Only an authorized native operator should use --submit. On uncertainty read
 the original job with labctl job result edu27-multitopic-1215-s0.
+Only the original coordinator can correct the one confirmed pre-admission
+BAD-GOAL refusal. Add --correct-bad-goal REFUSAL_ID to --submit-published.
+This preserves attempt.json and reserves a separate one-use record under
+the original lock. Never clear either record to retry.
 """
 import argparse
 from collections import Counter
@@ -35,6 +39,9 @@ HERE = Path(__file__).resolve().parent
 NAME = "edu27-multitopic-1215-s0"
 MANIFEST = "results/mixed-topic-27b/pack-1215/manifest.json"
 PLAN = "tools/lab-coord/plan/PLAN.tsv"
+SUBMITS = "tools/lab-coord/plan/SUBMITS.tsv"
+REFUSAL = "m-261215-051157-ddb7cb"
+REFUSED_SHA256 = "08e36abcf02dbc53b7254e9cd5b42abc76a8ce280d6fbb66eb1943f40ed64a65"
 GOALS = "tools/lab-coord/lead-gather/goals.tsv"
 GOAL = "27B training rows"  # direct27b goal used for edu27-multitopic-1212d-s0
 CAUSE = (MANIFEST + ":34 Replace the card:434 three-topic mix with 21 positive topic weights "
@@ -247,8 +254,49 @@ def check_goal_and_cause(lab):
           "invalid cause, expected file:line explanation")
 
 
-def ready(lab, pin, attempt):
-    check(not attempt.exists(), "prior submit attempt recorded, reconcile original job")
+def check_refusal(lab, attempt, pin, command):
+    # This is the exact original command minus the two corrected metadata fields.
+    raw = attempt.read_bytes()
+    check(sha256(raw).hexdigest() == REFUSED_SHA256, "unrecognized original attempt")
+    old = command.copy()
+    old[old.index("--goal") + 1] = "27B multitopic education rerun"
+    old[old.index("--cause") + 1] = ("User-requested replacement mix for card:434, "
+                                     "same model, mask and updates, explicit per-topic draws")
+    check(json.loads(raw) == {"job": NAME, "manifest": pin, "command": old},
+          "only goal and cause may change")
+    # A name can leave the active plan but remain in the committed admission ledger.
+    for path in (PLAN, SUBMITS):
+        committed = subprocess.check_output(["git", "show", "HEAD:" + path], cwd=lab)
+        check(committed == (lab / path).read_bytes(), "uncommitted admission ledger " + path)
+        if path == SUBMITS:
+            lines = committed.decode().splitlines()
+            check(lines and lines[0] == "name\tfingerprint\towner\tids\tat", "invalid SUBMITS header")
+            for line in lines[1:]:
+                fields = line.split("\t")
+                check(len(fields) == 5 and NAME != fields[0] and NAME not in fields[3].split(","),
+                      "existing or unreadable SUBMITS record")
+
+
+def confirm_absence(lab):
+    proc = subprocess.run(["labctl", "job", "result", NAME, "--format", "json"], cwd=lab,
+                          stdout=subprocess.PIPE, timeout=100)
+    result = json.loads(proc.stdout)
+    execution = result.get("execution", {})
+    check(proc.returncode == 2 and result.get("schema") == "lab.result.v1"
+          and result.get("name") == NAME and result.get("ok") is False
+          and result.get("error", {}).get("code") == "NOT_FOUND"
+          and result["observation"]["sources"]["hub"]["status"] == "available"
+          and execution.get("rows") == [] and execution.get("total") == 0
+          and execution.get("truncated") is False, "no conclusive native NOT_FOUND, reconcile original")
+    return sha256(proc.stdout).hexdigest()
+
+
+def ready(lab, pin, attempt, correction, command):
+    check(not correction.exists(), "correction already recorded, reconcile original job")
+    if command is None:
+        check(not attempt.exists(), "prior submit attempt recorded, reconcile original job")
+    else:
+        check_refusal(lab, attempt, pin, command)
     check_goal_and_cause(lab)
     check(seal.digest(lab / MANIFEST) == pin, "Lab working manifest differs")
     committed = subprocess.check_output(["git", "show", "HEAD:" + MANIFEST], cwd=lab)
@@ -264,12 +312,14 @@ def main():
     parser.add_argument("--lab", type=Path, required=True)
     parser.add_argument("--sha256", required=True)
     parser.add_argument("--owner")
+    parser.add_argument("--correct-bad-goal", choices=(REFUSAL,))
     parser.add_argument("--store-reader", choices=("local", "lab-cpu"), default="local")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--submit", action="store_true")
     mode.add_argument("--publish-only", action="store_true")
     mode.add_argument("--submit-published", action="store_true")
     args = parser.parse_args()
+    check(not args.correct_bad_goal or args.submit_published, "correction requires --submit-published")
     check(args.store_reader == "local" or args.submit_published,
           "lab-cpu reader is only for --submit-published")
     lab, pin = args.lab.resolve(), args.sha256
@@ -289,19 +339,32 @@ def main():
         state = Path.home() / ".local/state/learning-lab" / NAME
         state.mkdir(parents=True, exist_ok=True, mode=0o700)
         attempt = state / "attempt.json"
+        correction = state / "correction-BAD-GOAL.json"
         with (state / "lock").open("a") as lock:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            ready(lab, pin, attempt)
             command = submit_args(doc, pin, args.owner)
+            corrected = command if args.correct_bad_goal else None
+            ready(lab, pin, attempt, correction, corrected)
             if args.store_reader == "lab-cpu":
                 published_on_cpu(lab, doc, pin)
             else:
                 published(None if args.submit_published else root, doc, pin)
-            ready(lab, pin, attempt)
-            with attempt.open("x") as out:
-                json.dump({"job": NAME, "manifest": pin, "command": command}, out)
+            journal = attempt
+            record = {"job": NAME, "manifest": pin, "command": command}
+            if corrected:
+                record.update(refusal=REFUSAL, original_sha256=REFUSED_SHA256,
+                              not_found_sha256=confirm_absence(lab))
+                journal = correction
+            ready(lab, pin, attempt, correction, corrected)
+            with journal.open("x") as out:
+                json.dump(record, out)
                 out.flush()
                 os.fsync(out.fileno())
+            directory = os.open(state, os.O_DIRECTORY)
+            try:
+                os.fsync(directory)
+            finally:
+                os.close(directory)
             subprocess.run(command, cwd=lab, check=True)
 
 
