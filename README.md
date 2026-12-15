@@ -7,7 +7,15 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 
 ## English–Ukrainian Values candidate
 
-The [active help and self-determination revision](mixed-topic-27b/candidates/values-depth-20261213/active-help-study/README.md) contains 1,180 cases in 795 groups, with 2,360 rows across the two languages. It includes a case-by-case review, 86 revised cases and 38 additions. It is separate from the sealed training input below. To rebuild the full candidate in a new directory from this checkout, run
+The [Values augmentation](mixed-topic-27b/candidates/values-depth-20261213/values-augmentation/README.md) contains 1,220 underlying cases in 800 groups. Each has ten English and ten Ukrainian questions. The 24,400-row export includes the original wordings. Two new sections cover AI company accountability and Russian imperialism, repression and cultural propaganda.
+
+Build the **10× training candidate** from this checkout with
+
+```sh
+node mixed-topic-27b/candidates/values-depth-20261213/values-augmentation/augment.cjs /tmp/values-10x
+```
+
+For the **unexpanded baseline** with one wording per language, use
 
 ```sh
 node mixed-topic-27b/candidates/values-depth-20261213/materialize-latest.cjs /tmp/values-en-uk

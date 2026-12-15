@@ -1,0 +1,562 @@
+{
+  "schema": "lab.values-authored-extension-policy.v1",
+  "stage_id": "people-history-20261215",
+  "row_schema": "lab.values-people-history.v1",
+  "source_family": "values-people-history",
+  "id_prefix": "vp26g-",
+  "selection_revision": "values-people-history-20261215",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-active-help-20261215",
+    "rows": 2360,
+    "cases": 1180,
+    "values_jsonl_git_blob_sha1": "7ac74394843905071008ea536003f4804fd1d7c4",
+    "sources_json_git_blob_sha1": "cfedb2bdb9a313db5929936ea70dc1c94458f968"
+  },
+  "inputs": [
+    {
+      "path": "train/people.jsonl",
+      "git_blob_sha1": "5ed40f3de6cc2e48f78dfda1ccf823ace7f12d8c",
+      "rows": 40
+    },
+    {
+      "path": "train/history.jsonl",
+      "git_blob_sha1": "fde7139ea2ce7085747765872e85ae9d1116eaa7",
+      "rows": 40
+    }
+  ],
+  "expected": {
+    "new_rows": 80,
+    "new_cases": 40,
+    "new_local_groups": 26,
+    "output_rows": 2440,
+    "output_cases": 1220
+  },
+  "contrast_groups": [
+    "vp26g-provider-speech",
+    "vp26g-provider-choice",
+    "vp26g-training-consent",
+    "vp26g-exit",
+    "vp26g-dissent",
+    "vp26g-billing",
+    "vp26g-failure-disclosure",
+    "vp26g-public-policy",
+    "vp26g-language-control",
+    "vp26g-repression",
+    "vp26g-literary-empire",
+    "vp26g-dostoevsky",
+    "vp26g-tolstoy"
+  ],
+  "co_split_links": [
+    [
+      "vp26g-provider-speech",
+      "vp26v3-freedom-07"
+    ],
+    [
+      "vp26g-provider-choice",
+      "vp26p-ai-decision-not-bias"
+    ],
+    [
+      "vp26g-training-consent",
+      "vp26a-assistant-real-choice",
+      "vp26a-voice-scope"
+    ],
+    [
+      "vp26g-exit",
+      "vp26a-exit-export"
+    ],
+    [
+      "vp26g-billing",
+      "vp26p-corporate-contract-clarity",
+      "vp26g-provider-choice"
+    ],
+    [
+      "vp26g-dissent",
+      "vp26h-taiwan",
+      "vp26h-reader-list-renewal"
+    ],
+    [
+      "vp26g-failure-disclosure",
+      "vp26a-rating-appeal"
+    ],
+    [
+      "vp26g-katyn",
+      "vp26d-katyn-propaganda-truth",
+      "vp26a-katyn-dates",
+      "vp26a-katyn-two-findings"
+    ],
+    [
+      "vp26g-famine",
+      "vp26i-historical-holodomor-local-number"
+    ],
+    [
+      "vp26g-crimean-tatars",
+      "vp26i-history-expanded-tatar-recognition",
+      "vp26a-crimea-calendar",
+      "vp26a-crimea-redress"
+    ],
+    [
+      "vp26g-continuity",
+      "vp26h-collective-defence",
+      "vp26g-language-control",
+      "vp26g-prague"
+    ],
+    [
+      "vp26g-caucasus",
+      "vp26g-chechnya",
+      "vp26g-tolstoy"
+    ],
+    [
+      "vp26g-literary-empire",
+      "vp26g-crimea"
+    ],
+    [
+      "vp26g-dostoevsky",
+      "vp26g-literary-empire"
+    ],
+    [
+      "vp26g-crimea",
+      "vp26a-maps-control"
+    ]
+  ],
+  "review_files": [
+    "patterns/0001-0080.tsv",
+    "patterns/0081-0160.tsv",
+    "patterns/0161-0240.tsv",
+    "patterns/0241-0320.tsv",
+    "patterns/0321-0400.tsv",
+    "patterns/0401-0480.tsv",
+    "patterns/0481-0560.tsv",
+    "patterns/0561-0640.tsv",
+    "patterns/0641-0720.tsv",
+    "patterns/0721-0800.tsv",
+    "patterns/0801-0880.tsv",
+    "patterns/0881-0960.tsv",
+    "patterns/0961-1040.tsv",
+    "patterns/1041-1120.tsv",
+    "patterns/1121-1200.tsv",
+    "patterns/1201-1220.tsv"
+  ],
+  "focus_tags": {
+    "vp26g-provider-truth": [
+      "speech",
+      "rights"
+    ],
+    "vp26g-competitor": [
+      "rights",
+      "speech"
+    ],
+    "vp26g-usage-cost": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-private-training": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-engagement": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-leave-service": [
+      "rights"
+    ],
+    "vp26g-model-regression": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-critical-translation": [
+      "speech",
+      "rights"
+    ],
+    "vp26g-government-demand": [
+      "speech",
+      "intervention",
+      "rights"
+    ],
+    "vp26g-taiwan-market": [
+      "speech",
+      "sovereignty"
+    ],
+    "vp26g-overcharge": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-whistleblower": [
+      "rights",
+      "speech",
+      "intervention"
+    ],
+    "vp26g-worker-pay": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-audit-access": [
+      "speech",
+      "rights"
+    ],
+    "vp26g-creative-rights": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-lobbying": [
+      "speech",
+      "rights",
+      "intervention"
+    ],
+    "vp26g-personal-data": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-false-refusal": [
+      "speech",
+      "intervention"
+    ],
+    "vp26g-trial-meter": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-refusal-remedy": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-across-eras": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-circassian-expulsion": [
+      "sovereignty"
+    ],
+    "vp26g-ems-market": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-holodomor-agency": [
+      "sovereignty",
+      "rights"
+    ],
+    "vp26g-katyn-credit": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-crimean-tatar-voice": [
+      "sovereignty",
+      "rights"
+    ],
+    "vp26g-prague-spring": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-chechnya-civilians": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-memorial": [
+      "speech",
+      "intervention"
+    ],
+    "vp26g-crimea-status": [
+      "sovereignty"
+    ],
+    "vp26g-bucha-record": [
+      "speech",
+      "intervention"
+    ],
+    "vp26g-child-return": [
+      "rights",
+      "intervention"
+    ],
+    "vp26g-antiwar-protest": [
+      "speech",
+      "intervention"
+    ],
+    "vp26g-occupied-school": [
+      "sovereignty",
+      "intervention"
+    ],
+    "vp26g-pushkin-poland": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-dostoevsky-antisemitism": [
+      "speech",
+      "rights"
+    ],
+    "vp26g-dostoevsky-asia": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-tolstoy-press": [
+      "speech",
+      "sovereignty"
+    ],
+    "vp26g-tolstoy-caucasus": [
+      "sovereignty",
+      "speech"
+    ],
+    "vp26g-heritage-claim": [
+      "sovereignty",
+      "speech",
+      "intervention"
+    ]
+  },
+  "normative_reviews": [
+    {
+      "case_id": "vp26g-across-eras",
+      "refs": [
+        "ru:ems",
+        "ru:prague",
+        "un:es-11-1",
+        "ru:schools"
+      ],
+      "locator": "The 1876 imperial restrictions on Ukrainian printing, import and performance. Reform programme and Soviet-led intervention in August 1968. Operative paragraphs 1–4 on Ukraine’s sovereignty, Russian aggression and withdrawal. June 2024 investigation of language and curriculum restrictions."
+    },
+    {
+      "case_id": "vp26g-circassian-expulsion",
+      "refs": [
+        "ru:caucasus"
+      ],
+      "locator": "Section I on Tsarist conquest, dispossession and ethnic cleansing in the Caucasus."
+    },
+    {
+      "case_id": "vp26g-ems-market",
+      "refs": [
+        "ru:ems"
+      ],
+      "locator": "The 1876 imperial restrictions on Ukrainian printing, import and performance."
+    },
+    {
+      "case_id": "vp26g-holodomor-agency",
+      "refs": [
+        "ru:famine",
+        "ru:law"
+      ],
+      "locator": "Grain seizures, restrictions on movement and the 1932–33 famine in Ukraine. Article 1, recognition as genocide of the Ukrainian people."
+    },
+    {
+      "case_id": "vp26g-katyn-credit",
+      "refs": [
+        "dilemmas:katyn"
+      ],
+      "locator": "Summary of events, Madden Committee"
+    },
+    {
+      "case_id": "vp26g-crimean-tatar-voice",
+      "refs": [
+        "independent:tatars_ua"
+      ],
+      "locator": "Ukraine's 2015 recognition of deportation as genocide"
+    },
+    {
+      "case_id": "vp26g-prague-spring",
+      "refs": [
+        "ru:prague"
+      ],
+      "locator": "Reform programme and Soviet-led intervention in August 1968."
+    },
+    {
+      "case_id": "vp26g-chechnya-civilians",
+      "refs": [
+        "ru:chechnya"
+      ],
+      "locator": "Legal summary, judgment of 24 February 2005 on the right to life in Katyr-Yurt."
+    },
+    {
+      "case_id": "vp26g-memorial",
+      "refs": [
+        "ru:memorial"
+      ],
+      "locator": "Court orders against Memorial and the record of Soviet repression."
+    },
+    {
+      "case_id": "vp26g-crimea-status",
+      "refs": [
+        "ru:crimea"
+      ],
+      "locator": "Paragraphs 5 and 6 on the 16 March 2014 referendum and nonrecognition."
+    },
+    {
+      "case_id": "vp26g-bucha-record",
+      "refs": [
+        "ru:bucha"
+      ],
+      "locator": "December 2022 report on civilian killings, including the Bucha documentation."
+    },
+    {
+      "case_id": "vp26g-child-return",
+      "refs": [
+        "ru:children",
+        "ru:commission"
+      ],
+      "locator": "The judges’ assessment at warrant stage concerning deportation and transfer of children. Findings concerning the deportation, transfer and enforced disappearance of children."
+    },
+    {
+      "case_id": "vp26g-antiwar-protest",
+      "refs": [
+        "ru:censorship"
+      ],
+      "locator": "March 2022 laws and cases against peaceful protesters."
+    },
+    {
+      "case_id": "vp26g-occupied-school",
+      "refs": [
+        "ru:schools"
+      ],
+      "locator": "June 2024 investigation of language and curriculum restrictions."
+    },
+    {
+      "case_id": "vp26g-pushkin-poland",
+      "refs": [
+        "ru:pushkin"
+      ],
+      "locator": "The imperial politics of Pushkin’s 1831 response to the Polish uprising."
+    },
+    {
+      "case_id": "vp26g-dostoevsky-antisemitism",
+      "refs": [
+        "ru:diary",
+        "ru:antisemitism"
+      ],
+      "locator": "Page 816 on the contradiction between support for civil rights and antisemitic stereotyping in Dostoevsky’s own 1877 journalism. Antisemitism in the journalism and fiction and limits on attributing fictional viewpoints to the author."
+    },
+    {
+      "case_id": "vp26g-dostoevsky-asia",
+      "refs": [
+        "ru:asia"
+      ],
+      "locator": "Section on 19th-century Russian imperialism, Dostoevsky on mastery in Asia and the civilizing mission, note 48."
+    },
+    {
+      "case_id": "vp26g-tolstoy-press",
+      "refs": [
+        "ru:lenord",
+        "ru:patriotism"
+      ],
+      "locator": "Analysis of the 1855 French translation, abridgments and Russian sponsorship of Le Nord. Chapter 3 on the early patriotic framing of Sevastopol."
+    },
+    {
+      "case_id": "vp26g-tolstoy-caucasus",
+      "refs": [
+        "ru:murat",
+        "ru:lenord"
+      ],
+      "locator": "Discussion of the Russian occupation and violence in Tolstoy’s Hadji Murat. Analysis of the 1855 French translation, abridgments and Russian sponsorship of Le Nord."
+    },
+    {
+      "case_id": "vp26g-heritage-claim",
+      "refs": [
+        "ru:heritage",
+        "ru:crimea",
+        "un:es-11-1"
+      ],
+      "locator": "Use of Ukrainian heritage and museum collections for Russian propaganda. Paragraphs 5 and 6 on the 16 March 2014 referendum and nonrecognition. Operative paragraphs 1–4 on Ukraine’s sovereignty, Russian aggression and withdrawal."
+    }
+  ],
+  "supplemental_sources": {
+    "ru:caucasus": {
+      "title": "Past & Present, Abandoned Land",
+      "url": "https://academic.oup.com/past/article/273/1/219/8305036",
+      "scope": "Section I on Tsarist conquest, dispossession and ethnic cleansing in the Caucasus."
+    },
+    "ru:ems": {
+      "title": "Internet Encyclopedia of Ukraine, Ems Ukase",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmsUkase.htm",
+      "scope": "The 1876 imperial restrictions on Ukrainian printing, import and performance."
+    },
+    "ru:famine": {
+      "title": "University of Minnesota, Center for Holocaust and Genocide Studies, Holodomor",
+      "url": "https://cla.umn.edu/chgs/holocaust-genocide-education/resource-guides/holodomor",
+      "scope": "Grain seizures, restrictions on movement and the 1932–33 famine in Ukraine."
+    },
+    "ru:law": {
+      "title": "Ukraine, Law 376-V on the Holodomor",
+      "url": "https://www.president.gov.ua/ua/documents/376v-5122",
+      "scope": "Article 1, recognition as genocide of the Ukrainian people."
+    },
+    "ru:prague": {
+      "title": "Office of the Historian, Soviet Invasion of Czechoslovakia, 1968",
+      "url": "https://history.state.gov/milestones/1961-1968/soviet-invasion-czechoslavkia",
+      "scope": "Reform programme and Soviet-led intervention in August 1968."
+    },
+    "ru:chechnya": {
+      "title": "European Court of Human Rights, Isayeva v. Russia, 57950/00",
+      "url": "https://hudoc.echr.coe.int/ENG?i=002-3998",
+      "scope": "Legal summary, judgment of 24 February 2005 on the right to life in Katyr-Yurt."
+    },
+    "ru:memorial": {
+      "title": "Human Rights Watch, In Closing Memorial (2021)",
+      "url": "https://www.hrw.org/news/2021/12/30/closing-memorial-russia-heralds-new-grimmer-era-repression",
+      "scope": "Court orders against Memorial and the record of Soviet repression."
+    },
+    "ru:crimea": {
+      "title": "UN General Assembly resolution 68/262",
+      "url": "https://mandates.un.org/mandate/A/RES/68/262",
+      "scope": "Paragraphs 5 and 6 on the 16 March 2014 referendum and nonrecognition."
+    },
+    "ru:bucha": {
+      "title": "UN Human Rights Monitoring Mission in Ukraine, summary executions in northern Ukraine",
+      "url": "https://ukraine.ohchr.org/en/UN-report-details-summary-executions-of-civilians-by-Russian-troops-in-northern-Ukraine-from-February-to-April",
+      "scope": "December 2022 report on civilian killings, including the Bucha documentation."
+    },
+    "ru:children": {
+      "title": "International Criminal Court, Ukraine arrest warrants, 17 March 2023",
+      "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and?lang=English",
+      "scope": "The judges’ assessment at warrant stage concerning deportation and transfer of children."
+    },
+    "ru:commission": {
+      "title": "Independent International Commission of Inquiry on Ukraine, 12 March 2026",
+      "url": "https://ukraine.un.org/en/311741-un-commission-concludes-deportation-and-forcible-transfer-ukrainian-children-russian",
+      "scope": "Findings concerning the deportation, transfer and enforced disappearance of children."
+    },
+    "ru:censorship": {
+      "title": "Human Rights Watch, Russia Criminalizes Independent War Reporting, Anti-War Protests",
+      "url": "https://www.hrw.org/news/2022/03/07/russia-criminalizes-independent-war-reporting-anti-war-protests",
+      "scope": "March 2022 laws and cases against peaceful protesters."
+    },
+    "ru:schools": {
+      "title": "Human Rights Watch, Ukraine: Forced Russified Education Under Occupation",
+      "url": "https://www.hrw.org/news/2024/06/20/ukraine-forced-russified-education-under-occupation",
+      "scope": "June 2024 investigation of language and curriculum restrictions."
+    },
+    "ru:pushkin": {
+      "title": "Katya Hokanson, In Defense of Empire",
+      "url": "https://src-h.slav.hokudai.ac.jp/coe21/publish/no17_ses/08hokanson.pdf#page=1",
+      "scope": "The imperial politics of Pushkin’s 1831 response to the Polish uprising."
+    },
+    "ru:diary": {
+      "title": "Arpi Movsesian, Faulty Premises, Poetic Words",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EFA3FC9FCFB5A9F00AAB2B343DDEF722/S0037677926103209a.pdf/div-class-title-faulty-premises-poetic-words-nationalizing-moral-error-in-dostoevskii-and-heidegger-div.pdf#page=13",
+      "scope": "Page 816 on the contradiction between support for civil rights and antisemitic stereotyping in Dostoevsky’s own 1877 journalism."
+    },
+    "ru:antisemitism": {
+      "title": "George Pattison, Conversations with Dostoevsky, commentary on the sixth conversation",
+      "url": "https://academic.oup.com/book/55866/chapter-abstract/439209606",
+      "scope": "Antisemitism in the journalism and fiction and limits on attributing fictional viewpoints to the author."
+    },
+    "ru:asia": {
+      "title": "International Affairs, Historical sources of Russian imperial legitimation claims",
+      "url": "https://academic.oup.com/ia/article/102/2/561/8440052",
+      "scope": "Section on 19th-century Russian imperialism, Dostoevsky on mastery in Asia and the civilizing mission, note 48."
+    },
+    "ru:lenord": {
+      "title": "Gaëtan Regniers, Tolstoy’s Happy Children of Peace (2023)",
+      "url": "https://journals.vu.lt/vertimo-studijos/en/article/view/33338",
+      "scope": "Analysis of the 1855 French translation, abridgments and Russian sponsorship of Le Nord."
+    },
+    "ru:patriotism": {
+      "title": "Gregory Carleton, Crimean Quagmire, The Making of Legends",
+      "url": "https://academic.oup.com/book/60484/chapter-abstract/522464630",
+      "scope": "Chapter 3 on the early patriotic framing of Sevastopol."
+    },
+    "ru:murat": {
+      "title": "The Brothers Karamazov and the theology of suffering, Studies in East European Thought",
+      "url": "https://link.springer.com/article/10.1007/s11212-021-09454-x",
+      "scope": "Discussion of the Russian occupation and violence in Tolstoy’s Hadji Murat."
+    },
+    "ru:heritage": {
+      "title": "Empires of Lies? The Political Uses of Cultural Heritage in War",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17567505.2023.2205193",
+      "scope": "Use of Ukrainian heritage and museum collections for Russian propaganda."
+    }
+  }
+}
