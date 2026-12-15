@@ -10,6 +10,8 @@ For a split handoff use --publish-only on lab-cpu, followed by --submit-publishe
 --owner NAME on the single native coordinator after the publication succeeded.
 The second stage streams all objects, never unpacks or uploads, and shares the
 same attempt journal and PLAN checks as --submit.
+Use --store-reader lab-cpu with --submit-published when only the CPU pod can
+reach the store. The existing bounded pod-run helper reads, never submits.
 Only an authorized native operator should use --submit. On uncertainty read
 the original job with labctl job result edu27-multitopic-1215-s0.
 """
@@ -23,6 +25,7 @@ import json
 import os
 from pathlib import Path
 import re
+import secrets
 import shutil
 import subprocess
 import tarfile
@@ -164,11 +167,42 @@ def verify(lab, release, root, pin):
     return doc
 
 
-def published(root, doc, pin):
-    prefix = doc["pack"]["location"]
+def expected_hashes(doc, pin):
     expected = {name: doc["pack"][name]["sha256"] for name in (seal.TRAIN, seal.ARCHIVE)}
     expected.update({name: doc["receipts"][name] for name in ("ft-format-checks.json", "planned-draws.json")})
     expected["manifest.json"] = pin
+    return expected
+
+
+def published_on_cpu(lab, doc, pin):
+    """Read the existing five objects in one authenticated Lab CPU session.
+
+    No local store alias, copying, writes, receipt supplied by a caller, or
+    second journal. The freshly computed hashes must be returned by this call.
+    """
+    expected = expected_hashes(doc, pin)
+    tag = "pack-1215-" + secrets.token_hex(16)
+    command = ('set -euo pipefail; prefix=$1; tag=$2; shift 2; '
+               'for name in "$@"; do '
+               'line=$("$HOME/.local/bin/mc" cat "$prefix/$name" | sha256sum); '
+               'printf "%s %s %s\\n" "$tag" "$name" "${line%% *}"; done')
+    result = subprocess.run(
+        ["bash", "tools/lab-helper/pod-run.sh", "--name", "edu27-pack-read-1215",
+         "--pod", "lab-cpu", "--timeout", "240", "--mem-gb", "1",
+         "--tail", "12", "--sentinel", "--", "bash", "-c", command,
+         "store-read", doc["pack"]["location"], tag, *expected],
+        cwd=lab, stdout=subprocess.PIPE, text=True, timeout=300, check=True)
+    lines = result.stdout.splitlines()
+    reported = [s for s in lines if s.startswith(tag + " ")]
+    check(reported == [f"{tag} {name} {digest}" for name, digest in expected.items()],
+          "lab-cpu readback missing or mismatched")
+    check(not any("SENTINEL LOST" in s for s in lines), "lab-cpu sentinel lost")
+    print("lab-cpu readback verified", pin, len(expected), "objects", flush=True)
+
+
+def published(root, doc, pin):
+    prefix = doc["pack"]["location"]
+    expected = expected_hashes(doc, pin)
     mc = Path.home() / ".local/bin/mc"
     for name, digest in expected.items():
         remote = prefix + "/" + name
@@ -215,11 +249,14 @@ def main():
     parser.add_argument("--lab", type=Path, required=True)
     parser.add_argument("--sha256", required=True)
     parser.add_argument("--owner")
+    parser.add_argument("--store-reader", choices=("local", "lab-cpu"), default="local")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--submit", action="store_true")
     mode.add_argument("--publish-only", action="store_true")
     mode.add_argument("--submit-published", action="store_true")
     args = parser.parse_args()
+    check(args.store_reader == "local" or args.submit_published,
+          "lab-cpu reader is only for --submit-published")
     lab, pin = args.lab.resolve(), args.sha256
     check(re.fullmatch("[a-f0-9]{64}", pin), "manifest SHA256 required")
     with tempfile.TemporaryDirectory(prefix="edu27-1215-") as tmp:
@@ -241,7 +278,10 @@ def main():
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             ready(lab, pin, attempt)
             command = submit_args(doc, pin, args.owner)
-            published(None if args.submit_published else root, doc, pin)
+            if args.store_reader == "lab-cpu":
+                published_on_cpu(lab, doc, pin)
+            else:
+                published(None if args.submit_published else root, doc, pin)
             ready(lab, pin, attempt)
             with attempt.open("x") as out:
                 json.dump({"job": NAME, "manifest": pin, "command": command}, out)

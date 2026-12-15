@@ -7,7 +7,7 @@ REL = HERE / 'release'
 NAME = 'edu27-multitopic-1215-s0'
 
 
-def test_handoff(lab):
+def test_handoff(lab, via_cpu=False):
     if not __debug__:
         raise RuntimeError('Assertions must be enabled')
     with tempfile.TemporaryDirectory() as tmp:
@@ -21,6 +21,15 @@ def test_handoff(lab):
         manifest = Path('results/mixed-topic-27b/pack-1215/manifest.json')
         reader = Path('tools/lab-jobs/blocks/kinds/direct27b/code/pack_input.py')
         plan = fake / 'tools/lab-coord/plan/PLAN.tsv'
+        helper = fake / 'tools/lab-helper/pod-run.sh'
+        helper.parent.mkdir(parents=True)
+        helper.write_text('''#!/bin/bash
+set -euo pipefail
+[[ "$1" == --name && "$2" == edu27-pack-read-1215 && "$3" == --pod && "$4" == lab-cpu ]]
+while [[ "$1" != -- ]]; do shift; done
+shift
+HOME="$HOME/pod" "$@" | tail -12 | cut -c1-200
+''')
         for file in [fake / manifest, fake / reader, plan]:
             file.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(lab/reader,fake/reader)
@@ -63,11 +72,22 @@ esac
         assert not list(store.iterdir())
         run(HERE,'--publish-only')
         assert len(list(store.iterdir()))==5 and not (home/'requests').exists()
+        if via_cpu:
+            pod = home/'pod'
+            (pod/'.local/bin').mkdir(parents=True)
+            (pod/'store').symlink_to(store)
+            (commands/'mc').rename(pod/'.local/bin/mc')
+            submit.extend(['--store-reader','lab-cpu'])
+            run(pc,'--store-reader','lab-cpu',fail='only for --submit-published')
+            original=helper.read_text()
+            helper.write_text('echo stale-readback')
+            run(pc,*submit,fail='missing or mismatched')
+            helper.write_text(original)
         plan.write_text('id\tkind\targs\n'+NAME+'\tdirect27b\t{}\n')
         run(pc,*submit,fail='same identity')
         plan.write_text('id\tkind\targs\n')
         (store/'manifest.json').write_text('invalid')
-        run(pc,*submit,fail='conflicting store')
+        run(pc,*submit,fail='missing or mismatched' if via_cpu else 'conflicting store')
         assert (store/'manifest.json').read_text()=='invalid'
         shutil.copyfile(REL/'manifest.json',store/'manifest.json')
         run(pc,*submit)
@@ -80,4 +100,4 @@ esac
 
 
 if __name__ == '__main__':
-    test_handoff(Path(sys.argv[1]).resolve())
+    test_handoff(Path(sys.argv[1]).resolve(), '--cpu-fixture' in sys.argv)
