@@ -1,0 +1,46 @@
+{
+  "schema": "lab.values-complexity-manifest.v1",
+  "status": "candidate_not_admitted",
+  "dataset": "values-complexity-20261213",
+  "parent": "values-depth-20261213",
+  "new_rows": 106,
+  "new_cases": 53,
+  "new_local_groups": 47,
+  "output_rows": 696,
+  "output_cases": 348,
+  "output_groups": 257,
+  "output_values_git_blob_sha1": "cc841421fa50fd4e8d6d3d9a1c3e9c47806a204d",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "d1377324065659cd2fff21bed82d89db9236f686",
+      "bytes": 4198
+    },
+    {
+      "path": "complexity-policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "54ac5ed64947d23892c9e68d464719b604c8bcba",
+      "bytes": 3829
+    },
+    {
+      "path": "extend-complexity.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "a1b4b8144ac5fff38bda6004c238c9213e313f82",
+      "bytes": 11032
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "fd031bb021d6dae351eb2d0094932380b5d528e6",
+      "bytes": 4205
+    },
+    {
+      "path": "train/complexity.jsonl",
+      "role": "training",
+      "git_blob_sha1": "6d77f22963c91dd9b663ec2bdcee4dcea6d688c9",
+      "bytes": 124921,
+      "rows": 106
+    }
+  ]
+}

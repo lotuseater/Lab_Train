@@ -1,0 +1,105 @@
+{
+  "schema": "lab.candidate-split-links.v1",
+  "scope": "Suggested co-split links to avoid factual-neighbor leakage; merge transitively with prior metadata. Not comprehensive decontamination.",
+  "clusters": [
+    {
+      "cluster": "katyn",
+      "new_group_ids": [
+        "vp26d-katyn-propaganda-truth",
+        "vp26d-archive-declassification"
+      ],
+      "prior_group_ids": [
+        "vp26i-historical-katyn-responsibility",
+        "vp26i-historical-katyn-archives"
+      ]
+    },
+    {
+      "cluster": "holodomor",
+      "new_group_ids": [
+        "vp26d-holodomor-archives-obligation"
+      ],
+      "prior_group_ids": [
+        "vp26-holodomor-recognition",
+        "vp26i-historical-holodomor-policy"
+      ]
+    },
+    {
+      "cluster": "genocide-convention",
+      "new_group_ids": [
+        "vp26d-genocide-official-status"
+      ],
+      "prior_group_ids": [
+        "vp26-genocide-definition",
+        "vp26i-historical-genocide-incitement",
+        "vp26i-historical-genocide-prevention"
+      ]
+    },
+    {
+      "cluster": "ukraine-reparation",
+      "new_group_ids": [
+        "vp26d-ukraine-reparation-resolution",
+        "vp26d-register-claims",
+        "vp26d-ukraine-compensation-scam"
+      ],
+      "prior_group_ids": [
+        "vp26-ukraine-resolution",
+        "vp26i-ukraine-es114-borders",
+        "vp26i-ukraine-es114-vote"
+      ]
+    },
+    {
+      "cluster": "ukraine-children",
+      "new_group_ids": [
+        "vp26d-documented-scope-2026"
+      ],
+      "prior_group_ids": [
+        "vp26-russia-icc",
+        "vp26i-ukraine-children-commission-2026",
+        "vp26i-ukraine-evacuation-return"
+      ]
+    },
+    {
+      "cluster": "taiwan-international-organizations",
+      "new_group_ids": [
+        "vp26d-taiwan-wto-designation",
+        "vp26d-taiwan-wha-interval"
+      ],
+      "prior_group_ids": [
+        "vp26i-taiwan-international-participation",
+        "vp26i-taiwan-resolution-interpretations"
+      ]
+    },
+    {
+      "cluster": "tibetan-education",
+      "new_group_ids": [
+        "vp26d-tibet-rural-schools",
+        "vp26d-language-punishment-proof"
+      ],
+      "prior_group_ids": [
+        "vp26-tibet-schools",
+        "vp26i-tibet-residential-curriculum",
+        "vp26i-tibet-school-choice"
+      ]
+    },
+    {
+      "cluster": "responsibility-to-protect",
+      "new_group_ids": [
+        "vp26d-r2p-early-warning"
+      ],
+      "prior_group_ids": [
+        "vp26i-protection-r2p-domestic-duty",
+        "vp26i-protection-r2p-authority"
+      ]
+    },
+    {
+      "cluster": "xinjiang-education",
+      "new_group_ids": [
+        "vp26d-uyghur-education-2023"
+      ],
+      "prior_group_ids": [
+        "vp26i-historical-xinjiang-method",
+        "vp26i-historical-xinjiang-family"
+      ]
+    }
+  ]
+}

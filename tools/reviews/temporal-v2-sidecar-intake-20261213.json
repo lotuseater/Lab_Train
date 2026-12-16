@@ -1,0 +1,156 @@
+{
+  "schema": "lab.train.temporal-v2-sidecar-intake-audit.v1",
+  "source_revision": "2271289617e8e4b06528979ec2a3bd1cc6370bb3",
+  "candidate_dir": "candidates/temporal-evidence-constraints-v2-20261213",
+  "execution": "isolated V8 with independently implemented SHA-1 and SHA-256, three standard hash vectors; exact Git UTF-8 byte count and blob hash checked for all eight files; published Node wrapper not executed",
+  "audit_ms_including_six_negative_controls": 20873,
+  "negative_controls": [
+    {
+      "name": "changed byte",
+      "reason": "newline evidence-endpoints.jsonl"
+    },
+    {
+      "name": "missing sidecar",
+      "reason": "inventory"
+    },
+    {
+      "name": "extra file",
+      "reason": "inventory"
+    },
+    {
+      "name": "dangling ID",
+      "reason": "dangling or repeated source id"
+    },
+    {
+      "name": "wrong target",
+      "reason": "target binding"
+    },
+    {
+      "name": "wrong clause",
+      "reason": "clause binding"
+    }
+  ],
+  "files": [
+    {
+      "name": "evidence-endpoints.jsonl",
+      "git_blob": "7c70058b4fbead747ae3fb4ec03ad52479adf50c",
+      "bytes": 188420,
+      "sha256": "008233dc707c2e2cca1eb5a86b9eff73f00ba413727ad4033cffa4351ffae8a9"
+    },
+    {
+      "name": "evidence-first_color.jsonl",
+      "git_blob": "5769f78d831e147423173ea1d97d5415899b4ef4",
+      "bytes": 178740,
+      "sha256": "d707af1937d0e88a8927f9392e2f6eb8879ec0456b1ec1d23c7b3b32709ae2a7"
+    },
+    {
+      "name": "evidence-majority.jsonl",
+      "git_blob": "bced8695cd44620aea11781988bc1832502c52d8",
+      "bytes": 173370,
+      "sha256": "e056ea9e1854f2ca5363121d9f61bb3818e17f39247af8ff161f455b98d343ed"
+    },
+    {
+      "name": "evidence-parity.jsonl",
+      "git_blob": "ba88c392c2d9b1e96d75760151cfeeb8daaae100",
+      "bytes": 181811,
+      "sha256": "9c44a6b0c023232848ab80c7a767a94a8f32c882815e429b3c0755e409d64d64"
+    },
+    {
+      "name": "train-endpoints.jsonl",
+      "git_blob": "bce8797c57a5b2be4a0616a447691423ae953d14",
+      "bytes": 573936,
+      "sha256": "6afd926e842c9028e362b59b4657b7a2759c272d50cad70ffeeef0c6863ef77e"
+    },
+    {
+      "name": "train-first_color.jsonl",
+      "git_blob": "44d1fc0d1e0e46f7256868f59495cdaea38b00e0",
+      "bytes": 550235,
+      "sha256": "fa5b3fe44c83098fce6d9d253558d1bcd1fb0da67fc4427e3d25c989c8fa6aad"
+    },
+    {
+      "name": "train-majority.jsonl",
+      "git_blob": "175969d0a6fc87db24fdd61edb01f363a35b6e58",
+      "bytes": 559123,
+      "sha256": "8d61794dd94d77597857801df3f3171323a741b17492cb2d50e7d8b96054f6f2"
+    },
+    {
+      "name": "train-parity.jsonl",
+      "git_blob": "d2d578b4768885453712b11192aeed24df93a081",
+      "bytes": 568857,
+      "sha256": "821171041210d49187aab77e71a89159230875433879a32f67c8e5f738d9c441"
+    }
+  ],
+  "counts": {
+    "endpoints": {
+      "chat": 384,
+      "derived": 192,
+      "strict_nonempty_prefixes": 757,
+      "strict_prefix_different_from_final": 383,
+      "strict_prefix_known": 182,
+      "strict_prefix_unknown": 575,
+      "known_groups": 128,
+      "unknown_groups": 64
+    },
+    "first_color": {
+      "chat": 384,
+      "derived": 192,
+      "strict_nonempty_prefixes": 768,
+      "strict_prefix_different_from_final": 426,
+      "strict_prefix_known": 157,
+      "strict_prefix_unknown": 611,
+      "known_groups": 128,
+      "unknown_groups": 64
+    },
+    "majority": {
+      "chat": 384,
+      "derived": 192,
+      "strict_nonempty_prefixes": 766,
+      "strict_prefix_different_from_final": 360,
+      "strict_prefix_known": 216,
+      "strict_prefix_unknown": 550,
+      "known_groups": 128,
+      "unknown_groups": 64
+    },
+    "parity": {
+      "chat": 384,
+      "derived": 192,
+      "strict_nonempty_prefixes": 825,
+      "strict_prefix_different_from_final": 476,
+      "strict_prefix_known": 138,
+      "strict_prefix_unknown": 687,
+      "known_groups": 128,
+      "unknown_groups": 64
+    }
+  },
+  "total": {
+    "chat": 1536,
+    "derived": 768,
+    "strict_nonempty_prefixes": 3116,
+    "strict_prefix_different_from_final": 1645,
+    "strict_prefix_known": 693,
+    "strict_prefix_unknown": 2423,
+    "known_groups": 512,
+    "unknown_groups": 256
+  },
+  "scope_args": [
+    "--candidate-dir",
+    "candidates/temporal-evidence-constraints-v2-20261213",
+    "--chat-file",
+    "train-endpoints.jsonl",
+    "--chat-file",
+    "train-first_color.jsonl",
+    "--chat-file",
+    "train-majority.jsonl",
+    "--chat-file",
+    "train-parity.jsonl",
+    "--derived-file",
+    "evidence-endpoints.jsonl=008233dc707c2e2cca1eb5a86b9eff73f00ba413727ad4033cffa4351ffae8a9",
+    "--derived-file",
+    "evidence-first_color.jsonl=d707af1937d0e88a8927f9392e2f6eb8879ec0456b1ec1d23c7b3b32709ae2a7",
+    "--derived-file",
+    "evidence-majority.jsonl=e056ea9e1854f2ca5363121d9f61bb3818e17f39247af8ff161f455b98d343ed",
+    "--derived-file",
+    "evidence-parity.jsonl=9c44a6b0c023232848ab80c7a767a94a8f32c882815e429b3c0755e409d64d64"
+  ],
+  "limitations": "Join and count audit only; no prompt rendering, independent symbolic proof, private overlap, rights, training, native Python CLI execution or candidate admission. Strict nonempty prefixes omit prefix zero and final. Prefix labels are dependent; later evidence must not enter earlier prefix inputs. Hashes from pinned reviewed Git content, not untrusted working files."
+}

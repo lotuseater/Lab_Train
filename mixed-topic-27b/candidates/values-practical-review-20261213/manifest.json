@@ -1,0 +1,90 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "dataset": "values-practical-review-20261213",
+  "version": "1.0.0",
+  "status": "candidate_not_admitted",
+  "relation": "Complement previous authored candidates only; materialized conservative selection replaces its own inputs if used. Do not concatenate selected output with input candidates.",
+  "counts": {
+    "rows": 96,
+    "authored_cases": 48,
+    "local_groups": 46,
+    "languages": {
+      "en": 48,
+      "uk": 48
+    },
+    "topics": {
+      "values": 52,
+      "politics": 44
+    },
+    "sections": {
+      "artifact": 38,
+      "analysis": 36,
+      "calculation": 10,
+      "factual": 12
+    },
+    "generated_paraphrases": 0
+  },
+  "files": [
+    {
+      "path": "train/practical.jsonl",
+      "role": "training",
+      "git_blob_sha1": "49d021354f7a7f52f3e484dd95a0ae1caacdffb6",
+      "bytes": 108983,
+      "rows": 96
+    },
+    {
+      "path": "selection-policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "44f9ef936424f865361556c509cb8af557ff9813",
+      "bytes": 20757
+    },
+    {
+      "path": "materialize.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "25f343c05d42d924f3a51853a704122b87ce687e",
+      "bytes": 8412
+    },
+    {
+      "path": "verify.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "07bc6743675f319fb388b64fe4eae35a5d695fe8",
+      "bytes": 3395
+    },
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "6267f378824e2c55e1e2cc58a3fbd189de3e7d2d",
+      "bytes": 4270
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "82424cf22d7a5ad57f5480e6fdeff73d8708d01c",
+      "bytes": 2436
+    }
+  ],
+  "source_registry": "selection-policy.json#sources",
+  "selection": {
+    "policy": "selection-policy.json",
+    "materializer": "materialize.cjs",
+    "expected_rows": 664,
+    "expected_cases": 332,
+    "expected_factual_cases": 80,
+    "generated_rows": 0,
+    "status": "candidate_not_admitted"
+  },
+  "verification": {
+    "runtime": "isolated V8",
+    "results": "audit-results.json",
+    "node_cli_executed": false,
+    "git_blob_pins_checked": 19,
+    "normalized_exact_overlap_new_vs_generated_v3": 0
+  },
+  "license": "Repository owner to establish outbound license; cited sources are not license grants.",
+  "limitations": [
+    "Not semantic or protected heldout deduplication",
+    "No external human linguistic/legal review",
+    "No target tokenizer/mask, rights qualification or model/native run",
+    "No actual training performance measurement"
+  ]
+}

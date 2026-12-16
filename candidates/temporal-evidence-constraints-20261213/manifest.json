@@ -1,0 +1,105 @@
+{
+  "schema": "lab.temporal-evidence-candidate-manifest.v1",
+  "candidate": "candidates/temporal-evidence-constraints-20261213",
+  "purpose": "Public bilingual train-candidate for reasoning over partially observed red/blue event order and reliable inter-window constraints",
+  "status": "candidate_only_not_selected_for_training",
+  "generated_date": "2026-12-13",
+  "generator": {
+    "path": "generate.cjs",
+    "git_blob_sha": "3ab2072986eb78778d887fa35d1c115680a22f00",
+    "sha256": "99e3f0aa60dc1fdf0b7769fa117d6be1f7bd7889ea56d8d35dac216547035a4d",
+    "deterministic_seed": 20261213,
+    "groups_per_task_length_answer": 16,
+    "runtime": "Node.js stdlib only (CommonJS, no network)"
+  },
+  "verifier": {
+    "path": "test_generate.cjs",
+    "git_blob_sha": "df95fcab2448d3a015f8d1b17f2a9efd71eb11cc",
+    "sha256": "1882527a3d8803e8e5f20a043133a866fbdf70ac51527c5f320b59623835da25",
+    "observed": "14/14 JS core/generator independent finite-solver validation passed in isolated V8; Node.js CLI execution not yet separately verified",
+    "test_scope": "source generation, independent 2^N histories, determinism, bilingual pairing, counts and leak/shortcut controls"
+  },
+  "counts": {
+    "groups": 768,
+    "rows": 1536,
+    "languages": {
+      "en": 768,
+      "uk": 768
+    },
+    "pair_lengths": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "tasks": [
+      "first_color",
+      "parity",
+      "endpoints",
+      "majority"
+    ],
+    "each_task_per_language": 192,
+    "each_task_per_language_length_answer": 16,
+    "unknown_groups": 256,
+    "known_groups": 512,
+    "known_groups_with_multiple_compatible_histories": 101,
+    "known_groups_requiring_relational_evidence_if_relations_removed": 426,
+    "observation_only_oracle_correct_rows": 684,
+    "observation_only_oracle_total_rows": 1536,
+    "note": "All groups have at least one visible and one obscured interval and at least one reliable inter-window relation. Observed answers are exact logical consequences, not a probability posterior."
+  },
+  "file_checks": [
+    {
+      "path": "train-first_color.jsonl",
+      "rows": 384,
+      "bytes": 541499,
+      "max_line_bytes": 2359,
+      "sha256": "914a1066c2cfebbb67363bc00fb35b1e1eafc5de66eaa5c2bd81770b2544da0a",
+      "git_blob_sha": "528072df2261e7cbf7940a78172d2d9edc34bbeb"
+    },
+    {
+      "path": "train-parity.jsonl",
+      "rows": 384,
+      "bytes": 555297,
+      "max_line_bytes": 2401,
+      "sha256": "4d44365fb9e57428565f6e9b0ce205be341bafdd522bc8108d15d1b6fc0b29c9",
+      "git_blob_sha": "4c6a82dc72989c4e2ef10ae18be2ba06e920a863"
+    },
+    {
+      "path": "train-endpoints.jsonl",
+      "rows": 384,
+      "bytes": 562275,
+      "max_line_bytes": 2604,
+      "sha256": "3d89972b7ed6166d3d6dcc3f65515fbffedd2f0d44620e36bae0b199031288ac",
+      "git_blob_sha": "1dd319eb01ce9fc831eeb00619f021136e7b217e"
+    },
+    {
+      "path": "train-majority.jsonl",
+      "rows": 384,
+      "bytes": 546805,
+      "max_line_bytes": 2404,
+      "sha256": "b67e3c7d3793cfd05a5d743005cf92ca99bffc533b26b7ccba2c3b67b8bcfe12",
+      "git_blob_sha": "7fb9087bfa275d1d0a113fe47c96d96f0f034fc5"
+    }
+  ],
+  "total_data_bytes": 2205876,
+  "source_and_rights": {
+    "origin": "newly program-generated synthetic textual event statements, no copied images or third-party text",
+    "license_assessment": "not_asserted; retain under project-owner rights review before selection",
+    "data_kind": "training candidate; public and unsuitable as sealed benchmark",
+    "no_real_media": true,
+    "no_private_eval_data": true,
+    "no_external_data_acquisition": true,
+    "group_split_unit": "group_id (one evidence world and question, paired English/Ukrainian rows); keep complete groups together",
+    "student_inputs": "only messages[]; evidence metadata is for an auditor and must not be concatenated into the student prompt"
+  },
+  "readiness": {
+    "candidate_source_and_count_audited": true,
+    "actual_Node_CLI_execution_confirmed": false,
+    "existing_lab_train_prompt_auditor_run": false,
+    "selected_train_pack_updated": false,
+    "near_duplicate_or_prior_selected_corpus_overlap_checked": false,
+    "private_heldout_overlap_checked": false,
+    "actual_model_training_or_benefit_measured": false
+  }
+}

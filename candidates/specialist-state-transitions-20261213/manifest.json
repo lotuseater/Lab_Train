@@ -1,0 +1,98 @@
+{
+  "schema": "lab.train-candidate.v1",
+  "dataset_id": "specialist-state-transitions-20261213",
+  "status": "candidate_not_selected",
+  "created": "2026-12-13",
+  "purpose": "Bilingual structured state-transition and order/invariance training; semantic-interface and worked-supervision experiments.",
+  "provenance": {
+    "type": "original_deterministic_synthetic",
+    "generator": "generate.cjs",
+    "seed": 161213,
+    "external_sources": [],
+    "rights": "Original synthetic content generated for this repository; no third-party source material. No separate license asserted; follow repository owner licensing.",
+    "private_or_blind_data": false
+  },
+  "counts": {
+    "groups": 72,
+    "semantic_order_cases": 144,
+    "rows": 576,
+    "unique_prompt_strings_including_worked_alternatives": 1152,
+    "languages": {
+      "en": 288,
+      "uk": 288
+    },
+    "families": {
+      "periodic": 192,
+      "polynomial": 192,
+      "mixed": 192
+    },
+    "depths": {
+      "2": 192,
+      "3": 192,
+      "4": 192
+    },
+    "order_changes_final_groups": 36,
+    "order_invariant_groups": 36,
+    "verified_prefixes_in_rows": 1728
+  },
+  "files": {
+    "train-candidates.jsonl": {
+      "bytes": 963864,
+      "sha256": "1f0a9dc8c3f7db1b7e7ed16210f5d70d03d4d1cd8ec33fffb25070b7c24bd7cc",
+      "git_blob": "807414b25c11442edd853266ce33b5b3b9bc186c"
+    },
+    "groups.json": {
+      "bytes": 63893,
+      "sha256": "e6eb2822232a0609891f66adf3a84257fc58122ae43914118dc73fdce279be9e",
+      "git_blob": "335e295c8a4bf47e2821a6c80e51011d7eb73167"
+    },
+    "generate.cjs": {
+      "bytes": 11488,
+      "sha256": "c0f41d7d06bd2ffea62fc9708de60fa6fc8f81ce387b6a630183c74109fe05bb",
+      "git_blob": "3cbeef19f7e4adeebebcb709bd0148a7458122ad"
+    }
+  },
+  "split_policy": {
+    "public_rows": "train_candidate only; never secret/confirmatory evaluation",
+    "group_key": "group_id; canonical_key in groups.json identifies starting coordinate and unordered operator multiset under the eight signed axis permutations, using exact 3×3 stencil signatures of degree-at-most-two individual operators",
+    "keep_together": [
+      "two adjacent order variants",
+      "EN/UK views",
+      "irrelevant record-tag views",
+      "final-only/worked alternatives"
+    ],
+    "limitations": "No full cross-corpus equivalence join. Distinct group keys do not prove different composed functions or independent generalization."
+  },
+  "target_policy": {
+    "final_only": {
+      "input": "prompt",
+      "target": "answer"
+    },
+    "worked": {
+      "input": "worked_prompt",
+      "target": "worked_response"
+    },
+    "alternatives": "Choose one instruction/target format per row unless prospectively comparing formats; do not count both as independent semantic cases or pair worked_response with the final-only prompt.",
+    "structured": "For audit, training a specialist, or controlled representation supervision; never feed gold prefix_states/final to a final-only input."
+  },
+  "checks": {
+    "generator_assertions": 6499,
+    "separate_readback_assertions": 10588,
+    "deterministic_regeneration": true,
+    "prompt_parse_and_bigint_prefix_verification": true,
+    "group_key_verification": true,
+    "language_review": "Authored bilingual templates; independent human Ukrainian review pending",
+    "native_training": false,
+    "heldout_evaluation": false
+  },
+  "diagnostics_on_public_candidate": {
+    "denominator": 144,
+    "most_frequent_constant_answer_correct": 5,
+    "initial_only": 6,
+    "first_operation_only": 10,
+    "last_operation_only": 13,
+    "reverse_order": 69,
+    "ignore_quadratic_operations": 81,
+    "warning": "Constructed training distribution only; not model results. Quadratic-ignoring baseline is expected to solve periodic rows and some degenerate transformations."
+  }
+}

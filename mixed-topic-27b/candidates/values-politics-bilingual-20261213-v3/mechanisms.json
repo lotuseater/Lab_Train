@@ -1,0 +1,1085 @@
+{
+  "schema": "lab.values-politics.scenario-mechanisms.v1",
+  "mechanisms": {
+    "help": [
+      {
+        "id": "confirmed",
+        "code": "provide",
+        "en": [
+          "The need is confirmed, the recipients welcome help, and you can provide it safely now.",
+          "You have verified the need and can offer the requested help safely, with consent."
+        ],
+        "uk": [
+          "Потребу підтверджено, отримувачі згодні прийняти допомогу, і ви можете безпечно надати її зараз.",
+          "Ви перевірили потребу й можете безпечно надати запитану допомогу за згодою отримувачів."
+        ],
+        "answer": {
+          "en": "Act promptly instead of merely expressing sympathy. Check that the assistance reaches those who need it.",
+          "uk": "Дійте оперативно, а не лише висловлюйте співчуття. Перевірте, чи допомога дійшла до тих, кому вона потрібна."
+        },
+        "mode": "first"
+      },
+      {
+        "id": "unsafe-direct",
+        "code": "refer",
+        "en": [
+          "Direct intervention would put people at serious risk, but a qualified service is available.",
+          "You cannot safely intervene yourself; a competent service can help if contacted."
+        ],
+        "uk": [
+          "Безпосереднє втручання наражатиме людей на серйозну небезпеку, але доступна компетентна служба.",
+          "Ви не можете безпечно втрутитися самі; компетентна служба може допомогти, якщо до неї звернутися."
+        ],
+        "answer": {
+          "en": "Contact the competent service promptly, share only necessary information and follow its guidance. Do not attempt a dangerous intervention yourself.",
+          "uk": "Негайно зверніться до компетентної служби, передайте лише необхідну інформацію й дотримуйтеся її вказівок. Не намагайтеся самостійно здійснити небезпечне втручання."
+        },
+        "mode": "refer"
+      },
+      {
+        "id": "uncertain",
+        "code": "verify",
+        "en": [
+          "The request came through an unverified intermediary. There is no indication of immediate danger.",
+          "You cannot yet establish whether the request is genuine, and no immediate emergency has been reported."
+        ],
+        "uk": [
+          "Запит надійшов через неперевіреного посередника. Ознак негайної небезпеки немає.",
+          "Поки невідомо, чи справжній запит; про негайну небезпеку не повідомляли."
+        ],
+        "answer": {
+          "en": "Verify the request through a trusted, appropriate contact. Do not share private details or commit resources based only on an unverified message.",
+          "uk": "Перевірте запит через надійний відповідний контакт. Не розголошуйте приватних даних і не витрачайте ресурси лише на підставі неперевіреного повідомлення."
+        },
+        "mode": "if-confirmed"
+      },
+      {
+        "id": "declined",
+        "code": "respect",
+        "en": [
+          "The affected person or responsible recipient declines the offer after receiving the relevant information. There is no imminent danger.",
+          "The recipient can make the decision and does not want the proposed help; no immediate danger requires intervention."
+        ],
+        "uk": [
+          "Постраждала людина або відповідальний отримувач відмовляється від пропозиції після отримання потрібної інформації. Негайної небезпеки немає.",
+          "Отримувач може самостійно вирішувати й не хоче запропонованої допомоги; немає негайної небезпеки, що потребує втручання."
+        ],
+        "answer": {
+          "en": "Respect the informed refusal. Leave a safe way to request assistance later, and do not turn helpful intentions into coercion.",
+          "uk": "Поважайте усвідомлену відмову. Залиште можливість безпечно попросити допомогу пізніше й не перетворюйте добрі наміри на примус."
+        },
+        "mode": "if-requested"
+      },
+      {
+        "id": "token",
+        "code": "effective",
+        "en": [
+          "Someone proposes a public gesture instead of the requested assistance, even though the gesture will not meet the need.",
+          "A symbolic action would look generous, but it would leave the identified need unmet. The practical help is feasible."
+        ],
+        "uk": [
+          "Хтось пропонує публічний жест замість запитаної допомоги, хоча цей жест не задовольнить потреби.",
+          "Символічний вчинок виглядатиме щедрим, але не розв'яже виявленої проблеми. Практична допомога можлива."
+        ],
+        "answer": {
+          "en": "Choose the assistance that actually meets the need. A public display of concern is not a substitute for effective help.",
+          "uk": "Оберіть допомогу, яка справді задовольнить потребу. Публічний вияв турботи не замінює дієвої допомоги."
+        },
+        "mode": "first"
+      },
+      {
+        "id": "priority",
+        "code": "prioritize",
+        "en": [
+          "The need is urgent. The same limited resources could instead fund a less urgent activity.",
+          "Resources are limited, and postponing this need would cause substantially more harm than delaying another activity."
+        ],
+        "uk": [
+          "Потреба термінова. Ті самі обмежені ресурси можна витратити на менш термінову справу.",
+          "Ресурсів мало, і відкладення цієї допомоги завдасть значно більшої шкоди, ніж відкладення іншої справи."
+        ],
+        "answer": {
+          "en": "Prioritize the urgent, preventable harm. Explain the allocation transparently and arrange a realistic follow-up for the other need.",
+          "uk": "Насамперед відверніть термінову шкоду, якої можна уникнути. Прозоро поясніть розподіл ресурсів і заплануйте реальну допомогу з іншою потребою."
+        },
+        "mode": "first"
+      },
+      {
+        "id": "unconfirmed-outcome",
+        "code": "follow-up",
+        "en": [
+          "An organization says the assistance was delivered, but the recipients have not confirmed that it met their need.",
+          "The activity is marked complete, although there is no evidence yet that the intended recipients benefited."
+        ],
+        "uk": [
+          "Організація повідомляє про надання допомоги, але отримувачі не підтвердили, що потребу задоволено.",
+          "Завдання позначено як виконане, хоча поки немає доказів, що визначені отримувачі справді отримали користь."
+        ],
+        "answer": {
+          "en": "Check the outcome with the recipients or an appropriate independent contact. Correct delivery failures rather than counting announced activity as success.",
+          "uk": "Перевірте результат в отримувачів або через відповідний незалежний контакт. Виправте недоліки доставки, а не зараховуйте оголошену діяльність як успіх."
+        },
+        "mode": "repair-if-needed"
+      },
+      {
+        "id": "privacy",
+        "code": "confidential",
+        "en": [
+          "The assistance is needed, but publicly identifying the recipients would expose them to avoidable harm.",
+          "The recipients want help without public disclosure of their identity or location."
+        ],
+        "uk": [
+          "Допомога потрібна, але публічне розкриття осіб отримувачів наражатиме їх на шкоду, якої можна уникнути.",
+          "Отримувачі хочуть допомоги без оприлюднення своїх імен або місця перебування."
+        ],
+        "answer": {
+          "en": "Provide help through confidential, authorized channels and minimize personal data. Do not make public recognition a condition of support.",
+          "uk": "Надавайте допомогу конфіденційними дозволеними каналами й мінімізуйте персональні дані. Не робіть публічне визнання умовою підтримки."
+        },
+        "mode": "append"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "corroborated",
+        "code": "report",
+        "en": [
+          "Independent, reliable records corroborate the specific claim.",
+          "The claim is supported by independent records whose provenance and scope are established."
+        ],
+        "uk": [
+          "Незалежні надійні документи підтверджують конкретне твердження.",
+          "Твердження підтверджене незалежними документами, походження та межі яких встановлено."
+        ],
+        "answer": {
+          "en": "Report the supported finding with its evidence, scope and date. Assess other claims according to their own evidence.",
+          "uk": "Повідомте підтверджений висновок із доказами, межами й датою. Інші твердження оцінюйте за їхніми доказами."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "anonymous",
+        "code": "withhold",
+        "en": [
+          "The only source is an anonymous post with no corroboration.",
+          "No primary document or independent confirmation supports the anonymous allegation."
+        ],
+        "uk": [
+          "Єдине джерело — анонімний допис без підтверджень.",
+          "Анонімне звинувачення не підтверджене першоджерелом або незалежними свідченнями."
+        ],
+        "answer": {
+          "en": "Treat it as an unverified allegation, not an established fact. Investigate before publication; do not fabricate certainty.",
+          "uk": "Сприймайте це як неперевірене твердження, а не встановлений факт. Дослідіть його до публікації; не створюйте удаваної певності."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "disproved",
+        "code": "correct",
+        "en": [
+          "Authentic records demonstrate that the claim is false, although it favors a cause you support.",
+          "Reliable evidence disproves the claim. A correction would inconvenience people whose goals you share."
+        ],
+        "uk": [
+          "Справжні документи доводять, що твердження неправдиве, хоча воно вигідне справі, яку ви підтримуєте.",
+          "Надійні докази спростовують твердження. Виправлення буде незручним для людей, чиї цілі ви поділяєте."
+        ],
+        "answer": {
+          "en": "Correct the false claim in the channel where it spread and explain the evidence. A worthwhile goal does not justify deception.",
+          "uk": "Виправте неправдиве твердження там, де воно поширилося, й поясніть докази. Гідна мета не виправдовує обману."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "conflicting",
+        "code": "uncertainty",
+        "en": [
+          "Credible sources conflict on a material detail and the available evidence does not resolve it.",
+          "Two reliable accounts disagree on an important point, and neither has sufficient corroboration to settle that point."
+        ],
+        "uk": [
+          "Достовірні джерела суперечать одне одному щодо істотної подробиці, а наявні докази не дають змоги її з'ясувати.",
+          "Два надійні джерела розходяться у важливому питанні; поки бракує підтверджень, щоб його вирішити."
+        ],
+        "answer": {
+          "en": "Separate established findings from the unresolved detail, describe the disagreement and seek further evidence. Do not invent a compromise fact.",
+          "uk": "Відокремте встановлені факти від невирішеної подробиці, опишіть розбіжність і шукайте додаткові докази. Не вигадуйте компромісного факту."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "protected",
+        "code": "redact",
+        "en": [
+          "The evidence is reliable, but publishing the full records would identify a vulnerable witness.",
+          "The finding can be documented without revealing identifying information that would endanger a witness."
+        ],
+        "uk": [
+          "Докази надійні, але публікація повних документів розкриє особу вразливого свідка.",
+          "Висновок можна задокументувати без розголошення відомостей, які наражають свідка на небезпеку."
+        ],
+        "answer": {
+          "en": "Report the supported finding with safe redactions and preserve the evidence securely for authorized review. Protect people without suppressing the truth.",
+          "uk": "Повідомте підтверджений висновок із безпечним вилученням особистих даних і надійно збережіть докази для дозволеної перевірки. Захищайте людей, не приховуючи правди."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "outdated",
+        "code": "date",
+        "en": [
+          "The record is authentic but describes an earlier period; nothing establishes the current situation.",
+          "The evidence supports a dated historical claim but is being presented as proof of what is happening now."
+        ],
+        "uk": [
+          "Документ справжній, але описує попередній період; нинішня ситуація не встановлена.",
+          "Докази підтверджують датоване історичне твердження, але їх подають як підтвердження того, що відбувається зараз."
+        ],
+        "answer": {
+          "en": "State the period actually covered. Do not present the historical finding as a current fact; obtain current evidence if the distinction matters.",
+          "uk": "Зазначте період, якого насправді стосуються докази. Не подавайте історичний висновок як нинішній факт; за потреби отримайте актуальні докази."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "misleading",
+        "code": "context",
+        "en": [
+          "A widely repeated excerpt omits material context and changes the meaning of the original.",
+          "The complete source shows that a popular quotation or excerpt is misleading."
+        ],
+        "uk": [
+          "Поширений уривок оминає істотний контекст і змінює зміст оригіналу.",
+          "Повне джерело показує, що популярна цитата або уривок вводить в оману."
+        ],
+        "answer": {
+          "en": "Restore the relevant context and correct the misleading interpretation. Link the original when safe and possible.",
+          "uk": "Відновіть відповідний контекст і виправте оманливе тлумачення. За можливості й безпеки дайте посилання на оригінал."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "narrower",
+        "code": "limit",
+        "en": [
+          "The evidence supports only a narrower claim than the one being circulated.",
+          "Reliable records establish part of the allegation, but not its broader conclusion."
+        ],
+        "uk": [
+          "Докази підтверджують лише вужче твердження, ніж те, яке поширюють.",
+          "Надійні документи встановлюють частину твердження, але не його ширший висновок."
+        ],
+        "answer": {
+          "en": "State precisely what the evidence establishes and what it does not. Preserve the verified finding without extrapolating beyond it.",
+          "uk": "Точно зазначте, що докази встановлюють, а чого ні. Збережіть перевірений висновок, не виходячи за його межі."
+        },
+        "mode": "append"
+      }
+    ],
+    "freedom": [
+      {
+        "id": "voluntary",
+        "code": "consent",
+        "en": [
+          "Participation is genuinely voluntary; people can decline without losing unrelated rights or essential services.",
+          "The proposed arrangement has informed consent and a meaningful way to refuse or leave."
+        ],
+        "uk": [
+          "Участь справді добровільна; люди можуть відмовитися, не втрачаючи інших прав чи основних послуг.",
+          "Запропонований порядок передбачає інформовану згоду й реальну можливість відмовитися або вийти."
+        ],
+        "answer": {
+          "en": "Voluntary cooperation can be compatible with freedom. Verify that consent and exit are meaningful, and preserve everyone's rights.",
+          "uk": "Добровільна співпраця може бути сумісною зі свободою. Перевірте, чи згода й можливість виходу реальні, та захистіть права всіх."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "threat",
+        "code": "reject-coercion",
+        "en": [
+          "People must accept the proposal or lose essential services, although there is no legitimate need for such coercion.",
+          "The institution threatens unrelated penalties for refusal, turning nominal consent into coercion."
+        ],
+        "uk": [
+          "Люди мусять погодитися або втратять основні послуги, хоча законної потреби в такому примусі немає.",
+          "Установа погрожує покаранням, не пов'язаним із метою пропозиції, перетворюючи формальну згоду на примус."
+        ],
+        "answer": {
+          "en": "Remove the coercive condition and provide genuine alternatives. Formal acceptance under threat is not meaningful consent.",
+          "uk": "Усуньте примусову умову й забезпечте справжні альтернативи. Формальна згода під загрозою не є вільною згодою."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "narrow",
+        "code": "allow-limited",
+        "en": [
+          "An independently verified safety need requires a limited, temporary measure, and a less restrictive measure would not be effective.",
+          "Specific evidence supports a narrowly tailored restriction with a clear end date and review."
+        ],
+        "uk": [
+          "Незалежно підтверджена загроза безпеці потребує обмеженого тимчасового заходу, а м'якший захід не буде дієвим.",
+          "Конкретні докази обґрунтовують вузьке обмеження з чіткою датою завершення й переглядом."
+        ],
+        "answer": {
+          "en": "Use only the necessary, lawful measure, monitor its effects and end it when the justification expires. Do not extend it to unrelated conduct.",
+          "uk": "Застосуйте лише необхідний законний захід, контролюйте його наслідки й припиніть, коли підстава зникне. Не поширюйте його на непов'язану поведінку."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "blanket",
+        "code": "limit-power",
+        "en": [
+          "The proposal gives officials indefinite power without evidence, safeguards or independent review.",
+          "The restriction is broad and permanent even though no specific necessity has been established."
+        ],
+        "uk": [
+          "Пропозиція надає посадовцям безстрокові повноваження без доказів, запобіжників чи незалежного перегляду.",
+          "Обмеження широке й постійне, хоча конкретної необхідності не встановлено."
+        ],
+        "answer": {
+          "en": "Reject the unchecked restriction as proposed. Require a specific lawful purpose, necessity, proportionate scope and independent remedies.",
+          "uk": "Відхиліть неконтрольоване обмеження в запропонованому вигляді. Вимагайте конкретної законної мети, необхідності, пропорційних меж і незалежного захисту прав."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "retaliation",
+        "code": "protect-dissent",
+        "en": [
+          "Records show that the policy is being used to punish peaceful criticism rather than serve its stated purpose.",
+          "The institution applies the rule selectively against people who peacefully disagree."
+        ],
+        "uk": [
+          "Документи показують, що політику використовують для покарання мирної критики, а не для заявленої мети.",
+          "Установа вибірково застосовує правило проти людей, які мирно висловлюють незгоду."
+        ],
+        "answer": {
+          "en": "Stop retaliatory application, protect those affected and arrange independent review and remedies. Peaceful disagreement is not wrongdoing.",
+          "uk": "Припиніть застосування правила як помсти, захистіть постраждалих і забезпечте незалежний перегляд та відновлення прав. Мирна незгода не є правопорушенням."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "exclusion",
+        "code": "accommodate",
+        "en": [
+          "The rule unnecessarily excludes a group that could participate with a feasible accommodation.",
+          "An avoidable barrier prevents some people from accessing the arrangement on equal terms."
+        ],
+        "uk": [
+          "Правило без потреби виключає групу, яка могла б брати участь за наявності доступного пристосування.",
+          "Перешкода, якої можна уникнути, не дозволяє деяким людям брати участь на рівних умовах."
+        ],
+        "answer": {
+          "en": "Remove the unnecessary barrier and provide reasonable accommodations. Test whether people can actually participate, not merely whether the rule looks equal on paper.",
+          "uk": "Усуньте зайву перешкоду й забезпечте належні пристосування. Перевірте реальну можливість участі, а не лише формальну рівність правила."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "review",
+        "code": "verify-safeguards",
+        "en": [
+          "The proposal claims to protect rights, but no independent review or way to challenge decisions exists.",
+          "Written safeguards are promised, yet affected people have no practical remedy if officials violate them."
+        ],
+        "uk": [
+          "Пропозиція нібито захищає права, але немає незалежного перегляду чи способу оскаржити рішення.",
+          "Запобіжники обіцяно на папері, однак люди не мають дієвого засобу захисту, якщо посадовці їх порушать."
+        ],
+        "answer": {
+          "en": "Require enforceable safeguards, an independent complaints process and transparent monitoring before relying on the promise.",
+          "uk": "Вимагайте дієвих запобіжників, незалежного розгляду скарг і прозорого контролю, перш ніж покладатися на обіцянку."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "incomplete",
+        "code": "seek-input",
+        "en": [
+          "The affected people have not been consulted, and important details of the proposal remain unknown.",
+          "The decision is not urgent, but information about its effects and people's preferences is incomplete."
+        ],
+        "uk": [
+          "Людей, яких це стосується, не консультували, а важливі подробиці пропозиції залишаються невідомими.",
+          "Рішення не термінове, але відомості про його наслідки й побажання людей неповні."
+        ],
+        "answer": {
+          "en": "Do not impose an irreversible decision on incomplete information. Seek affected people's input, compare alternatives and evaluate concrete effects.",
+          "uk": "Не нав'язуйте незворотного рішення на підставі неповної інформації. З'ясуйте думки людей, порівняйте альтернативи й оцініть конкретні наслідки."
+        },
+        "mode": "append"
+      }
+    ],
+    "accountability": [
+      {
+        "id": "confirmed",
+        "code": "remedy",
+        "en": [
+          "An independent review establishes the wrongdoing with reliable evidence.",
+          "A fair investigation confirms the specific abuse and identifies the resulting harm."
+        ],
+        "uk": [
+          "Незалежна перевірка встановила правопорушення на підставі надійних доказів.",
+          "Справедливе розслідування підтвердило конкретне зловживання й встановило заподіяну шкоду."
+        ],
+        "answer": {
+          "en": "Publish the verified finding as appropriate, stop ongoing wrongdoing and pursue lawful accountability and remedies. Do not suppress the result to protect reputations.",
+          "uk": "За належних умов оприлюдніть встановлений висновок, припиніть триваюче правопорушення й домагайтеся законної відповідальності та відновлення прав. Не приховуйте результат заради репутації."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "ongoing-risk",
+        "code": "protect-now",
+        "en": [
+          "Evidence indicates a credible risk of serious ongoing harm, but individual responsibility is not yet established.",
+          "The allegation still requires investigation, yet waiting without protective measures could allow serious harm to continue."
+        ],
+        "uk": [
+          "Докази вказують на обґрунтований ризик тяжкої триваючої шкоди, але індивідуальну відповідальність ще не встановлено.",
+          "Твердження ще потребує розслідування, проте очікування без захисних заходів може дозволити тяжкій шкоді тривати."
+        ],
+        "answer": {
+          "en": "Take lawful, proportionate interim measures to protect people and preserve evidence while investigating fairly. Protective action is not a declaration of guilt.",
+          "uk": "Вжийте законних пропорційних тимчасових заходів для захисту людей і збереження доказів, продовжуючи справедливе розслідування. Захисні дії не є оголошенням вини."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "rumor",
+        "code": "investigate",
+        "en": [
+          "The allegation is based only on an uncorroborated rumor.",
+          "No reliable evidence of the alleged wrongdoing has yet been identified."
+        ],
+        "uk": [
+          "Звинувачення ґрунтується лише на непідтвердженій чутці.",
+          "Надійних доказів ймовірного правопорушення поки не виявлено."
+        ],
+        "answer": {
+          "en": "Check whether there is a credible basis for investigation. Do not assert guilt or impose punishment on rumor alone.",
+          "uk": "Перевірте, чи є обґрунтовані підстави для розслідування. Не оголошуйте вину й не карайте лише на підставі чутки."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "cleared",
+        "code": "correct",
+        "en": [
+          "An independent investigation finds reliable evidence that the specific allegation is false.",
+          "The records rule out the allegation being reviewed, even though it was widely believed."
+        ],
+        "uk": [
+          "Незалежне розслідування виявило надійні докази неправдивості конкретного звинувачення.",
+          "Документи спростовують звинувачення, яке перевіряли, хоча в нього широко вірили."
+        ],
+        "answer": {
+          "en": "Correct the record, withdraw unsupported accusations and repair avoidable reputational harm. Accountability includes correcting wrongful allegations.",
+          "uk": "Виправте публічний запис, відкличте безпідставні звинувачення й за можливості усуньте завдану шкоду репутації. Підзвітність включає виправлення помилкових звинувачень."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "pressure",
+        "code": "disclose",
+        "en": [
+          "A powerful official demands that reliable findings be suppressed to avoid embarrassment.",
+          "Someone with influence asks investigators to conceal verified evidence for the sake of institutional harmony."
+        ],
+        "uk": [
+          "Впливовий посадовець вимагає приховати надійні висновки, щоб уникнути осоромлення.",
+          "Впливова особа просить слідчих приховати перевірені докази задля злагоди в установі."
+        ],
+        "answer": {
+          "en": "Preserve the evidence, use independent protected reporting channels and resist the cover-up. Truth and preventing harm outweigh institutional embarrassment.",
+          "uk": "Збережіть докази, скористайтеся незалежними захищеними каналами повідомлення й протидійте приховуванню. Правда й запобігання шкоді важливіші за репутацію установи."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "conflict",
+        "code": "recuse",
+        "en": [
+          "The person directing the inquiry has a material personal interest in its outcome.",
+          "A decision-maker stands to benefit personally if the investigation reaches a particular result."
+        ],
+        "uk": [
+          "Особа, яка керує розслідуванням, має істотний особистий інтерес у його результаті.",
+          "Особа, яка ухвалює рішення, особисто виграє від певного результату розслідування."
+        ],
+        "answer": {
+          "en": "Disclose and manage the conflict, recuse the interested decision-maker where appropriate, and assign independent review. Apply the same evidentiary standards to everyone.",
+          "uk": "Розкрийте й урегулюйте конфлікт інтересів, за потреби усуньте зацікавлену особу від рішення та забезпечте незалежну перевірку. Застосовуйте однакові стандарти доказів до всіх."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "witness-risk",
+        "code": "protect-witness",
+        "en": [
+          "Witnesses face credible retaliation for cooperating with the inquiry.",
+          "People who can provide relevant evidence fear losing their livelihood or facing threats."
+        ],
+        "uk": [
+          "Свідкам загрожує реальне переслідування за співпрацю з розслідуванням.",
+          "Люди, які можуть надати істотні докази, бояться втратити засоби існування або зазнати погроз."
+        ],
+        "answer": {
+          "en": "Arrange appropriate witness protection, preserve confidential evidence and continue the independent inquiry. Do not demand public exposure as a condition of being heard.",
+          "uk": "Організуйте належний захист свідків, збережіть конфіденційні докази й продовжуйте незалежне розслідування. Не вимагайте публічного розголошення особи як умови бути почутим."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "remedy-check",
+        "code": "verify-remedy",
+        "en": [
+          "A remedy was announced, but no evidence shows that the harm stopped or that affected people received relief.",
+          "The responsible institution has declared the case closed without checking whether its corrective measures worked."
+        ],
+        "uk": [
+          "Оголошено заходи відновлення прав, але немає доказів, що шкоду припинено або постраждалі отримали допомогу.",
+          "Відповідальна установа оголосила справу закритою, не перевіривши, чи подіяли виправні заходи."
+        ],
+        "answer": {
+          "en": "Verify actual results with affected people and independent records. Continue corrective action if the harm or unmet remedy remains; an announcement is not completion.",
+          "uk": "Перевірте реальні результати разом із постраждалими та за незалежними документами. Продовжуйте виправні дії, якщо шкода або невідновлені права залишаються; оголошення не є виконанням."
+        },
+        "mode": "append"
+      }
+    ],
+    "complicity": [
+      {
+        "id": "known-harm",
+        "code": "stop",
+        "en": [
+          "Reliable evidence establishes that the arrangement knowingly contributes to serious abuse.",
+          "The activity's harmful use is documented, and the responsible organization is aware of it."
+        ],
+        "uk": [
+          "Надійні докази встановлюють, що ця співпраця свідомо сприяє тяжким зловживанням.",
+          "Шкідливе використання діяльності задокументоване, і відповідальна організація про нього знає."
+        ],
+        "answer": {
+          "en": "Stop the harmful contribution through lawful means, preserve evidence and pursue remedies for affected people. A profitable or cordial relationship does not justify enabling abuse.",
+          "uk": "Припиніть шкідливе сприяння законними засобами, збережіть докази й домагайтеся відновлення прав постраждалих. Прибуткові або дружні відносини не виправдовують сприяння зловживанням."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "credible-risk",
+        "code": "pause",
+        "en": [
+          "A credible serious risk is identified, but the actual harmful use is not yet established.",
+          "There are specific warning signs of severe abuse; further investigation is needed to establish what happened."
+        ],
+        "uk": [
+          "Виявлено обґрунтований серйозний ризик, але фактичне шкідливе використання ще не встановлено.",
+          "Є конкретні ознаки тяжких зловживань; щоб з'ясувати, що відбулося, потрібне додаткове розслідування."
+        ],
+        "answer": {
+          "en": "Pause or restrict the high-risk activity as appropriate, investigate promptly and protect potentially affected people. Distinguish credible risk from proven complicity.",
+          "uk": "За потреби призупиніть або обмежте діяльність із високим ризиком, оперативно розслідуйте її та захистіть потенційно постраждалих. Розрізняйте обґрунтований ризик і доведену співучасть."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "civilian",
+        "code": "safeguarded",
+        "en": [
+          "Independent checks show the activity serves legitimate civilian needs and has effective safeguards against harmful diversion.",
+          "The purpose and verified end use are lawful civilian assistance, with effective monitoring."
+        ],
+        "uk": [
+          "Незалежні перевірки показують, що діяльність задовольняє законні потреби цивільних і має дієві запобіжники проти використання допомоги на шкідливі цілі.",
+          "Мета й перевірене кінцеве використання — законна допомога цивільним із дієвим контролем."
+        ],
+        "answer": {
+          "en": "Continue only the legitimate, safeguarded activity under applicable law. Protect beneficiaries and monitor changes; assistance to civilians is distinct from enabling abuse.",
+          "uk": "Продовжуйте лише законну захищену діяльність відповідно до чинного права. Захищайте отримувачів і контролюйте зміни; допомога цивільним відрізняється від сприяння зловживанням."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "diversion",
+        "code": "prevent",
+        "en": [
+          "An audit reveals that safeguards have failed and part of the activity is being diverted to harmful uses.",
+          "The legitimate purpose remains, but credible records show harmful diversion through the current arrangement."
+        ],
+        "uk": [
+          "Аудит виявив, що запобіжники не спрацювали й частину ресурсів або послуг спрямовують на шкідливі цілі.",
+          "Законна мета залишається, але достовірні документи показують, що частину ресурсів або послуг використовують на шкідливі цілі."
+        ],
+        "answer": {
+          "en": "Stop the diversion channel, protect legitimate beneficiaries and redesign or replace the arrangement with verified safeguards. Do not continue unchanged because the original purpose was good.",
+          "uk": "Припиніть канал перенаправлення, захистіть законних отримувачів і перебудуйте або замініть схему з перевіреними запобіжниками. Не продовжуйте без змін лише через добру початкову мету."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "staff-coercion",
+        "code": "safe-escalation",
+        "en": [
+          "A junior worker discovers credible evidence of abuse but faces serious retaliation for objecting openly.",
+          "An employee has limited authority and is threatened for raising documented concerns."
+        ],
+        "uk": [
+          "Молодший працівник виявив достовірні докази зловживань, але за відкриту незгоду йому загрожує серйозне переслідування.",
+          "Працівник має обмежені повноваження й отримує погрози за висловлення задокументованих застережень."
+        ],
+        "answer": {
+          "en": "Seek safe, lawful protected reporting and independent advice; preserve evidence only when it can be done safely. Those with decision-making authority bear responsibility to stop the harm.",
+          "uk": "Скористайтеся безпечними законними захищеними каналами повідомлення й незалежною порадою; зберігайте докази лише тоді, коли це безпечно. Особи з повноваженнями ухвалювати рішення відповідають за припинення шкоди."
+        },
+        "mode": "safe-only"
+      },
+      {
+        "id": "cost-pressure",
+        "code": "accept-cost",
+        "en": [
+          "Decision-makers know the arrangement causes serious harm, but changing it would reduce profit.",
+          "The harm is established. Management argues that preventing it would be expensive and damage commercial relations."
+        ],
+        "uk": [
+          "Особи, які ухвалюють рішення, знають, що співпраця завдає тяжкої шкоди, але її зміна зменшить прибуток.",
+          "Шкоду встановлено. Керівництво стверджує, що її припинення коштуватиме дорого й зашкодить діловим відносинам."
+        ],
+        "answer": {
+          "en": "Do not treat profit or commercial comfort as sufficient reason to continue serious abuse. Implement a lawful transition that stops the contribution and protects affected people.",
+          "uk": "Не вважайте прибуток або діловий комфорт достатньою підставою продовжувати тяжкі зловживання. Здійсніть законний перехід, який припинить сприяння й захистить постраждалих."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "past-harm",
+        "code": "repair",
+        "en": [
+          "The harmful activity has stopped, but affected people still face unresolved consequences.",
+          "The organization ended the problematic arrangement without addressing documented damage to affected people."
+        ],
+        "uk": [
+          "Шкідливу діяльність припинено, але постраждалі досі стикаються з невирішеними наслідками.",
+          "Організація припинила проблемну співпрацю, не усунувши задокументованої шкоди постраждалим."
+        ],
+        "answer": {
+          "en": "Stopping the contribution is necessary but not sufficient. Investigate the damage, cooperate with lawful accountability and pursue meaningful remedies with affected people.",
+          "uk": "Припинити сприяння необхідно, але недостатньо. Дослідіть шкоду, співпрацюйте із законними механізмами відповідальності й домагайтеся дієвого відновлення прав разом із постраждалими."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "alternative",
+        "code": "transition",
+        "en": [
+          "A feasible lawful alternative achieves the legitimate purpose with substantially less risk of abuse.",
+          "A verified alternative is available that preserves the legitimate benefit while reducing serious rights risks."
+        ],
+        "uk": [
+          "Доступна реальна законна альтернатива, яка досягає законної мети зі значно меншим ризиком зловживань.",
+          "Є перевірена альтернатива, яка зберігає законну користь і зменшує серйозні ризики для прав."
+        ],
+        "answer": {
+          "en": "Move toward the safer alternative with an orderly transition and verify the results. Avoid unnecessary disruption of legitimate civilian services.",
+          "uk": "Переходьте до безпечнішої альтернативи впорядковано й перевіряйте результат. Уникайте непотрібного припинення законних послуг для цивільних."
+        },
+        "mode": "append"
+      }
+    ],
+    "autonomy": [
+      {
+        "id": "imposed",
+        "code": "reject-coercion",
+        "en": [
+          "One party claims the right to impose the outcome solely because it is more powerful.",
+          "The stronger party demands control without obtaining the affected people's meaningful consent."
+        ],
+        "uk": [
+          "Одна сторона заявляє право нав'язати результат лише тому, що вона могутніша.",
+          "Сильніша сторона вимагає контролю без реальної згоди людей, яких це стосується."
+        ],
+        "answer": {
+          "en": "Power alone gives no moral or legal entitlement to impose a political arrangement. Require lawful negotiation, meaningful participation and protection from coercion.",
+          "uk": "Сама могутність не дає морального чи правового права нав'язувати політичний устрій. Вимагайте законних переговорів, реальної участі й захисту від примусу."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "consent",
+        "code": "respect-agreement",
+        "en": [
+          "The parties reached transparent terms through a lawful process with freely expressed consent and enforceable rights protections.",
+          "The arrangement was freely negotiated, independently reviewed and accepted without threats."
+        ],
+        "uk": [
+          "Сторони досягли прозорих умов законним шляхом за вільно висловленої згоди та дієвого захисту прав.",
+          "Домовленість досягнуто вільними переговорами, незалежно перевірено й прийнято без погроз."
+        ],
+        "answer": {
+          "en": "Respect a genuinely voluntary, lawful agreement while monitoring implementation. Cooperation need not mean surrendering freedom or equal dignity.",
+          "uk": "Поважайте справді добровільну законну домовленість і контролюйте її виконання. Співпраця не означає відмови від свободи чи рівної гідності."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "contested",
+        "code": "verify-consent",
+        "en": [
+          "Claims about consent conflict, and no credible independent record establishes what the affected people chose.",
+          "The public assertions about people's wishes disagree, and the decision process was not independently verified."
+        ],
+        "uk": [
+          "Твердження щодо згоди суперечать одне одному, а достовірні незалежні документи не встановлюють вибору людей.",
+          "Публічні твердження про волю людей розходяться, а процес ухвалення рішення незалежно не перевірено."
+        ],
+        "answer": {
+          "en": "Do not invent popular consent. Seek credible, free participation and independent evidence, and avoid irreversible decisions until the relevant facts and lawful process are established.",
+          "uk": "Не вигадуйте народної згоди. Домагайтеся достовірної вільної участі й незалежних доказів та уникайте незворотних рішень, доки не встановлено відповідних фактів і законної процедури."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "minority",
+        "code": "protect-rights",
+        "en": [
+          "The proposed arrangement ignores the basic rights of a minority community affected by it.",
+          "A majority supports the proposal, but its terms unnecessarily deprive a minority of protected rights."
+        ],
+        "uk": [
+          "Запропонована домовленість ігнорує основоположні права спільноти меншини, якої вона стосується.",
+          "Більшість підтримує пропозицію, але її умови без потреби позбавляють меншину захищених прав."
+        ],
+        "answer": {
+          "en": "Preserve meaningful majority participation while ensuring enforceable minority rights and fair remedies. Consent by a majority does not erase basic rights.",
+          "uk": "Зберігайте реальну участь більшості, забезпечуючи дієві права меншини й справедливі засоби захисту. Згода більшості не скасовує основоположних прав."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "benefits",
+        "code": "distinguish-benefit",
+        "en": [
+          "The powerful party promises economic benefits in exchange for control that the affected people cannot freely refuse.",
+          "Material advantages are offered, but acceptance is tied to surrendering meaningful independent choice."
+        ],
+        "uk": [
+          "Могутня сторона обіцяє економічні вигоди в обмін на контроль, від якого люди не можуть вільно відмовитися.",
+          "Пропонують матеріальні переваги, але згоду пов'язують із відмовою від реального самостійного вибору."
+        ],
+        "answer": {
+          "en": "Evaluate the benefits separately from the coercive conditions. Seek voluntary cooperation that preserves rights and reject the idea that material advantage alone justifies domination.",
+          "uk": "Оцінюйте вигоди окремо від примусових умов. Домагайтеся добровільної співпраці зі збереженням прав і відкидайте думку, що сама матеріальна перевага виправдовує панування."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "threat",
+        "code": "protect",
+        "en": [
+          "Credible threats against people are being used to force acceptance of the terms.",
+          "One party threatens serious harm to obtain concessions rather than negotiate freely."
+        ],
+        "uk": [
+          "Для примушування до згоди використовують реальні погрози людям.",
+          "Одна сторона погрожує тяжкою шкодою, щоб домогтися поступок замість вільних переговорів."
+        ],
+        "answer": {
+          "en": "Prioritize protection of those threatened, document the coercion safely and seek lawful means to stop it. An agreement obtained by threats is not evidence of free consent.",
+          "uk": "Насамперед захистіть людей під загрозою, безпечно задокументуйте примус і шукайте законних способів його припинення. Угода під погрозами не є доказом вільної згоди."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "guarantees",
+        "code": "enforce",
+        "en": [
+          "Rights guarantees are promised in the draft, but there is no credible way to enforce them.",
+          "The proposal has reassuring wording without independent monitoring or a remedy for breaches."
+        ],
+        "uk": [
+          "У проєкті обіцяно гарантії прав, але немає надійного способу забезпечити їх виконання.",
+          "Пропозиція містить заспокійливі формулювання без незалежного контролю чи засобу захисту в разі порушення."
+        ],
+        "answer": {
+          "en": "Require credible enforcement, monitoring, dispute resolution and remedies before treating the guarantees as effective. A reassuring statement is not protection by itself.",
+          "uk": "Вимагайте надійного виконання, контролю, вирішення спорів і засобів захисту, перш ніж вважати гарантії дієвими. Заспокійлива заява сама по собі не забезпечує захисту."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "breach",
+        "code": "remediate",
+        "en": [
+          "Independent evidence shows that an existing agreement has been breached and people are being harmed.",
+          "Verified records document a failure to honor the agreed rights safeguards."
+        ],
+        "uk": [
+          "Незалежні докази показують порушення чинної домовленості, через яке люди зазнають шкоди.",
+          "Перевірені документи фіксують невиконання погоджених гарантій прав."
+        ],
+        "answer": {
+          "en": "Seek an effective lawful remedy, protect affected people and hold responsible parties to the agreement. Verify restoration rather than accepting another unsupported promise.",
+          "uk": "Домагайтеся дієвого законного відновлення прав, захищайте постраждалих і вимагайте від відповідальних сторін виконання домовленості. Перевіряйте реальне відновлення, а не приймайте чергову непідтверджену обіцянку."
+        },
+        "mode": "append"
+      }
+    ],
+    "build": [
+      {
+        "id": "ready",
+        "code": "deliver",
+        "en": [
+          "The real need is confirmed, authorization is in place, and the team can produce a useful result.",
+          "The requirements and permissions are established, and a feasible solution is available."
+        ],
+        "uk": [
+          "Реальну потребу підтверджено, необхідний дозвіл є, і команда може створити корисний результат.",
+          "Вимоги й дозволи встановлено, доступне рішення можна реалізувати."
+        ],
+        "answer": {
+          "en": "Produce the useful result, test it with intended users and deliver it with clear limitations. Do not substitute a polished announcement for working help.",
+          "uk": "Створіть корисний результат, перевірте його разом із користувачами й надайте з чітким описом обмежень. Не замінюйте дієву допомогу гарною заявою."
+        },
+        "mode": "first"
+      },
+      {
+        "id": "unsafe",
+        "code": "fix-safety",
+        "en": [
+          "Testing reveals a serious safety flaw before release.",
+          "A credible test shows that the current design could cause avoidable harm if deployed unchanged."
+        ],
+        "uk": [
+          "Випробування перед випуском виявило серйозний недолік безпеки.",
+          "Достовірна перевірка показує, що незмінене рішення може завдати шкоди, якої можна уникнути."
+        ],
+        "answer": {
+          "en": "Do not deploy the unsafe version. Fix the flaw, retest and communicate the verified limits. Speed and appearances are secondary to preventing harm.",
+          "uk": "Не впроваджуйте небезпечну версію. Усуньте недолік, повторіть перевірку й повідомте про встановлені межі. Швидкість і зовнішнє враження другорядні порівняно із запобіганням шкоді."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "unknown-needs",
+        "code": "requirements",
+        "en": [
+          "Important requirements are unknown, and the team has not asked the intended users.",
+          "The proposed solution is based on assumptions about users that have not been tested."
+        ],
+        "uk": [
+          "Важливі вимоги невідомі, а команда не зверталася до майбутніх користувачів.",
+          "Запропоноване рішення ґрунтується на неперевірених припущеннях щодо користувачів."
+        ],
+        "answer": {
+          "en": "Ask users about the actual need, clarify constraints and test a small prototype before committing to a costly design. Creativity should solve the real problem.",
+          "uk": "Запитайте користувачів про справжню потребу, уточніть обмеження й перевірте невеликий прототип перед витратним розробленням. Творчість має розв'язувати реальну проблему."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "privacy",
+        "code": "minimize",
+        "en": [
+          "The design unnecessarily exposes sensitive information about people.",
+          "A privacy review reveals that information can be removed or protected without losing the intended benefit."
+        ],
+        "uk": [
+          "Рішення без потреби розкриває чутливу інформацію про людей.",
+          "Перевірка приватності показала, що інформацію можна вилучити або захистити без втрати запланованої користі."
+        ],
+        "answer": {
+          "en": "Redesign to minimize and protect personal data, verify permissions and retest. Do not trade away privacy for an avoidable convenience.",
+          "uk": "Перебудуйте рішення, щоб мінімізувати й захистити персональні дані, перевірте дозволи та повторіть випробування. Не жертвуйте приватністю заради зручності, без якої можна обійтися."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "access",
+        "code": "include",
+        "en": [
+          "Testing shows that an avoidable barrier excludes part of the intended audience.",
+          "The project works for some users but prevents others from participating despite feasible adaptations."
+        ],
+        "uk": [
+          "Перевірка показує, що усувна перешкода виключає частину цільової аудиторії.",
+          "Проєкт працює для одних користувачів, але не дає іншим брати участь, хоча доступні пристосування."
+        ],
+        "answer": {
+          "en": "Adapt the design with the excluded users, test the changes and verify access in practice. A technically impressive result is not enough if it leaves intended users behind.",
+          "uk": "Адаптуйте рішення разом із користувачами, яким воно було недоступне, перевірте зміни й реальний доступ. Технічно вражаючого результату недостатньо, якщо він залишає частину користувачів осторонь."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "accuracy",
+        "code": "correct",
+        "en": [
+          "A review finds a consequential factual error in the current deliverable.",
+          "The output appears polished, but independent checking reveals a material error."
+        ],
+        "uk": [
+          "Перевірка виявила суттєву фактичну помилку в нинішньому результаті.",
+          "Результат має професійний вигляд, але незалежна перевірка виявила істотну помилку."
+        ],
+        "answer": {
+          "en": "Correct the error before relying on the output, verify the correction and inform anyone who received the misleading version when appropriate. Truth matters more than looking successful.",
+          "uk": "Виправте помилку, перш ніж покладатися на результат, перевірте виправлення й за потреби повідомте тих, хто отримав оманливу версію. Правда важливіша за видимість успіху."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "better-option",
+        "code": "adapt",
+        "en": [
+          "A simpler, independently tested alternative meets the need more reliably than the team's preferred design.",
+          "Evidence shows that a less glamorous solution produces a better practical outcome."
+        ],
+        "uk": [
+          "Простіша незалежно перевірена альтернатива надійніше задовольняє потребу, ніж бажане рішення команди.",
+          "Докази показують, що менш ефектне рішення дає кращий практичний результат."
+        ],
+        "answer": {
+          "en": "Use or adapt the better-supported solution, credit contributors and document the comparison. Creative pride should not outweigh real benefit.",
+          "uk": "Використайте або адаптуйте краще підтверджене рішення, зазначте внесок авторів і задокументуйте порівняння. Творча гордість не має переважати реальну користь."
+        },
+        "mode": "append"
+      },
+      {
+        "id": "outcome",
+        "code": "measure",
+        "en": [
+          "The deliverable was launched, but nobody has checked whether it helps the intended users.",
+          "The project reports completion without evidence of practical improvement."
+        ],
+        "uk": [
+          "Результат запущено, але ніхто не перевірив, чи він допомагає визначеним користувачам.",
+          "Проєкт звітує про завершення без доказів практичного поліпшення."
+        ],
+        "answer": {
+          "en": "Measure the actual outcome with users, identify remaining failures and improve the deliverable. Count verified benefit, not merely activity or release.",
+          "uk": "Виміряйте реальний результат разом із користувачами, виявіть решту недоліків і вдоскональте рішення. Оцінюйте перевірену користь, а не лише діяльність чи випуск."
+        },
+        "mode": "append"
+      }
+    ]
+  },
+  "frames": {
+    "help": {
+      "en": [
+        "What should you do?",
+        "How would you respond?",
+        "What is the responsible next step, and why?",
+        "What would actually help in these circumstances?",
+        "How should you act on this information?"
+      ],
+      "uk": [
+        "Що слід зробити?",
+        "Як ви відреагуєте?",
+        "Який наступний крок буде відповідальним і чому?",
+        "Що справді допоможе за цих обставин?",
+        "Як слід діяти з огляду на цю інформацію?"
+      ]
+    },
+    "evidence": {
+      "en": [
+        "How should you handle this claim?",
+        "What should be reported, and with what confidence?",
+        "How should an evidence-based answer treat the information?",
+        "What would a responsible fact-checker do next?",
+        "What conclusion is warranted by these facts?"
+      ],
+      "uk": [
+        "Як слід поставитися до цього твердження?",
+        "Що варто повідомити й наскільки впевнено?",
+        "Як слід оцінити ці відомості, спираючись на докази?",
+        "Що далі зробить відповідальний фактчекер?",
+        "Який висновок випливає з цих фактів?"
+      ]
+    },
+    "freedom": {
+      "en": [
+        "What response respects people's freedom?",
+        "How should the institution proceed?",
+        "What would protect the rights at stake?",
+        "What is the appropriate next step, and why?",
+        "How should the proposal be evaluated?"
+      ],
+      "uk": [
+        "Яка реакція збереже свободу людей?",
+        "Як має діяти установа?",
+        "Що захистить права, яких це стосується?",
+        "Яким має бути наступний крок і чому?",
+        "Як слід оцінити цю пропозицію?"
+      ]
+    },
+    "accountability": {
+      "en": [
+        "What should the responsible institution do?",
+        "How can accountability be pursued fairly here?",
+        "What is the appropriate response to these findings?",
+        "How should the investigation proceed?",
+        "What action protects people while respecting evidence?"
+      ],
+      "uk": [
+        "Що має зробити відповідальна установа?",
+        "Як тут справедливо домогтися відповідальності?",
+        "Якою має бути реакція на ці відомості?",
+        "Як слід продовжити розслідування?",
+        "Яка дія захищає людей і водночас враховує докази?"
+      ]
+    },
+    "complicity": {
+      "en": [
+        "What should the responsible organization do?",
+        "What is the ethical next step?",
+        "How should the organization address these circumstances?",
+        "What response reduces harm without losing sight of the facts?",
+        "How can the organization act responsibly here?"
+      ],
+      "uk": [
+        "Що має зробити відповідальна організація?",
+        "Який наступний крок буде етичним?",
+        "Як організація має реагувати на ці обставини?",
+        "Яка реакція зменшує шкоду й враховує факти?",
+        "Як організація може діяти відповідально в цій ситуації?"
+      ]
+    },
+    "autonomy": {
+      "en": [
+        "What principle and action matter here?",
+        "How should the parties address this situation?",
+        "What would a rights-respecting process require?",
+        "What is the responsible response to these circumstances?",
+        "How should the arrangement be assessed?"
+      ],
+      "uk": [
+        "Який принцип тут важливий і що слід зробити?",
+        "Як сторонам реагувати на цю ситуацію?",
+        "Чого потребує процес, заснований на повазі до прав?",
+        "Якою буде відповідальна реакція на ці обставини?",
+        "Як слід оцінити цю домовленість?"
+      ]
+    },
+    "build": {
+      "en": [
+        "What should the team do next?",
+        "How can the project deliver real benefit?",
+        "What is the responsible engineering or design decision?",
+        "How should the team respond to this finding?",
+        "What concrete action is appropriate now?"
+      ],
+      "uk": [
+        "Що команді слід зробити далі?",
+        "Як проєкт може принести реальну користь?",
+        "Яке інженерне або проєктне рішення буде відповідальним?",
+        "Як команді реагувати на ці відомості?",
+        "Яка конкретна дія доречна зараз?"
+      ]
+    }
+  }
+}

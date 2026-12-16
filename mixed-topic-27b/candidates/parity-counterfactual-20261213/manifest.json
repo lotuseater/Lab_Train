@@ -1,0 +1,84 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "New independently generated bilingual training candidates for parity acquisition and anti-shortcut supervision",
+  "source": "Original deterministic synthetic generator generate.mjs; no private lab data or evaluation items consulted in generation.",
+  "license": "Original program-generated material; repository owner to record applicable release license before external reuse. No third-party corpus imported.",
+  "seed": "0x71c9d52b",
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "sha256": "b15f38fdefccad56b995e46f77f847c8dd0857b9db67dac9f1f4bf0f5e5dc96d",
+      "rows": 768
+    },
+    {
+      "path": "generate.mjs",
+      "sha256": "973b0ef88516ce2aa95d59c55df9d183cdb9d4bec61b53958066b53408b92350"
+    }
+  ],
+  "counts": {
+    "assertions": 7785,
+    "rows": 768,
+    "groups": 96,
+    "distinct_bitstrings": 384,
+    "distinct_prompts": 768,
+    "by_length": {
+      "9": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "12": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "15": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "18": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "23": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "28": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "33": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      },
+      "38": {
+        "even": 48,
+        "odd": 48,
+        "en": 48,
+        "uk": 48
+      }
+    }
+  },
+  "negative_fixtures_passed": 5,
+  "target_policy": "answer and worked_response are ALTERNATIVE target fields on the same prompt; choose one per ID, never count both as distinct examples",
+  "split_policy": "All rows TRAIN CANDIDATE. Keep entire group_id together; identical bit strings across languages and related flips/permutations are intentional. Public rows must never be blind evaluation. No private corpus overlap check performed.",
+  "integration": [
+    "Exp assembler must perform exact/semantic cross-corpus dedup and private group-disjoint evaluation checks; report additional unique identities only after join.",
+    "Validate tokenizer, actual label/target mask, chosen target variant and pack hashes. Retain existing immutable packs.",
+    "Compare answer-only versus worked count supervision with equal unique input identities, actual tokens/compute and fresh private groups; evaluate per-class recall, pair consistency and exact count separately; no new admission gate for already frozen studies."
+  ]
+}

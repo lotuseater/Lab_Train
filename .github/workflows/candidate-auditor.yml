@@ -1,0 +1,126 @@
+# Execute only the public, read-only candidate census regression. No GPU, pod or Lab API.
+name: Candidate auditor source regression
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/candidate-auditor.yml'
+      - 'tools/audit_candidate_prompts.py'
+      - 'tools/tests/test_audit_candidate_prompts.py'
+      - 'tools/verify_temporal_v2_scoped.py'
+      - 'tools/verify_temporal_v2_causal.cjs'
+      - 'tools/reviews/temporal-v2-sidecar-intake-20261213.cjs'
+      - 'tools/reviews/temporal-v2-sidecar-intake-20261213.json'
+      - 'candidates/temporal-evidence-constraints-v2-20261213/*.jsonl'
+      - 'tools/verify_temporal_count_matched.cjs'
+      - 'candidates/temporal-count-matched-20261213/**'
+      - 'mixed-topic-27b/candidates/values-practical-review-20261213/**'
+      - 'mixed-topic-27b/candidates/values-focused-review-20261213/**'
+      - 'mixed-topic-27b/candidates/values-depth-20261213/**'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/candidate-auditor.yml'
+      - 'tools/audit_candidate_prompts.py'
+      - 'tools/tests/test_audit_candidate_prompts.py'
+      - 'tools/verify_temporal_v2_scoped.py'
+      - 'tools/verify_temporal_v2_causal.cjs'
+      - 'tools/reviews/temporal-v2-sidecar-intake-20261213.cjs'
+      - 'tools/reviews/temporal-v2-sidecar-intake-20261213.json'
+      - 'candidates/temporal-evidence-constraints-v2-20261213/*.jsonl'
+      - 'tools/verify_temporal_count_matched.cjs'
+      - 'candidates/temporal-count-matched-20261213/**'
+      - 'mixed-topic-27b/candidates/values-practical-review-20261213/**'
+      - 'mixed-topic-27b/candidates/values-focused-review-20261213/**'
+      - 'mixed-topic-27b/candidates/values-depth-20261213/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: candidate-auditor-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  auditor-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read-only checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 / Node 24
+        with:
+          persist-credentials: false
+      - name: Python version
+        run: python3 --version
+      - name: Existing 21-method candidate auditor suite
+        run: python3 -B -m unittest discover -s tools/tests -p 'test_audit_candidate_prompts.py' -v
+      - name: Verify real public temporal-v2 chat/evidence scope (8 pinned JSONL files)
+        run: python3 -I -B tools/verify_temporal_v2_scoped.py
+      - name: Verify original temporal-v2 source/target/causal-prefix joins
+        run: node tools/verify_temporal_v2_causal.cjs
+      - name: Verify count-matched candidate standalone Node CLIs and pinned bytes
+        run: node tools/verify_temporal_count_matched.cjs
+      - name: Run public Values candidate pinned-source Node verifiers when present
+        shell: bash
+        run: |
+          practical=mixed-topic-27b/candidates/values-practical-review-20261213
+          focused=mixed-topic-27b/candidates/values-focused-review-20261213
+          if [[ -d "$practical" ]]; then
+            test -f "$practical/verify.cjs"
+            node "$practical/verify.cjs"
+          else
+            echo "Values practical candidate absent: no test required"
+          fi
+          if [[ -d "$focused" ]]; then
+            test -f "$focused/materialize-values.cjs"
+            test -f "$focused/verify-values.cjs"
+            node "$focused/materialize-values.cjs" --verify
+          else
+            echo "Values focused candidate absent: no test required"
+          fi
+      - name: Verify public Values extension chain against materialized parents
+        shell: bash
+        run: |
+          focused=mixed-topic-27b/candidates/values-focused-review-20261213
+          depth=mixed-topic-27b/candidates/values-depth-20261213
+          if [[ -d "$depth" ]]; then
+            test -f "$focused/materialize-values.cjs"
+            test -f "$depth/extend-values.cjs"
+            tmp=$(mktemp -d "${RUNNER_TEMP}/values-depth.XXXXXXXX")
+            trap 'rm -rf -- "$tmp"' EXIT
+            node "$focused/materialize-values.cjs" "$tmp/parent"
+            node "$depth/extend-values.cjs" "$tmp/parent" "$tmp/depth"
+            complexity="$depth/complexity-study"
+            judgment="$complexity/judgment-study"
+            reasoning="$depth/independent-reasoning-study"
+            if [[ -d "$complexity" ]]; then
+              node "$complexity/extend-complexity.cjs" "$tmp/depth" "$tmp/complexity"
+            fi
+            if [[ -d "$judgment" ]]; then
+              test -f "$tmp/complexity/values.jsonl"
+              node "$judgment/extend-judgment.cjs" "$tmp/complexity" "$tmp/judgment"
+            fi
+            if [[ -d "$reasoning" ]]; then
+              test -f "$tmp/judgment/values.jsonl"
+              node "$reasoning/extend-reasoning.cjs" "$tmp/judgment" "$tmp/reasoning"
+              expected=$(node -e 'process.stdout.write(require("./"+process.argv[1]+"/manifest.json").output_values_git_blob_sha1)' "$reasoning")
+              test "$(git hash-object "$tmp/reasoning/values.jsonl")" = "$expected"
+              if [[ -f "$depth/extension-chain/stages.json" ]]; then
+                node "$depth/extension-chain/run.cjs" "$tmp/reasoning" "$tmp/extensions"
+              fi
+            fi
+          else
+            echo "Values depth candidate absent: no test required"
+          fi
+      - name: Compile source and tests without writing pyc
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 - <<'PY'
+          import ast
+          from pathlib import Path
+          for path in ('tools/audit_candidate_prompts.py', 'tools/tests/test_audit_candidate_prompts.py'):
+              ast.parse(Path(path).read_text(encoding='utf-8'), filename=path)
+          print('source_parse=ok')
+          PY

@@ -1,0 +1,45 @@
+{
+  "assertions": 6434,
+  "transfer": [
+    {
+      "train_seed": 1108334123,
+      "test_seed": 2508399073,
+      "family": "equivalence",
+      "groups": 1,
+      "correct": 1,
+      "rows": 2,
+      "both": 0,
+      "feature": 1
+    },
+    {
+      "train_seed": 1108334123,
+      "test_seed": 2508399073,
+      "family": "entailment",
+      "groups": 10,
+      "correct": 10,
+      "rows": 20,
+      "both": 2,
+      "feature": 1
+    },
+    {
+      "train_seed": 2508399073,
+      "test_seed": 1108334123,
+      "family": "equivalence",
+      "groups": 3,
+      "correct": 3,
+      "rows": 6,
+      "both": 0,
+      "feature": 1
+    },
+    {
+      "train_seed": 2508399073,
+      "test_seed": 1108334123,
+      "family": "entailment",
+      "groups": 8,
+      "correct": 7,
+      "rows": 16,
+      "both": 0,
+      "feature": 3
+    }
+  ]
+}

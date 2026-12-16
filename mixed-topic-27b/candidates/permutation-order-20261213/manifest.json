@@ -1,0 +1,101 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Original six-symbol permutation composition, matched adjacent-order counterfactuals, English and Ukrainian. No private corpus or evaluation material used.",
+  "source": "Original deterministic synthetic generator generate.mjs. Separate arity-six tasks; no existing Lab items used.",
+  "license": "Original generated material; no third-party content. Repository owner to record applicable release license before external reuse.",
+  "seed": "0x85b247cd",
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "rows": 256,
+      "sha256": "b109ed19a42f6b6ea5fea7ad4cadd700f43742c424ec8243b3350af47d5b183e"
+    },
+    {
+      "path": "groups.json",
+      "groups": 64,
+      "sha256": "47165d51ac3292b81d490e98e159082bfa9c81968defe9203fa759af8cef0294"
+    },
+    {
+      "path": "generate.mjs",
+      "sha256": "661f9731698f83fc2c9007e28043af11bb7f8ef5501db52f05582dd846a82e25"
+    }
+  ],
+  "counts": {
+    "rows": 256,
+    "groups": 64,
+    "distinct_prompts": 256,
+    "distinct_ordered_cases": 128,
+    "distinct_answers": 120,
+    "assertions": 1798,
+    "by_depth": {
+      "2": {
+        "groups": 16,
+        "rows": 64,
+        "different_contrast": 16,
+        "reverse_whole_order_wrong": 32,
+        "ordered_cases": 32,
+        "answer_first_position": [
+          8,
+          7,
+          6,
+          1,
+          3,
+          7
+        ]
+      },
+      "3": {
+        "groups": 16,
+        "rows": 64,
+        "different_contrast": 16,
+        "reverse_whole_order_wrong": 30,
+        "ordered_cases": 32,
+        "answer_first_position": [
+          5,
+          6,
+          0,
+          4,
+          8,
+          9
+        ]
+      },
+      "4": {
+        "groups": 16,
+        "rows": 64,
+        "different_contrast": 16,
+        "reverse_whole_order_wrong": 31,
+        "ordered_cases": 32,
+        "answer_first_position": [
+          3,
+          3,
+          13,
+          5,
+          3,
+          5
+        ]
+      },
+      "5": {
+        "groups": 16,
+        "rows": 64,
+        "different_contrast": 16,
+        "reverse_whole_order_wrong": 32,
+        "ordered_cases": 32,
+        "answer_first_position": [
+          7,
+          8,
+          3,
+          4,
+          4,
+          6
+        ]
+      }
+    }
+  },
+  "target_policy": "answer and worked_response are alternative targets for the same prompt; select one, not both as new examples.",
+  "split_policy": "All rows are public TRAIN CANDIDATES, never blind evaluation. Keep group_id and semantic_group_key together; key is canonical unordered multiset under simultaneous conjugation by all 720 relabelings. Exact/conjugation group keys do not prove disjointness from a private corpus, and are deliberately conservative on ordering.",
+  "integration": [
+    "Exp owner checks full corpus exact/semantic duplicates, independent language validity, actual target masks/tokenization and fresh private group-disjoint evaluation before pack selection.",
+    "Do not mutate sealed packs or count bilingual/order variants as independent training worlds. No native training or effectiveness claimed.",
+    "Compare exact answer and order-contrast pair success on fresh private cases; charge tokens/compute for worked targets."
+  ]
+}

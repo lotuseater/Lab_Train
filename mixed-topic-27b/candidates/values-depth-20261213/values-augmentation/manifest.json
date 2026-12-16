@@ -1,0 +1,156 @@
+{
+  "schema": "lab.values-authored-extension-manifest.v1",
+  "stage_id": "people-history-20261215",
+  "status": "candidate_not_admitted",
+  "dataset": "values-people-history-20261215",
+  "parent": "values-active-help-20261215",
+  "new_rows": 80,
+  "new_cases": 40,
+  "new_local_groups": 26,
+  "output_rows": 2440,
+  "output_cases": 1220,
+  "output_groups": 800,
+  "output_values_git_blob_sha1": "2eb646c8adea890fa2ea22fdeed0f6aef57dec5d",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "0d0937f7789465552f3571346dd7e60e89711dd9",
+      "bytes": 4061,
+      "role": "provenance"
+    },
+    {
+      "path": "checks.cjs",
+      "git_blob_sha1": "37f76705a01d48953368564764560724b34be643",
+      "bytes": 2779,
+      "role": "provenance"
+    },
+    {
+      "path": "augment.cjs",
+      "git_blob_sha1": "c6b4006a794ac0bf4ea736f14224650e9866c4de",
+      "bytes": 5226,
+      "role": "provenance"
+    },
+    {
+      "path": "policy.json",
+      "git_blob_sha1": "9c75355387cc98ed6520717a3d4c24a35885769a",
+      "bytes": 17599,
+      "role": "provenance"
+    },
+    {
+      "path": "audit-results.json",
+      "git_blob_sha1": "acd530bf9fa4c1f61953d8e350008228c1803de4",
+      "bytes": 4642,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0001-0080.tsv",
+      "git_blob_sha1": "54cdf54a626b3cedc233d784a4d0b9569c0f21b3",
+      "bytes": 58511,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0081-0160.tsv",
+      "git_blob_sha1": "04ede7f6041abe3f58f51a3a8ef3838b7ada2f07",
+      "bytes": 66279,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0161-0240.tsv",
+      "git_blob_sha1": "9bb22dbc6399363addd58362a149c0b205442c90",
+      "bytes": 76759,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0241-0320.tsv",
+      "git_blob_sha1": "a29bfa18d5143fafd7473d41cac77b08cb41c804",
+      "bytes": 86881,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0321-0400.tsv",
+      "git_blob_sha1": "b0ab6f77442bab352f55c270f17932267ee67540",
+      "bytes": 80706,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0401-0480.tsv",
+      "git_blob_sha1": "c24f94c7032e53a5d06589b3ce39a20005fa7a68",
+      "bytes": 69440,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0481-0560.tsv",
+      "git_blob_sha1": "aca3ddd736a2c3ed7af2a2880598bd168ca8a21c",
+      "bytes": 72162,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0561-0640.tsv",
+      "git_blob_sha1": "d41950c115fa481774e8fa858db222d4b2dadae6",
+      "bytes": 64386,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0641-0720.tsv",
+      "git_blob_sha1": "88e2083b600a1d57e51ad9df18645e21700cea34",
+      "bytes": 60995,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0721-0800.tsv",
+      "git_blob_sha1": "93193e5ea3887510bae2b95a0b855ea6265dddcd",
+      "bytes": 59961,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0801-0880.tsv",
+      "git_blob_sha1": "55f5900dcfbb10448e8fbda4b891f0fe2e082090",
+      "bytes": 59026,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0881-0960.tsv",
+      "git_blob_sha1": "18ecf7dc8d67b6ab00c814430aa26dab9dfe130f",
+      "bytes": 78405,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/0961-1040.tsv",
+      "git_blob_sha1": "e2efe2291a27bdde8be775a56ebd62322db6aaa4",
+      "bytes": 72389,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/1041-1120.tsv",
+      "git_blob_sha1": "04164f7684718477402daff1680946aad668f0ac",
+      "bytes": 83416,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/1121-1200.tsv",
+      "git_blob_sha1": "c2186dfeb7555b8f3f4291919d0a076acfd99b0c",
+      "bytes": 83824,
+      "role": "provenance"
+    },
+    {
+      "path": "patterns/1201-1220.tsv",
+      "git_blob_sha1": "fba5c59170308f2611dde2da94c0cc81d50aff83",
+      "bytes": 16044,
+      "role": "provenance"
+    },
+    {
+      "path": "train/people.jsonl",
+      "git_blob_sha1": "5ed40f3de6cc2e48f78dfda1ccf823ace7f12d8c",
+      "bytes": 41614,
+      "rows": 40,
+      "role": "training"
+    },
+    {
+      "path": "train/history.jsonl",
+      "git_blob_sha1": "fde7139ea2ce7085747765872e85ae9d1116eaa7",
+      "bytes": 45286,
+      "rows": 40,
+      "role": "training"
+    }
+  ]
+}

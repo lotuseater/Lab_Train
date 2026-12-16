@@ -1,0 +1,178 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Matched parity determination from arbitrary multi-operand XOR constraints; exact row-span proof or opposite-parity witness.",
+  "provenance": "Original synthetic generated inputs, no prior private or public evaluation imported.",
+  "license": "Original generated material; repository owner to record applicable release license.",
+  "seed": "0xd10b9f31",
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "rows": 768,
+      "sha256": "e4d6d25c1cd109115a4c656efdc9451c4d2ecff2db449f6f3023064808859085"
+    },
+    {
+      "path": "generate.mjs",
+      "sha256": "cf9b2011a024e4e1619fa61c5dbd6ee9efea21110019233197706b0982ef96d2"
+    }
+  ],
+  "counts": {
+    "checks": 9478,
+    "rows": 768,
+    "groups": 64,
+    "distinct_semantic_cases": 384,
+    "unique_ordered_matrices": 192,
+    "structural_orbits": 81,
+    "orbits_shared_across_groups": 31,
+    "orbit_group_components": [
+      [
+        "xor-rank-n10-g00",
+        "xor-rank-n10-g02",
+        "xor-rank-n10-g04",
+        "xor-rank-n10-g06",
+        "xor-rank-n10-g08",
+        "xor-rank-n10-g11",
+        "xor-rank-n10-g12",
+        "xor-rank-n10-g14"
+      ],
+      [
+        "xor-rank-n10-g01",
+        "xor-rank-n10-g03",
+        "xor-rank-n10-g05",
+        "xor-rank-n10-g07",
+        "xor-rank-n10-g09",
+        "xor-rank-n10-g10",
+        "xor-rank-n10-g13",
+        "xor-rank-n10-g15"
+      ],
+      [
+        "xor-rank-n6-g00",
+        "xor-rank-n6-g02",
+        "xor-rank-n6-g04",
+        "xor-rank-n6-g06",
+        "xor-rank-n6-g08",
+        "xor-rank-n6-g10",
+        "xor-rank-n6-g12",
+        "xor-rank-n6-g14"
+      ],
+      [
+        "xor-rank-n6-g01",
+        "xor-rank-n6-g03",
+        "xor-rank-n6-g05",
+        "xor-rank-n6-g07",
+        "xor-rank-n6-g09",
+        "xor-rank-n6-g11",
+        "xor-rank-n6-g13",
+        "xor-rank-n6-g15"
+      ],
+      [
+        "xor-rank-n12-g02",
+        "xor-rank-n12-g07",
+        "xor-rank-n12-g08",
+        "xor-rank-n12-g09",
+        "xor-rank-n12-g14"
+      ],
+      [
+        "xor-rank-n8-g01",
+        "xor-rank-n8-g06",
+        "xor-rank-n8-g10",
+        "xor-rank-n8-g11"
+      ],
+      [
+        "xor-rank-n8-g00",
+        "xor-rank-n8-g05",
+        "xor-rank-n8-g15"
+      ],
+      [
+        "xor-rank-n8-g02",
+        "xor-rank-n8-g07",
+        "xor-rank-n8-g12"
+      ],
+      [
+        "xor-rank-n8-g03",
+        "xor-rank-n8-g08",
+        "xor-rank-n8-g13"
+      ],
+      [
+        "xor-rank-n8-g04",
+        "xor-rank-n8-g09",
+        "xor-rank-n8-g14"
+      ],
+      [
+        "xor-rank-n12-g00"
+      ],
+      [
+        "xor-rank-n12-g01"
+      ],
+      [
+        "xor-rank-n12-g03"
+      ],
+      [
+        "xor-rank-n12-g04"
+      ],
+      [
+        "xor-rank-n12-g05"
+      ],
+      [
+        "xor-rank-n12-g06"
+      ],
+      [
+        "xor-rank-n12-g10"
+      ],
+      [
+        "xor-rank-n12-g11"
+      ],
+      [
+        "xor-rank-n12-g12"
+      ],
+      [
+        "xor-rank-n12-g13"
+      ],
+      [
+        "xor-rank-n12-g15"
+      ]
+    ],
+    "counts_by_length": {
+      "6": {
+        "even": 64,
+        "odd": 64,
+        "unknown": 64,
+        "en": 96,
+        "uk": 96
+      },
+      "8": {
+        "even": 64,
+        "odd": 64,
+        "unknown": 64,
+        "en": 96,
+        "uk": 96
+      },
+      "10": {
+        "even": 64,
+        "odd": 64,
+        "unknown": 64,
+        "en": 96,
+        "uk": 96
+      },
+      "12": {
+        "even": 64,
+        "odd": 64,
+        "unknown": 64,
+        "en": 96,
+        "uk": 96
+      }
+    },
+    "matched_feature_lookup_max_accuracy": 0.3333333333333333
+  },
+  "negative_fixtures_passed": 8,
+  "execution_v8_ms": 2060,
+  "split_policy": "Public TRAIN CANDIDATE only. Keep bilingual and all six cases of group together, conservatively close row/column permutation matrix orbits across all groups and other selected datasets. Do not use public examples as blind tests.",
+  "target_policy": "Choose one answer or worked_response per prompt. Worked targets contain a sufficient certificate or two feasible opposite-parity assignments. Never expose metadata as model input.",
+  "limitations": [
+    "Matched features include n, row count/weight/rank, sorted per-column degrees, coverage, solution count and entire RHS vector; this controls these features only, not all higher-order graph/linear algebra structure.",
+    "All constraints consistent and rank four, all query all bits, even n only; no noisy or inconsistent evidence. Exact solution counts 2^(n-4). Real generalization requires independently generated other ranks, odd lengths, query subsets, row-space and contradictory/noisy controls.",
+    "Ordered matrix identities distinct, but structural orbits can recur; group-orbit closure is deliberately conservative and is not an independent-case count.",
+    "Actual V8 generation and exhaustive assignment verification, no independent Node CLI invocation, neural fit, tokenizer, model score or native job.",
+    "Exp owner retains rights, dedup, actual selection, private eval, tokenizer/masking and packing."
+  ]
+}

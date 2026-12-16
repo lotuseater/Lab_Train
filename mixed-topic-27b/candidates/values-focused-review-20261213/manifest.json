@@ -1,0 +1,91 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "dataset": "values-focused-review-20261213",
+  "version": "1.0.0",
+  "status": "candidate_not_admitted",
+  "scope": "Values only. New rows complement prior sources only through the reviewed selection; do not concatenate the selection with inputs.",
+  "counts": {
+    "rows": 182,
+    "authored_cases": 91,
+    "context_replacement_cases": 58,
+    "new_distinct_cases": 33,
+    "generated_paraphrases": 0,
+    "languages": {
+      "en": 91,
+      "uk": 91
+    },
+    "reviewed_legacy_rows": 4886
+  },
+  "files": [
+    {
+      "path": "train/context-replacements.jsonl",
+      "role": "training",
+      "git_blob_sha1": "0558ad999f4e2d7760e28f074296e91f973c33ff",
+      "bytes": 133491,
+      "rows": 116
+    },
+    {
+      "path": "train/new-values.jsonl",
+      "role": "training",
+      "git_blob_sha1": "f2cddb8a615fdd37f4253cbc039f376431b83199",
+      "bytes": 71097,
+      "rows": 66
+    },
+    {
+      "path": "review-policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "075072254c45d520bba70871f5e57ffa1fd9eda8",
+      "bytes": 45742
+    },
+    {
+      "path": "materialize-values.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "bfd6cd33bbaedadb490b99821b8498da1a77a18c",
+      "bytes": 9841
+    },
+    {
+      "path": "verify-values.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "ee4fa7920479c18c175574336a9ff183f96b7f97",
+      "bytes": 4161
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "a920340266e1663b0be18d6a5adccee68de420c1",
+      "bytes": 3743
+    },
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "5d3a2bcd1f6b8bd4f2b0f89beb81cc04be962004",
+      "bytes": 4350
+    }
+  ],
+  "selection": {
+    "policy": "review-policy.json",
+    "materializer": "materialize-values.cjs",
+    "verifier": "verify-values.cjs",
+    "output_rows": 428,
+    "output_cases": 214,
+    "output_groups": 180,
+    "legacy_cases_with_dispositions": 587,
+    "review_ledger_entries": 678,
+    "status": "candidate_not_admitted"
+  },
+  "verification": {
+    "runtime": "isolated JavaScript",
+    "results": "audit-results.json",
+    "positive_checks": 14,
+    "negative_controls": 10,
+    "deterministic": true,
+    "node_cli_executed": false
+  },
+  "license": "Outbound license and source rights require qualification by repository owner",
+  "limitations": [
+    "Not 1111 independent cases",
+    "No independent human semantic or Ukrainian-language certification",
+    "No private holdout or model validation",
+    "No selected pack mutation"
+  ]
+}

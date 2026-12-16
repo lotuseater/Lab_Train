@@ -1,0 +1,120 @@
+{
+  "status": "candidate_not_admitted",
+  "runtime": "Exact prior source reconstructed through the merged 404-case chain, all parent pins checked, isolated JavaScript execution of the new verifier; deterministic replay. Native CI qualification recorded separately when available.",
+  "parent_values_blob": "ffbd1ec72ebb65497b68bf5ef46bf2f49739560e",
+  "output_values_blob": "f74b24a5f8c298b7c69aea28b4b9d4cde12649fc",
+  "policy_blob": "2257755000a3d08cc07df89f86ca317a512db86c",
+  "verifier_blob": "cac12b96e0b93d9c8162794a61871769a9a5acac",
+  "audit": {
+    "parent_rows": 808,
+    "new_rows": 128,
+    "new_cases": 64,
+    "new_local_groups": 58,
+    "output_rows": 936,
+    "output_cases": 468,
+    "output_groups": 299,
+    "generated_rows": 0,
+    "normalized_unique_prompts": 936,
+    "factual_cases": 10,
+    "contrast_groups": 6,
+    "source_refs_resolved": true,
+    "nearest_word_trigram_jaccard": {
+      "en": {
+        "similarity": 0.09230769230769231,
+        "new_case": "vp26q-ai-missing-input-deliver",
+        "prior_case": "vp26z-ai-propose-next-step"
+      },
+      "uk": {
+        "similarity": 0.10869565217391304,
+        "new_case": "vp26q-truth-witness-limits",
+        "prior_case": "vp26x-truth-observation-inference"
+      }
+    },
+    "new_cases_by_section": {
+      "action": 12,
+      "analysis": 9,
+      "calculation": 11,
+      "creative": 7,
+      "design": 5,
+      "dilemma": 12,
+      "philosophy": 6,
+      "science": 2
+    },
+    "output_cases_by_subtopic": {
+      "accountability": 13,
+      "ai-values": 44,
+      "corporate-responsibility": 9,
+      "creativity": 91,
+      "equality": 27,
+      "freedom": 58,
+      "genocide": 12,
+      "goodness": 84,
+      "priority": 16,
+      "privacy": 22,
+      "property": 20,
+      "truth": 72
+    }
+  },
+  "new_exact_overlap_with_previous_corpus": 0,
+  "checks": {
+    "exhaustive_independent_grid": true,
+    "closed_walk_en": true,
+    "five_cell_pattern_en": true,
+    "exact_arithmetic_expression_en": true,
+    "five_words_en": true,
+    "four_initials_en": true,
+    "exact_json_en": true,
+    "exact_three_labels_en": true,
+    "two_line_translation_en": true,
+    "two_line_poem_en": true,
+    "three_line_poem_en": true,
+    "simpson_reversal_en": true,
+    "decision_cost_en": true,
+    "rectangles_en": true,
+    "closed_walk_uk": true,
+    "five_cell_pattern_uk": true,
+    "exact_arithmetic_expression_uk": true,
+    "five_words_uk": true,
+    "four_initials_uk": true,
+    "exact_json_uk": true,
+    "exact_three_labels_uk": true,
+    "two_line_translation_uk": true,
+    "two_line_poem_uk": true,
+    "three_line_poem_uk": true,
+    "simpson_reversal_uk": true,
+    "decision_cost_uk": true,
+    "rectangles_uk": true,
+    "perimeter_minimum": true,
+    "budget_reserve": true,
+    "distinct_interval_outcomes": true,
+    "technical_and_human_remedy": true,
+    "conditional_runtime": true,
+    "preserve_parent": true,
+    "contrast_groups_preserved": true
+  },
+  "negative": {
+    "missing_pair": "PASS rejected: addition cardinality",
+    "duplicate_prompt": "PASS rejected: output count or duplicate",
+    "repeated_language": "PASS rejected: bad pair vp26q-budget-reserve",
+    "bad_link": "PASS rejected: bad link [\"unknown\",\"vp26q-budget-options\"]",
+    "missing_contrast": "PASS rejected: bad contrast unknown",
+    "foreign_topic": "PASS rejected: invalid row vp26q-budget-reserve-en",
+    "unknown_source": "PASS rejected: unresolved source unknown",
+    "generated_origin": "PASS rejected: invalid row vp26q-budget-reserve-en",
+    "wrong_parent_size": "PASS rejected: parent cardinality"
+  },
+  "independent_grid_enumeration": {
+    "valid": 63,
+    "best": 5
+  },
+  "deterministic": true,
+  "self_review": {
+    "changed_case_ids": 11,
+    "changed_language_rows": 22
+  },
+  "limitations": [
+    "Lexical overlap is not proof of semantic uniqueness.",
+    "Independent human review, private holdout screening, rights, target tokenizer/mask and actual training performance not established.",
+    "No sealed pack or native model job changed."
+  ]
+}

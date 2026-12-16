@@ -1,0 +1,89 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "dataset": "values-politics-bilingual-20261213-v2",
+  "version": "2.0.0",
+  "status": "candidate_not_admitted",
+  "source": "original bilingual authored replacement and expansion; no imported corpus; retained v1 source refs and dated historical factual context",
+  "license": "owner to establish outbound license",
+  "base_repository_commit": "3172877982984eab00297b203aa2a181b83d2f13",
+  "prior": {
+    "path": "mixed-topic-27b/candidates/values-politics-bilingual-20261213/train-candidates.jsonl",
+    "git_blob_sha1": "2f8da2217b4b16b273e611a7789975f0ee985e2f",
+    "relation": "replacement; shared IDs not additional identities"
+  },
+  "counts": {
+    "rows": 186,
+    "bilingual_question_pairs": 93,
+    "semantic_groups": 87,
+    "language": {
+      "en": 93,
+      "uk": 93
+    },
+    "topic": {
+      "values": 60,
+      "politics": 126
+    },
+    "kind": {
+      "normative": 26,
+      "scenario": 128,
+      "factual": 32
+    },
+    "revised_prior_rows": 108,
+    "retained_prior_rows": 46,
+    "new_rows": 32,
+    "english_answer_opening_v1": {
+      "No": 41,
+      "Other": 34,
+      "Yes": 2
+    },
+    "english_answer_opening_v2": {
+      "Other": 93
+    }
+  },
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "bytes": 174690,
+      "sha256": "59c22ef17390d947e69bcaba2843f7e21dee7187a3986a920ca94933e2e40c26"
+    },
+    {
+      "path": "review-v1.jsonl",
+      "bytes": 18954,
+      "sha256": "31c592389ee764edf49b5609410ec8d9606907f337071055ce91ea6a852af25f"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 3561,
+      "sha256": "96b3df5f3dde28b14b8760126d60f1a9cba2c7e14f8334969808678e02f82626"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 1899,
+      "sha256": "674f2a53fb76ab55c0fbd90306f4d8e36b9c321d452626e72c22b672b4530349"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2506,
+      "sha256": "361e4137c7bf60ce0e415412659db2dae31b348d48151edb085843cd991d13da"
+    }
+  ],
+  "split_policy": "Keep bilingual variants and whole counterfactual groups together; decontaminate globally.",
+  "verification": {
+    "unique_ids": true,
+    "unique_normalized_prompts": true,
+    "complete_bilingual_pairs": true,
+    "all_prior_pairs_reviewed": true,
+    "source_reference_integrity": true,
+    "scope": "in-memory structural checks; not independent factual/translation or model evaluation"
+  },
+  "unverified": [
+    "full corpus overlap",
+    "private holdout contamination",
+    "human Ukrainian review",
+    "rights",
+    "tokenizer/loss mask",
+    "native admission",
+    "model results"
+  ],
+  "admission_owner": "existing Exp/data custodian"
+}

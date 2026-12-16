@@ -1,0 +1,53 @@
+{
+  "schema": "lab.values-judgment-manifest.v1",
+  "status": "candidate_not_admitted",
+  "dataset": "values-judgment-20261213",
+  "parent": "values-complexity-20261213",
+  "new_rows": 112,
+  "new_cases": 56,
+  "new_local_groups": 53,
+  "output_rows": 808,
+  "output_cases": 404,
+  "output_groups": 273,
+  "output_values_git_blob_sha1": "ffbd1ec72ebb65497b68bf5ef46bf2f49739560e",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "provenance",
+      "git_blob_sha1": "3876493d67e7a7099814a2429067a4423e462174",
+      "bytes": 3731
+    },
+    {
+      "path": "judgment-policy.json",
+      "role": "provenance",
+      "git_blob_sha1": "6fea8321d04ac3a92d30a1219a74f6f195acb94f",
+      "bytes": 4677
+    },
+    {
+      "path": "extend-judgment.cjs",
+      "role": "provenance",
+      "git_blob_sha1": "04bc053384ad11fe70b52da5c5e0bbba622ba47e",
+      "bytes": 10719
+    },
+    {
+      "path": "audit-results.json",
+      "role": "provenance",
+      "git_blob_sha1": "fc78eb2e8636306c86629e03f5cf7bcf06067377",
+      "bytes": 4478
+    },
+    {
+      "path": "train/judgment.jsonl",
+      "role": "training",
+      "git_blob_sha1": "43382905415b07eac4607239b5708a87326ea21a",
+      "bytes": 91335,
+      "rows": 82
+    },
+    {
+      "path": "train/philosophy-creative.jsonl",
+      "role": "training",
+      "git_blob_sha1": "4102a3832321a579337f913949eadc8cf7578b49",
+      "bytes": 34895,
+      "rows": 30
+    }
+  ]
+}

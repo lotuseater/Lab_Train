@@ -1,0 +1,164 @@
+{
+  "input_commit": "8aa0bae7f18778f4ab2ffedbe5fcafa7416eb0e2",
+  "input_blobs": {
+    "groups": "5588fd522119a5edcafa2280f4335e0b5dd84b79",
+    "rows": "9da1e067b726fe2d2c0ee4357e04e7a2401d53b5"
+  },
+  "result": {
+    "schema": "lab.permutation-order-split-audit.v1",
+    "rows": 256,
+    "groups": 64,
+    "ordered_cases": 128,
+    "row_target_bindings": 256,
+    "full_exact": {
+      "keys": 128,
+      "cross_group_keys": 0,
+      "affected_groups": 0
+    },
+    "full_conjugate": {
+      "keys": 128,
+      "cross_group_keys": 0,
+      "affected_groups": 0
+    },
+    "proper_prefix_exact": {
+      "keys": 177,
+      "cross_group_keys": 0,
+      "affected_groups": 0
+    },
+    "proper_prefix_conjugate": {
+      "keys": 171,
+      "cross_group_keys": 1,
+      "affected_groups": 2
+    },
+    "all_contiguous_subchains_including_full_exact": {
+      "keys": 594,
+      "cross_group_keys": 0,
+      "affected_groups": 0
+    },
+    "all_contiguous_subchains_including_full_conjugate": {
+      "keys": 545,
+      "cross_group_keys": 40,
+      "affected_groups": 45
+    },
+    "strict_exact_group_closure": {
+      "components": 64,
+      "largest": 1,
+      "non_singletons": []
+    },
+    "strict_conjugate_group_closure": {
+      "components": 30,
+      "largest": 12,
+      "non_singletons": [
+        [
+          "perm6-d2-g02",
+          "perm6-d5-g04"
+        ],
+        [
+          "perm6-d2-g07",
+          "perm6-d4-g02"
+        ],
+        [
+          "perm6-d2-g11",
+          "perm6-d2-g13",
+          "perm6-d3-g04",
+          "perm6-d3-g13",
+          "perm6-d4-g01",
+          "perm6-d5-g06",
+          "perm6-d5-g07",
+          "perm6-d5-g14"
+        ],
+        [
+          "perm6-d2-g12",
+          "perm6-d3-g01",
+          "perm6-d3-g02",
+          "perm6-d3-g08",
+          "perm6-d4-g03"
+        ],
+        [
+          "perm6-d3-g03",
+          "perm6-d3-g09",
+          "perm6-d4-g05",
+          "perm6-d4-g06",
+          "perm6-d4-g07",
+          "perm6-d4-g09",
+          "perm6-d4-g10",
+          "perm6-d4-g13",
+          "perm6-d4-g14",
+          "perm6-d5-g09",
+          "perm6-d5-g11",
+          "perm6-d5-g12"
+        ],
+        [
+          "perm6-d3-g05",
+          "perm6-d5-g02",
+          "perm6-d5-g08",
+          "perm6-d5-g10"
+        ],
+        [
+          "perm6-d3-g06",
+          "perm6-d4-g16"
+        ],
+        [
+          "perm6-d3-g10",
+          "perm6-d4-g08",
+          "perm6-d4-g11",
+          "perm6-d4-g12"
+        ],
+        [
+          "perm6-d3-g14",
+          "perm6-d5-g01"
+        ],
+        [
+          "perm6-d3-g16",
+          "perm6-d5-g05"
+        ],
+        [
+          "perm6-d5-g03",
+          "perm6-d5-g15"
+        ]
+      ]
+    },
+    "final_label_overlap_not_input_leakage": {
+      "keys": 120,
+      "cross_group_keys": 8,
+      "affected_groups": 16
+    },
+    "shortcut": {
+      "listed_order_correct": 26,
+      "listed_order_complete_pairs": 0,
+      "reversed_order_correct": 3,
+      "reversed_order_complete_pairs": 1,
+      "same_output_cycle_groups": 30,
+      "by_depth": {
+        "2": {
+          "groups": 16,
+          "same_cycle": 16
+        },
+        "3": {
+          "groups": 16,
+          "same_cycle": 5
+        },
+        "4": {
+          "groups": 16,
+          "same_cycle": 3
+        },
+        "5": {
+          "groups": 16,
+          "same_cycle": 6
+        }
+      },
+      "bilingual_twin_lookup_correct_if_counterpart_in_train": 256
+    }
+  },
+  "execution": {
+    "runtime": "isolated JavaScript tool; exact audit function; Node filesystem/hash wrapper not executed",
+    "elapsed_ms": 1273,
+    "mutated_answer_refused": true
+  },
+  "limitations": [
+    "Public training candidates only; no private exclusion join or grading.",
+    "Conjugate contiguous subchains are a stricter optional split criterion; shared final answers alone are not leakage.",
+    "Bilingual lookup assumes exact counterpart accessible; not model performance.",
+    "No timing baseline or tokenization/native training measured."
+  ]
+}

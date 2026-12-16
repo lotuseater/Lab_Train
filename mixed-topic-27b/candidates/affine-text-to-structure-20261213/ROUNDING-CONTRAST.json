@@ -1,0 +1,159 @@
+{
+  "schema": "lab.affine-rounding-contrast-audit.v1",
+  "source_scope": "public_train_candidate_only",
+  "unit_probability": 0.000001,
+  "groups": 96,
+  "unique_composed_affine_laws": 96,
+  "duplicate_law_groups": [],
+  "threshold": {
+    "delta_units": 10000,
+    "correct": 91,
+    "true_changed": 43,
+    "false_changed": 0,
+    "missed_changed": 5,
+    "true_same": 48
+  },
+  "by_stratum": {
+    "n3_changed": {
+      "groups": 24,
+      "guaranteed": 24,
+      "correct": 24,
+      "min_delta_units": 18000,
+      "max_delta_units": 403200
+    },
+    "n3_same": {
+      "groups": 24,
+      "guaranteed": 0,
+      "correct": 24,
+      "min_delta_units": 2700,
+      "max_delta_units": 9600
+    },
+    "n5_changed": {
+      "groups": 24,
+      "guaranteed": 19,
+      "correct": 19,
+      "min_delta_units": 4320,
+      "max_delta_units": 84672
+    },
+    "n5_same": {
+      "groups": 24,
+      "guaranteed": 0,
+      "correct": 24,
+      "min_delta_units": 675,
+      "max_delta_units": 8400
+    }
+  },
+  "sub_cent": {
+    "groups": 53,
+    "changed": 5,
+    "same": 48
+  },
+  "delta_score_auc": 0.9774305555555556,
+  "overlap_band": {
+    "min_delta_units": 4320,
+    "max_delta_units": 9600,
+    "groups": 30,
+    "changed": 4,
+    "same": 26
+  },
+  "exact_delta_opposite_labels": [
+    {
+      "delta_units": 5400,
+      "groups": [
+        {
+          "group": "affine-n3-same-005",
+          "depth": 3,
+          "changed": false,
+          "lower_units": 427000,
+          "upper_units": 432400
+        },
+        {
+          "group": "affine-n3-same-009",
+          "depth": 3,
+          "changed": false,
+          "lower_units": 337100,
+          "upper_units": 342500
+        },
+        {
+          "group": "affine-n3-same-012",
+          "depth": 3,
+          "changed": false,
+          "lower_units": 305400,
+          "upper_units": 310800
+        },
+        {
+          "group": "affine-n3-same-020",
+          "depth": 3,
+          "changed": false,
+          "lower_units": 665800,
+          "upper_units": 671200
+        },
+        {
+          "group": "affine-n5-changed-000",
+          "depth": 5,
+          "changed": true,
+          "lower_units": 163240,
+          "upper_units": 168640
+        },
+        {
+          "group": "affine-n5-same-002",
+          "depth": 5,
+          "changed": false,
+          "lower_units": 355700,
+          "upper_units": 361100
+        }
+      ]
+    },
+    {
+      "delta_units": 6300,
+      "groups": [
+        {
+          "group": "affine-n3-same-018",
+          "depth": 3,
+          "changed": false,
+          "lower_units": 376100,
+          "upper_units": 382400
+        },
+        {
+          "group": "affine-n5-changed-002",
+          "depth": 5,
+          "changed": true,
+          "lower_units": 304500,
+          "upper_units": 310800
+        }
+      ]
+    }
+  ],
+  "closest_same_depth_subcent_witness": {
+    "gap_units": 0,
+    "changed": {
+      "group": "affine-n5-changed-000",
+      "depth": 5,
+      "changed": true,
+      "delta_units": 5400,
+      "lower_units": 163240,
+      "upper_units": 168640,
+      "guaranteed": false
+    },
+    "same": {
+      "group": "affine-n5-same-002",
+      "depth": 5,
+      "changed": false,
+      "delta_units": 5400,
+      "lower_units": 355700,
+      "upper_units": 361100,
+      "guaranteed": false
+    }
+  },
+  "interpretation": "The rule classifies pair-level rounded-answer change, not individual answers. Magnitude >= .01 is sufficient for change; below .01, rounding phase can matter. Not an LLM, natural-frequency estimate, or held-out accuracy.",
+  "source_pins": {
+    "train.jsonl": "7144c042af86347a5b77c9c43ea70cbb4eda1962",
+    "verify.cjs": "9d138011f256d04fc29af73f77ed15e15e251274",
+    "audit_group_leakage.cjs": "9a1a493891e8164beed028939c8b7df63d618515",
+    "rounding_contrast_audit.cjs": "d01593632edac4e5c93f9765f74383fdc6b589c9"
+  },
+  "tests": {
+    "passed": 10,
+    "runtime": "isolated JavaScript V8 exact GitHub source; not Node CLI or native CI"
+  }
+}

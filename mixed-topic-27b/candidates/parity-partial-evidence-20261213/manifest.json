@@ -1,0 +1,117 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Synthetic parity under partially observed inputs, distinguishing logically determined even/odd from ambiguity.",
+  "provenance": "Original generated training material; no external or private data.",
+  "license": "Original synthetic material; owner to record release license before external reuse.",
+  "seed": "0x5d67e239",
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "sha256": "1457f8b81ed6b5923e88948173a7c4f8ed1e7b71b2108ade9f250e3b41df7892",
+      "rows": 1152
+    },
+    {
+      "path": "generate.mjs",
+      "sha256": "9118433e1eb2d4379bea64ce142dc637200ed91e374cf4001a029f1cafc87a08"
+    }
+  ],
+  "counts": {
+    "checks": 12590,
+    "rows": 1152,
+    "groups": 96,
+    "distinct_masked_observations": 192,
+    "distinct_semantic_cases": 576,
+    "counts_by_length": {
+      "9": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "12": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "15": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "18": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "23": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "28": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "33": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      },
+      "38": {
+        "even": 48,
+        "odd": 48,
+        "unknown": 48,
+        "en": 72,
+        "uk": 72
+      }
+    },
+    "shortcut_controls": {
+      "mask": {
+        "keys": 87,
+        "in_sample_max_accuracy": 0.3333333333333333
+      },
+      "relation": {
+        "keys": 2,
+        "in_sample_max_accuracy": 0.3333333333333333
+      },
+      "observed": {
+        "keys": 192,
+        "in_sample_max_accuracy": 0.3333333333333333
+      },
+      "endpoint_type": {
+        "keys": 2,
+        "in_sample_max_accuracy": 0.6666666666666666
+      },
+      "length_relation": {
+        "keys": 16,
+        "in_sample_max_accuracy": 0.3333333333333333
+      }
+    }
+  },
+  "negative_fixtures_passed": 8,
+  "validation_elapsed_v8_ms": 45,
+  "target_policy": "One of answer or worked_response; never expose answer-bearing metadata in messages. Both target choices use identical prompt and group identities.",
+  "split_policy": "TRAIN CANDIDATE only. Keep complete group_id across languages, all evidence alternatives and visible-bit counterfactuals; additionally check semantic equivalence under bit position relabeling and existing data, and generate independent private evaluation.",
+  "limitations": [
+    "Fixed two-hidden-bit construction, exactly one reliable relation. Endpoint type alone perfectly identifies knowability and achieves 2/3 maximum full-label accuracy with majority within type; this is real valid reasoning structure, not a bug or model performance.",
+    "Identical masked observations, relation wording alone, missing-position mask and length+relation lookup each have retrospective full-label ceiling 1/3. This does not establish absence of all shortcut features or generalization.",
+    "Balanced constructed labels and random visible strings are not estimates of a real population or natural evidence prior.",
+    "Actual V8 generator, exhaustive 4-completion oracle, analytical crosscheck and negative fixtures; standalone Node wrapper not separately executed. No trained model, tokenizer or native job.",
+    "Exp owns global overlap, rights, mask/tokenizer, private evaluation and prospective selection."
+  ]
+}

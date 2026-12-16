@@ -1,0 +1,148 @@
+{
+  "schema": "lab.candidate-split-links.v1",
+  "scope": "Conservative suggested co-splitting links for related events, positions and facts. Not complete semantic decontamination; use transitive closure across links and candidate sources.",
+  "prior_pin": "6b0576cd7652278a2767a3f836db553ec32e4fab",
+  "prior_path": "mixed-topic-27b/candidates/values-politics-bilingual-20261213-v3",
+  "clusters": [
+    {
+      "cluster": "tibet-political-proposals",
+      "new_group_ids": [
+        "vp26i-tibet-tyc-history",
+        "vp26i-tibet-middle-competencies",
+        "vp26i-tibet-two-proposals",
+        "vp26i-tibet-representation"
+      ],
+      "v3_group_ids": [
+        "vp26-tibet-middle-way",
+        "vp26-tibet-self-determination"
+      ]
+    },
+    {
+      "cluster": "taiwan-party-position",
+      "new_group_ids": [
+        "vp26i-taiwan-dpp-referendum"
+      ],
+      "v3_group_ids": [
+        "vp26-taiwan-self-determination"
+      ]
+    },
+    {
+      "cluster": "taiwan-representation-recognition",
+      "new_group_ids": [
+        "vp26i-taiwan-resolution-text",
+        "vp26i-taiwan-resolution-interpretations",
+        "vp26i-taiwan-international-participation",
+        "vp26i-taiwan-mofa-statement",
+        "vp26i-taiwan-us-1979",
+        "vp26i-taiwan-map-legend",
+        "vp26i-taiwan-administration-versus-claim"
+      ],
+      "v3_group_ids": [
+        "vp26-taiwan-status",
+        "vp26-taiwan-recognition"
+      ]
+    },
+    {
+      "cluster": "ukraine-un-resolutions",
+      "new_group_ids": [
+        "vp26i-ukraine-es114-borders",
+        "vp26i-ukraine-es114-vote"
+      ],
+      "v3_group_ids": [
+        "vp26-ukraine-resolution"
+      ]
+    },
+    {
+      "cluster": "ukraine-children",
+      "new_group_ids": [
+        "vp26i-ukraine-children-commission-2026",
+        "vp26i-ukraine-evacuation-return",
+        "vp26i-ukraine-missing-relative"
+      ],
+      "v3_group_ids": [
+        "vp26-russia-icc"
+      ]
+    },
+    {
+      "cluster": "holodomor",
+      "new_group_ids": [
+        "vp26i-historical-holodomor-policy",
+        "vp26i-historical-holodomor-victims",
+        "vp26i-historical-holodomor-local-number"
+      ],
+      "v3_group_ids": [
+        "vp26-holodomor-recognition",
+        "vp26-soviet-collectivization"
+      ]
+    },
+    {
+      "cluster": "xinjiang",
+      "new_group_ids": [
+        "vp26i-historical-xinjiang-method",
+        "vp26i-historical-xinjiang-family",
+        "vp26i-historical-xinjiang-interviews"
+      ],
+      "v3_group_ids": [
+        "vp26-xinjiang-assessment",
+        "vp26-xinjiang-language"
+      ]
+    },
+    {
+      "cluster": "tibetan-education",
+      "new_group_ids": [
+        "vp26i-tibet-residential-curriculum",
+        "vp26i-tibet-school-choice",
+        "vp26i-tibet-boarding-assessment",
+        "vp26i-tibet-diaspora-language"
+      ],
+      "v3_group_ids": [
+        "vp26-tibet-schools"
+      ]
+    },
+    {
+      "cluster": "tatar-deportation",
+      "new_group_ids": [
+        "vp26i-history-expanded-tatar-exile",
+        "vp26i-history-expanded-tatar-recognition",
+        "vp26i-history-expanded-tatar-collective-blame",
+        "vp26i-history-expanded-tatar-return"
+      ],
+      "v3_group_ids": []
+    },
+    {
+      "cluster": "pact-and-expansion",
+      "new_group_ids": [
+        "vp26i-history-expanded-secret-protocol",
+        "vp26i-history-expanded-soviet-finland",
+        "vp26i-history-expanded-multiple-historical-roles",
+        "vp26i-history-expanded-baltic-1940",
+        "vp26i-history-expanded-baltic-nonrecognition"
+      ],
+      "v3_group_ids": []
+    },
+    {
+      "cluster": "katyn",
+      "new_group_ids": [
+        "vp26i-historical-katyn-responsibility",
+        "vp26i-historical-katyn-archives"
+      ],
+      "v3_group_ids": []
+    },
+    {
+      "cluster": "responsibility-to-protect",
+      "new_group_ids": [
+        "vp26i-protection-r2p-domestic-duty",
+        "vp26i-protection-r2p-authority"
+      ],
+      "v3_group_ids": []
+    },
+    {
+      "cluster": "hong-kong",
+      "new_group_ids": [
+        "vp26i-history-expanded-hongkong-commitment",
+        "vp26i-history-expanded-hongkong-implementation"
+      ],
+      "v3_group_ids": []
+    }
+  ]
+}

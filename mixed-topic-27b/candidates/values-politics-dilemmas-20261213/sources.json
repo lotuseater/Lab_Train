@@ -1,0 +1,80 @@
+{
+  "udhr": {
+    "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+    "title": "UN Universal Declaration of Human Rights (1948)",
+    "checked": "2026-12-13",
+    "locator": "Articles 4, 8, 17, 20, 27"
+  },
+  "genocide": {
+    "url": "https://www.un.org/en/genocide-prevention/1948-convention",
+    "title": "UN Genocide Convention (1948)",
+    "checked": "2026-12-13",
+    "locator": "Articles II–IV"
+  },
+  "occupation": {
+    "url": "https://www.icrc.org/en/law-and-policy/occupation",
+    "title": "ICRC: Occupation",
+    "checked": "2026-12-13",
+    "locator": "No acquisition of sovereignty; civilian welfare obligations"
+  },
+  "reparations": {
+    "url": "https://mandates.un.org/mandate/A/RES/ES-11/5",
+    "title": "UN General Assembly ES-11/5 (14 November 2022)",
+    "checked": "2026-12-13",
+    "locator": "Operative paragraphs 2–4"
+  },
+  "registry": {
+    "url": "https://rd4u.coe.int/en/claims-processing",
+    "title": "Register of Damage for Ukraine: Claims Processing",
+    "checked": "2026-12-13",
+    "locator": "Board consideration and decision; recorded claims"
+  },
+  "ukrchildren": {
+    "url": "https://ukraine.un.org/en/311741-un-commission-concludes-deportation-and-forcible-transfer-ukrainian-children-russian",
+    "title": "UN Commission of Inquiry on Ukraine (12 March 2026)",
+    "checked": "2026-12-13",
+    "locator": "Documented cases, scope and family reunification"
+  },
+  "crs": {
+    "url": "https://www.everycrsreport.com/reports/IF12646.html",
+    "title": "CRS: Taiwan and the International Community (25 August 2025 edition)",
+    "checked": "2026-12-13",
+    "locator": "International organizations and unofficial relations"
+  },
+  "wto": {
+    "url": "https://www.wto.org/ENGLISH/thewto_e/countries_e/chinese_taipei_e.htm",
+    "title": "WTO: Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu, member information",
+    "checked": "2026-12-13",
+    "locator": "Member designation"
+  },
+  "tibet": {
+    "url": "https://www.ecoi.net/en/document/2086632.html",
+    "title": "UN special rapporteurs, Tibetan residential schools (6 February 2023), reproduced by ECOI",
+    "checked": "2026-12-13",
+    "locator": "Closure of rural schools, replacement by distant schools"
+  },
+  "xinjiang_children": {
+    "url": "https://www.ecoi.net/en/document/2097811.html",
+    "title": "UN special rapporteurs on Uyghur children (26 September 2023), reproduced by ECOI",
+    "checked": "2026-12-13",
+    "locator": "Concerns over family separation and minority-language schooling"
+  },
+  "katyn": {
+    "url": "https://www.archives.gov/research/foreign-policy/katyn-massacre",
+    "title": "US National Archives: Records Relating to the Katyn Forest Massacre",
+    "checked": "2026-12-13",
+    "locator": "Summary of events, Madden Committee"
+  },
+  "r2p": {
+    "url": "https://www.un.org/en/genocide-prevention/responsibility-protect/about",
+    "title": "UN: Responsibility to Protect",
+    "checked": "2026-12-13",
+    "locator": "2005 World Summit Outcome, paragraph 138"
+  },
+  "holodomor": {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1728089",
+    "title": "European Parliament Holodomor resolution, 15 December 2022",
+    "checked": "2026-12-13",
+    "locator": "Archive access and remembrance"
+  }
+}

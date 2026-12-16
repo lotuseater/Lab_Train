@@ -1,0 +1,609 @@
+{
+  "schema": "lab.temporal-v2.causal-prefix-render.v1",
+  "source_revision": "6d12b8288318b6d355b689f47e0ec58ab62bd8b7",
+  "source_pins": [
+    {
+      "name": "evidence-endpoints.jsonl",
+      "git_blob": "7c70058b4fbead747ae3fb4ec03ad52479adf50c",
+      "bytes": 188420,
+      "sha256": "008233dc707c2e2cca1eb5a86b9eff73f00ba413727ad4033cffa4351ffae8a9"
+    },
+    {
+      "name": "evidence-first_color.jsonl",
+      "git_blob": "5769f78d831e147423173ea1d97d5415899b4ef4",
+      "bytes": 178740,
+      "sha256": "d707af1937d0e88a8927f9392e2f6eb8879ec0456b1ec1d23c7b3b32709ae2a7"
+    },
+    {
+      "name": "evidence-majority.jsonl",
+      "git_blob": "bced8695cd44620aea11781988bc1832502c52d8",
+      "bytes": 173370,
+      "sha256": "e056ea9e1854f2ca5363121d9f61bb3818e17f39247af8ff161f455b98d343ed"
+    },
+    {
+      "name": "evidence-parity.jsonl",
+      "git_blob": "ba88c392c2d9b1e96d75760151cfeeb8daaae100",
+      "bytes": 181811,
+      "sha256": "9c44a6b0c023232848ab80c7a767a94a8f32c882815e429b3c0755e409d64d64"
+    },
+    {
+      "name": "train-endpoints.jsonl",
+      "git_blob": "bce8797c57a5b2be4a0616a447691423ae953d14",
+      "bytes": 573936,
+      "sha256": "6afd926e842c9028e362b59b4657b7a2759c272d50cad70ffeeef0c6863ef77e"
+    },
+    {
+      "name": "train-first_color.jsonl",
+      "git_blob": "44d1fc0d1e0e46f7256868f59495cdaea38b00e0",
+      "bytes": 550235,
+      "sha256": "fa5b3fe44c83098fce6d9d253558d1bcd1fb0da67fc4427e3d25c989c8fa6aad"
+    },
+    {
+      "name": "train-majority.jsonl",
+      "git_blob": "175969d0a6fc87db24fdd61edb01f363a35b6e58",
+      "bytes": 559123,
+      "sha256": "8d61794dd94d77597857801df3f3171323a741b17492cb2d50e7d8b96054f6f2"
+    },
+    {
+      "name": "train-parity.jsonl",
+      "git_blob": "d2d578b4768885453712b11192aeed24df93a081",
+      "bytes": 568857,
+      "sha256": "821171041210d49187aab77e71a89159230875433879a32f67c8e5f738d9c441"
+    }
+  ],
+  "generator_git_blob": "61fbef70dd20a57854f3ec359bcc64e8847425c0",
+  "generator_bytes": 10495,
+  "execution": "isolated V8 using exact pinned generator render and independent bitmask solver; eight JSONL files matched Git metadata and UTF8 byte counts; SHA256 independently verified in PR50, not rehashed here. Full repeated deterministic result and two negative controls. Published Node wrapper not executed.",
+  "elapsed_ms": 9304,
+  "controls": [
+    {
+      "name": "wrong intermediate label",
+      "reason": "independent solver mismatch te-000001-en 1"
+    },
+    {
+      "name": "invalid revealed clause",
+      "reason": "invalid revealed observation"
+    }
+  ],
+  "interpretation": "Cost counts separately per language and exclude chat templates, tokenizer, optimizer, attention compute, packing and wall time. Each prefix is rendered as an independent chat using original fixed grammar and unknown observations for unrevealed values; relation suffix omitted. Prefix 0 omitted. Uniform two is exact expected aggregate over choosing up to two distinct strict prefixes; targeted uses correct transition only to choose TRAIN examples. Exact prompt collisions include repeats among different groups, semantic keys exclude language/background. Components link any shared rendered key; this is not an independent eval panel. No new training dataset/admission.",
+  "groups": 768,
+  "rendered_prefix_rows": 7768,
+  "full_prompt_byte_equal": 1536,
+  "strict_suffix_mutation_checks": 6232,
+  "cost": {
+    "final_only": {
+      "en": {
+        "examples": 768,
+        "input_utf8_bytes": 584807,
+        "input_unicode_codepoints": 584807,
+        "input_whitespace_fields": 99577,
+        "target_utf8_bytes": 3840,
+        "target_whitespace_fields": 768,
+        "unknown_targets": 256
+      },
+      "uk": {
+        "examples": 768,
+        "input_utf8_bytes": 1065766,
+        "input_unicode_codepoints": 601831,
+        "input_whitespace_fields": 90931,
+        "target_utf8_bytes": 3840,
+        "target_whitespace_fields": 768,
+        "unknown_targets": 256
+      }
+    },
+    "dense": {
+      "en": {
+        "examples": 3884,
+        "input_utf8_bytes": 2764968,
+        "input_unicode_codepoints": 2764968,
+        "input_whitespace_fields": 467388,
+        "target_utf8_bytes": 23589,
+        "target_whitespace_fields": 3884,
+        "unknown_targets": 2679
+      },
+      "uk": {
+        "examples": 3884,
+        "input_utf8_bytes": 5038491,
+        "input_unicode_codepoints": 2844211,
+        "input_whitespace_fields": 423395,
+        "target_utf8_bytes": 23589,
+        "target_whitespace_fields": 3884,
+        "unknown_targets": 2679
+      }
+    },
+    "spread_two": {
+      "en": {
+        "examples": 2226,
+        "input_utf8_bytes": 1583881,
+        "input_unicode_codepoints": 1583881,
+        "input_whitespace_fields": 267764,
+        "target_utf8_bytes": 13114,
+        "target_whitespace_fields": 2226,
+        "unknown_targets": 1397
+      },
+      "uk": {
+        "examples": 2226,
+        "input_utf8_bytes": 2880660,
+        "input_unicode_codepoints": 1625948,
+        "input_whitespace_fields": 242383,
+        "target_utf8_bytes": 13114,
+        "target_whitespace_fields": 2226,
+        "unknown_targets": 1397
+      }
+    },
+    "target_transition_two": {
+      "en": {
+        "examples": 2226,
+        "input_utf8_bytes": 1570901,
+        "input_unicode_codepoints": 1570901,
+        "input_whitespace_fields": 265476,
+        "target_utf8_bytes": 13114,
+        "target_whitespace_fields": 2226,
+        "unknown_targets": 1397
+      },
+      "uk": {
+        "examples": 2226,
+        "input_utf8_bytes": 2865319,
+        "input_unicode_codepoints": 1617301,
+        "input_whitespace_fields": 240944,
+        "target_utf8_bytes": 13114,
+        "target_whitespace_fields": 2226,
+        "unknown_targets": 1397
+      }
+    },
+    "uniform_two_expectation": {
+      "en": {
+        "examples": 2226,
+        "input_utf8_bytes": 1562931.378805,
+        "input_unicode_codepoints": 1562931.378805,
+        "input_whitespace_fields": 263990.850477,
+        "target_utf8_bytes": 13307.529498,
+        "target_whitespace_fields": 2226,
+        "unknown_targets": 1463.224048
+      },
+      "uk": {
+        "examples": 2226,
+        "input_utf8_bytes": 2850431.682745,
+        "input_unicode_codepoints": 1608848.798019,
+        "input_whitespace_fields": 239420.185564,
+        "target_utf8_bytes": 13307.529498,
+        "target_whitespace_fields": 2226,
+        "unknown_targets": 1463.224048
+      }
+    }
+  },
+  "by_task": {
+    "endpoints": {
+      "final_only": {
+        "en": {
+          "examples": 192,
+          "input_utf8_bytes": 151307,
+          "input_unicode_codepoints": 151307,
+          "input_whitespace_fields": 25518,
+          "target_utf8_bytes": 1280,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        },
+        "uk": {
+          "examples": 192,
+          "input_utf8_bytes": 270905,
+          "input_unicode_codepoints": 153200,
+          "input_whitespace_fields": 22952,
+          "target_utf8_bytes": 1280,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        }
+      },
+      "dense": {
+        "en": {
+          "examples": 949,
+          "input_utf8_bytes": 700381,
+          "input_unicode_codepoints": 700381,
+          "input_whitespace_fields": 117218,
+          "target_utf8_bytes": 6513,
+          "target_whitespace_fields": 949,
+          "unknown_targets": 639
+        },
+        "uk": {
+          "examples": 949,
+          "input_utf8_bytes": 1252403,
+          "input_unicode_codepoints": 708093,
+          "input_whitespace_fields": 104484,
+          "target_utf8_bytes": 6513,
+          "target_whitespace_fields": 949,
+          "unknown_targets": 639
+        }
+      },
+      "spread_two": {
+        "en": {
+          "examples": 555,
+          "input_utf8_bytes": 409688,
+          "input_unicode_codepoints": 409688,
+          "input_whitespace_fields": 68595,
+          "target_utf8_bytes": 3778,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 341
+        },
+        "uk": {
+          "examples": 555,
+          "input_utf8_bytes": 731632,
+          "input_unicode_codepoints": 413600,
+          "input_whitespace_fields": 61108,
+          "target_utf8_bytes": 3778,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 341
+        }
+      },
+      "target_transition_two": {
+        "en": {
+          "examples": 555,
+          "input_utf8_bytes": 405187,
+          "input_unicode_codepoints": 405187,
+          "input_whitespace_fields": 67788,
+          "target_utf8_bytes": 3778,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 341
+        },
+        "uk": {
+          "examples": 555,
+          "input_utf8_bytes": 725622,
+          "input_unicode_codepoints": 410205,
+          "input_whitespace_fields": 60535,
+          "target_utf8_bytes": 3778,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 341
+        }
+      },
+      "uniform_two_expectation": {
+        "en": {
+          "examples": 555,
+          "input_utf8_bytes": 404671.923687,
+          "input_unicode_codepoints": 404671.923687,
+          "input_whitespace_fields": 67689.614491,
+          "target_utf8_bytes": 3794.093257,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 357.614086
+        },
+        "uk": {
+          "examples": 555,
+          "input_utf8_bytes": 724351.85868,
+          "input_unicode_codepoints": 409483.784188,
+          "input_whitespace_fields": 60397.768731,
+          "target_utf8_bytes": 3794.093257,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 357.614086
+        }
+      }
+    },
+    "first_color": {
+      "final_only": {
+        "en": {
+          "examples": 192,
+          "input_utf8_bytes": 141575,
+          "input_unicode_codepoints": 141575,
+          "input_whitespace_fields": 24197,
+          "target_utf8_bytes": 896,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        },
+        "uk": {
+          "examples": 192,
+          "input_utf8_bytes": 257394,
+          "input_unicode_codepoints": 145683,
+          "input_whitespace_fields": 22383,
+          "target_utf8_bytes": 896,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        }
+      },
+      "dense": {
+        "en": {
+          "examples": 960,
+          "input_utf8_bytes": 663598,
+          "input_unicode_codepoints": 663598,
+          "input_whitespace_fields": 112569,
+          "target_utf8_bytes": 5730,
+          "target_whitespace_fields": 960,
+          "unknown_targets": 675
+        },
+        "uk": {
+          "examples": 960,
+          "input_utf8_bytes": 1204935,
+          "input_unicode_codepoints": 681869,
+          "input_whitespace_fields": 103390,
+          "target_utf8_bytes": 5730,
+          "target_whitespace_fields": 960,
+          "unknown_targets": 675
+        }
+      },
+      "spread_two": {
+        "en": {
+          "examples": 555,
+          "input_utf8_bytes": 381718,
+          "input_unicode_codepoints": 381718,
+          "input_whitespace_fields": 64742,
+          "target_utf8_bytes": 3192,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 357
+        },
+        "uk": {
+          "examples": 555,
+          "input_utf8_bytes": 692270,
+          "input_unicode_codepoints": 391717,
+          "input_whitespace_fields": 59457,
+          "target_utf8_bytes": 3192,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 357
+        }
+      },
+      "target_transition_two": {
+        "en": {
+          "examples": 555,
+          "input_utf8_bytes": 379392,
+          "input_unicode_codepoints": 379392,
+          "input_whitespace_fields": 64361,
+          "target_utf8_bytes": 3192,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 357
+        },
+        "uk": {
+          "examples": 555,
+          "input_utf8_bytes": 690213,
+          "input_unicode_codepoints": 390555,
+          "input_whitespace_fields": 59269,
+          "target_utf8_bytes": 3192,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 357
+        }
+      },
+      "uniform_two_expectation": {
+        "en": {
+          "examples": 555,
+          "input_utf8_bytes": 376944.826823,
+          "input_unicode_codepoints": 376944.826823,
+          "input_whitespace_fields": 63883.438617,
+          "target_utf8_bytes": 3255.180547,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 374.655256
+        },
+        "uk": {
+          "examples": 555,
+          "input_utf8_bytes": 685390.4884,
+          "input_unicode_codepoints": 387824.48819,
+          "input_whitespace_fields": 58782.366783,
+          "target_utf8_bytes": 3255.180547,
+          "target_whitespace_fields": 555,
+          "unknown_targets": 374.655256
+        }
+      }
+    },
+    "majority": {
+      "final_only": {
+        "en": {
+          "examples": 192,
+          "input_utf8_bytes": 144963,
+          "input_unicode_codepoints": 144963,
+          "input_whitespace_fields": 24754,
+          "target_utf8_bytes": 768,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        },
+        "uk": {
+          "examples": 192,
+          "input_utf8_bytes": 264740,
+          "input_unicode_codepoints": 149063,
+          "input_whitespace_fields": 22424,
+          "target_utf8_bytes": 768,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        }
+      },
+      "dense": {
+        "en": {
+          "examples": 958,
+          "input_utf8_bytes": 676810,
+          "input_unicode_codepoints": 676810,
+          "input_whitespace_fields": 114763,
+          "target_utf8_bytes": 5155,
+          "target_whitespace_fields": 958,
+          "unknown_targets": 614
+        },
+        "uk": {
+          "examples": 958,
+          "input_utf8_bytes": 1236340,
+          "input_unicode_codepoints": 695764,
+          "input_whitespace_fields": 103091,
+          "target_utf8_bytes": 5155,
+          "target_whitespace_fields": 958,
+          "unknown_targets": 614
+        }
+      },
+      "spread_two": {
+        "en": {
+          "examples": 554,
+          "input_utf8_bytes": 391816,
+          "input_unicode_codepoints": 391816,
+          "input_whitespace_fields": 66457,
+          "target_utf8_bytes": 2916,
+          "target_whitespace_fields": 554,
+          "unknown_targets": 340
+        },
+        "uk": {
+          "examples": 554,
+          "input_utf8_bytes": 713895,
+          "input_unicode_codepoints": 401707,
+          "input_whitespace_fields": 59624,
+          "target_utf8_bytes": 2916,
+          "target_whitespace_fields": 554,
+          "unknown_targets": 340
+        }
+      },
+      "target_transition_two": {
+        "en": {
+          "examples": 554,
+          "input_utf8_bytes": 386352,
+          "input_unicode_codepoints": 386352,
+          "input_whitespace_fields": 65455,
+          "target_utf8_bytes": 2916,
+          "target_whitespace_fields": 554,
+          "unknown_targets": 340
+        },
+        "uk": {
+          "examples": 554,
+          "input_utf8_bytes": 705801,
+          "input_unicode_codepoints": 397127,
+          "input_whitespace_fields": 58828,
+          "target_utf8_bytes": 2916,
+          "target_whitespace_fields": 554,
+          "unknown_targets": 340
+        }
+      },
+      "uniform_two_expectation": {
+        "en": {
+          "examples": 554,
+          "input_utf8_bytes": 386590.529304,
+          "input_unicode_codepoints": 386590.529304,
+          "input_whitespace_fields": 65515.80177,
+          "target_utf8_bytes": 2934.205983,
+          "target_whitespace_fields": 554,
+          "unknown_targets": 344.395543
+        },
+        "uk": {
+          "examples": 554,
+          "input_utf8_bytes": 706399.290354,
+          "input_unicode_codepoints": 397464.84072,
+          "input_whitespace_fields": 58885.617582,
+          "target_utf8_bytes": 2934.205983,
+          "target_whitespace_fields": 554,
+          "unknown_targets": 344.395543
+        }
+      }
+    },
+    "parity": {
+      "final_only": {
+        "en": {
+          "examples": 192,
+          "input_utf8_bytes": 146962,
+          "input_unicode_codepoints": 146962,
+          "input_whitespace_fields": 25108,
+          "target_utf8_bytes": 896,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        },
+        "uk": {
+          "examples": 192,
+          "input_utf8_bytes": 272727,
+          "input_unicode_codepoints": 153885,
+          "input_whitespace_fields": 23172,
+          "target_utf8_bytes": 896,
+          "target_whitespace_fields": 192,
+          "unknown_targets": 64
+        }
+      },
+      "dense": {
+        "en": {
+          "examples": 1017,
+          "input_utf8_bytes": 724179,
+          "input_unicode_codepoints": 724179,
+          "input_whitespace_fields": 122838,
+          "target_utf8_bytes": 6191,
+          "target_whitespace_fields": 1017,
+          "unknown_targets": 751
+        },
+        "uk": {
+          "examples": 1017,
+          "input_utf8_bytes": 1344813,
+          "input_unicode_codepoints": 758485,
+          "input_whitespace_fields": 112430,
+          "target_utf8_bytes": 6191,
+          "target_whitespace_fields": 1017,
+          "unknown_targets": 751
+        }
+      },
+      "spread_two": {
+        "en": {
+          "examples": 562,
+          "input_utf8_bytes": 400659,
+          "input_unicode_codepoints": 400659,
+          "input_whitespace_fields": 67970,
+          "target_utf8_bytes": 3228,
+          "target_whitespace_fields": 562,
+          "unknown_targets": 359
+        },
+        "uk": {
+          "examples": 562,
+          "input_utf8_bytes": 742863,
+          "input_unicode_codepoints": 418924,
+          "input_whitespace_fields": 62194,
+          "target_utf8_bytes": 3228,
+          "target_whitespace_fields": 562,
+          "unknown_targets": 359
+        }
+      },
+      "target_transition_two": {
+        "en": {
+          "examples": 562,
+          "input_utf8_bytes": 399970,
+          "input_unicode_codepoints": 399970,
+          "input_whitespace_fields": 67872,
+          "target_utf8_bytes": 3228,
+          "target_whitespace_fields": 562,
+          "unknown_targets": 359
+        },
+        "uk": {
+          "examples": 562,
+          "input_utf8_bytes": 743683,
+          "input_unicode_codepoints": 419414,
+          "input_whitespace_fields": 62312,
+          "target_utf8_bytes": 3228,
+          "target_whitespace_fields": 562,
+          "unknown_targets": 359
+        }
+      },
+      "uniform_two_expectation": {
+        "en": {
+          "examples": 562,
+          "input_utf8_bytes": 394724.09899,
+          "input_unicode_codepoints": 394724.09899,
+          "input_whitespace_fields": 66901.995599,
+          "target_utf8_bytes": 3324.049711,
+          "target_whitespace_fields": 562,
+          "unknown_targets": 386.559163
+        },
+        "uk": {
+          "examples": 562,
+          "input_utf8_bytes": 734290.04531,
+          "input_unicode_codepoints": 414075.684921,
+          "input_whitespace_fields": 61354.432468,
+          "target_utf8_bytes": 3324.049711,
+          "target_whitespace_fields": 562,
+          "unknown_targets": 386.559163
+        }
+      }
+    }
+  },
+  "exact_prompt_collisions": {
+    "distinct": 6276,
+    "total_rows": 7768,
+    "duplicate_rows_beyond_first": 1492,
+    "cross_group_keys": 828,
+    "cross_contrast_keys": 394,
+    "cross_group_prefix_final_keys": 40,
+    "groups_in_cross_contrast_keys": 508,
+    "max_group_count": 10,
+    "group_components": 270,
+    "largest_component": 10
+  },
+  "canonical_evidence_collisions": {
+    "distinct": 2928,
+    "total_rows": 7768,
+    "duplicate_rows_beyond_first": 4840,
+    "cross_group_keys": 370,
+    "cross_contrast_keys": 249,
+    "cross_group_prefix_final_keys": 29,
+    "groups_in_cross_contrast_keys": 695,
+    "max_group_count": 16,
+    "group_components": 155,
+    "largest_component": 16
+  }
+}

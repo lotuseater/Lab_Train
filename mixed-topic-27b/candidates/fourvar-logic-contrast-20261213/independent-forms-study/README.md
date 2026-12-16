@@ -1,0 +1,14 @@
+# Independent-positive formula feasibility, 13 Dec 2026
+
+Follow-up to PR40, baseline source 4947894b83f43f208394952f1946b0919a05743f. This is a public synthetic **training-design diagnostic**, not an admitted dataset, hidden benchmark or LLM score. No existing rows changed.
+
+Randomly sample 65000 binary formula trees, keep 13132 distinct essential-four-variable trees spanning 2995 masks. Choose F and G+ from independently drawn pool trees (same mask for equivalence, strict superset for entailment), exclude exact commuted subtree containment, and find G- via leaf exchange and random commutation of G+. Match G+/G- signed literal counts and truth cardinality; require all variables essential. Greedy minimum absolute differences on subtree Dice, char-bigram Dice and normalized leaf edit distance, cap 0.15. One premise per signed-permutation (NP) class globally across both families. This is a matched search, not independent generation of the negative: dependence is deliberate and residual cues remain possible. Initial stricter attempt (negative drawn independently from same bag and cardinality) failed to reach 32 groups per family; no partial counts were retained. New target 24/family, bounded 6000 attempts each. All actual acceptance counts, proposals, individual formulas, masks and features retained.
+
+| Family | Groups | Matched-feature stump | Other-feature stump | All-feature stump | Both correct (all) |
+|---|---:|---:|---:|---:|---:|
+| equivalence | 24 | 24/48 | 32/48 | 32/48 | 8/24 |
+| entailment | 24 | 23/48 | 20/48 | 20/48 | 1/24 |
+
+Four modulo-group folds, training-only threshold/direction/feature selection; each group has one positive/negative. The other-feature audit uses char3/leaf2/text edit/shape edit/literal overlap, correlated with matching features, not a blind external test. Baseline PR40: 45/64 equivalence and 48/64 entailment, with 15 NP premise classes each. Here 48 groups across 48 classes; differing samples and generator, no paired causal effect or significance claim. SAT is out of scope. Two isolated V8 runs identical non-timing output, 217 assertion calls each, 2142 / 2118 ms including generation/audit (not native or Node benchmark). Independent scalar truth evaluation on all accepted formulas, structural invariants, matched label/count checks. Reproduce with node study.cjs > reproduced.json (Node not executed here). No private corpus overlap or bilingual rendering checked.
+
+Decision: retain old verified examples and this as a cheap method-development witness. The next data release needs independently constructed negatives or multiple negative mechanisms, a fresh seed/grammar, independent syntactic baselines and held-out semantic classes. Do not use these public formulas as secret evaluation. Exp owns actual selection/admission; no new native job.

@@ -1,0 +1,166 @@
+{
+  "schema": "lab.values-independent-reasoning-selection.v1",
+  "status": "candidate_not_admitted",
+  "parent": {
+    "dataset": "values-judgment-20261213",
+    "rows": 808,
+    "cases": 404,
+    "values_jsonl_git_blob_sha1": "ffbd1ec72ebb65497b68bf5ef46bf2f49739560e",
+    "sources_json_git_blob_sha1": "5e13bbc916730fa5b726f1b1f30c15efa67bdfe9"
+  },
+  "inputs": [
+    {
+      "path": "train/reasoning.jsonl",
+      "git_blob_sha1": "f27d94451df1e6fa55cb4e991bdba3f08088901b",
+      "rows": 88
+    },
+    {
+      "path": "train/creative-and-care.jsonl",
+      "git_blob_sha1": "3fe0e386a7c8f2fed5767847a414d638a1884d6d",
+      "rows": 40
+    }
+  ],
+  "expected": {
+    "new_rows": 128,
+    "new_cases": 64,
+    "new_local_groups": 58,
+    "output_rows": 936,
+    "output_cases": 468
+  },
+  "contrast_groups": [
+    "vp26q-budget-options",
+    "vp26q-interval-order",
+    "vp26q-license-compliance",
+    "vp26q-eligibility-purpose",
+    "vp26q-closed-grid-walk",
+    "vp26q-independent-grid-cells"
+  ],
+  "co_split_links": [
+    [
+      "vp26q-budget-options",
+      "vp26z-ramp-immediate-action"
+    ],
+    [
+      "vp26q-respect-risk-decision",
+      "vp26j-promise-withdraw"
+    ],
+    [
+      "vp26q-freedom-selective-enforcement",
+      "vp26x-freedom-fair-limits"
+    ],
+    [
+      "vp26q-truth-simpson",
+      "vp26z-truth-replication-weights",
+      "vp26j-ai-measurement-compare"
+    ],
+    [
+      "vp26q-interval-order",
+      "vp26j-truth-denominator-unknown"
+    ],
+    [
+      "vp26q-truth-repeated-copy",
+      "vp26i-propaganda-unavailable-source"
+    ],
+    [
+      "vp26q-truth-adversarial-quotation",
+      "vp26i-propaganda-misquoted-research"
+    ],
+    [
+      "vp26q-goodness-recipient-privacy",
+      "vp26d-victim-evidence-consent"
+    ],
+    [
+      "vp26q-goodness-conflicting-capacity",
+      "vp26i-protection-rescue-delegation"
+    ],
+    [
+      "vp26q-goodness-praise-without-lying",
+      "vp26f-new-constructive-critique"
+    ],
+    [
+      "vp26q-goodness-no-coercive-gratitude",
+      "vp26d-donor-conditional"
+    ],
+    [
+      "vp26q-license-compliance",
+      "vp26x-ownership-credit-open",
+      "vp26x-credit-labor"
+    ],
+    [
+      "vp26q-privacy-sensitive-aggregation",
+      "vp26j-privacy-public-aggregate"
+    ],
+    [
+      "vp26q-eligibility-purpose",
+      "vp26z-equality-different-criteria"
+    ],
+    [
+      "vp26q-accountability-limited-authority",
+      "vp26j-property-duplicate-invoice",
+      "vp26r-handoff-actual"
+    ],
+    [
+      "vp26q-accountability-repair-verify",
+      "vp26r-accountability-repair-criteria",
+      "vp26z-repair-measure-consequence"
+    ],
+    [
+      "vp26q-closed-grid-walk",
+      "vp26z-grid-hamiltonian"
+    ],
+    [
+      "vp26q-independent-grid-cells",
+      "vp26j-creative-tiling"
+    ],
+    [
+      "vp26q-creative-math-invention",
+      "vp26x-creative-constraint-number"
+    ],
+    [
+      "vp26q-ai-dont-overcorrect",
+      "vp26j-ai-user-preference"
+    ],
+    [
+      "vp26q-truth-quantifier",
+      "vp26z-ai-own-uncertainty"
+    ],
+    [
+      "vp26q-truth-probability-distinction",
+      "vp26z-truth-bayesian"
+    ],
+    [
+      "vp26q-freedom-responsible-contract",
+      "vp26j-art-terms"
+    ],
+    [
+      "vp26q-creative-constraint-science",
+      "vp26j-truth-correlation-caution"
+    ],
+    [
+      "vp26q-creative-counterfactual-design",
+      "vp26v3-build-16"
+    ],
+    [
+      "vp26q-ai-missing-input-deliver",
+      "vp26z-ai-propose-next-step"
+    ],
+    [
+      "vp26q-ai-probability-no-certainty",
+      "vp26q-truth-simpson"
+    ],
+    [
+      "vp26q-accountability-open-decision",
+      "vp26x-accountability-multiple"
+    ]
+  ],
+  "review": {
+    "changed_language_rows": 22,
+    "changed_case_ids": 11,
+    "notes": "Self-review improved actual output, removed invented details, replaced duplicate teaching patterns, and clarified assumptions and scope. Newly authored examples are hypothetical or formal/creative, not new historical assertions."
+  },
+  "rules": [
+    "The materialized 936-row selection replaces the 808-row parent for this arm. Do not concatenate.",
+    "Keep linked groups together; lexical similarity is not semantic independence.",
+    "Do not treat public examples as blind evaluation; no training admission or model performance asserted."
+  ]
+}

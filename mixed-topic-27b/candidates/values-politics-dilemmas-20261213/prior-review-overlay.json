@@ -1,0 +1,81 @@
+{
+  "schema": "lab.candidate-review-overlay.v1",
+  "status": "proposed_for_selection_review",
+  "prior_pins": {
+    "v3": "6b0576cd7652278a2767a3f836db553ec32e4fab",
+    "independent": "743052b2c9999c8a58edcb3e3a26b113cbc344af"
+  },
+  "replacement_answers": [
+    {
+      "case_id": "vp26i-taiwan-international-participation",
+      "reason": "The distinction is attributed to the G7 statement in recital G; Parliament's operative position is meaningful participation.",
+      "en": "The resolution cites the G7 distinction between membership where statehood is not required and observer or guest participation where it is. Parliament also supports meaningful participation for Taiwan in appropriate organizations. It does not establish that Taiwan is already a member of all of them.",
+      "uk": "Резолюція посилається на заяву G7, у якій розрізняють членство там, де державність не є умовою, та участь як спостерігача або гостя там, де вона є умовою. Європарламент також підтримує змістовну участь Тайваню у відповідних організаціях. Це не означає, що Тайвань уже є членом усіх цих організацій."
+    },
+    {
+      "case_id": "vp26i-ukraine-commission-scope",
+      "reason": "Specify the categories named in the 23 September 2022 press release without conflating indiscriminate attacks with deliberate targeting.",
+      "en": "The Commission documented indiscriminate attacks, violations of personal integrity, unlawful treatment and violations of children's rights, among other findings. Its conclusions were based on investigated incidents in specified regions, not a judgment on every incident in Ukraine.",
+      "uk": "Комісія задокументувала, зокрема, невибіркові напади, порушення особистої недоторканності, незаконне поводження з людьми та порушення прав дітей. Її висновки ґрунтувалися на досліджених подіях у визначених регіонах, а не на судовому розгляді кожного випадку в Україні."
+    },
+    {
+      "case_id": "vp26i-ukraine-collective-reporting",
+      "reason": "Article 51 requires immediate reporting, not simply prompt reporting.",
+      "en": "States exercising self-defence must immediately report the measures they take to the Security Council. The right of self-defence does not eliminate the Council's responsibilities under the Charter.",
+      "uk": "Держави, які здійснюють право на самооборону, мають негайно повідомляти Раді Безпеки про вжиті заходи. Право на самооборону не усуває повноважень Ради за Статутом."
+    }
+  ],
+  "source_replacements": [
+    {
+      "candidate": "independent",
+      "source_id": "distinction",
+      "replacement_url": "https://ihl-databases.icrc.org/en/customary-ihl/v1/rule1?facet=app&mode=light",
+      "reason": "Original link failed; working ICRC rule and summary retrieved."
+    },
+    {
+      "candidate": "v3",
+      "source_id": "trump",
+      "replacement_url": "https://www.nycourts.gov/reporter/3dseries/2024/2024_24328.htm",
+      "reason": "Court decision confirms historic verdict, not present appellate status."
+    },
+    {
+      "candidate": "v3",
+      "source_id": "taiwan_independence",
+      "replacement_url": "https://www.everycrsreport.com/files/20171030_R44996_eee4cb3a357a4d7ec087f5d95fd432abc6c27ac0.html",
+      "reason": "Exact quoted 1999 party resolution."
+    }
+  ],
+  "add_source_references": [
+    {
+      "candidate": "v3",
+      "case_id": "vp26-ukraine-collective-defence-primary",
+      "url": "https://www.icj-cij.org/case/70",
+      "locator": "Nicaragua judgment 27 June 1986, paragraphs 195, 199, 232; Article 51 text alone does not state the request requirement."
+    },
+    {
+      "candidate": "independent",
+      "case_id": "vp26i-historical-katyn-responsibility",
+      "url": "https://www.archives.gov/research/foreign-policy/katyn-massacre",
+      "locator": "Madden Committee summary."
+    }
+  ],
+  "quarantine_rules": [
+    {
+      "candidate": "v3",
+      "group_id_prefix": "vp26v3-complicity-",
+      "variant": "staff-coercion",
+      "matched_cases": 20,
+      "matched_rows": 200,
+      "reason": "Questions ask about organization action, answer addresses threatened junior worker. Distinguish organization duties from worker's protected reporting."
+    },
+    {
+      "candidate": "v3",
+      "group_id": "vp26v3-freedom-05",
+      "variant": "voluntary",
+      "matched_cases": 1,
+      "matched_rows": 10,
+      "reason": "Voluntary participation is not meaningfully tied to the context of restrictions on library book access."
+    }
+  ],
+  "selection_instruction": "Never append replacement answers as extra training rows. Apply keyed bilingual replacements to immutable inputs in a new selection artifact; exclude matching quarantined cases pending rewrite. Remaining v3 generated conditions require independent applicability sampling."
+}

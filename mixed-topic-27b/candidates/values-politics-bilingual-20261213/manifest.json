@@ -1,0 +1,102 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "dataset": "values-politics-bilingual-20261213",
+  "version": "1.0.0",
+  "purpose": "Original bilingual rights-based values and real civic/political reasoning, with action-sensitive fictional contrasts and source-dated factual cases",
+  "source": "Original authored bilingual examples; source references for documented factual/legal context; no third-party corpus imported",
+  "license": "Outbound license to be established by repository owner; no imported third-party dataset",
+  "base_repository_commit": "84a28683f7d0eacafefc8c1f960ee1df2cae1299",
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "bytes": 138029,
+      "sha256": "7045462f0fa05c766f91ca82e016408b5cd32f9bf468dda0c9be8a17645cd3fa"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 3152,
+      "sha256": "d570e7794d63decefac07a2a5cbb13af91ad8112d9da1979e52c6e04e8c8b893"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 2368,
+      "sha256": "6f7871886687057e119e8cb1c508bddd4b773b9b6ad3e1c35c9276ae667d7f2e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4025,
+      "sha256": "96d67d577c865062a70d7807ed198fda82ddce8a0516ce739dbc16260b6d1b51"
+    }
+  ],
+  "counts": {
+    "rows": 154,
+    "bilingual_question_pairs": 77,
+    "semantic_groups": 71,
+    "contrast_groups": 6,
+    "language": {
+      "en": 77,
+      "uk": 77
+    },
+    "topic": {
+      "values": 38,
+      "politics": 116
+    },
+    "kind": {
+      "normative": 36,
+      "scenario": 98,
+      "factual": 20
+    },
+    "subtopic": {
+      "freedom": 8,
+      "goodness": 2,
+      "truth": 6,
+      "creativity": 2,
+      "privacy": 2,
+      "property": 2,
+      "equality": 2,
+      "anticolonialism": 4,
+      "antiimperialism": 4,
+      "anti-totalitarianism": 4,
+      "communism": 4,
+      "accountability": 10,
+      "democracy": 12,
+      "corporate-responsibility": 10,
+      "propaganda": 6,
+      "genocide": 4,
+      "defence": 12,
+      "ukraine": 12,
+      "russia-crimes": 4,
+      "russia-propaganda": 2,
+      "soviet-crimes": 4,
+      "china-crimes": 8,
+      "china-propaganda": 2,
+      "taiwan": 6,
+      "tibet": 6,
+      "political-accountability": 6,
+      "ai-values": 6,
+      "priority": 4
+    }
+  },
+  "split_policy": "Keep every semantic group together, including language and counterfactual variants; require independent global decontamination before admission",
+  "target_policy": "Use answer as one natural-language assistant target; translations and paired counterfactuals not independent semantic groups",
+  "verification": {
+    "jsonl_roundtrip": true,
+    "unique_ids": true,
+    "unique_normalized_prompts": true,
+    "complete_bilingual_pairs": true,
+    "source_ref_integrity": true,
+    "sha256_known_vector": true,
+    "scope": "in-memory structural checks; Python verifier supplied; no execution of Python verifier claimed"
+  },
+  "unverified": [
+    "original compressed training payload overlap",
+    "private/heldout contamination",
+    "independent Ukrainian review",
+    "outbound license",
+    "target-tokenizer/mask",
+    "training admission",
+    "model results"
+  ],
+  "admission_owner": "existing Exp/data custodian"
+}

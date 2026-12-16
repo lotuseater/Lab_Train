@@ -1,0 +1,63 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Original generated paired 4-variable bilingual logical training contrasts; never blind eval",
+  "source": {
+    "method": "original authored templates and deterministic synthetic formulas; no external text or original sealed panel",
+    "rights": "original synthetic mathematical examples; no third-party source material; repository owner controls candidate licensing"
+  },
+  "generator": {
+    "path": "generate.cjs",
+    "git_blob_sha1": "5a3802d018a523e9956099a240c2b63a01e8f515",
+    "seed": "0x91f6b4ac",
+    "sha256": "461ba53052da984a329f7ea67f642b5187b63172081551877bf637ede34c43fa"
+  },
+  "target_files": [
+    {
+      "path": "train-candidates.jsonl",
+      "git_blob_sha1": "03f719371a546aab944f6f1661c0fde9548a55df",
+      "rows": 384,
+      "sha256": "ebb0400b003423b5de667c16da52f0b261885fb6263dcb8928f251adcff8af11"
+    }
+  ],
+  "counts": {
+    "seed": "0x91f6b4ac",
+    "groups_per_family": 32,
+    "rows": 384,
+    "groups": 96,
+    "proposals": {
+      "equivalence": 282,
+      "entailment": 811,
+      "satisfiability": 82
+    },
+    "assertions": 623,
+    "unique_signatures": {
+      "equivalence": 64,
+      "entailment": 64,
+      "satisfiability": 64
+    }
+  },
+  "verification": {
+    "deterministic_repeat": true,
+    "independent_scalar_AST_vs_bitmask_parsed_formula": true,
+    "unique_prompts_and_ids": true,
+    "balanced_family_language": true,
+    "scope": "All records generated and independently checked, 16 assignments per formula, all four variables essential to equivalence/entailment formulas and satisfiable CNF. Unsatisfiable formula necessarily constant; both signs of every variable appear in all CNFs. Pair canonicalized under simultaneous variable permutations; SAT clause signatures canonicalized under variable/clause order, not claiming distinct truth functions. Every positive/negative G (or F for SAT) has the exact same signed literal multiset. Equivalence positive is not commutation alone under recursive unordered-child normalization; entailment positive has no literal normalized F subtree. SAT uses two cross-clause literal exchanges with all nine clauses distinct in both variants.",
+    "matched_literal_multisets_all_groups": true
+  },
+  "integration": {
+    "owner": "existing Exp data assembly",
+    "required": [
+      "keep groups intact across languages and contrasts",
+      "exact and semantic dedup against selected corpus and all private evaluation groups",
+      "fresh disjoint independent blind evaluation",
+      "verify render, tokenizer, masks and actual target exposure; compare matched supervision and compute"
+    ]
+  },
+  "limitations": [
+    "templated language not independently reviewed",
+    "Constructive positives remain templated; other structural shortcuts are possible, even though signed-literal counts and commutation-only/subtree shortcuts were explicitly controlled.",
+    "not compared to full selected corpus; no claim of additional selected identities",
+    "no model training, admission or measured benefit"
+  ]
+}

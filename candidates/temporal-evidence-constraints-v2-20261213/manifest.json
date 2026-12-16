@@ -1,0 +1,52 @@
+{
+  "schema": "lab.train.candidate.manifest.v1",
+  "status": "public_train_candidate_not_admitted",
+  "supersedes_for_new_selection": "candidates/temporal-evidence-constraints-20261213/",
+  "seed": 20261213,
+  "rows": 1536,
+  "groups": 768,
+  "contrasts": 256,
+  "source": "original deterministic synthetic generation; no external or private source material used",
+  "files": [
+    {
+      "path": "generate.cjs",
+      "git_blob": "61fbef70dd20a57854f3ec359bcc64e8847425c0"
+    },
+    {
+      "path": "test.cjs",
+      "git_blob": "df95fcab2448d3a015f8d1b17f2a9efd71eb11cc"
+    },
+    {
+      "path": "audit.cjs",
+      "git_blob": "2830c23b1dbe50eee58727488e5bfd67365b4541"
+    },
+    {
+      "path": "audit.json",
+      "git_blob": "6dfed7c24f60229be6a95a6c75aa09275d445141"
+    },
+    {
+      "path": "train-first_color.jsonl",
+      "git_blob": "44d1fc0d1e0e46f7256868f59495cdaea38b00e0",
+      "rows": 384
+    },
+    {
+      "path": "train-parity.jsonl",
+      "git_blob": "d2d578b4768885453712b11192aeed24df93a081",
+      "rows": 384
+    },
+    {
+      "path": "train-endpoints.jsonl",
+      "git_blob": "bce8797c57a5b2be4a0616a447691423ae953d14",
+      "rows": 384
+    },
+    {
+      "path": "train-majority.jsonl",
+      "git_blob": "175969d0a6fc87db24fdd61edb01f363a35b6e58",
+      "rows": 384
+    },
+    {
+      "path": "README.md",
+      "git_blob": "68e87bc9b814c185aabe3b6de050b9895143679c"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "lab.train-candidate-manifest.v1",
+  "status": "candidate_not_admitted",
+  "purpose": "Coverage alternative to PR5 for prospective matched parity acquisition; not an automatic union or replacement of any frozen run.",
+  "source": "Original deterministic synthetic generator; only public PR5 inputs used for exact collision avoidance.",
+  "original_candidate": {
+    "commit": "c662fa133e4ed0057e2b1ec9430facc97750abae",
+    "blob": "578d842d3753a2776f7b489f553293503e22004e",
+    "sha256": "b15f38fdefccad56b995e46f77f847c8dd0857b9db67dac9f1f4bf0f5e5dc96d"
+  },
+  "seed": "0xd18ca721",
+  "counts": {
+    "assertions": 5953,
+    "rows": 720,
+    "groups": 90,
+    "distinct_bitstrings": 360,
+    "count_classes": 184,
+    "lengths": [
+      {
+        "n": 9,
+        "rows": 40,
+        "groups": 5,
+        "distinct_counts": 10,
+        "missing_counts": [],
+        "even": 20,
+        "odd": 20,
+        "low_density": 10,
+        "high_density": 10
+      },
+      {
+        "n": 12,
+        "rows": 48,
+        "groups": 6,
+        "distinct_counts": 13,
+        "missing_counts": [],
+        "even": 24,
+        "odd": 24,
+        "low_density": 14,
+        "high_density": 14
+      },
+      {
+        "n": 15,
+        "rows": 64,
+        "groups": 8,
+        "distinct_counts": 16,
+        "missing_counts": [],
+        "even": 32,
+        "odd": 32,
+        "low_density": 14,
+        "high_density": 14
+      },
+      {
+        "n": 18,
+        "rows": 72,
+        "groups": 9,
+        "distinct_counts": 19,
+        "missing_counts": [],
+        "even": 36,
+        "odd": 36,
+        "low_density": 18,
+        "high_density": 18
+      },
+      {
+        "n": 23,
+        "rows": 96,
+        "groups": 12,
+        "distinct_counts": 24,
+        "missing_counts": [],
+        "even": 48,
+        "odd": 48,
+        "low_density": 22,
+        "high_density": 22
+      },
+      {
+        "n": 28,
+        "rows": 112,
+        "groups": 14,
+        "distinct_counts": 29,
+        "missing_counts": [],
+        "even": 56,
+        "odd": 56,
+        "low_density": 30,
+        "high_density": 30
+      },
+      {
+        "n": 33,
+        "rows": 136,
+        "groups": 17,
+        "distinct_counts": 34,
+        "missing_counts": [],
+        "even": 68,
+        "odd": 68,
+        "low_density": 34,
+        "high_density": 34
+      },
+      {
+        "n": 38,
+        "rows": 152,
+        "groups": 19,
+        "distinct_counts": 39,
+        "missing_counts": [],
+        "even": 76,
+        "odd": 76,
+        "low_density": 38,
+        "high_density": 38
+      }
+    ],
+    "shuffled_index_mod4_majority": 0.5444444444444444
+  },
+  "negative_fixtures_passed": 6,
+  "license": "Original generated content; repository owner to record applicable release license.",
+  "split_policy": "Public TRAIN ONLY. Keep both languages, both single flips and complements within group. Strict permutation-disjoint evaluation must close shared (length,count) across groups and all selected sources; do not use public rows as blind test.",
+  "targets": "answer and worked_response are alternative supervision; strip metadata and keep one target per input; target-independent shuffle; actual tokenizer/mask and cross-corpus checks by Exp.",
+  "limitations": [
+    "Same 8 lengths but unequal per-length example counts vs PR5; compare by matched stratified exposure, not raw row counts.",
+    "Deliberate complement-symmetric count coverage is not the natural distribution of fair independent bits.",
+    "No exact string overlap with PR5; semantic overlap is expected and cross-corpus/heldout overlap unverified.",
+    "Actual V8 generator and validation executed; Node CLI not independently invoked; no model run."
+  ],
+  "files": [
+    {
+      "path": "train-candidates.jsonl",
+      "git_blob_sha1": "3332d71b4e648ba8f31696338b76ca24fd3b1a00",
+      "sha256": "0cc30cba6e5fc18a1ae5f6cb6b10600b2047e51894ef2b3001c6d82718d863d5",
+      "rows": 720
+    },
+    {
+      "path": "generate.mjs",
+      "git_blob_sha1": "1a425c52ed51e15963cfdafe2aa518d8bb3ba803",
+      "sha256": "6e460dcb983baf990c4bfba7da78f0f056c973506e17c204ca3068c36ba34977"
+    }
+  ],
+  "independent_merged_readback": {
+    "commit": "d5c4ed812ecbc9d7314255e4e191cc38952b82e4",
+    "assertions": 2345,
+    "method": "V8 exact UTF-8 SHA256 with standard abc vector and original PR5 published digest; independent prompt extraction, XOR parity, old-string exclusion and complement frequency symmetry"
+  }
+}

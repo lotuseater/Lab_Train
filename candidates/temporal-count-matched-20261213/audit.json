@@ -1,0 +1,151 @@
+{
+  "schema": "lab.temporal-count-matched.train-candidate.v1",
+  "status": "NOT_ADMITTED",
+  "source": "new deterministic synthetic generator, no private or external corpus",
+  "seed": 202612137,
+  "quota": 8,
+  "source_revision": "0922d4be31ad272a6d4b198b7d4b087b93dfe939",
+  "execution": "isolated V8, two deterministic generation+exhaustive audit runs, 3 negative controls; standalone Node CLI not run",
+  "elapsed_ms": 1308,
+  "negative_controls": [
+    {
+      "name": "wrong target",
+      "reason": "oracle"
+    },
+    {
+      "name": "changed evidence",
+      "reason": "prompt"
+    },
+    {
+      "name": "wrong contrast",
+      "reason": "oracle"
+    }
+  ],
+  "attempts": {
+    "first_color-7": {
+      "tries": 306,
+      "triplets": 8
+    },
+    "parity-7": {
+      "tries": 118,
+      "triplets": 8
+    },
+    "endpoints-7": {
+      "tries": 112,
+      "triplets": 8
+    },
+    "majority-7": {
+      "tries": 142,
+      "triplets": 8
+    },
+    "first_color-8": {
+      "tries": 330,
+      "triplets": 8
+    },
+    "parity-8": {
+      "tries": 178,
+      "triplets": 8
+    },
+    "endpoints-8": {
+      "tries": 140,
+      "triplets": 8
+    },
+    "majority-8": {
+      "tries": 170,
+      "triplets": 8
+    },
+    "first_color-9": {
+      "tries": 396,
+      "triplets": 8
+    },
+    "parity-9": {
+      "tries": 142,
+      "triplets": 8
+    },
+    "endpoints-9": {
+      "tries": 120,
+      "triplets": 8
+    },
+    "majority-9": {
+      "tries": 190,
+      "triplets": 8
+    },
+    "first_color-10": {
+      "tries": 408,
+      "triplets": 8
+    },
+    "parity-10": {
+      "tries": 146,
+      "triplets": 8
+    },
+    "endpoints-10": {
+      "tries": 143,
+      "triplets": 8
+    },
+    "majority-10": {
+      "tries": 187,
+      "triplets": 8
+    }
+  },
+  "rows": 768,
+  "semantic_scenarios": 384,
+  "contrast_triplets": 128,
+  "unique_compatible_history_sets": 384,
+  "unique_prompt_strings": 768,
+  "independent_exhaustive_checks": 768,
+  "labels": {
+    "red": 32,
+    "blue": 32,
+    "unknown": 128,
+    "odd": 32,
+    "even": 32,
+    "same": 32,
+    "different": 32,
+    "yes": 32,
+    "no": 32
+  },
+  "by_task": {
+    "first_color": {
+      "red": 32,
+      "blue": 32,
+      "unknown": 32
+    },
+    "parity": {
+      "unknown": 32,
+      "odd": 32,
+      "even": 32
+    },
+    "endpoints": {
+      "same": 32,
+      "different": 32,
+      "unknown": 32
+    },
+    "majority": {
+      "unknown": 32,
+      "yes": 32,
+      "no": 32
+    }
+  },
+  "per_task_length": {
+    "first_color-10": 24,
+    "first_color-9": 24,
+    "first_color-8": 24,
+    "first_color-7": 24,
+    "parity-9": 24,
+    "parity-7": 24,
+    "parity-8": 24,
+    "parity-10": 24,
+    "endpoints-7": 24,
+    "endpoints-10": 24,
+    "endpoints-8": 24,
+    "endpoints-9": 24,
+    "majority-9": 24,
+    "majority-7": 24,
+    "majority-10": 24,
+    "majority-8": 24
+  },
+  "matched_feature_multiclass_ceiling": 0.3333333333333333,
+  "matched_feature_binary_known_unknown_balanced_ceiling": 0.5,
+  "matched_feature_all_three_correct": 0,
+  "limits": "All scenarios have two disjoint degree-2 cycles, one observed bit, exactly two compatible histories, n=7–10. Matches exact observation vector, query, number of edges, equal/different sign counts, node degree vector and number of components; topology and signs vary. Counts are deterministic empirical ceilings on balanced triplets, not model performance. No overlap with original PR22 lengths3–6 under n-indexed full-world identity; other public/selected/private overlap unknown. Group contrast and language pairs together; strict prefixes not audited; use fresh natural-frequency and topology/length/grammar-disjoint private evaluation. English/Ukrainian grammar not independently human reviewed. Exp owns rights, selection, tokenizer/masks and admission."
+}

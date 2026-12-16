@@ -1,0 +1,201 @@
+{
+  "assertions": 291,
+  "result": {
+    "equivalence": {
+      "groups": 32,
+      "unique_premise_NP_classes": 15,
+      "groups_in_repeated_NP_classes": 24,
+      "pairRanks": {
+        "char2": {
+          "positive_higher": 12,
+          "negative_higher": 5,
+          "tie": 15
+        },
+        "char3": {
+          "positive_higher": 19,
+          "negative_higher": 9,
+          "tie": 4
+        },
+        "leaf2": {
+          "positive_higher": 21,
+          "negative_higher": 5,
+          "tie": 6
+        },
+        "leafedit": {
+          "positive_higher": 4,
+          "negative_higher": 16,
+          "tie": 12
+        },
+        "tree_overlap": {
+          "positive_higher": 25,
+          "negative_higher": 0,
+          "tie": 7
+        },
+        "textedit": {
+          "positive_higher": 7,
+          "negative_higher": 18,
+          "tie": 7
+        }
+      },
+      "cv": {
+        "correct": 45,
+        "both": 14,
+        "selected": {
+          "0": {
+            "feature": "leaf2",
+            "train_correct": 37,
+            "test_correct": 9,
+            "both": 2
+          },
+          "1": {
+            "feature": "tree_overlap",
+            "train_correct": 39,
+            "test_correct": 12,
+            "both": 4
+          },
+          "2": {
+            "feature": "tree_overlap",
+            "train_correct": 39,
+            "test_correct": 11,
+            "both": 3
+          },
+          "3": {
+            "feature": "tree_overlap",
+            "train_correct": 38,
+            "test_correct": 13,
+            "both": 5
+          }
+        }
+      }
+    },
+    "entailment": {
+      "groups": 32,
+      "unique_premise_NP_classes": 15,
+      "groups_in_repeated_NP_classes": 27,
+      "pairRanks": {
+        "char2": {
+          "positive_higher": 9,
+          "negative_higher": 8,
+          "tie": 15
+        },
+        "char3": {
+          "positive_higher": 14,
+          "negative_higher": 7,
+          "tie": 11
+        },
+        "leaf2": {
+          "positive_higher": 11,
+          "negative_higher": 7,
+          "tie": 14
+        },
+        "leafedit": {
+          "positive_higher": 10,
+          "negative_higher": 10,
+          "tie": 12
+        },
+        "tree_overlap": {
+          "positive_higher": 28,
+          "negative_higher": 0,
+          "tie": 4
+        },
+        "textedit": {
+          "positive_higher": 4,
+          "negative_higher": 15,
+          "tie": 13
+        }
+      },
+      "cv": {
+        "correct": 48,
+        "both": 16,
+        "selected": {
+          "0": {
+            "feature": "tree_overlap",
+            "train_correct": 39,
+            "test_correct": 10,
+            "both": 2
+          },
+          "1": {
+            "feature": "tree_overlap",
+            "train_correct": 39,
+            "test_correct": 13,
+            "both": 5
+          },
+          "2": {
+            "feature": "tree_overlap",
+            "train_correct": 39,
+            "test_correct": 13,
+            "both": 5
+          },
+          "3": {
+            "feature": "tree_overlap",
+            "train_correct": 40,
+            "test_correct": 12,
+            "both": 4
+          }
+        }
+      }
+    },
+    "satisfiability": {
+      "groups": 32,
+      "unique_premise_NP_classes": null,
+      "groups_in_repeated_NP_classes": null,
+      "pairRanks": {
+        "max_pair": {
+          "positive_higher": 3,
+          "negative_higher": 4,
+          "tie": 25
+        },
+        "covered_pairs": {
+          "positive_higher": 5,
+          "negative_higher": 4,
+          "tie": 23
+        },
+        "three_plus": {
+          "positive_higher": 4,
+          "negative_higher": 3,
+          "tie": 25
+        },
+        "two_plus": {
+          "positive_higher": 3,
+          "negative_higher": 5,
+          "tie": 24
+        },
+        "opposite_pairs": {
+          "positive_higher": 22,
+          "negative_higher": 3,
+          "tie": 7
+        }
+      },
+      "cv": {
+        "correct": 44,
+        "both": 15,
+        "selected": {
+          "0": {
+            "feature": "opposite_pairs",
+            "train_correct": 33,
+            "test_correct": 11,
+            "both": 4
+          },
+          "1": {
+            "feature": "opposite_pairs",
+            "train_correct": 36,
+            "test_correct": 8,
+            "both": 1
+          },
+          "2": {
+            "feature": "opposite_pairs",
+            "train_correct": 32,
+            "test_correct": 12,
+            "both": 4
+          },
+          "3": {
+            "feature": "opposite_pairs",
+            "train_correct": 31,
+            "test_correct": 13,
+            "both": 6
+          }
+        }
+      }
+    }
+  }
+}

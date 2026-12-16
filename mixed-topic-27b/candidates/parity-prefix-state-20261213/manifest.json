@@ -1,0 +1,34 @@
+{
+  "schema": "lab.train-derived-target-manifest.v1",
+  "status": "candidate_not_admitted",
+  "provenance": "Lab_Train PR5 public parity TRAIN-only candidates",
+  "source_path": "mixed-topic-27b/candidates/parity-counterfactual-20261213/train-candidates.jsonl",
+  "source_sha256": "b15f38fdefccad56b995e46f77f847c8dd0857b9db67dac9f1f4bf0f5e5dc96d",
+  "source_git_blob": "578d842d3753a2776f7b489f553293503e22004e",
+  "derived_rows": 384,
+  "source_language_rows": 768,
+  "groups": 96,
+  "additional_unique_questions": 0,
+  "split": "train",
+  "admission": "candidate_not_admitted",
+  "target_usage": "alternative auxiliary state targets; not model inputs or automatically combined training examples",
+  "files": [
+    {
+      "path": "generate.py",
+      "bytes": 5479,
+      "sha256": "bce8b1d1815d9053f68972c8ecd8ce44e5153583e72ceb148110fe1679ca5ed9"
+    },
+    {
+      "path": "test_generate.py",
+      "bytes": 1955,
+      "sha256": "fcded4c96009c3077498ce8711852cb7fbad9c37adb05dfb4f7716fd9fc7a6db"
+    },
+    {
+      "path": "parity-prefix-targets.jsonl",
+      "bytes": 182736,
+      "sha256": "54036c44d8ff73f8556aa2a0b9e8be03ae6a02e168755d0483a4bdd235be0fff"
+    }
+  ],
+  "rights": "Original derived mathematical labels from public synthetic candidate; owner must confirm appropriate reuse/release rights before external use",
+  "selection_owner": "Existing Exp assembler; no auto-admission"
+}

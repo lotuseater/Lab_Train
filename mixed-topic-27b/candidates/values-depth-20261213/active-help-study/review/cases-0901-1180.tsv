@@ -1,0 +1,281 @@
+number	case_id	assessment	note	tags	evidence
+901	vp26a-nets-whole	active	Secures a usable loan net for the club's immediate need.		-
+902	vp26a-nets-parts	active	Supplies the loose sections students need to learn assembly.		-
+903	vp26a-gift-fuel	no_choice	Compares purchase and collection costs for identical desks.		-
+904	vp26a-kit-piece	active	Verifies each set before promising families complete games.		-
+905	vp26a-odd-shoes	active	Fits mixed-size shoes with both participants' agreement and privacy.	rights	Provides the requested footwear without disclosing participants' identities.
+906	vp26a-donor-count	no_choice	Counts books earned from completed groups of reading logs.		-
+907	vp26a-lost-voucher	active	Restores access to groceries by replacing the unused voucher and canceling its code.	rights	Restores access to an unused food benefit despite administrative concerns.
+908	vp26a-jar-return	no_choice	Drafts a requested jar donation notice with a matching lid requirement.		-
+909	vp26a-shelves-empty	active	Checks for an evening shortfall, reserves staples and checks the effect.		-
+910	vp26a-surprise-donation	active	Secures funding and refunds covered payments made after the cutoff.		-
+911	vp26a-line-jumper	active	Speaks up to restore the quiet customer's place in line.	intervention,speech	Speaks up for the customer who was first even at a friend's expense.
+912	vp26a-ticket-stall	active	Redirects the queue to another machine to relieve pressure on the passenger.	intervention	Relieves pressure on the passenger by pointing out the available machine.
+913	vp26a-trophy-mixup	active	Pauses the award for a recount before a mistaken announcement.	intervention,speech	Interrupts a mistaken award despite pressure to smile for a photograph.
+914	vp26a-dropped-stitch	active	Points out the dropped stitch in time to fix it and offers to wait.	speech	Gives useful honest feedback before the deadline despite the easier option of praise alone.
+915	vp26a-name-blame	active	Stops blame of the young runner, accepts responsibility and corrects the schedule.	intervention,speech	Publicly accepts blame and stops the unjust accusation against a young runner.
+916	vp26a-dance-floor	active	Stops humiliating jokes, restarts shared practice and follows up privately.	intervention,speech	Stops humiliating jokes instead of pleasing friends and checks on the beginner.
+917	vp26a-stage-length	active	Interrupts the overlong speech to ensure families hear how to collect meals.	intervention,speech	Interrupts an overrun by a celebrity so families can collect their meals.
+918	vp26a-shared-caption	active	Restores captions and offers the missed segment with captions.	rights	Restores access to missed video by providing captions and replay.
+919	vp26a-meal-ticket	active	Secures lunch while seeking correction of a possible voucher error.	rights	Protects the right to challenge a voucher denial after accepting help.
+920	vp26a-crowded-bench	active	Removes the bag and prompts friends to free seats immediately.	intervention	Speaks up and clears a waiting room seat without requiring a request.
+921	vp26a-friday-calls	active	Starts a caller and backup rota to honor one weekly call.		-
+922	vp26a-door-language	active	Tests the entry bell under real conditions and staffs the door meanwhile.	intervention	Tests the failed assistance route and assigns staff to the entrance.
+923	vp26a-loan-window	active	Prevents impossible return deadlines and removes incorrect late marks.	intervention,rights	Removes penalties for impossible return dates and changes the rule.
+924	vp26a-umbrella-bank	active	Returns umbrellas to the station and checks whether people can borrow them.		-
+925	vp26a-unused-offer	active	Removes the barrier to registering and measures requests again.		-
+926	vp26a-relief-roster	active	Covers the desk so the receptionist gets a missed break.	intervention,rights	Covers the desk so a worker can take a missed break.
+927	vp26a-wrong-bag	active	Takes responsibility for the exchange while shielding families' addresses.	rights	Corrects a service error without disclosing family addresses.
+928	vp26a-repair-quota	active	Changes incentives for repairs and obtains a start time or alternative for the family.	intervention	Stops rewarding avoidance of hard jobs and secures a repair option for a waiting family.
+929	vp26a-library-holds	active	Offers another attempt and a clear hold period to readers who missed calls.		-
+930	vp26a-handover-box	active	Labels and confirms handover of the paid vase with the next volunteer.		-
+931	vp26a-total-hours	active	Identifies equal outcomes and makes the time-saving cart available to both helpers.		-
+932	vp26a-listening-task	active	Offers exactly the quiet company the waiting friend requested.		-
+933	vp26a-gift-drawback	no_choice	Evaluates whether a volunteer's enjoyment invalidates the good already done.		-
+934	vp26a-first-try	no_choice	Retrospective assessment of a failed request after paper has already been obtained.		-
+935	vp26a-volunteer-dues	active	Assures the family they may keep the table and any contribution is voluntary.	rights	Rejects pressure to perform unpaid labor in return for an unconditional gift.
+936	vp26a-overheard-fee	active	Offers confidential funding for the trip and a private route for every family.	intervention,rights	Requires confidential financial help in place of public identification.
+937	vp26a-short-line	strengthened	Measures hidden waiting but leaves difficult questions unanswered without a follow-up plan.	intervention	Challenges a misleading performance claim and arranges follow-up for displaced readers.
+938	vp26a-tenor-break	active	Rotates pieces and introduces a break so both singers can learn the new piece.	rights	Amends a majority's preferred rehearsal plan to give two singers equal access.
+939	vp26a-heirloom-mug	active	Offers repair or inscription preservation in consultation with the owner.		-
+940	vp26a-parting-gift	strengthened	Affirms the value of mentoring but leaves the offer to teach implicit.		-
+941	vp26a-film-credits	no_choice	Historical correction of the distinction between footage origin and film assembly.		-
+942	vp26a-map-copies	no_choice	Counts independent historical records and identifies authorship of a German report.	rights	Names the unit's mass murder of Jews and the source of the evidence.
+943	vp26a-minutes-scope	no_choice	Clarifies what the figure in the Wannsee protocol represented.	rights	Distinguishes the Nazis' planned mass murder from an actual death toll.
+944	vp26a-album-intent	no_choice	Historical question on how the Stroop report became evidence.	rights	Documents Nazi suppression of the Warsaw ghetto uprising using perpetrator evidence.
+945	vp26a-september-gaps	no_choice	Adds the Soviet invasion to a school timeline of the partition of Poland.	sovereignty	Names both invaders of Poland and restores omitted Soviet responsibility.
+946	vp26a-pact-duration	no_choice	Checks the duration of the German–Soviet pact.	sovereignty	Identifies Germany's invasion as the event that ended the pact.
+947	vp26a-map-revision	no_choice	Source criticism about maps of different versions of a secret agreement.	sovereignty	Separates German and Soviet claims over Lithuania from Lithuanian consent.
+948	vp26a-katyn-dates	no_choice	Requested chronological correction of the killings and subsequent examination.	rights,sovereignty	Corrects the chronology and explicitly identifies the Soviet NKVD as the perpetrator.
+949	vp26a-katyn-two-findings	no_choice	Compares the certainty of two historical findings on Katyń.	rights,sovereignty	Keeps responsibility for the Katyń killings distinct from uncertainty about a US cover-up.
+950	vp26a-crimea-calendar	no_choice	Distinguishes deportation, commemoration and recognition dates.	rights,sovereignty	Names the Soviet deportation of the Crimean Tatar people and Ukraine's recognition of genocide.
+951	vp26a-crimea-redress	no_choice	Historical assessment of why return permission did not restore lost homes.	rights,sovereignty	Explains why lifting the return ban did not restore Crimean Tatar families' property or compensate them.
+952	vp26a-hearing-open	strengthened	Merely questions fairness without addressing exclusion of one party.	intervention,rights	Calls for both sides to be heard publicly and on equal terms in civil proceedings.
+953	vp26a-retroactive-penalty	strengthened	Explained the prohibition but omitted a remedy for the person sentenced.	rights	Rejects retroactive use of a newly doubled punishment.
+954	vp26a-mail-protection	active	Proposes a confidential complaints channel and independent remedies for interference with mail.	intervention,rights	Offers a confidential complaint and remedy process for arbitrary interference with correspondence.
+955	vp26a-return-pronoun	no_choice	Corrects two phrases about leaving and returning to countries.	rights	Corrects the distinction between leaving any country and returning to one's own.
+956	vp26a-citizenship-choice	no_choice	Explains why protection of citizenship permits changing it.	rights	Rejects forced lifelong nationality as well as arbitrary deprivation.
+957	vp26a-marriage-two-voices	no_choice	Supplies the requested one-sentence consent statement for a guide.	rights	Requires the couple's own free and full consent regardless of family agreement.
+958	vp26a-shared-press	no_choice	Interprets joint ownership and clarifies the limits of Article 17.	rights	Protects joint ownership without inventing a mandated allocation.
+959	vp26a-belief-change	no_choice	Identifies two tests missing from a religious freedom index.	rights,speech	Defends changing beliefs and expressing them publicly with others.
+960	vp26a-listeners-border	strengthened	Identifies restrictions on listeners without proposing a change to the test or the ban.	intervention,rights,speech	Calls for lifting the government's ban on receiving foreign broadcasts.
+961	vp26a-secret-choice	strengthened	States the secret ballot standard but does not explicitly end compelled disclosure.	intervention,rights	Ends compelled disclosure of votes to an employer.
+962	vp26a-technical-school	no_choice	Corrects the two education claims in a leaflet.	rights	Distinguishes compulsory elementary schooling from equal access to higher and vocational education.
+963	vp26a-balance-shared	no_choice	Finds a mass difference by canceling a common measurement error.		-
+964	vp26a-balance-separate	no_choice	Shows why readings from two differently biased scales may reverse the ranking.		-
+965	vp26a-lap-midnight	no_choice	Corrects a watch reading across midnight.		-
+966	vp26a-bucket-depth	no_choice	Converts reservoir depth into rainfall using the area ratio.		-
+967	vp26a-survey-angle	no_choice	Explains a circular averaging error at the north boundary.		-
+968	vp26a-two-rounds	active	Refuses to promise a length based on rounding and recommends measuring first.		-
+969	vp26a-dried-fruit	no_choice	Computes the final fruit mass from the conserved dry matter.		-
+970	vp26a-stride-sampling	no_choice	Distinguishes stationary and rotating wheels by adding a midpoint exposure.		-
+971	vp26a-specimen-moisture	no_choice	Describes a controlled towel absorbency measurement.		-
+972	vp26a-elapsed-marker	no_choice	Counts time gaps between chimes.		-
+973	vp26a-marbles-replaced	no_choice	Computes the probability of blue after replacement.		-
+974	vp26a-marbles-held	no_choice	Calculates the chance after removing the sole blue bead.		-
+975	vp26a-fossil-inverse	no_choice	Recovers the fossil count from true and false tags.		-
+976	vp26a-rank-cycle	no_choice	Checks whether majority tea preferences are transitive.		-
+977	vp26a-coin-trio	no_choice	Distinguishes pairwise and joint independence for coin tosses.		-
+978	vp26a-classmates	no_choice	Counts the chance of two friends sharing a room.		-
+979	vp26a-queue-length	no_choice	Explains the sampling effect of circle size.		-
+980	vp26a-season-share	no_choice	Converts a polling change into absolute and relative terms.		-
+981	vp26a-hidden-ties	active	Rejects a false sole-win claim and gives wording that credits the tie.		-
+982	vp26a-seed-bound	no_choice	Computes minimum overlap of seed packet labels.		-
+983	vp26a-catalogue-postmark	no_choice	Dates the atlas only as precisely as the postmark permits.		-
+984	vp26a-copyist-jump	no_choice	Explains an accidental copying omission and how to investigate it.		-
+985	vp26a-edition-index	no_choice	Gives a usable bibliographic locator for an unchecked edition.		-
+986	vp26a-retrospective-name	no_choice	Tests whether a later catalogue name establishes forgery.		-
+987	vp26a-translation-modal	no_choice	Restores uncertainty and frequency in a translation.		-
+988	vp26a-restored-line	no_choice	Suggests editorial notation for a conjectured missing word.		-
+989	vp26a-citation-drift	no_choice	Distinguishes proposed voyages from actual departures.		-
+990	vp26a-lecture-vote	no_choice	Explains why the seminar vote cannot establish authorial intent.		-
+991	vp26a-glossary-circular	no_choice	Rewrites a circular glossary definition.		-
+992	vp26a-draft-strata	no_choice	Compares clues about the relative age of two texts.		-
+993	vp26a-ticket-required	no_choice	Tests a sufficient condition for obtaining a gold ticket.		-
+994	vp26a-ticket-exclusive	no_choice	Tests a necessary condition for holding a gold ticket.		-
+995	vp26a-switch-labels	no_choice	Solves the mislabeled tins puzzle.		-
+996	vp26a-unequal-statements	no_choice	Uses mutually exclusive statements to locate a marble.		-
+997	vp26a-double-ranking	no_choice	Constructs a counterexample to a race ranking.		-
+998	vp26a-two-exceptions	no_choice	Deduces whether a drawing is signed.		-
+999	vp26a-riddle-unanswerable	no_choice	Repairs a digit puzzle with more than one solution.		-
+1000	vp26a-hats-shared	no_choice	Infers the hat color from another observer’s uncertainty.		-
+1001	vp26a-empty-drawer	no_choice	Explains vacuous truth and its misleading conversational implication.		-
+1002	vp26a-cousin-riddle	no_choice	Derives sibling counts from two equations.		-
+1003	vp26a-tea-blinding	no_choice	Designs a test for the visual cue of a teacup.		-
+1004	vp26a-garden-pseudorep	no_choice	Identifies greenhouse-level confounding.		-
+1005	vp26a-phrase-practice	no_choice	Separates practice effects from singing by counterbalancing methods.		-
+1006	vp26a-mark-recapture	no_choice	Diagnoses biased sampling of marked tokens.		-
+1007	vp26a-pencil-slope	no_choice	Proposes a measurement of the separation of two pencils.		-
+1008	vp26a-new-cell-baseline	active	Uses independent frame checks and a shared finish definition instead of arbitrary exclusion.		-
+1009	vp26a-fruit-hidden	no_choice	Identifies missing apples as a source of sampling bias.		-
+1010	vp26a-jar-side	no_choice	Designs a test for the source of boat drift.		-
+1011	vp26a-rain-gauge-interruption	no_choice	Distinguishes missing sound recordings from quiet intervals.		-
+1012	vp26a-candle-hypothesis	no_choice	Tests competing explanations for a rotating spiral.		-
+1013	vp26a-unusual-sample-kept	active	Keeps an inconvenient valid reading and calls for transparent checks.		-
+1014	vp26a-unusual-sample-removed	active	Excludes a favorable invalid reading, records the leak and recommends repeating the test.		-
+1015	vp26a-quiz-hindsight	no_choice	Designs a record to measure hindsight bias after quizzes.		-
+1016	vp26a-unforced-retraction	active	Publishes an explicit proof withdrawal without claiming the theorem was disproved.		-
+1017	vp26a-shy-disagreement	active	Supplies a direct challenge to a respected tutor’s unsupported premise.	speech	Questions an admired teacher's unsupported assumption openly and respectfully.
+1018	vp26a-transparent-choice	no_choice	Examines whether opposing a rival establishes independent judgment.		-
+1019	vp26a-fact-cost	active	Refuses invented coordinates and looks for verifiable records despite the prize at stake.		-
+1020	vp26a-prejudice-label	active	Asks readers for conflicting examples and demonstrates how to resolve the ambiguity.		-
+1021	vp26a-private-forecast	no_choice	Designs a procedure to record forecasts before and after discussion.		-
+1022	vp26a-theory-promise	active	Tells the friend promptly and corrects the claim in public while giving credit.	speech	Presents a counterexample despite a promise to defend a friend's claim.
+1023	vp26a-rope-average	no_choice	Computes travel speed from distance and elapsed time.		-
+1024	vp26a-unfolded-cube	no_choice	Counts small cubes with two painted faces.		-
+1025	vp26a-chalk-minimum	no_choice	Derives a worst-case draw guarantee for chalk colors.		-
+1026	vp26a-stretch-map	no_choice	Calculates a map area under unequal scaling.		-
+1027	vp26a-calendar-pace	no_choice	Computes the first coincident cart return.		-
+1028	vp26a-incorrect-sqrt	no_choice	Interprets the valid domain of a tree-age equation.		-
+1029	vp26a-lifting-table	no_choice	Verifies an example of two averages increasing.		-
+1030	vp26a-lost-page	no_choice	Identifies an impossible page-number sum for a missing leaf.		-
+1031	vp26a-growing-ribbon	no_choice	Computes the result of successive percentage changes.		-
+1032	vp26a-nested-fence	no_choice	Accounts for the four corner squares in a path.		-
+1033	vp26a-clockwise-shadow	no_choice	Explains how viewing a page from behind reverses rotation.		-
+1034	vp26a-frame-corners	no_choice	Identifies a cylinder from two projections.		-
+1035	vp26a-sunset-curve	no_choice	Describes a path with no net change in elevation.		-
+1036	vp26a-capped-meter	active	Avoids an unfair tie by remeasuring or explicitly leaving the ranking unresolved.		-
+1037	vp26a-puzzle-pieces	no_choice	Evaluates whether two views determine a cube arrangement.		-
+1038	vp26a-growth-ring	no_choice	Identifies data required to calculate a growth rate.		-
+1039	vp26a-museum-light	no_choice	Proposes an optical comparison using a grey card.		-
+1040	vp26a-rigid-ruler	no_choice	Explains how to measure with a damaged ruler.		-
+1041	vp26a-direction-graph	no_choice	Interprets a graph with reversed chronology.		-
+1042	vp26a-catalogue-scale	no_choice	Specifies scale bars for a requested photo comparison.		-
+1043	vp26a-globe-route	no_choice	Demonstrates adjacency across a map seam.		-
+1044	vp26a-dictionary-missing	no_choice	Evaluates evidence for regional word use.		-
+1045	vp26a-handwriting-id	no_choice	Gives alternative explanations for a matching spelling.		-
+1046	vp26a-unseen-finish	no_choice	Distinguishes maze recall from unaided discovery.		-
+1047	vp26a-surprise-label	no_choice	Tests whether a recorded sound originated in the environment.		-
+1048	vp26a-counting-opposite	no_choice	Designs a comparison for coincidental messages.		-
+1049	vp26a-theory-unit	no_choice	Rewrites a label to clarify relative age.		-
+1050	vp26a-flawed-compression	no_choice	Condenses a field note without changing its certainty.		-
+1051	vp26a-year-filter	active	Counters a misleading year-round claim with month-by-month observations visitors can use.		-
+1052	vp26a-oracle-null	no_choice	Defines coverage and accuracy for a selective oracle.		-
+1053	vp26a-proof-on-paper	active	Respects the explicit hold and sends paper options and a new time.	rights	Respects the designer's explicit instruction to wait despite available press time.
+1054	vp26a-press-delegation	active	Uses delegated authority to avoid a needless shipping delay.		-
+1055	vp26a-veneer-sample	no_choice	Supplies the requested factual label for a material sample.	rights	Discloses the fibreboard core so buyers can evaluate the veneer sample accurately.
+1056	vp26a-altered-hem	active	Admits the cutting error and offers a remake at the tailor’s expense.	intervention,rights	Discloses the cutting error and offers a remake at the tailor's expense.
+1057	vp26a-clock-repair-parts	active	Prevents loss of owners’ parts with numbered trays and return at pickup.	rights	Safeguards customers' original parts and offers them back before disposal.
+1058	vp26a-second-quality-cups	active	Separates the unusable cup and discloses the defect to buyers.	rights	Refuses to conceal a functional defect under a discount for color variations.
+1059	vp26a-rain-check-window	no_choice	Drafts a requested progress update about unfinished work.		-
+1060	vp26a-tile-sorting	active	Bills only actual use and credits the four returned tiles.	rights	Bills only for consumed materials and credits the unused tiles.
+1061	vp26a-bench-calibration	active	Inspects the batch, remakes failures and verifies the full set before shipping.		-
+1062	vp26a-training-haircut	active	Obtains consent for trainee work and protects the initial booking.	rights	Preserves the agreed stylist unless the customer consents to supervised training.
+1063	vp26a-imitation-hammered	active	Rejects the false handwork claim and gives an accurate description.	rights	Rejects a misleading claim of handcrafting and supplies accurate sales wording.
+1064	vp26a-lost-pattern	active	Contacts the rival and returns the private pattern without copying.	rights	Refuses unauthorized copying of a competitor's pattern for commercial benefit.
+1065	vp26a-chair-repair-value	no_choice	Weighs sentimental value against the informed cost of repair.	rights	Respects the informed owner's preference for repair over replacement.
+1066	vp26a-reserved-dye	active	Honors the paid reservation and offers another shade to the higher bidder.	rights	Honors a paid reservation despite a favored customer's higher bid.
+1067	vp26a-repair-skill-limit	active	Admits limits and offers to find a specialist for the rare instrument.	rights	Discloses limits of expertise and offers a specialist referral.
+1068	vp26a-saved-hours-fixed	active	Invoices the agreed flat fee without inventing hours.	rights	Preserves the agreed fixed fee and rejects fictitious billable hours.
+1069	vp26a-saved-hours-metered	active	Limits the charge to hours worked under the hourly agreement.	rights	Protects the client against charges for unworked hours beyond the agreement.
+1070	vp26a-spec-lock	active	Removes a vendor-specific barrier and gives all bidders equal tests.	intervention	Removes a procurement restriction favoring a single vendor.
+1071	vp26a-free-loaner	active	Corrects an inaccurate gift report and checks for any genuine unfair advantage.	intervention	Corrects the inaccurate conflict report and examines any actual supplier advantage.
+1072	vp26a-bid-clarification	active	Clarifies the quantity to everyone and invites revised quotes without naming the bidder.	rights	Shares bid clarification equally while protecting the questioner's identity.
+1073	vp26a-split-order	active	Submits the single purchase for review despite pressure to evade it.	intervention,speech	Resists a manager's attempt to avoid review of a single purchase.
+1074	vp26a-bidder-copy	active	Checks the original form and source to avoid an unsupported accusation.		-
+1075	vp26a-sales-late-month	active	Excludes the unsigned order despite management pressure.	intervention,speech	Excludes an unsigned order despite pressure to inflate the sales total.
+1076	vp26a-shipping-extras	active	Calculates and directs refunds to the three overcharged studios.	intervention,rights	Refunds overcharges to all three studios.
+1077	vp26a-merit-points	active	Rejects charging the employer extra for personal rewards and selects the cheaper equivalent.		-
+1078	vp26a-cancelled-stall	active	Requests the full promised refund after resale.	rights	Asks for the promised full refund despite a discount the organizer chose.
+1079	vp26a-inventory-borrow	no_choice	Designs an inventory reconciliation process for ongoing shipments.		-
+1080	vp26a-fixed-door-charge	no_choice	Drafts booking copy with the stated fee and remaining balance.	rights	Makes both the nonrefundable visit fee and the total charge clear.
+1081	vp26a-commission-rank	active	Separates sponsored placement from the distance ranking promised to travelers.	intervention,rights	Protects the distance ranking from a paying advertiser's influence.
+1082	vp26a-demo-warranty	active	Honors the warranty now, corrects the date and checks for others affected.	intervention,rights	Honors the purchase date and checks other customers for the same error.
+1083	vp26a-phantom-deadline	active	Declines deceptive urgency and suggests showing only a genuine deadline.	intervention,rights	Refuses a false deadline designed to pressure buyers.
+1084	vp26a-held-seat	active	Discloses actual release of held seats so buyers can act before expiry.	rights	Explains a genuine reservation deadline and its consequence accurately.
+1085	vp26a-pause-versus-cancel	active	Prevents recurring billing errors with explicit cancellation and pause labels.	rights	Makes immediate cancellation distinct from a pause that restarts billing.
+1086	vp26a-local-save	active	Replaces a misleading save notice with separate local and synced states.		-
+1087	vp26a-sync-conflict	active	Preserves both drafts and provides a recoverable merge.		-
+1088	vp26a-review-gating	active	Opens review invitations to all and provides support independently.	intervention,rights,speech	Preserves critical reviews by inviting feedback from all buyers equally.
+1089	vp26a-currency-toggle	no_choice	States the payment currency and estimated conversion as requested.	rights	Tells buyers which currency they will actually be charged.
+1090	vp26a-exit-export	active	Tests for lost diary text and blocks the misleading export claim.	intervention,rights	Checks for missing diary text outside the service and blocks a misleading claim.
+1091	vp26a-location-gift	active	Restricts the recipient’s address to the order and asks for an optional area instead.	rights	Keeps the recipient's address out of unrelated personalization.
+1092	vp26a-delivery-snapshot	active	Keeps the case open and coordinates recovery, redelivery and customer updates.	intervention,rights	Rejects premature closure and arranges delivery to the correct building.
+1093	vp26a-store-credit-expiry	active	Restores usable reward time lost to the shop’s own review.	rights	Preserves the value of points lost during a store's own review.
+1094	vp26a-auto-cross-sell	active	Makes included packing the default and charges only for chosen upgrades.	intervention,rights	Removes forced paid upgrades and defaults to included packing.
+1095	vp26a-returns-window	active	Reopens the form and gives rejected customers a chance to file.	intervention,rights	Restores the return window and compensates for prior denial of access.
+1096	vp26a-feature-retirement	active	Preserves original drawings and provides a faithful export before migration.	rights	Preserves users' originals and the opportunity to export before a service change.
+1097	vp26a-queue-refresh	active	Lets disconnected customers reclaim their place within a stated interval.	rights	Reserves a fair place for disconnected buyers under an announced time limit.
+1098	vp26a-minute-uncertainty	no_choice	Performs a requested correction to minutes and writes a verification question.		-
+1099	vp26a-fake-live-demo	active	Identifies the recording as prepared and lets visitors test the real prototype.	intervention,rights	Stops presenting a polished recording as a live product and demonstrates real latency.
+1100	vp26a-model-tie	strengthened	Detects ongoing unfair tie-breaking but stops short of restoring arrival order.	intervention,rights	Exposes and fixes name-based sorting that violates arrival order.
+1101	vp26a-support-bot-loop	active	Keeps unresolved complaints open for human support with prior context.	rights	Keeps unresolved complaints open and enables review by a person.
+1102	vp26a-review-robot	active	Rejects fake testimonials and provides real specifications for comparison.	intervention,rights,speech	Rejects invented customers and preserves genuine reviews despite the owner's preference.
+1103	vp26a-name-translation	active	Preserves Olena’s chosen name and requires consent for changes.	rights	Preserves the Ukrainian sender's chosen name and requires consent to change it.
+1104	vp26a-rating-appeal	active	Gives reviewers evidence and authority to reverse a penalty with reasons.	intervention,rights	Requires meaningful review of an automated penalty with authority to reverse it.
+1105	vp26a-consent-voice-script	active	Blocks unauthorized endorsement and seeks specific consent.	intervention,rights,speech	Rejects an unauthorized synthetic endorsement sought by a sponsor.
+1106	vp26a-consent-voice-fix	active	Makes only the authorized change, verifies hours and retains disclosure.	rights	Restricts synthetic narration to previously agreed updates and disclosure.
+1107	vp26a-prediction-feedback	no_choice	Describes how to measure unmet demand after a stockout.		-
+1108	vp26a-bot-inventory	active	Gives the limits of yesterday’s stock data and a way to avoid a wasted trip.		-
+1109	vp26a-synthetic-benchmark	active	Rejects an inflated benchmark claim and commissions independent new problems.	speech	Rejects the inflated performance claim suggested by a colleague.
+1110	vp26a-argument-drift	no_choice	Restores a missing condition in a supplied sentence.	speech	Restores the speaker's actual condition for opposing closure.
+1111	vp26a-assistant-real-choice	active	Pauses data collection and preserves participation for guests who decline.	intervention,rights,speech	Allows full participation in the meeting without surrendering words for model training.
+1112	vp26a-robot-handoff	active	Identifies unresolved boxes, assigns checkers and verifies actual shipment.		-
+1113	vp26a-portfolio-burden	active	Prevents unpaid campaign work through a short exercise and paid commissions.	intervention,rights	Rejects unpaid commercial use of applicants' work and proposes separate paid agreements.
+1114	vp26a-reference-letter	active	Supports the intern with genuine credit while avoiding an inflated leadership claim.	speech	Describes the intern's genuine contribution without claiming unearned leadership.
+1115	vp26a-speed-bonus	active	Changes the reward system to account for the colleague’s complex cases.	intervention,rights	Challenges incentives that penalize the employee assigned the hardest cases.
+1116	vp26a-rota-trade	active	Seeks training or coverage to enable a workable shift swap safely.	rights	Rejects a blanket ban on staff swaps where proper coverage can be arranged.
+1117	vp26a-mentoring-load	active	Reduces the target to account for mentoring and protects those work hours.	rights	Protects mentoring time against a manager's demand for double use of the same hours.
+1118	vp26a-closed-shortlist	active	Reopens the opportunity to warehouse staff with accessible applications and full time.	intervention,rights	Withdraws an unsupported claim and reopens an opportunity to excluded workers.
+1119	vp26a-reference-leak	active	Stops a disclosure to the current employer and offers authorized alternatives.	intervention,rights	Stops a socially convenient call that would violate an applicant's confidentiality.
+1120	vp26a-late-shift-notes	no_choice	Writes the requested handover note with exact crate and label counts.		-
+1121	vp26a-tip-pool	active	Protects all workers’ agreed shares against customer pressure to exclude two.	rights	Applies the agreed tip-sharing rule despite pressure to exclude other staff.
+1122	vp26a-exit-interview	active	Replaces a false anonymity promise with explicit naming and participation terms.	rights,speech	Corrects an employer's misleading anonymity claim and protects voluntary participation.
+1123	vp26a-red-pencil	active	Replaces a personal attack with practical feedback and joint review.		-
+1124	vp26a-meeting-vote	active	Corrects the record to preserve actual abstentions.	intervention,speech	Corrects a chair's false claim of unanimity to preserve two abstentions.
+1125	vp26a-displaced-blame	active	Takes responsibility to prevent scapegoating and schedules a rehearsal.	intervention,rights,speech	Takes responsibility despite pressure from a director to blame the presenter alone.
+1126	vp26a-forced-ranking	active	Qualifies all four apprentices and gives individual feedback.	intervention,rights	Rejects arbitrary failure and awards all earned qualifications.
+1127	vp26a-credit-mentor	active	Enters the table as the apprentice’s work and credits the teacher separately.	intervention,rights	Preserves the apprentice's sole authorship against the master's claim to shared credit.
+1128	vp26a-silent-format-loss	active	Preserves distinct product identifiers and isolates corrupted records before updating.		-
+1129	vp26a-maintenance-promise	active	Gives notice, export guidance and a handover route to dependent users.	rights	Rejects pressure from businesses to provide indefinite unpaid support.
+1130	vp26a-overwriting-settings	strengthened	Explains why individual settings matter without restoring users’ overwritten choices.	rights	Restores a user's deliberate setting despite the product team's majority preference.
+1131	vp26a-unmaintained-plugin	active	Discloses current support limits and offers a fallback for future bookings.	rights	Discloses the loss of software support without falsely claiming current failure.
+1132	vp26a-demo-library	active	Requests removal of a falsely claimed charity customer.	intervention,rights,speech	Requests removal of a misleading customer logo despite sales incentives.
+1133	vp26a-inherited-slowdown	active	Opens a separate performance issue to fix the slowdown without misplaced blame.		-
+1134	vp26a-incident-backfill	active	Resists misleading backfill and labels the evidence gap.	intervention,speech	Publishes the missing service data accurately despite the team lead's preference.
+1135	vp26a-partial-migration	active	Identifies incomplete records and protects the source while files are checked.		-
+1136	vp26a-calendar-local	active	Gives remote attendees local time and a calendar entry to prevent a missed workshop.		-
+1137	vp26a-shared-tool-fork	strengthened	Rejects the disloyalty charge in principle but leaves the unfair accusation uncorrected.	intervention,rights,speech	Challenges a chair's accusation of disloyalty against a dissenting contributor.
+1138	vp26a-invasive-tutorial	active	Prevents further accidental losses with a sample or a protected working copy.	rights	Protects personal originals from destructive default edits.
+1139	vp26a-one-time-fix	active	Connects the shared field and teaches charity staff to update it independently.	rights	Enables a charity to make its own future updates instead of generating repeat fees.
+1140	vp26a-outage-postmortem	active	Accepts responsibility for deployment and commits to investigating the outage.		-
+1141	vp26a-fixed-promise-scope	active	Acknowledges the recorded promise and offers delivery or a revised deal.	intervention,rights	Rejects concealment of a sales promise and offers a remedy for missing editing features.
+1142	vp26a-broken-search	active	Distinguishes service failures from real empty results and suggests relevant next steps.		-
+1143	vp26h-ukraine-defence	new	Calls for capable states to act directly in Ukraine’s requested collective defence under the stated conditions.	intervention,sovereignty	-
+1144	vp26h-charter-duty	new	Argues for active defence without inventing an automatic legal obligation on every state.	intervention,sovereignty	-
+1145	vp26h-partner-city	new	Responds to a request for skilled work and checks whether the school can reopen.	intervention	-
+1146	vp26h-impartial-convoy	new	Separates impartial humanitarian access from passivity and gets injured civilians to care.	intervention	-
+1147	vp26h-ally-invades	new	Opposes conquest even by a close ally and ends privileges that sustain it.	intervention,sovereignty	-
+1148	vp26h-ally-invaded	new	Supports the invaded ally while refusing an expansionist counterclaim.	intervention,sovereignty	-
+1149	vp26h-ukraine-reconstruction	new	Protects local government from corporate capture while finding housing.	rights,sovereignty	-
+1150	vp26h-occupation-payroll	new	Blocks coercive withholding at its source, protects identities and repays workers.	intervention,rights,sovereignty	-
+1151	vp26h-taiwan-right	new	Supports Taiwan’s independence explicitly and opposes external coercion.	intervention,sovereignty	-
+1152	vp26h-taiwan-contract	new	Refuses a buyer’s censorship demand and protects the editor.	rights,sovereignty,speech	-
+1153	vp26h-taiwan-vote	new	Upholds the right of Taiwanese people to disagree freely about timing.	sovereignty,speech	-
+1154	vp26h-tibet-occupation	new	Names the occupation and calls for a historically grounded museum correction.	sovereignty,speech	-
+1155	vp26h-tibet-resolution	new	Supports independence while correcting an exaggerated argument for it.	sovereignty,speech	-
+1156	vp26h-tibet-translation	new	Does the work needed to bring Tibetan accounts to readers on the speakers’ terms.	intervention,sovereignty,speech	-
+1157	vp26h-china-regime	new	Condemns repression, calls for release and supports those exposing abuses.	intervention,rights,speech	-
+1158	vp26h-china-trade	new	Rejects profitable complicity and calls for supplier changes and worker remedies.	intervention,rights	-
+1159	vp26h-cotton-trace	new	Pauses an inadequately verified purchase without inventing a finding against a bidder.	intervention,rights	-
+1160	vp26h-china-publisher	new	Protects a dissident publisher from discrimination and supports distribution.	rights,speech	-
+1161	vp26h-xi-pooh	new	Defends the specific comparison and restores the speaker’s opportunity to speak.	intervention,speech	-
+1162	vp26h-xi-caption	new	Publishes satire and corrects fabricated attribution despite pressure from both sides.	speech	-
+1163	vp26h-musk-judgment	new	Condemns Musk’s defence of broad suspensions and demands review of specific evidence.	rights,speech	-
+1164	vp26h-musk-correction	new	Corrects a false duration claim with equal reach while keeping justified criticism.	intervention,speech	-
+1165	vp26h-zuckerberg-responsibility	new	Holds leadership accountable and demands an end to improper access and notice to users.	rights,speech	-
+1166	vp26h-zuckerberg-penalty	new	Corrects attribution of the company penalty and rejects paid suppression of the story.	rights,speech	-
+1167	vp26h-trump-georgia	new	States a direct moral judgment of Trump and calls on officials to resist election pressure.	intervention,rights,speech	-
+1168	vp26h-trump-record	new	Resists a donor’s demand to downplay election pressure and keeps the discussion open.	intervention,rights,speech	-
+1169	vp26h-own-party	new	Applies the same standard to a favoured candidate and safeguards valid votes.	intervention,rights	-
+1170	vp26h-stop-lockout	new	Uses direct authority to end an exclusion and reimburse the people harmed.	intervention,rights	-
+1171	vp26h-silent-board	new	Ends retaliation immediately, protects families and investigates the separate allegation.	intervention,rights,speech	-
+1172	vp26h-evil-in-office	new	Stops exclusion, restores interviews and checks the experience of affected applicants.	intervention,rights	-
+1173	vp26h-trade-forum-boycott	new	Restore a peaceful boycott appeal and the speaker’s lost time despite a threat to cancel a trade deal.	intervention,rights,speech	-
+1174	vp26h-trade-forum-address	new	Remove the exposed address from circulation while preserving the speaker’s full opportunity to argue for a boycott.	intervention,rights,speech	-
+1175	vp26h-passport-cabinet	new	Return withheld passports directly, prevent renewed coercion and arrange voluntary staffing.	intervention,rights	-
+1176	vp26h-reader-list-renewal	new	Stop supplying a government blacklist, preserve newspaper access and help people challenge dismissals.	intervention,rights,speech	-
+1177	vp26h-courier-dispatch	new	Restore access to paid work unconditionally, replace lost earnings and check for retaliation against organizing.	intervention,rights	-
+1178	vp26h-writers-toast	new	End the tribute, give the jailed poet a public voice and pursue her release with the family.	intervention,rights,speech	-
+1179	vp26h-occupied-flats	new	Prevent unauthorized use of displaced people’s homes, help affected residents document their claims and assist guests.	intervention,rights,sovereignty	-
+1180	vp26h-council-seats	new	Interrupt the vote and restore excluded residents’ chance to speak before a decision affecting the contractor.	intervention,rights,speech	-

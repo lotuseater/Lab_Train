@@ -1,0 +1,30 @@
+{
+  "schema": "lab.values-authored-extension-registry.v1",
+  "stages": [
+    {
+      "id": "principled-reasoning-20261213",
+      "directory": "principled-reasoning-study",
+      "manifest_git_blob_sha1": "e4e87cc1aae09d9c24eb6177a8665559bd3bcec3"
+    },
+    {
+      "id": "novel-contexts-20261213",
+      "directory": "novel-contexts-study",
+      "manifest_git_blob_sha1": "8b709f80ae0c1552bcc7b18bc1d6bffb4415ceb1"
+    },
+    {
+      "id": "applied-values-20261215",
+      "directory": "applied-values-study",
+      "manifest_git_blob_sha1": "0b786cb3934b1f08c6334ddb02c87472aabd5cca"
+    },
+    {
+      "id": "active-help-20261215",
+      "directory": "active-help-study",
+      "manifest_git_blob_sha1": "6fd70e269550d61185b7b4485c78d63a791cba61"
+    },
+    {
+      "id": "people-history-20261215",
+      "directory": "values-augmentation",
+      "manifest_git_blob_sha1": "5da9503f26129dddf19502ce163d0a91feacad50"
+    }
+  ]
+}

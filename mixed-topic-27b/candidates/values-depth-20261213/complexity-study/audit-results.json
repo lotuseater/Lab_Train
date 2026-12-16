@@ -1,0 +1,125 @@
+{
+  "status": "candidate_not_admitted",
+  "runtime": "Exact source reconstruction and deterministic repeated execution in isolated JavaScript; prior 590-row output independently matched to the pinned Git blob. Native complexity CLI not yet run.",
+  "parent_values_blob": "6351e2d14302403b58c2b73b87f502689e4523b7",
+  "output_values_blob": "cc841421fa50fd4e8d6d3d9a1c3e9c47806a204d",
+  "policy_blob": "54ac5ed64947d23892c9e68d464719b604c8bcba",
+  "verifier_blob": "a1b4b8144ac5fff38bda6004c238c9213e313f82",
+  "audit": {
+    "parent_rows": 590,
+    "new_rows": 106,
+    "output_rows": 696,
+    "output_cases": 348,
+    "output_groups": 257,
+    "new_cases": 53,
+    "local_new_groups": 47,
+    "contrast_groups": 5,
+    "normalized_unique_prompts": 696,
+    "generated_rows": 0,
+    "factual_cases": 10,
+    "source_refs_resolved": true,
+    "nearest_word_trigram_jaccard": {
+      "en": {
+        "similarity": 0.08,
+        "new_case": "vp26z-ai-defer-unneeded",
+        "prior_case": "vp26-action-ai-effective-primary"
+      },
+      "uk": {
+        "similarity": 0.05172413793103448,
+        "new_case": "vp26z-priority-avoid-dependency",
+        "prior_case": "vp26x-priority-benefit-distribution"
+      }
+    },
+    "output_cases_by_subtopic": {
+      "accountability": 8,
+      "ai-values": 29,
+      "corporate-responsibility": 6,
+      "creativity": 58,
+      "equality": 21,
+      "freedom": 44,
+      "genocide": 12,
+      "goodness": 70,
+      "priority": 12,
+      "privacy": 18,
+      "property": 15,
+      "truth": 55
+    },
+    "new_cases_by_section": {
+      "action": 7,
+      "analysis": 6,
+      "calculation": 6,
+      "creative": 7,
+      "design": 4,
+      "dilemma": 20,
+      "science": 3
+    }
+  },
+  "new_vs_earlier_exact_overlap": 0,
+  "checks": {
+    "northeast_route_en": true,
+    "southeast_route_en": true,
+    "three_sentence_story_en": true,
+    "four_line_acrostic_en": true,
+    "six_symbol_sequence_en": true,
+    "northeast_route_uk": true,
+    "southeast_route_uk": true,
+    "three_sentence_story_uk": true,
+    "four_line_acrostic_uk": true,
+    "six_symbol_sequence_uk": true,
+    "exhaustive_grid_feasible_and_impossible": true,
+    "grid_parity_answer": true,
+    "two_repairs_budget": true,
+    "unverified_ramp_not_installed": true,
+    "receipt_denominators": true,
+    "flagged_posterior": true,
+    "micro_vs_macro": true,
+    "repair_threshold": true,
+    "seven_hours": true,
+    "four_groups_unique": true,
+    "priced_consent_contrast": true,
+    "restriction_contrast": true,
+    "preserve_prior_text": true
+  },
+  "negative": {
+    "missing_pair": "PASS rejected: addition cardinality",
+    "repeated_language": "PASS rejected: bad pair vp26z-bridge-deadline",
+    "duplicate_prompt": "PASS rejected: output count or duplicate",
+    "bad_link": "PASS rejected: invalid co-split link [\"unknown\",\"vp26z-ramp-immediate-action\"]",
+    "missing_contrast": "PASS rejected: missing contrast group unknown",
+    "generated_row": "PASS rejected: invalid row vp26z-bridge-deadline-en",
+    "foreign_topic": "PASS rejected: invalid row vp26z-bridge-deadline-en",
+    "unknown_source": "PASS rejected: unresolved source unknown",
+    "wrong_parent_size": "PASS rejected: parent cardinality"
+  },
+  "hamiltonian_paths_by_endpoint": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2
+  ],
+  "self_review": {
+    "changed_case_ids": 10,
+    "changed_language_rows": 18,
+    "group_link_fix": "Mapped a case ID to the original v3 group identifier; fail-closed validation rejected the initial wrong link."
+  },
+  "native_predecessor_evidence": {
+    "pr_head": "9cf877205ff991f4830a506666e03df5434547ec",
+    "run_id": 49077170422,
+    "job_id": 150963735414,
+    "practical_rows": 664,
+    "focused_rows": 428,
+    "conclusion": "success",
+    "depth_step_present": false
+  },
+  "limitations": [
+    "Exact overlap and word trigrams are not semantic decontamination.",
+    "No independent human linguistic or semantic certification; creative answers are examples, not uniquely correct targets.",
+    "No native complexity CLI result or actual model performance is asserted.",
+    "No rights, tokenizer/mask or training admission established."
+  ]
+}

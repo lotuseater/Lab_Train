@@ -1,0 +1,110 @@
+{
+  "schema": "lab.temporal-evidence-counterfactual-manifest.v1",
+  "candidate": "candidates/temporal-evidence-constraints-20261213",
+  "extension_status": "additive_public_training_candidate_not_selected",
+  "date": "2026-12-13",
+  "pinned_base": {
+    "original_merged_commit": "204764ef8263feb2f3e898213f14a2901103981e",
+    "generator_path": "generate.cjs",
+    "generator_git_blob": "3ab2072986eb78778d887fa35d1c115680a22f00",
+    "base_manifest_git_blob": "e75257804ca0e32ff10a4c2976d48fced3fe2e35",
+    "base_group_count": 768,
+    "base_row_count": 1536,
+    "relation_candidates_source": "Only original public training groups; no external/open-web or blind-evaluation material"
+  },
+  "generator": {
+    "path": "counterfactuals.cjs",
+    "git_blob_sha": "31277b2944e099ec06f0ca66f270acbdfb5e6c03",
+    "sha256": "d99d62a067a8a1ae9b47272d3f9c5f2d7843e9c139bb18e5471990488e4acdee",
+    "extra_dependencies": "Node built-in modules only; require local generate.cjs",
+    "source_seed": 20261213,
+    "deterministic": true
+  },
+  "independent_verifier": {
+    "path": "test_counterfactuals.cjs",
+    "git_blob_sha": "42e1236cf96f52f1ea408e5f8bc144f5ac5f2301",
+    "sha256": "16757e984682572cf780013f72d94bc0a0e1606291983d46ae61f54951668c05",
+    "observed": "11/11 independent V8 checks passed on exact generated strings and original public source",
+    "node_cli_execution": "not separately verified in a full checkout"
+  },
+  "counts": {
+    "original_groups_referenced": 446,
+    "new_groups": 0,
+    "language_rows": {
+      "en": 446,
+      "uk": 446
+    },
+    "total_added_rows": 892,
+    "relation_flip": {
+      "groups": 277,
+      "rows": 554,
+      "by_task": {
+        "first_color": 87,
+        "parity": 94,
+        "endpoints": 55,
+        "majority": 41
+      },
+      "change": "one SAME/DIFFERENT relation truth value; other observations and relation graph unchanged; new history set nonempty; new label known and opposite"
+    },
+    "visibility_reveal": {
+      "groups": 169,
+      "rows": 338,
+      "by_task": {
+        "first_color": 20,
+        "parity": 44,
+        "endpoints": 50,
+        "majority": 55
+      },
+      "answers_by_task": {
+        "first_color": {
+          "red": 10,
+          "blue": 10
+        },
+        "parity": {
+          "odd": 22,
+          "even": 22
+        },
+        "endpoints": {
+          "same": 25,
+          "different": 25
+        },
+        "majority": {
+          "yes": 27,
+          "no": 28
+        }
+      },
+      "change": "one previously hidden observation made visible; at least one other hidden remains; original answer unknown, derived answer determined; first_color does not directly reveal queried interval"
+    }
+  },
+  "file_checks": [
+    {
+      "path": "train-relation-flips.jsonl",
+      "rows": 554,
+      "bytes": 827784,
+      "max_line_bytes": 2347,
+      "sha256": "fad298a7cdceff76b5ae1dd08298e821686a114a24568eb6a3677268fd32c537",
+      "git_blob_sha": "42170aa03a9d9a9faab849c5e1abad7040e8e2ac"
+    },
+    {
+      "path": "train-visibility-reveals.jsonl",
+      "rows": 338,
+      "bytes": 496026,
+      "max_line_bytes": 2354,
+      "sha256": "28177b093823ddae4cc80e98ade208742adea55cdc7613958e0379183f2fc408",
+      "git_blob_sha": "a4dafddb0be9b9b4a2f364b556be70dc66f38ab1"
+    }
+  ],
+  "new_data_total_utf8_bytes": 1323810,
+  "custody": {
+    "group_split_key": "group_id, SAME as paired original public candidate. Keep ALL derived and original rows together across train/dev/eval.",
+    "input_surface": "messages array only",
+    "new_public_training_candidate": true,
+    "original_base_jsonl_or_manifest_modified": false,
+    "source_data_only": "Synthetic, no proprietary source/pixels/closed eval",
+    "license": "not asserted, selection owner must review rights",
+    "selected_pack_updated": false,
+    "model_or_native_training_done": false,
+    "semantic_overlap_and_heldout_checked": false,
+    "warning": "Ablating evidence without re-solving the target is invalid supervision. Group/counterfactual relations can be known or ambiguous only after finite consistency checks."
+  }
+}

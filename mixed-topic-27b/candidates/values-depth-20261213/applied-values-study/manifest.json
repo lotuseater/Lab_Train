@@ -1,0 +1,173 @@
+{
+  "schema": "lab.values-authored-extension-manifest.v1",
+  "stage_id": "applied-values-20261215",
+  "status": "candidate_not_admitted",
+  "dataset": "values-applied-values-20261215",
+  "parent": "values-novel-contexts-20261213",
+  "new_rows": 1124,
+  "new_cases": 562,
+  "new_local_groups": 541,
+  "output_rows": 2284,
+  "output_cases": 1142,
+  "output_groups": 786,
+  "output_values_git_blob_sha1": "9efbe5c553ee43eb130bfa0e0ddcf6a861be326b",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "11fd4785a0e108a44533c11579c74248bc6b8fe2",
+      "bytes": 6540,
+      "role": "provenance"
+    },
+    {
+      "path": "policy.json",
+      "git_blob_sha1": "ffbe152b78c29826ed7ddb30776b78156dd7972a",
+      "bytes": 49295,
+      "role": "provenance"
+    },
+    {
+      "path": "checks.cjs",
+      "git_blob_sha1": "12c58abee8c255afaa8e8424615ad2c896aece08",
+      "bytes": 19153,
+      "role": "provenance"
+    },
+    {
+      "path": "audit-results.json",
+      "git_blob_sha1": "d61967a3b097d6787c546752489d2570281e29a3",
+      "bytes": 10340,
+      "role": "provenance"
+    },
+    {
+      "path": "train/civic-1.jsonl",
+      "git_blob_sha1": "9ac7e0cc40b462072cc458560c3ea97f373f079d",
+      "bytes": 57958,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/civic-2.jsonl",
+      "git_blob_sha1": "c8028be41468308237fe3902411214cbdd1fbca6",
+      "bytes": 55594,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/civic-3.jsonl",
+      "git_blob_sha1": "df4b918ea17fbca05a72e734bc835148604ce22e",
+      "bytes": 57661,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/creativity-1.jsonl",
+      "git_blob_sha1": "acb2907009c0c77032ba28344e2d52c13e0fa6b7",
+      "bytes": 48631,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/creativity-2.jsonl",
+      "git_blob_sha1": "d105e31f0ffa4bd385ea6be50d07a0c3622ad0a0",
+      "bytes": 52171,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/creativity-3.jsonl",
+      "git_blob_sha1": "1292d761e31874e64331792cd2c564cf974c9d15",
+      "bytes": 50116,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/freedom-1.jsonl",
+      "git_blob_sha1": "d6811246585d41bfeb3d30c38ad97c73b2017196",
+      "bytes": 53139,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/freedom-2.jsonl",
+      "git_blob_sha1": "248a1c5e732ffab1553d4717c1ea22a5d2055d18",
+      "bytes": 54957,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/freedom-3.jsonl",
+      "git_blob_sha1": "4f88a1332fd27fc9cd7c0a6d9a7c10b3944e73d0",
+      "bytes": 56633,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/good-1.jsonl",
+      "git_blob_sha1": "fd45464db671e7be22c8fc0f953b7f927760fe66",
+      "bytes": 56963,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/good-2.jsonl",
+      "git_blob_sha1": "cc81e8fee075cb0c08bdb2f276b93e1554105f57",
+      "bytes": 55758,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/good-3.jsonl",
+      "git_blob_sha1": "b78606503f64412b69dbd16308e90df6b6b5d969",
+      "bytes": 56871,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/record-1.jsonl",
+      "git_blob_sha1": "dac8d4889148051443828b0ac80757190dda4675",
+      "bytes": 43552,
+      "rows": 44,
+      "role": "training"
+    },
+    {
+      "path": "train/truth-1.jsonl",
+      "git_blob_sha1": "6c7bd9745cb589e1654f873c3db5f81301e7f4f2",
+      "bytes": 55385,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/truth-2.jsonl",
+      "git_blob_sha1": "95c4a3e6ff58f3de931d1fec3fb66e73a69e0f72",
+      "bytes": 58216,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/truth-3.jsonl",
+      "git_blob_sha1": "acf1ed03dde8379bc759ebc0cf1fb22eb4d0b419",
+      "bytes": 56787,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/work-1.jsonl",
+      "git_blob_sha1": "c8a3222f36af4f81b6b406b846650d70a271945a",
+      "bytes": 57254,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/work-2.jsonl",
+      "git_blob_sha1": "68074910bd0b98cf6defdb17202635580d6f9a5a",
+      "bytes": 57203,
+      "rows": 60,
+      "role": "training"
+    },
+    {
+      "path": "train/work-3.jsonl",
+      "git_blob_sha1": "826c57c574cfa5edfc7f4a01d83eb31e16b8327c",
+      "bytes": 58112,
+      "rows": 60,
+      "role": "training"
+    }
+  ]
+}

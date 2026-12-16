@@ -1,0 +1,150 @@
+{
+  "status": "candidate_not_admitted",
+  "runtime": "Exact pinned-source reconstruction of preceding selections, isolated JavaScript execution of the extension and verifier, deterministic repeated execution. Native judgment CLI has not been run.",
+  "parent_values_blob": "cc841421fa50fd4e8d6d3d9a1c3e9c47806a204d",
+  "output_values_blob": "ffbd1ec72ebb65497b68bf5ef46bf2f49739560e",
+  "policy_blob": "6fea8321d04ac3a92d30a1219a74f6f195acb94f",
+  "verifier_blob": "04bc053384ad11fe70b52da5c5e0bbba622ba47e",
+  "audit": {
+    "parent_rows": 696,
+    "new_rows": 112,
+    "new_cases": 56,
+    "new_local_groups": 53,
+    "output_rows": 808,
+    "output_cases": 404,
+    "output_groups": 273,
+    "generated_rows": 0,
+    "normalized_unique_prompts": 808,
+    "factual_cases": 10,
+    "contrast_groups": 3,
+    "source_refs_resolved": true,
+    "nearest_word_trigram_jaccard": {
+      "en": {
+        "similarity": 0.07894736842105263,
+        "new_case": "vp26j-creative-story-perspective",
+        "prior_case": "vp26x-creative-river"
+      },
+      "uk": {
+        "similarity": 0.041666666666666664,
+        "new_case": "vp26j-ai-repair-within-scope",
+        "prior_case": "vp26x-freedom-own-time"
+      }
+    },
+    "new_cases_by_section": {
+      "action": 7,
+      "analysis": 6,
+      "calculation": 6,
+      "creative": 5,
+      "design": 4,
+      "dilemma": 16,
+      "philosophy": 9,
+      "science": 3
+    },
+    "output_cases_by_subtopic": {
+      "accountability": 10,
+      "ai-values": 36,
+      "corporate-responsibility": 8,
+      "creativity": 73,
+      "equality": 24,
+      "freedom": 51,
+      "genocide": 12,
+      "goodness": 76,
+      "priority": 14,
+      "privacy": 20,
+      "property": 18,
+      "truth": 62
+    }
+  },
+  "new_exact_overlap_with_previous_corpus": 0,
+  "checks": {
+    "exhaustive_number_constraints": true,
+    "palindrome_en": true,
+    "rotation_wraparound_en": true,
+    "tile_symmetries_en": true,
+    "complete_triples_en": true,
+    "survey_bounds_en": true,
+    "sequence_nonuniqueness_en": true,
+    "five_term_rule_en": true,
+    "dialogue_four_lines_en": true,
+    "three_line_poem_en": true,
+    "paired_improvement_en": true,
+    "price_contrast_en": true,
+    "art_agreement_contrast_en": true,
+    "palindrome_uk": true,
+    "rotation_wraparound_uk": true,
+    "tile_symmetries_uk": true,
+    "complete_triples_uk": true,
+    "survey_bounds_uk": true,
+    "sequence_nonuniqueness_uk": true,
+    "five_term_rule_uk": true,
+    "dialogue_four_lines_uk": true,
+    "three_line_poem_uk": true,
+    "paired_improvement_uk": true,
+    "price_contrast_uk": true,
+    "art_agreement_contrast_uk": true,
+    "expected_counts_tie": true,
+    "shared_property_amounts": true,
+    "unsubmitted_reservation": true,
+    "original_text_preserved": true
+  },
+  "negative": {
+    "missing_pair": "PASS rejected: addition cardinality",
+    "duplicate_prompt": "PASS rejected: output count or duplicate",
+    "repeated_language": "PASS rejected: bad pair vp26j-witness-risk",
+    "bad_link": "PASS rejected: bad link [\"unknown\",\"vp26j-witness-risk\"]",
+    "missing_contrast": "PASS rejected: bad contrast unknown",
+    "foreign_topic": "PASS rejected: invalid row vp26j-witness-risk-en",
+    "unknown_source": "PASS rejected: unresolved source unknown",
+    "generated_origin": "PASS rejected: invalid row vp26j-witness-risk-en",
+    "wrong_parent_size": "PASS rejected: parent cardinality"
+  },
+  "exhaustive_triples_sum_9": [
+    [
+      1,
+      2,
+      6
+    ],
+    [
+      1,
+      3,
+      5
+    ],
+    [
+      2,
+      3,
+      4
+    ]
+  ],
+  "exhaustive_triples_sum_5": [],
+  "deterministic": true,
+  "self_review": {
+    "changed_case_ids": 12,
+    "changed_language_rows": 24
+  },
+  "native_predecessor_evidence": {
+    "run_id": 49078423977,
+    "job_id": 150967700548,
+    "head": "ce17bce2010134c6c96cf220e2b304562dfd0276",
+    "conclusion": "success",
+    "executed_values_selections": [
+      {
+        "cases": 332,
+        "rows": 664
+      },
+      {
+        "cases": 214,
+        "rows": 428
+      },
+      {
+        "cases": 295,
+        "rows": 590
+      }
+    ],
+    "complexity_and_judgment_verifiers_executed": false
+  },
+  "limitations": [
+    "Exact deduplication and word trigrams do not establish semantic uniqueness.",
+    "Not independently human-reviewed or verified against private holdout.",
+    "No target tokenizer/mask or rights clearance, native training results, or admission established."
+  ]
+}

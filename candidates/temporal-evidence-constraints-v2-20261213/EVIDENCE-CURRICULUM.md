@@ -1,0 +1,15 @@
+# Derived evidence-certificate and prefix-state supervision (public TRAIN ONLY)
+
+Source: PR22 merge 327ce5cd925f24a383cecca2656e3ee9845e5511, four immutable train files (exact Git blobs in evidence-summary.json). No new questions, changed source examples, evaluation material, model training or pack admission. One record per bilingual semantic group; use only to construct alternative supervised targets, never concatenate metadata into ordinary prompts. Clause order is visible observations in the text followed by listed relations, NOT real-time frame arrival. Prefix 0 has no evidence. Counts enumerate compatible histories; they are not calibrated probabilities or an asserted generative prior. Unknown is a legitimate ambiguity label, not a missing annotation. All evidence consistent.
+
+Actual authoring V8: exact minimum sufficient clause count found by memoized set cover over alternative-answer worlds; independently checked against direct enumeration of every subset of size minimum-1 (monotonicity excludes all smaller sizes), certificate itself, and every prefix's complete answer counts. Four malformed fixture inputs refused. Node wrapper not separately executed; `node evidence-curriculum.mjs` emits full result to stdout, no file mutation. Original source hashes must be checked before use. Sidecar preserves group/contrast IDs and original source IDs.
+
+## Measured counts
+
+- 768 groups; 512 determined, 256 ambiguous. 101 determined despite multiple compatible histories.
+- Among determined answers: 23 sufficient from observations alone, 171 sufficient from relations alone (these categories can overlap); 320 require both evidence types. Minimum sufficient clauses total 1215 vs 2850 full clauses (unweighted across these 512 groups). One deterministic minimum certificate per known group, not all certificates. No finite determining subset for a final unknown label, by monotonicity.
+- Strict nonempty prefixes: 3116 answer positions, 693 determined and 2423 unknown; these are repeated, dependent supervision positions, not independent cases.
+
+## Scientific use
+
+Test final-label-only versus one sampled prefix label versus sparse prefix+final versus dense prefix supervision; preserve causal input restriction (no later clauses supplied for intermediate labels), compare equal target/exposure and compute budgets separately, report known-answer recall and inappropriate certainty on unknown, heldout new topology/longer windows, per-task worst cells, retention and cost. A curriculum based on minimal certificates may teach efficient inference, but feeding the chosen gold certificate into the prompt would leak answer-dependent information; use it only as a target/analysis, not a privileged input in matched evaluation. The sidecar's answer-count targets are exact symbolic supervision, not evidence of LLM learning or native execution. Keep v2 as a public train candidate, do not combine v1/PR23 or use public groups as independent eval. Exp owns intake; Vision primary owns media and native runs.

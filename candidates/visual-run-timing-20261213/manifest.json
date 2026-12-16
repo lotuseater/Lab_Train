@@ -1,0 +1,20 @@
+{
+  "schema": "visual-run-timing-v1",
+  "status": "candidate_train_only",
+  "source": "original synthetic pixels and targets, pixels.py:scene",
+  "generator_sha256": "374a44f22a62af2a236ece52812bd0fd1c80056d49429bf5060a7724404eacba",
+  "seed_rule": "61300200 + group suffix, 0..127 with 57 replaced by 129",
+  "excluded": {
+    "57": "disk and plus identical after rasterization"
+  },
+  "rights": "No imported assets. Redistribution license unspecified.",
+  "groups": 128,
+  "clips": 256,
+  "frames_per_clip": 24,
+  "side": 24,
+  "path": "train.jsonl",
+  "sha256": "82e84f72aade96d8a2656d4fc894373df43da73d16a6d01c34e1fa3437829d5a",
+  "bytes": 59469,
+  "prompt_en": "Count the frames in the first disk run, the intervening gap and the second disk run. Ignore plus signs.",
+  "prompt_uk": "Полічи кадри в першій появі диска, у проміжку між появами та в другій появі. Ігноруй знаки плюс."
+}
