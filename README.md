@@ -4,6 +4,10 @@ Version-controlled training data for the Learning Lab 27B (NewHope Qwen3.8-27B).
 holds the data that until now lived only in the Lab's MinIO store and on the pods, so nothing
 depends on a single pod.
 
+## reasoning-worked-v2 — worked reasoning solutions for the specialist (16 Dec 2026)
+
+34,696 training rows and 1,613 held-out rows. See `reasoning-worked-v2/README.md`.
+
 ## mixed-topic-27b — the multitopic education pack (pack-1210, 10 Dec 2026)
 
 The owner-topic education corpus for the 27B, across five topics:

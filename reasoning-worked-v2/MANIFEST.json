@@ -1,0 +1,103 @@
+{
+ "bank": "reasoning-worked-v2-1216",
+ "created": "2026-12-16T15:59:27Z",
+ "licence_evidence": {
+  "attribution": "GSM8K (openai/gsm8k, MIT), AQuA-RAT (deepmind/aqua_rat, Apache-2.0), FLDx2 (CC-BY-4.0); the rest is made by Lab programs or Lab-run generators"
+ },
+ "licences": {
+  "Apache-2.0": 7098,
+  "CC-BY-4.0": 8376,
+  "MIT": 7438,
+  "lab-generated": 13397
+ },
+ "receipt": {
+  "by_writer": {
+   "dev-select": {
+    "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 98,
+    "human:deepmind/aqua_rat": 98,
+    "human:openai/gsm8k": 97,
+    "program": 159,
+    "program:bayes-worked-prefix-1216-v1": 98,
+    "program:independent-symbolic-verifier-v1": 117,
+    "program:spatial-worked-prefix-1216-v1": 97,
+    "program:tariff-worked-prefix-1216-v1": 97,
+    "synthetic:codex-multitopic-1215": 339
+   },
+   "dev-unseen": {
+    "program": 110,
+    "program:independent-symbolic-verifier-v1": 62,
+    "synthetic:codex-multitopic-1215": 241
+   },
+   "train": {
+    "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8278,
+    "human:deepmind/aqua_rat": 7000,
+    "human:openai/gsm8k": 7341,
+    "program": 562,
+    "program:bayes-worked-prefix-1216-v1": 2500,
+    "program:independent-symbolic-verifier-v1": 504,
+    "program:spatial-worked-prefix-1216-v1": 4515,
+    "program:tariff-worked-prefix-1216-v1": 1989,
+    "synthetic:codex-multitopic-1215": 2007
+   }
+  },
+  "caps": {
+   "human:deepmind/aqua_rat": 7000,
+   "program:bayes-worked-prefix-1216-v1": 2500
+  },
+  "filters": {
+   "aqua": {
+    "kept_by_the_filter": 38501,
+    "read": 97467
+   },
+   "gsm8k": {
+    "kept_by_the_filter": 7438,
+    "read": 7473
+   }
+  },
+  "fresh_rows_dropped": {
+   "duplicate": 6835
+  },
+  "inputs": {
+   "aqua": "b9e0ee4d72661e3d00002553fb210938f50528b42cc72809fde18b8119c96778",
+   "gsm8k": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+   "v1": "b60386abeaf90486a5ca9775add7d78f682d5448a631d0923bab44fc00512e3b"
+  },
+  "lang": {
+   "en": 32029,
+   "uk": 2667
+  },
+  "rows": {
+   "dev-select": 1200,
+   "dev-unseen": 413,
+   "train": 34696
+  },
+  "seed": 20261216,
+  "train_templates": {
+   "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8278,
+   "human:deepmind/aqua_rat": 7000,
+   "human:openai/gsm8k": 7340,
+   "program": 14,
+   "program:bayes-worked-prefix-1216-v1": 2500,
+   "program:independent-symbolic-verifier-v1": 319,
+   "program:spatial-worked-prefix-1216-v1": 4498,
+   "program:tariff-worked-prefix-1216-v1": 1956,
+   "synthetic:codex-multitopic-1215": 52
+  }
+ },
+ "rows": 36309,
+ "sha256": {
+  "rows-00000.jsonl": "cd19de7f91143f42d21f6de512f2aab8dce60af1ef9c8ecd8cc57cdb96b6b335"
+ },
+ "version": "v2-20261216",
+ "writers": {
+  "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8376,
+  "human:deepmind/aqua_rat": 7098,
+  "human:openai/gsm8k": 7438,
+  "program": 831,
+  "program:bayes-worked-prefix-1216-v1": 2598,
+  "program:independent-symbolic-verifier-v1": 683,
+  "program:spatial-worked-prefix-1216-v1": 4612,
+  "program:tariff-worked-prefix-1216-v1": 2086,
+  "synthetic:codex-multitopic-1215": 2587
+ }
+}

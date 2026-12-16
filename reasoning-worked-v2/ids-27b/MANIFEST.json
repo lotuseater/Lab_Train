@@ -1,0 +1,122 @@
+{
+ "added_bank": null,
+ "answer_fraction": null,
+ "bank": {
+  "attribution": "GSM8K (openai/gsm8k, MIT), AQuA-RAT (deepmind/aqua_rat, Apache-2.0), FLDx2 (CC-BY-4.0); the rest is made by Lab programs or Lab-run generators",
+  "bank": "reasoning-worked-v2-1216",
+  "licences": {
+   "Apache-2.0": 7098,
+   "CC-BY-4.0": 8376,
+   "MIT": 7438,
+   "lab-generated": 13397
+  },
+  "manifest_sha256": "539f7e8a3ed1d14ce2d429bfa4032968d6f4c57c308f12e30ab0cb5bc212abcf",
+  "path": "bank",
+  "rows": 36309,
+  "version": "v2-20261216",
+  "writers": {
+   "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8376,
+   "human:deepmind/aqua_rat": 7098,
+   "human:openai/gsm8k": 7438,
+   "program": 831,
+   "program:bayes-worked-prefix-1216-v1": 2598,
+   "program:independent-symbolic-verifier-v1": 683,
+   "program:spatial-worked-prefix-1216-v1": 4612,
+   "program:tariff-worked-prefix-1216-v1": 2086,
+   "synthetic:codex-multitopic-1215": 2587
+  }
+ },
+ "dose": {
+  "answer_tokens_per_pass": 2299984,
+  "steps_per_pass": 3637,
+  "stream": {
+   "batch": 4,
+   "seq_len": 1024,
+   "share": 0.5
+  },
+  "train_rows_per_pass": 34696,
+  "train_tokens_per_pass": 7447849,
+  "unit": "unique problem, seen once per pass (ALT 2411.12498: one epoch of 100k)"
+ },
+ "files": {
+  "dev-select.jsonl": "c41b990e628882e92a410026093b7bd42b81d3f4e9dbb1175d8a521720f791d2",
+  "dev-unseen.jsonl": "eb70aabe26c78fc340b3581d95ee45dd95a2c90c198fd2919ce25f0e46b0c79a",
+  "train.jsonl": "48a2b204e5505396320b3fdaccbb60300084c697439eee116f5b25e3120426c9"
+ },
+ "made": "2026-12-16T15:59:43+0000",
+ "prompt_suffix": null,
+ "rules": {
+  "dev": 0,
+  "loss": "answer tokens only where n_prompt > 0",
+  "max_tokens": 1024,
+  "ood": [],
+  "seed": 20261216
+ },
+ "sealed_confirm": null,
+ "splits": {
+  "dev-select": {
+   "answer_tokens": 61858,
+   "dropped_long": 0,
+   "max_tokens": 754,
+   "prompt_tokens": 116029,
+   "rows": 1200,
+   "writers": {
+    "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 98,
+    "human:deepmind/aqua_rat": 98,
+    "human:openai/gsm8k": 97,
+    "program": 159,
+    "program:bayes-worked-prefix-1216-v1": 98,
+    "program:independent-symbolic-verifier-v1": 117,
+    "program:spatial-worked-prefix-1216-v1": 97,
+    "program:tariff-worked-prefix-1216-v1": 97,
+    "synthetic:codex-multitopic-1215": 339
+   }
+  },
+  "dev-unseen": {
+   "answer_tokens": 15169,
+   "dropped_long": 0,
+   "max_tokens": 115,
+   "prompt_tokens": 14571,
+   "rows": 413,
+   "writers": {
+    "program": 110,
+    "program:independent-symbolic-verifier-v1": 62,
+    "synthetic:codex-multitopic-1215": 241
+   }
+  },
+  "train": {
+   "answer_tokens": 2299984,
+   "dropped_long": 0,
+   "max_tokens": 905,
+   "prompt_tokens": 5113169,
+   "rows": 34696,
+   "writers": {
+    "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8278,
+    "human:deepmind/aqua_rat": 7000,
+    "human:openai/gsm8k": 7341,
+    "program": 562,
+    "program:bayes-worked-prefix-1216-v1": 2500,
+    "program:independent-symbolic-verifier-v1": 504,
+    "program:spatial-worked-prefix-1216-v1": 4515,
+    "program:tariff-worked-prefix-1216-v1": 1989,
+    "synthetic:codex-multitopic-1215": 2007
+   }
+  }
+ },
+ "tokenizer": {
+  "path": "/home/jovyan/lab-hub/data/tokenizers/qwen3.8-27b-37561816/tokenizer.json",
+  "sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+ },
+ "tool": "glue-net bank_ids.py",
+ "writers": {
+  "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8376,
+  "human:deepmind/aqua_rat": 7098,
+  "human:openai/gsm8k": 7438,
+  "program": 831,
+  "program:bayes-worked-prefix-1216-v1": 2598,
+  "program:independent-symbolic-verifier-v1": 683,
+  "program:spatial-worked-prefix-1216-v1": 4612,
+  "program:tariff-worked-prefix-1216-v1": 2086,
+  "synthetic:codex-multitopic-1215": 2587
+ }
+}
