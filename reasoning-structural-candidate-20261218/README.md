@@ -6,7 +6,7 @@ Original synthetic worked examples for the reasoning specialist. This does not c
 | --- | ---: | ---: | ---: |
 | Probability: copied versus independent evidence, mixtures of the two, and serial relay; prediction and posterior | 432 / 48 | 6,912 | 768 |
 | Logic: removing a rule, with or without another constraint preserving the conclusion; chains, branches and redundant links | 168 / 84 | 10,752 | 5,376 |
-| **Total** | **200 / 44** | **5,888** | **2,048** |
+| **Total** | **600 / 132** | **17,664** | **6,144** |
 
 Each split is 50% English and 50% Ukrainian. Labels, premise order, and switch names augment the problems; they do not create independent worlds. Both renderings and matched edits stay in the same group and split. Each logic pair has the same premise count and only the last added constraint differs, although presentation may reverse. It has the same correct initial conclusion but a different conclusion after rule withdrawal. Both possible initial states occur in both splits. Logic holds out three recipe families (alternating, branch parity and loop parity); the probability development set only holds out numeric tuples, not entire provenance structures. This is three times the rows and group counts of the first PR revision, separately for each topic and split. The original 7,936 rows were retained byte-for-byte as canonical JSON records with unchanged split assignments. The public development files are not a blind benchmark. Neither generator establishes broad reasoning coverage.
 
