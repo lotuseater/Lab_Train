@@ -1,0 +1,34 @@
+{
+  "audit": "structural-reasoning-v1",
+  "exports": {
+    "public_dev": {
+      "rows": 2048,
+      "sha256": "6e8f0ae39a4e6dc05ed9b12349a8735c8cd172656967c02c5956b1c6ea69f1cd"
+    },
+    "train_candidate": {
+      "rows": 5888,
+      "sha256": "c86cb54225b63c2b68a172ea148138f2200123024d6bfc7531abe985f112597c"
+    }
+  },
+  "families": {
+    "logic": {
+      "groups": 84,
+      "raw_sha256": "a2f146c02756e834f422595e8a53821e93c2ae381c5805be586dd142fa8ce332",
+      "rows": 5376,
+      "splits": {
+        "public_dev": 1792,
+        "train_candidate": 3584
+      }
+    },
+    "probability": {
+      "groups": 160,
+      "raw_sha256": "1c9db4fc4e9bf80432d57bf305b5fa0af86d2e1c5298b2715027748baa49a259",
+      "rows": 2560,
+      "splits": {
+        "public_dev": 256,
+        "train_candidate": 2304
+      }
+    }
+  },
+  "historical_exact_overlap": "not_checked"
+}
