@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic bilingual worked provenance candidate, JSONL on stdout."""
 import itertools
+from expansion import expansion_rows
 import json
 from fractions import Fraction as F
 
@@ -64,7 +65,7 @@ def make_rows():
                        order=int(reorder), split="public_dev" if (p, s) in {(2, 7), (3, 8), (6, 6), (7, 9)} else "train_candidate")
 
 def main():
-    for row in make_rows():
+    for row in itertools.chain(make_rows(), expansion_rows()):
         print(json.dumps(row, ensure_ascii=False, sort_keys=True))
 
 if __name__ == "__main__":
