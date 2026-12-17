@@ -13,17 +13,34 @@ import unicodedata
 HERE = Path(__file__).resolve().parent
 FAMILIES = ("logic", "probability")
 SPLITS = ("train_candidate", "public_dev")
+V2_ROWS = 36309
+V2_SHA256 = "cd19de7f91143f42d21f6de512f2aab8dce60af1ef9c8ecd8cc57cdb96b6b335"
 EXPECTED = {"logic": (16128, 252, 10752, 5376), "probability": (7680, 480, 6912, 768)}
 
 def normal(prompt):
     return " ".join(unicodedata.normalize("NFKC", prompt).casefold().split())
 
-def parse_original(path):
+def audit_original(path, prompts, expected_sha=V2_SHA256, expected_rows=V2_ROWS):
+    """Hash the actual uncompressed bytes inspected; refuse an empty or wrong bank."""
     open_file = gzip.open if path.suffix == ".gz" else open
-    with open_file(path, "rt", encoding="utf-8") as f:
+    h = hashlib.sha256()
+    rows = overlap = 0
+    with open_file(path, "rb") as f:
         for line in f:
+            h.update(line)
             row = json.loads(line)
-            yield normal(row["prompt"])
+            prompt = normal(row["prompt"])
+            if not prompt:
+                raise ValueError("Pinned original bank contains an empty prompt")
+            rows += 1
+            overlap += prompt in prompts
+    if rows != expected_rows or h.hexdigest() != expected_sha:
+        raise ValueError(f"Wrong original bank: expected {expected_rows} rows and SHA-256 {expected_sha}; "
+                         f"read {rows} rows and SHA-256 {h.hexdigest()}")
+    if overlap:
+        raise ValueError(f"{overlap} exact-normalized conflicts with the pinned original bank")
+    return {"rows": rows, "uncompressed_sha256": h.hexdigest()}
+
 
 def run(out, original):
     combined = {s: [] for s in SPLITS}
@@ -71,18 +88,18 @@ def run(out, original):
             assert not (structures[SPLITS[0]] & structures[SPLITS[1]])
         stats[family] = dict(rows=len(rows), groups=len(groups), splits=dict(counts),
                              raw_sha256=hashlib.sha256(raw).hexdigest())
-    if original is not None:
-        overlap = sum(p in prompts for p in parse_original(original))
-        if overlap:
-            raise ValueError(f"{overlap} exact-normalized conflicts with the pinned original bank")
+    original_receipt = audit_original(original, prompts) if original is not None else None
     exports = {}
     for split, rows in combined.items():
         data = "".join(json.dumps(r, ensure_ascii=False,sort_keys=True)+"\n" for r in rows).encode("utf-8")
         exports[split] = {"rows": len(rows), "sha256": hashlib.sha256(data).hexdigest()}
         if out:
             (out / f"{split}.jsonl").write_bytes(data)
-    return dict(audit="structural-reasoning-v1", families=stats, exports=exports,
-                historical_exact_overlap="zero" if original else "not_checked")
+    result = dict(audit="structural-reasoning-v1", families=stats, exports=exports,
+                  historical_exact_overlap="zero" if original_receipt else "not_checked")
+    if original_receipt:
+        result["original_bank"] = original_receipt
+    return result
 
 if __name__ == "__main__":
     if not __debug__:
