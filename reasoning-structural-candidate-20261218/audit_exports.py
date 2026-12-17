@@ -13,7 +13,7 @@ import unicodedata
 HERE = Path(__file__).resolve().parent
 FAMILIES = ("logic", "probability")
 SPLITS = ("train_candidate", "public_dev")
-EXPECTED = {"logic": (5376, 84, 3584, 1792), "probability": (2560, 160, 2304, 256)}
+EXPECTED = {"logic": (16128, 252, 10752, 5376), "probability": (7680, 480, 6912, 768)}
 
 def normal(prompt):
     return " ".join(unicodedata.normalize("NFKC", prompt).casefold().split())
