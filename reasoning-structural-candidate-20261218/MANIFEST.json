@@ -2,31 +2,31 @@
   "audit": "structural-reasoning-v1",
   "exports": {
     "public_dev": {
-      "rows": 2048,
-      "sha256": "6e8f0ae39a4e6dc05ed9b12349a8735c8cd172656967c02c5956b1c6ea69f1cd"
+      "rows": 6144,
+      "sha256": "4bec3513430c1ea7418c2b0534ac1fbe66db47c5dcd474de9868ca67bd4a2cc4"
     },
     "train_candidate": {
-      "rows": 5888,
-      "sha256": "c86cb54225b63c2b68a172ea148138f2200123024d6bfc7531abe985f112597c"
+      "rows": 17664,
+      "sha256": "13766176e94dca7c98f7aa020a9ac2eeabba8527be02f52230d2532e28d4aa2f"
     }
   },
   "families": {
     "logic": {
-      "groups": 84,
-      "raw_sha256": "a2f146c02756e834f422595e8a53821e93c2ae381c5805be586dd142fa8ce332",
-      "rows": 5376,
+      "groups": 252,
+      "raw_sha256": "94f2168e9dcb2a4bb668874bdfaf45538390bfe4c258695a4954e62ba5583cec",
+      "rows": 16128,
       "splits": {
-        "public_dev": 1792,
-        "train_candidate": 3584
+        "public_dev": 5376,
+        "train_candidate": 10752
       }
     },
     "probability": {
-      "groups": 160,
-      "raw_sha256": "1c9db4fc4e9bf80432d57bf305b5fa0af86d2e1c5298b2715027748baa49a259",
-      "rows": 2560,
+      "groups": 480,
+      "raw_sha256": "38fe0c19fc5277dfd1f851bb9866f846ef3ea3493f8012cb0f47fef1189dd830",
+      "rows": 7680,
       "splits": {
-        "public_dev": 256,
-        "train_candidate": 2304
+        "public_dev": 768,
+        "train_candidate": 6912
       }
     }
   },
