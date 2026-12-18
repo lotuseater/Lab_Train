@@ -1,0 +1,47 @@
+{
+  "admission": "review_candidate_only",
+  "retained_train_rows": 1536,
+  "added_train_rows": 4608,
+  "added_train_groups": 576,
+  "combined_train_rows": 6144,
+  "combined_train_groups": 768,
+  "public_dev_rows": 512,
+  "public_dev_sha256": "3ad108e2236974a774d34320bea9dee8af937063a0e73e8ad4c0c0b22d4ec8f5",
+  "retained_train_sha256": "034223504ca18e5156cb2bef53d6ff475da9bf09910afbbd51d2c8f097742e59",
+  "added_sha256": "ba2314d550237a8132c729089e9b487b8b5a5514c7e63b084fb43ffc093bfe62",
+  "combined_train_sha256": "fd6e0c54c867aaff5b0c0f41c0b78f409061203e31088c545181dd58605a51cf",
+  "coverage": {
+    "shared-reference": {
+      "groups": 144,
+      "rows": 1152,
+      "english": 576,
+      "ukrainian": 576,
+      "pinned_after_rows": 0,
+      "free_after_rows": 1152
+    },
+    "and-or-gates": {
+      "groups": 144,
+      "rows": 1152,
+      "english": 576,
+      "ukrainian": 576,
+      "pinned_after_rows": 576,
+      "free_after_rows": 576
+    },
+    "mixture-of-sources": {
+      "groups": 144,
+      "rows": 1152,
+      "english": 576,
+      "ukrainian": 576,
+      "decisive_posterior_changed": 288,
+      "decisive_posterior_unchanged": 288
+    },
+    "informative-nonrecording": {
+      "groups": 144,
+      "rows": 1152,
+      "english": 576,
+      "ukrainian": 576,
+      "decisive_posterior_changed": 576,
+      "decisive_posterior_unchanged": 0
+    }
+  }
+}
