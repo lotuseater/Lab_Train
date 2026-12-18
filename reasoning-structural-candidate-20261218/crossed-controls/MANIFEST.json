@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "admission": "review_candidate_only",
+  "groups": {
+    "logic/train_candidate": 96,
+    "logic/crossed_public_dev": 32,
+    "probability/train_candidate": 96,
+    "probability/crossed_public_dev": 32
+  },
+  "cue_only_max_exact_rows": {
+    "logic/train_candidate": 384,
+    "logic/crossed_public_dev": 128,
+    "probability/train_candidate": 384,
+    "probability/crossed_public_dev": 128
+  },
+  "files": {
+    "train.jsonl": {
+      "rows": 1536,
+      "sha256": "034223504ca18e5156cb2bef53d6ff475da9bf09910afbbd51d2c8f097742e59"
+    },
+    "public-dev.jsonl": {
+      "rows": 512,
+      "sha256": "3ad108e2236974a774d34320bea9dee8af937063a0e73e8ad4c0c0b22d4ec8f5"
+    }
+  }
+}
