@@ -98,19 +98,23 @@ def translate(row, dx, dy):
     return ticks, moved, target
 
 
-def select(previews, policy):
+def select(previews, policy, frames=None):
     """Exercise the same cooperative read callback used by frame_budget."""
-    reads = []
+    reads, full_reads = [], []
 
     def read(index):
         if type(index) is not int or not 0 <= index < 18:
             raise ValueError("invalid frame index")
         if index not in reads:
             reads.append(index)
+            if frames is not None:
+                full_reads.append(frames[index])
 
     indices = tuple(policy(previews)(18, read))
     if len(indices) != 2 or len(set(indices)) != 2 or set(indices) != set(reads):
         raise ValueError("selector must read and save exactly two unique frames")
+    if frames is not None and len(full_reads) != 2:
+        raise ValueError("selector exceeded the two-full-frame budget")
     return indices
 
 
@@ -119,7 +123,7 @@ def evaluate(row, policy):
     previews = tuple(precise_xy(frame) for frame in frames)
     if len(previews) != 18 or any(len(preview) != 16 for preview in previews):
         raise AssertionError("preview budget changed")
-    selected = select(previews, policy)
+    selected = select(previews, policy, frames)
     return set(ticks).issubset(selected)
 
 
