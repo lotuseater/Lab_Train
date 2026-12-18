@@ -53,3 +53,16 @@ model textured appearance, partial visibility, real cameras or real video.
 This public material cannot serve as blind evaluation data and supports no VLM
 or general tracking claim. External overlap has not been cleared. No imported
 assets are present; no separate redistribution license is granted here.
+
+## Offline metric audit
+
+Run `python3 evaluate_sets.py predictions.jsonl` from this directory.
+Each prediction is an object with an opaque matching `id` and a nonempty
+`labels` array, e.g. `["bounce","pass"]`. The ID is join metadata, not
+model input (it encodes the latent variant). Only the input field may reach
+the model. The evaluator runs after prediction and never invokes a model.
+Coverage means gold set is a subset of the prediction; exact means equality.
+False singleton uses ambiguous rows as denominator; correct singleton uses
+identifiable rows; joint group requires all three exact matches. Counts,
+denominators and rates are returned. Run `python3 -m unittest test_evaluate_sets -v`.
+These are training-data metric controls, not blind evaluation or model results.
