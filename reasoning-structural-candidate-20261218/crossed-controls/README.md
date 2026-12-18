@@ -2,6 +2,30 @@
 
 Follow-up to [PR #99](https://github.com/lotuseater/Lab_Train/pull/99) and [shortcut audit #440](https://github.com/lotuseater/probabilistic-learning-lab/issues/440#issuecomment-7823301322). The old labels are not implicated. The old public dev set is still useful for comparability, but it cannot be the sole evidence of reasoning. Keep its scores separate. No changes to the original data, sealed banks, samplers, or training admission.
 
+## Train-only expansion (v2, current recommendation for review)
+
+This opt-in export raises the training candidate from **1,536 to 6,144 rows** and from **192 to 768 groups**, retaining every v1 training record byte-for-byte. The 512-row crossed public dev is **byte-identical**, not enlarged or moved into training. Use the v2 training file **instead of** (not in addition to) v1. The tables and commands below under the original v1 headings remain for reproducing its audit and test.
+
+Four new mechanisms, each with 144 groups / 1,152 bilingual rows:
+
+- **Shared reference:** after withdrawing an observation, both outputs can share an unfixed source or only one can depend on it. Score ordered pairs, not merely each output's marginal possibilities.
+- **AND/OR under retraction:** which connective pins the answer depends on the unchanged input. The worked set has 576 fixed and 576 free post-withdrawal rows; a single connective word cannot determine the label.
+- **Partial copying:** both agreeing and disagreeing signals. When the signs disagree, the fresh-route factor changes both likelihoods but cancels from the posterior. Exactly half of the 576 decisive pairs in this family preserve the posterior while changing both likelihoods.
+- **Informative nonrecording:** condition on why a reading was not logged and sum over both unseen signs. Missing is not negative. All 576 decisive pairs in this family change the posterior.
+
+Each group again crosses an answer-relevant edit and a distractor in English and Ukrainian. Closed-form calculations match independent exhaustive Boolean-state or finite probability enumeration. The check rejects a duplicated prompt and a corrupted quartet; replay matched byte for byte. The 6,144 training prompts have zero exact normalized matches against the 23,808 pinned #99 records. This is neither a semantic overlap guarantee nor verification against private/older v2 banks. Worked examples were sampled by the author; independent bilingual review and a blind mechanism-level evaluation remain necessary. The unchanged public test measures the original two mechanisms, not generalization on these four. No model has been run.
+
+```sh
+node crossed.cjs export /tmp/crossed-v1
+node expand-train.cjs check /tmp/crossed-v1 | cmp - EXPANSION.json
+node expand-train.cjs export /tmp/crossed-v1 /tmp/crossed-v2   # both directories must be new before their respective exports
+cmp /tmp/crossed-v1/public-dev.jsonl /tmp/crossed-v2/public-dev.jsonl
+```
+
+The expanded export is built from the exact pinned v1 inputs. Keep group and control metadata out of the model. For the next measured training comparison, match the number of supervised tokens and report retained skills as well as quartet scores.
+
+## Original v1: crossed diagnostics
+
 ## What changed
 
 | Task | Edit that changes the answer | Edit that must leave the answer unchanged | Train groups / rows | Public-dev groups / rows |
