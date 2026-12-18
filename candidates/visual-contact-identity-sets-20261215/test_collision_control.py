@@ -14,8 +14,13 @@ class PairedPreviewCollisionTests(unittest.TestCase):
         self.assertEqual(len(previews[0]), 18)
         self.assertTrue(all(len(frame) == 16 for frame in previews[0]))
         self.assertEqual(previews[0], previews[1])
-        self.assertEqual(previews[0][4], previews[0][5])
-        self.assertEqual(previews[0][12], previews[0][13])
+        self.assertTrue(set(PAIR_A).isdisjoint(PAIR_B))
+        candidate_indices = set(PAIR_A + PAIR_B)
+        for index in set(range(18)) - candidate_indices:
+            self.assertEqual(rows[0][1][index], rows[1][1][index])
+        for index in candidate_indices:
+            self.assertNotEqual(rows[0][1][index], rows[1][1][index])
+            self.assertEqual(previews[0][index], previews[1][index])
 
     def test_collision_survives_grouping_but_labels_differ(self):
         from generator import components
@@ -31,6 +36,7 @@ class PairedPreviewCollisionTests(unittest.TestCase):
         tied = result["preview_only_tiebreak"]
         self.assertEqual((frozen["read_count"], frozen["saved_count"]), (4, 4))
         self.assertEqual((tied["read_count"], tied["saved_count"]), (4, 4))
+        self.assertEqual(frozen["both_saved"], 0)
         self.assertEqual(frozen["saved_indices_ceiling"], 1)
         self.assertEqual(tied["both_saved"], 1)
         self.assertEqual(tied["saved_indices_ceiling"], 1)

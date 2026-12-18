@@ -50,11 +50,8 @@ def run_control():
     if (len(components(CONNECTED)), len(components(SPLIT))) != (2, 3):
         raise AssertionError("ground-truth component labels changed")
 
-    # The unchanged #116 policy is evaluated against the same immutable previews.
     frozen = evaluate_read(rows, boundary_policy(previews[0]), budget=2)
-    # This tie-break can select either indistinguishable target pair, never both.
     tied = evaluate_read(rows, first_equal_preview_pair(previews[0]), budget=2)
-    # The oracle is intentionally label-aware and is evaluated separately per row.
     oracle_runs = [
         evaluate_read([row], fixed_read(row[0]), budget=2) for row in rows
     ]
@@ -66,6 +63,8 @@ def run_control():
     for result in (frozen, tied):
         if result["read_count"] != 4 or result["saved_count"] != 4:
             raise AssertionError("each clip must make exactly two reads and save two frames")
+    if frozen["both_saved"] != 0:
+        raise AssertionError("the unchanged policy's existing fallback should miss both targets")
     if frozen["saved_indices_ceiling"] != 1:
         raise AssertionError("preview-only selected-index ceiling must be 1/2")
     if tied["both_saved"] != 1:
