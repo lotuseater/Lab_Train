@@ -1,7 +1,7 @@
 import unittest
 
 from boundary_xy import (
-    _groups, adapt_precise_policy, boundary_policy, clips, evaluate,
+    _groups, adapt_precise_policy, boundary_policy, clips,
     precise_xy, report, select,
 )
 
@@ -65,7 +65,7 @@ class BoundarySelectorTests(unittest.TestCase):
                              if (dx, dy, method) == (0, 0, "new") and got), 432)
         row = next(iter(clips()))
         previews = tuple(precise_xy(frame) for frame in row[1])
-        self.assertEqual(select(previews, adapt_precise_policy),
+        self.assertEqual(select(previews, boundary_policy),
                          select(previews, adapt_precise_policy))
 
 
