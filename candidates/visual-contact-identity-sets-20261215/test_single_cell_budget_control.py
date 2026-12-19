@@ -1,6 +1,8 @@
 import unittest
 
-from single_cell_budget_control import GEOMETRY_A, GEOMETRY_B, PLACEMENTS, make_rows, run_control
+from single_cell_budget_control import (
+    GEOMETRY_A, GEOMETRY_B, UNKNOWN_GEOMETRY, PLACEMENTS, make_rows, run_control,
+)
 
 
 class SingleCellBudgetControlTests(unittest.TestCase):
@@ -65,6 +67,40 @@ class SingleCellBudgetControlTests(unittest.TestCase):
                 stats = evaluate_read([row], adaptive_trial_policy(previews, budget), budget)
                 self.assertLessEqual(stats["read_count"], budget)
                 self.assertEqual(stats["saved_count"], 2)
+
+    def test_early_stop_matrix_and_per_clip_reads(self):
+        early = run_control()["adaptive_early_stop"]
+        self.assertEqual(early["reads_per_clip"], [2, 3, 2, 3])
+        self.assertEqual((early["total"], early["read_count"], early["saved_count"],
+                          early["both_read"], early["both_saved"]),
+                         (4, 10, 8, 4, 4))
+        self.assertEqual(early["template_scope"], "known exact synthetic geometry only")
+
+    def test_early_stop_unknown_first_geometry_abstains(self):
+        from frame_budget import evaluate_read
+        from edge_xy_control import edge_xy
+        from single_cell_budget_control import adaptive_early_stop_policy
+        target, frames, _ = make_rows()[0]
+        altered = list(frames)
+        altered[2] = UNKNOWN_GEOMETRY
+        row = (target, tuple(altered), target)
+        previews = tuple(map(edge_xy, row[1]))
+        stats = evaluate_read([row], adaptive_early_stop_policy(previews), budget=3)
+        self.assertEqual((stats["read_count"], stats["saved_count"],
+                          stats["both_read"], stats["both_saved"]), (1, 1, 0, 0))
+
+    def test_early_stop_unknown_second_geometry_abstains(self):
+        from frame_budget import evaluate_read
+        from edge_xy_control import edge_xy
+        from single_cell_budget_control import adaptive_early_stop_policy
+        target, frames, _ = make_rows()[1]  # first pair is B; second pair is A
+        altered = list(frames)
+        altered[10] = UNKNOWN_GEOMETRY
+        row = (target, tuple(altered), target)
+        previews = tuple(map(edge_xy, row[1]))
+        stats = evaluate_read([row], adaptive_early_stop_policy(previews), budget=3)
+        self.assertEqual((stats["read_count"], stats["saved_count"],
+                          stats["both_read"], stats["both_saved"]), (2, 2, 0, 0))
 
 
 if __name__ == "__main__":
