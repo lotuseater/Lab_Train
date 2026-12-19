@@ -64,5 +64,23 @@ class FalseSecondHalfConfirmationTests(unittest.TestCase):
         self.assertTrue(report["matrix"]["all_triplet_full_edge_xy_sequences_equal"])
 
 
+    def test_verifier_abstains_when_both_pairs_confirm_or_neither_does(self):
+        entry = make_rows(*SHIFTS[0], 0)[0]
+        frames = list(entry["row"][1])
+        pair_a, pair_b = PLACEMENTS[0]
+        # Turn the decoy's second half into A, creating two AA candidates.
+        frames[pair_b[1]] = frames[pair_b[0]]
+        previews = tuple(map(edge_xy, frames))
+        selector = _verified_pair_policy(previews)
+        read_indices = []
+
+        def read(index):
+            read_indices.append(index)
+            return frames[index]
+
+        self.assertEqual(selector(18, read), ())
+        self.assertEqual(read_indices, [pair_a[0], pair_a[1], pair_b[0], pair_b[1]])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
