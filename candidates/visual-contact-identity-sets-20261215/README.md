@@ -1,55 +1,28 @@
-# Visual contact identity sets v1
+# FFmpeg emitted-frame benchmark
 
-This is an original synthetic **training candidate** for preserving ambiguity
-when two same-colour objects merge into one visible component. It contains no
-imported media, model output, private result or blind evaluation item. Pin the
-folder's repository commit and verify every byte before use. Selection and
-training admission remain with the existing data owner.
+An offline systems benchmark, separate from the synthetic identity-set training data and prior synthetic read-count controls. No model, GPU, remote runner, real footage, or committed media binaries.
 
-## Payload and task
+## Run
 
-`train.jsonl` contains 480 unique 18 × 32 × 32 binary pixel sequences. Decode
-`input.pixels` with strict base64 then zlib into row-major uint8 values. The
-actor called A is the left object in the first frame. Predict the sorted set of
-identity transitions consistent with the visible sequence: `bounce`, `pass`,
-or both. Only `input` belongs in the model input; `target` is supervision and
-`audit` is provenance. In particular, never feed cue family, contact duration,
-phase, placement or latent variant to a pixel model.
-
-The grid uses contact lengths 1, 3, 5 and 7, five horizontal phases and eight
-vertical placements. In 160 symmetric rows, pass and bounce have byte-identical
-pixels, so the two latent counterfactuals are collapsed into one row whose
-acceptable set contains both labels. In 320 size-cued rows, the initially left
-actor has a smaller visible radius, so the two continuations differ in pixels
-and receive singleton sets. There are no duplicate pixel sequences and no
-identical input with contradictory top-1 targets.
-
-The corresponding independent diagnostic and scientific limits are in
-`lotuseater/probabilistic-learning-lab` PR #786, ordinary merge
-`830b188635bc16378bb1dfccea4ee89e57058940`. This candidate does not turn that
-practical adoption decision into a registered verdict.
-
-## Verify and use
-
-Run with Python 3.12 and no third-party dependencies:
+Requires Python 3 and FFmpeg/ffprobe; FFmpeg must include libx264.
 
 ```sh
-python3 generator.py
 python3 -m unittest -v
+python3 benchmark_ffmpeg_frames.py --output ffmpeg_frame_benchmark.json
 ```
 
-For a classifier, use a set-valued loss or explicit set serialization; do not
-arbitrarily choose one symmetric latent label. Keep all rows sharing `group`
-together in any split. Phase and placement are transformations of the same
-small renderer family, not independent scene programs. Any evaluation must use
-untouched renderer families and should report set coverage, mean set size,
-abstention coverage and selective accuracy as well as forced top-1 accuracy.
+The script creates a temporary 180-frame `testsrc2` source at 320x240/30 fps and lossless H.264 encodes (`-qp 0`) with GOP 1 and GOP 60, no B-frames, and one encoder thread. Temporary media is deleted after the run. Exact commands are constructed in the script. Missing FFmpeg/ffprobe or unavailable libx264 yields an explicit `status: unavailable` record; missing executables exit successfully, failed operations exit nonzero.
 
-## Limits and rights
+## Measurement contract
 
-The renderer contains only deterministic disks, binary pixels and exact
-connected components. It supplies actor identity by construction and does not
-model textured appearance, partial visibility, real cameras or real video.
-This public material cannot serve as blind evaluation data and supports no VLM
-or general tracking claim. External overlap has not been cleared. No imported
-assets are present; no separate redistribution license is granted here.
+Indices are zero-based decoded presentation order. Both complete 180-frame decodes must match at every frame SHA-256 and PTS. Each requested frame is then checked against that full-decode reference by hash and PTS.
+
+For both near (73,74) and far (73,149) requests, compare sequential full decode, one separate accurate seek/process per requested frame, and one grouped seek to the first index emitting the contiguous span through the last index. Intermediate frames count as emitted even when unrequested.
+
+JSON separates `requested_frames`, `emitted_frames`, and `requested_frames_found`, plus decoder-output events, seeks, processes, and elapsed wall time. `decoder_output_events` counts FFmpeg `-debug_ts` records matching `decoder ->`, including buffered outputs visible at that logging boundary. It is not an internal codec-operation or bytes-read count; exact counts vary by FFmpeg version/build and are not portable constants. Preview-build cost is `not_measured` because the benchmark starts from an already encoded clip.
+
+Grouped seek is accepted only if every requested frame's hash and PTS match the full-decode reference. Distant requests may cause many unrequested intermediate frames to be emitted, so grouping is not automatically cheaper.
+
+## Tests and limits
+
+Dependency-free tests cover exact, wrong, missing, out-of-range, and wrong-PTS frame results. End-to-end checks cover complete cross-encode parity and requested-frame hash/PTS equality. This synthetic clip is only a decoder/seek accounting control; it makes no claim about model quality, tracking accuracy, real video, other codecs, or every FFmpeg build.
