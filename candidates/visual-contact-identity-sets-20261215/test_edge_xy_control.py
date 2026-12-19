@@ -68,5 +68,43 @@ class EdgeXYControlTests(unittest.TestCase):
             self.assertEqual((result[key]["read_count"], result[key]["saved_count"]), (4, 4))
 
 
+    def test_temporal_and_spatiotemporal_selector_controls(self):
+        from edge_xy_control import (
+            adjacent_distractor_rows, edge_policy, temporal_adjacency_policy,
+            spatiotemporal_policy, _evaluate_selector,
+        )
+        for same_cell in (False, True):
+            rows = adjacent_distractor_rows(same_cell)
+            self.assertEqual(len(rows), 8)
+            for i in range(0, len(rows), 2):
+                self.assertNotEqual(rows[i][0], rows[i + 1][0])
+                self.assertEqual(rows[i][1][0], rows[i + 1][1][0])
+                self.assertEqual(rows[i][1][1], rows[i + 1][1][1])
+            for policy in (edge_policy, temporal_adjacency_policy, spatiotemporal_policy):
+                stats = _evaluate_selector(rows, policy)
+                self.assertEqual((stats["total"], stats["read_count"], stats["saved_count"]),
+                                 (8, 16, 16))
+
+    def test_spatiotemporal_selector_rejects_different_cell_decoys(self):
+        from edge_xy_control import (
+            adjacent_distractor_rows, edge_policy, temporal_adjacency_policy,
+            spatiotemporal_policy, _evaluate_selector,
+        )
+        rows = adjacent_distractor_rows(False)
+        frozen = _evaluate_selector(rows, edge_policy)
+        temporal = _evaluate_selector(rows, temporal_adjacency_policy)
+        spatial = _evaluate_selector(rows, spatiotemporal_policy)
+        self.assertEqual(frozen["both_saved"], 0)
+        self.assertEqual(temporal["both_saved"], 0)
+        self.assertEqual(spatial["both_saved"], 8)
+
+    def test_same_cell_decoys_force_tie_not_false_confidence(self):
+        from edge_xy_control import adjacent_distractor_rows, _evaluate_selector, spatiotemporal_policy
+        stats = _evaluate_selector(adjacent_distractor_rows(True), spatiotemporal_policy)
+        self.assertEqual(stats["both_saved"], 0)
+        self.assertEqual(stats["read_count"], 16)
+        self.assertEqual(stats["saved_count"], 16)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
