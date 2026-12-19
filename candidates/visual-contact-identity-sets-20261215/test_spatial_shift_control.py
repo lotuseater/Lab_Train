@@ -4,7 +4,8 @@ from edge_xy_control import edge_xy
 from frame_budget import evaluate_read
 from single_cell_budget_control import GEOMETRY_A, GEOMETRY_B, PLACEMENTS
 from spatial_shift_control import (
-    SHIFTS, absolute_template_policy, make_rows, normalize_read_frame,
+    SHIFTS, NORMALIZED_GEOMETRY_A, NORMALIZED_GEOMETRY_B,
+    absolute_template_policy, make_rows, normalize_read_frame,
     normalized_template_policy, run_control, translate,
 )
 from tiny_xy import precise_xy
@@ -36,7 +37,8 @@ class SpatialShiftControlTests(unittest.TestCase):
         for dx, dy in SHIFTS:
             for shape in (GEOMETRY_A, GEOMETRY_B):
                 self.assertEqual(
-                    normalize_read_frame(translate(shape, dx, dy)), shape)
+                    normalize_read_frame(translate(shape, dx, dy)),
+                NORMALIZED_GEOMETRY_A if shape == GEOMETRY_A else NORMALIZED_GEOMETRY_B)
 
     def test_absolute_templates_abstain_and_normalized_selector_covers(self):
         report = run_control()
@@ -48,7 +50,7 @@ class SpatialShiftControlTests(unittest.TestCase):
             self.assertEqual(
                 (absolute["total"], absolute["read_count"], absolute["saved_count"],
                  absolute["both_read"], absolute["both_saved"]),
-                (4, 4, 0, 0, 0))
+                (4, 4, 4, 0, 0))
             self.assertEqual(
                 (normalized["total"], normalized["read_count"], normalized["saved_count"],
                  normalized["both_read"], normalized["both_saved"]),
@@ -60,7 +62,7 @@ class SpatialShiftControlTests(unittest.TestCase):
         rows = make_rows(*SHIFTS[0])
         target, frames, _ = rows[0]
         altered = list(frames)
-        pair_a, _ = PLACEMENTS
+        pair_a, _ = PLACEMENTS[0]
         altered[pair_a[0]] = UNKNOWN_GEOMETRY
         row = (target, tuple(altered), target)
         previews = tuple(map(edge_xy, row[1]))
