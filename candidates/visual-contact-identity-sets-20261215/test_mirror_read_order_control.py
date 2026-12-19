@@ -10,7 +10,23 @@ from mirror_read_order_control import (
 
 
 class MirrorReadOrderControlTests(unittest.TestCase):
-    def test_mirror_changes_ab_to_ba_without_changing_indices_or_labels(self):
+    def test_mirror_swaps_full_preview_bytes_only_within_pairs(self):
+        for dx, dy in SHIFTS:
+            for placement in (0, 1):
+                pair_a, pair_b = PLACEMENTS[placement]
+                for item in make_rows(dx, dy, placement):
+                    frames = item["row"][1]
+                    mirrored = _mirror_frames(frames, placement)
+                    before = tuple(map(edge_xy, frames))
+                    after = tuple(map(edge_xy, mirrored))
+                    expected = list(before)
+                    for first, second in (pair_a, pair_b):
+                        expected[first], expected[second] = expected[second], expected[first]
+                    self.assertEqual(after, tuple(expected))
+                    changed = {i for i, (a, b) in enumerate(zip(before, after)) if a != b}
+                    self.assertTrue(changed.issubset(set(pair_a + pair_b)))
+
+    def test_mirror_preserves_indices_and_answers_and_reverses_each_pair(self):
         for dx, dy in SHIFTS:
             for placement in (0, 1):
                 for item in make_rows(dx, dy, placement):
@@ -64,9 +80,11 @@ class MirrorReadOrderControlTests(unittest.TestCase):
         for first_position in (0, 1):
             selector = _ordered_verifier(previews, first_position)
             reads = []
+
             def read(index):
                 reads.append(index)
                 return frames[index]
+
             self.assertEqual(selector(18, read), ())
             self.assertEqual(len(reads), 4)
 
