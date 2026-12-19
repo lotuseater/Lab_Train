@@ -7,7 +7,7 @@ from edge_xy_control import edge_xy
 from frame_budget import evaluate_read
 from false_second_half_confirmation_control import _classify
 from mirror_read_order_control import make_mirrored_rows
-from single_cell_budget_control import GEOMETRY_A, GEOMETRY_B, _visible_candidate_pairs
+from single_cell_budget_control import PLACEMENTS, GEOMETRY_A, GEOMETRY_B, _visible_candidate_pairs
 from spatial_shift_control import SHIFTS, translate, make_rows
 
 READ_BUDGET = 4
@@ -72,7 +72,7 @@ def _policy(name, previews):
             if length != 18:
                 raise ValueError("expected an 18-frame clip")
             confirmed = []
-            for pair in _visible_candidate_pairs(tuple(map(edge_xy, frames))):
+            for pair in _visible_candidate_pairs(previews):
                 values = tuple(_classify(read(index)) for index in pair)
                 if values == ("A", "A"):
                     confirmed.append(tuple(sorted(pair)))

@@ -3,7 +3,7 @@ import unittest
 from edge_xy_control import edge_xy
 from false_second_half_confirmation_control import _classify
 from single_cell_budget_control import PLACEMENTS
-from spatial_shift_control import SHIFTS
+from spatial_shift_control import SHIFTS, make_rows
 from crossed_pair_order_control import (
     POLICIES, _policy, make_crossed_negative_rows, make_new_negative_matrix,
     run_control,
@@ -54,6 +54,18 @@ class CrossedPairOrderControlTests(unittest.TestCase):
             self.assertEqual(report["all_96"][name]["positive_wrong_pair"], 0)
             self.assertEqual(report["all_96"][name]["negative_abstentions"], 48)
             self.assertEqual(report["all_96"][name]["negative_false_accepts"], 0)
+
+    def test_all_policies_abstain_when_two_pairs_confirm_aa(self):
+        entry = make_rows(*SHIFTS[0], 0)[0]
+        frames = list(entry["row"][1])
+        pair_a, pair_b = PLACEMENTS[0]
+        frames[pair_b[1]] = frames[pair_b[0]]
+        previews = tuple(map(edge_xy, frames))
+        for name in POLICIES:
+            selector = _policy(name, previews)
+            def read(index):
+                return frames[index]
+            self.assertEqual(selector(18, read), ())
 
     def test_policy_receives_only_preview_and_read_callback(self):
         row = make_crossed_negative_rows(*SHIFTS[0], 0)[0]
