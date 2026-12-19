@@ -50,6 +50,102 @@ def edge_policy(previews):
     return fixed_read(candidates if len(candidates) == 2 else (0, 1))
 
 
+
+def _edge_cells(preview):
+    """Cell addresses carrying a local boundary witness; preview bytes only."""
+    if len(preview) != 16:
+        raise ValueError("edge_xy preview must contain exactly 16 bytes")
+    return frozenset(i for i, code in enumerate(preview) if code & 0x40)
+
+
+def temporal_adjacency_policy(previews):
+    """Control: require an edge witness in both adjacent frames."""
+    candidates = tuple(i for i in range(len(previews) - 1)
+                       if _edge_cells(previews[i]) and _edge_cells(previews[i + 1]))
+    return fixed_read((candidates[0], candidates[0] + 1)
+                      if len(candidates) == 1 else (0, 1))
+
+
+def spatiotemporal_policy(previews):
+    """Require the same edge-witness cell address in two adjacent frames."""
+    candidates = tuple(
+        i for i in range(len(previews) - 1)
+        if _edge_cells(previews[i]) & _edge_cells(previews[i + 1])
+    )
+    return fixed_read((candidates[0], candidates[0] + 1)
+                      if len(candidates) == 1 else (0, 1))
+
+
+def _link_in_cell(cell_x, cell_y, orientation, offset):
+    """Independent two-pixel link crossing one cell boundary."""
+    if orientation == "horizontal":
+        x, y = cell_x * 8 + 7, cell_y * 8 + offset
+        return frozenset(((x, y), (x + 1, y)))
+    if orientation == "vertical":
+        x, y = cell_x * 8 + offset, cell_y * 8 + 7
+        return frozenset(((x, y), (x, y + 1)))
+    raise ValueError("unknown distractor orientation")
+
+
+def adjacent_distractor_rows(same_cell):
+    """Crossed 2x2 factorial with independent decoys in frames 0 and 1."""
+    windows = (((2, 3), (10, 11)), ((6, 7), (14, 15)))
+    rows = []
+    for placement, (pair_a, pair_b) in enumerate(windows):
+        base_cell = 5 + placement
+        if same_cell:
+            schedules = (
+                ((0, "horizontal", base_cell, 1 + placement),
+                 (1, "vertical", base_cell, 5 - placement)),
+                ((0, "vertical", base_cell, 2 + placement),
+                 (1, "horizontal", base_cell, 4 - placement)),
+            )
+        else:
+            other_cell = 10 + placement
+            schedules = (
+                ((0, "horizontal", base_cell, 1 + placement),
+                 (1, "vertical", other_cell, 5 - placement)),
+                ((0, "vertical", other_cell, 2 + placement),
+                 (1, "horizontal", base_cell, 4 - placement)),
+            )
+        for schedule in schedules:
+            for a_connected in (True, False):
+                target = pair_a if a_connected else pair_b
+                frames = list(_make_clip(pair_a, pair_b, target))
+                for index, orientation, cell, offset in schedule:
+                    frames[index] = frames[index] | _link_in_cell(
+                        cell % 4, cell // 4, orientation, offset)
+                rows.append((target, tuple(frames), target))
+    return rows
+
+
+def _evaluate_selector(rows, policy):
+    runs = [evaluate_read([row], policy(tuple(map(edge_xy, row[1]))), budget=2)
+            for row in rows]
+    return _sum_runs(runs)
+
+
+def run_adjacent_distractor_control():
+    """Compare frozen, temporal-only and shared-cell spatiotemporal selectors."""
+    report = {}
+    for name, same_cell in (("adjacent_different_cells", False),
+                            ("adjacent_same_cell", True)):
+        rows = adjacent_distractor_rows(same_cell)
+        for offset in range(0, len(rows), 2):
+            a, b = rows[offset:offset + 2]
+            if a[0] == b[0] or a[1][0] != b[1][0] or a[1][1] != b[1][1]:
+                raise AssertionError("adjacent distractors must be crossed across labels")
+        report[name] = {
+            "frozen_edge_policy": _evaluate_selector(rows, edge_policy),
+            "temporal_only": _evaluate_selector(rows, temporal_adjacency_policy),
+            "spatiotemporal_same_cell": _evaluate_selector(rows, spatiotemporal_policy),
+            "paired_preview_bytes_differ": sum(
+                tuple(map(edge_xy, rows[i][1])) != tuple(map(edge_xy, rows[i + 1][1]))
+                for i in range(0, len(rows), 2)),
+        }
+    return report
+
+
 def _scene(connected):
     from collision_control import CONNECTED, SPLIT
     return CONNECTED if connected else SPLIT
