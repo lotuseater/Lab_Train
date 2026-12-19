@@ -12,6 +12,8 @@ from tiny_xy import precise_xy
 from xy_collision import packed_xy
 
 SHIFTS = ((1, 0), (0, 1), (1, 1), (2, 3), (3, 2), (8, 8))
+
+
 def _normalize_points(shape):
     if not shape:
         return frozenset()
