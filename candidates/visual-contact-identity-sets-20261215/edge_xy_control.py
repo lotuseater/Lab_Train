@@ -166,4 +166,5 @@ def run_control():
         "heldout_clean": _sum_runs(clean_runs),
         "heldout_crossed": _sum_runs(crossed_runs),
         "crossed_pairs": crossed_pairs,
+        "adjacent_distractors": run_adjacent_distractor_control(),
     }
