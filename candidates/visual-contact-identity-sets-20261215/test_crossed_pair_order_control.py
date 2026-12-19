@@ -1,9 +1,9 @@
 import unittest
 
 from edge_xy_control import edge_xy
-from false_second_half_confirmation_control import _classify
+from false_second_half_confirmation_control import _classify, make_rows
 from single_cell_budget_control import PLACEMENTS
-from spatial_shift_control import SHIFTS, make_rows
+from spatial_shift_control import SHIFTS
 from crossed_pair_order_control import (
     POLICIES, _policy, make_crossed_negative_rows, make_new_negative_matrix,
     run_control,
@@ -36,6 +36,13 @@ class CrossedPairOrderControlTests(unittest.TestCase):
                     for pair in (pair_a, pair_b):
                         self.assertEqual({_classify(frames[i]) for i in pair}, {"A", "B"})
 
+    def test_preview_counters_distinguish_pairs_from_clips_and_match_all_prior_variants(self):
+        report = run_control()
+        self.assertEqual(report["preview_equal_pairs"], 12)
+        self.assertEqual(report["crossed_clips_matching_prior_previews"], 24)
+        self.assertNotEqual(report["preview_equal_pairs"],
+                            report["crossed_clips_matching_prior_previews"])
+
     def test_fixed_and_adaptive_policies_abstain_and_read_exact_budget(self):
         report = run_control()
         expected_new = {"fixed_early": 72, "fixed_late": 72,
@@ -63,8 +70,10 @@ class CrossedPairOrderControlTests(unittest.TestCase):
         previews = tuple(map(edge_xy, frames))
         for name in POLICIES:
             selector = _policy(name, previews)
+
             def read(index):
                 return frames[index]
+
             self.assertEqual(selector(18, read), ())
 
     def test_policy_receives_only_preview_and_read_callback(self):
@@ -72,9 +81,11 @@ class CrossedPairOrderControlTests(unittest.TestCase):
         previews = tuple(map(edge_xy, row["row"][1]))
         selector = _policy("adaptive_reuse", previews)
         reads = []
+
         def read(index):
             reads.append(index)
             return row["row"][1][index]
+
         self.assertEqual(selector(18, read), ())
         self.assertIn(len(reads), (3, 4))
 
