@@ -12,15 +12,17 @@ from tiny_xy import precise_xy
 from xy_collision import packed_xy
 
 SHIFTS = ((1, 0), (0, 1), (1, 1), (2, 3), (3, 2), (8, 8))
-# Canonical templates are normalized once by the same min(x), min(y) rule.
-NORMALIZED_GEOMETRY_A = normalize_template = frozenset(
-    (x - min(px for px, _ in GEOMETRY_A), y - min(py for _, py in GEOMETRY_A))
-    for x, y in GEOMETRY_A
-)
-NORMALIZED_GEOMETRY_B = frozenset(
-    (x - min(px for px, _ in GEOMETRY_B), y - min(py for _, py in GEOMETRY_B))
-    for x, y in GEOMETRY_B
-)
+def _normalize_points(shape):
+    if not shape:
+        return frozenset()
+    min_x = min(x for x, _ in shape)
+    min_y = min(y for _, y in shape)
+    return frozenset((x - min_x, y - min_y) for x, y in shape)
+
+
+# Normalize each canonical reference exactly once. GEOMETRY_A starts at (1, 1).
+NORMALIZED_GEOMETRY_A = _normalize_points(GEOMETRY_A)
+NORMALIZED_GEOMETRY_B = _normalize_points(GEOMETRY_B)
 UNKNOWN_GEOMETRY = frozenset(((0, 0), (0, 2), (1, 1), (2, 0), (2, 2)))
 
 
@@ -32,11 +34,7 @@ def translate(shape, dx, dy):
 
 def normalize_read_frame(frame):
     """Translation-normalize only a full frame already returned by read()."""
-    if not frame:
-        return frozenset()
-    min_x = min(x for x, _ in frame)
-    min_y = min(y for _, y in frame)
-    return frozenset((x - min_x, y - min_y) for x, y in frame)
+    return _normalize_points(frame)
 
 
 def make_rows(dx, dy):
@@ -89,8 +87,8 @@ def _selector(previews, classify):
 def absolute_template_policy(previews):
     """Negative control: compare full reads with unshifted absolute templates."""
     return _selector(previews, lambda frame:
-                     "A" if frame == NORMALIZED_GEOMETRY_A else
-                     "B" if frame == NORMALIZED_GEOMETRY_B else None)
+                     "A" if frame == GEOMETRY_A else
+                     "B" if frame == GEOMETRY_B else None)
 
 
 def normalized_template_policy(previews):
