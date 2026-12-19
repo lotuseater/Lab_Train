@@ -6,6 +6,7 @@ from tiny_xy import precise_xy
 
 GEOMETRY_A = frozenset(((1, 1), (1, 3), (3, 1), (3, 3)))
 GEOMETRY_B = frozenset(((0, 2), (2, 0), (2, 4), (4, 2)))
+UNKNOWN_GEOMETRY = frozenset(((0, 0), (0, 2), (2, 0), (2, 2)))
 PLACEMENTS = (((2, 3), (10, 11)), ((6, 7), (14, 15)))
 BLANK = frozenset()
 
@@ -53,13 +54,7 @@ def _visible_candidate_pairs(previews):
 
 
 def adaptive_trial_policy(previews, budget):
-    """At budget 3, inspect one frame from each candidate then read its mate.
-
-    At budget 2, the method cannot compare both candidates and commits to the
-    first visible pair. The 3-read trial classifies exact local geometry, not a
-    label. Candidate locations are discovered from preview bytes, not supplied
-    frame times, pair IDs, positions, or target metadata.
-    """
+    """Existing fixed-budget trial: two reads at budget 2, three at budget 3."""
     if budget not in (2, 3):
         raise ValueError("supported budgets are 2 and 3")
     pairs = _visible_candidate_pairs(previews)
@@ -79,9 +74,37 @@ def adaptive_trial_policy(previews, budget):
         elif first_a == GEOMETRY_B and first_b == GEOMETRY_A:
             chosen = pair_b
         else:
-            chosen = pair_a  # fail-closed fallback on unknown geometry
+            chosen = pair_a
         read(chosen[1])
         return chosen
+    return select
+
+
+def adaptive_early_stop_policy(previews):
+    """Use known exact templates to stop after 2 or 3 reads without label access.
+
+    Candidate pairs are found from previews. Read pair A's first full frame:
+    template A means immediately read its mate; template B means inspect pair
+    B's first full frame and accept pair B only if that frame is template A.
+    Unknown geometry yields only the frames already read, never a guessed pair.
+    """
+    pair_a, pair_b = _visible_candidate_pairs(previews)
+
+    def select(length, read):
+        if length != 18:
+            raise ValueError("expected an 18-frame clip")
+        first_a = read(pair_a[0])
+        if first_a == GEOMETRY_A:
+            read(pair_a[1])
+            return pair_a
+        if first_a != GEOMETRY_B:
+            return (pair_a[0],)
+
+        first_b = read(pair_b[0])
+        if first_b != GEOMETRY_A:
+            return (pair_a[0], pair_b[0])
+        read(pair_b[1])
+        return pair_b
     return select
 
 
@@ -96,7 +119,7 @@ def _sum(results):
 
 
 def run_control():
-    """Compare fixed, unchanged shared-cell, adaptive, and label-aware oracle."""
+    """Compare fixed, unchanged shared-cell, adaptive, early-stop and oracle."""
     if GEOMETRY_A == GEOMETRY_B:
         raise AssertionError("local geometries must differ")
     for encoder in (packed_xy, precise_xy, edge_xy):
@@ -125,6 +148,7 @@ def run_control():
         "edge_xy_equal": True,
         "twin_preview_sequences_equal": True,
         "placements": 2,
+        "template_scope": "known exact synthetic geometry only",
     }, "budgets": {}}
     for budget in (2, 3):
         methods = {name: [] for name in
@@ -142,4 +166,16 @@ def run_control():
         report["budgets"][str(budget)] = {
             name: _sum(results) for name, results in methods.items()
         }
+
+    early_results, reads_per_clip = [], []
+    for row in rows:
+        previews = tuple(map(edge_xy, row[1]))
+        result = evaluate_read([row], adaptive_early_stop_policy(previews), budget=3)
+        early_results.append(result)
+        reads_per_clip.append(result["read_count"])
+    report["adaptive_early_stop"] = {
+        **_sum(early_results),
+        "reads_per_clip": reads_per_clip,
+        "template_scope": "known exact synthetic geometry only",
+    }
     return report
