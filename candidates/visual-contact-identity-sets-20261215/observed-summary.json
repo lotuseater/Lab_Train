@@ -1,0 +1,212 @@
+{
+  "schema": "ffmpeg-emitted-frame-benchmark-v1",
+  "status": "complete",
+  "provenance": "Fresh rerun of the revised benchmark CLI on this commit's source-equivalent working tree; FFmpeg 7.1.5-0+deb13u1. See PR discussion for exact commands. Not the earlier pre-revision summary.",
+  "versions": {
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1"
+  },
+  "source": {
+    "filter": "testsrc2=size=320x240:rate=30",
+    "frames": 180,
+    "width": 320,
+    "height": 240,
+    "fps": 30,
+    "codec": "H.264/libx264",
+    "lossless": "-qp 0",
+    "b_frames": 0,
+    "encoder_threads": 1,
+    "decoder_threads": 1,
+    "gops": [
+      1,
+      60
+    ]
+  },
+  "frame_indexing": "0-based decoded presentation order",
+  "pts_representation": "integer showinfo pts ticks plus exact rational showinfo time_base (num,den)",
+  "cross_encode_full_decode_identical": true,
+  "preview_build_cost": "not_measured",
+  "decoder_output_event_definition": "Count FFmpeg -debug_ts log records matching decoder ->. Missing marker is null/not_observed. Aggregates are null/not_observed if any contributing process is unobserved. Counts vary by FFmpeg version/build.",
+  "results": {
+    "1": {
+      "reference_pass": {
+        "requested_frames": 180,
+        "emitted_frames": 180,
+        "decoder_output_events": {
+          "value": 180,
+          "status": "observed"
+        }
+      },
+      "methods": {
+        "near_sequential": {
+          "requested_frame_indices_0_based": [
+            73,
+            74
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 180,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 180,
+            "status": "observed"
+          }
+        },
+        "near_separate_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            74
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 2,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 12,
+            "status": "observed"
+          }
+        },
+        "near_grouped_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            74
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 2,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 8,
+            "status": "observed"
+          }
+        },
+        "far_sequential": {
+          "requested_frame_indices_0_based": [
+            73,
+            149
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 180,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 180,
+            "status": "observed"
+          }
+        },
+        "far_separate_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            149
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 2,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 15,
+            "status": "observed"
+          }
+        },
+        "far_grouped_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            149
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 77,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 79,
+            "status": "observed"
+          }
+        }
+      }
+    },
+    "60": {
+      "reference_pass": {
+        "requested_frames": 180,
+        "emitted_frames": 180,
+        "decoder_output_events": {
+          "value": 180,
+          "status": "observed"
+        }
+      },
+      "methods": {
+        "near_sequential": {
+          "requested_frame_indices_0_based": [
+            73,
+            74
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 180,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 180,
+            "status": "observed"
+          }
+        },
+        "near_separate_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            74
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 2,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 41,
+            "status": "observed"
+          }
+        },
+        "near_grouped_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            74
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 2,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 19,
+            "status": "observed"
+          }
+        },
+        "far_sequential": {
+          "requested_frame_indices_0_based": [
+            73,
+            149
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 180,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 180,
+            "status": "observed"
+          }
+        },
+        "far_separate_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            149
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 2,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 52,
+            "status": "observed"
+          }
+        },
+        "far_grouped_seek": {
+          "requested_frame_indices_0_based": [
+            73,
+            149
+          ],
+          "requested_frames": 2,
+          "emitted_frames": 77,
+          "requested_frames_found": 2,
+          "decoder_output_events": {
+            "value": 99,
+            "status": "observed"
+          }
+        }
+      }
+    }
+  }
+}
