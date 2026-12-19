@@ -14,6 +14,8 @@ class EmittedFrameTests(unittest.TestCase):
     def test_missing_decoder_marker_is_not_observed(self):
         self.assertIsNone(decoder_event_count("frame decoded; marker absent"))
         self.assertEqual(aggregate_events([None]),{"value":None,"status":"not_observed"})
+        # A missing diagnostic marker must not invalidate independent identity.
+        validate([0],["a"],[(0,(1,30))],["a"],[(0,(1,30))])
     def test_partial_aggregate_is_not_zero_or_partial_sum(self):
         self.assertEqual(aggregate_events([7,None]),{"value":None,"status":"not_observed"})
         self.assertEqual(aggregate_events([7,3]),{"value":10,"status":"observed"})
