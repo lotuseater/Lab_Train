@@ -83,6 +83,14 @@ class MirrorReadOrderControlTests(unittest.TestCase):
         self.assertEqual(report["balanced_reads"], {
             "four_read": 288, "early_index_first": 240, "late_index_first": 240,
         })
+        self.assertEqual(report["per_cohort"], {
+            "cohorts": 1, "positive_clips": 24, "negative_clips": 12,
+            "total_clips": 36,
+        })
+        self.assertEqual(report["balanced_scope"], {
+            "cohorts": 2, "positive_clips": 48, "negative_clips": 24,
+            "total_clips": 72, "original_mirror_full_preview_pairs": 36,
+        })
 
     def test_both_aa_pairs_confirmed_means_abstain(self):
         entry = make_rows(*SHIFTS[0], 0)[0]
