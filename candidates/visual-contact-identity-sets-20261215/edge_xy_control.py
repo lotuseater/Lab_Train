@@ -74,21 +74,57 @@ def _make_clip(pair_a, pair_b, connected_pair, distractors=()):
 
 
 def heldout_rows(with_distractors=False):
-    """Paired windows at disjoint positions; distractor links vary independently."""
+    """Return the four clean held-out clips."""
     windows = (((2, 3), (10, 11)), ((6, 7), (14, 15)))
     rows = []
     for pair_a, pair_b in windows:
         for a_connected in (True, False):
             target = pair_a if a_connected else pair_b
-            connected_pair = pair_a if a_connected else pair_b
-            distractors = ()
-            if with_distractors:
-                # Independent frame, orientation, and coordinate variation.
-                distractors = ((0 if a_connected else 17, "horizontal", 3),
-                               (17 if a_connected else 0, "vertical", 5))
-            frames = _make_clip(pair_a, pair_b, connected_pair, distractors)
+            frames = _make_clip(pair_a, pair_b, target)
             rows.append((target, frames, target))
     return rows
+
+
+def crossed_distractor_rows():
+    """Eight clips: both labels crossed with both distractor schedules.
+
+    Within each placement and schedule, frames 0 and 17 are byte-identical
+    under both target labels. Schedule choice never depends on a_connected.
+    """
+    windows = (((2, 3), (10, 11)), ((6, 7), (14, 15)))
+    schedules = (
+        ((0, "horizontal", 3), (17, "vertical", 5)),
+        ((0, "vertical", 5), (17, "horizontal", 3)),
+    )
+    rows = []
+    for pair_a, pair_b in windows:
+        for distractors in schedules:
+            for a_connected in (True, False):
+                target = pair_a if a_connected else pair_b
+                frames = _make_clip(pair_a, pair_b, target, distractors)
+                rows.append((target, frames, target))
+    return rows
+
+
+def _paired_byte_and_selection(rows):
+    """Pair opposite labels by placement/schedule; compare previews and reads."""
+    summaries = []
+    for offset in range(0, len(rows), 2):
+        first, second = rows[offset:offset + 2]
+        a = tuple(map(edge_xy, first[1]))
+        b = tuple(map(edge_xy, second[1]))
+        if first[0] == second[0]:
+            raise AssertionError("paired clips must have opposite target pairs")
+        selected_a = tuple(edge_policy(a)(FRAMES, lambda _: None))
+        selected_b = tuple(edge_policy(b)(FRAMES, lambda _: None))
+        summaries.append({
+            "preview_bytes_differ": a != b,
+            "selected_a": selected_a,
+            "selected_b": selected_b,
+            "a_correct": set(first[0]).issubset(selected_a),
+            "b_correct": set(second[0]).issubset(selected_b),
+        })
+    return summaries
 
 
 def _sum_runs(runs):
@@ -97,7 +133,7 @@ def _sum_runs(runs):
 
 
 def run_control():
-    """Compare old collision, new bytes, and held-out fixed-rule selection."""
+    """Compare #117 collision, clean holdout, and crossed decoy factorial."""
     old_rows = paired_rows()
     old_previews = tuple(tuple(precise_xy(frame) for frame in row[1]) for row in old_rows)
     new_previews = tuple(tuple(edge_xy(frame) for frame in row[1]) for row in old_rows)
@@ -105,28 +141,29 @@ def run_control():
         raise AssertionError("the #117 precise_xy collision must remain reproduced")
     if new_previews[0] == new_previews[1]:
         raise AssertionError("the experimental edge bit must distinguish the old pair")
+
     old_runs = [evaluate_read([row], first_equal_preview_pair(previews), budget=2)
                 for row, previews in zip(old_rows, old_previews)]
     frozen_runs = [evaluate_read([row], boundary_policy(previews), budget=2)
                    for row, previews in zip(old_rows, old_previews)]
     new_runs = [evaluate_read([row], edge_policy(previews), budget=2)
                 for row, previews in zip(old_rows, new_previews)]
-    old = _sum_runs(old_runs)
-    frozen = _sum_runs(frozen_runs)
-    new = _sum_runs(new_runs)
 
     clean = heldout_rows(False)
-    clean_stats = _sum_runs([evaluate_read([row], edge_policy(tuple(map(edge_xy, row[1]))), budget=2)
-                             for row in clean])
-    decoy = heldout_rows(True)
-    decoy_stats = _sum_runs([evaluate_read([row], edge_policy(tuple(map(edge_xy, row[1]))), budget=2)
-                             for row in decoy])
+    clean_runs = [evaluate_read([row], edge_policy(tuple(map(edge_xy, row[1]))), budget=2)
+                   for row in clean]
+    crossed = crossed_distractor_rows()
+    crossed_runs = [evaluate_read([row], edge_policy(tuple(map(edge_xy, row[1]))), budget=2)
+                     for row in crossed]
+    crossed_pairs = _paired_byte_and_selection(crossed)
+
     return {
         "old_precise_xy_bytes_equal": old_previews[0] == old_previews[1],
         "new_edge_xy_bytes_equal": new_previews[0] == new_previews[1],
-        "old_pair_preview_only": old,
-        "old_pair_frozen_precise_xy_policy": frozen,
-        "old_pair_edge_rule": new,
-        "heldout_clean": clean_stats,
-        "heldout_with_independent_decoys": decoy_stats,
+        "old_pair_preview_only": _sum_runs(old_runs),
+        "old_pair_frozen_precise_xy_policy": _sum_runs(frozen_runs),
+        "old_pair_edge_rule": _sum_runs(new_runs),
+        "heldout_clean": _sum_runs(clean_runs),
+        "heldout_crossed": _sum_runs(crossed_runs),
+        "crossed_pairs": crossed_pairs,
     }

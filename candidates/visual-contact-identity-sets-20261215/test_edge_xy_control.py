@@ -1,7 +1,10 @@
 import unittest
 
 from collision_control import CONNECTED, SPLIT
-from edge_xy_control import edge_xy, edge_policy, heldout_rows, run_control
+from edge_xy_control import (
+    edge_xy, edge_policy, heldout_rows, crossed_distractor_rows,
+    _paired_byte_and_selection, run_control,
+)
 from generator import components
 
 
@@ -21,37 +24,48 @@ class EdgeXYControlTests(unittest.TestCase):
         self.assertTrue(any(code & 0x40 for code in edge_xy(horizontal)))
         self.assertTrue(any(code & 0x40 for code in edge_xy(vertical)))
 
-    def test_holdout_windows_do_not_leak_indices(self):
+    def test_clean_holdout(self):
         rows = heldout_rows(False)
         self.assertEqual(len(rows), 4)
-        for target, frames, _ in rows:
-            self.assertIn(target, ((2, 3), (10, 11), (6, 7), (14, 15)))
-            self.assertEqual(len(frames), 18)
-        self.assertEqual(len({row[0] for row in rows}), 4)
+        stats = run_control()["heldout_clean"]
+        self.assertEqual((stats["total"], stats["read_count"], stats["saved_count"],
+                          stats["both_saved"]), (4, 8, 8, 4))
 
-    def test_distractors_force_ambiguity_instead_of_connectivity_claim(self):
-        rows = heldout_rows(True)
-        for _, frames, _ in rows:
-            previews = tuple(edge_xy(frame) for frame in frames)
-            candidates = [i for i, p in enumerate(previews) if any(v & 0x40 for v in p)]
-            self.assertGreater(len(candidates), 2)
-            self.assertEqual(tuple(edge_policy(previews)(18, lambda _: None)), (0, 1))
+    def test_same_distractor_schedule_under_both_labels(self):
+        rows = crossed_distractor_rows()
+        self.assertEqual(len(rows), 8)
+        for i in range(0, len(rows), 2):
+            a, b = rows[i:i + 2]
+            self.assertNotEqual(a[0], b[0])
+            self.assertEqual(a[1][0], b[1][0])
+            self.assertEqual(a[1][17], b[1][17])
+        # Both schedule orientations occur at both held-out placements.
+        self.assertEqual(rows[0][1][0], rows[1][1][0])
+        self.assertEqual(rows[2][1][0], rows[3][1][0])
+        self.assertNotEqual(rows[0][1][0], rows[2][1][0])
 
-    def test_budgeted_comparison(self):
+    def test_crossed_bytes_differ_but_selector_fails_closed(self):
+        rows = crossed_distractor_rows()
+        pairs = _paired_byte_and_selection(rows)
+        self.assertEqual(len(pairs), 4)
+        self.assertTrue(all(pair["preview_bytes_differ"] for pair in pairs))
+        self.assertTrue(all(pair["selected_a"] == (0, 1) and
+                            pair["selected_b"] == (0, 1) for pair in pairs))
+        self.assertFalse(any(pair["a_correct"] or pair["b_correct"] for pair in pairs))
+        stats = run_control()["heldout_crossed"]
+        self.assertEqual((stats["total"], stats["read_count"], stats["saved_count"],
+                          stats["both_saved"]), (8, 16, 16, 0))
+
+    def test_old_pair_budget_and_result(self):
         result = run_control()
         self.assertTrue(result["old_precise_xy_bytes_equal"])
         self.assertFalse(result["new_edge_xy_bytes_equal"])
         self.assertEqual(result["old_pair_preview_only"]["both_saved"], 1)
         self.assertEqual(result["old_pair_frozen_precise_xy_policy"]["both_saved"], 0)
         self.assertEqual(result["old_pair_edge_rule"]["both_saved"], 2)
-        self.assertEqual(result["heldout_clean"]["both_saved"], 4)
-        self.assertEqual(result["heldout_with_independent_decoys"]["both_saved"], 0)
-        for key in ("old_pair_preview_only", "old_pair_frozen_precise_xy_policy", "old_pair_edge_rule"):
-            self.assertEqual(result[key]["read_count"], 4)
-            self.assertEqual(result[key]["saved_count"], 4)
-        for key in ("heldout_clean", "heldout_with_independent_decoys"):
-            self.assertEqual(result[key]["read_count"], 8)
-            self.assertEqual(result[key]["saved_count"], 8)
+        for key in ("old_pair_preview_only", "old_pair_frozen_precise_xy_policy",
+                    "old_pair_edge_rule"):
+            self.assertEqual((result[key]["read_count"], result[key]["saved_count"]), (4, 4))
 
 
 if __name__ == "__main__":
