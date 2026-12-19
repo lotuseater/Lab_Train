@@ -7,7 +7,7 @@ from edge_xy_control import edge_xy
 from frame_budget import evaluate_read
 from false_second_half_confirmation_control import _classify
 from mirror_read_order_control import make_mirrored_rows
-from single_cell_budget_control import PLACEMENTS, GEOMETRY_A, GEOMETRY_B
+from single_cell_budget_control import GEOMETRY_A, GEOMETRY_B, _visible_candidate_pairs
 from spatial_shift_control import SHIFTS, translate, make_rows
 
 READ_BUDGET = 4
@@ -46,7 +46,7 @@ def make_new_negative_matrix():
 
 
 def _ordered_selector(previews, first_positions):
-    pairs = PLACEMENTS[0]  # indices are identical for both registered placements
+    pairs = _visible_candidate_pairs(previews)
     def select(length, read):
         if length != 18:
             raise ValueError("expected an 18-frame clip")
@@ -72,7 +72,7 @@ def _policy(name, previews):
             if length != 18:
                 raise ValueError("expected an 18-frame clip")
             confirmed = []
-            for pair in PLACEMENTS[0]:
+            for pair in _visible_candidate_pairs(tuple(map(edge_xy, frames))):
                 values = tuple(_classify(read(index)) for index in pair)
                 if values == ("A", "A"):
                     confirmed.append(tuple(sorted(pair)))
@@ -82,7 +82,7 @@ def _policy(name, previews):
         def select(length, read):
             if length != 18:
                 raise ValueError("expected an 18-frame clip")
-            first_pair, second_pair = PLACEMENTS[0]
+            first_pair, second_pair = _visible_candidate_pairs(previews)
             first = _classify(read(first_pair[0]))
             if first == "A":
                 second = _classify(read(first_pair[1]))
