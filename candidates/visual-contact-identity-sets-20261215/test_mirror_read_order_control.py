@@ -47,6 +47,19 @@ class MirrorReadOrderControlTests(unittest.TestCase):
             self.assertEqual(previews[0], previews[1])
             self.assertEqual(previews[1], previews[2])
 
+    def test_all_36_original_mirror_full_preview_sequences_match_byte_for_byte(self):
+        original = []
+        for dx, dy in SHIFTS:
+            for placement in (0, 1):
+                for item in make_rows(dx, dy, placement):
+                    original.append(tuple(map(edge_xy, item["row"][1])))
+        mirrored = [
+            tuple(map(edge_xy, item["row"][1])) for item in make_mirrored_rows()
+        ]
+        self.assertEqual(len(original), 36)
+        self.assertEqual(len(mirrored), 36)
+        self.assertEqual(original, mirrored)
+
     def test_expected_read_counts_and_exactly_one_aa_for_all_policies(self):
         report = run_control()
         expected = {

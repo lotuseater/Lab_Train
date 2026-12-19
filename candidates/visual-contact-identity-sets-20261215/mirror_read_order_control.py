@@ -106,12 +106,19 @@ def run_control():
                 })
     mirrored = make_mirrored_rows()
 
-    # Complete preview byte sequences are invariant across label variants.
-    for cohort in (original, mirrored):
-        for offset in range(0, len(cohort), len(VARIANTS)):
-            triplet = cohort[offset:offset + len(VARIANTS)]
-            previews = [tuple(map(edge_xy, item["row"][1])) for item in triplet]
-            if not (previews[0] == previews[1] == previews[2]):
+    # Full preview byte sequences must match for each original/mirror clip,
+    # as well as across label variants within each cohort.
+    original_previews = [tuple(map(edge_xy, item["row"][1])) for item in original]
+    mirrored_previews = [tuple(map(edge_xy, item["row"][1])) for item in mirrored]
+    if len(original_previews) != 36 or len(mirrored_previews) != 36:
+        raise AssertionError("each cohort must contain exactly 36 clips")
+    for index, (before, after) in enumerate(zip(original_previews, mirrored_previews)):
+        if before != after:
+            raise AssertionError(f"original/mirror full edge_xy sequence differs at clip {index}")
+    for cohort_previews in (original_previews, mirrored_previews):
+        for offset in range(0, len(cohort_previews), len(VARIANTS)):
+            triplet = cohort_previews[offset:offset + len(VARIANTS)]
+            if not (triplet[0] == triplet[1] == triplet[2]):
                 raise AssertionError("label/variant changed complete edge_xy preview bytes")
 
     policies = {
@@ -132,6 +139,25 @@ def run_control():
             "original_and_mirror_keep_indices_and_answers": True,
             "mirror_swaps_both_frames_inside_each_pair": True,
             "preview_policy_has_no_label_or_group_access": True,
+        },
+        "per_cohort": {
+            "cohorts": 1,
+            "positive_clips": sum(x["variant"] != "no_true_pair" for x in original),
+            "negative_clips": sum(x["variant"] == "no_true_pair" for x in original),
+            "total_clips": len(original),
+        },
+        "balanced_scope": {
+            "cohorts": 2,
+            "positive_clips": sum(
+                x["variant"] != "no_true_pair" for cohort in (original, mirrored) for x in cohort
+            ),
+            "negative_clips": sum(
+                x["variant"] == "no_true_pair" for cohort in (original, mirrored) for x in cohort
+            ),
+            "total_clips": len(original) + len(mirrored),
+            "original_mirror_full_preview_pairs": sum(
+                before == after for before, after in zip(original_previews, mirrored_previews)
+            ),
         },
         "cohorts": cohorts,
         "balanced_reads": {
