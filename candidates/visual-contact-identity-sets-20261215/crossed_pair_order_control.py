@@ -5,10 +5,10 @@ frames are read only through the existing frame-budget callback.
 """
 from edge_xy_control import edge_xy
 from frame_budget import evaluate_read
-from false_second_half_confirmation_control import _classify
+from false_second_half_confirmation_control import _classify, make_rows
 from mirror_read_order_control import make_mirrored_rows
 from single_cell_budget_control import PLACEMENTS, GEOMETRY_A, GEOMETRY_B, _visible_candidate_pairs
-from spatial_shift_control import SHIFTS, translate, make_rows
+from spatial_shift_control import SHIFTS, translate
 
 READ_BUDGET = 4
 POLICIES = ("fixed_early", "fixed_late", "adaptive_reuse", "full")
@@ -47,6 +47,7 @@ def make_new_negative_matrix():
 
 def _ordered_selector(previews, first_positions):
     pairs = _visible_candidate_pairs(previews)
+
     def select(length, read):
         if length != 18:
             raise ValueError("expected an 18-frame clip")
@@ -91,10 +92,10 @@ def _policy(name, previews):
                     second_position = 0
                 else:
                     first_confirmed = False
-                    second_position = 1  # first pair was AB: inspect second late
+                    second_position = 1
             else:
                 first_confirmed = False
-                second_position = 0  # first pair was BA: inspect second early
+                second_position = 0
             second_first = _classify(read(second_pair[second_position]))
             second_confirmed = (second_first == "A" and
                                 _classify(read(second_pair[1-second_position])) == "A")
@@ -111,12 +112,14 @@ def _evaluate(entries, policy_name):
               "positive_abstentions": 0, "positive_wrong_pair": 0,
               "negative_false_accepts": 0, "negative_abstentions": 0}
     for entry in entries:
-        target, frames, ticks = entry["row"]
+        frames = entry["row"][1]
         selector = _policy(policy_name, tuple(map(edge_xy, frames)))
         saved = {}
+
         def tracked(length, read):
             saved["indices"] = tuple(selector(length, read))
             return saved["indices"]
+
         stats = evaluate_read([entry["row"]], tracked, budget=READ_BUDGET)
         answer = tuple(sorted(saved["indices"]))
         result["clips"] += 1
@@ -132,21 +135,75 @@ def _evaluate(entries, policy_name):
     return result
 
 
+def _prior_preview_index():
+    """Map each registered (shift, placement) to all original/mirror previews."""
+    original = {}
+    for dx, dy in SHIFTS:
+        for placement in (0, 1):
+            rows = make_rows(dx, dy, placement)
+            original[(dx, dy, placement)] = [
+                tuple(map(edge_xy, item["row"][1])) for item in rows
+            ]
+    mirrored_rows = make_mirrored_rows()
+    mirrored = {}
+    offset = 0
+    for dx, dy in SHIFTS:
+        for placement in (0, 1):
+            cohort = mirrored_rows[offset:offset + 3]
+            offset += 3
+            mirrored[(dx, dy, placement)] = [
+                tuple(map(edge_xy, item["row"][1])) for item in cohort
+            ]
+    if offset != len(mirrored_rows):
+        raise AssertionError("unexpected #123 mirrored cohort size")
+    return {
+        key: original[key] + mirrored[key]
+        for key in original
+    }
+
+
 def run_control():
-    original = []
+    existing_original = []
     for dx, dy in SHIFTS:
         for placement in (0, 1):
             for item in make_rows(dx, dy, placement):
-                target, frames, ticks = item["row"]
-                original.append({"variant": item["variant"], "true_pair": item["true_pair"],
-                                 "row": item["row"], "shift": (dx, dy), "placement": placement})
-    existing = original + make_mirrored_rows()
+                existing_original.append({
+                    "variant": item["variant"], "true_pair": item["true_pair"],
+                    "row": item["row"], "shift": (dx, dy), "placement": placement,
+                })
+    existing = existing_original + make_mirrored_rows()
     new_negatives = make_new_negative_matrix()
-    if (len(existing), len(new_negatives)) != (72, 24):
-        raise AssertionError("expected existing 72 plus 24 new crossed negatives")
-    if any(item["true_pair"] for item in new_negatives):
-        raise AssertionError("new crossed matrix must contain no AA target")
-    report = {"new_24": {}, "all_96": {}, "preview_equal_pairs": 24}
+    if (len(existing_original), len(existing), len(new_negatives)) != (36, 72, 24):
+        raise AssertionError("expected #123's 36 original + 36 mirrored and 24 new negatives")
+
+    prior_previews = _prior_preview_index()
+    preview_equal_pairs = 0
+    crossed_clips_matching_prior_previews = 0
+    for dx, dy in SHIFTS:
+        for placement in (0, 1):
+            crossed = make_crossed_negative_rows(dx, dy, placement)
+            crossed_previews = [tuple(map(edge_xy, item["row"][1])) for item in crossed]
+            if crossed_previews[0] == crossed_previews[1]:
+                preview_equal_pairs += 1
+            else:
+                raise AssertionError("crossed pair previews differ")
+            references = prior_previews[(dx, dy, placement)]
+            if len(references) != 6:
+                raise AssertionError("expected three original and three mirrored #123 previews")
+            for preview in crossed_previews:
+                if all(preview == prior for prior in references):
+                    crossed_clips_matching_prior_previews += 1
+                else:
+                    raise AssertionError("crossed preview does not match every corresponding #123 variant")
+    if preview_equal_pairs != 12 or crossed_clips_matching_prior_previews != 24:
+        raise AssertionError("preview pair and clip counters must remain distinct (12 vs 24)")
+
+    report = {
+        "new_24": {},
+        "all_96": {},
+        "preview_equal_pairs": preview_equal_pairs,
+        "crossed_clips_matching_prior_previews": crossed_clips_matching_prior_previews,
+    }
     for name in POLICIES:
         report["new_24"][name] = _evaluate(new_negatives, name)
         report["all_96"][name] = _evaluate(existing + new_negatives, name)
@@ -158,7 +215,8 @@ def run_control():
         all_result = report["all_96"][name]
         if (all_result["positive_correct"], all_result["negative_abstentions"]) != (48, 48):
             raise AssertionError(f"{name} must return all 48 positives and abstain on all 48 negatives")
-        if all_result["positive_abstentions"] or all_result["positive_wrong_pair"] or all_result["negative_false_accepts"]:
+        if (all_result["positive_abstentions"] or all_result["positive_wrong_pair"]
+                or all_result["negative_false_accepts"]):
             raise AssertionError(f"{name} made an incorrect decision")
     expected_all = {"fixed_early": 312, "fixed_late": 312,
                     "adaptive_reuse": 312, "full": 384}
