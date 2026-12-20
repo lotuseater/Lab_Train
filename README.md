@@ -7,12 +7,12 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 
 ## Current multitopic candidate · 20 December 2026
 
-Use the [extended training selection](mixed-topic-27b/candidates/refined-20261220/EXTENDED.md)
-for new comparisons. It includes the reasoning revision below, plus corrections and
-practice in Ukrainian, concise replies, programming, mathematics, physics and civilian
-simulation. [The manifest](mixed-topic-27b/candidates/refined-20261220/applied/EXTENDED.json)
-covers 103,267 training prompts and 1,651 public checks. All 9,400 Values and Politics
-records and the topic weights are unchanged from #134. Build one complete export.
+Use the [reviewed 21-topic export](mixed-topic-27b/candidates/refined-20261220/REVIEWED.md)
+for new comparisons. It includes the [previous selection](mixed-topic-27b/candidates/refined-20261220/EXTENDED.md),
+18,472 revisions and 2,640 additional training prompts. The
+[current manifest](mixed-topic-27b/candidates/refined-20261220/reviewed/REVIEWED.json)
+covers 105,907 training rows and 2,179 public checks. All 9,400 Values and Politics
+rows and all topic weights remain unchanged from #134. Use a single export.
 
 ## Updated reasoning selection · 20 December 2026
 
