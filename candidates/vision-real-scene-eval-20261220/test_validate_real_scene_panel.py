@@ -24,6 +24,7 @@ def panel():
                 **{mode: {
                     "visual_asset_sha256": h([scene, "visual-asset", mode]),
                     "preprocessing_sha256": h([scene, "preprocessing", mode]),
+                    "tensor_encoding": "dtype-shape-little-endian-v1",
                     "processed_tensor_sha256": h([scene, "processed-tensor", mode]),
                 } for mode in v.VISUAL_MODES},
                 "text": {"no_image": True},

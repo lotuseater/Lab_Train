@@ -136,11 +136,12 @@ def validate_panel(panel, *, expected_scenes=27, expected_descriptions=2):
         for mode in VISUAL_MODES:
             identity = inputs[mode]
             exact_keys(identity, ("visual_asset_sha256", "preprocessing_sha256",
-                                  "processed_tensor_sha256"),
+                                  "tensor_encoding", "processed_tensor_sha256"),
                        f"processed_input_by_mode.{mode}")
             for field in ("visual_asset_sha256", "preprocessing_sha256",
                           "processed_tensor_sha256"):
                 digest(identity[field], f"{mode}.{field}")
+            text(identity["tensor_encoding"], f"{mode}.tensor_encoding", 128)
             processed_tensor_digests.add(identity["processed_tensor_sha256"])
             processed_inputs[(scene_id, mode)] = canonical_sha256(identity)
         if len(processed_tensor_digests) != len(VISUAL_MODES):
