@@ -1,5 +1,14 @@
 {
-  "schema": "ffmpeg-emitted-frame-benchmark-v1",
+  "schema": "ffmpeg-emitted-frame-benchmark-summary-v1",
+  "projection_of_schema": "ffmpeg-emitted-frame-benchmark-v1",
+  "omitted_fields": [
+    "results.*.file_bytes",
+    "results.*.reference_pass.seek_count",
+    "results.*.reference_pass.process_count",
+    "results.*.methods.*.seek_count",
+    "results.*.methods.*.process_count",
+    "results.*.methods.*.elapsed_seconds"
+  ],
   "status": "complete",
   "provenance": "Fresh rerun of the revised benchmark CLI on this commit's source-equivalent working tree; FFmpeg 7.1.5-0+deb13u1. See PR discussion for exact commands. Not the earlier pre-revision summary.",
   "versions": {
