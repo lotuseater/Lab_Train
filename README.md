@@ -5,6 +5,16 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Reasoning review and bilingual exercises · 20 December 2026
+
+The [checked specialist selection and new exercises](reasoning-checked-20261220/README.md)
+address repeated probability calculations across splits, conflicting answer instructions and
+logic shortcuts. The checked selection has 33,442 train rows and preserves the original 1,613
+held-out rows. A separate supplement has 7,584 English and Ukrainian train rows and 2,256
+public development rows. [Audit and hashes](reasoning-checked-20261220/REPORT.json) ·
+[Materialized exercises and exclusion list](reasoning-checked-20261220/data).
+The release leaves historical banks, token IDs and active runs unchanged.
+
 ## reasoning-worked-v2 — worked reasoning solutions for the specialist (16 Dec 2026)
 
 34,696 training rows and 1,613 held-out rows. See `reasoning-worked-v2/README.md`.
