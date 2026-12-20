@@ -195,7 +195,9 @@ def validate_observations(observations, panel, *, expected_scenes=27,
                          "decoder_work", "choice_evidence"), "row")
         if row["schema"] != ROW_SCHEMA or row["mode"] not in MODES:
             raise ValueError("invalid row schema or mode")
-        key = (row["mode"], row["scene_id"], row["description_id"], row["orientation"])
+        scene_id = text(row["scene_id"], "row.scene_id")
+        description_id = text(row["description_id"], "row.description_id")
+        key = (row["mode"], scene_id, description_id, row["orientation"])
         if key not in expected or key in cells:
             raise ValueError("unexpected or duplicate observation cell")
         cells[key] = row
@@ -205,14 +207,14 @@ def validate_observations(observations, panel, *, expected_scenes=27,
             raise ValueError("answer must be a retained string")
         for field in ("question_text_sha256", "rendered_prompt_sha256", "input_sha256"):
             digest(row[field], field)
-        question_hashes[(row["scene_id"], row["description_id"], row["orientation"])].add(
+        question_hashes[(scene_id, description_id, row["orientation"])].add(
             row["question_text_sha256"])
-        expected_original = design["original_targets"][(row["scene_id"], row["description_id"])]
+        expected_original = design["original_targets"][(scene_id, description_id)]
         expected_target = (expected_original if row["orientation"] == "original" else
                            {"A": "B", "B": "A"}[expected_original])
         if row["target"] != expected_target:
             raise ValueError("orientation targets must be opposite and match the locked panel")
-        target_pairs[(row["mode"], row["scene_id"], row["description_id"])][row["orientation"]] = row["target"]
+        target_pairs[(row["mode"], scene_id, description_id)][row["orientation"]] = row["target"]
         tokens = positive_int(row["emitted_visual_tokens"], "emitted visual tokens",
                               allow_zero=True)
         if (row["mode"] == "text") != (tokens == 0):
@@ -236,8 +238,10 @@ def validate_observations(observations, panel, *, expected_scenes=27,
         else:
             exact_keys(evidence, ("raw_answer_sha256",), "choice_evidence")
             digest(evidence["raw_answer_sha256"], "raw answer digest")
+            if evidence["raw_answer_sha256"] != hashlib.sha256(row["answer"].encode()).hexdigest():
+                raise ValueError("raw answer digest mismatch")
         correct = row["answer"] == row["target"]
-        scene_success[(row["mode"], row["scene_id"])].append(correct)
+        scene_success[(row["mode"], scene_id)].append(correct)
         mode_rows[row["mode"]] += 1
         mode_correct[row["mode"]] += int(correct)
         visual_tokens[row["mode"]] += tokens

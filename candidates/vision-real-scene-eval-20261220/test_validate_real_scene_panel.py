@@ -135,6 +135,17 @@ class RealScenePanelTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "panel digest mismatch"):
             v.validate_observations(o, p, expected_scenes=2)
 
+    def test_rejects_nontext_ids_and_unbound_free_generation(self):
+        p = panel(); o = observations(p)
+        o["rows"][0]["scene_id"] = ["scene-0"]
+        with self.assertRaisesRegex(ValueError, "invalid row.scene_id"):
+            v.validate_observations(o, p, expected_scenes=2)
+        o = observations(p); o["run"]["inference_mode"] = "free_generation"
+        for row in o["rows"]:
+            row["choice_evidence"] = {"raw_answer_sha256": h("not-the-answer")}
+        with self.assertRaisesRegex(ValueError, "raw answer digest mismatch"):
+            v.validate_observations(o, p, expected_scenes=2)
+
     def test_cli_and_duplicate_json_field(self):
         p = panel(); o = observations(p)
         with tempfile.TemporaryDirectory() as tmp:
