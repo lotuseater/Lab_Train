@@ -14,6 +14,11 @@ python3 -m unittest -v vision-data/test_validate_registry.py
 
 `training_allowed` is deliberately false while a package has no separately
 granted redistribution/training license.  `NOASSERTION` is not permission.
+Changing it to true requires a `license_source` object that pins a permission
+artifact inside the dataset package by Git blob SHA-1 and binds that artifact
+to the entry version, current manifest blob and exact payload SHA-256 set.
+An empty string, URL, unpinned license name or permission for an older payload
+cannot admit training.
 An evaluation contract is never a training source.  In particular,
 `vision-real-scene-eval-v2` is only a validator contract until the existing
 data owner materializes the public-safe scene panel and observations from the

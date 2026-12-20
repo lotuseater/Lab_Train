@@ -50,6 +50,63 @@ def _read(root: Path, relative: str, field: str) -> bytes:
     return path.read_bytes()
 
 
+def _validate_license_source(
+    source: Any,
+    *,
+    prefix: str,
+    package_root: str,
+    license_id: str,
+    entry_version: int,
+    manifest_sha: str,
+    reserved_paths: set[str],
+    payload_shas: list[str],
+    root: Path | None,
+) -> int:
+    """Validate a byte-pinned permission artifact bound to this dataset version."""
+    field = f"{prefix}.rights.license_source"
+    if not isinstance(source, dict):
+        raise RegistryError(f"{field}: expected pinned artifact object")
+    if source.get("kind") != "repository_file":
+        raise RegistryError(f"{field}.kind: expected repository_file")
+    source_path = _relative_path(source.get("path"), f"{field}.path")
+    if not source_path.startswith(package_root + "/"):
+        raise RegistryError(f"{field}.path: outside package")
+    if source_path in reserved_paths:
+        raise RegistryError(f"{field}.path: permission artifact must be a distinct file")
+    source_sha = _hex(source.get("git_blob_sha1"), 40, f"{field}.git_blob_sha1")
+    if source.get("version") != entry_version:
+        raise RegistryError(f"{field}.version: must match dataset version")
+    bound_manifest = _hex(
+        source.get("manifest_git_blob_sha1"),
+        40,
+        f"{field}.manifest_git_blob_sha1",
+    )
+    if bound_manifest != manifest_sha:
+        raise RegistryError(f"{field}.manifest_git_blob_sha1: does not bind current manifest")
+    bound_payloads = source.get("payloads_sha256")
+    if not isinstance(bound_payloads, list) or any(not isinstance(x, str) for x in bound_payloads):
+        raise RegistryError(f"{field}.payloads_sha256: expected digest list")
+    normalized_payloads = [
+        _hex(value, 64, f"{field}.payloads_sha256[{index}]")
+        for index, value in enumerate(bound_payloads)
+    ]
+    if len(set(normalized_payloads)) != len(normalized_payloads):
+        raise RegistryError(f"{field}.payloads_sha256: duplicate digest")
+    if sorted(normalized_payloads) != sorted(payload_shas):
+        raise RegistryError(f"{field}.payloads_sha256: does not bind current payloads")
+    if root is None:
+        return 0
+    source_data = _read(root, source_path, f"{field}.path")
+    if _git_blob_sha1(source_data) != source_sha:
+        raise RegistryError(f"{field}.git_blob_sha1: byte mismatch")
+    normalized_source = b" ".join(source_data.strip().lower().split())
+    if len(normalized_source) < 16 or license_id.lower().encode("utf-8") not in normalized_source:
+        raise RegistryError(
+            f"{field}.path: permission artifact needs substantive text naming the license"
+        )
+    return 1
+
+
 def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]:
     if not isinstance(document, dict) or document.get("schema") != SCHEMA:
         raise RegistryError(f"schema: expected {SCHEMA}")
@@ -126,8 +183,6 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             raise RegistryError(f"{prefix}.rights: NOASSERTION cannot authorize training")
         if role == "evaluation_contract" and rights["training_allowed"]:
             raise RegistryError(f"{prefix}: evaluation contract cannot authorize training")
-        if rights["training_allowed"] and not isinstance(rights.get("license_source"), str):
-            raise RegistryError(f"{prefix}.rights: training permission needs license_source")
 
         public_not_blind = entry.get("public_not_blind")
         if not isinstance(public_not_blind, bool):
@@ -152,6 +207,7 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             raise RegistryError(f"{prefix}.payloads: contract-only entry must have none")
 
         local_payloads: set[str] = set()
+        local_payload_shas: list[str] = []
         for payload_index, payload in enumerate(payloads):
             pp = f"{prefix}.payloads[{payload_index}]"
             if not isinstance(payload, dict):
@@ -163,6 +219,7 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             if payload_path in local_payloads:
                 raise RegistryError(f"{pp}.path: duplicate")
             local_payloads.add(payload_path)
+            local_payload_shas.append(payload_sha)
             if role == "train_candidate":
                 train_payloads.add(payload_path)
             if root is not None:
@@ -170,6 +227,19 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
                 if hashlib.sha256(data).hexdigest() != payload_sha:
                     raise RegistryError(f"{pp}.sha256: byte mismatch")
                 checked_files += 1
+
+        if rights["training_allowed"]:
+            checked_files += _validate_license_source(
+                rights.get("license_source"),
+                prefix=prefix,
+                package_root=package_root,
+                license_id=license_id,
+                entry_version=entry["version"],
+                manifest_sha=manifest_sha,
+                reserved_paths={manifest_path, producer, *local_payloads},
+                payload_shas=local_payload_shas,
+                root=root,
+            )
 
         if role == "evaluation_contract":
             eval_paths.add(package_root)
