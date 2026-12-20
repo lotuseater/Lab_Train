@@ -7,11 +7,14 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 
 ## Multitopic review · 20 December 2026
 
-The [21-topic training candidate](mixed-topic-27b/candidates/practice-20261220/README.md)
-filters overlap with specialist development data and adds grouped exercises in Ukrainian,
-concise language, mathematics, physics, programming and civilian flight simulation.
-Rebuild the full selection from its pinned source. Do not append its additions to the
-older training pack, which contains 1,418 of the specialist's 1,613 evaluation prompts.
+The [full 21-topic training candidate](mixed-topic-27b/candidates/practice-20261220/COMPLETE.md)
+has 101,438 training prompts and 762 new public diagnostics. It includes the
+[core review](mixed-topic-27b/candidates/practice-20261220/README.md) and covers
+language, programming, science, civilian flight simulation, spatial reasoning and
+applied skills. [Topic counts and hashes](mixed-topic-27b/candidates/practice-20261220/COMPLETE.json)
+include the reviewed Values and Politics labels. Rebuild from the pinned sources.
+The older training file contains 1,418 of the specialist's 1,613 evaluation prompts.
+Adding new examples to that older file would preserve this overlap.
 
 ## Second reasoning pass · 20 December 2026
 
