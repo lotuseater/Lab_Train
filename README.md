@@ -5,6 +5,15 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Current multitopic candidate · 20 December 2026
+
+Use the [extended training selection](mixed-topic-27b/candidates/refined-20261220/EXTENDED.md)
+for new comparisons. It includes the reasoning revision below, plus corrections and
+practice in Ukrainian, concise replies, programming, mathematics, physics and civilian
+simulation. [The manifest](mixed-topic-27b/candidates/refined-20261220/applied/EXTENDED.json)
+covers 103,267 training prompts and 1,651 public checks. All 9,400 Values and Politics
+records and the topic weights are unchanged from #134. Build one complete export.
+
 ## Updated reasoning selection · 20 December 2026
 
 The [refined 21-topic candidate](mixed-topic-27b/candidates/refined-20261220/README.md)
