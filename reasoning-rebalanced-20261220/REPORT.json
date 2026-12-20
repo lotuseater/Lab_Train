@@ -1,0 +1,90 @@
+{
+  "bank": {
+    "bank": "reasoning-rebalanced-20261220",
+    "licence_evidence": {
+      "attribution": "GSM8K (openai/gsm8k, MIT), AQuA-RAT (deepmind/aqua_rat, Apache-2.0), FLDx2 (CC-BY-4.0); the rest is made by Lab programs or Lab-run generators"
+    },
+    "licences": {
+      "Apache-2.0": 7098,
+      "CC-BY-4.0": 8376,
+      "MIT": 7438,
+      "lab-generated": 13115
+    },
+    "rows": 36027,
+    "sha256": {
+      "rows-00000.jsonl": "d2a49b4ddcef30e78c1c520d528a2573adb336cd9dedb031369fb2a2bab5cde3"
+    },
+    "split_counts": {
+      "dev-select": 1200,
+      "dev-unseen": 413,
+      "train": 34414
+    },
+    "split_sha256": {
+      "dev-select": "84cbf982ee08d0db4341f369661d6376d2e81bd0b99d1f5234e2a00bbd11b44a",
+      "dev-unseen": "3adf8e77ce1bcc4596c95e69400398395bbe11f059836f338acbf3452d7101c9",
+      "train": "c31c5cf0b0dd54fb02012f8d6b7ebe97cec56239d0dc5b3309a06d4fd38799fe"
+    },
+    "status": "candidate",
+    "train_languages": {
+      "en": 31174,
+      "uk": 3240
+    },
+    "train_topics": {
+      "logic": 9254,
+      "mathematics": 17600,
+      "probability": 3045,
+      "spatial": 4515
+    },
+    "version": "20261220",
+    "writers": {
+      "gen:hitachi-nlp/FLDx2@4ed4bc0dac57ebe4b34020070f29f8105d672e57": 8376,
+      "human:deepmind/aqua_rat": 7098,
+      "human:openai/gsm8k": 7438,
+      "program": 830,
+      "program:bayes-worked-prefix-1216-v1": 1170,
+      "program:independent-symbolic-verifier-v1": 682,
+      "program:joint-evidence": 1152,
+      "program:spatial-worked-prefix-1216-v1": 4612,
+      "program:tariff-worked-prefix-1216-v1": 2086,
+      "synthetic:codex-multitopic-1215": 2583
+    }
+  },
+  "files": {
+    "additions.jsonl": {
+      "rows": 1152,
+      "sha256": "e36d9805f0ba73bc161702668d7a695e506d3d99f4f4771cc15cfbd970f74b4f"
+    },
+    "edits.jsonl": {
+      "rows": 2741,
+      "sha256": "48220445780a18edd06ef61d9a8c808f533bf12775368bed54ad6cdd379b9668"
+    },
+    "excluded.jsonl": {
+      "rows": 180,
+      "sha256": "6ddec44bf44241026db1622214913e7206d9939b6be0e0b79375ac3c3f9647c5"
+    },
+    "public.jsonl": {
+      "rows": 288,
+      "sha256": "17eec004fa2fffdf2ba6a5782126c7494b1730eef0db22866b74a48e144e8c5a"
+    }
+  },
+  "parent_manifest": "50aa1ca38a7882af4541aa6b995a79ec9968d5c9040fa0302826c193c13d457f",
+  "parent_rows": "6579f1cf5bedb62c35a3362555d529623267918c3abc63209527d0d9b9b39fa2",
+  "screen": {
+    "edits": {
+      "fld": 2572,
+      "sp-orientation": 169
+    },
+    "excluded": 180,
+    "excluded_clusters": 178,
+    "expanded_keys": 479,
+    "held_keys": 68,
+    "matches": 179,
+    "proof_wording": 280,
+    "remaining_overlap": 0,
+    "retained_deduction_digits": {
+      "0": 58,
+      "8": 46
+    },
+    "retained_keys": 324
+  }
+}

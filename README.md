@@ -33,12 +33,19 @@ include the reviewed Values and Politics labels. Rebuild from the pinned sources
 The older training file contains 1,418 of the specialist's 1,613 evaluation prompts.
 Adding new examples to that older file would preserve this overlap.
 
+## Current reasoning specialist · 20 December 2026
+
+Use [the specialist with joint evidence](reasoning-rebalanced-20261220/README.md)
+for new comparisons. It replaces the checked bank from #130. The 34,414 training
+rows include 1,152 new bilingual exercises. The original 1,613 evaluation records
+are byte-identical. Score the 288 new public checks separately.
+
 ## Second reasoning pass · 20 December 2026
 
 The [revised bilingual supplement](reasoning-pass2-20261220/README.md) replaces the #130
 supplement for new comparisons. Its 8,176 training rows and 2,448 public diagnostics
 separate repeated posterior updates and signed path pairs, and add matched scheduling
-questions. Keep the checked specialist bank below. Do not combine both supplements.
+questions. Use it alongside the current specialist bank. Do not combine both supplements.
 
 ## Reasoning review and bilingual exercises · 20 December 2026
 
