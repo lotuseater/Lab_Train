@@ -77,6 +77,8 @@ def positive_int(value, name, *, allow_zero=False):
 
 
 def validate_panel(panel, *, expected_scenes=27, expected_descriptions=2):
+    if expected_descriptions != 2:
+        raise ValueError("this contract requires exactly two descriptions per scene")
     exact_keys(panel, ("schema", "panel_id", "source", "selection", "scenes",
                        "acceptance"), "panel")
     if panel["schema"] != PANEL_SCHEMA:
@@ -281,15 +283,14 @@ def main():
     parser.add_argument("panel")
     parser.add_argument("observations", nargs="?")
     parser.add_argument("--expected-scenes", type=int, default=27)
-    parser.add_argument("--expected-descriptions", type=int, default=2)
     args = parser.parse_args()
     panel = strict_load(args.panel)
     result = (validate_observations(strict_load(args.observations), panel,
                                     expected_scenes=args.expected_scenes,
-                                    expected_descriptions=args.expected_descriptions)
+                                    expected_descriptions=2)
               if args.observations else
               validate_panel(panel, expected_scenes=args.expected_scenes,
-                             expected_descriptions=args.expected_descriptions))
+                             expected_descriptions=2))
     print(json.dumps(result, sort_keys=True, ensure_ascii=False, allow_nan=False))
 
 

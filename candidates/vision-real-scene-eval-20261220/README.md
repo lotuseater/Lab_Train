@@ -24,7 +24,7 @@ Validate the actual locked package after the data owner supplies public-safe has
 
 ```sh
 python3 validate_real_scene_panel.py panel.json observations.json \
-  --expected-scenes 27 --expected-descriptions 2
+  --expected-scenes 27
 ```
 
 The previously measured 27-scene Base run (62/108 full-resolution answers but 0/27 complete scenes) is evidence motivating this contract, not a fixture and not copied here. This package does not authorize a model launch, distribute source data, establish Qwen/Instruct quality, or replace train/evaluation split review.
