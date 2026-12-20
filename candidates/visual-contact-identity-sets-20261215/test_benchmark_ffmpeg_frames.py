@@ -1,4 +1,6 @@
+import json
 import unittest
+from pathlib import Path
 from benchmark_ffmpeg_frames import aggregate_events, decoder_event_count, parse_pts, validate
 class EmittedFrameTests(unittest.TestCase):
     def setUp(self): self.h=["a","b","c"]; self.p=[(0,(1,30)),(1,(1,30)),(2,(1,30))]
@@ -26,4 +28,16 @@ class EmittedFrameTests(unittest.TestCase):
         pts=parse_pts(log)
         self.assertEqual(pts,[(1000,(1,30000)),(1001,(1,30000))])
         self.assertNotEqual(pts[0],pts[1])
+    def test_committed_summary_declares_projection(self):
+        summary=json.loads(Path(__file__).with_name("observed-summary.json").read_text())
+        self.assertEqual(summary["schema"],"ffmpeg-emitted-frame-benchmark-summary-v1")
+        self.assertEqual(summary["projection_of_schema"],"ffmpeg-emitted-frame-benchmark-v1")
+        self.assertEqual(set(summary["omitted_fields"]),{
+            "results.*.file_bytes",
+            "results.*.reference_pass.seek_count",
+            "results.*.reference_pass.process_count",
+            "results.*.methods.*.seek_count",
+            "results.*.methods.*.process_count",
+            "results.*.methods.*.elapsed_seconds",
+        })
 if __name__=="__main__": unittest.main()
