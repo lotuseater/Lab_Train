@@ -1,0 +1,114 @@
+{
+  "core_edits": {
+    "agreement": 8,
+    "conditioning": 65
+  },
+  "core_exclusions": {
+    "dev-select": 1005,
+    "dev-unseen": 413,
+    "equivalent-1215": 10,
+    "equivalent-specialist": 5495,
+    "excluded-130": 1254,
+    "group-sibling": 1543,
+    "unchecked-run-end": 1
+  },
+  "core_manifest": "9614d0b11a41ce212f22e0446fe90f07d10d6a832080122a3ed26a8eaaa930d8",
+  "extra_groups": {
+    "accuracy-weights/check": 4,
+    "accuracy-weights/train": 20,
+    "clipped-components/check": 5,
+    "clipped-components/train": 25,
+    "defect-rates/check": 4,
+    "defect-rates/train": 20,
+    "formula-copy/check": 2,
+    "formula-copy/train": 10,
+    "inventory-revisions/check": 4,
+    "inventory-revisions/train": 20,
+    "meeting-windows/check": 4,
+    "meeting-windows/train": 20,
+    "physical-path/check": 2,
+    "physical-path/train": 10,
+    "revised-arguments/check": 4,
+    "revised-arguments/train": 20
+  },
+  "extra_languages": {
+    "check/en": 136,
+    "check/uk": 120,
+    "train/en": 680,
+    "train/uk": 600
+  },
+  "original_train": "9c1d5eda74f47f1d7180ea0ef8ca153e0b8c9f48c8e6c0c1472205710a8e378c",
+  "revised_topic_cases": {
+    "vp26a-exit-export": "diary portability",
+    "vp26a-lecture-vote": "textual evidence",
+    "vp26a-meeting-vote": "accurate minutes",
+    "vp26a-name-translation": "addressing the sender",
+    "vp26a-reverse-chronicle": "creative writing",
+    "vp26a-shared-tool-fork": "project autonomy",
+    "vp26a-two-homes": "sibling preferences",
+    "vp26f-help-20": "bilingual notice",
+    "vp26g-model-regression": "language access",
+    "vp26h-silent-board": "charity governance",
+    "vp26n-creative-translation-choice": "poetic translation",
+    "vp26q-ai-dont-overcorrect": "preserving fiction",
+    "vp26x-creative-translation": "title translation"
+  },
+  "revised_topic_rows": 104,
+  "rows": {
+    "check": 762,
+    "train": 101438
+  },
+  "sha256": {
+    "changes.jsonl": "199d19e6e347fc148c5b92c6a3ad47dad05d765e1d886682c1b7156d38c43f2c",
+    "check.jsonl": "0055149ea4a50f4669090a2b50e483ba0b1e4ce5c8e60089e15d420ecde3efb2",
+    "extra-check.jsonl": "1639c7f1b296dcfe6a885e0602c21aab53fdf1eb049d6ee84c82b10fa272d1d9",
+    "extra-train.jsonl": "5ea510371145405cd00abfb4d8beb77e171a7dbe05de0d1a1fbe0afa6a318310",
+    "train.jsonl": "fb04a8be3ae350d3eb716c70ccc7b95a7d29ee8f7245ec6f95a9d5709d15803f",
+    "weights.json": "e249fa1f59ba2d1140892688fbd602a9ee4d7ffb441a9f40e510fbd0d3d3ba05"
+  },
+  "status": "candidate",
+  "topic_rows": {
+    "check": {
+      "analysis": 32,
+      "concise": 56,
+      "cpp": 40,
+      "drone-navigation": 96,
+      "english-evidence": 16,
+      "flight-simulation": 80,
+      "machine-learning": 32,
+      "mathematics": 72,
+      "physics": 72,
+      "planning": 40,
+      "practical-pc": 32,
+      "python": 32,
+      "recall": 32,
+      "software-engineering": 16,
+      "spatial": 40,
+      "tool-use": 32,
+      "ukrainian": 42
+    },
+    "train": {
+      "analysis": 1063,
+      "concise": 1688,
+      "cpp": 3965,
+      "drone-navigation": 1552,
+      "english-evidence": 996,
+      "flight-simulation": 1478,
+      "logic": 19621,
+      "machine-learning": 1438,
+      "mathematics": 3894,
+      "physics": 2264,
+      "planning": 1102,
+      "politics": 1120,
+      "practical-pc": 1614,
+      "probability": 14078,
+      "python": 1482,
+      "recall": 1073,
+      "software-engineering": 2838,
+      "spatial": 5852,
+      "tool-use": 1079,
+      "ukrainian": 24961,
+      "values": 8280
+    }
+  }
+}

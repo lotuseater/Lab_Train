@@ -1,5 +1,9 @@
 # Multitopic practice · 20 December 2026
 
+**For the full selection use [complete.py and its reproduction guide](COMPLETE.md).**
+That export includes this core, eight additional practice topics and the reviewed
+Values and Politics labels. It has 101,438 training rows and 762 public checks.
+
 This candidate rebuilds the [15 December training selection](../all-topics-20261215/README.md)
 for a future comparison. It changes no deployed pack, model, sampler or diagnostic. In this
 directory the core selection contains **100,158 training records across 21 topics**.
