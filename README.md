@@ -5,6 +5,13 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Second reasoning pass · 20 December 2026
+
+The [revised bilingual supplement](reasoning-pass2-20261220/README.md) replaces the #130
+supplement for new comparisons. Its 8,176 training rows and 2,448 public diagnostics
+separate repeated posterior updates and signed path pairs, and add matched scheduling
+questions. Keep the checked specialist bank below. Do not combine both supplements.
+
 ## Reasoning review and bilingual exercises · 20 December 2026
 
 The [checked specialist selection and new exercises](reasoning-checked-20261220/README.md)
