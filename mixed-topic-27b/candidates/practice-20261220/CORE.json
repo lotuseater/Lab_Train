@@ -1,0 +1,116 @@
+{
+  "added_languages": {
+    "check/en": 232,
+    "check/uk": 274,
+    "train/en": 1264,
+    "train/uk": 1478
+  },
+  "edited": {
+    "agreement": 8,
+    "conditioning": 65
+  },
+  "excluded": {
+    "dev-select": 1005,
+    "dev-unseen": 413,
+    "equivalent-1215": 10,
+    "equivalent-specialist": 5495,
+    "excluded-130": 1254,
+    "group-sibling": 1543,
+    "unchecked-run-end": 1
+  },
+  "groups": {
+    "balance-scan/check": 2,
+    "balance-scan/train": 14,
+    "closure-state/check": 2,
+    "closure-state/train": 14,
+    "compact-bounds/check": 2,
+    "compact-bounds/train": 10,
+    "compact-status/check": 2,
+    "compact-status/train": 10,
+    "frame-rotation/check": 6,
+    "frame-rotation/train": 34,
+    "graph-curvature/check": 6,
+    "graph-curvature/train": 34,
+    "height-model/check": 4,
+    "height-model/train": 20,
+    "linear-systems/check": 6,
+    "linear-systems/train": 34,
+    "map-copies/check": 4,
+    "map-copies/train": 20,
+    "name-roles/check": 2,
+    "name-roles/train": 10,
+    "number-agreement/check": 3,
+    "number-agreement/train": 15,
+    "park-axes/check": 4,
+    "park-axes/train": 20,
+    "resolve-reference/check": 1,
+    "resolve-reference/train": 7,
+    "run-heads/check": 2,
+    "run-heads/train": 14,
+    "signed-division/check": 2,
+    "signed-division/train": 10,
+    "signed-step/check": 4,
+    "signed-step/train": 20,
+    "sql-null/check": 2,
+    "sql-null/train": 14,
+    "time-grid/check": 4,
+    "time-grid/train": 20,
+    "travel-distance/check": 6,
+    "travel-distance/train": 34
+  },
+  "parent_check": "dcf7dad0b2d61c0d895f68bf0e6d5eafe35c4df66f105e92c2bea9678c3d1f34",
+  "parent_train": "9c1d5eda74f47f1d7180ea0ef8ca153e0b8c9f48c8e6c0c1472205710a8e378c",
+  "probability": {
+    "checked": 15204,
+    "lights-matches": 6776,
+    "other-matches": 241
+  },
+  "rows": {
+    "check": 506,
+    "train": 100158
+  },
+  "sha256": {
+    "additions.jsonl": "14b05e0c360ebc15077ecb646d1e4d8a28ff7bc4a70718c17e3212e613248162",
+    "changes.jsonl": "75ca009903f69ff58d7693957dd65a255efdd954a9d20aa168bf15935c57a88a",
+    "check.jsonl": "2cca96b0d441cd70946166c953ee0ddedce6da9e2300a2d537a91b3196d82285",
+    "train.jsonl": "911b004f4a6c2dcc62e031ff7c17826ccc5ae29ce53f8c2116c516b19d9c505c",
+    "weights.json": "e249fa1f59ba2d1140892688fbd602a9ee4d7ffb441a9f40e510fbd0d3d3ba05"
+  },
+  "status": "candidate",
+  "topic_rows": {
+    "check": {
+      "concise": 56,
+      "cpp": 40,
+      "drone-navigation": 96,
+      "flight-simulation": 80,
+      "mathematics": 72,
+      "physics": 72,
+      "python": 32,
+      "software-engineering": 16,
+      "ukrainian": 42
+    },
+    "train": {
+      "analysis": 903,
+      "concise": 1688,
+      "cpp": 3965,
+      "drone-navigation": 1552,
+      "english-evidence": 916,
+      "flight-simulation": 1478,
+      "logic": 19621,
+      "machine-learning": 1278,
+      "mathematics": 3894,
+      "physics": 2264,
+      "planning": 902,
+      "politics": 1224,
+      "practical-pc": 1454,
+      "probability": 14078,
+      "python": 1482,
+      "recall": 913,
+      "software-engineering": 2838,
+      "spatial": 5652,
+      "tool-use": 919,
+      "ukrainian": 24961,
+      "values": 8176
+    }
+  }
+}
