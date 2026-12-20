@@ -1,0 +1,101 @@
+{
+  "added_languages": {
+    "check/en": 320,
+    "check/uk": 320,
+    "train/en": 1600,
+    "train/uk": 1600
+  },
+  "excluded": {
+    "bw1-state-reversal": 906,
+    "cluster-sibling": 99,
+    "lamp-same-graph": 1615
+  },
+  "groups": {
+    "preset-outcomes/check": 24,
+    "preset-outcomes/train": 120,
+    "quantifier-scope/check": 16,
+    "quantifier-scope/train": 80
+  },
+  "lamp_audit": {
+    "bw1": 5795,
+    "held_keys": 68,
+    "lamp": 7013,
+    "lamp-fraction": 3443,
+    "lamp-log": 1465,
+    "lamp-round": 1463,
+    "lamp-verdict": 642,
+    "recoded_keys": 479,
+    "ties-to-even": 124
+  },
+  "parent_manifest": "0c6717837edc757978454c98a3fa53e8029df6060786d6ab11d8375f8c5408da",
+  "parent_train": "fb04a8be3ae350d3eb716c70ccc7b95a7d29ee8f7245ec6f95a9d5709d15803f",
+  "protected_sha256": {
+    "politics": "b3d5ef412ae5401e83ac13380c2e6e08277640e68595482ee4f359c756ad5e98",
+    "values": "0e8b53cd5617e4591a909678fbdf1128ad7001d9f68131bacd3cd66ab05f78f2"
+  },
+  "revised": {
+    "boolean-clauses": 1101,
+    "inventory-tags": 2827,
+    "tag-quantifiers": 973
+  },
+  "rows": {
+    "check": 1402,
+    "train": 102018
+  },
+  "sha256": {
+    "changes.jsonl": "f76b8840d9726d660e74f8a1ae315f5c882f15bda1b2a30ed3fae340ee229a60",
+    "check.jsonl": "7b2cb3bfa8d2e25557019d1f33bca142afd3e3c69f282ae9aeea9fd7373aa8e7",
+    "delta-check.jsonl": "0f19872967bb989f1bc6730c7c0b859863bb0d50a85cd97de30d3a2a690fa81d",
+    "delta-train.jsonl": "28cfa2884dbcc9f3b0983fdecc97898e69265caa5f276afd744a4f3b8076b264",
+    "edits.jsonl": "6ef6f1413a1fd0dae23d175190d78769cd2c250b1704e87539a23e2c025e152c",
+    "train.jsonl": "f77b856cccf53936f078c28bea4a208e1942c47aa9651f0b5b52c6b2e3a39ff7",
+    "weights.json": "e249fa1f59ba2d1140892688fbd602a9ee4d7ffb441a9f40e510fbd0d3d3ba05"
+  },
+  "status": "candidate",
+  "topic_rows": {
+    "check": {
+      "analysis": 32,
+      "concise": 56,
+      "cpp": 40,
+      "drone-navigation": 96,
+      "english-evidence": 16,
+      "flight-simulation": 80,
+      "logic": 256,
+      "machine-learning": 32,
+      "mathematics": 72,
+      "physics": 72,
+      "planning": 40,
+      "practical-pc": 32,
+      "probability": 384,
+      "python": 32,
+      "recall": 32,
+      "software-engineering": 16,
+      "spatial": 40,
+      "tool-use": 32,
+      "ukrainian": 42
+    },
+    "train": {
+      "analysis": 1063,
+      "concise": 1688,
+      "cpp": 3965,
+      "drone-navigation": 1552,
+      "english-evidence": 996,
+      "flight-simulation": 1478,
+      "logic": 20901,
+      "machine-learning": 1438,
+      "mathematics": 3894,
+      "physics": 2264,
+      "planning": 1102,
+      "politics": 1120,
+      "practical-pc": 1614,
+      "probability": 13378,
+      "python": 1482,
+      "recall": 1073,
+      "software-engineering": 2838,
+      "spatial": 5852,
+      "tool-use": 1079,
+      "ukrainian": 24961,
+      "values": 8280
+    }
+  }
+}
