@@ -21,6 +21,8 @@ For both near (73,74) and far (73,149) requests, compare sequential full decode,
 
 JSON separates `requested_frames`, `emitted_frames`, and `requested_frames_found`, plus decoder-output events, seeks, processes, and elapsed wall time. `decoder_output_events` counts FFmpeg `-debug_ts` records matching `decoder ->`, including buffered outputs at that logging boundary. It is not an internal codec-operation or bytes-read count; exact counts vary by FFmpeg version/build and are not portable constants. Preview-build cost is `not_measured` because the benchmark starts from an already encoded clip.
 
+`observed-summary.json` is a compact historical projection, not the complete CLI output. Its distinct `ffmpeg-emitted-frame-benchmark-summary-v1` schema names the full source schema and explicitly lists omitted file-size, process/seek-count, and single-run timing fields. Consumers must not treat absent projected fields as zero or unavailable measurements.
+
 Grouped seek is accepted only if every requested frame's hash and PTS match the full-decode reference. Distant requests may cause many unrequested intermediate frames to be emitted, so grouping is not automatically cheaper.
 
 ## Tests and limits
