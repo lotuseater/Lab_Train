@@ -1,0 +1,158 @@
+{
+  "schema": "lab-train-vision-data-registry-v1",
+  "repository": "lotuseater/Lab_Train",
+  "entries": [
+    {
+      "id": "visual-contact-identity-sets-v1",
+      "version": 1,
+      "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
+      "path": "candidates/visual-contact-identity-sets-20261215",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/visual-contact-identity-sets-20261215/manifest.json",
+        "git_blob_sha1": "1787a219ff8dec4132d9b241f86dcbc94d979aa9"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/visual-contact-identity-sets-20261215/generator.py",
+        "producer_sha256": "2ffc68efdd97d9815ef726c4090bc92099d7aacf1d80ff4ac762c46f9ec7ddb5"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; no separate redistribution/training license granted."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep every row sharing group together; untouched renderer families are required for evaluation."
+      },
+      "payloads": [
+        {
+          "path": "candidates/visual-contact-identity-sets-20261215/train.jsonl",
+          "sha256": "7adbfaa2a86f061c6f224fc6f2918112b71c33fa2e62050ab1d06e69fdc2c869"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "visual-run-timing-v1",
+      "version": 1,
+      "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
+      "path": "candidates/visual-run-timing-20261213",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/visual-run-timing-20261213/manifest.json",
+        "git_blob_sha1": "ddb7683fe07b69e5626581bab57c8141fcba5790"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/visual-run-timing-20261213/pixels.py",
+        "producer_sha256": "374a44f22a62af2a236ece52812bd0fd1c80056d49429bf5060a7724404eacba"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; redistribution/training license unspecified."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep both clips and both language prompts for one generated group together."
+      },
+      "payloads": [
+        {
+          "path": "candidates/visual-run-timing-20261213/train.jsonl",
+          "sha256": "82e84f72aade96d8a2656d4fc894373df43da73d16a6d01c34e1fa3437829d5a"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "visual-trajectories-v1",
+      "version": 1,
+      "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
+      "path": "candidates/visual-trajectories-20261213",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/visual-trajectories-20261213/manifest.json",
+        "git_blob_sha1": "9121419db20a34f4579e445b7765be941eabf40c"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/visual-trajectories-20261213/trajectories.cjs",
+        "producer_sha256": "fa2db80dccdccfd5462ce68db35259a0a8d38f844bbb52311db76eaa6b14479f"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; external redistribution/training review pending."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep all renderer cells and paired clips for a group together; hold out complete renderer families."
+      },
+      "payloads": [
+        {
+          "path": "candidates/visual-trajectories-20261213/clear.json",
+          "sha256": "fc0dd1dbc70c02f6b536f8014c98dd45845c4d7dd6a1bf0939fb831e51bb4bb6"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/crowd.json",
+          "sha256": "2f7d19957328912ea713a41210e64c1bf2bd8e84d3b3ce7e9238ec92c22f21d6"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/edge.json",
+          "sha256": "29cdfebe45245a3636ed3736c8258d14c1ff54bc607c9dabe615ef07e6924ad6"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/stripe.json",
+          "sha256": "e896658f7c33089c6c631953a9439cbc0007562ea79c3372f7507b56cc8dcec9"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/tiny.json",
+          "sha256": "4a012c5bd05728ec26cf62b8cc86e8aa213aeccf3cbdb1ca10135d22c3d98806"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "vision-real-scene-eval-v2",
+      "version": 2,
+      "owner": "existing real-scene data owner; VISION-PRIMARY-2 owns the public contract",
+      "path": "candidates/vision-real-scene-eval-20261220",
+      "role": "evaluation_contract",
+      "materialization": "contract_only",
+      "manifest": {
+        "path": "candidates/vision-real-scene-eval-20261220/validate_real_scene_panel.py",
+        "git_blob_sha1": "c02000f259e374f3c86386e200c003d16b36a053"
+      },
+      "provenance": {
+        "kind": "public_safe_contract",
+        "producer": "candidates/vision-real-scene-eval-20261220/validate_real_scene_panel.py",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No photos or blind labels are committed. The owner must verify source rights before public materialization."
+      },
+      "split": {
+        "unit": "scene_id",
+        "scene_disjoint": true,
+        "rule": "Evaluation scenes and every derived mode stay outside training; both A/B orders remain paired within scene."
+      },
+      "payloads": [],
+      "public_not_blind": false,
+      "readiness": "awaiting_owner_materialization"
+    }
+  ]
+}
+
