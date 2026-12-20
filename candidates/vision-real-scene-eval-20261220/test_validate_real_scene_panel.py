@@ -1,4 +1,3 @@
-import copy
 import json
 from pathlib import Path
 import subprocess
@@ -21,16 +20,27 @@ def panel():
             "source_record_sha256": h([scene, "record"]),
             "asset_sha256": h([scene, "asset"]),
             "candidate_pair_sha256": h([scene, "pair"]),
+            "processed_input_by_mode": {
+                **{mode: {
+                    "visual_asset_sha256": h([scene, "visual-asset", mode]),
+                    "preprocessing_sha256": h([scene, "preprocessing", mode]),
+                    "processed_tensor_sha256": h([scene, "processed-tensor", mode]),
+                } for mode in v.VISUAL_MODES},
+                "text": {"no_image": True},
+            },
             "descriptions": [{
                 "description_id": description,
                 "description_sha256": h([scene, description, "description"]),
-                "question_text_sha256": h([scene, description, "question"]),
+                "question_text_sha256_by_orientation": {
+                    orientation: h([scene, description, "question", orientation])
+                    for orientation in v.ORIENTATIONS
+                },
                 "target_in_original": "A" if description == "d0" else "B",
             } for description in ("d0", "d1")],
         })
     return {
         "schema": v.PANEL_SCHEMA,
-        "panel_id": "fixture-real-scenes-v1",
+        "panel_id": "fixture-real-scenes-v2",
         "source": {"dataset": "fixture", "config": "unit", "split": "test",
                    "dataset_version": "1", "license_url": "https://example.invalid/license",
                    "raw_media_in_repository": False},
@@ -61,9 +71,12 @@ def observations(p):
                         "scene_id": scene["scene_id"],
                         "description_id": description["description_id"],
                         "orientation": orientation, "target": target, "answer": target,
-                        "question_text_sha256": h([scene["scene_id"], description["description_id"], orientation]),
-                        "rendered_prompt_sha256": h([mode, scene["scene_id"], description["description_id"], orientation]),
-                        "input_sha256": h(["input", mode, scene["scene_id"], description["description_id"], orientation]),
+                        "question_text_sha256":
+                            description["question_text_sha256_by_orientation"][orientation],
+                        "rendered_prompt_sha256": h([mode, scene["scene_id"],
+                                                      description["description_id"], orientation]),
+                        "processed_input_identity_sha256":
+                            h(scene["processed_input_by_mode"][mode]),
                         "emitted_visual_tokens": 0 if mode == "text" else (39 if mode == "reduced-224" else 301),
                         "decoder_work": {"requested_frames": 0 if mode == "text" else 1,
                                          "emitted_frames": 0 if mode == "text" else 1,
@@ -100,11 +113,31 @@ class RealScenePanelTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "incomplete observation grid"):
             v.validate_observations(o, p, expected_scenes=2)
 
-    def test_rejects_prompt_drift_across_modes(self):
+    def test_rejects_all_modes_changing_question_together(self):
         p = panel(); o = observations(p)
-        o["rows"][0]["question_text_sha256"] = h("changed")
-        with self.assertRaisesRegex(ValueError, "question text differs"):
+        for row in o["rows"]:
+            if (row["scene_id"], row["description_id"], row["orientation"]) == (
+                    "scene-0", "d0", "original"):
+                row["question_text_sha256"] = h("coordinated-wrong-question")
+        with self.assertRaisesRegex(ValueError, "question text does not match the locked panel"):
             v.validate_observations(o, p, expected_scenes=2)
+
+    def test_rejects_unlocked_or_aliased_processed_inputs(self):
+        p = panel(); o = observations(p)
+        for row in o["rows"]:
+            if row["scene_id"] == "scene-0":
+                row["processed_input_identity_sha256"] = h("same-for-every-mode")
+        with self.assertRaisesRegex(ValueError, "processed input does not match"):
+            v.validate_observations(o, p, expected_scenes=2)
+        p = panel()
+        p["scenes"][0]["processed_input_by_mode"]["geometry"] = dict(
+            p["scenes"][0]["processed_input_by_mode"]["full"])
+        with self.assertRaisesRegex(ValueError, "distinct processed-input"):
+            v.validate_panel(p, expected_scenes=2)
+        p = panel(); p["scenes"][0]["processed_input_by_mode"]["text"] = {
+            "no_image": False}
+        with self.assertRaisesRegex(ValueError, "NO_IMAGE"):
+            v.validate_panel(p, expected_scenes=2)
 
     def test_rejects_target_or_score_disagreement(self):
         p = panel(); o = observations(p)
@@ -146,7 +179,7 @@ class RealScenePanelTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "raw answer digest mismatch"):
             v.validate_observations(o, p, expected_scenes=2)
 
-    def test_cli_and_duplicate_json_field(self):
+    def test_cli_duplicate_json_field_and_old_schema(self):
         p = panel(); o = observations(p)
         with tempfile.TemporaryDirectory() as tmp:
             pp, op = Path(tmp)/"panel.json", Path(tmp)/"observations.json"
@@ -159,6 +192,9 @@ class RealScenePanelTests(unittest.TestCase):
             pp.write_text('{"schema":"x","schema":"y"}')
             with self.assertRaisesRegex(ValueError, "duplicate JSON field"):
                 v.strict_load(pp)
+        p = panel(); p["schema"] = "lab.vision-real-scene-panel.v1"
+        with self.assertRaisesRegex(ValueError, "invalid panel schema"):
+            v.validate_panel(p, expected_scenes=2)
 
 
 if __name__ == "__main__":

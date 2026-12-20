@@ -10,10 +10,11 @@ import math
 from pathlib import Path
 
 
-PANEL_SCHEMA = "lab.vision-real-scene-panel.v1"
-OBS_SCHEMA = "lab.vision-real-scene-observations.v1"
-ROW_SCHEMA = "lab.vision-real-scene-answer.v1"
+PANEL_SCHEMA = "lab.vision-real-scene-panel.v2"
+OBS_SCHEMA = "lab.vision-real-scene-observations.v2"
+ROW_SCHEMA = "lab.vision-real-scene-answer.v2"
 MODES = ("full", "reduced-224", "geometry", "text")
+VISUAL_MODES = tuple(mode for mode in MODES if mode != "text")
 ORIENTATIONS = ("original", "reversed")
 LABELS = ("A", "B")
 HEX64 = frozenset("0123456789abcdef")
@@ -117,36 +118,64 @@ def validate_panel(panel, *, expected_scenes=27, expected_descriptions=2):
     scene_ids = set()
     description_keys = set()
     original_targets = {}
+    question_digests = {}
+    processed_inputs = {}
     for scene in scenes:
         exact_keys(scene, ("scene_id", "source_record_sha256", "asset_sha256",
-                           "candidate_pair_sha256", "descriptions"), "scene")
+                           "candidate_pair_sha256", "processed_input_by_mode",
+                           "descriptions"), "scene")
         scene_id = text(scene["scene_id"], "scene_id")
         if scene_id in scene_ids:
             raise ValueError("duplicate scene_id")
         scene_ids.add(scene_id)
         for key in ("source_record_sha256", "asset_sha256", "candidate_pair_sha256"):
             digest(scene[key], key)
+        inputs = scene["processed_input_by_mode"]
+        exact_keys(inputs, MODES, "processed_input_by_mode")
+        processed_tensor_digests = set()
+        for mode in VISUAL_MODES:
+            identity = inputs[mode]
+            exact_keys(identity, ("visual_asset_sha256", "preprocessing_sha256",
+                                  "processed_tensor_sha256"),
+                       f"processed_input_by_mode.{mode}")
+            for field in ("visual_asset_sha256", "preprocessing_sha256",
+                          "processed_tensor_sha256"):
+                digest(identity[field], f"{mode}.{field}")
+            processed_tensor_digests.add(identity["processed_tensor_sha256"])
+            processed_inputs[(scene_id, mode)] = canonical_sha256(identity)
+        if len(processed_tensor_digests) != len(VISUAL_MODES):
+            raise ValueError("visual modes require distinct processed-input identities")
+        if inputs["text"] != {"no_image": True}:
+            raise ValueError("text mode requires explicit NO_IMAGE sentinel")
+        processed_inputs[(scene_id, "text")] = canonical_sha256(inputs["text"])
         descriptions = scene["descriptions"]
         if type(descriptions) is not list or len(descriptions) != expected_descriptions:
             raise ValueError("unexpected descriptions per scene")
         local = set()
         for item in descriptions:
             exact_keys(item, ("description_id", "description_sha256",
-                              "question_text_sha256", "target_in_original"), "description")
+                              "question_text_sha256_by_orientation",
+                              "target_in_original"), "description")
             description_id = text(item["description_id"], "description_id")
             if description_id in local:
                 raise ValueError("duplicate description_id")
             local.add(description_id)
             description_keys.add((scene_id, description_id))
             digest(item["description_sha256"], "description digest")
-            digest(item["question_text_sha256"], "question text digest")
+            questions = item["question_text_sha256_by_orientation"]
+            exact_keys(questions, ORIENTATIONS,
+                       "question_text_sha256_by_orientation")
+            for orientation in ORIENTATIONS:
+                question_digests[(scene_id, description_id, orientation)] = digest(
+                    questions[orientation], f"question text digest for {orientation}")
             if item["target_in_original"] not in LABELS:
                 raise ValueError("invalid original target")
             original_targets[(scene_id, description_id)] = item["target_in_original"]
     if canonical_sha256([s["scene_id"] for s in scenes]) != selection["ordered_scene_ids_sha256"]:
         raise ValueError("ordered scene digest mismatch")
     return {"scene_ids": scene_ids, "description_keys": description_keys,
-            "original_targets": original_targets,
+            "original_targets": original_targets, "question_digests": question_digests,
+            "processed_inputs": processed_inputs,
             "panel_sha256": canonical_sha256(panel), "scenes": len(scene_ids),
             "descriptions": len(description_keys)}
 
@@ -183,7 +212,6 @@ def validate_observations(observations, panel, *, expected_scenes=27,
     if type(rows) is not list or len(rows) != len(expected):
         raise ValueError("incomplete observation grid")
     cells = {}
-    question_hashes = defaultdict(set)
     target_pairs = defaultdict(dict)
     scene_success = defaultdict(list)
     mode_rows = defaultdict(int)
@@ -193,8 +221,8 @@ def validate_observations(observations, panel, *, expected_scenes=27,
     for row in rows:
         exact_keys(row, ("schema", "mode", "scene_id", "description_id", "orientation",
                          "target", "answer", "question_text_sha256",
-                         "rendered_prompt_sha256", "input_sha256", "emitted_visual_tokens",
-                         "decoder_work", "choice_evidence"), "row")
+                         "rendered_prompt_sha256", "processed_input_identity_sha256",
+                         "emitted_visual_tokens", "decoder_work", "choice_evidence"), "row")
         if row["schema"] != ROW_SCHEMA or row["mode"] not in MODES:
             raise ValueError("invalid row schema or mode")
         scene_id = text(row["scene_id"], "row.scene_id")
@@ -207,10 +235,17 @@ def validate_observations(observations, panel, *, expected_scenes=27,
             raise ValueError("invalid orientation or target")
         if type(row["answer"]) is not str:
             raise ValueError("answer must be a retained string")
-        for field in ("question_text_sha256", "rendered_prompt_sha256", "input_sha256"):
-            digest(row[field], field)
-        question_hashes[(scene_id, description_id, row["orientation"])].add(
-            row["question_text_sha256"])
+        digest(row["question_text_sha256"], "question_text_sha256")
+        digest(row["rendered_prompt_sha256"], "rendered_prompt_sha256")
+        expected_question = design["question_digests"][(scene_id, description_id,
+                                                         row["orientation"])]
+        if row["question_text_sha256"] != expected_question:
+            raise ValueError("question text does not match the locked panel")
+        digest(row["processed_input_identity_sha256"],
+               "processed_input_identity_sha256")
+        expected_input = design["processed_inputs"][(scene_id, row["mode"])]
+        if row["processed_input_identity_sha256"] != expected_input:
+            raise ValueError("processed input does not match the locked panel")
         expected_original = design["original_targets"][(scene_id, description_id)]
         expected_target = (expected_original if row["orientation"] == "original" else
                            {"A": "B", "B": "A"}[expected_original])
@@ -250,8 +285,6 @@ def validate_observations(observations, panel, *, expected_scenes=27,
         decoder_seconds[row["mode"]] += work["elapsed_seconds"]
     if set(cells) != expected:
         raise ValueError("incomplete observation grid")
-    if any(len(values) != 1 for values in question_hashes.values()):
-        raise ValueError("question text differs across input modes")
     if any(set(pair) != set(ORIENTATIONS) or set(pair.values()) != set(LABELS)
            for pair in target_pairs.values()):
         raise ValueError("orientation targets must be opposite")
@@ -266,7 +299,7 @@ def validate_observations(observations, panel, *, expected_scenes=27,
             "emitted_visual_tokens_total": visual_tokens[mode],
             "decoder_elapsed_seconds_total": decoder_seconds[mode],
         }
-    return {"schema": "lab.vision-real-scene-validation.v1",
+    return {"schema": "lab.vision-real-scene-validation.v2",
             "panel_sha256": design["panel_sha256"],
             "design": {"scenes": design["scenes"],
                        "descriptions_per_scene": expected_descriptions,
