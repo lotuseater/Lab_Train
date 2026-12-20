@@ -5,6 +5,14 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Multitopic review · 20 December 2026
+
+The [21-topic training candidate](mixed-topic-27b/candidates/practice-20261220/README.md)
+filters overlap with specialist development data and adds grouped exercises in Ukrainian,
+concise language, mathematics, physics, programming and civilian flight simulation.
+Rebuild the full selection from its pinned source. Do not append its additions to the
+older training pack, which contains 1,418 of the specialist's 1,613 evaluation prompts.
+
 ## Second reasoning pass · 20 December 2026
 
 The [revised bilingual supplement](reasoning-pass2-20261220/README.md) replaces the #130
