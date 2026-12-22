@@ -1,0 +1,33 @@
+{
+  "blind_use": false,
+  "files": {
+    "train.jsonl": "90910348bfeceb7df8585cc7266b6706cb817145d5ed9a7d2f3cb64e26b616a6"
+  },
+  "generator_sha256": "4f5091840c27a8ecf72975195dc6cd3b9e302bd06156ef8286ebd5f8e3376849",
+  "groups": 3400,
+  "input_rule": "Only input.question and the rendered media belong in the model input; target, evidence and audit are supervision/provenance.",
+  "media": {
+    "cell_px": 32,
+    "clip_frames": 30,
+    "clip_side": 224,
+    "digest": "sha256 of raw row-major RGB8 bytes (clips: all frames in order)",
+    "image_side": 448
+  },
+  "rights": "No imported assets. No separate redistribution license granted. External overlap unreviewed.",
+  "rows": 3800,
+  "schema": "vision-question-evidence-v1",
+  "source": "Original deterministic procedural pictures and clips; no imported assets or model outputs.",
+  "splits": {
+    "check": 203,
+    "check_wording": 214,
+    "train": 3383
+  },
+  "status": "candidate_train_and_public_checks",
+  "tasks": {
+    "clip_colour": 400,
+    "clip_when": 400,
+    "colour": 1200,
+    "presence": 1200,
+    "side": 600
+  }
+}

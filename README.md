@@ -5,6 +5,14 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Vision questions with evidence · 22 December 2026
+
+[Pictures and clips with exact answers and exact evidence](candidates/vision-question-evidence-20261222/README.md):
+3,800 rows over colour, presence (half absent, with look-alikes), side, and the colour and timing of a brief event
+in a clip. Every row stores the pixels, merged-token cells and frames that hold its answer, so a token or frame
+selector can be scored by what it keeps. Registered in [vision-data](vision-data/README.md); procedural media,
+standard library only.
+
 ## Formal-answer reasoning bank · 22 December 2026
 
 [Questions with exact formal statements](reasoning-formal-20261222/README.md) on logic, looking ahead and counting:
