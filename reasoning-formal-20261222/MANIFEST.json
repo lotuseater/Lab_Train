@@ -1,6 +1,6 @@
 {
  "bank": "reasoning-formal-20261222",
- "lab_commit": "f604edd372fc5cbcd33251ad434db96f402452e1",
+ "lab_commit": "94799761795fc743c3abcc218bd1202d60152782",
  "sources": {
   "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
   "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
@@ -18,7 +18,7 @@
   "dev": {
    "file": "dev.jsonl.gz",
    "rows": 256,
-   "sha256_uncompressed": "78c72b8b9bca9c3ccec30652cfb2c399e5d4cf96a98a8c0242f04ac785497498",
+   "sha256_uncompressed": "262124205d2f819a842d52f2bd9a018fcc458a5b7a5487f24668a14ad3e62d8f",
    "by_subject": {
     "logic": 86,
     "ahead": 85,
@@ -28,7 +28,7 @@
   "words": {
    "file": "words.jsonl.gz",
    "rows": 256,
-   "sha256_uncompressed": "47ec21996645cfcd1c47011f3572ad2ecf022eebdd704aac827f2358ef2fd557",
+   "sha256_uncompressed": "bd79a5829063b793389bc53d1a920ffd0a9e3e156b24021e25b1b2919a281879",
    "by_subject": {
     "logic": 86,
     "ahead": 85,
@@ -38,7 +38,7 @@
   "long": {
    "file": "long.jsonl.gz",
    "rows": 256,
-   "sha256_uncompressed": "18923abf3f332e9b79240c0c4570d564b846b0e1b4c74c671d9322ad0f2ed797",
+   "sha256_uncompressed": "bf2c06afc64cbccc5ab6ab663d2f68363630353713d6ce928e61f5d76650a68f",
    "by_subject": {
     "logic": 86,
     "ahead": 85,
@@ -48,7 +48,7 @@
   "shown": {
    "file": "shown.jsonl.gz",
    "rows": 8,
-   "sha256_uncompressed": "588914bbd2730df4d52d4f911c7fbdc9e5503c4142b9580a0384cb12ab533a12",
+   "sha256_uncompressed": "dd6f3a32372a415ecf332160bb709ef912a5b495b2ea8dc46bdf0c276ec7ef78",
    "by_subject": {
     "logic": 3,
     "ahead": 3,
@@ -58,7 +58,7 @@
   "train": {
    "file": "train.jsonl.gz",
    "rows": 20000,
-   "sha256_uncompressed": "6cca888ce72d5f06545841bdd26fdf124cc1f80224b9344128e0c5602d4f1519",
+   "sha256_uncompressed": "efc5ef366740c1dd3896f730c5d0ccdb7595326daee9a88ec4cf37e2e8b9099c",
    "by_subject": {
     "logic": 6667,
     "ahead": 6667,

@@ -26,6 +26,15 @@ def test_rebuild_is_deterministic_and_matches_published():
     train = [r["prompt"] for r in a["train"]]
     assert not tests & set(train) and len(train) == len(set(train))
     assert [r["prompt"] for r in a["shown"]] == train[:len(a["shown"])]
+    # Statement ends: one per statement, increasing, each at the end of a sentence of the first line (a space or the
+    # line's end follows), and the question ends where the question line does.
+    for rows in a.values():
+        for r in rows:
+            said, ask, _ = r["prompt"].split("\n")
+            ends = r["statement_ends"]
+            assert len(ends) == len(r["statements"]) and ends == sorted(set(ends)) and ends[-1] == len(said)
+            assert all(r["prompt"][e] in " \n" for e in ends)
+            assert r["question_end"] == len(said) + 1 + len(ask)
 
 
 if __name__ == "__main__":
