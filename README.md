@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Formal-answer reasoning bank · 22 December 2026
+
+[Questions with exact formal statements](reasoning-formal-20261222/README.md) on logic, looking ahead and counting:
+20,000 train rows and 768 checks (taught, held-out wordings, longer). Every row carries its formal statements, the
+targets for a specialist's input glue, and the C++ exact engine answers all 20,776 rows right.
+
 ## Current multitopic candidate · 20 December 2026
 
 Use the [reviewed 21-topic export](mixed-topic-27b/candidates/refined-20261220/REVIEWED.md)
