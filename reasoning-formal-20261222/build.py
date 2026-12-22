@@ -41,14 +41,39 @@ def load(lab: Path):
     return formal, lessons
 
 
+def draw_spans(formal, lessons, subject, rng, number, low, high, held, wordings):
+    """formal.draw's steps (same rng calls), keeping the recorded sentence texts, so each statement's end in the prompt
+    is known: (prompt, character end of each statement's sentence, end of the question), offsets end-exclusive. These
+    are the places a working memory writes a statement node, for stage B of the organic plan. A wording may hold a full
+    stop inside its sentence, so the ends come from the recorded sentences, not from punctuation."""
+    for _ in range(1000):
+        rec = formal._Recording(wordings)
+        turn = number * len(lessons.STORIES) + tuple(lessons.STORIES).index("counts") if subject == "counts" else number
+        kind, prompt, _, _, _ = lessons.question(formal.LESSON[subject], rng, turn, low, high, held, rec)
+        if kind != subject:
+            continue
+        said, ask, _ = prompt.split("\n")
+        ends, at = [], 0
+        for text in formal._sentences(said, rec.said):
+            at += len(text)
+            ends.append(at)
+            at += 1
+        return prompt, ends, len(said) + 1 + len(ask)
+    raise ValueError(f"{subject}: no question of that kind in 1000 draws")
+
+
 def rows_of(formal, lessons, wordings, split, rng_name, i, size, held, seed):
     subject = formal.SUBJECTS[i % len(formal.SUBJECTS)]
     sizes = lessons.SIZES[formal.LESSON[subject]]
-    prompt, worked, text, result, statements, question = formal.draw(
-        subject, random.Random(rng_name), i // len(formal.SUBJECTS), *sizes[size], held, wordings)
+    rest = (i // len(formal.SUBJECTS), *sizes[size], held, wordings)
+    prompt, worked, text, result, statements, question = formal.draw(subject, random.Random(rng_name), *rest)
+    same, ends, question_end = draw_spans(formal, lessons, subject, random.Random(rng_name), *rest)
+    if same != prompt or len(ends) != len(statements):
+        raise ValueError(f"{split} {i}: the span draw differs from formal.draw")
     return {"split": split, "seed": seed, "index": i, "subject": subject, "prompt": prompt, "worked": worked,
             "formal": text, "answer": result,
             "statements": [[slot, fields] for slot, fields in statements], "question": list(question),
+            "statement_ends": ends, "question_end": question_end,
             "writer": WRITER, "wordings_writer": wordings.writer, "licence": "lab-generated"}
 
 

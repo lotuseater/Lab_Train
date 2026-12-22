@@ -21,6 +21,8 @@ Subjects are interleaved: logic, ahead, counts (about a third each).
  "statements": [["r_not", {"who": "Levan", "trait": "thrifty"}], ...], "question": ["q_logic", {"who": "Levan", "trait": "wiry"}]}
 ```
 
+`statement_ends` gives, for each statement, the character offset where its sentence ends in the prompt (end-exclusive), and `question_end` does the same for the question. These are the places where a working memory writes a statement node, which stage B of the organic plan aligns with the statements (`labnn/torch_formal_alignment.h`). A wording may hold a full stop or a question mark inside one statement (for example "... no longer belong to Zofia? 1."), so the ends come from the recorded sentences and not from punctuation. They were added on 22 Dec; every other field is byte-identical to the first build.
+
 The slot names and fields are lessons.py's `SLOTS`. The Lab's C++ compiler (`formal_bridge.h`: `compile_logic`, `compile_chances`, `compile_counts`) turns the statements into a typed `FormalGraph` (variables, factors, query), and `solve_horn` / `solve_binary` / `solve_int` answer it.
 
 ## How it is made, and checks
