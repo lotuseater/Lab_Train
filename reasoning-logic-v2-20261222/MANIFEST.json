@@ -1,0 +1,127 @@
+{
+ "bank": "reasoning-logic-v2-20261222",
+ "lab_commit": "46d0b9e2b2594438f65501de43897a87c5707c06",
+ "sources": {
+  "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
+  "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
+  "panel.py": "a3c7ccce46d375c92f5746f66ab35e2a09e1271fe7ef83174e7687340fc190d1",
+  "wordings.json": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59"
+ },
+ "wordings_sha256": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59",
+ "wordings_writer": "deepseek-v4.1-flash",
+ "writer": "program:lab-logic-v2-1222",
+ "settings": {
+  "train": 20000,
+  "tests": 512,
+  "seed": 0
+ },
+ "files": {
+  "train": {
+   "file": "train.jsonl.gz",
+   "rows": 20000,
+   "sha256_uncompressed": "134526519efb6d9126122f5c54250e3962418238ae847a84c896154e6546309f",
+   "answers": {
+    "unknown": 6658,
+    "false": 6548,
+    "true": 6794
+   },
+   "unknown_kinds": {
+    "orphan": 2146,
+    "short": 2288,
+    "other": 2224
+   },
+   "rounds": {
+    "1": 2684,
+    "2": 2696,
+    "3": 2693,
+    "4": 2708,
+    "5": 2561,
+    "None": 6658
+   },
+   "baselines": {
+    "majority": 0.3397,
+    "orphan_rule": 0.3511
+   }
+  },
+  "dev": {
+   "file": "dev.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "0648a2c8bc3c3e7a2fe2a8aab86e6ff42094801838c21b05ed87da0de71dc7b8",
+   "answers": {
+    "unknown": 187,
+    "false": 154,
+    "true": 171
+   },
+   "unknown_kinds": {
+    "other": 66,
+    "short": 59,
+    "orphan": 62
+   },
+   "rounds": {
+    "1": 57,
+    "2": 73,
+    "3": 67,
+    "4": 56,
+    "5": 72,
+    "None": 187
+   },
+   "baselines": {
+    "majority": 0.3652,
+    "orphan_rule": 0.3574
+   }
+  },
+  "words": {
+   "file": "words.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "a58596953d0ec5f6b8ba7f780225bc4157e84546344dade9f5bbbea173ca979e",
+   "answers": {
+    "unknown": 186,
+    "false": 171,
+    "true": 155
+   },
+   "unknown_kinds": {
+    "other": 52,
+    "short": 71,
+    "orphan": 63
+   },
+   "rounds": {
+    "1": 55,
+    "2": 57,
+    "3": 60,
+    "4": 89,
+    "5": 65,
+    "None": 186
+   },
+   "baselines": {
+    "majority": 0.3633,
+    "orphan_rule": 0.3809
+   }
+  },
+  "long": {
+   "file": "long.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "a87eb404e7950a6ecfc75f83267c8c6de1372c9b398860c93c5d549979626c61",
+   "answers": {
+    "true": 174,
+    "false": 172,
+    "unknown": 166
+   },
+   "unknown_kinds": {
+    "orphan": 52,
+    "short": 54,
+    "other": 60
+   },
+   "rounds": {
+    "6": 97,
+    "7": 79,
+    "8": 87,
+    "9": 83,
+    "None": 166
+   },
+   "baselines": {
+    "majority": 0.3398,
+    "orphan_rule": 0.3438
+   }
+  }
+ }
+}
