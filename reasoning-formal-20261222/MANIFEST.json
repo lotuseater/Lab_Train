@@ -1,0 +1,69 @@
+{
+ "bank": "reasoning-formal-20261222",
+ "lab_commit": "f604edd372fc5cbcd33251ad434db96f402452e1",
+ "sources": {
+  "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
+  "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
+  "wordings.json": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59"
+ },
+ "wordings_sha256": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59",
+ "wordings_writer": "deepseek-v4.1-flash",
+ "writer": "program:lab-formal-bank-1222",
+ "settings": {
+  "train": 20000,
+  "tests": 256,
+  "seed": 0
+ },
+ "files": {
+  "dev": {
+   "file": "dev.jsonl.gz",
+   "rows": 256,
+   "sha256_uncompressed": "78c72b8b9bca9c3ccec30652cfb2c399e5d4cf96a98a8c0242f04ac785497498",
+   "by_subject": {
+    "logic": 86,
+    "ahead": 85,
+    "counts": 85
+   }
+  },
+  "words": {
+   "file": "words.jsonl.gz",
+   "rows": 256,
+   "sha256_uncompressed": "47ec21996645cfcd1c47011f3572ad2ecf022eebdd704aac827f2358ef2fd557",
+   "by_subject": {
+    "logic": 86,
+    "ahead": 85,
+    "counts": 85
+   }
+  },
+  "long": {
+   "file": "long.jsonl.gz",
+   "rows": 256,
+   "sha256_uncompressed": "18923abf3f332e9b79240c0c4570d564b846b0e1b4c74c671d9322ad0f2ed797",
+   "by_subject": {
+    "logic": 86,
+    "ahead": 85,
+    "counts": 85
+   }
+  },
+  "shown": {
+   "file": "shown.jsonl.gz",
+   "rows": 8,
+   "sha256_uncompressed": "588914bbd2730df4d52d4f911c7fbdc9e5503c4142b9580a0384cb12ab533a12",
+   "by_subject": {
+    "logic": 3,
+    "ahead": 3,
+    "counts": 2
+   }
+  },
+  "train": {
+   "file": "train.jsonl.gz",
+   "rows": 20000,
+   "sha256_uncompressed": "6cca888ce72d5f06545841bdd26fdf124cc1f80224b9344128e0c5602d4f1519",
+   "by_subject": {
+    "logic": 6667,
+    "ahead": 6667,
+    "counts": 6666
+   }
+  }
+ }
+}
