@@ -152,7 +152,41 @@
       "payloads": [],
       "public_not_blind": false,
       "readiness": "awaiting_owner_materialization"
+    },
+    {
+      "id": "vision-question-evidence-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-question-evidence-20261222",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/vision-question-evidence-20261222/manifest.json",
+        "git_blob_sha1": "d9a3ae4031eaf013be4a62a20a89309cbf9b9911"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/vision-question-evidence-20261222/generator.py",
+        "producer_sha256": "4f5091840c27a8ecf72975195dc6cd3b9e302bd06156ef8286ebd5f8e3376849"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; no separate redistribution/training license granted."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep every row sharing group together (both questions of a clip); check and check_wording groups never train."
+      },
+      "payloads": [
+        {
+          "path": "candidates/vision-question-evidence-20261222/train.jsonl",
+          "sha256": "90910348bfeceb7df8585cc7266b6706cb817145d5ed9a7d2f3cb64e26b616a6"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
     }
   ]
 }
-
