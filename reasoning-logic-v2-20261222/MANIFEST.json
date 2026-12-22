@@ -123,5 +123,60 @@
     "orphan_rule": 0.3438
    }
   }
+ },
+ "counterfactual": {
+  "writer": "program:counterfactual.py",
+  "lab_sources": "same as sources",
+  "files": {
+   "cut_dev": {
+    "file": "cut_dev.jsonl.gz",
+    "rows": 195,
+    "sha256_uncompressed": "16820879ac9432583a41703fb3345a8a20b2bebe5548bc03782a2da35d317273",
+    "sha256": "b4856b264d2f1b668a2da3e866c05492f7abeaf8e8251fdb51662e23797b7b0c",
+    "pairs_with": "dev",
+    "cut_rounds": {
+     "2": 123,
+     "3": 72
+    }
+   },
+   "cut_long": {
+    "file": "cut_long.jsonl.gz",
+    "rows": 346,
+    "sha256_uncompressed": "63dad1fbf97f471419edd4580d9ca5e537079432847d0fa5dc18dfa318b81da7",
+    "sha256": "65b40734117f35af32627f3a374e536c7e7745266d957678a1e951878c88fcfb",
+    "pairs_with": "long",
+    "cut_rounds": {
+     "3": 97,
+     "4": 166,
+     "5": 83
+    }
+   },
+   "reroute_dev": {
+    "file": "reroute_dev.jsonl.gz",
+    "rows": 177,
+    "sha256_uncompressed": "ded267ff370dbf2532cb643198ffc54df20b2fcc377d20b1567704569ba6d762",
+    "sha256": "a4123de6f64b73280e6983a5ae189ad4b194732524a4a2fbc2667c1b2a754126",
+    "pairs_with": "dev",
+    "cut_rounds": {
+     "2": 110,
+     "3": 66,
+     "4": 1
+    }
+   },
+   "reroute_long": {
+    "file": "reroute_long.jsonl.gz",
+    "rows": 346,
+    "sha256_uncompressed": "8873932920cb6038f960a753aa52f597360d330136a9fc1bc8d81b13815e0b38",
+    "sha256": "ae731cb1f85d3af7f60444bf034112eb925b45f1bf4d44bb996b4417f0286f00",
+    "pairs_with": "long",
+    "cut_rounds": {
+     "2": 6,
+     "3": 97,
+     "4": 142,
+     "5": 96,
+     "6": 5
+    }
+   }
+  }
  }
 }

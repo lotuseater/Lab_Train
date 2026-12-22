@@ -51,3 +51,14 @@ It has the same fields as `reasoning-formal-20261222`: `prompt`, `formal`, `answ
 python build.py --lab /path/to/probabilistic-learning-lab --out data
 LAB=/path/to/probabilistic-learning-lab python test_build.py
 ```
+
+## Counterfactual pairs (`counterfactual.py`)
+
+`cut_{dev,long}` and `reroute_{dev,long}` pair each true or false row (3 or more forward-chaining rounds) with a copy
+whose proof is broken in the middle, so its answer is unknown (panel.solve). `pair` is the original row's index in
+its split. In `cut` the middle rule is removed, which leaves an orphan premise (the first bank's cue). In `reroute`
+its premise is replaced by a new trait told only of another person, the "short" kind of v2's unknown rows; the
+share of rows with an orphan premise is the same as in the originals. A model that reads local cues answers a pair
+the same; one that follows the chain answers both right. Reroute rows hold `formal` only (no prompt).
+
+    python counterfactual.py --lab /path/to/probabilistic-learning-lab --data data
