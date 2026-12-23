@@ -22,6 +22,10 @@ the glue-net panel's seed (20261209) and seeds 0-3 (1,412 structures) excluded b
 
 Baselines (majority, logic-v2's orphan rule) stay at 0.33-0.37 on every split (MANIFEST.json).
 
-**First use (23 Dec):** a graph specialist trained here is being tested on the 2B's panel writes; results go here.
+**First use (23 Dec, local, graph specialist dim 64, hidden 256, 6000 updates, 8 training steps, one seed):** on the
+2B's 368 exactly right panel writes, 0.90 at 16 steps (graph trained on logic-v2 with the same settings: 0.41); by
+size, standard (3-5 rules per branch) 1.00 at 12 steps, heightened (6-8, outside the trained 2-5) 0.83; on all 612
+writes that pass `formal.check`, about 0.67. In-distribution: `branch_world` follows the panel's own generator, so this
+shows the logic-v2 failure came from the bank's structure, not transfer to new structures (Learning Lab #440 review).
 
     python build.py --lab /path/to/probabilistic-learning-lab [--train 20000 --tests 512 --seed 0]
