@@ -11,8 +11,10 @@ from typing import Any
 
 
 SCHEMA = "lab-train-vision-data-registry-v1"
-ROLES = {"train_candidate", "evaluation_contract"}
-MATERIALIZATIONS = {"complete", "contract_only"}
+ROLES = {"train_candidate", "evaluation_contract", "external_source"}
+MATERIALIZATIONS = {"complete", "contract_only", "external_pinned"}
+EXTERNAL_KINDS = {"huggingface_dataset", "https_release"}
+EXTERNAL_ACCESS = {"open", "gated_terms", "account_required"}
 
 
 class RegistryError(ValueError):
@@ -107,6 +109,42 @@ def _validate_license_source(
     return 1
 
 
+def _validate_external(external: Any, *, prefix: str, readiness: Any) -> None:
+    """Validate a pinned reference to bytes kept outside this repository."""
+    field = f"{prefix}.external"
+    if not isinstance(external, dict):
+        raise RegistryError(f"{field}: expected object")
+    kind = external.get("kind")
+    if kind not in EXTERNAL_KINDS:
+        raise RegistryError(f"{field}.kind: unsupported value")
+    if kind == "huggingface_dataset":
+        repo_id = external.get("repo_id")
+        if (
+            not isinstance(repo_id, str)
+            or repo_id.count("/") != 1
+            or any(not part for part in repo_id.split("/"))
+        ):
+            raise RegistryError(f"{field}.repo_id: expected owner/name")
+        _hex(external.get("revision"), 40, f"{field}.revision")
+    else:
+        version = external.get("version")
+        if not isinstance(version, str) or not version.strip():
+            raise RegistryError(f"{field}.version: expected non-empty release label")
+    for url_field in ("url", "license_url"):
+        url = external.get(url_field)
+        if not isinstance(url, str) or not url.startswith("https://"):
+            raise RegistryError(f"{field}.{url_field}: expected https URL")
+    for text_field in ("media_license", "annotation_license", "read_in_place"):
+        value = external.get(text_field)
+        if not isinstance(value, str) or not value.strip():
+            raise RegistryError(f"{field}.{text_field}: expected non-empty string")
+    access = external.get("access")
+    if access not in EXTERNAL_ACCESS:
+        raise RegistryError(f"{field}.access: unsupported value")
+    if access != "open" and readiness != "blocked_owner_terms":
+        raise RegistryError(f"{prefix}.readiness: gated source must be blocked_owner_terms")
+
+
 def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]:
     if not isinstance(document, dict) or document.get("schema") != SCHEMA:
         raise RegistryError(f"schema: expected {SCHEMA}")
@@ -154,6 +192,12 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             raise RegistryError(f"{prefix}.materialization: unsupported value")
         if role == "train_candidate" and materialization != "complete":
             raise RegistryError(f"{prefix}: train candidate must be complete")
+        if (role == "external_source") != (materialization == "external_pinned"):
+            raise RegistryError(f"{prefix}: external_source requires external_pinned")
+        if role == "external_source":
+            _validate_external(entry.get("external"), prefix=prefix, readiness=entry.get("readiness"))
+        elif "external" in entry:
+            raise RegistryError(f"{prefix}.external: only external_source entries may reference outside bytes")
 
         manifest = entry.get("manifest")
         if not isinstance(manifest, dict):
@@ -183,6 +227,11 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             raise RegistryError(f"{prefix}.rights: NOASSERTION cannot authorize training")
         if role == "evaluation_contract" and rights["training_allowed"]:
             raise RegistryError(f"{prefix}: evaluation contract cannot authorize training")
+        if role == "external_source" and rights["training_allowed"]:
+            raise RegistryError(
+                f"{prefix}: external source cannot authorize training; "
+                "materialize a pinned train_candidate first"
+            )
 
         public_not_blind = entry.get("public_not_blind")
         if not isinstance(public_not_blind, bool):
@@ -205,6 +254,8 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             raise RegistryError(f"{prefix}.payloads: training candidate needs payload")
         if role == "evaluation_contract" and materialization == "contract_only" and payloads:
             raise RegistryError(f"{prefix}.payloads: contract-only entry must have none")
+        if role == "external_source" and payloads:
+            raise RegistryError(f"{prefix}.payloads: external source must have none (bytes stay outside)")
 
         local_payloads: set[str] = set()
         local_payload_shas: list[str] = []
@@ -250,6 +301,13 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
             if _git_blob_sha1(manifest_data) != manifest_sha:
                 raise RegistryError(f"{prefix}.manifest.git_blob_sha1: byte mismatch")
             checked_files += 1
+            if role == "external_source":
+                try:
+                    source_record = json.loads(manifest_data.decode("utf-8"))
+                except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise RegistryError(f"{prefix}.manifest.path: expected JSON source record") from exc
+                if not isinstance(source_record, dict) or source_record.get("external") != entry["external"]:
+                    raise RegistryError(f"{prefix}.manifest: external block differs from registry")
             producer_data = _read(root, producer, f"{prefix}.provenance.producer")
             if producer_sha is not None and hashlib.sha256(producer_data).hexdigest() != producer_sha:
                 raise RegistryError(f"{prefix}.provenance.producer_sha256: byte mismatch")
@@ -264,6 +322,7 @@ def validate_registry(document: Any, root: Path | None = None) -> dict[str, Any]
         "entries": len(entries),
         "training_candidates": sum(e["role"] == "train_candidate" for e in entries),
         "evaluation_contracts": sum(e["role"] == "evaluation_contract" for e in entries),
+        "external_sources": sum(e["role"] == "external_source" for e in entries),
         "training_allowed": sum(bool(e["rights"]["training_allowed"]) for e in entries),
         "checked_files": checked_files,
         "status": "valid",

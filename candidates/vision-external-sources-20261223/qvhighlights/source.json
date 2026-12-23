@@ -1,0 +1,22 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "qvhighlights",
+  "needs": [
+    "video_temporal_grounding"
+  ],
+  "what": "QVHighlights (Lei et al., NeurIPS 2021): moment retrieval + highlight detection on vlog/news videos.",
+  "size": "10,148 YouTube videos (150 s segments), 10,310 queries, 18,367 moments, saliency scores",
+  "external": {
+    "kind": "https_release",
+    "url": "https://github.com/jayleicn/moment_detr",
+    "version": "QVHighlights v1 (NeurIPS 2021 release)",
+    "media_license": "NOASSERTION (YouTube videos)",
+    "annotation_license": "CC-BY-NC-SA-4.0",
+    "license_url": "https://github.com/jayleicn/moment_detr",
+    "access": "open",
+    "read_in_place": "Annotation jsonl files from the moment_detr repository data/ folder; raw videos from the authors' tarball linked there. Evaluation-oriented use only until rights are cleared."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Annotations CC BY-NC-SA 4.0 (non-commercial, share-alike); videos are YouTube content. Not admitted for training."
+}

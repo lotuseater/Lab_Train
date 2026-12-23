@@ -1,0 +1,24 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "xs-vid-v2",
+  "needs": [
+    "video_temporal_grounding",
+    "grounding"
+  ],
+  "what": "XS-VID (Guo et al., HUST; TPAMI 2026, arXiv 2407.18137): extremely-small object video detection and tracking benchmark from aerial video (rivers, forests, skyscrapers, roads, day and night). Track start/end frames give exact 'when does X appear/leave' temporal labels; boxes give grounding.",
+  "size": "222,924 real aerial video frames in 16 tar archives (~34 GB with extraction); COCO-VID boxes, track_id trajectories, MOT/SOT tracks; 7 categories incl. ignore",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "lanlanlan23/XS-VID-v2",
+    "revision": "d6cbae5448f87b205794479ad68f5e5f38fa89e9",
+    "url": "https://huggingface.co/datasets/lanlanlan23/XS-VID-v2",
+    "media_license": "CC-BY-4.0",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/lanlanlan23/XS-VID-v2/blob/d6cbae5448f87b205794479ad68f5e5f38fa89e9/LICENSE",
+    "access": "open",
+    "read_in_place": "Read annotations/*.json (COCO-VID) from the pinned revision; fetch only the needed archives/XSVID_v2_images_*_of_16.tar on a lab pod and verify them against archives/manifest.json. Do not commit frames."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "CC BY 4.0 for annotations, media archives and protocol files (repository LICENSE). Licence permits training with attribution; admission needs a materialized, digest-pinned train_candidate."
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "ultraedit",
+  "needs": [
+    "image_editing"
+  ],
+  "what": "UltraEdit (2024): large automatic instruction-edit set anchored on real images, with region masks for part of it.",
+  "size": "~4M (per paper) free-form + region-based edit triples with CLIP/DINO/SSIM quality scores",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "BleachNick/UltraEdit",
+    "revision": "6889505ddb84063bdd31de52d5bb55d0d899c062",
+    "url": "https://huggingface.co/datasets/BleachNick/UltraEdit",
+    "media_license": "NOASSERTION (real source images from public image-text sets; edits generated)",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/BleachNick/UltraEdit/blob/6889505ddb84063bdd31de52d5bb55d0d899c062/README.md",
+    "access": "open",
+    "read_in_place": "Parquet splits (FreeForm_*, region-based) streamed shard by shard; BleachNick/UltraEdit_500k is a smaller start."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Card: CC BY 4.0. Edited images are model outputs. Not admitted."
+}

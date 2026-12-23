@@ -34,6 +34,21 @@ class RegistryTest(unittest.TestCase):
         eval_package = self.root / "candidates" / "eval"
         eval_package.mkdir(parents=True)
         (eval_package / "contract.py").write_bytes(b"# v2\n")
+        self.external = {
+            "kind": "huggingface_dataset",
+            "repo_id": "owner/real-videos",
+            "revision": "a" * 40,
+            "url": "https://huggingface.co/datasets/owner/real-videos",
+            "media_license": "CC-BY-4.0",
+            "annotation_license": "CC-BY-4.0",
+            "license_url": "https://huggingface.co/datasets/owner/real-videos/blob/main/LICENSE",
+            "access": "open",
+            "read_in_place": "stream parquet shards from the pinned revision",
+        }
+        external_package = self.root / "candidates" / "external"
+        external_package.mkdir(parents=True)
+        self.source = (json.dumps({"id": "real-videos", "external": self.external}) + "\n").encode()
+        (external_package / "source.json").write_bytes(self.source)
         self.document = {
             "schema": "lab-train-vision-data-registry-v1",
             "repository": "lotuseater/Lab_Train",
@@ -103,6 +118,37 @@ class RegistryTest(unittest.TestCase):
                     "public_not_blind": False,
                     "readiness": "awaiting_owner_materialization",
                 },
+                {
+                    "id": "external-v1",
+                    "version": 1,
+                    "owner": "owner",
+                    "path": "candidates/external",
+                    "role": "external_source",
+                    "materialization": "external_pinned",
+                    "manifest": {
+                        "path": "candidates/external/source.json",
+                        "git_blob_sha1": blob_sha(self.source),
+                    },
+                    "provenance": {
+                        "kind": "external_pinned_source",
+                        "producer": "candidates/external/source.json",
+                        "producer_sha256": None,
+                    },
+                    "rights": {
+                        "license": "CC-BY-4.0",
+                        "training_allowed": False,
+                        "note": "fixture",
+                    },
+                    "split": {
+                        "unit": "video",
+                        "scene_disjoint": True,
+                        "rule": "keep a video together",
+                    },
+                    "payloads": [],
+                    "public_not_blind": True,
+                    "readiness": "external_reference_only",
+                    "external": copy.deepcopy(self.external),
+                },
             ],
         }
 
@@ -112,8 +158,9 @@ class RegistryTest(unittest.TestCase):
     def test_valid_registry_and_bytes(self) -> None:
         report = validate_registry(self.document, self.root)
         self.assertEqual(report["status"], "valid")
-        self.assertEqual(report["checked_files"], 5)
+        self.assertEqual(report["checked_files"], 7)
         self.assertEqual(report["training_allowed"], 0)
+        self.assertEqual(report["external_sources"], 1)
 
     def test_unknown_license_cannot_allow_training(self) -> None:
         doc = copy.deepcopy(self.document)
@@ -202,7 +249,7 @@ class RegistryTest(unittest.TestCase):
         )
         report = validate_registry(doc, self.root)
         self.assertEqual(report["training_allowed"], 1)
-        self.assertEqual(report["checked_files"], 6)
+        self.assertEqual(report["checked_files"], 8)
 
     def test_training_permission_rejects_empty_pinned_artifact(self) -> None:
         doc = copy.deepcopy(self.document)
@@ -239,6 +286,67 @@ class RegistryTest(unittest.TestCase):
         )
         with self.assertRaisesRegex(RegistryError, "does not bind current payloads"):
             validate_registry(doc, self.root)
+
+
+    def test_external_source_cannot_allow_training(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["rights"]["training_allowed"] = True
+        with self.assertRaisesRegex(RegistryError, "external source cannot authorize training"):
+            validate_registry(doc)
+
+    def test_external_source_has_no_payloads(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["payloads"] = [
+            {"path": "candidates/external/frame.jpg", "sha256": "0" * 64}
+        ]
+        with self.assertRaisesRegex(RegistryError, "bytes stay outside"):
+            validate_registry(doc)
+
+    def test_external_source_requires_pinned_revision(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["external"]["revision"] = "main"
+        with self.assertRaisesRegex(RegistryError, "revision"):
+            validate_registry(doc)
+
+    def test_external_source_requires_https_license_url(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["external"]["license_url"] = "http://example.org/license"
+        with self.assertRaisesRegex(RegistryError, "license_url"):
+            validate_registry(doc)
+
+    def test_gated_external_source_is_blocked_for_owner(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["external"]["access"] = "gated_terms"
+        with self.assertRaisesRegex(RegistryError, "blocked_owner_terms"):
+            validate_registry(doc)
+        doc["entries"][2]["readiness"] = "blocked_owner_terms"
+        self.assertEqual(validate_registry(doc)["status"], "valid")
+
+    def test_external_role_and_materialization_go_together(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["materialization"] = "complete"
+        with self.assertRaisesRegex(RegistryError, "external_pinned"):
+            validate_registry(doc)
+        doc = copy.deepcopy(self.document)
+        doc["entries"][0]["external"] = copy.deepcopy(self.external)
+        with self.assertRaisesRegex(RegistryError, "only external_source"):
+            validate_registry(doc)
+
+    def test_external_record_must_match_registry(self) -> None:
+        doc = copy.deepcopy(self.document)
+        doc["entries"][2]["external"]["revision"] = "b" * 40
+        with self.assertRaisesRegex(RegistryError, "differs from registry"):
+            validate_registry(doc, self.root)
+
+    def test_https_release_needs_version(self) -> None:
+        doc = copy.deepcopy(self.document)
+        external = doc["entries"][2]["external"]
+        external["kind"] = "https_release"
+        del external["repo_id"], external["revision"]
+        with self.assertRaisesRegex(RegistryError, "version"):
+            validate_registry(doc)
+        external["version"] = "V7"
+        self.assertEqual(validate_registry(doc)["external_sources"], 1)
 
 
 if __name__ == "__main__":

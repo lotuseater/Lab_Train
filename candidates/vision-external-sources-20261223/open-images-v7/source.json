@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "open-images-v7",
+  "needs": [
+    "grounding",
+    "vqa"
+  ],
+  "what": "Open Images V7 (Google): the largest openly licensed real-photo grounding set: boxes, instance masks, point labels, relationships, mouse-trace narratives.",
+  "size": "~9M images; 1.9M densely annotated (boxes ~8.3/img, masks, 38.6M point labels on 1.4M images, localized narratives, relations)",
+  "external": {
+    "kind": "https_release",
+    "url": "https://storage.googleapis.com/openimages/web/index.html",
+    "version": "V7",
+    "media_license": "CC-BY-2.0 (listed per image, not verified by the publisher)",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://github.com/openimages/dataset/blob/main/READMEV2.md",
+    "access": "open",
+    "read_in_place": "Annotation CSVs (boxes, masks, points, localized narratives) are read from the official release; images fetched by id from the CVDF/Google mirror per shard on a pod. Keep each image's Flickr licence/author columns."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Annotations CC BY 4.0 (Google). Images listed as CC BY 2.0 with no warranty; verify per image before admission."
+}
