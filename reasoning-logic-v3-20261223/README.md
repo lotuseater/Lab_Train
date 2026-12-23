@@ -10,7 +10,7 @@ Why: a graph specialist trained on logic-v2 scored 0.99-1.00 on its own long spl
 problems as the 2B wrote them, even on writes exactly equal to the gold ones. The panel's worlds have about 6 facts about
 the asked person (logic-v2 train: 2.3) and 4 two-condition rules (0.4). Built by `build.py` (no text written here;
 sentences from the Lab's taught and held-out wordings, answers from `panel.solve`), with every panel logic structure of
-seeds 0-3 (1,130) excluded by the logic-v2 structure hash.
+the glue-net panel's seed (20261209) and seeds 0-3 (1,412 structures) excluded by the logic-v2 structure hash.
 
 | split | rows | worlds | depth |
 |---|---|---|---|
@@ -22,8 +22,6 @@ seeds 0-3 (1,130) excluded by the logic-v2 structure hash.
 
 Baselines (majority, logic-v2's orphan rule) stay at 0.33-0.37 on every split (MANIFEST.json).
 
-**First use (23 Dec, local, one seed, graph specialist dim 64, 6000 updates):** at 16 steps, dev 1.00, words 1.00,
-v2long 1.00, long 0.89; on the 2B's 368 exactly right panel writes 0.99 (graph trained on logic-v2: 0.41), on its 631
-parsed writes 0.73 (0.38).
+**First use (23 Dec):** a graph specialist trained here is being tested on the 2B's panel writes; results go here.
 
     python build.py --lab /path/to/probabilistic-learning-lab [--train 20000 --tests 512 --seed 0]

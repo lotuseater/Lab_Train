@@ -1,6 +1,6 @@
 {
  "bank": "reasoning-logic-v3-20261223",
- "lab_commit": "0756c1c40e8662f402c3221b8460bdae12a15a37",
+ "lab_commit": "974a4f8948489b35f3ae4cb9ff8821251b2f73e0",
  "sources": {
   "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
   "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
@@ -10,7 +10,7 @@
  "wordings_sha256": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59",
  "wordings_writer": "deepseek-v4.1-flash",
  "writer": "program:lab-logic-v3-1223",
- "panel_structures_excluded": 1130,
+ "panel_structures_excluded": 1412,
  "settings": {
   "train": 20000,
   "tests": 512,
@@ -20,38 +20,38 @@
   "train": {
    "file": "train.jsonl.gz",
    "rows": 20000,
-   "sha256_uncompressed": "9a967c878fc833f96d56299dd9cbf9a1d684a3f73f1c8e551eac3b3ec059be5f",
-   "sha256": "29b272034e13e3930a1d2a07153bf971a1c2098d96a423ed1328bc0451d902b0",
+   "sha256_uncompressed": "1dd30c27977d6103ef9a5de539167e9c0e4e37d49f2fb69a6776b43d42168749",
+   "sha256": "fdb592de5f2e76e882b92188032cdc84b258a65f220760dc0b9d18172c910732",
    "answers": {
-    "unknown": 6663,
-    "true": 6593,
-    "false": 6744
+    "unknown": 6734,
+    "true": 6564,
+    "false": 6702
    },
    "worlds": {
     "chain": 10000,
     "branch": 10000
    },
    "rounds": {
-    "1": 1312,
-    "2": 3034,
-    "3": 2973,
-    "4": 2968,
-    "5": 3050,
-    "None": 6663
+    "1": 1303,
+    "2": 2992,
+    "3": 2962,
+    "4": 2958,
+    "5": 3051,
+    "None": 6734
    },
    "baselines": {
-    "majority": 0.3372,
-    "orphan_rule": 0.3427
+    "majority": 0.3367,
+    "orphan_rule": 0.3468
    }
   },
   "dev": {
    "file": "dev.jsonl.gz",
    "rows": 512,
-   "sha256_uncompressed": "f0998190b8780c8f74b4d8a40b9606a5ecbb1073acaaee3beb8f623cc47fa293",
-   "sha256": "9a0b6934c9be1b412e1468aa917b5df5b8ebea7ce92cc03e6bfff92f2581eebf",
+   "sha256_uncompressed": "b2cb04a69032de09f7502a3ce66d154ae778e2c00581b47cfb2c15728237228b",
+   "sha256": "57278888cc4de723d5d0116d52e75e498b7a7c3bc8268c0c39bfdab21ecea27e",
    "answers": {
-    "true": 166,
-    "unknown": 188,
+    "true": 170,
+    "unknown": 184,
     "false": 158
    },
    "worlds": {
@@ -59,43 +59,43 @@
     "branch": 256
    },
    "rounds": {
-    "1": 29,
+    "1": 33,
     "2": 36,
-    "3": 77,
-    "4": 78,
-    "5": 104,
-    "None": 188
+    "3": 64,
+    "4": 85,
+    "5": 110,
+    "None": 184
    },
    "baselines": {
-    "majority": 0.3672,
-    "orphan_rule": 0.3652
+    "majority": 0.3594,
+    "orphan_rule": 0.3711
    }
   },
   "words": {
    "file": "words.jsonl.gz",
    "rows": 512,
-   "sha256_uncompressed": "c8bf9616975d88ebca85c0affe840ac31c7f773d685b03b4d9b07b0a1f2c3309",
-   "sha256": "8fad01fc49276a5359916f96938963ee47baf608d280f066881dbb947a75481e",
+   "sha256_uncompressed": "32b3b137d8f65cf0e36daf21375da07e273b2666f3362c45fffde9f62b36dfd7",
+   "sha256": "45aadcaffefe5ac1e0838db3c7fd32095a65757aa28dacac0626869258492685",
    "answers": {
-    "true": 179,
+    "true": 181,
     "false": 170,
-    "unknown": 163
+    "unknown": 161
    },
    "worlds": {
     "chain": 256,
     "branch": 256
    },
    "rounds": {
-    "1": 33,
-    "2": 43,
-    "3": 64,
-    "4": 101,
-    "5": 108,
-    "None": 163
+    "1": 30,
+    "2": 33,
+    "3": 65,
+    "4": 104,
+    "5": 119,
+    "None": 161
    },
    "baselines": {
-    "majority": 0.3496,
-    "orphan_rule": 0.3301
+    "majority": 0.3535,
+    "orphan_rule": 0.3086
    }
   },
   "long": {

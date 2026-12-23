@@ -15,8 +15,8 @@ holds another root. The lessons generator's two lone rules stay.
 
 Splits: train (half chain worlds of 1-5 rounds, half branch worlds of 2-5 rules), dev and words (the same mix and
 depths, structures not in train; words with held-out wordings), long (branch worlds of 6-9 rules), and v2long (chain
-worlds of 6-9 rounds). No test structure is in train, and no structure of any panel item (seeds 0-3) is anywhere in this
-bank, by the same Weisfeiler-Lehman hash as logic-v2. Sentences come from lessons.Wordings via formal._Recording as in
+worlds of 6-9 rounds). No test structure is in train, and no structure of any panel item (the glue-net panel's seed 20261209, and seeds
+0-3) is anywhere in this bank, by the same Weisfeiler-Lehman hash as logic-v2. Sentences come from lessons.Wordings via formal._Recording as in
 logic-v2; answers come from panel.solve; every row passes formal.check and formal.grounded. No text is written here.
 
     python build.py --lab /path/to/probabilistic-learning-lab --out data [--train 20000 --tests 512 --seed 0]
@@ -121,7 +121,10 @@ def draw(formal, panel, wordings, rng, kind, depths, held):
                 "writer": WRITER, "wordings_writer": wordings.writer, "licence": "lab-generated"}
 
 
-def panel_structures(panel, seeds=range(4)):
+PANEL_SEED = 20261209                  # run_glue_net.PANEL_SEED: the items every glue-net arm answers
+
+
+def panel_structures(panel, seeds=(PANEL_SEED, 0, 1, 2, 3)):
     out = set()
     for seed in seeds:
         for it in panel.items(seed=seed, subjects=("logic",)):
