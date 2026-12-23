@@ -1,0 +1,26 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "perception-test-v1",
+  "needs": [
+    "video_qa",
+    "video_temporal_grounding",
+    "tracking",
+    "point_tracking",
+    "grounding"
+  ],
+  "what": "Perception Test (Google DeepMind; Patraucean et al., NeurIPS 2023 D&B, arXiv 2305.13786): 11,609 real scripted videos (~23 s, with audio) with object tracks (1 fps), point tracks (TAP-Vid), action and sound segments, 38K three-option questions tagged by skill and reasoning, and grounded questions. Train 2,184 and validation 5,900 public; test answers held on a server.",
+  "size": "train videos 26.5 GB, valid videos 70.2 GB, annotations 30.6 MB / 81.5 MB",
+  "external": {
+    "kind": "https_release",
+    "version": "perception_test v1 (README 2023; files checked 2026-12-23)",
+    "url": "https://github.com/google-deepmind/perception_test",
+    "media_license": "CC-BY-4.0",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://github.com/google-deepmind/perception_test#license-and-disclaimer",
+    "access": "open",
+    "read_in_place": "Annotations are small zips on storage.googleapis.com/dm-perception-test (valid 81.5 MB, train 30.6 MB). Video zips are large (valid 70.2 GB, train 26.5 GB); read single members by HTTP range requests (vision-perception-test-sample-20261223/derivation/zip_range.py) instead of downloading. storage.googleapis.com is reachable from the agents' container; Hugging Face is not."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none here; a 60-video derived sample is materialized as vision-perception-test-sample-v1",
+  "rights_note": "README: all non-software materials CC BY 4.0. Licence permits training with attribution; admission needs a materialized, digest-pinned train_candidate."
+}

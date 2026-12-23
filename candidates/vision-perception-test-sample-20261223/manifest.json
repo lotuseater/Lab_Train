@@ -1,0 +1,362 @@
+{
+ "schema": "lab-train-vision-perception-sample-v1",
+ "id": "vision-perception-test-sample-v1",
+ "source": {
+  "name": "Perception Test (validation split)",
+  "publisher": "Google DeepMind",
+  "paper": "https://arxiv.org/abs/2305.13786",
+  "repository": "https://github.com/google-deepmind/perception_test",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "attribution": "Patraucean et al., Perception Test: A Diagnostic Benchmark for Multimodal Video Models, NeurIPS 2023 Datasets and Benchmarks. Videos and annotations (c) Google DeepMind, CC BY 4.0.",
+  "files": [
+   {
+    "url": "https://storage.googleapis.com/dm-perception-test/zip_data/valid_annotations.zip",
+    "sha256": "eeefeb43955b1850b5e521ad774fe66675baac0a2a06617bd83ffbe43aaf03d7"
+   },
+   {
+    "url": "https://storage.googleapis.com/dm-perception-test/misc/cut_frame_mapping_valid.json",
+    "sha256": "3cd9ae2d56f28ba70fa80ccca04aca6481ebab1bf1099f3aabe92afad89a67f7"
+   },
+   {
+    "url": "https://storage.googleapis.com/dm-perception-test/zip_data/valid_videos.zip",
+    "members": {
+     "video_7255": {
+      "member": "videos/video_7255.mp4",
+      "compressed_bytes": 9357722,
+      "bytes": 9329952
+     },
+     "video_6066": {
+      "member": "videos/video_6066.mp4",
+      "compressed_bytes": 6525486,
+      "bytes": 6527580
+     },
+     "video_5179": {
+      "member": "videos/video_5179.mp4",
+      "compressed_bytes": 3797272,
+      "bytes": 3826842
+     },
+     "video_2235": {
+      "member": "videos/video_2235.mp4",
+      "compressed_bytes": 30531434,
+      "bytes": 30417533
+     },
+     "video_1857": {
+      "member": "videos/video_1857.mp4",
+      "compressed_bytes": 26222173,
+      "bytes": 26136387
+     },
+     "video_10267": {
+      "member": "videos/video_10267.mp4",
+      "compressed_bytes": 4086924,
+      "bytes": 4111063
+     },
+     "video_3171": {
+      "member": "videos/video_3171.mp4",
+      "compressed_bytes": 22144417,
+      "bytes": 22071317
+     },
+     "video_5637": {
+      "member": "videos/video_5637.mp4",
+      "compressed_bytes": 34185500,
+      "bytes": 34053687
+     },
+     "video_1580": {
+      "member": "videos/video_1580.mp4",
+      "compressed_bytes": 20590724,
+      "bytes": 20523562
+     },
+     "video_9001": {
+      "member": "videos/video_9001.mp4",
+      "compressed_bytes": 4444060,
+      "bytes": 4470263
+     },
+     "video_93": {
+      "member": "videos/video_93.mp4",
+      "compressed_bytes": 29324350,
+      "bytes": 29226678
+     },
+     "video_8834": {
+      "member": "videos/video_8834.mp4",
+      "compressed_bytes": 6023384,
+      "bytes": 6027710
+     },
+     "video_8337": {
+      "member": "videos/video_8337.mp4",
+      "compressed_bytes": 3701700,
+      "bytes": 3730038
+     },
+     "video_183": {
+      "member": "videos/video_183.mp4",
+      "compressed_bytes": 17078181,
+      "bytes": 17027590
+     },
+     "video_3743": {
+      "member": "videos/video_3743.mp4",
+      "compressed_bytes": 15644223,
+      "bytes": 15698280
+     },
+     "video_1994": {
+      "member": "videos/video_1994.mp4",
+      "compressed_bytes": 6944789,
+      "bytes": 6928218
+     },
+     "video_4781": {
+      "member": "videos/video_4781.mp4",
+      "compressed_bytes": 19147834,
+      "bytes": 19079368
+     },
+     "video_927": {
+      "member": "videos/video_927.mp4",
+      "compressed_bytes": 4224665,
+      "bytes": 4224407
+     },
+     "video_4614": {
+      "member": "videos/video_4614.mp4",
+      "compressed_bytes": 34912282,
+      "bytes": 34783572
+     },
+     "video_8550": {
+      "member": "videos/video_8550.mp4",
+      "compressed_bytes": 16544997,
+      "bytes": 16495813
+     },
+     "video_9541": {
+      "member": "videos/video_9541.mp4",
+      "compressed_bytes": 17749328,
+      "bytes": 17751789
+     },
+     "video_7220": {
+      "member": "videos/video_7220.mp4",
+      "compressed_bytes": 6968162,
+      "bytes": 6956228
+     },
+     "video_7622": {
+      "member": "videos/video_7622.mp4",
+      "compressed_bytes": 27884142,
+      "bytes": 27791839
+     },
+     "video_6662": {
+      "member": "videos/video_6662.mp4",
+      "compressed_bytes": 20163472,
+      "bytes": 20101395
+     },
+     "video_7376": {
+      "member": "videos/video_7376.mp4",
+      "compressed_bytes": 16000676,
+      "bytes": 15941356
+     },
+     "video_1941": {
+      "member": "videos/video_1941.mp4",
+      "compressed_bytes": 7700392,
+      "bytes": 7681530
+     },
+     "video_2025": {
+      "member": "videos/video_2025.mp4",
+      "compressed_bytes": 6344643,
+      "bytes": 6325503
+     },
+     "video_6241": {
+      "member": "videos/video_6241.mp4",
+      "compressed_bytes": 16230232,
+      "bytes": 16181079
+     },
+     "video_5946": {
+      "member": "videos/video_5946.mp4",
+      "compressed_bytes": 17357690,
+      "bytes": 17355578
+     },
+     "video_9308": {
+      "member": "videos/video_9308.mp4",
+      "compressed_bytes": 10482588,
+      "bytes": 10696533
+     },
+     "video_5455": {
+      "member": "videos/video_5455.mp4",
+      "compressed_bytes": 16159097,
+      "bytes": 16107783
+     },
+     "video_7420": {
+      "member": "videos/video_7420.mp4",
+      "compressed_bytes": 18177277,
+      "bytes": 18119700
+     },
+     "video_473": {
+      "member": "videos/video_473.mp4",
+      "compressed_bytes": 10058089,
+      "bytes": 10024875
+     },
+     "video_1921": {
+      "member": "videos/video_1921.mp4",
+      "compressed_bytes": 7957700,
+      "bytes": 7929659
+     },
+     "video_5433": {
+      "member": "videos/video_5433.mp4",
+      "compressed_bytes": 4172398,
+      "bytes": 4169962
+     },
+     "video_7680": {
+      "member": "videos/video_7680.mp4",
+      "compressed_bytes": 22690736,
+      "bytes": 22614066
+     },
+     "video_685": {
+      "member": "videos/video_685.mp4",
+      "compressed_bytes": 14205343,
+      "bytes": 14163782
+     },
+     "video_4679": {
+      "member": "videos/video_4679.mp4",
+      "compressed_bytes": 21238111,
+      "bytes": 21167573
+     },
+     "video_2274": {
+      "member": "videos/video_2274.mp4",
+      "compressed_bytes": 13189672,
+      "bytes": 13147344
+     },
+     "video_1758": {
+      "member": "videos/video_1758.mp4",
+      "compressed_bytes": 18866143,
+      "bytes": 18805276
+     },
+     "video_7392": {
+      "member": "videos/video_7392.mp4",
+      "compressed_bytes": 7804649,
+      "bytes": 7822817
+     },
+     "video_3323": {
+      "member": "videos/video_3323.mp4",
+      "compressed_bytes": 28488517,
+      "bytes": 28380443
+     },
+     "video_2903": {
+      "member": "videos/video_2903.mp4",
+      "compressed_bytes": 14241443,
+      "bytes": 14199955
+     },
+     "video_10518": {
+      "member": "videos/video_10518.mp4",
+      "compressed_bytes": 8062649,
+      "bytes": 8068961
+     },
+     "video_10949": {
+      "member": "videos/video_10949.mp4",
+      "compressed_bytes": 6818109,
+      "bytes": 6811309
+     },
+     "video_4941": {
+      "member": "videos/video_4941.mp4",
+      "compressed_bytes": 24097459,
+      "bytes": 24015805
+     },
+     "video_1698": {
+      "member": "videos/video_1698.mp4",
+      "compressed_bytes": 9880105,
+      "bytes": 9855132
+     },
+     "video_5380": {
+      "member": "videos/video_5380.mp4",
+      "compressed_bytes": 11616959,
+      "bytes": 11645401
+     },
+     "video_2899": {
+      "member": "videos/video_2899.mp4",
+      "compressed_bytes": 9649650,
+      "bytes": 9639031
+     },
+     "video_3299": {
+      "member": "videos/video_3299.mp4",
+      "compressed_bytes": 23508458,
+      "bytes": 23427903
+     },
+     "video_4558": {
+      "member": "videos/video_4558.mp4",
+      "compressed_bytes": 13062841,
+      "bytes": 13026711
+     },
+     "video_4547": {
+      "member": "videos/video_4547.mp4",
+      "compressed_bytes": 7196839,
+      "bytes": 7174273
+     },
+     "video_8176": {
+      "member": "videos/video_8176.mp4",
+      "compressed_bytes": 16399744,
+      "bytes": 16343160
+     },
+     "video_5791": {
+      "member": "videos/video_5791.mp4",
+      "compressed_bytes": 18439710,
+      "bytes": 18373674
+     },
+     "video_3444": {
+      "member": "videos/video_3444.mp4",
+      "compressed_bytes": 3599755,
+      "bytes": 3591296
+     },
+     "video_6717": {
+      "member": "videos/video_6717.mp4",
+      "compressed_bytes": 10231689,
+      "bytes": 10235389
+     },
+     "video_32": {
+      "member": "videos/video_32.mp4",
+      "compressed_bytes": 28270105,
+      "bytes": 28163623
+     },
+     "video_3195": {
+      "member": "videos/video_3195.mp4",
+      "compressed_bytes": 10084349,
+      "bytes": 10058021
+     },
+     "video_3143": {
+      "member": "videos/video_3143.mp4",
+      "compressed_bytes": 2696824,
+      "bytes": 2697904
+     },
+     "video_6532": {
+      "member": "videos/video_6532.mp4",
+      "compressed_bytes": 4845473,
+      "bytes": 4849996
+     }
+    },
+    "note": "only these members were read, by HTTP range requests (derivation/zip_range.py)"
+   }
+  ]
+ },
+ "changes": "For each video: 16 frames at the centres of 16 equal parts of the video (before the benchmark's cut frame where one is given), scaled to a long side of 336 px, JPEG (ffmpeg -q:v 4). Questions copied; action segments of actions that occur once and last at most a third of the video turned into beginning/middle/end questions.",
+ "selection": "15 videos per skill area (memory, abstraction, physics, semantics) among validation videos with action segments, in the order of sha256('lab-train-20261223:' + video id); a video counted once.",
+ "counts": {
+  "videos": 60,
+  "frames": 960,
+  "rows": 358,
+  "by_task": {
+   "mc_question": 242,
+   "action_when": 116
+  },
+  "mc_by_area": {
+   "memory": 25,
+   "abstraction": 55,
+   "semantics": 80,
+   "physics": 82
+  },
+  "action_when_answers": {
+   "beginning": 47,
+   "middle": 41,
+   "end": 28
+  }
+ },
+ "baselines": {
+  "mc_question_freq_accuracy": 0.5826,
+  "mc_question_chance": 0.3333
+ },
+ "payload_sha256": {
+  "rows.jsonl": "01759b80a736db4d3f6d900deb5cbbb2df701136e1095bbbe2362a0f8aaafd52",
+  "videos.json": "29b09c5dcae46f3a3581e59e7d57c6d3fba951f530d03a4d3476751fb2773cad",
+  "frames.sha256": "59c6b2cfb522356fbdf56c818793ec859a2be973aa946ba61932ca714b826014"
+ },
+ "split": "by video: every row of a video stays together; the study holds out its first calib_n videos for calibration.",
+ "people": "The videos show consenting participants filmed for the benchmark (hands, faces, rooms); use for vision evaluation, no identification of anyone."
+}
