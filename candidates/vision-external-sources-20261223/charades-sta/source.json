@@ -1,0 +1,22 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "charades-sta",
+  "needs": [
+    "video_temporal_grounding"
+  ],
+  "what": "Charades-STA: standard temporal sentence grounding benchmark.",
+  "size": "6,672 indoor videos, 16,128 query-moment pairs",
+  "external": {
+    "kind": "https_release",
+    "url": "https://prior.allenai.org/projects/charades",
+    "version": "Charades v1 + Charades-STA (Gao et al. 2017)",
+    "media_license": "LicenseRef-Charades (non-commercial, no redistribution)",
+    "annotation_license": "LicenseRef-Charades (STA times derive from Charades)",
+    "license_url": "https://prior.allenai.org/projects/data/charades/license.txt",
+    "access": "gated_terms",
+    "read_in_place": "Owner must accept the Charades licence and download videos; the STA time spans (12,408 train / 3,720 test) can then be read from the TALL release or lmms-eval/charades_sta (test only)."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Charades licence forbids for-profit use and redistribution to third parties. Needs the owner to accept terms; nothing downloaded."
+}

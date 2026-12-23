@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "pd12m",
+  "needs": [
+    "real_images_cc0"
+  ],
+  "what": "PD12M (Spawning, arXiv 2410.23144): largest public-domain image-text set; the cleanest rights base for our own generated questions, boxes and edits.",
+  "size": "12.4M public-domain/CC0 images with synthetic captions",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "Spawning/PD12M",
+    "revision": "867988b01138799b89d3ffdd5b4f7e1455951f32",
+    "url": "https://huggingface.co/datasets/Spawning/PD12M",
+    "media_license": "CC0-1.0 / public domain (per-row licence URL)",
+    "annotation_license": "CDLA-Permissive-2.0",
+    "license_url": "https://huggingface.co/datasets/Spawning/PD12M/blob/867988b01138799b89d3ffdd5b4f7e1455951f32/README.md",
+    "access": "open",
+    "read_in_place": "Metadata parquet (id, url, caption, size, md5, licence, source) read in place; images fetched from the dedicated pd12m S3 bucket by url, checked against md5."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Images CC0/PD per row; metadata CDLA-Permissive-2.0; captions are model-generated. Best candidate for a future admitted train set."
+}

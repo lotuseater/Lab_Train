@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "didemo",
+  "needs": [
+    "video_temporal_grounding"
+  ],
+  "what": "DiDeMo (Hendricks et al., ICCV 2017): natural-language moment localization on personal Flickr videos. Good real-video 'when does X happen' set at our clip lengths.",
+  "size": "10,464 videos of 25-30 s, 26,892 moments, 40,543 sentences, 5-second segment granularity",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "friedrichor/DiDeMo",
+    "revision": "817ba686cc7ad1defac2ceb677745ab354ab92c2",
+    "url": "https://huggingface.co/datasets/friedrichor/DiDeMo",
+    "media_license": "NOASSERTION (Flickr YFCC100M videos, per-video Creative Commons variants incl. NC/ND)",
+    "annotation_license": "NOASSERTION",
+    "license_url": "https://arxiv.org/abs/1708.01641",
+    "access": "open",
+    "read_in_place": "Annotation JSON from the pinned mirror; official videos at https://data.ciirc.cvut.cz/public/projects/LisaAnne/DiDeMoRelease/ . Fetch per-video on a pod; record each Flickr licence before any admission."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Paper: videos are Flickr videos with a Creative Commons licence (version unspecified). Mirror card has no licence tag. Not admitted."
+}

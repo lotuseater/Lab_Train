@@ -25,6 +25,31 @@ data owner materializes the public-safe scene panel and observations from the
 actual bytes and processor outputs.  Private/blind scenes remain outside this
 repository.
 
+## External sources (`role: external_source`)
+
+Real photos and videos that are too large, or not ours to redistribute, stay
+where their publisher hosts them.  An `external_source` entry records the
+source without copying any media bytes:
+
+- `materialization` is `external_pinned` and `payloads` is empty;
+- `external.kind` is `huggingface_dataset` (with `repo_id` and a 40-hex commit
+  `revision`) or `https_release` (with a non-empty release `version`);
+- `external.url` and `external.license_url` are https; `media_license` and
+  `annotation_license` are recorded separately; `read_in_place` says how a lab
+  pod reads or fetches the bytes without committing them here;
+- `external.access` is `open`, `gated_terms` or `account_required`; a source
+  that is not `open` must have `readiness: blocked_owner_terms` and is not
+  downloaded until the data owner accepts the publisher's terms;
+- the package holds one `source.json` whose `external` block must equal the
+  registry's (checked with `--root`);
+- `training_allowed` is always false.  A permissive licence (for example
+  CC BY 4.0 on XS-VID) only makes a source eligible: training still requires a
+  materialized `train_candidate` with pinned payload digests and a
+  `license_source`, as above.
+
+`candidates/vision-external-sources-20261223/README.md` lists the current
+external sources by need (grounding/VQA, temporal grounding, editing).
+
 Every split uses a scene/program group, not individual rows.  A consumer must
 pin the repository commit, validate this registry, verify the selected payload
 bytes and preserve the declared split unit.  Model admission remains with the

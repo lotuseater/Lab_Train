@@ -1,0 +1,24 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "xs-vid-v1",
+  "needs": [
+    "video_temporal_grounding",
+    "grounding"
+  ],
+  "what": "Original XS-VID release (2024). Smaller start set for the same task as xs-vid-v2.",
+  "size": "38 videos, ~12K frames, ~251K boxes (49K extremely small <12^2 px); 8 categories; 10 scene types",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "lanlanlan23/XS-VID",
+    "revision": "bacc45271f21834cc53e7e66a7e0d18aa25ef7c7",
+    "url": "https://huggingface.co/datasets/lanlanlan23/XS-VID",
+    "media_license": "CC-BY-4.0",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/lanlanlan23/XS-VID/blob/bacc45271f21834cc53e7e66a7e0d18aa25ef7c7/README.md",
+    "access": "open",
+    "read_in_place": "Read annotations.zip (187 MB) first; the 14 videos_subset_*.zip archives (0.1-4 GB each, ~31 GB total) are fetched one at a time on a lab pod. Superseded by xs-vid-v2; keep for the paper's original protocol."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Card licence: CC BY 4.0. Licence permits training with attribution; admission needs a materialized train_candidate."
+}

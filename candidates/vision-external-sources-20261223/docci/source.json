@@ -1,0 +1,24 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "docci",
+  "needs": [
+    "vqa",
+    "dense_captions"
+  ],
+  "what": "DOCCI (Google, ECCV 2024): photos taken by one author, many contrasting near-duplicate sets (counting, spatial relations, text), human-written detailed descriptions; faces/PII blurred.",
+  "size": "14,847 photos (9,647 train / 5,000 test / 200 qual) + 9,932 AAR images; long human-written descriptions",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "google/docci",
+    "revision": "a0a43eaf34676ffd008fb6565dd8c2ba00d09100",
+    "url": "https://huggingface.co/datasets/google/docci",
+    "media_license": "CC-BY-4.0",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/google/docci/blob/a0a43eaf34676ffd008fb6565dd8c2ba00d09100/README.md",
+    "access": "open",
+    "read_in_place": "The pinned HF revision only holds a loader; descriptions (docci_descriptions.jsonlines) and images (docci_images.tar.gz) live at https://storage.googleapis.com/docci/data/ . Do not run the loader; fetch the two files on a pod and record their sha256."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "CC BY 4.0 for images and descriptions. Bytes on GCS are not revision-pinned; sha256 must be recorded at materialization."
+}

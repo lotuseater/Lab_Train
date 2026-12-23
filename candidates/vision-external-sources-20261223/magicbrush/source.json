@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "magicbrush",
+  "needs": [
+    "image_editing"
+  ],
+  "what": "MagicBrush (NeurIPS 2023): human-made instruction edits on real COCO photos.",
+  "size": "10,388 manually annotated edit turns (8,807 train / 528 dev / 1,053 test), multi-turn, with masks; ~30 GB",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "osunlp/MagicBrush",
+    "revision": "6c254560879df7851233ea0fd2ae2a62764d0ef2",
+    "url": "https://huggingface.co/datasets/osunlp/MagicBrush",
+    "media_license": "NOASSERTION (source photos from MS COCO, mixed Flickr licences; edited images CC-BY-4.0)",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/osunlp/MagicBrush/blob/6c254560879df7851233ea0fd2ae2a62764d0ef2/README.md",
+    "access": "open",
+    "read_in_place": "Parquet shards (source_img, mask_img, instruction, target_img) streamed from the pinned revision; test split (~3 GB) can be read alone."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Card: CC BY 4.0. Source photos inherit COCO/Flickr licences. Not admitted."
+}

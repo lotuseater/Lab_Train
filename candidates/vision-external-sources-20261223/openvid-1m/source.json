@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "openvid-1m",
+  "needs": [
+    "video_real_clips"
+  ],
+  "what": "OpenVid-1M (ICLR 2025): high-quality real video clips with dense captions; useful for clip-level question generation, not timestamped.",
+  "size": "~1M real clips >=512x512 with captions (433K 1080p OpenVidHD); multi-TB",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "nkp37/OpenVid-1M",
+    "revision": "d8a63bd22989c80b5734ec2bb989f4e1b61a5807",
+    "url": "https://huggingface.co/datasets/nkp37/OpenVid-1M",
+    "media_license": "NOASSERTION (inherits Panda-70M/ChronoMagic/Open-Sora-Plan/CelebV-HQ terms)",
+    "annotation_license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nkp37/OpenVid-1M/blob/d8a63bd22989c80b5734ec2bb989f4e1b61a5807/README.md",
+    "access": "open",
+    "read_in_place": "data/train/OpenVid-1M.csv (captions) read in place; fetch single OpenVid_part*.zip on a pod only for a filtered subset."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Card: CC BY 4.0 'for research and non-commercial purposes'; video licences follow the upstream datasets (largely YouTube). Not admitted."
+}

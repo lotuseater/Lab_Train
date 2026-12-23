@@ -1,0 +1,23 @@
+{
+  "schema": "lab-train-vision-external-source-v1",
+  "id": "megalith-10m",
+  "needs": [
+    "real_images_cc0"
+  ],
+  "what": "Megalith-10m: real everyday photographs with public-domain-style Flickr licences; captions exist in separate derived sets.",
+  "size": "~10M Flickr photo links (photos only, SFW-filtered)",
+  "external": {
+    "kind": "huggingface_dataset",
+    "repo_id": "madebyollin/megalith-10m",
+    "revision": "dcdd5dc4381ee21da0cd378dfd50fb827d80e960",
+    "url": "https://huggingface.co/datasets/madebyollin/megalith-10m",
+    "media_license": "CC0-1.0 / PDM / no known copyright restrictions / US Government work (Flickr per photo)",
+    "annotation_license": "MIT",
+    "license_url": "https://huggingface.co/datasets/madebyollin/megalith-10m/blob/dcdd5dc4381ee21da0cd378dfd50fb827d80e960/README.md",
+    "access": "open",
+    "read_in_place": "Parquet list of Flickr photo links read in place; fetch images from Flickr per row and keep the Flickr licence id."
+  },
+  "checked": "2026-12-23",
+  "copied_bytes": "none",
+  "rights_note": "Link list MIT; photos carry the Flickr licence shown per row; verify before admission."
+}
