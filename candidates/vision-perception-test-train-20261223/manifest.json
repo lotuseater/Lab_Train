@@ -1,0 +1,1253 @@
+{
+ "schema": "lab-train-vision-perception-sample-v1",
+ "id": "vision-perception-test-train-v1",
+ "source": {
+  "name": "Perception Test (train split)",
+  "publisher": "Google DeepMind",
+  "paper": "https://arxiv.org/abs/2305.13786",
+  "repository": "https://github.com/google-deepmind/perception_test",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "attribution": "Patraucean et al., Perception Test: A Diagnostic Benchmark for Multimodal Video Models, NeurIPS 2023 Datasets and Benchmarks. Videos and annotations (c) Google DeepMind, CC BY 4.0.",
+  "files": [
+   {
+    "url": "https://storage.googleapis.com/dm-perception-test/zip_data/train_annotations.zip",
+    "sha256": "9eaa6aad3fabdf4cde4955f333cfddf3b9e6839c5abcb271afa410870f640d78"
+   },
+   {
+    "url": "https://storage.googleapis.com/dm-perception-test/misc/cut_frame_mapping_train.json",
+    "sha256": "cbea6c721fd150f861ec6fe8e7ff005792f754df1359b1364349b5abcaab6cc4"
+   },
+   {
+    "url": "https://storage.googleapis.com/dm-perception-test/zip_data/train_videos.zip",
+    "members": {
+     "video_9079": {
+      "member": "videos/video_9079.mp4",
+      "compressed_bytes": 14404668,
+      "bytes": 14380023
+     },
+     "video_6230": {
+      "member": "videos/video_6230.mp4",
+      "compressed_bytes": 6846399,
+      "bytes": 6837109
+     },
+     "video_8541": {
+      "member": "videos/video_8541.mp4",
+      "compressed_bytes": 16781174,
+      "bytes": 16735137
+     },
+     "video_3189": {
+      "member": "videos/video_3189.mp4",
+      "compressed_bytes": 50527316,
+      "bytes": 50341412
+     },
+     "video_8481": {
+      "member": "videos/video_8481.mp4",
+      "compressed_bytes": 8222165,
+      "bytes": 8196388
+     },
+     "video_9517": {
+      "member": "videos/video_9517.mp4",
+      "compressed_bytes": 9075454,
+      "bytes": 9057738
+     },
+     "video_5736": {
+      "member": "videos/video_5736.mp4",
+      "compressed_bytes": 16362804,
+      "bytes": 16320838
+     },
+     "video_3781": {
+      "member": "videos/video_3781.mp4",
+      "compressed_bytes": 23757884,
+      "bytes": 23676671
+     },
+     "video_3108": {
+      "member": "videos/video_3108.mp4",
+      "compressed_bytes": 56181810,
+      "bytes": 55959541
+     },
+     "video_11331": {
+      "member": "videos/video_11331.mp4",
+      "compressed_bytes": 12476044,
+      "bytes": 12447708
+     },
+     "video_3400": {
+      "member": "videos/video_3400.mp4",
+      "compressed_bytes": 27395967,
+      "bytes": 27301304
+     },
+     "video_6030": {
+      "member": "videos/video_6030.mp4",
+      "compressed_bytes": 10041512,
+      "bytes": 10023740
+     },
+     "video_5454": {
+      "member": "videos/video_5454.mp4",
+      "compressed_bytes": 17230453,
+      "bytes": 17178437
+     },
+     "video_9340": {
+      "member": "videos/video_9340.mp4",
+      "compressed_bytes": 9508006,
+      "bytes": 9481709
+     },
+     "video_10339": {
+      "member": "videos/video_10339.mp4",
+      "compressed_bytes": 26212469,
+      "bytes": 26117439
+     },
+     "video_2892": {
+      "member": "videos/video_2892.mp4",
+      "compressed_bytes": 5470450,
+      "bytes": 5500373
+     },
+     "video_2867": {
+      "member": "videos/video_2867.mp4",
+      "compressed_bytes": 18550184,
+      "bytes": 18497348
+     },
+     "video_10404": {
+      "member": "videos/video_10404.mp4",
+      "compressed_bytes": 14600471,
+      "bytes": 14568903
+     },
+     "video_5513": {
+      "member": "videos/video_5513.mp4",
+      "compressed_bytes": 23370632,
+      "bytes": 23284343
+     },
+     "video_3498": {
+      "member": "videos/video_3498.mp4",
+      "compressed_bytes": 5266692,
+      "bytes": 5291176
+     },
+     "video_6829": {
+      "member": "videos/video_6829.mp4",
+      "compressed_bytes": 18272038,
+      "bytes": 18219188
+     },
+     "video_7351": {
+      "member": "videos/video_7351.mp4",
+      "compressed_bytes": 8842012,
+      "bytes": 8836054
+     },
+     "video_8236": {
+      "member": "videos/video_8236.mp4",
+      "compressed_bytes": 8579992,
+      "bytes": 8559828
+     },
+     "video_9632": {
+      "member": "videos/video_9632.mp4",
+      "compressed_bytes": 23574729,
+      "bytes": 23491886
+     },
+     "video_8427": {
+      "member": "videos/video_8427.mp4",
+      "compressed_bytes": 7640533,
+      "bytes": 7642894
+     },
+     "video_9691": {
+      "member": "videos/video_9691.mp4",
+      "compressed_bytes": 19523840,
+      "bytes": 19460997
+     },
+     "video_6478": {
+      "member": "videos/video_6478.mp4",
+      "compressed_bytes": 8435942,
+      "bytes": 8413329
+     },
+     "video_5948": {
+      "member": "videos/video_5948.mp4",
+      "compressed_bytes": 14313320,
+      "bytes": 14288495
+     },
+     "video_733": {
+      "member": "videos/video_733.mp4",
+      "compressed_bytes": 13177213,
+      "bytes": 13156853
+     },
+     "video_6321": {
+      "member": "videos/video_6321.mp4",
+      "compressed_bytes": 9924165,
+      "bytes": 9908307
+     },
+     "video_7677": {
+      "member": "videos/video_7677.mp4",
+      "compressed_bytes": 24088176,
+      "bytes": 24027266
+     },
+     "video_9387": {
+      "member": "videos/video_9387.mp4",
+      "compressed_bytes": 12232326,
+      "bytes": 12199186
+     },
+     "video_850": {
+      "member": "videos/video_850.mp4",
+      "compressed_bytes": 25875239,
+      "bytes": 25777243
+     },
+     "video_1693": {
+      "member": "videos/video_1693.mp4",
+      "compressed_bytes": 21034121,
+      "bytes": 20964487
+     },
+     "video_10769": {
+      "member": "videos/video_10769.mp4",
+      "compressed_bytes": 8465567,
+      "bytes": 8464443
+     },
+     "video_950": {
+      "member": "videos/video_950.mp4",
+      "compressed_bytes": 15707281,
+      "bytes": 15699109
+     },
+     "video_2811": {
+      "member": "videos/video_2811.mp4",
+      "compressed_bytes": 5157047,
+      "bytes": 5172651
+     },
+     "video_6249": {
+      "member": "videos/video_6249.mp4",
+      "compressed_bytes": 27600479,
+      "bytes": 27502071
+     },
+     "video_7967": {
+      "member": "videos/video_7967.mp4",
+      "compressed_bytes": 6345271,
+      "bytes": 6326606
+     },
+     "video_312": {
+      "member": "videos/video_312.mp4",
+      "compressed_bytes": 14827919,
+      "bytes": 14845453
+     },
+     "video_11034": {
+      "member": "videos/video_11034.mp4",
+      "compressed_bytes": 35238514,
+      "bytes": 35105042
+     },
+     "video_1064": {
+      "member": "videos/video_1064.mp4",
+      "compressed_bytes": 30431716,
+      "bytes": 30318221
+     },
+     "video_11323": {
+      "member": "videos/video_11323.mp4",
+      "compressed_bytes": 17860502,
+      "bytes": 17820350
+     },
+     "video_3803": {
+      "member": "videos/video_3803.mp4",
+      "compressed_bytes": 40215004,
+      "bytes": 40059559
+     },
+     "video_4872": {
+      "member": "videos/video_4872.mp4",
+      "compressed_bytes": 15807564,
+      "bytes": 15754909
+     },
+     "video_921": {
+      "member": "videos/video_921.mp4",
+      "compressed_bytes": 16526629,
+      "bytes": 16511729
+     },
+     "video_1769": {
+      "member": "videos/video_1769.mp4",
+      "compressed_bytes": 17836261,
+      "bytes": 17780789
+     },
+     "video_8038": {
+      "member": "videos/video_8038.mp4",
+      "compressed_bytes": 6047144,
+      "bytes": 6089887
+     },
+     "video_6551": {
+      "member": "videos/video_6551.mp4",
+      "compressed_bytes": 26722927,
+      "bytes": 26640784
+     },
+     "video_7704": {
+      "member": "videos/video_7704.mp4",
+      "compressed_bytes": 8468044,
+      "bytes": 8458385
+     },
+     "video_4089": {
+      "member": "videos/video_4089.mp4",
+      "compressed_bytes": 29012849,
+      "bytes": 28917825
+     },
+     "video_6435": {
+      "member": "videos/video_6435.mp4",
+      "compressed_bytes": 17824802,
+      "bytes": 17760774
+     },
+     "video_5524": {
+      "member": "videos/video_5524.mp4",
+      "compressed_bytes": 9000368,
+      "bytes": 8973970
+     },
+     "video_2584": {
+      "member": "videos/video_2584.mp4",
+      "compressed_bytes": 20279332,
+      "bytes": 20214496
+     },
+     "video_737": {
+      "member": "videos/video_737.mp4",
+      "compressed_bytes": 8993762,
+      "bytes": 8967661
+     },
+     "video_6896": {
+      "member": "videos/video_6896.mp4",
+      "compressed_bytes": 24929150,
+      "bytes": 24843799
+     },
+     "video_7318": {
+      "member": "videos/video_7318.mp4",
+      "compressed_bytes": 11543242,
+      "bytes": 11526088
+     },
+     "video_4992": {
+      "member": "videos/video_4992.mp4",
+      "compressed_bytes": 12484020,
+      "bytes": 12461978
+     },
+     "video_4206": {
+      "member": "videos/video_4206.mp4",
+      "compressed_bytes": 15708425,
+      "bytes": 15661855
+     },
+     "video_4773": {
+      "member": "videos/video_4773.mp4",
+      "compressed_bytes": 32615400,
+      "bytes": 32494208
+     },
+     "video_187": {
+      "member": "videos/video_187.mp4",
+      "compressed_bytes": 24693423,
+      "bytes": 24617479
+     },
+     "video_2514": {
+      "member": "videos/video_2514.mp4",
+      "compressed_bytes": 4077150,
+      "bytes": 4072069
+     },
+     "video_7430": {
+      "member": "videos/video_7430.mp4",
+      "compressed_bytes": 7233142,
+      "bytes": 7238357
+     },
+     "video_3817": {
+      "member": "videos/video_3817.mp4",
+      "compressed_bytes": 20068088,
+      "bytes": 20008035
+     },
+     "video_6867": {
+      "member": "videos/video_6867.mp4",
+      "compressed_bytes": 3359496,
+      "bytes": 3385430
+     },
+     "video_8252": {
+      "member": "videos/video_8252.mp4",
+      "compressed_bytes": 3132747,
+      "bytes": 3146931
+     },
+     "video_8054": {
+      "member": "videos/video_8054.mp4",
+      "compressed_bytes": 9795683,
+      "bytes": 9772324
+     },
+     "video_2610": {
+      "member": "videos/video_2610.mp4",
+      "compressed_bytes": 3410725,
+      "bytes": 3420904
+     },
+     "video_6063": {
+      "member": "videos/video_6063.mp4",
+      "compressed_bytes": 43600772,
+      "bytes": 43441957
+     },
+     "video_1080": {
+      "member": "videos/video_1080.mp4",
+      "compressed_bytes": 16122816,
+      "bytes": 16073435
+     },
+     "video_149": {
+      "member": "videos/video_149.mp4",
+      "compressed_bytes": 7561938,
+      "bytes": 7556426
+     },
+     "video_9937": {
+      "member": "videos/video_9937.mp4",
+      "compressed_bytes": 7505431,
+      "bytes": 7498783
+     },
+     "video_46": {
+      "member": "videos/video_46.mp4",
+      "compressed_bytes": 11474062,
+      "bytes": 11435934
+     },
+     "video_8716": {
+      "member": "videos/video_8716.mp4",
+      "compressed_bytes": 13113620,
+      "bytes": 13078519
+     },
+     "video_2962": {
+      "member": "videos/video_2962.mp4",
+      "compressed_bytes": 15791293,
+      "bytes": 15741445
+     },
+     "video_1339": {
+      "member": "videos/video_1339.mp4",
+      "compressed_bytes": 4877047,
+      "bytes": 4912668
+     },
+     "video_4531": {
+      "member": "videos/video_4531.mp4",
+      "compressed_bytes": 21237488,
+      "bytes": 21165614
+     },
+     "video_6138": {
+      "member": "videos/video_6138.mp4",
+      "compressed_bytes": 22081887,
+      "bytes": 22001965
+     },
+     "video_2482": {
+      "member": "videos/video_2482.mp4",
+      "compressed_bytes": 37757456,
+      "bytes": 37618430
+     },
+     "video_11585": {
+      "member": "videos/video_11585.mp4",
+      "compressed_bytes": 6421687,
+      "bytes": 6407173
+     },
+     "video_8274": {
+      "member": "videos/video_8274.mp4",
+      "compressed_bytes": 9230968,
+      "bytes": 9200385
+     },
+     "video_2093": {
+      "member": "videos/video_2093.mp4",
+      "compressed_bytes": 8512670,
+      "bytes": 8514403
+     },
+     "video_3424": {
+      "member": "videos/video_3424.mp4",
+      "compressed_bytes": 19065295,
+      "bytes": 19001599
+     },
+     "video_930": {
+      "member": "videos/video_930.mp4",
+      "compressed_bytes": 24647904,
+      "bytes": 24558375
+     },
+     "video_1848": {
+      "member": "videos/video_1848.mp4",
+      "compressed_bytes": 10632565,
+      "bytes": 10596888
+     },
+     "video_4795": {
+      "member": "videos/video_4795.mp4",
+      "compressed_bytes": 10780449,
+      "bytes": 10756291
+     },
+     "video_6965": {
+      "member": "videos/video_6965.mp4",
+      "compressed_bytes": 9710738,
+      "bytes": 9682296
+     },
+     "video_7790": {
+      "member": "videos/video_7790.mp4",
+      "compressed_bytes": 6279491,
+      "bytes": 6281345
+     },
+     "video_8122": {
+      "member": "videos/video_8122.mp4",
+      "compressed_bytes": 13510342,
+      "bytes": 13471611
+     },
+     "video_7609": {
+      "member": "videos/video_7609.mp4",
+      "compressed_bytes": 21566372,
+      "bytes": 21495759
+     },
+     "video_287": {
+      "member": "videos/video_287.mp4",
+      "compressed_bytes": 5318886,
+      "bytes": 5331328
+     },
+     "video_8989": {
+      "member": "videos/video_8989.mp4",
+      "compressed_bytes": 24724760,
+      "bytes": 24644435
+     },
+     "video_10886": {
+      "member": "videos/video_10886.mp4",
+      "compressed_bytes": 26262544,
+      "bytes": 26173144
+     },
+     "video_2317": {
+      "member": "videos/video_2317.mp4",
+      "compressed_bytes": 12868403,
+      "bytes": 12851413
+     },
+     "video_7407": {
+      "member": "videos/video_7407.mp4",
+      "compressed_bytes": 16260152,
+      "bytes": 16207827
+     },
+     "video_6543": {
+      "member": "videos/video_6543.mp4",
+      "compressed_bytes": 5870964,
+      "bytes": 5855227
+     },
+     "video_10528": {
+      "member": "videos/video_10528.mp4",
+      "compressed_bytes": 5314909,
+      "bytes": 5317733
+     },
+     "video_5119": {
+      "member": "videos/video_5119.mp4",
+      "compressed_bytes": 17141684,
+      "bytes": 17085720
+     },
+     "video_5892": {
+      "member": "videos/video_5892.mp4",
+      "compressed_bytes": 7025274,
+      "bytes": 7008852
+     },
+     "video_8709": {
+      "member": "videos/video_8709.mp4",
+      "compressed_bytes": 2108489,
+      "bytes": 2128360
+     },
+     "video_5340": {
+      "member": "videos/video_5340.mp4",
+      "compressed_bytes": 10868886,
+      "bytes": 10837645
+     },
+     "video_6253": {
+      "member": "videos/video_6253.mp4",
+      "compressed_bytes": 4301140,
+      "bytes": 4307875
+     },
+     "video_218": {
+      "member": "videos/video_218.mp4",
+      "compressed_bytes": 17749344,
+      "bytes": 17691676
+     },
+     "video_5374": {
+      "member": "videos/video_5374.mp4",
+      "compressed_bytes": 4146876,
+      "bytes": 4173133
+     },
+     "video_2897": {
+      "member": "videos/video_2897.mp4",
+      "compressed_bytes": 6758358,
+      "bytes": 6738146
+     },
+     "video_3004": {
+      "member": "videos/video_3004.mp4",
+      "compressed_bytes": 8057893,
+      "bytes": 8052390
+     },
+     "video_11215": {
+      "member": "videos/video_11215.mp4",
+      "compressed_bytes": 10070719,
+      "bytes": 10052142
+     },
+     "video_1346": {
+      "member": "videos/video_1346.mp4",
+      "compressed_bytes": 4851564,
+      "bytes": 4852431
+     },
+     "video_5878": {
+      "member": "videos/video_5878.mp4",
+      "compressed_bytes": 9779029,
+      "bytes": 9752204
+     },
+     "video_11057": {
+      "member": "videos/video_11057.mp4",
+      "compressed_bytes": 16944041,
+      "bytes": 16886718
+     },
+     "video_9822": {
+      "member": "videos/video_9822.mp4",
+      "compressed_bytes": 10630135,
+      "bytes": 10595522
+     },
+     "video_11261": {
+      "member": "videos/video_11261.mp4",
+      "compressed_bytes": 6901830,
+      "bytes": 6897979
+     },
+     "video_80": {
+      "member": "videos/video_80.mp4",
+      "compressed_bytes": 6709253,
+      "bytes": 6688084
+     },
+     "video_1185": {
+      "member": "videos/video_1185.mp4",
+      "compressed_bytes": 5238555,
+      "bytes": 5278844
+     },
+     "video_2775": {
+      "member": "videos/video_2775.mp4",
+      "compressed_bytes": 16108268,
+      "bytes": 16053333
+     },
+     "video_6583": {
+      "member": "videos/video_6583.mp4",
+      "compressed_bytes": 7211339,
+      "bytes": 7201526
+     },
+     "video_7290": {
+      "member": "videos/video_7290.mp4",
+      "compressed_bytes": 12703731,
+      "bytes": 12672664
+     },
+     "video_6721": {
+      "member": "videos/video_6721.mp4",
+      "compressed_bytes": 10915907,
+      "bytes": 10886320
+     },
+     "video_2662": {
+      "member": "videos/video_2662.mp4",
+      "compressed_bytes": 4549787,
+      "bytes": 4589351
+     },
+     "video_3147": {
+      "member": "videos/video_3147.mp4",
+      "compressed_bytes": 10841138,
+      "bytes": 10808208
+     },
+     "video_3095": {
+      "member": "videos/video_3095.mp4",
+      "compressed_bytes": 5343444,
+      "bytes": 5339913
+     },
+     "video_6533": {
+      "member": "videos/video_6533.mp4",
+      "compressed_bytes": 10620009,
+      "bytes": 10586976
+     },
+     "video_1773": {
+      "member": "videos/video_1773.mp4",
+      "compressed_bytes": 8460583,
+      "bytes": 8443295
+     },
+     "video_8912": {
+      "member": "videos/video_8912.mp4",
+      "compressed_bytes": 23490812,
+      "bytes": 23404512
+     },
+     "video_3758": {
+      "member": "videos/video_3758.mp4",
+      "compressed_bytes": 3090216,
+      "bytes": 3093134
+     },
+     "video_33": {
+      "member": "videos/video_33.mp4",
+      "compressed_bytes": 9728174,
+      "bytes": 9706027
+     },
+     "video_9421": {
+      "member": "videos/video_9421.mp4",
+      "compressed_bytes": 14206203,
+      "bytes": 14161470
+     },
+     "video_2265": {
+      "member": "videos/video_2265.mp4",
+      "compressed_bytes": 5777074,
+      "bytes": 5774345
+     },
+     "video_1505": {
+      "member": "videos/video_1505.mp4",
+      "compressed_bytes": 8653572,
+      "bytes": 8625998
+     },
+     "video_6715": {
+      "member": "videos/video_6715.mp4",
+      "compressed_bytes": 28033566,
+      "bytes": 27929806
+     },
+     "video_10235": {
+      "member": "videos/video_10235.mp4",
+      "compressed_bytes": 10789932,
+      "bytes": 10748848
+     },
+     "video_11185": {
+      "member": "videos/video_11185.mp4",
+      "compressed_bytes": 10281008,
+      "bytes": 10242945
+     },
+     "video_3619": {
+      "member": "videos/video_3619.mp4",
+      "compressed_bytes": 36837481,
+      "bytes": 36699525
+     },
+     "video_8055": {
+      "member": "videos/video_8055.mp4",
+      "compressed_bytes": 19290764,
+      "bytes": 19232854
+     },
+     "video_8981": {
+      "member": "videos/video_8981.mp4",
+      "compressed_bytes": 2322399,
+      "bytes": 2319417
+     },
+     "video_836": {
+      "member": "videos/video_836.mp4",
+      "compressed_bytes": 7888240,
+      "bytes": 7864254
+     },
+     "video_10384": {
+      "member": "videos/video_10384.mp4",
+      "compressed_bytes": 25976258,
+      "bytes": 25891046
+     },
+     "video_7185": {
+      "member": "videos/video_7185.mp4",
+      "compressed_bytes": 8359153,
+      "bytes": 8365292
+     },
+     "video_4457": {
+      "member": "videos/video_4457.mp4",
+      "compressed_bytes": 9619592,
+      "bytes": 9595884
+     },
+     "video_5183": {
+      "member": "videos/video_5183.mp4",
+      "compressed_bytes": 6115524,
+      "bytes": 6122464
+     },
+     "video_9359": {
+      "member": "videos/video_9359.mp4",
+      "compressed_bytes": 9172428,
+      "bytes": 9140278
+     },
+     "video_6076": {
+      "member": "videos/video_6076.mp4",
+      "compressed_bytes": 8770343,
+      "bytes": 8739423
+     },
+     "video_3249": {
+      "member": "videos/video_3249.mp4",
+      "compressed_bytes": 3701382,
+      "bytes": 3692717
+     },
+     "video_869": {
+      "member": "videos/video_869.mp4",
+      "compressed_bytes": 15202010,
+      "bytes": 15148170
+     },
+     "video_8061": {
+      "member": "videos/video_8061.mp4",
+      "compressed_bytes": 11747645,
+      "bytes": 11736895
+     },
+     "video_533": {
+      "member": "videos/video_533.mp4",
+      "compressed_bytes": 2622936,
+      "bytes": 2619982
+     },
+     "video_8751": {
+      "member": "videos/video_8751.mp4",
+      "compressed_bytes": 21199644,
+      "bytes": 21125335
+     },
+     "video_9733": {
+      "member": "videos/video_9733.mp4",
+      "compressed_bytes": 3041028,
+      "bytes": 3041259
+     },
+     "video_7686": {
+      "member": "videos/video_7686.mp4",
+      "compressed_bytes": 3510040,
+      "bytes": 3514763
+     },
+     "video_2080": {
+      "member": "videos/video_2080.mp4",
+      "compressed_bytes": 11785205,
+      "bytes": 11758853
+     },
+     "video_1132": {
+      "member": "videos/video_1132.mp4",
+      "compressed_bytes": 9954389,
+      "bytes": 9934563
+     },
+     "video_5311": {
+      "member": "videos/video_5311.mp4",
+      "compressed_bytes": 7981419,
+      "bytes": 7964669
+     },
+     "video_7536": {
+      "member": "videos/video_7536.mp4",
+      "compressed_bytes": 3220031,
+      "bytes": 3242210
+     },
+     "video_7248": {
+      "member": "videos/video_7248.mp4",
+      "compressed_bytes": 15188641,
+      "bytes": 15161536
+     },
+     "video_11019": {
+      "member": "videos/video_11019.mp4",
+      "compressed_bytes": 2816984,
+      "bytes": 2813158
+     },
+     "video_1885": {
+      "member": "videos/video_1885.mp4",
+      "compressed_bytes": 19398582,
+      "bytes": 19335819
+     },
+     "video_8123": {
+      "member": "videos/video_8123.mp4",
+      "compressed_bytes": 12746277,
+      "bytes": 12707146
+     },
+     "video_5406": {
+      "member": "videos/video_5406.mp4",
+      "compressed_bytes": 25551924,
+      "bytes": 25452333
+     },
+     "video_10465": {
+      "member": "videos/video_10465.mp4",
+      "compressed_bytes": 6761913,
+      "bytes": 6739067
+     },
+     "video_6190": {
+      "member": "videos/video_6190.mp4",
+      "compressed_bytes": 6124402,
+      "bytes": 6129924
+     },
+     "video_1829": {
+      "member": "videos/video_1829.mp4",
+      "compressed_bytes": 10313546,
+      "bytes": 10304473
+     },
+     "video_474": {
+      "member": "videos/video_474.mp4",
+      "compressed_bytes": 3975020,
+      "bytes": 3995348
+     },
+     "video_7446": {
+      "member": "videos/video_7446.mp4",
+      "compressed_bytes": 9037352,
+      "bytes": 9015256
+     },
+     "video_1735": {
+      "member": "videos/video_1735.mp4",
+      "compressed_bytes": 22368526,
+      "bytes": 22284635
+     },
+     "video_8633": {
+      "member": "videos/video_8633.mp4",
+      "compressed_bytes": 1834640,
+      "bytes": 1843030
+     },
+     "video_8625": {
+      "member": "videos/video_8625.mp4",
+      "compressed_bytes": 5130249,
+      "bytes": 5118497
+     },
+     "video_3612": {
+      "member": "videos/video_3612.mp4",
+      "compressed_bytes": 13069524,
+      "bytes": 13026543
+     },
+     "video_7682": {
+      "member": "videos/video_7682.mp4",
+      "compressed_bytes": 6905853,
+      "bytes": 6891036
+     },
+     "video_2880": {
+      "member": "videos/video_2880.mp4",
+      "compressed_bytes": 30629734,
+      "bytes": 30515319
+     },
+     "video_8089": {
+      "member": "videos/video_8089.mp4",
+      "compressed_bytes": 2340338,
+      "bytes": 2361632
+     },
+     "video_8504": {
+      "member": "videos/video_8504.mp4",
+      "compressed_bytes": 8085447,
+      "bytes": 8057343
+     },
+     "video_11575": {
+      "member": "videos/video_11575.mp4",
+      "compressed_bytes": 14106008,
+      "bytes": 14060905
+     },
+     "video_1714": {
+      "member": "videos/video_1714.mp4",
+      "compressed_bytes": 4543508,
+      "bytes": 4549189
+     },
+     "video_6943": {
+      "member": "videos/video_6943.mp4",
+      "compressed_bytes": 8940789,
+      "bytes": 8912024
+     },
+     "video_7963": {
+      "member": "videos/video_7963.mp4",
+      "compressed_bytes": 14668691,
+      "bytes": 14624909
+     },
+     "video_5055": {
+      "member": "videos/video_5055.mp4",
+      "compressed_bytes": 33986213,
+      "bytes": 33852097
+     },
+     "video_1611": {
+      "member": "videos/video_1611.mp4",
+      "compressed_bytes": 4643327,
+      "bytes": 4640712
+     },
+     "video_4943": {
+      "member": "videos/video_4943.mp4",
+      "compressed_bytes": 7964080,
+      "bytes": 7951894
+     },
+     "video_985": {
+      "member": "videos/video_985.mp4",
+      "compressed_bytes": 10886333,
+      "bytes": 10847115
+     },
+     "video_10977": {
+      "member": "videos/video_10977.mp4",
+      "compressed_bytes": 1640017,
+      "bytes": 1647299
+     },
+     "video_5871": {
+      "member": "videos/video_5871.mp4",
+      "compressed_bytes": 5363714,
+      "bytes": 5371951
+     },
+     "video_8921": {
+      "member": "videos/video_8921.mp4",
+      "compressed_bytes": 3385362,
+      "bytes": 3397634
+     },
+     "video_7552": {
+      "member": "videos/video_7552.mp4",
+      "compressed_bytes": 16330102,
+      "bytes": 16288449
+     },
+     "video_7918": {
+      "member": "videos/video_7918.mp4",
+      "compressed_bytes": 7580442,
+      "bytes": 7571201
+     },
+     "video_7354": {
+      "member": "videos/video_7354.mp4",
+      "compressed_bytes": 9919180,
+      "bytes": 9890856
+     },
+     "video_25": {
+      "member": "videos/video_25.mp4",
+      "compressed_bytes": 6175011,
+      "bytes": 6165326
+     },
+     "video_101": {
+      "member": "videos/video_101.mp4",
+      "compressed_bytes": 7117504,
+      "bytes": 7126621
+     },
+     "video_8341": {
+      "member": "videos/video_8341.mp4",
+      "compressed_bytes": 13953049,
+      "bytes": 13915482
+     },
+     "video_7249": {
+      "member": "videos/video_7249.mp4",
+      "compressed_bytes": 8988775,
+      "bytes": 8964267
+     },
+     "video_4070": {
+      "member": "videos/video_4070.mp4",
+      "compressed_bytes": 3599087,
+      "bytes": 3599331
+     },
+     "video_143": {
+      "member": "videos/video_143.mp4",
+      "compressed_bytes": 23382730,
+      "bytes": 23302688
+     },
+     "video_7366": {
+      "member": "videos/video_7366.mp4",
+      "compressed_bytes": 5955614,
+      "bytes": 5967619
+     },
+     "video_2502": {
+      "member": "videos/video_2502.mp4",
+      "compressed_bytes": 3766909,
+      "bytes": 3777241
+     },
+     "video_3109": {
+      "member": "videos/video_3109.mp4",
+      "compressed_bytes": 10781921,
+      "bytes": 10747163
+     },
+     "video_2473": {
+      "member": "videos/video_2473.mp4",
+      "compressed_bytes": 20668047,
+      "bytes": 20594887
+     },
+     "video_4246": {
+      "member": "videos/video_4246.mp4",
+      "compressed_bytes": 17311433,
+      "bytes": 17260331
+     },
+     "video_1181": {
+      "member": "videos/video_1181.mp4",
+      "compressed_bytes": 24494384,
+      "bytes": 24401109
+     },
+     "video_4946": {
+      "member": "videos/video_4946.mp4",
+      "compressed_bytes": 5905996,
+      "bytes": 5912968
+     },
+     "video_9354": {
+      "member": "videos/video_9354.mp4",
+      "compressed_bytes": 13990822,
+      "bytes": 13949593
+     },
+     "video_10153": {
+      "member": "videos/video_10153.mp4",
+      "compressed_bytes": 5280283,
+      "bytes": 5293594
+     },
+     "video_5435": {
+      "member": "videos/video_5435.mp4",
+      "compressed_bytes": 22485948,
+      "bytes": 22406649
+     },
+     "video_2012": {
+      "member": "videos/video_2012.mp4",
+      "compressed_bytes": 13741633,
+      "bytes": 13700053
+     },
+     "video_4741": {
+      "member": "videos/video_4741.mp4",
+      "compressed_bytes": 4948295,
+      "bytes": 4963072
+     },
+     "video_3248": {
+      "member": "videos/video_3248.mp4",
+      "compressed_bytes": 15932115,
+      "bytes": 15895494
+     },
+     "video_7168": {
+      "member": "videos/video_7168.mp4",
+      "compressed_bytes": 12330199,
+      "bytes": 12311870
+     },
+     "video_315": {
+      "member": "videos/video_315.mp4",
+      "compressed_bytes": 14423302,
+      "bytes": 14382742
+     },
+     "video_9772": {
+      "member": "videos/video_9772.mp4",
+      "compressed_bytes": 26862941,
+      "bytes": 26775963
+     },
+     "video_5734": {
+      "member": "videos/video_5734.mp4",
+      "compressed_bytes": 9353672,
+      "bytes": 9330232
+     },
+     "video_1918": {
+      "member": "videos/video_1918.mp4",
+      "compressed_bytes": 11016526,
+      "bytes": 10986379
+     },
+     "video_11430": {
+      "member": "videos/video_11430.mp4",
+      "compressed_bytes": 23333987,
+      "bytes": 23251947
+     },
+     "video_3763": {
+      "member": "videos/video_3763.mp4",
+      "compressed_bytes": 8079561,
+      "bytes": 8054879
+     },
+     "video_10192": {
+      "member": "videos/video_10192.mp4",
+      "compressed_bytes": 6490893,
+      "bytes": 6473287
+     },
+     "video_2270": {
+      "member": "videos/video_2270.mp4",
+      "compressed_bytes": 8869215,
+      "bytes": 8915349
+     },
+     "video_9543": {
+      "member": "videos/video_9543.mp4",
+      "compressed_bytes": 27998043,
+      "bytes": 27893233
+     },
+     "video_9545": {
+      "member": "videos/video_9545.mp4",
+      "compressed_bytes": 4791127,
+      "bytes": 4804334
+     },
+     "video_325": {
+      "member": "videos/video_325.mp4",
+      "compressed_bytes": 26388193,
+      "bytes": 26294587
+     },
+     "video_3846": {
+      "member": "videos/video_3846.mp4",
+      "compressed_bytes": 11168064,
+      "bytes": 11129291
+     },
+     "video_4379": {
+      "member": "videos/video_4379.mp4",
+      "compressed_bytes": 9841240,
+      "bytes": 9830645
+     },
+     "video_8130": {
+      "member": "videos/video_8130.mp4",
+      "compressed_bytes": 10676825,
+      "bytes": 10638228
+     },
+     "video_8876": {
+      "member": "videos/video_8876.mp4",
+      "compressed_bytes": 8313271,
+      "bytes": 8287300
+     },
+     "video_8195": {
+      "member": "videos/video_8195.mp4",
+      "compressed_bytes": 8455811,
+      "bytes": 8471389
+     },
+     "video_2280": {
+      "member": "videos/video_2280.mp4",
+      "compressed_bytes": 20256443,
+      "bytes": 20190432
+     },
+     "video_8917": {
+      "member": "videos/video_8917.mp4",
+      "compressed_bytes": 13402368,
+      "bytes": 13365456
+     },
+     "video_8013": {
+      "member": "videos/video_8013.mp4",
+      "compressed_bytes": 13499199,
+      "bytes": 13448444
+     },
+     "video_10493": {
+      "member": "videos/video_10493.mp4",
+      "compressed_bytes": 24573419,
+      "bytes": 24505230
+     },
+     "video_6692": {
+      "member": "videos/video_6692.mp4",
+      "compressed_bytes": 4842969,
+      "bytes": 4869948
+     },
+     "video_7140": {
+      "member": "videos/video_7140.mp4",
+      "compressed_bytes": 4285275,
+      "bytes": 4280935
+     },
+     "video_2853": {
+      "member": "videos/video_2853.mp4",
+      "compressed_bytes": 4081568,
+      "bytes": 4071981
+     },
+     "video_10996": {
+      "member": "videos/video_10996.mp4",
+      "compressed_bytes": 2194085,
+      "bytes": 2191572
+     },
+     "video_11306": {
+      "member": "videos/video_11306.mp4",
+      "compressed_bytes": 7357164,
+      "bytes": 7355261
+     },
+     "video_4287": {
+      "member": "videos/video_4287.mp4",
+      "compressed_bytes": 29864637,
+      "bytes": 29759345
+     },
+     "video_557": {
+      "member": "videos/video_557.mp4",
+      "compressed_bytes": 19621202,
+      "bytes": 19560414
+     },
+     "video_4873": {
+      "member": "videos/video_4873.mp4",
+      "compressed_bytes": 8803255,
+      "bytes": 8776100
+     },
+     "video_2873": {
+      "member": "videos/video_2873.mp4",
+      "compressed_bytes": 12248130,
+      "bytes": 12205258
+     },
+     "video_6264": {
+      "member": "videos/video_6264.mp4",
+      "compressed_bytes": 6657546,
+      "bytes": 6669434
+     },
+     "video_9919": {
+      "member": "videos/video_9919.mp4",
+      "compressed_bytes": 3404592,
+      "bytes": 3420309
+     },
+     "video_2154": {
+      "member": "videos/video_2154.mp4",
+      "compressed_bytes": 22163842,
+      "bytes": 22089002
+     },
+     "video_6861": {
+      "member": "videos/video_6861.mp4",
+      "compressed_bytes": 9071844,
+      "bytes": 9072191
+     },
+     "video_3453": {
+      "member": "videos/video_3453.mp4",
+      "compressed_bytes": 3612977,
+      "bytes": 3627751
+     },
+     "video_8702": {
+      "member": "videos/video_8702.mp4",
+      "compressed_bytes": 22126234,
+      "bytes": 22051572
+     }
+    },
+    "note": "only these members were read, by HTTP range requests (derivation/zip_range.py)"
+   }
+  ]
+ },
+ "changes": "For each video: 16 frames at the centres of 16 equal parts of the video (before the benchmark's cut frame where one is given), scaled to a long side of 336 px, JPEG (ffmpeg -q:v 4). Questions copied; action segments of actions that occur once and last at most a third of the video turned into beginning/middle/end questions.",
+ "selection": "60 videos per skill area (memory, abstraction, physics, semantics) among train videos with action segments, in the order of sha256('lab-train-20261223:' + video id); a video counted once.",
+ "counts": {
+  "videos": 240,
+  "frames": 3840,
+  "rows": 1360,
+  "by_task": {
+   "mc_question": 1012,
+   "action_when": 348
+  },
+  "mc_by_area": {
+   "abstraction": 297,
+   "semantics": 286,
+   "memory": 128,
+   "physics": 301
+  }
+ },
+ "payload_sha256": {
+  "rows.jsonl": "ec2643260751a1173ec9d6c25ad526801b1a5d929277f4c4d569773c7cf689ed",
+  "videos.json": "7f5791d6f7b699d426b6aed394afce618b168e05f9b44a93daf533586434e3d2",
+  "frames.sha256": "b645dfcd70e31a539b10febe0c545c3a1be1b336388f0e039cb2fed729dbedb0"
+ },
+ "split": "train split of the benchmark: no video shared with the validation sample (vision-perception-test-sample-v1), checked when made.",
+ "people": "The videos show consenting participants filmed for the benchmark (hands, faces, rooms); use for vision training and evaluation, no identification of anyone."
+}

@@ -803,6 +803,49 @@
       "readiness": "ready_for_evaluation"
     },
     {
+      "id": "vision-perception-test-train-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (a separate Claude agent for the vision direction); the existing data owner controls admission",
+      "path": "candidates/vision-perception-test-train-20261223",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/vision-perception-test-train-20261223/manifest.json",
+        "git_blob_sha1": "7590beac669969cb52f865bccc3ef7e27660426f"
+      },
+      "provenance": {
+        "kind": "derived_public_cc_by",
+        "producer": "candidates/vision-perception-test-train-20261223/derivation/derive.py",
+        "producer_sha256": "9aa37d3a45fde066e0ba21713dc65ddeb76b590bd277781b88a537efd5db5699"
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Perception Test train split (Google DeepMind), CC BY 4.0 with attribution in README.md. The licence permits training; admission (a pinned license_source) is the data owner's step. Used now for the vision reader's research trial (Lab docs/VISION.md V1)."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Train split; shares no video with vision-perception-test-sample-v1 (validation), which is the test set."
+      },
+      "payloads": [
+        {
+          "path": "candidates/vision-perception-test-train-20261223/rows.jsonl",
+          "sha256": "ec2643260751a1173ec9d6c25ad526801b1a5d929277f4c4d569773c7cf689ed"
+        },
+        {
+          "path": "candidates/vision-perception-test-train-20261223/videos.json",
+          "sha256": "7f5791d6f7b699d426b6aed394afce618b168e05f9b44a93daf533586434e3d2"
+        },
+        {
+          "path": "candidates/vision-perception-test-train-20261223/frames.sha256",
+          "sha256": "b645dfcd70e31a539b10febe0c545c3a1be1b336388f0e039cb2fed729dbedb0"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "ready_for_training_trial"
+    },
+    {
       "id": "external-perception-test-v1",
       "version": 1,
       "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
