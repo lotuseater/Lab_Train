@@ -1,0 +1,152 @@
+{
+ "bank": "reasoning-logic-v3-20261223",
+ "lab_commit": "974a4f8948489b35f3ae4cb9ff8821251b2f73e0",
+ "sources": {
+  "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
+  "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
+  "panel.py": "a3c7ccce46d375c92f5746f66ab35e2a09e1271fe7ef83174e7687340fc190d1",
+  "wordings.json": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59"
+ },
+ "wordings_sha256": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59",
+ "wordings_writer": "deepseek-v4.1-flash",
+ "writer": "program:lab-logic-v3-1223",
+ "panel_structures_excluded": 1412,
+ "settings": {
+  "train": 20000,
+  "tests": 512,
+  "seed": 0
+ },
+ "files": {
+  "train": {
+   "file": "train.jsonl.gz",
+   "rows": 20000,
+   "sha256_uncompressed": "1dd30c27977d6103ef9a5de539167e9c0e4e37d49f2fb69a6776b43d42168749",
+   "sha256": "fdb592de5f2e76e882b92188032cdc84b258a65f220760dc0b9d18172c910732",
+   "answers": {
+    "unknown": 6734,
+    "true": 6564,
+    "false": 6702
+   },
+   "worlds": {
+    "chain": 10000,
+    "branch": 10000
+   },
+   "rounds": {
+    "1": 1303,
+    "2": 2992,
+    "3": 2962,
+    "4": 2958,
+    "5": 3051,
+    "None": 6734
+   },
+   "baselines": {
+    "majority": 0.3367,
+    "orphan_rule": 0.3468
+   }
+  },
+  "dev": {
+   "file": "dev.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "b2cb04a69032de09f7502a3ce66d154ae778e2c00581b47cfb2c15728237228b",
+   "sha256": "57278888cc4de723d5d0116d52e75e498b7a7c3bc8268c0c39bfdab21ecea27e",
+   "answers": {
+    "true": 170,
+    "unknown": 184,
+    "false": 158
+   },
+   "worlds": {
+    "chain": 256,
+    "branch": 256
+   },
+   "rounds": {
+    "1": 33,
+    "2": 36,
+    "3": 64,
+    "4": 85,
+    "5": 110,
+    "None": 184
+   },
+   "baselines": {
+    "majority": 0.3594,
+    "orphan_rule": 0.3711
+   }
+  },
+  "words": {
+   "file": "words.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "32b3b137d8f65cf0e36daf21375da07e273b2666f3362c45fffde9f62b36dfd7",
+   "sha256": "45aadcaffefe5ac1e0838db3c7fd32095a65757aa28dacac0626869258492685",
+   "answers": {
+    "true": 181,
+    "false": 170,
+    "unknown": 161
+   },
+   "worlds": {
+    "chain": 256,
+    "branch": 256
+   },
+   "rounds": {
+    "1": 30,
+    "2": 33,
+    "3": 65,
+    "4": 104,
+    "5": 119,
+    "None": 161
+   },
+   "baselines": {
+    "majority": 0.3535,
+    "orphan_rule": 0.3086
+   }
+  },
+  "long": {
+   "file": "long.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "a2bd7d809ce7e7a6f24520864c99fa20529efbead5db781aa48ffcccd5502ab0",
+   "sha256": "c4143c56a0206cb5b303e07d655124b2ba84388771a216c2a2977518b3e5c297",
+   "answers": {
+    "true": 177,
+    "unknown": 175,
+    "false": 160
+   },
+   "worlds": {
+    "branch": 512
+   },
+   "rounds": {
+    "6": 90,
+    "7": 70,
+    "8": 96,
+    "9": 81,
+    "None": 175
+   },
+   "baselines": {
+    "majority": 0.3457,
+    "orphan_rule": 0.3418
+   }
+  },
+  "v2long": {
+   "file": "v2long.jsonl.gz",
+   "rows": 512,
+   "sha256_uncompressed": "860a4dde4186d00f85e60ef80d49a41170aaf227672bed331ae7bce165f81094",
+   "sha256": "a41edda5bc390e6ca13718076d9d8cbff692ee0aa2eeaf14ac6f5aea64f85847",
+   "answers": {
+    "true": 176,
+    "false": 176,
+    "unknown": 160
+   },
+   "worlds": {
+    "chain": 512
+   },
+   "rounds": {
+    "6": 94,
+    "7": 82,
+    "8": 88,
+    "9": 88,
+    "None": 160
+   },
+   "baselines": {
+    "majority": 0.3438,
+    "orphan_rule": 0.3398
+   }
+  }
+ }
+}
