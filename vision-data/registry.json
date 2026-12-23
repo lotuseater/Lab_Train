@@ -1,846 +1,846 @@
 {
- "schema": "lab-train-vision-data-registry-v1",
- "repository": "lotuseater/Lab_Train",
- "entries": [
-  {
-   "id": "visual-contact-identity-sets-v1",
-   "version": 1,
-   "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
-   "path": "candidates/visual-contact-identity-sets-20261215",
-   "role": "train_candidate",
-   "materialization": "complete",
-   "manifest": {
-    "path": "candidates/visual-contact-identity-sets-20261215/manifest.json",
-    "git_blob_sha1": "1787a219ff8dec4132d9b241f86dcbc94d979aa9"
-   },
-   "provenance": {
-    "kind": "original_synthetic",
-    "producer": "candidates/visual-contact-identity-sets-20261215/generator.py",
-    "producer_sha256": "2ffc68efdd97d9815ef726c4090bc92099d7aacf1d80ff4ac762c46f9ec7ddb5"
-   },
-   "rights": {
-    "license": "NOASSERTION",
-    "training_allowed": false,
-    "note": "No imported assets; no separate redistribution/training license granted."
-   },
-   "split": {
-    "unit": "group",
-    "scene_disjoint": true,
-    "rule": "Keep every row sharing group together; untouched renderer families are required for evaluation."
-   },
-   "payloads": [
+  "schema": "lab-train-vision-data-registry-v1",
+  "repository": "lotuseater/Lab_Train",
+  "entries": [
     {
-     "path": "candidates/visual-contact-identity-sets-20261215/train.jsonl",
-     "sha256": "7adbfaa2a86f061c6f224fc6f2918112b71c33fa2e62050ab1d06e69fdc2c869"
+      "id": "visual-contact-identity-sets-v1",
+      "version": 1,
+      "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
+      "path": "candidates/visual-contact-identity-sets-20261215",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/visual-contact-identity-sets-20261215/manifest.json",
+        "git_blob_sha1": "1787a219ff8dec4132d9b241f86dcbc94d979aa9"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/visual-contact-identity-sets-20261215/generator.py",
+        "producer_sha256": "2ffc68efdd97d9815ef726c4090bc92099d7aacf1d80ff4ac762c46f9ec7ddb5"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; no separate redistribution/training license granted."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep every row sharing group together; untouched renderer families are required for evaluation."
+      },
+      "payloads": [
+        {
+          "path": "candidates/visual-contact-identity-sets-20261215/train.jsonl",
+          "sha256": "7adbfaa2a86f061c6f224fc6f2918112b71c33fa2e62050ab1d06e69fdc2c869"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "visual-run-timing-v1",
+      "version": 1,
+      "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
+      "path": "candidates/visual-run-timing-20261213",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/visual-run-timing-20261213/manifest.json",
+        "git_blob_sha1": "ddb7683fe07b69e5626581bab57c8141fcba5790"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/visual-run-timing-20261213/pixels.py",
+        "producer_sha256": "374a44f22a62af2a236ece52812bd0fd1c80056d49429bf5060a7724404eacba"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; redistribution/training license unspecified."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep both clips and both language prompts for one generated group together."
+      },
+      "payloads": [
+        {
+          "path": "candidates/visual-run-timing-20261213/train.jsonl",
+          "sha256": "82e84f72aade96d8a2656d4fc894373df43da73d16a6d01c34e1fa3437829d5a"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "visual-trajectories-v1",
+      "version": 1,
+      "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
+      "path": "candidates/visual-trajectories-20261213",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/visual-trajectories-20261213/manifest.json",
+        "git_blob_sha1": "9121419db20a34f4579e445b7765be941eabf40c"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/visual-trajectories-20261213/trajectories.cjs",
+        "producer_sha256": "fa2db80dccdccfd5462ce68db35259a0a8d38f844bbb52311db76eaa6b14479f"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; external redistribution/training review pending."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep all renderer cells and paired clips for a group together; hold out complete renderer families."
+      },
+      "payloads": [
+        {
+          "path": "candidates/visual-trajectories-20261213/clear.json",
+          "sha256": "fc0dd1dbc70c02f6b536f8014c98dd45845c4d7dd6a1bf0939fb831e51bb4bb6"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/crowd.json",
+          "sha256": "2f7d19957328912ea713a41210e64c1bf2bd8e84d3b3ce7e9238ec92c22f21d6"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/edge.json",
+          "sha256": "29cdfebe45245a3636ed3736c8258d14c1ff54bc607c9dabe615ef07e6924ad6"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/stripe.json",
+          "sha256": "e896658f7c33089c6c631953a9439cbc0007562ea79c3372f7507b56cc8dcec9"
+        },
+        {
+          "path": "candidates/visual-trajectories-20261213/tiny.json",
+          "sha256": "4a012c5bd05728ec26cf62b8cc86e8aa213aeccf3cbdb1ca10135d22c3d98806"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "vision-real-scene-eval-v2",
+      "version": 2,
+      "owner": "existing real-scene data owner; VISION-PRIMARY-2 owns the public contract",
+      "path": "candidates/vision-real-scene-eval-20261220",
+      "role": "evaluation_contract",
+      "materialization": "contract_only",
+      "manifest": {
+        "path": "candidates/vision-real-scene-eval-20261220/validate_real_scene_panel.py",
+        "git_blob_sha1": "c02000f259e374f3c86386e200c003d16b36a053"
+      },
+      "provenance": {
+        "kind": "public_safe_contract",
+        "producer": "candidates/vision-real-scene-eval-20261220/validate_real_scene_panel.py",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No photos or blind labels are committed. The owner must verify source rights before public materialization."
+      },
+      "split": {
+        "unit": "scene_id",
+        "scene_disjoint": true,
+        "rule": "Evaluation scenes and every derived mode stay outside training; both A/B orders remain paired within scene."
+      },
+      "payloads": [],
+      "public_not_blind": false,
+      "readiness": "awaiting_owner_materialization"
+    },
+    {
+      "id": "vision-question-evidence-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-question-evidence-20261222",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/vision-question-evidence-20261222/manifest.json",
+        "git_blob_sha1": "d9a3ae4031eaf013be4a62a20a89309cbf9b9911"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/vision-question-evidence-20261222/generator.py",
+        "producer_sha256": "4f5091840c27a8ecf72975195dc6cd3b9e302bd06156ef8286ebd5f8e3376849"
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "No imported assets; no separate redistribution/training license granted."
+      },
+      "split": {
+        "unit": "group",
+        "scene_disjoint": true,
+        "rule": "Keep every row sharing group together (both questions of a clip); check and check_wording groups never train."
+      },
+      "payloads": [
+        {
+          "path": "candidates/vision-question-evidence-20261222/train.jsonl",
+          "sha256": "90910348bfeceb7df8585cc7266b6706cb817145d5ed9a7d2f3cb64e26b616a6"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "blocked_rights"
+    },
+    {
+      "id": "external-xs-vid-v2-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/xs-vid-v2",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/xs-vid-v2/source.json",
+        "git_blob_sha1": "7ed435a5f0d395196285226b3024b6b785670f10"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/xs-vid-v2/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "CC BY 4.0 for annotations, media archives and protocol files (repository LICENSE). Licence permits training with attribution; admission needs a materialized, digest-pinned train_candidate."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Keep all frames, tracks and derived questions of one video together; use the official train.json/test.json partition, never train on test.json videos."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "lanlanlan23/XS-VID-v2",
+        "revision": "d6cbae5448f87b205794479ad68f5e5f38fa89e9",
+        "url": "https://huggingface.co/datasets/lanlanlan23/XS-VID-v2",
+        "media_license": "CC-BY-4.0",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://huggingface.co/datasets/lanlanlan23/XS-VID-v2/blob/d6cbae5448f87b205794479ad68f5e5f38fa89e9/LICENSE",
+        "access": "open",
+        "read_in_place": "Read annotations/*.json (COCO-VID) from the pinned revision; fetch only the needed archives/XSVID_v2_images_*_of_16.tar on a lab pod and verify them against archives/manifest.json. Do not commit frames."
+      }
+    },
+    {
+      "id": "external-xs-vid-v1-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/xs-vid-v1",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/xs-vid-v1/source.json",
+        "git_blob_sha1": "d6dc2bb08fab82507127539d19570a9fa6e5db9b"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/xs-vid-v1/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Card licence: CC BY 4.0. Licence permits training with attribution; admission needs a materialized train_candidate."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Keep all frames of one video together; follow the official split."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "lanlanlan23/XS-VID",
+        "revision": "bacc45271f21834cc53e7e66a7e0d18aa25ef7c7",
+        "url": "https://huggingface.co/datasets/lanlanlan23/XS-VID",
+        "media_license": "CC-BY-4.0",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://huggingface.co/datasets/lanlanlan23/XS-VID/blob/bacc45271f21834cc53e7e66a7e0d18aa25ef7c7/README.md",
+        "access": "open",
+        "read_in_place": "Read annotations.zip (187 MB) first; the 14 videos_subset_*.zip archives (0.1-4 GB each, ~31 GB total) are fetched one at a time on a lab pod. Superseded by xs-vid-v2; keep for the paper's original protocol."
+      }
+    },
+    {
+      "id": "external-didemo-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/didemo",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/didemo/source.json",
+        "git_blob_sha1": "9ac95dfbd789ae2caeb5c477b5646a3555d9a714"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/didemo/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "NOASSERTION",
+        "training_allowed": false,
+        "note": "Paper: videos are Flickr videos with a Creative Commons licence (version unspecified). Mirror card has no licence tag. Not admitted."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Official 8,395/1,065/1,004 video split; all sentences of one video stay together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "friedrichor/DiDeMo",
+        "revision": "817ba686cc7ad1defac2ceb677745ab354ab92c2",
+        "url": "https://huggingface.co/datasets/friedrichor/DiDeMo",
+        "media_license": "NOASSERTION (Flickr YFCC100M videos, per-video Creative Commons variants incl. NC/ND)",
+        "annotation_license": "NOASSERTION",
+        "license_url": "https://arxiv.org/abs/1708.01641",
+        "access": "open",
+        "read_in_place": "Annotation JSON from the pinned mirror; official videos at https://data.ciirc.cvut.cz/public/projects/LisaAnne/DiDeMoRelease/ . Fetch per-video on a pod; record each Flickr licence before any admission."
+      }
+    },
+    {
+      "id": "external-qvhighlights-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/qvhighlights",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/qvhighlights/source.json",
+        "git_blob_sha1": "a90262d8859dcbd5fb550e4d866d47cc612765ea"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/qvhighlights/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-NC-SA-4.0",
+        "training_allowed": false,
+        "note": "Annotations CC BY-NC-SA 4.0 (non-commercial, share-alike); videos are YouTube content. Not admitted for training."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Official train/val/test by video; test labels are hidden server-side."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "https_release",
+        "url": "https://github.com/jayleicn/moment_detr",
+        "version": "QVHighlights v1 (NeurIPS 2021 release)",
+        "media_license": "NOASSERTION (YouTube videos)",
+        "annotation_license": "CC-BY-NC-SA-4.0",
+        "license_url": "https://github.com/jayleicn/moment_detr",
+        "access": "open",
+        "read_in_place": "Annotation jsonl files from the moment_detr repository data/ folder; raw videos from the authors' tarball linked there. Evaluation-oriented use only until rights are cleared."
+      }
+    },
+    {
+      "id": "external-charades-sta-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/charades-sta",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/charades-sta/source.json",
+        "git_blob_sha1": "cf47750a5b37068e6c5c22c872fa014b706183c4"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/charades-sta/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "LicenseRef-Charades",
+        "training_allowed": false,
+        "note": "Charades licence forbids for-profit use and redistribution to third parties. Needs the owner to accept terms; nothing downloaded."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Official split by video."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "blocked_owner_terms",
+      "external": {
+        "kind": "https_release",
+        "url": "https://prior.allenai.org/projects/charades",
+        "version": "Charades v1 + Charades-STA (Gao et al. 2017)",
+        "media_license": "LicenseRef-Charades (non-commercial, no redistribution)",
+        "annotation_license": "LicenseRef-Charades (STA times derive from Charades)",
+        "license_url": "https://prior.allenai.org/projects/data/charades/license.txt",
+        "access": "gated_terms",
+        "read_in_place": "Owner must accept the Charades licence and download videos; the STA time spans (12,408 train / 3,720 test) can then be read from the TALL release or lmms-eval/charades_sta (test only)."
+      }
+    },
+    {
+      "id": "external-openvid-1m-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/openvid-1m",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/openvid-1m/source.json",
+        "git_blob_sha1": "9b50989637bf4a691e0f189120f8d2a0ae869c43"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/openvid-1m/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Card: CC BY 4.0 'for research and non-commercial purposes'; video licences follow the upstream datasets (largely YouTube). Not admitted."
+      },
+      "split": {
+        "unit": "source_video",
+        "scene_disjoint": true,
+        "rule": "Keep clips cut from the same source video together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "nkp37/OpenVid-1M",
+        "revision": "d8a63bd22989c80b5734ec2bb989f4e1b61a5807",
+        "url": "https://huggingface.co/datasets/nkp37/OpenVid-1M",
+        "media_license": "NOASSERTION (inherits Panda-70M/ChronoMagic/Open-Sora-Plan/CelebV-HQ terms)",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://huggingface.co/datasets/nkp37/OpenVid-1M/blob/d8a63bd22989c80b5734ec2bb989f4e1b61a5807/README.md",
+        "access": "open",
+        "read_in_place": "data/train/OpenVid-1M.csv (captions) read in place; fetch single OpenVid_part*.zip on a pod only for a filtered subset."
+      }
+    },
+    {
+      "id": "external-open-images-v7-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/open-images-v7",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/open-images-v7/source.json",
+        "git_blob_sha1": "1cb51c86b14987c0a9a531580becc2ab4145fb82"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/open-images-v7/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Annotations CC BY 4.0 (Google). Images listed as CC BY 2.0 with no warranty; verify per image before admission."
+      },
+      "split": {
+        "unit": "image",
+        "scene_disjoint": true,
+        "rule": "Official train/validation/test by image; keep every annotation of one image together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "https_release",
+        "url": "https://storage.googleapis.com/openimages/web/index.html",
+        "version": "V7",
+        "media_license": "CC-BY-2.0 (listed per image, not verified by the publisher)",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://github.com/openimages/dataset/blob/main/READMEV2.md",
+        "access": "open",
+        "read_in_place": "Annotation CSVs (boxes, masks, points, localized narratives) are read from the official release; images fetched by id from the CVDF/Google mirror per shard on a pod. Keep each image's Flickr licence/author columns."
+      }
+    },
+    {
+      "id": "external-docci-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/docci",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/docci/source.json",
+        "git_blob_sha1": "1285c96f280fd3032f57279ac195826a8c6c631b"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/docci/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "CC BY 4.0 for images and descriptions. Bytes on GCS are not revision-pinned; sha256 must be recorded at materialization."
+      },
+      "split": {
+        "unit": "image_set",
+        "scene_disjoint": true,
+        "rule": "Keep contrasting image sets together; never train on the test or qual splits."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "google/docci",
+        "revision": "a0a43eaf34676ffd008fb6565dd8c2ba00d09100",
+        "url": "https://huggingface.co/datasets/google/docci",
+        "media_license": "CC-BY-4.0",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://huggingface.co/datasets/google/docci/blob/a0a43eaf34676ffd008fb6565dd8c2ba00d09100/README.md",
+        "access": "open",
+        "read_in_place": "The pinned HF revision only holds a loader; descriptions (docci_descriptions.jsonlines) and images (docci_images.tar.gz) live at https://storage.googleapis.com/docci/data/ . Do not run the loader; fetch the two files on a pod and record their sha256."
+      }
+    },
+    {
+      "id": "external-pixmo-points-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/pixmo-points",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/pixmo-points/source.json",
+        "git_blob_sha1": "31be90234106035d5e78c4b787116837fb93aaaf"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/pixmo-points/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "ODC-BY-1.0",
+        "training_allowed": false,
+        "note": "Annotations ODC-BY 1.0 (research/education per Ai2 guidelines); images are third-party web content with unknown licence. Not admitted."
+      },
+      "split": {
+        "unit": "image",
+        "scene_disjoint": true,
+        "rule": "Keep all rows sharing an image_sha256 together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "allenai/pixmo-points",
+        "revision": "2b5c6931e790e00ae00d4a2857e5f95d88f09a66",
+        "url": "https://huggingface.co/datasets/allenai/pixmo-points",
+        "media_license": "NOASSERTION (web image URLs)",
+        "annotation_license": "ODC-BY-1.0",
+        "license_url": "https://huggingface.co/datasets/allenai/pixmo-points/blob/2b5c6931e790e00ae00d4a2857e5f95d88f09a66/README.md",
+        "access": "open",
+        "read_in_place": "Parquet rows (image_url, image_sha256, points, label, count) read in place; images fetched by URL and checked against image_sha256; drop rows whose bytes changed."
+      }
+    },
+    {
+      "id": "external-pd12m-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/pd12m",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/pd12m/source.json",
+        "git_blob_sha1": "e15022f9bd659f0f974468b39c6f4351f0268ebb"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/pd12m/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CDLA-Permissive-2.0",
+        "training_allowed": false,
+        "note": "Images CC0/PD per row; metadata CDLA-Permissive-2.0; captions are model-generated. Best candidate for a future admitted train set."
+      },
+      "split": {
+        "unit": "image",
+        "scene_disjoint": true,
+        "rule": "Keep rows with the same hash together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "Spawning/PD12M",
+        "revision": "867988b01138799b89d3ffdd5b4f7e1455951f32",
+        "url": "https://huggingface.co/datasets/Spawning/PD12M",
+        "media_license": "CC0-1.0 / public domain (per-row licence URL)",
+        "annotation_license": "CDLA-Permissive-2.0",
+        "license_url": "https://huggingface.co/datasets/Spawning/PD12M/blob/867988b01138799b89d3ffdd5b4f7e1455951f32/README.md",
+        "access": "open",
+        "read_in_place": "Metadata parquet (id, url, caption, size, md5, licence, source) read in place; images fetched from the dedicated pd12m S3 bucket by url, checked against md5."
+      }
+    },
+    {
+      "id": "external-megalith-10m-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/megalith-10m",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/megalith-10m/source.json",
+        "git_blob_sha1": "0b95990a064487a8f9d9514b498378dd3e783f50"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/megalith-10m/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "MIT",
+        "training_allowed": false,
+        "note": "Link list MIT; photos carry the Flickr licence shown per row; verify before admission."
+      },
+      "split": {
+        "unit": "image",
+        "scene_disjoint": true,
+        "rule": "Keep duplicates (same Flickr id) together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "madebyollin/megalith-10m",
+        "revision": "dcdd5dc4381ee21da0cd378dfd50fb827d80e960",
+        "url": "https://huggingface.co/datasets/madebyollin/megalith-10m",
+        "media_license": "CC0-1.0 / PDM / no known copyright restrictions / US Government work (Flickr per photo)",
+        "annotation_license": "MIT",
+        "license_url": "https://huggingface.co/datasets/madebyollin/megalith-10m/blob/dcdd5dc4381ee21da0cd378dfd50fb827d80e960/README.md",
+        "access": "open",
+        "read_in_place": "Parquet list of Flickr photo links read in place; fetch images from Flickr per row and keep the Flickr licence id."
+      }
+    },
+    {
+      "id": "external-magicbrush-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/magicbrush",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/magicbrush/source.json",
+        "git_blob_sha1": "8efe6114ffc17350ecdbc078bd8e71d6eee8d827"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/magicbrush/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Card: CC BY 4.0. Source photos inherit COCO/Flickr licences. Not admitted."
+      },
+      "split": {
+        "unit": "edit_session",
+        "scene_disjoint": true,
+        "rule": "Keep all turns of one img_id session together; the test split carries a canary GUID and must never enter training."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "osunlp/MagicBrush",
+        "revision": "6c254560879df7851233ea0fd2ae2a62764d0ef2",
+        "url": "https://huggingface.co/datasets/osunlp/MagicBrush",
+        "media_license": "NOASSERTION (source photos from MS COCO, mixed Flickr licences; edited images CC-BY-4.0)",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://huggingface.co/datasets/osunlp/MagicBrush/blob/6c254560879df7851233ea0fd2ae2a62764d0ef2/README.md",
+        "access": "open",
+        "read_in_place": "Parquet shards (source_img, mask_img, instruction, target_img) streamed from the pinned revision; test split (~3 GB) can be read alone."
+      }
+    },
+    {
+      "id": "external-ultraedit-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/ultraedit",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/ultraedit/source.json",
+        "git_blob_sha1": "9e47ea69b469b1a83341c73328163a0698593a86"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/ultraedit/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Card: CC BY 4.0. Edited images are model outputs. Not admitted."
+      },
+      "split": {
+        "unit": "source_image",
+        "scene_disjoint": true,
+        "rule": "Keep all edits of one source image together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "BleachNick/UltraEdit",
+        "revision": "6889505ddb84063bdd31de52d5bb55d0d899c062",
+        "url": "https://huggingface.co/datasets/BleachNick/UltraEdit",
+        "media_license": "NOASSERTION (real source images from public image-text sets; edits generated)",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://huggingface.co/datasets/BleachNick/UltraEdit/blob/6889505ddb84063bdd31de52d5bb55d0d899c062/README.md",
+        "access": "open",
+        "read_in_place": "Parquet splits (FreeForm_*, region-based) streamed shard by shard; BleachNick/UltraEdit_500k is a smaller start."
+      }
+    },
+    {
+      "id": "external-omniedit-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/omniedit",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/omniedit/source.json",
+        "git_blob_sha1": "ab25f6b0708b24b3c2bfaef4f9fba6caa1fa8cd7"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/omniedit/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "MIT",
+        "training_allowed": false,
+        "note": "Card: MIT. Source/edited image provenance not itemised. Not admitted."
+      },
+      "split": {
+        "unit": "source_image",
+        "scene_disjoint": true,
+        "rule": "Keep all edits of one source image together."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "huggingface_dataset",
+        "repo_id": "TIGER-Lab/OmniEdit-Filtered-1.2M",
+        "revision": "82455c6cd66db7f0e5bfce8d7a236441af59d6df",
+        "url": "https://huggingface.co/datasets/TIGER-Lab/OmniEdit-Filtered-1.2M",
+        "media_license": "NOASSERTION (edits generated by specialist models)",
+        "annotation_license": "MIT",
+        "license_url": "https://huggingface.co/datasets/TIGER-Lab/OmniEdit-Filtered-1.2M/blob/82455c6cd66db7f0e5bfce8d7a236441af59d6df/README.md",
+        "access": "open",
+        "read_in_place": "Parquet shards streamed; filter by o_score and task before fetching more (full set ~2.85 TB). dev split (700 rows) for a first check."
+      }
+    },
+    {
+      "id": "vision-perception-test-sample-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (a separate Claude agent for the vision direction); the existing data owner controls admission",
+      "path": "candidates/vision-perception-test-sample-20261223",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/vision-perception-test-sample-20261223/manifest.json",
+        "git_blob_sha1": "41503e101e7cefb83303392e508408c046c0e36a"
+      },
+      "provenance": {
+        "kind": "derived_public_cc_by",
+        "producer": "candidates/vision-perception-test-sample-20261223/derivation/derive.py",
+        "producer_sha256": "f000f5d7772c65eb1b21dc1db8ef49530489071ed0691eda3fa7071f70b174eb"
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "Perception Test validation split (Google DeepMind), CC BY 4.0 with attribution in README.md; kept for evaluation, training not admitted."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Keep every row of a video together; the study holds out its first calib_n videos for calibration."
+      },
+      "payloads": [
+        {
+          "path": "candidates/vision-perception-test-sample-20261223/rows.jsonl",
+          "sha256": "01759b80a736db4d3f6d900deb5cbbb2df701136e1095bbbe2362a0f8aaafd52"
+        },
+        {
+          "path": "candidates/vision-perception-test-sample-20261223/videos.json",
+          "sha256": "29b09c5dcae46f3a3581e59e7d57c6d3fba951f530d03a4d3476751fb2773cad"
+        },
+        {
+          "path": "candidates/vision-perception-test-sample-20261223/frames.sha256",
+          "sha256": "59c6b2cfb522356fbdf56c818793ec859a2be973aa946ba61932ca714b826014"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "ready_for_evaluation"
+    },
+    {
+      "id": "external-perception-test-v1",
+      "version": 1,
+      "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
+      "path": "candidates/vision-external-sources-20261223/perception-test",
+      "role": "external_source",
+      "materialization": "external_pinned",
+      "manifest": {
+        "path": "candidates/vision-external-sources-20261223/perception-test/source.json",
+        "git_blob_sha1": "b3c1cfbfc03d02ec9cab3246bafaec04e6042b48"
+      },
+      "provenance": {
+        "kind": "external_pinned_source",
+        "producer": "candidates/vision-external-sources-20261223/perception-test/source.json",
+        "producer_sha256": null
+      },
+      "rights": {
+        "license": "CC-BY-4.0",
+        "training_allowed": false,
+        "note": "README licence: CC BY 4.0. Admission needs a materialized train_candidate."
+      },
+      "split": {
+        "unit": "video",
+        "scene_disjoint": true,
+        "rule": "Keep all rows of one video together; follow the official train/valid/test split."
+      },
+      "payloads": [],
+      "public_not_blind": true,
+      "readiness": "external_reference_only",
+      "external": {
+        "kind": "https_release",
+        "version": "perception_test v1 (README 2023; files checked 2026-12-23)",
+        "url": "https://github.com/google-deepmind/perception_test",
+        "media_license": "CC-BY-4.0",
+        "annotation_license": "CC-BY-4.0",
+        "license_url": "https://github.com/google-deepmind/perception_test#license-and-disclaimer",
+        "access": "open",
+        "read_in_place": "Annotations are small zips on storage.googleapis.com/dm-perception-test (valid 81.5 MB, train 30.6 MB). Video zips are large (valid 70.2 GB, train 26.5 GB); read single members by HTTP range requests (vision-perception-test-sample-20261223/derivation/zip_range.py) instead of downloading. storage.googleapis.com is reachable from the agents' container; Hugging Face is not."
+      }
     }
-   ],
-   "public_not_blind": true,
-   "readiness": "blocked_rights"
-  },
-  {
-   "id": "visual-run-timing-v1",
-   "version": 1,
-   "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
-   "path": "candidates/visual-run-timing-20261213",
-   "role": "train_candidate",
-   "materialization": "complete",
-   "manifest": {
-    "path": "candidates/visual-run-timing-20261213/manifest.json",
-    "git_blob_sha1": "ddb7683fe07b69e5626581bab57c8141fcba5790"
-   },
-   "provenance": {
-    "kind": "original_synthetic",
-    "producer": "candidates/visual-run-timing-20261213/pixels.py",
-    "producer_sha256": "374a44f22a62af2a236ece52812bd0fd1c80056d49429bf5060a7724404eacba"
-   },
-   "rights": {
-    "license": "NOASSERTION",
-    "training_allowed": false,
-    "note": "No imported assets; redistribution/training license unspecified."
-   },
-   "split": {
-    "unit": "group",
-    "scene_disjoint": true,
-    "rule": "Keep both clips and both language prompts for one generated group together."
-   },
-   "payloads": [
-    {
-     "path": "candidates/visual-run-timing-20261213/train.jsonl",
-     "sha256": "82e84f72aade96d8a2656d4fc894373df43da73d16a6d01c34e1fa3437829d5a"
-    }
-   ],
-   "public_not_blind": true,
-   "readiness": "blocked_rights"
-  },
-  {
-   "id": "visual-trajectories-v1",
-   "version": 1,
-   "owner": "VISION-PRIMARY-2 registry; existing data owner controls admission",
-   "path": "candidates/visual-trajectories-20261213",
-   "role": "train_candidate",
-   "materialization": "complete",
-   "manifest": {
-    "path": "candidates/visual-trajectories-20261213/manifest.json",
-    "git_blob_sha1": "9121419db20a34f4579e445b7765be941eabf40c"
-   },
-   "provenance": {
-    "kind": "original_synthetic",
-    "producer": "candidates/visual-trajectories-20261213/trajectories.cjs",
-    "producer_sha256": "fa2db80dccdccfd5462ce68db35259a0a8d38f844bbb52311db76eaa6b14479f"
-   },
-   "rights": {
-    "license": "NOASSERTION",
-    "training_allowed": false,
-    "note": "No imported assets; external redistribution/training review pending."
-   },
-   "split": {
-    "unit": "group",
-    "scene_disjoint": true,
-    "rule": "Keep all renderer cells and paired clips for a group together; hold out complete renderer families."
-   },
-   "payloads": [
-    {
-     "path": "candidates/visual-trajectories-20261213/clear.json",
-     "sha256": "fc0dd1dbc70c02f6b536f8014c98dd45845c4d7dd6a1bf0939fb831e51bb4bb6"
-    },
-    {
-     "path": "candidates/visual-trajectories-20261213/crowd.json",
-     "sha256": "2f7d19957328912ea713a41210e64c1bf2bd8e84d3b3ce7e9238ec92c22f21d6"
-    },
-    {
-     "path": "candidates/visual-trajectories-20261213/edge.json",
-     "sha256": "29cdfebe45245a3636ed3736c8258d14c1ff54bc607c9dabe615ef07e6924ad6"
-    },
-    {
-     "path": "candidates/visual-trajectories-20261213/stripe.json",
-     "sha256": "e896658f7c33089c6c631953a9439cbc0007562ea79c3372f7507b56cc8dcec9"
-    },
-    {
-     "path": "candidates/visual-trajectories-20261213/tiny.json",
-     "sha256": "4a012c5bd05728ec26cf62b8cc86e8aa213aeccf3cbdb1ca10135d22c3d98806"
-    }
-   ],
-   "public_not_blind": true,
-   "readiness": "blocked_rights"
-  },
-  {
-   "id": "vision-real-scene-eval-v2",
-   "version": 2,
-   "owner": "existing real-scene data owner; VISION-PRIMARY-2 owns the public contract",
-   "path": "candidates/vision-real-scene-eval-20261220",
-   "role": "evaluation_contract",
-   "materialization": "contract_only",
-   "manifest": {
-    "path": "candidates/vision-real-scene-eval-20261220/validate_real_scene_panel.py",
-    "git_blob_sha1": "c02000f259e374f3c86386e200c003d16b36a053"
-   },
-   "provenance": {
-    "kind": "public_safe_contract",
-    "producer": "candidates/vision-real-scene-eval-20261220/validate_real_scene_panel.py",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "NOASSERTION",
-    "training_allowed": false,
-    "note": "No photos or blind labels are committed. The owner must verify source rights before public materialization."
-   },
-   "split": {
-    "unit": "scene_id",
-    "scene_disjoint": true,
-    "rule": "Evaluation scenes and every derived mode stay outside training; both A/B orders remain paired within scene."
-   },
-   "payloads": [],
-   "public_not_blind": false,
-   "readiness": "awaiting_owner_materialization"
-  },
-  {
-   "id": "vision-question-evidence-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-question-evidence-20261222",
-   "role": "train_candidate",
-   "materialization": "complete",
-   "manifest": {
-    "path": "candidates/vision-question-evidence-20261222/manifest.json",
-    "git_blob_sha1": "d9a3ae4031eaf013be4a62a20a89309cbf9b9911"
-   },
-   "provenance": {
-    "kind": "original_synthetic",
-    "producer": "candidates/vision-question-evidence-20261222/generator.py",
-    "producer_sha256": "4f5091840c27a8ecf72975195dc6cd3b9e302bd06156ef8286ebd5f8e3376849"
-   },
-   "rights": {
-    "license": "NOASSERTION",
-    "training_allowed": false,
-    "note": "No imported assets; no separate redistribution/training license granted."
-   },
-   "split": {
-    "unit": "group",
-    "scene_disjoint": true,
-    "rule": "Keep every row sharing group together (both questions of a clip); check and check_wording groups never train."
-   },
-   "payloads": [
-    {
-     "path": "candidates/vision-question-evidence-20261222/train.jsonl",
-     "sha256": "90910348bfeceb7df8585cc7266b6706cb817145d5ed9a7d2f3cb64e26b616a6"
-    }
-   ],
-   "public_not_blind": true,
-   "readiness": "blocked_rights"
-  },
-  {
-   "id": "external-xs-vid-v2-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/xs-vid-v2",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/xs-vid-v2/source.json",
-    "git_blob_sha1": "7ed435a5f0d395196285226b3024b6b785670f10"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/xs-vid-v2/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "CC BY 4.0 for annotations, media archives and protocol files (repository LICENSE). Licence permits training with attribution; admission needs a materialized, digest-pinned train_candidate."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Keep all frames, tracks and derived questions of one video together; use the official train.json/test.json partition, never train on test.json videos."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "lanlanlan23/XS-VID-v2",
-    "revision": "d6cbae5448f87b205794479ad68f5e5f38fa89e9",
-    "url": "https://huggingface.co/datasets/lanlanlan23/XS-VID-v2",
-    "media_license": "CC-BY-4.0",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://huggingface.co/datasets/lanlanlan23/XS-VID-v2/blob/d6cbae5448f87b205794479ad68f5e5f38fa89e9/LICENSE",
-    "access": "open",
-    "read_in_place": "Read annotations/*.json (COCO-VID) from the pinned revision; fetch only the needed archives/XSVID_v2_images_*_of_16.tar on a lab pod and verify them against archives/manifest.json. Do not commit frames."
-   }
-  },
-  {
-   "id": "external-xs-vid-v1-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/xs-vid-v1",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/xs-vid-v1/source.json",
-    "git_blob_sha1": "d6dc2bb08fab82507127539d19570a9fa6e5db9b"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/xs-vid-v1/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "Card licence: CC BY 4.0. Licence permits training with attribution; admission needs a materialized train_candidate."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Keep all frames of one video together; follow the official split."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "lanlanlan23/XS-VID",
-    "revision": "bacc45271f21834cc53e7e66a7e0d18aa25ef7c7",
-    "url": "https://huggingface.co/datasets/lanlanlan23/XS-VID",
-    "media_license": "CC-BY-4.0",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://huggingface.co/datasets/lanlanlan23/XS-VID/blob/bacc45271f21834cc53e7e66a7e0d18aa25ef7c7/README.md",
-    "access": "open",
-    "read_in_place": "Read annotations.zip (187 MB) first; the 14 videos_subset_*.zip archives (0.1-4 GB each, ~31 GB total) are fetched one at a time on a lab pod. Superseded by xs-vid-v2; keep for the paper's original protocol."
-   }
-  },
-  {
-   "id": "external-didemo-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/didemo",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/didemo/source.json",
-    "git_blob_sha1": "9ac95dfbd789ae2caeb5c477b5646a3555d9a714"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/didemo/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "NOASSERTION",
-    "training_allowed": false,
-    "note": "Paper: videos are Flickr videos with a Creative Commons licence (version unspecified). Mirror card has no licence tag. Not admitted."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Official 8,395/1,065/1,004 video split; all sentences of one video stay together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "friedrichor/DiDeMo",
-    "revision": "817ba686cc7ad1defac2ceb677745ab354ab92c2",
-    "url": "https://huggingface.co/datasets/friedrichor/DiDeMo",
-    "media_license": "NOASSERTION (Flickr YFCC100M videos, per-video Creative Commons variants incl. NC/ND)",
-    "annotation_license": "NOASSERTION",
-    "license_url": "https://arxiv.org/abs/1708.01641",
-    "access": "open",
-    "read_in_place": "Annotation JSON from the pinned mirror; official videos at https://data.ciirc.cvut.cz/public/projects/LisaAnne/DiDeMoRelease/ . Fetch per-video on a pod; record each Flickr licence before any admission."
-   }
-  },
-  {
-   "id": "external-qvhighlights-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/qvhighlights",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/qvhighlights/source.json",
-    "git_blob_sha1": "a90262d8859dcbd5fb550e4d866d47cc612765ea"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/qvhighlights/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-NC-SA-4.0",
-    "training_allowed": false,
-    "note": "Annotations CC BY-NC-SA 4.0 (non-commercial, share-alike); videos are YouTube content. Not admitted for training."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Official train/val/test by video; test labels are hidden server-side."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "https_release",
-    "url": "https://github.com/jayleicn/moment_detr",
-    "version": "QVHighlights v1 (NeurIPS 2021 release)",
-    "media_license": "NOASSERTION (YouTube videos)",
-    "annotation_license": "CC-BY-NC-SA-4.0",
-    "license_url": "https://github.com/jayleicn/moment_detr",
-    "access": "open",
-    "read_in_place": "Annotation jsonl files from the moment_detr repository data/ folder; raw videos from the authors' tarball linked there. Evaluation-oriented use only until rights are cleared."
-   }
-  },
-  {
-   "id": "external-charades-sta-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/charades-sta",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/charades-sta/source.json",
-    "git_blob_sha1": "cf47750a5b37068e6c5c22c872fa014b706183c4"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/charades-sta/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "LicenseRef-Charades",
-    "training_allowed": false,
-    "note": "Charades licence forbids for-profit use and redistribution to third parties. Needs the owner to accept terms; nothing downloaded."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Official split by video."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "blocked_owner_terms",
-   "external": {
-    "kind": "https_release",
-    "url": "https://prior.allenai.org/projects/charades",
-    "version": "Charades v1 + Charades-STA (Gao et al. 2017)",
-    "media_license": "LicenseRef-Charades (non-commercial, no redistribution)",
-    "annotation_license": "LicenseRef-Charades (STA times derive from Charades)",
-    "license_url": "https://prior.allenai.org/projects/data/charades/license.txt",
-    "access": "gated_terms",
-    "read_in_place": "Owner must accept the Charades licence and download videos; the STA time spans (12,408 train / 3,720 test) can then be read from the TALL release or lmms-eval/charades_sta (test only)."
-   }
-  },
-  {
-   "id": "external-openvid-1m-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/openvid-1m",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/openvid-1m/source.json",
-    "git_blob_sha1": "9b50989637bf4a691e0f189120f8d2a0ae869c43"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/openvid-1m/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "Card: CC BY 4.0 'for research and non-commercial purposes'; video licences follow the upstream datasets (largely YouTube). Not admitted."
-   },
-   "split": {
-    "unit": "source_video",
-    "scene_disjoint": true,
-    "rule": "Keep clips cut from the same source video together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "nkp37/OpenVid-1M",
-    "revision": "d8a63bd22989c80b5734ec2bb989f4e1b61a5807",
-    "url": "https://huggingface.co/datasets/nkp37/OpenVid-1M",
-    "media_license": "NOASSERTION (inherits Panda-70M/ChronoMagic/Open-Sora-Plan/CelebV-HQ terms)",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://huggingface.co/datasets/nkp37/OpenVid-1M/blob/d8a63bd22989c80b5734ec2bb989f4e1b61a5807/README.md",
-    "access": "open",
-    "read_in_place": "data/train/OpenVid-1M.csv (captions) read in place; fetch single OpenVid_part*.zip on a pod only for a filtered subset."
-   }
-  },
-  {
-   "id": "external-open-images-v7-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/open-images-v7",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/open-images-v7/source.json",
-    "git_blob_sha1": "1cb51c86b14987c0a9a531580becc2ab4145fb82"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/open-images-v7/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "Annotations CC BY 4.0 (Google). Images listed as CC BY 2.0 with no warranty; verify per image before admission."
-   },
-   "split": {
-    "unit": "image",
-    "scene_disjoint": true,
-    "rule": "Official train/validation/test by image; keep every annotation of one image together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "https_release",
-    "url": "https://storage.googleapis.com/openimages/web/index.html",
-    "version": "V7",
-    "media_license": "CC-BY-2.0 (listed per image, not verified by the publisher)",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://github.com/openimages/dataset/blob/main/READMEV2.md",
-    "access": "open",
-    "read_in_place": "Annotation CSVs (boxes, masks, points, localized narratives) are read from the official release; images fetched by id from the CVDF/Google mirror per shard on a pod. Keep each image's Flickr licence/author columns."
-   }
-  },
-  {
-   "id": "external-docci-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/docci",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/docci/source.json",
-    "git_blob_sha1": "1285c96f280fd3032f57279ac195826a8c6c631b"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/docci/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "CC BY 4.0 for images and descriptions. Bytes on GCS are not revision-pinned; sha256 must be recorded at materialization."
-   },
-   "split": {
-    "unit": "image_set",
-    "scene_disjoint": true,
-    "rule": "Keep contrasting image sets together; never train on the test or qual splits."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "google/docci",
-    "revision": "a0a43eaf34676ffd008fb6565dd8c2ba00d09100",
-    "url": "https://huggingface.co/datasets/google/docci",
-    "media_license": "CC-BY-4.0",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://huggingface.co/datasets/google/docci/blob/a0a43eaf34676ffd008fb6565dd8c2ba00d09100/README.md",
-    "access": "open",
-    "read_in_place": "The pinned HF revision only holds a loader; descriptions (docci_descriptions.jsonlines) and images (docci_images.tar.gz) live at https://storage.googleapis.com/docci/data/ . Do not run the loader; fetch the two files on a pod and record their sha256."
-   }
-  },
-  {
-   "id": "external-pixmo-points-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/pixmo-points",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/pixmo-points/source.json",
-    "git_blob_sha1": "31be90234106035d5e78c4b787116837fb93aaaf"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/pixmo-points/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "ODC-BY-1.0",
-    "training_allowed": false,
-    "note": "Annotations ODC-BY 1.0 (research/education per Ai2 guidelines); images are third-party web content with unknown licence. Not admitted."
-   },
-   "split": {
-    "unit": "image",
-    "scene_disjoint": true,
-    "rule": "Keep all rows sharing an image_sha256 together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "allenai/pixmo-points",
-    "revision": "2b5c6931e790e00ae00d4a2857e5f95d88f09a66",
-    "url": "https://huggingface.co/datasets/allenai/pixmo-points",
-    "media_license": "NOASSERTION (web image URLs)",
-    "annotation_license": "ODC-BY-1.0",
-    "license_url": "https://huggingface.co/datasets/allenai/pixmo-points/blob/2b5c6931e790e00ae00d4a2857e5f95d88f09a66/README.md",
-    "access": "open",
-    "read_in_place": "Parquet rows (image_url, image_sha256, points, label, count) read in place; images fetched by URL and checked against image_sha256; drop rows whose bytes changed."
-   }
-  },
-  {
-   "id": "external-pd12m-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/pd12m",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/pd12m/source.json",
-    "git_blob_sha1": "e15022f9bd659f0f974468b39c6f4351f0268ebb"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/pd12m/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CDLA-Permissive-2.0",
-    "training_allowed": false,
-    "note": "Images CC0/PD per row; metadata CDLA-Permissive-2.0; captions are model-generated. Best candidate for a future admitted train set."
-   },
-   "split": {
-    "unit": "image",
-    "scene_disjoint": true,
-    "rule": "Keep rows with the same hash together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "Spawning/PD12M",
-    "revision": "867988b01138799b89d3ffdd5b4f7e1455951f32",
-    "url": "https://huggingface.co/datasets/Spawning/PD12M",
-    "media_license": "CC0-1.0 / public domain (per-row licence URL)",
-    "annotation_license": "CDLA-Permissive-2.0",
-    "license_url": "https://huggingface.co/datasets/Spawning/PD12M/blob/867988b01138799b89d3ffdd5b4f7e1455951f32/README.md",
-    "access": "open",
-    "read_in_place": "Metadata parquet (id, url, caption, size, md5, licence, source) read in place; images fetched from the dedicated pd12m S3 bucket by url, checked against md5."
-   }
-  },
-  {
-   "id": "external-megalith-10m-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/megalith-10m",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/megalith-10m/source.json",
-    "git_blob_sha1": "0b95990a064487a8f9d9514b498378dd3e783f50"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/megalith-10m/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "MIT",
-    "training_allowed": false,
-    "note": "Link list MIT; photos carry the Flickr licence shown per row; verify before admission."
-   },
-   "split": {
-    "unit": "image",
-    "scene_disjoint": true,
-    "rule": "Keep duplicates (same Flickr id) together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "madebyollin/megalith-10m",
-    "revision": "dcdd5dc4381ee21da0cd378dfd50fb827d80e960",
-    "url": "https://huggingface.co/datasets/madebyollin/megalith-10m",
-    "media_license": "CC0-1.0 / PDM / no known copyright restrictions / US Government work (Flickr per photo)",
-    "annotation_license": "MIT",
-    "license_url": "https://huggingface.co/datasets/madebyollin/megalith-10m/blob/dcdd5dc4381ee21da0cd378dfd50fb827d80e960/README.md",
-    "access": "open",
-    "read_in_place": "Parquet list of Flickr photo links read in place; fetch images from Flickr per row and keep the Flickr licence id."
-   }
-  },
-  {
-   "id": "external-magicbrush-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/magicbrush",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/magicbrush/source.json",
-    "git_blob_sha1": "8efe6114ffc17350ecdbc078bd8e71d6eee8d827"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/magicbrush/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "Card: CC BY 4.0. Source photos inherit COCO/Flickr licences. Not admitted."
-   },
-   "split": {
-    "unit": "edit_session",
-    "scene_disjoint": true,
-    "rule": "Keep all turns of one img_id session together; the test split carries a canary GUID and must never enter training."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "osunlp/MagicBrush",
-    "revision": "6c254560879df7851233ea0fd2ae2a62764d0ef2",
-    "url": "https://huggingface.co/datasets/osunlp/MagicBrush",
-    "media_license": "NOASSERTION (source photos from MS COCO, mixed Flickr licences; edited images CC-BY-4.0)",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://huggingface.co/datasets/osunlp/MagicBrush/blob/6c254560879df7851233ea0fd2ae2a62764d0ef2/README.md",
-    "access": "open",
-    "read_in_place": "Parquet shards (source_img, mask_img, instruction, target_img) streamed from the pinned revision; test split (~3 GB) can be read alone."
-   }
-  },
-  {
-   "id": "external-ultraedit-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/ultraedit",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/ultraedit/source.json",
-    "git_blob_sha1": "9e47ea69b469b1a83341c73328163a0698593a86"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/ultraedit/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "Card: CC BY 4.0. Edited images are model outputs. Not admitted."
-   },
-   "split": {
-    "unit": "source_image",
-    "scene_disjoint": true,
-    "rule": "Keep all edits of one source image together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "BleachNick/UltraEdit",
-    "revision": "6889505ddb84063bdd31de52d5bb55d0d899c062",
-    "url": "https://huggingface.co/datasets/BleachNick/UltraEdit",
-    "media_license": "NOASSERTION (real source images from public image-text sets; edits generated)",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://huggingface.co/datasets/BleachNick/UltraEdit/blob/6889505ddb84063bdd31de52d5bb55d0d899c062/README.md",
-    "access": "open",
-    "read_in_place": "Parquet splits (FreeForm_*, region-based) streamed shard by shard; BleachNick/UltraEdit_500k is a smaller start."
-   }
-  },
-  {
-   "id": "external-omniedit-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/omniedit",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/omniedit/source.json",
-    "git_blob_sha1": "ab25f6b0708b24b3c2bfaef4f9fba6caa1fa8cd7"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/omniedit/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "MIT",
-    "training_allowed": false,
-    "note": "Card: MIT. Source/edited image provenance not itemised. Not admitted."
-   },
-   "split": {
-    "unit": "source_image",
-    "scene_disjoint": true,
-    "rule": "Keep all edits of one source image together."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "huggingface_dataset",
-    "repo_id": "TIGER-Lab/OmniEdit-Filtered-1.2M",
-    "revision": "82455c6cd66db7f0e5bfce8d7a236441af59d6df",
-    "url": "https://huggingface.co/datasets/TIGER-Lab/OmniEdit-Filtered-1.2M",
-    "media_license": "NOASSERTION (edits generated by specialist models)",
-    "annotation_license": "MIT",
-    "license_url": "https://huggingface.co/datasets/TIGER-Lab/OmniEdit-Filtered-1.2M/blob/82455c6cd66db7f0e5bfce8d7a236441af59d6df/README.md",
-    "access": "open",
-    "read_in_place": "Parquet shards streamed; filter by o_score and task before fetching more (full set ~2.85 TB). dev split (700 rows) for a first check."
-   }
-  },
-  {
-   "id": "vision-perception-test-sample-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (a separate Claude agent for the vision direction); the existing data owner controls admission",
-   "path": "candidates/vision-perception-test-sample-20261223",
-   "role": "train_candidate",
-   "materialization": "complete",
-   "manifest": {
-    "path": "candidates/vision-perception-test-sample-20261223/manifest.json",
-    "git_blob_sha1": "41503e101e7cefb83303392e508408c046c0e36a"
-   },
-   "provenance": {
-    "kind": "derived_public_cc_by",
-    "producer": "candidates/vision-perception-test-sample-20261223/derivation/derive.py",
-    "producer_sha256": "f000f5d7772c65eb1b21dc1db8ef49530489071ed0691eda3fa7071f70b174eb"
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "Perception Test validation split (Google DeepMind), CC BY 4.0 with attribution in README.md; kept for evaluation, training not admitted."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Keep every row of a video together; the study holds out its first calib_n videos for calibration."
-   },
-   "payloads": [
-    {
-     "path": "candidates/vision-perception-test-sample-20261223/rows.jsonl",
-     "sha256": "01759b80a736db4d3f6d900deb5cbbb2df701136e1095bbbe2362a0f8aaafd52"
-    },
-    {
-     "path": "candidates/vision-perception-test-sample-20261223/videos.json",
-     "sha256": "29b09c5dcae46f3a3581e59e7d57c6d3fba951f530d03a4d3476751fb2773cad"
-    },
-    {
-     "path": "candidates/vision-perception-test-sample-20261223/frames.sha256",
-     "sha256": "59c6b2cfb522356fbdf56c818793ec859a2be973aa946ba61932ca714b826014"
-    }
-   ],
-   "public_not_blind": true,
-   "readiness": "ready_for_evaluation"
-  },
-  {
-   "id": "external-perception-test-v1",
-   "version": 1,
-   "owner": "VISION-NATIVE (separate Claude agent); existing data owner controls admission",
-   "path": "candidates/vision-external-sources-20261223/perception-test",
-   "role": "external_source",
-   "materialization": "external_pinned",
-   "manifest": {
-    "path": "candidates/vision-external-sources-20261223/perception-test/source.json",
-    "git_blob_sha1": "b3c1cfbfc03d02ec9cab3246bafaec04e6042b48"
-   },
-   "provenance": {
-    "kind": "external_pinned_source",
-    "producer": "candidates/vision-external-sources-20261223/perception-test/source.json",
-    "producer_sha256": null
-   },
-   "rights": {
-    "license": "CC-BY-4.0",
-    "training_allowed": false,
-    "note": "README licence: CC BY 4.0. Admission needs a materialized train_candidate."
-   },
-   "split": {
-    "unit": "video",
-    "scene_disjoint": true,
-    "rule": "Keep all rows of one video together; follow the official train/valid/test split."
-   },
-   "payloads": [],
-   "public_not_blind": true,
-   "readiness": "external_reference_only",
-   "external": {
-    "kind": "https_release",
-    "version": "perception_test v1 (README 2023; files checked 2026-12-23)",
-    "url": "https://github.com/google-deepmind/perception_test",
-    "media_license": "CC-BY-4.0",
-    "annotation_license": "CC-BY-4.0",
-    "license_url": "https://github.com/google-deepmind/perception_test#license-and-disclaimer",
-    "access": "open",
-    "read_in_place": "Annotations are small zips on storage.googleapis.com/dm-perception-test (valid 81.5 MB, train 30.6 MB). Video zips are large (valid 70.2 GB, train 26.5 GB); read single members by HTTP range requests (vision-perception-test-sample-20261223/derivation/zip_range.py) instead of downloading. storage.googleapis.com is reachable from the agents' container; Hugging Face is not."
-   }
-  }
- ]
+  ]
 }
