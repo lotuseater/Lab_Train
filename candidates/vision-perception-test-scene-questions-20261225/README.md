@@ -1,0 +1,38 @@
+# Perception Test scene questions: questions about real scenes from object tracks, with each row's scene
+
+Questions for the Lab's vision panel r2 (docs/VISION-V1-PANEL.md in probabilistic-learning-lab), built from the
+object-tracking annotations of the **Perception Test** (Google DeepMind; Pătrăucean et al., NeurIPS 2023 Datasets and
+Benchmarks, arXiv 2305.13786). The annotations are licensed **CC BY 4.0**
+(https://creativecommons.org/licenses/by/4.0/legalcode). This package changes them as described below.
+
+**Attribution:** Perception Test: A Diagnostic Benchmark for Multimodal Video Models, Pătrăucean, Smaira, Gupta, et
+al., 2023. Source: https://github.com/google-deepmind/perception_test.
+
+## What is here
+- `train.jsonl`: 20,731 rows from all 2,184 videos of the train split.
+- `valid.jsonl`: 9,426 rows from every 6th video (in name order) of the validation split (984 videos).
+- `derivation/derive_tracks.py`: annotations to one row per box (local prep, not Lab code).
+
+Each row: `video`, `kind`, `question`, `options`, `answer` (index into options), `seconds` (the seconds it looks at),
+`tracks` (the track ids it is about), `twin_offset` (the row of its twin, relative, 0 if none) and `scene`: for each of
+`seconds`, the annotated objects of that second (`label`, box centre `x`, `y` and size `w`, `h` in [0, 1]).
+
+Kinds (labnn/vision_track_questions.h): `left_of` (yes/no; its twin swaps the two objects and the answer flips),
+`count` (1-4; its twin asks another label of the same frame whose count differs), `moved_most` (three objects; its
+twin asks which moved least), `gone` (which of three objects of a second is not in view a second later). An object is
+named by its label only where the label is unique in the frames the question looks at.
+
+## People
+No question asks about a person, a person's body part or what a person wears (`is_person_label`: first word person,
+people or human, or last word a body part or person word, such as person-dress, right-hand, leg). Such objects are
+also left out of `scene`. There are no track ids in `scene` and nothing about anyone's appearance.
+
+## How it was made
+1. `derive_tracks.py all_train.json all.tsv` and `derive_tracks.py all_valid.json valid.tsv` (all videos).
+2. `build_vision_track_questions --tsv all.tsv --out train.jsonl --scene` and
+   `build_vision_track_questions --tsv valid.tsv --out valid.jsonl --scene --every 6` (seed 1889, 2 rows a kind and
+   video at most). Frames are merged by the rounded second (one track's timestamp can differ from the rest of its
+   second by tens of ms), each track once.
+
+## Blind baselines (the most frequent answer of a kind in train, scored on valid)
+left_of .50, count .49, moved_most .33 and gone .35 by option position.
