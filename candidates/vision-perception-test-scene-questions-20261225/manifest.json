@@ -10,7 +10,8 @@
   "seed": 1889,
   "per_kind": 2,
   "train_args": "--scene",
-  "valid_args": "--scene --every 6"
+  "valid_args": "--scene --every 6",
+  "in_line_args": "--scene --in-line (train), --scene --in-line --every 6 (valid); in_line rows only"
  },
  "files": {
   "train.jsonl": {
@@ -37,6 +38,22 @@
   },
   "derivation/derive_tracks.py": {
    "sha256": "6fbeecb96855954cb58dc91f9232c33107cd656c21c523eec167035a7d456f6c"
+  },
+  "train_in_line.jsonl": {
+   "sha256": "e8fc78cc74b3cbd5dda2078bb6e42724f0899d1c2a26b9af70821fdb010cd6ae",
+   "rows": 6830,
+   "videos": 1716,
+   "kinds": {
+    "in_line": 6830
+   }
+  },
+  "valid_in_line.jsonl": {
+   "sha256": "1ea56130eea180ebe026ffb2b702f497af3e5445a77812694757faaff2765958",
+   "rows": 3132,
+   "videos": 787,
+   "kinds": {
+    "in_line": 3132
+   }
   }
  }
 }
