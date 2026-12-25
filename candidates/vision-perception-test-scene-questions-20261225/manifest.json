@@ -1,0 +1,42 @@
+{
+ "name": "vision-perception-test-scene-questions-20261225",
+ "license": "CC BY 4.0 (Perception Test annotations)",
+ "sources": {
+  "all_train.json": "3abddf196dc4a1fc0c601ef96010f57506531c2975027b611af14e5d2913ab76",
+  "all_valid.json": "05445b4a14a0d893017ffa2bf8ba530eb8874f27c6031ea45642818878a861e9"
+ },
+ "builder": {
+  "program": "build_vision_track_questions (probabilistic-learning-lab tools/lab-nn/tests)",
+  "seed": 1889,
+  "per_kind": 2,
+  "train_args": "--scene",
+  "valid_args": "--scene --every 6"
+ },
+ "files": {
+  "train.jsonl": {
+   "sha256": "5deb81a531a511095b5d2c4ed7d9c9dbd8468ac279c9a3c9bba7f86991217ba6",
+   "rows": 20731,
+   "videos": 2184,
+   "kinds": {
+    "left_of": 8706,
+    "count": 6610,
+    "moved_most": 2794,
+    "gone": 2621
+   }
+  },
+  "valid.jsonl": {
+   "sha256": "6f0b4c1ae5d6334ab246f637c75fb1782a548c141995e661b3f5b1bd788063b9",
+   "rows": 9426,
+   "videos": 984,
+   "kinds": {
+    "left_of": 3914,
+    "moved_most": 1240,
+    "gone": 1214,
+    "count": 3058
+   }
+  },
+  "derivation/derive_tracks.py": {
+   "sha256": "6fbeecb96855954cb58dc91f9232c33107cd656c21c523eec167035a7d456f6c"
+  }
+ }
+}
