@@ -26,6 +26,8 @@ standard library only.
 20,000 train rows and 768 checks (taught, held-out wordings, longer). Every row carries its formal statements, the
 targets for a specialist's input glue, and the C++ exact engine answers all 20,776 rows right.
 
+[Formal-v1 told in 3, 6, 12 and 24 taught wordings a slot](reasoning-formal-curve-20261225/README.md): the same questions in nested sets of lessons' templates, the same 6 held a slot, and counting with numbers times 1000, for a template-count curve of the input glue (25 Dec 2026).
+
 ## Current multitopic candidate · 20 December 2026
 
 For general replay in a lab-native run use [replay-21topic-20261225](mixed-topic-27b/replay-21topic-20261225/README.md): the selection below as one file, without values and politics.
