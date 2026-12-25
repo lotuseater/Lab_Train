@@ -1249,5 +1249,14 @@
   "frames.sha256": "b645dfcd70e31a539b10febe0c545c3a1be1b336388f0e039cb2fed729dbedb0"
  },
  "split": "train split of the benchmark: no video shared with the validation sample (vision-perception-test-sample-v1), checked when made.",
- "people": "The videos show consenting participants filmed for the benchmark (hands, faces, rooms); use for vision training and evaluation, no identification of anyone."
+ "people": "The videos show consenting participants filmed for the benchmark (hands, faces, rooms); use for vision training and evaluation, no identification of anyone.",
+ "added": {
+  "boxes.jsonl": {
+   "sha256": "342b54851a0ac69ccdd69d01f0ac0c2f08f69425c515e32c5254be4d7adcd1ac",
+   "frames": 3840,
+   "boxes": 51468,
+   "source_all_train_json_sha256": "3abddf196dc4a1fc0c601ef96010f57506531c2975027b611af14e5d2913ab76",
+   "derivation": "derivation/sample_boxes.py"
+  }
+ }
 }
