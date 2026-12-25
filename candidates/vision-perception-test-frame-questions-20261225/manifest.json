@@ -1,0 +1,40 @@
+{
+ "name": "vision-perception-test-frame-questions-20261225",
+ "license": "CC BY 4.0 (Perception Test annotations and frames)",
+ "frames_from": [
+  "vision-perception-test-train-20261223",
+  "vision-perception-test-sample-20261223"
+ ],
+ "builder": {
+  "program": "build_vision_track_questions",
+  "seed": 1889,
+  "train_args": "--scene --in-line",
+  "valid_args": "--scene --in-line --per-kind 6"
+ },
+ "files": {
+  "train.jsonl": {
+   "sha256": "6c5e65ae518926a6f99a4531a5a3b6abcb0cc8a8421e600980552e4c515ba0b5",
+   "rows": 2980,
+   "videos": 240,
+   "kinds": {
+    "left_of": 954,
+    "count": 710,
+    "moved_most": 312,
+    "in_line": 690,
+    "gone": 314
+   }
+  },
+  "valid.jsonl": {
+   "sha256": "144ed844ede3fadadb7b18000f48f75cba6d9b6fc694c49aad82d99f8ec9b424",
+   "rows": 2073,
+   "videos": 60,
+   "kinds": {
+    "left_of": 708,
+    "gone": 181,
+    "in_line": 526,
+    "count": 528,
+    "moved_most": 130
+   }
+  }
+ }
+}
