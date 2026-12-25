@@ -25,3 +25,11 @@ Two larger held sets, byte-identical in all four folders, on the 768 problems no
   Every row written is checked by the Lab's exact engine (the formal text gives the recorded answer) and grounded (every name, trait and number of the formal text is in the new prompt). Licence: Lab-generated.
 
 `sha256` of each file: `sha256sum */*.jsonl.gz`.
+
+## `w12c`: w12 with taught forms that break the polarity cue (added 25 December, evening)
+
+The review (Lab board 2926) read stage C's held-wording misreads by form: every taught r_if and r_fact form is free of negation words and every r_ifnot form has one, so a reader can take polarity from a single word, and the held forms where that cue points the wrong way fail (r_if 'There is no X person without Y' 2/45; r_not 'Would you say W is T? No.' 1/19; ch_base 'There are 10 cases, and in k of them...' 0/21). `w12c` is `w12` plus 30 taught templates, six for each of r_if, r_ifnot, r_fact, r_not and ch_base, in `wordings-cue-breaking-en.json` (writer `reasoning-agent`): positive statements with a negation word, negative ones without, a question answered both ways, the conclusion told first in both polarities, base chances told with the total first. None repeats a template of lessons' file or of the other writer's file (checked case-blind).
+
+They are added outside the seeded choice (`build_formal_wordings_bank --extra`), so w12's 12 taught templates and every held set stay: `words`, `held_all`, `other` and `digits` are byte-identical to w12's, and a B2 or stage C run on `w12c` is paired with the same run on `w12`. In `train`, about a third of the sentences of those five slots use an added template (8,568 of 20,000 rows hold at least one; those rows name the writer in `wording.extra_writer`). `REVIEW-extra.md` renders every template with one problem's values.
+
+Made by: `build_formal_wordings_bank ... --out w12c --taught 12 --held 6 --seed 0 --digits 1000 --held-all 1 --other wordings-gemini-en.json --other-exclude 'c_lose:7,11,12,15,20;c_give:19' --review REVIEW-extra.md --extra wordings-cue-breaking-en.json`. Every row checked by the exact engine and grounded, as above.
