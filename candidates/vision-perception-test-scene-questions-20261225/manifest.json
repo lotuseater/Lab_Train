@@ -15,45 +15,46 @@
  },
  "files": {
   "train.jsonl": {
-   "sha256": "5deb81a531a511095b5d2c4ed7d9c9dbd8468ac279c9a3c9bba7f86991217ba6",
-   "rows": 20731,
-   "videos": 2184,
+   "sha256": "c7b0112c387c0e256b98f68a5ab87582b553a57c05080c5cc91bbca03e686fbf",
+   "rows": 18851,
+   "videos": 2181,
    "kinds": {
-    "left_of": 8706,
-    "count": 6610,
-    "moved_most": 2794,
-    "gone": 2621
+    "left_of": 8642,
+    "count": 6310,
+    "moved_most": 1898,
+    "gone": 2001
    }
   },
   "valid.jsonl": {
-   "sha256": "6f0b4c1ae5d6334ab246f637c75fb1782a548c141995e661b3f5b1bd788063b9",
-   "rows": 9426,
-   "videos": 984,
+   "sha256": "af973903e7fee7d38ad607cdc2b12e1b440592362aa9ed9864a64a634f8c113f",
+   "rows": 8547,
+   "videos": 983,
    "kinds": {
-    "left_of": 3914,
-    "moved_most": 1240,
-    "gone": 1214,
-    "count": 3058
+    "left_of": 3912,
+    "moved_most": 838,
+    "gone": 887,
+    "count": 2910
    }
   },
   "derivation/derive_tracks.py": {
    "sha256": "6fbeecb96855954cb58dc91f9232c33107cd656c21c523eec167035a7d456f6c"
   },
   "train_in_line.jsonl": {
-   "sha256": "e8fc78cc74b3cbd5dda2078bb6e42724f0899d1c2a26b9af70821fdb010cd6ae",
-   "rows": 6830,
-   "videos": 1716,
+   "sha256": "83a2d8213efe6e040ea8b6378fc2326f57ea85ee3d45fd66084440e5cc17dd87",
+   "rows": 5430,
+   "videos": 1369,
    "kinds": {
-    "in_line": 6830
+    "in_line": 5430
    }
   },
   "valid_in_line.jsonl": {
-   "sha256": "1ea56130eea180ebe026ffb2b702f497af3e5445a77812694757faaff2765958",
-   "rows": 3132,
-   "videos": 787,
+   "sha256": "71186b5ae56614a4b633163dc21eac170053e2cc586dc82777389bb7c03f92fa",
+   "rows": 2570,
+   "videos": 646,
    "kinds": {
-    "in_line": 3132
+    "in_line": 2570
    }
   }
- }
+ },
+ "off_limits": "no question or scene object is a person, a body part, or anything that may be worn (is_off_limits_label in labnn/vision_track_questions.h: garments, shoes and worn accessories are left out even when they only lie on a table, since the label cannot tell)"
 }
