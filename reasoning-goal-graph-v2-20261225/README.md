@@ -8,8 +8,11 @@ fixed goal DAG, kept only unique answers, and its held split changed sizes and p
 A row: `record` (facts, start, actions with preconditions, adds, deletes, cost and whether the ethics mask leaves them
 open, benefit terms on sets of actions, a goal DAG with AND/OR joins and shared subgoals, the step limit), `answer`
 (`optimal`: every set of actions that reaches the root with the best value, value = benefit - cost; a reader is right
-when its set is one of them; `plan` and `actions`: the planner's own pick), and `text.en` / `text.uk` (rule-made
-sentences, one per relation, that parse back exactly; names assigned at random so they carry no common sense).
+when its set is one of them; `plan` and `actions`: the planner's own pick), and `text.en` / `text.uk` (one sentence per
+relation through the Lab's shared writer `relation_text.h` with the rule-made `program-wordings.json`, two taught
+sentences per relation and language; dev rows also carry `text.en_held_words` / `text.uk_held_words` in the one held
+sentence per relation, for wording transfer; every text parses back exactly; names assigned at random so they carry no
+common sense). A writer's wordings, when they arrive, replace the file and the bank is redrawn with the same records.
 Rows come in twin groups (`group`, `member` 0/1) that differ in one edge and change the answer.
 
 Splits: train 10,000 (kinds mask, pair, join, cost, tie; goal DAGs of depth <= 3 with no goal under

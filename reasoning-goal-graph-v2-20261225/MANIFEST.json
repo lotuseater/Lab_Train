@@ -1,20 +1,22 @@
 {
  "bank": "reasoning-goal-graph-v2-20261225",
- "lab_commit": "2208afb33a25c92ed3c3e81ee440e5055e667275",
- "writer": "program:labnn/reasoning/goal_groups.h, text program:labnn/reasoning/goal_text.h",
- "command": "build_goal_bank --out DIR --groups 5000 --held-groups 1500 --seed 0 (layout v2)",
+ "lab_commit": "7e865d521b7842b94ed4302ae4c91edb89beff38",
+ "writer": "records program:labnn/reasoning/goal_groups.h; text program:labnn/reasoning/goal_text.h through relation_text.h with results/reasoning-goal-1225/program-wordings.json",
+ "command": "build_goal_bank --out DIR --groups 5000 --held-groups 1500 --seed 0 --wordings results/reasoning-goal-1225/program-wordings.json (layout v2)",
  "sources": {
   "tools/lab-nn/include/labnn/reasoning/goal_groups.h": "4cf14c39e63d2247085040a71a59a8f61fc436ae008411b1fadb17c93ebf451a",
-  "tools/lab-nn/include/labnn/reasoning/goal_text.h": "c6e822125450215d3061477d51a3610c5423ac09d811584d42d1ee59d9e5d983",
+  "tools/lab-nn/include/labnn/reasoning/goal_text.h": "1287af514eec2bc66968a0f1462aa005eeed91671006211446e69c1c9a8358a1",
+  "tools/lab-nn/include/labnn/reasoning/relation_text.h": "5160d19dd47ef636f2e2889c7b27844e575a8819e83055a5b284a7b99747f7b9",
   "tools/lab-nn/include/labnn/reasoning/goal_graph.h": "b167ddef4c3934aa1a1a11b0131cd145657b689a3489b244aada367c3253ee27",
   "tools/lab-nn/include/labnn/reasoning/plan_interaction.h": "3085cf0a59143ac1a6e1971ece08a187dbc575cf2817e17c91d38ce85a4d8602",
-  "tools/lab-nn/tests/build_goal_bank.cpp": "86511ce1f0845ca76df46b914fab6e91cca2705d5c0242c93074286fc73db02e"
+  "tools/lab-nn/tests/build_goal_bank.cpp": "14e8e0c4d630b1132f7b339ddf35457dc1523abca75315874ec1df3eb42288fd",
+  "results/reasoning-goal-1225/program-wordings.json": "9031bb78ed6c385eb23f193a17c2bfef5ebcba388747c83addfc9b670f7a396a"
  },
  "files": {
   "train": {
    "file": "data/train.jsonl.gz",
    "rows": 10000,
-   "sha256_uncompressed": "7e81574bd2ac78932b487a9bdbbafa7e4d203cf6f24c44814a7512aaa530c67f",
+   "sha256_uncompressed": "dd694e27142d389230d99a2df7d4cced971caf8eaf18d805294f4002608a278d",
    "by_kind": {
     "mask": 2000,
     "pair": 2000,
@@ -26,7 +28,7 @@
   "dev": {
    "file": "data/dev.jsonl.gz",
    "rows": 1250,
-   "sha256_uncompressed": "fe9961620609fcba1625a03c15c8a10a2d946b144671a97cf8975b2d7295056c",
+   "sha256_uncompressed": "9a8f93b255fe02705309399c0a8a09c5f9a34d6acb717265f4bd28f1676500a5",
    "by_kind": {
     "mask": 250,
     "pair": 250,
@@ -38,7 +40,7 @@
   "held": {
    "file": "data/held.jsonl.gz",
    "rows": 3000,
-   "sha256_uncompressed": "1a7f4ad4d92002863636b6b6dd25e613f63842b85e56b0a0096d0e8313b5504c",
+   "sha256_uncompressed": "439cc68eb0e667568e9a62fd881e3a2742862330ed77b240d1e9f2219d3e94bc",
    "by_kind": {
     "triple": 1000,
     "topology": 1000,

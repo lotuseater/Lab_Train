@@ -144,7 +144,8 @@
   "groups": 5000,
   "held_groups": 1500,
   "layout": "v2",
-  "seed": 0
+  "seed": 0,
+  "wordings_writer": "program:labnn/reasoning/goal_text.h"
  },
  "train": {
   "audit": {
