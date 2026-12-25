@@ -11,3 +11,11 @@ from the files that are already in this repository.
 
 To rebuild: `python3 -B reviewed.py DIR` in `../candidates/refined-20261220`, then `results/literature/curriculum/replay_subset.py DIR/train.jsonl OUT` of the
 lab repository. Both digests were reproduced on 25 December.
+
+## Rows near the compares (review, board 2465 and 2474)
+
+`replay-21topic-near-compares.jsonl`: 720 `{"id": ...}` lines, the layout `--replay-exclude` reads: every row of the 304 groups that hold one of
+the 419 rows near a row the compares read (`general_text_lab_train`, `eval_panel_v1` of the lab repository's fixtures). A row is near when it
+shares 10 or more 13-word runs of normalised text with one compare row, runs found in 20 or more rows of this file being template. The compare
+rows themselves are left out by their own ids. `replay-21topic-near-compares.manifest.json` holds the counts, the rule and the digests of this
+file and of both compares; `python3 -B near_compares.py FIXTURES_DIR` in this folder rebuilds it. A topics21 arm leaves these rows out.
