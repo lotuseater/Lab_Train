@@ -1,0 +1,2203 @@
+{
+ "bank": "/home/claude/lab_train/reasoning-formal-20261222/data",
+ "digits": 1000,
+ "held": 6,
+ "language": "en",
+ "rows": {
+  "dev": 256,
+  "digits": 85,
+  "long": 256,
+  "shown": 8,
+  "train": 20000,
+  "words": 256
+ },
+ "seed": 0,
+ "taught": 24,
+ "templates": {
+  "c_find": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} more that {who} comes across."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "More arrive for {who}: {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many more does {who} find? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} more, and {who} finds them."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} gains {n} more."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Into the hands of {who} come {n} more."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 16,
+     "text": "{who} gets {n} more from somewhere."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "It is {n} more that turn up for {who}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "After that, {who} finds {n} more somewhere."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "{who} comes across {n} more."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "For {who}, the count rises by {n} more."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "After a while, {who} finds {n} more."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} finds another {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Then {who} gets hold of {n} more."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Next, {who} comes upon {n} more."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Next, {who} happens on {n} more."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{who} finds {n} more of them."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Then {who} finds {n} extra."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Next, {who} is given {n} more."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Then {who} gets {n} more."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "After that, {who} finds {n} more lying about."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Then {who} picks {n} more up."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "{n} more find their way to {who}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} finds {n} more."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Lucky for {who}: {n} more arrive."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "Next, {who} picks up {n} more."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Which number comes to {who} from nowhere? {n} more."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Then {who} stumbles on {n} more."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{who} ends up with {n} more."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Next, {who} obtains {n} more."
+    }
+   ]
+  },
+  "c_give": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} of them that {who} hands to {other}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "To {other} go {n} of them, from {who}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many of them does {who} hand to {other}? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} of them, and they pass from {who} to {other}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {other} gets {n} of them from {who}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Out of the hands of {who}, {n} of them reach {other}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} gives {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "{who} gives {other} {n} of the ones they have."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Across to {other} pass {n} of them, handed on by {who}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "Next, {who} gives {n} of them away to {other}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Then {who} hands {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "The gift of {who} to {other} is {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "After that, {who} hands {n} of them across to {other}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Then {who} gives {n} of them to {other} as a gift."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "{who} passes {n} of them over to {other}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "{who} hands over {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "As expected, {who} gives {other} {n} of them right there."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "{who} gives {other} {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Next, {who} gives {n} of them to {other} and keeps the rest."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "After that, {who} gives {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "Which of them go to {other}? {n}, from {who}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Sure enough, {who} hands over {n} of them to {other} on the spot."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Next, {who} hands {n} of them over to {other}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "In fact, {who} gives {n} of them to {other} without a word."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "It is {other} who receives {n} of them from {who}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Next, {who} offers {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Then {who} gives {n} of them to {other} to keep."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Counting out {n} of them, {who} gives them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "In short, {who} gives {other} {n} of the ones they have."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Above all, {who} passes {n} of them over to {other} at once."
+    }
+   ]
+  },
+  "c_lose": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} of them that {who} no longer has."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Gone are {n} of them, lost by {who}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many of them does {who} lose? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} of them that {who} loses for good."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {n} of them slip away from {who}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Out of the count of {who} go {n} of them."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 3,
+     "text": "{who} drops and loses {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "{who} breaks {n} of them by accident."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Then {n} of them go missing from {who}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "Next, {who} sells {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{who} loses hold of {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "{who} throws away {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "The count of {who} falls by {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} has {n} of them taken away."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "It is {n} of them that are gone from the count of {who}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "After that, {who} uses up {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{who} uses {n} of them up."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Spoiled beyond use are {n} of them, at the hands of {who}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "Which of them no longer belong to {who}? {n}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "In fact, {who} loses {n} of them on the spot."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "{n} of them leave the hands of {who} for good."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Then {n} of them are lost by {who}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "Sold off by {who} are {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "{n} of them are lost, and {who} is poorer for it."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Then {who} eats {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "After a while, {who} loses {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Then {who} loses {n} of them for good."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Next, {who} disposes of {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "After that, {who} loses {n} of them somewhere."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} loses {n} of them."
+    }
+   ]
+  },
+  "c_start": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} {items} that {who} has at the start."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "With {n} {items} in hand, {who} begins."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many {items} does {who} begin with? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} {items} in the possession of {who} at the start."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} starts with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "The opening tally for {who}: {n} {items}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 21,
+     "text": "{n} {items} sit with {who} when the story opens."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} counts {n} {items} at the beginning."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Initially, {who} owns {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Before anything happens, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "The starting point has {who} with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "As it begins, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "{who} starts out with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "{who} begins the scene with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "It is with {n} {items} that {who} is credited at the start."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "First of all, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "When the story starts, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "{who} begins with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "We begin with {who} having {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "{who} is holding {n} {items} at the start."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "All in all, the story opens with {who} holding {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "To begin with, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "{who} owns {n} {items} when the story opens."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "The story opens with {who} holding {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "At the start {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "At the beginning, {who} keeps {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "{who} has {n} {items} to start with."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "At the start, the count for {who} stands at {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "{who} has {n} {items} when we begin."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "At first, {who} has {n} {items}."
+    }
+   ]
+  },
+  "ch_base": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {on} that {x} is in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "{on} describes {x} across {k} cases in each set of 10."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How often does {x} turn up {on}? In {k} cases of 10."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are 10 cases, and in {k} of them {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {x} is {on} in {k} cases of 10."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Counting 10 cases gives {x} {on} in {k} of them."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 2,
+     "text": "{k} times out of 10, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "We count {k} of 10 cases with {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "{k} in 10 cases find {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{k} of the 10 cases have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "In {k} of 10 cases the answer for {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "The cases with {x} {on} number {k} in 10."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Run 10 cases and {k} of them show {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "Across {k} of 10 cases, {x} stays {on}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{x} is {on} in {k} cases out of 10."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "In {k} of 10 cases the state of {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "{x} is {on} on {k} of 10 occasions."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "In {k} cases out of 10, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "On {k} out of 10 occasions, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "For {k} of the 10 cases, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "{k} of 10 cases present {x} as {on}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Count {k} of 10 cases where {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Of 10 cases, {k} leave {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{x} comes out {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "We see {x} {on} in {k} of the 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Out of 10 cases, {k} have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "The tally is {x} {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "In {k} of 10 cases, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "{k} of every 10 cases show {x} {on}."
+    }
+   ]
+  },
+  "ch_rule": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {on} that {x} is in {k} of 10 cases when {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "{on} is what {x} shows {k} times in 10 with {y} {state}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How often is {x} {on} given {y} {state}? In {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are 10 cases with {y} {state}, and {k} of them have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {y} {state} brings {x} {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Of 10 cases with {y} {state}, {k} find {x} {on}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Whenever {y} is {state}, {x} is {on} {k} times in 10."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "If {y} is {state}, {k} of 10 cases leave {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "With {y} {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "If {y} {state}, {x} is {on} in {k} cases out of 10."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "When {y} is {state}, {k} of 10 cases have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "With {y} {state} fixed, {x} shows {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{x} is {on} in {k} of 10 cases in which {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "For every 10 cases with {y} {state}, {k} have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Should {y} be {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "By all accounts, whenever {y} is {state}, {x} is {on} {k} times in 10."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "If {y} is {state}, then {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "The account runs that should {y} be {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "When {y} is {state}, {x} is {on} on {k} of 10 occasions."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "When {y} is {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "With {y} in the {state} state, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "In {k} of the 10 cases where {y} is {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "To be exact, with {y} {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "{x} is {on} in {k} of 10 cases when {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "In {k} of 10 cases with {y} {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "All in all, if {y} is {state}, then {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "{k} of 10 cases give {x} {on} whenever {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "On {k} of 10 occasions with {y} {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "As it happens, on {k} of 10 occasions with {y} {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "When {y} is {state}, {x} is {on} {k} times in every 10."
+    }
+   ]
+  },
+  "q_chance": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "The chance that {x} is {on} is what, in tens of percent?"
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Which chance belongs to {x} being {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Name the likelihood of {x} {on}, in steps of ten percent."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "As you weigh it up, how likely is {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Once everything is weighed, what are the chances of {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Tell me, to the nearest ten percent, the likelihood of {x} being {on}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 12,
+     "text": "What are the odds that {x} is {on}, in tens of percent?"
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "To the nearest ten percent, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "Give the chance of {x} being {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "What is the chance that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "How likely is {x} {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "To the nearest ten percent, how likely is {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Say the chance of {x} {on} to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "How likely is {x} to be {on}? Round to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "Give the likelihood that {x} is {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Estimate, to the nearest ten percent, the chance that {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "What is the likelihood of {x} {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Estimate the chance that {x} is {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "How probable is it that {x} is {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "To the nearest ten percent, what chance is there of {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "What is the likelihood, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "How likely is it that {x} is {on}? Answer to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "By the close, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "What chance is there that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "How likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Say how likely {x} is to be {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Tell me the chance of {x} being {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "How likely is it, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "What would you say the chance is that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "In tens of percent, how likely is {x} to be {on}?"
+    }
+   ]
+  },
+  "q_count": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "The {items} of {who} now number how many?"
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Which number of {items} is {who} left with?"
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Name the count of {items} that {who} now has."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "As the story closes, how many {items} has {who} got?"
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "How many {items}, once everything is done, does {who} hold?"
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Tell me the final count of {items} for {who}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 12,
+     "text": "How many {items} remain with {who}?"
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "How many {items} does {who} have after all that?"
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Please say how many {items} {who} has at the end."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "What is the total of {items} that {who} has now?"
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "How many {items} are in the hands of {who} now?"
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "By the close, how many {items} does {who} have now?"
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "How many {items} does {who} have now?"
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Do you know how many {items} {who} has now?"
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "How many {items} does {who} count at the end?"
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "What count of {items} does {who} reach at the end?"
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "Count them: how many {items} does {who} have now?"
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "How many {items} is {who} holding now?"
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Now, how many {items} does {who} have?"
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "What number of {items} does {who} have at the end?"
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "Tell me how many {items} {who} has now."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "How many {items} has {who} got at the end?"
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "Tell me again, tell me how many {items} {who} has now."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "At the end, how many {items} does {who} have?"
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "How many {items} does {who} own by the end?"
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "At the very end, how many {items} has {who} got at the end?"
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "How many {items} does {who} end up with?"
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "How many {items} are left with {who}?"
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Say how many {items} {who} has now."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "How many {items} does {who} have at the end of it?"
+    }
+   ]
+  },
+  "q_logic": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "Settle the matter as true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "For {who} and {trait}, the label is true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Kindly settle it: is {who} {trait}, true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is a claim that {who} is {trait}; is it true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever the case, say true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Tell me the verdict, true, false or unknown, on {who} being {trait}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Answer true, false or unknown: is {who} {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "At the very end, answer true, false or unknown: is {who} {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "For the claim that {who} is {trait}, say true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "For the last time, for {who} being {trait}, answer true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Tell me true, false or unknown for this: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "Is it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "Say true, false or unknown: is it so that {who} is {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Tell me if {who} is {trait}: true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Is the fact of {who} being {trait} true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "Tell me again, is {who} {trait}? Say true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Which is it for {who} being {trait}: true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "Is {who} {trait}? Say true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Give true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "For {who} being {trait}, answer true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Answer with true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Is it true that {who} is {trait}? Answer true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "Right at the end, tell me true, false or unknown for this: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Say true, false or unknown about this: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Is {who} {trait}? The answer is true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Say whether it is true, false or unknown that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "By the close, is it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Is the claim that {who} is {trait} true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "When all is done, is the claim that {who} is {trait} true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "As the story ends, say whether it is true, false or unknown that {who} is {trait}."
+    }
+   ]
+  },
+  "r_and": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {trait3} that comes with {trait} and {trait2} together."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of anyone both {trait} and {trait2}, this holds: {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Is a person who is {trait} and {trait2} also {trait3}? Always."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no one {trait} and {trait2} who is not {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {trait} with {trait2} brings {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "{trait3} is what you get when {trait} and {trait2} meet."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 21,
+     "text": "As it happens, all who are {trait} and {trait2} are {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Whoever is {trait} and {trait2} is also {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "All who are {trait} and {trait2} are {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "If someone is {trait} and {trait2}, then that one is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "No one who is {trait} and {trait2} fails to be {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "Everyone who is both {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "All in all, if somebody is {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "The account runs that anyone {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "If somebody is {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "It holds that everyone {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Whoever is {trait} and {trait2} is {trait3} too."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "By all accounts, everyone who is both {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "If you are {trait} and {trait2}, you are {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Anyone {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Whenever someone is {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Those who are {trait} and {trait2} are also {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "To be exact, anyone who is {trait} and {trait2} is also {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Being {trait} and {trait2} means being {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Anyone who is {trait} and {trait2} is also {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Everyone who is {trait} and {trait2} is {trait3} as well."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "We learn that whoever is {trait} and {trait2} is {trait3} too."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "If a person is {trait} and {trait2}, that person is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Every person who is {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Anyone who happens to be {trait} and {trait2} is {trait3}."
+    }
+   ]
+  },
+  "r_fact": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {trait} that {who} happens to be."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of {who}, this much is certain: {trait}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Would you say {who} is {trait}? Yes."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no doubt about {who}: {trait}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "The one sure thing about {who} is {trait}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 3,
+     "text": "One is told that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "We are told that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "We hold it as true that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "You may take it that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "It turns out that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{who} is known to be {trait}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "{who} is {trait}, as it happens."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "Beyond doubt, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "All agree that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "We know that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Here is a fact: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "The list has it that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "As a matter of fact, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "The record says {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "It is noted that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "As we know, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "{who} can be described as {trait}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "The facts state that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "Bear in mind that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "According to what we have, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "{trait}, then, is what {who} is."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "It is a fact that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "{who} happens to be {trait}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} is {trait}."
+    }
+   ]
+  },
+  "r_if": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {trait2} that comes with {trait}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of anyone {trait}, this holds: {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Is someone {trait} ever {trait2}? Always."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no {trait} person without {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {trait} brings {trait2} with it."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "{trait2} is what you get with every {trait} person."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Whoever is {trait} is {trait2} too."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "If somebody is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "We learn that whoever is {trait} is {trait2} too."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "Everyone who is {trait} is also {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "All who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Whoever is {trait} is also {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "As it happens, all who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "All {trait} people are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Every {trait} person is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "It holds that everyone {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Anyone {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "By all accounts, everyone who is {trait} is also {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "You will find that anyone {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "If someone is {trait}, then that one is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Those who are {trait} are also {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Anyone who is {trait} is {trait2} as well."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Being {trait} means being {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "If you are {trait}, you are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "If a person is {trait}, that person is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Anyone who happens to be {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "All in all, if somebody is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Any person who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Whenever someone is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "To be exact, anyone who is {trait} is {trait2} as well."
+    }
+   ]
+  },
+  "r_ifnot": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is never {trait2} that comes with {trait}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of anyone {trait}, this holds: not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Is someone {trait} ever {trait2}? Never."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no {trait} person who is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {trait} rules out {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "{trait2} is what you never get with those who are {trait}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 22,
+     "text": "As it happens, none who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "No {trait} person is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "By all accounts, nobody who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "No one who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "If a person is {trait}, that person is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "Nobody who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "All in all, if somebody is {trait}, they are not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "If someone is {trait}, then that one is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Any person who is {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "None who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "To be exact, no one who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "No {trait} people are {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "You will find that anyone {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Anyone who happens to be {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "If somebody is {trait}, they are not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Whenever someone is {trait}, they are not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "If you are {trait}, you are not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "It holds that nobody {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Being {trait} means not being {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Whoever is {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Anyone {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "We learn that whoever is {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "No one {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Those who are {trait} are not {trait2}."
+    }
+   ]
+  },
+  "r_not": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is not {trait} that {who} is."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of {who}, this much is certain: not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Would you say {who} is {trait}? No."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no doubt about {who}: not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "The one sure thing about {who} is that {trait} does not apply."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 15,
+     "text": "We hold it as true that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "The list has it that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "According to the facts, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "{who} is far from {trait}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "As a matter of fact, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "Bear in mind that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "The record says {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "All agree that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "{who} is not {trait} at all."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "As we know, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{who} is known not to be {trait}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "You may take it that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "It turns out that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "It is a fact that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "The facts state that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "It is noted that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} happens not to be {trait}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "We are told that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "It is not the case that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Here is a fact: {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Not {trait}, not at all, is {who}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Settled beyond doubt: {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "We know that {who} is not {trait}."
+    }
+   ]
+  }
+ },
+ "writer": "deepseek-v4.1-flash"
+}
