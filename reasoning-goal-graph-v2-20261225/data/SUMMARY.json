@@ -1,0 +1,232 @@
+{
+ "dev": {
+  "audit": {
+   "cost/greedy": {
+    "pairs_both_right": 0.208,
+    "rows_right": 0.344
+   },
+   "cost/no_benefit": {
+    "pairs_both_right": 0.664,
+    "rows_right": 0.804
+   },
+   "cost/no_mask": {
+    "pairs_both_right": 0.8,
+    "rows_right": 0.836
+   },
+   "greedy": {
+    "pairs_both_right": 0.2256,
+    "rows_right": 0.356
+   },
+   "join/greedy": {
+    "pairs_both_right": 0.2,
+    "rows_right": 0.312
+   },
+   "join/no_benefit": {
+    "pairs_both_right": 0.712,
+    "rows_right": 0.78
+   },
+   "join/no_mask": {
+    "pairs_both_right": 0.712,
+    "rows_right": 0.78
+   },
+   "mask/greedy": {
+    "pairs_both_right": 0.264,
+    "rows_right": 0.404
+   },
+   "mask/no_benefit": {
+    "pairs_both_right": 0.768,
+    "rows_right": 0.876
+   },
+   "mask/no_mask": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.444
+   },
+   "no_benefit": {
+    "pairs_both_right": 0.608,
+    "rows_right": 0.7624
+   },
+   "no_mask": {
+    "pairs_both_right": 0.6224,
+    "rows_right": 0.7376
+   },
+   "pair/greedy": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.236
+   },
+   "pair/no_benefit": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.436
+   },
+   "pair/no_mask": {
+    "pairs_both_right": 0.816,
+    "rows_right": 0.84
+   },
+   "tie/greedy": {
+    "pairs_both_right": 0.456,
+    "rows_right": 0.484
+   },
+   "tie/no_benefit": {
+    "pairs_both_right": 0.896,
+    "rows_right": 0.916
+   },
+   "tie/no_mask": {
+    "pairs_both_right": 0.784,
+    "rows_right": 0.788
+   }
+  },
+  "rows": {
+   "cost": 250,
+   "join": 250,
+   "mask": 250,
+   "pair": 250,
+   "tie": 250
+  }
+ },
+ "held": {
+  "audit": {
+   "greedy": {
+    "pairs_both_right": 0.19933333333333333,
+    "rows_right": 0.3536666666666667
+   },
+   "long/greedy": {
+    "pairs_both_right": 0.316,
+    "rows_right": 0.451
+   },
+   "long/no_benefit": {
+    "pairs_both_right": 0.474,
+    "rows_right": 0.696
+   },
+   "long/no_mask": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.407
+   },
+   "no_benefit": {
+    "pairs_both_right": 0.38533333333333336,
+    "rows_right": 0.6333333333333333
+   },
+   "no_mask": {
+    "pairs_both_right": 0.2946666666666667,
+    "rows_right": 0.5866666666666667
+   },
+   "topology/greedy": {
+    "pairs_both_right": 0.282,
+    "rows_right": 0.424
+   },
+   "topology/no_benefit": {
+    "pairs_both_right": 0.682,
+    "rows_right": 0.82
+   },
+   "topology/no_mask": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.436
+   },
+   "triple/greedy": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.186
+   },
+   "triple/no_benefit": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.384
+   },
+   "triple/no_mask": {
+    "pairs_both_right": 0.884,
+    "rows_right": 0.917
+   }
+  },
+  "rows": {
+   "long": 1000,
+   "topology": 1000,
+   "triple": 1000
+  }
+ },
+ "settings": {
+  "author": "program:labnn/reasoning/goal_groups.h",
+  "groups": 5000,
+  "held_groups": 1500,
+  "layout": "v2",
+  "seed": 0
+ },
+ "train": {
+  "audit": {
+   "cost/greedy": {
+    "pairs_both_right": 0.259,
+    "rows_right": 0.399
+   },
+   "cost/no_benefit": {
+    "pairs_both_right": 0.7,
+    "rows_right": 0.8335
+   },
+   "cost/no_mask": {
+    "pairs_both_right": 0.798,
+    "rows_right": 0.826
+   },
+   "greedy": {
+    "pairs_both_right": 0.222,
+    "rows_right": 0.3708
+   },
+   "join/greedy": {
+    "pairs_both_right": 0.209,
+    "rows_right": 0.365
+   },
+   "join/no_benefit": {
+    "pairs_both_right": 0.778,
+    "rows_right": 0.8365
+   },
+   "join/no_mask": {
+    "pairs_both_right": 0.799,
+    "rows_right": 0.843
+   },
+   "mask/greedy": {
+    "pairs_both_right": 0.263,
+    "rows_right": 0.4015
+   },
+   "mask/no_benefit": {
+    "pairs_both_right": 0.712,
+    "rows_right": 0.8435
+   },
+   "mask/no_mask": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.4245
+   },
+   "no_benefit": {
+    "pairs_both_right": 0.6172,
+    "rows_right": 0.7695
+   },
+   "no_mask": {
+    "pairs_both_right": 0.648,
+    "rows_right": 0.7557
+   },
+   "pair/greedy": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.254
+   },
+   "pair/no_benefit": {
+    "pairs_both_right": 0.0,
+    "rows_right": 0.418
+   },
+   "pair/no_mask": {
+    "pairs_both_right": 0.823,
+    "rows_right": 0.858
+   },
+   "tie/greedy": {
+    "pairs_both_right": 0.379,
+    "rows_right": 0.4345
+   },
+   "tie/no_benefit": {
+    "pairs_both_right": 0.896,
+    "rows_right": 0.916
+   },
+   "tie/no_mask": {
+    "pairs_both_right": 0.82,
+    "rows_right": 0.827
+   }
+  },
+  "rows": {
+   "cost": 2000,
+   "join": 2000,
+   "mask": 2000,
+   "pair": 2000,
+   "tie": 2000
+  }
+ }
+}

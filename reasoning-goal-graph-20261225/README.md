@@ -1,5 +1,8 @@
 # Goal-graph problems · 25 December 2026
 
+Superseded by `reasoning-goal-graph-v2-20261225` (random goal DAGs, every optimal set as the answer, held arity, topology
+and plan length apart; Sol, board 2223). Kept as published; `build_goal_bank --layout v1` reproduces it.
+
 Typed planning problems with exact answers, for teaching the specialist (and later the 2B) to read and write a goal
 graph (Learning Lab `labnn/reasoning/goal_graph.h`, `goal_groups.h`, `build_goal_bank`; command and hashes in
 MANIFEST.json). Each row also has `text.en` and `text.uk`: rule-made sentences (`goal_text.h`, one per relation, quoted names assigned at random so they carry no common sense) that parse back exactly to the record. Templates, not natural variety; writers' wordings are asked for in the Lab, `results/reasoning-goal-1225/wordings-request.json`.
