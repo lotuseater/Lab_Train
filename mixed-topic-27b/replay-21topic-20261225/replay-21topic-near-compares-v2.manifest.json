@@ -1,0 +1,16 @@
+{
+ "file": "replay-21topic-near-compares-v2.jsonl",
+ "sha256": "5541f19a68eee79326dd15f7f082ea9de95c1bdc2194998054954a0365f7d404",
+ "rows": 6956,
+ "near_rows": 5710,
+ "groups": 5071,
+ "set": "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz",
+ "set_sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+ "compares": {
+  "general_text_lab_train": "1b47fc43403ecbb5f1d632b3f3efbf1ded282dd1b1ce32bedb3042801a5c1291",
+  "eval_panel_v1": "b7e23b00be8b31585675f39e9dcc2d9005fb6463c85b46aa219fa073afd47360"
+ },
+ "rule": "normalised text (lowercase, non-word runs to one space); near: normalised prompt or prompt and response equal to a compare row, or 10+ shared 13-word runs with one compare row, not counting runs found in 3+ compare rows (a family's instructions); nothing is dropped for being common in this set, so a passage copied any number of times counts (Hope 2528: 19, 20 and 21 copies all near, near_compares_v2.py --selftest); every row of a group holding a near row is listed; the compare rows themselves are left out by their own ids",
+ "replaces": "replay-21topic-near-compares.jsonl (v1, ef687665: runs in 20+ replay rows were dropped as template, which hid a passage copied 20+ times)",
+ "by": "review, boards 2528, 2541"
+}

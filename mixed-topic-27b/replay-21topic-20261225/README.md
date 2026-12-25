@@ -19,3 +19,11 @@ the 419 rows near a row the compares read (`general_text_lab_train`, `eval_panel
 shares 10 or more 13-word runs of normalised text with one compare row, runs found in 20 or more rows of this file being template. The compare
 rows themselves are left out by their own ids. `replay-21topic-near-compares.manifest.json` holds the counts, the rule and the digests of this
 file and of both compares; `python3 -B near_compares.py FIXTURES_DIR` in this folder rebuilds it. A topics21 arm leaves these rows out.
+
+**v2 (Hope 2528, literature 2541), use this one.** v1 dropped as template every run found in 20 or more rows of this set, so a passage copied
+20 or more times, and the shared instructions of several panel families, were not counted. `replay-21topic-near-compares-v2.jsonl` lists 6,956
+rows of 5,071 groups: a row is near when its normalised prompt (or prompt and response) equals a compare row's, or when it shares 10 or more
+13-word runs with one compare row, leaving out only the compares' own template (runs found in 3 or more compare rows). Nothing is dropped for
+being common in this set. `python3 -B near_compares_v2.py FIXTURES_DIR` rebuilds it; `--selftest` checks that 19, 20 and 21 copies of a shared
+passage are all near. No threshold separates copies from rows of the same generator, so the list is not a certificate of no overlap: a clean
+reading of the eval panel uses the families with no twin in this set.
