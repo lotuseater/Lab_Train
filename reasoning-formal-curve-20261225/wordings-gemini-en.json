@@ -1,0 +1,1378 @@
+{
+ "writer": "model:gemini-4-neon",
+ "language": "en",
+ "slots": {
+  "r_fact": [
+   {
+    "axis": "order",
+    "text": "Being {trait} describes {who}."
+   },
+   {
+    "axis": "order",
+    "text": "Among those who are {trait} stands {who}."
+   },
+   {
+    "axis": "order",
+    "text": "That {who} is {trait}, everyone acknowledges."
+   },
+   {
+    "axis": "order",
+    "text": "The quality of being {trait} belongs to {who}."
+   },
+   {
+    "axis": "order",
+    "text": "To be {trait} holds true of {who}."
+   },
+   {
+    "axis": "order",
+    "text": "In the group of those who are {trait}, we find {who}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Everyone recognizes that {who} is {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "We know with certainty that {who} is {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} clearly qualifies as {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Facts show that {who} counts as {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} genuinely turns out to be {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Without doubt, {who} proves to be {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is established that {who} is {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is known to be {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is confirmed by all that {who} is {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is recognized as being {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "It holds as a fact that {who} is {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is counted among those who are {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "Consider {who}. This person is {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "Let us look at {who}. Being {trait} is a fact here."
+   },
+   {
+    "axis": "split",
+    "text": "There is a clear fact concerning {who}. The individual in question is {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "When we examine what is known about {who}, we see that the person is {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "As for {who}, everyone who checks finds that the person is {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "Turning to {who}, we have a settled truth, namely that being {trait} applies."
+   }
+  ],
+  "r_not": [
+   {
+    "axis": "order",
+    "text": "Being {trait} does not describe {who}."
+   },
+   {
+    "axis": "order",
+    "text": "That {who} is not {trait} is a settled fact."
+   },
+   {
+    "axis": "order",
+    "text": "Among those who are {trait}, you will not find {who}."
+   },
+   {
+    "axis": "order",
+    "text": "The quality of being {trait} does not belong to {who}."
+   },
+   {
+    "axis": "order",
+    "text": "Being {trait} is not a trait of {who}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Everyone knows that {who} does not count as {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "We are certain that {who} does not qualify as {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Facts confirm that {who} is not {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "The truth is that {who} does not prove to be {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "All agree that {who} does not turn out to be {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is known not to be {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is excluded from those who are {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is confirmed that {who} is not {trait}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is not counted as being {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "Consider {who}. That person is not {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "Look at {who} first. Being {trait} does not apply here."
+   },
+   {
+    "axis": "split",
+    "text": "Take the case of {who}. We know for sure that this individual is not {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "When we check what holds for {who}, we find that the person is not {trait}."
+   },
+   {
+    "axis": "split",
+    "text": "As for {who}, all the facts agree that being {trait} is not the case."
+   },
+   {
+    "axis": "negation",
+    "text": "{who} is by no means {trait}."
+   },
+   {
+    "axis": "negation",
+    "text": "{who} fails to be {trait}."
+   },
+   {
+    "axis": "negation",
+    "text": "It is false that {who} is {trait}."
+   },
+   {
+    "axis": "negation",
+    "text": "{who} is in no way {trait}."
+   },
+   {
+    "axis": "negation",
+    "text": "It is not the case that {who} is {trait}."
+   }
+  ],
+  "r_if": [
+   {
+    "axis": "order",
+    "text": "Someone is {trait2} if they are {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "Being {trait2} always follows from being {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "A person is {trait2} whenever that person is {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "You are {trait2} provided that you are {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "Being {trait2} holds for everyone who is {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "To be {trait2} applies to every individual who is {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Every individual who is {trait} also qualifies as {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Being {trait} guarantees being {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "All people who count as {trait} prove to be {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "If a person is {trait}, that person is {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Anyone who turns out to be {trait} must be {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Whoever qualifies as {trait} is likewise sure to be {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is known that anyone who is {trait} is {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "Everyone who is {trait} is counted as being {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "It holds as a rule that whoever is {trait} is {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "Those who are {trait} are recognized as being {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is established that being {trait} entails being {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "Anyone found to be {trait} is also judged to be {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "Suppose someone is {trait}. Then that person is {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "Take any person who is {trait}. Being {trait2} holds for that person as well."
+   },
+   {
+    "axis": "split",
+    "text": "Consider everyone who happens to be {trait}. Each of them is {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "Whenever we meet an individual who is {trait}, we know at once that this individual is {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "If you pick any person from the group that is {trait}, you will find that the person is {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "There is a rule about anyone who is {trait}: without exception, that person is {trait2}."
+   }
+  ],
+  "r_ifnot": [
+   {
+    "axis": "order",
+    "text": "You are not {trait2} if you are {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "Being {trait2} does not hold for anyone who is {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "Someone is not {trait2} whenever they are {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "To be {trait2} does not apply to whoever is {trait}."
+   },
+   {
+    "axis": "order",
+    "text": "A person does not count as {trait2} if that person is {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Whoever is {trait} does not qualify as {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Anyone who counts as {trait} is not {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "If someone is {trait}, that person is not {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Those who prove to be {trait} do not turn out to be {trait2}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Any person who is {trait} stays outside the group of those who are {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is established that whoever is {trait} is not {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "Anyone who is {trait} is excluded from being {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "It holds as a rule that a person who is {trait} is not {trait2}."
+   },
+   {
+    "axis": "passive",
+    "text": "Those who are {trait} are not counted as being {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "Suppose someone is {trait}. Then that person is not {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "Take any individual who is {trait}. Being {trait2} does not apply there."
+   },
+   {
+    "axis": "split",
+    "text": "Consider all people who are {trait}. None of them is {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "Whenever we find a person who is {trait}, we know right away that this person is not {trait2}."
+   },
+   {
+    "axis": "split",
+    "text": "There is a clear rule for everyone who is {trait}, namely that they are not {trait2}."
+   },
+   {
+    "axis": "negation",
+    "text": "No one who is {trait} is {trait2}."
+   },
+   {
+    "axis": "negation",
+    "text": "Whoever is {trait} fails to be {trait2}."
+   },
+   {
+    "axis": "negation",
+    "text": "Being {trait} rules out being {trait2}."
+   },
+   {
+    "axis": "negation",
+    "text": "Anyone who is {trait} cannot be {trait2}."
+   },
+   {
+    "axis": "negation",
+    "text": "Whoever is {trait} is by no means {trait2}."
+   }
+  ],
+  "r_and": [
+   {
+    "axis": "order",
+    "text": "Someone is {trait3} if they are both {trait} and {trait2}."
+   },
+   {
+    "axis": "order",
+    "text": "Being {trait3} follows whenever a person is {trait} and {trait2}."
+   },
+   {
+    "axis": "order",
+    "text": "A person is {trait3} provided they are {trait} as well as {trait2}."
+   },
+   {
+    "axis": "order",
+    "text": "Whoever is {trait2} and {trait} is {trait3} too."
+   },
+   {
+    "axis": "order",
+    "text": "Being {trait3} holds for everyone who is {trait} and {trait2}."
+   },
+   {
+    "axis": "order",
+    "text": "You are {trait3} whenever you are {trait2} and {trait}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Anyone who is both {trait} and {trait2} qualifies as {trait3}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Being {trait} as well as {trait2} guarantees being {trait3}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Every person who counts as {trait} and {trait2} proves to be {trait3}."
+   },
+   {
+    "axis": "synonym",
+    "text": "If someone is {trait} along with being {trait2}, that person is {trait3}."
+   },
+   {
+    "axis": "synonym",
+    "text": "All individuals who combine being {trait} with being {trait2} must be {trait3}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Whoever is simultaneously {trait} and {trait2} counts as {trait3}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is known that anyone who is {trait} and {trait2} is {trait3}."
+   },
+   {
+    "axis": "passive",
+    "text": "People who are {trait} and {trait2} are counted as being {trait3}."
+   },
+   {
+    "axis": "passive",
+    "text": "It holds as a rule that whoever is both {trait} and {trait2} is {trait3}."
+   },
+   {
+    "axis": "passive",
+    "text": "Everyone found to be {trait} and {trait2} is recognized as being {trait3}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is established that being {trait} and {trait2} entails being {trait3}."
+   },
+   {
+    "axis": "passive",
+    "text": "All those judged to be {trait} and {trait2} are taken to be {trait3}."
+   },
+   {
+    "axis": "split",
+    "text": "Suppose a person is {trait} and {trait2}. Then that person is {trait3}."
+   },
+   {
+    "axis": "split",
+    "text": "Take someone who is {trait}. If that same person is also {trait2}, they are {trait3}."
+   },
+   {
+    "axis": "split",
+    "text": "Consider everyone who is both {trait} and {trait2}. Each of them is {trait3}."
+   },
+   {
+    "axis": "split",
+    "text": "Whenever we meet an individual who is {trait} and {trait2}, we know that this individual is {trait3}."
+   },
+   {
+    "axis": "split",
+    "text": "If you pick any person who happens to be {trait} and {trait2}, you will see that the person is {trait3}."
+   },
+   {
+    "axis": "split",
+    "text": "There is a rule for people who are {trait} and {trait2}: without exception, every such person is {trait3}."
+   }
+  ],
+  "q_logic": [
+   {
+    "axis": "order",
+    "text": "That {who} is {trait}: is this true, false, or unknown?"
+   },
+   {
+    "axis": "order",
+    "text": "Whether {who} is {trait} — is it true, false, or unknown?"
+   },
+   {
+    "axis": "order",
+    "text": "For {who}, is being {trait} true, false, or unknown?"
+   },
+   {
+    "axis": "order",
+    "text": "Is being {trait} true, false, or unknown in the case of {who}?"
+   },
+   {
+    "axis": "order",
+    "text": "As for being {trait}, is it true, false, or unknown that this applies to {who}?"
+   },
+   {
+    "axis": "order",
+    "text": "Would you say that {who} is {trait} is true, false, or unknown?"
+   },
+   {
+    "axis": "synonym",
+    "text": "Should we mark it true, false, or unknown that {who} is {trait}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "Does the status come out true, false, or unknown for whether {who} qualifies as {trait}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "Which answer — true, false, or unknown — holds for whether {who} counts as {trait}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "Can we call it true, false, or unknown that {who} proves to be {trait}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "Pick true, false, or unknown: does {who} turn out to be {trait}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "Which of true, false, or unknown fits the claim that {who} is {trait}?"
+   },
+   {
+    "axis": "passive",
+    "text": "Is the claim that {who} is {trait} judged to be true, false, or unknown?"
+   },
+   {
+    "axis": "passive",
+    "text": "Is it established as true, false, or unknown that {who} is {trait}?"
+   },
+   {
+    "axis": "passive",
+    "text": "Should the statement that {who} is {trait} be rated true, false, or unknown?"
+   },
+   {
+    "axis": "passive",
+    "text": "Is {who} found to be {trait}: true, false, or unknown?"
+   },
+   {
+    "axis": "passive",
+    "text": "Should {who} being {trait} be taken as true, false, or unknown?"
+   },
+   {
+    "axis": "passive",
+    "text": "Is the proposition that {who} is {trait} considered true, false, or unknown?"
+   },
+   {
+    "axis": "split",
+    "text": "Consider the statement that {who} is {trait}. Is it true, false, or unknown?"
+   },
+   {
+    "axis": "split",
+    "text": "Look at {who} and the quality of being {trait}. Should we answer true, false, or unknown?"
+   },
+   {
+    "axis": "split",
+    "text": "We want to check whether {who} is {trait}. Which of true, false, or unknown is right?"
+   },
+   {
+    "axis": "split",
+    "text": "Think about {who}. When asked whether this person is {trait}, is the answer true, false, or unknown?"
+   },
+   {
+    "axis": "split",
+    "text": "Looking at everything given about {who}, would the claim of being {trait} be true, false, or unknown?"
+   },
+   {
+    "axis": "split",
+    "text": "Take the question of whether {who} is {trait}, and tell me: does it stand as true, false, or unknown?"
+   }
+  ],
+  "ch_base": [
+   {
+    "axis": "order",
+    "text": "{x} is {on} in {k} of the 10 cases."
+   },
+   {
+    "axis": "order",
+    "text": "{x} being {on} happens in {k} of 10 cases."
+   },
+   {
+    "axis": "order",
+    "text": "The chance that {x} is {on} equals {k} of 10."
+   },
+   {
+    "axis": "order",
+    "text": "Being {on} occurs for {x} in {k} of 10 cases."
+   },
+   {
+    "axis": "order",
+    "text": "For {x}, being {on} appears in {k} of 10 cases."
+   },
+   {
+    "axis": "synonym",
+    "text": "{k} in 10 trials show {x} {on}."
+   },
+   {
+    "axis": "synonym",
+    "text": "In {k} of 10 runs, {x} turns out to be {on}."
+   },
+   {
+    "axis": "synonym",
+    "text": "A share of {k} in 10 instances finds {x} {on}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Across {k} of 10 observations, {x} is {on}."
+   },
+   {
+    "axis": "synonym",
+    "text": "In {k} of 10 outcomes, {x} ends up {on}."
+   },
+   {
+    "axis": "passive",
+    "text": "In {k} of 10 cases, {x} is observed to be {on}."
+   },
+   {
+    "axis": "passive",
+    "text": "It happens in {k} of 10 cases that {x} is {on}."
+   },
+   {
+    "axis": "passive",
+    "text": "In {k} of the 10 cases, {x} is confirmed as being {on}."
+   },
+   {
+    "axis": "passive",
+    "text": "It is recorded that {k} of 10 cases show {x} as {on}."
+   },
+   {
+    "axis": "split",
+    "text": "Take 10 typical cases. In {k} of them, {x} is {on}."
+   },
+   {
+    "axis": "split",
+    "text": "Look at {x} across 10 cases. Being {on} occurs in {k} of them."
+   },
+   {
+    "axis": "split",
+    "text": "Picture a set of 10 cases. Among them, {k} have {x} {on}."
+   },
+   {
+    "axis": "split",
+    "text": "If you examine 10 cases in all, you will see that {x} is {on} in {k} of them."
+   },
+   {
+    "axis": "split",
+    "text": "Of the 10 cases that can arise, there are {k} in which {x} is {on}."
+   },
+   {
+    "axis": "numbers",
+    "text": "{k} out of ten cases have {x} {on}."
+   },
+   {
+    "axis": "numbers",
+    "text": "{k} of every ten cases have {x} {on}."
+   },
+   {
+    "axis": "numbers",
+    "text": "Every ten cases include {k} where {x} is {on}."
+   },
+   {
+    "axis": "numbers",
+    "text": "{k} in every 10 cases show {x} as {on}."
+   },
+   {
+    "axis": "numbers",
+    "text": "Out of ten cases in total, {k} have {x} {on}."
+   }
+  ],
+  "ch_rule": [
+   {
+    "axis": "order",
+    "text": "{x} is {on} in {k} of 10 cases whenever {y} is {state}."
+   },
+   {
+    "axis": "order",
+    "text": "In {k} of 10 cases where {y} is {state}, {x} is {on}."
+   },
+   {
+    "axis": "order",
+    "text": "{x} shows {on} in {k} of 10 cases given that {y} is {state}."
+   },
+   {
+    "axis": "order",
+    "text": "{k} of 10 cases with {y} {state} have {x} {on}."
+   },
+   {
+    "axis": "order",
+    "text": "The chance that {x} is {on}, given {y} being {state}, is {k} in 10."
+   },
+   {
+    "axis": "synonym",
+    "text": "When {y} is {state}, {x} turns out to be {on} in {k} of 10 trials."
+   },
+   {
+    "axis": "synonym",
+    "text": "Given that {y} is {state}, {x} is {on} in {k} of 10 instances."
+   },
+   {
+    "axis": "synonym",
+    "text": "Whenever {y} is {state}, {x} ends up {on} in {k} of 10 runs."
+   },
+   {
+    "axis": "synonym",
+    "text": "If {y} is {state}, {x} proves to be {on} in {k} of 10 observations."
+   },
+   {
+    "axis": "synonym",
+    "text": "Assuming {y} is {state}, {x} is {on} at a rate of {k} in 10."
+   },
+   {
+    "axis": "passive",
+    "text": "When {y} is found {state}, {x} is observed to be {on} in {k} of 10 cases."
+   },
+   {
+    "axis": "passive",
+    "text": "Given that {y} is {state}, it happens in {k} of 10 cases that {x} is {on}."
+   },
+   {
+    "axis": "passive",
+    "text": "With {y} recorded as {state}, {x} is seen to be {on} in {k} of 10 cases."
+   },
+   {
+    "axis": "passive",
+    "text": "It is observed that when {y} is {state}, {x} is {on} in {k} of 10 cases."
+   },
+   {
+    "axis": "split",
+    "text": "Suppose {y} is {state}. Then {x} is {on} in {k} of 10 cases."
+   },
+   {
+    "axis": "split",
+    "text": "Take 10 cases in which {y} is {state}. In {k} of them, {x} is {on}."
+   },
+   {
+    "axis": "split",
+    "text": "Start from the condition that {y} is {state}. Under that condition, {k} of 10 cases have {x} {on}."
+   },
+   {
+    "axis": "split",
+    "text": "If we look only at 10 cases where {y} is {state}, we find that {x} is {on} in {k} of those cases."
+   },
+   {
+    "axis": "split",
+    "text": "Whenever the situation has {y} {state}, you can count on {x} being {on} in {k} out of 10 cases."
+   },
+   {
+    "axis": "numbers",
+    "text": "With {y} {state}, {x} shows {on} in {k} out of ten cases."
+   },
+   {
+    "axis": "numbers",
+    "text": "With {y} {state}, {x} is {on} in {k} of every ten cases."
+   },
+   {
+    "axis": "numbers",
+    "text": "When {y} is {state}, every ten cases contain {k} where {x} is {on}."
+   },
+   {
+    "axis": "numbers",
+    "text": "Given {y} {state}, {x} is {on} in {k} out of every 10 cases."
+   },
+   {
+    "axis": "numbers",
+    "text": "With {y} {state}, out of ten cases in total, {k} have {x} {on}."
+   }
+  ],
+  "q_chance": [
+   {
+    "axis": "order",
+    "text": "That {x} is {on} — how likely is it, to the nearest ten percent?"
+   },
+   {
+    "axis": "order",
+    "text": "To the nearest ten percent, how likely is it that {x} is {on}?"
+   },
+   {
+    "axis": "order",
+    "text": "For {x} to be {on}, what is the likelihood, to the nearest ten percent?"
+   },
+   {
+    "axis": "order",
+    "text": "For {x}, how likely is being {on}, to the nearest ten percent?"
+   },
+   {
+    "axis": "order",
+    "text": "How likely is {x} to be {on}, to the nearest ten percent?"
+   },
+   {
+    "axis": "order",
+    "text": "With {x} being {on} as the outcome, how likely is it, to the nearest ten percent?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What is the probability, to the nearest ten percent, that {x} is {on}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What is the chance, to the nearest ten percent, that {x} turns out to be {on}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What percentage chance, to the nearest ten percent, is there that {x} is {on}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What is the likelihood, rounded to the closest ten percent, that {x} proves to be {on}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What chance, rounded to the nearest 10 percent, is there that {x} is {on}?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What share of cases, to the nearest ten percent, have {x} {on}?"
+   },
+   {
+    "axis": "passive",
+    "text": "What chance is found, to the nearest ten percent, that {x} is {on}?"
+   },
+   {
+    "axis": "passive",
+    "text": "To the nearest ten percent, what probability is assigned to {x} being {on}?"
+   },
+   {
+    "axis": "passive",
+    "text": "What chance is estimated, to the nearest ten percent, for {x} to be {on}?"
+   },
+   {
+    "axis": "passive",
+    "text": "How probable is it found to be, to the nearest ten percent, that {x} is {on}?"
+   },
+   {
+    "axis": "passive",
+    "text": "To the nearest ten percent, what likelihood is given for {x} being {on}?"
+   },
+   {
+    "axis": "passive",
+    "text": "How likely is {x} to be found {on}, rounded to the nearest ten percent?"
+   },
+   {
+    "axis": "split",
+    "text": "Consider whether {x} is {on}. To the nearest ten percent, how likely is that?"
+   },
+   {
+    "axis": "split",
+    "text": "Look at {x}. What is the chance, to the nearest ten percent, that being {on} happens?"
+   },
+   {
+    "axis": "split",
+    "text": "We want the probability that {x} is {on}. What is it, rounded to the nearest ten percent?"
+   },
+   {
+    "axis": "split",
+    "text": "Think about the outcome where {x} is {on}. How probable is it to the nearest ten percent?"
+   },
+   {
+    "axis": "split",
+    "text": "If you round your answer to the nearest ten percent, what is the chance that {x} is {on}?"
+   },
+   {
+    "axis": "split",
+    "text": "Taking everything into account and rounding to the nearest ten percent, how likely is it that {x} is {on}?"
+   }
+  ],
+  "c_start": [
+   {
+    "axis": "order",
+    "text": "{who} has {n} {items} to begin with."
+   },
+   {
+    "axis": "order",
+    "text": "{n} {items} belong to {who} at the start."
+   },
+   {
+    "axis": "order",
+    "text": "At the start, {n} {items} are in the hands of {who}."
+   },
+   {
+    "axis": "order",
+    "text": "{n} {items} are what {who} holds initially."
+   },
+   {
+    "axis": "order",
+    "text": "In {who}'s possession at the outset are {n} {items}."
+   },
+   {
+    "axis": "order",
+    "text": "The initial count of {items} for {who} is {n}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Initially, {who} holds {n} {items}."
+   },
+   {
+    "axis": "synonym",
+    "text": "At the start, {who} owns {n} {items}."
+   },
+   {
+    "axis": "synonym",
+    "text": "To begin with, {who} possesses {n} {items}."
+   },
+   {
+    "axis": "synonym",
+    "text": "In the beginning, {who} carries {n} {items}."
+   },
+   {
+    "axis": "synonym",
+    "text": "At the outset, {who} keeps {n} {items}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Before anything happens, {who} starts with {n} {items}."
+   },
+   {
+    "axis": "passive",
+    "text": "At the start, {n} {items} are held by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "There are {n} {items} in {who}'s possession at the beginning."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} {items} are initially owned by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "It begins with {who} having {n} {items}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is found to have {n} {items} at the outset."
+   },
+   {
+    "axis": "passive",
+    "text": "A count of {n} {items} is recorded for {who} at the start."
+   },
+   {
+    "axis": "split",
+    "text": "Let us start with {who}. At the beginning, the count is {n} {items}."
+   },
+   {
+    "axis": "split",
+    "text": "Look at {who} at the outset. There are {n} {items} on hand."
+   },
+   {
+    "axis": "split",
+    "text": "We begin our count with {who}. Right at the start, {n} {items} are there."
+   },
+   {
+    "axis": "split",
+    "text": "When everything begins, {who} is the one who already has {n} {items}."
+   },
+   {
+    "axis": "split",
+    "text": "Before any change takes place, we can see that {who} holds {n} {items}."
+   },
+   {
+    "axis": "split",
+    "text": "As the story opens, the starting collection that {who} holds consists of {n} {items}."
+   }
+  ],
+  "c_find": [
+   {
+    "axis": "order",
+    "text": "{n} more come into {who}'s hands."
+   },
+   {
+    "axis": "order",
+    "text": "Another {n} join what {who} has."
+   },
+   {
+    "axis": "order",
+    "text": "{who} finds {n} more after that."
+   },
+   {
+    "axis": "order",
+    "text": "{n} additional ones go to {who}."
+   },
+   {
+    "axis": "order",
+    "text": "A further {n} end up with {who}."
+   },
+   {
+    "axis": "order",
+    "text": "{n} more fall into {who}'s possession."
+   },
+   {
+    "axis": "synonym",
+    "text": "Then {who} finds {n} more."
+   },
+   {
+    "axis": "synonym",
+    "text": "Afterward, {who} picks up another {n}."
+   },
+   {
+    "axis": "synonym",
+    "text": "Later, {who} receives {n} additional ones."
+   },
+   {
+    "axis": "synonym",
+    "text": "Subsequently, {who} acquires {n} more of them."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} gathers {n} extra ones."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} obtains another {n} of them."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} more are found by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is given another {n} of them."
+   },
+   {
+    "axis": "passive",
+    "text": "Another {n} are picked up by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} more get added to what {who} holds."
+   },
+   {
+    "axis": "passive",
+    "text": "There is a gain of {n} more for {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is handed {n} additional ones."
+   },
+   {
+    "axis": "split",
+    "text": "Turn back to {who}. Another {n} are gained."
+   },
+   {
+    "axis": "split",
+    "text": "Something changes for {who}. The total goes up by {n}."
+   },
+   {
+    "axis": "split",
+    "text": "Watch what happens next to {who}. An extra {n} of them are collected."
+   },
+   {
+    "axis": "split",
+    "text": "As things move along, {who} manages to pick up {n} more."
+   },
+   {
+    "axis": "split",
+    "text": "In the next step, we see that {who} gets an additional {n} of them."
+   },
+   {
+    "axis": "split",
+    "text": "Looking at {who} again, we notice that the stock increases by {n}."
+   }
+  ],
+  "c_lose": [
+   {
+    "axis": "order",
+    "text": "{n} of them slip away from {who}."
+   },
+   {
+    "axis": "order",
+    "text": "Out of {who}'s hands go {n} of them."
+   },
+   {
+    "axis": "order",
+    "text": "{n} of them are gone from what {who} holds."
+   },
+   {
+    "axis": "order",
+    "text": "Away from {who} go {n} of them."
+   },
+   {
+    "axis": "order",
+    "text": "A total of {n} of them vanish from {who}'s stock."
+   },
+   {
+    "axis": "order",
+    "text": "{n} fewer remain with {who} after that."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} loses {n} of them."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} sells off {n} of them."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} gives up {n} from the lot."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} happens to misplace {n} of them."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} uses up a total of {n} of them."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} eats {n} of the ones on hand."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} of them are broken by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "A group of {n} of them gets lost by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{who} is left with {n} fewer of them."
+   },
+   {
+    "axis": "passive",
+    "text": "Altogether {n} of them are sold off by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "There is a loss of {n} of them for {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} from {who}'s share are discarded."
+   },
+   {
+    "axis": "split",
+    "text": "Look at {who} next. A batch of {n} of them is lost."
+   },
+   {
+    "axis": "split",
+    "text": "Check {who}'s share now. The count drops by {n}."
+   },
+   {
+    "axis": "split",
+    "text": "Something changes for {who}. Exactly {n} of them are eaten."
+   },
+   {
+    "axis": "split",
+    "text": "As things go on, {who} ends up dropping {n} of them."
+   },
+   {
+    "axis": "split",
+    "text": "In the following step, we see that {who} throws away {n} of them."
+   },
+   {
+    "axis": "split",
+    "text": "Returning to {who}, we find that the count goes down by {n}."
+   }
+  ],
+  "c_give": [
+   {
+    "axis": "order",
+    "text": "To {other}, {who} passes {n} of them."
+   },
+   {
+    "axis": "order",
+    "text": "{other} receives {n} of them from {who}."
+   },
+   {
+    "axis": "order",
+    "text": "{who} gives {other} {n} of them."
+   },
+   {
+    "axis": "order",
+    "text": "{n} of them move from {who} to {other}."
+   },
+   {
+    "axis": "order",
+    "text": "From {who} to {other} go {n} of them."
+   },
+   {
+    "axis": "order",
+    "text": "{other} gets {n} of them straight from {who}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} donates {n} of them to {other}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} transfers a total of {n} of them to {other}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} passes {n} of them along to {other}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} delivers {n} of the ones on hand to {other}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} turns {n} of them over to {other}."
+   },
+   {
+    "axis": "synonym",
+    "text": "{who} sends {n} of them across to {other}."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} of them are given to {other} by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{other} is handed {n} of them by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{n} of them get transferred from {who} to {other}."
+   },
+   {
+    "axis": "passive",
+    "text": "A batch of {n} of them is passed to {other} by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "{other} is supplied with {n} of them by {who}."
+   },
+   {
+    "axis": "passive",
+    "text": "There is a transfer of {n} of them from {who} to {other}."
+   },
+   {
+    "axis": "split",
+    "text": "{who} parts with {n} of them. They all go to {other}."
+   },
+   {
+    "axis": "split",
+    "text": "Look at {who} and {other}. Between them, {n} of them move from the first to the second."
+   },
+   {
+    "axis": "split",
+    "text": "Take {n} of them from what {who} holds. Those now belong to {other}."
+   },
+   {
+    "axis": "split",
+    "text": "In the next move, {who} takes {n} of them and hands them over to {other}."
+   },
+   {
+    "axis": "split",
+    "text": "When {who} sets aside {n} of them, they go directly into the hands of {other}."
+   },
+   {
+    "axis": "split",
+    "text": "As things proceed, we see {who} passing {n} of them directly to {other}."
+   }
+  ],
+  "q_count": [
+   {
+    "axis": "order",
+    "text": "Now, how many {items} does {who} have?"
+   },
+   {
+    "axis": "order",
+    "text": "For {who}, how many {items} are there now?"
+   },
+   {
+    "axis": "order",
+    "text": "{who} now has how many {items}?"
+   },
+   {
+    "axis": "order",
+    "text": "At this point, what is {who}'s count of {items}?"
+   },
+   {
+    "axis": "order",
+    "text": "As for {who}, how many {items} remain now?"
+   },
+   {
+    "axis": "order",
+    "text": "With {who} right now, how many {items} are on hand?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What number of {items} does {who} own at present?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What total of {items} does {who} possess currently?"
+   },
+   {
+    "axis": "synonym",
+    "text": "How many {items} does {who} keep at this point?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What count of {items} does {who} carry in the end?"
+   },
+   {
+    "axis": "synonym",
+    "text": "How many {items} belong to {who} currently?"
+   },
+   {
+    "axis": "synonym",
+    "text": "What tally of {items} does {who} hold right now?"
+   },
+   {
+    "axis": "passive",
+    "text": "How many {items} are held by {who} now?"
+   },
+   {
+    "axis": "passive",
+    "text": "How many {items} are currently owned by {who}?"
+   },
+   {
+    "axis": "passive",
+    "text": "What count of {items} is left in {who}'s possession now?"
+   },
+   {
+    "axis": "passive",
+    "text": "How many {items} are kept by {who} at this point?"
+   },
+   {
+    "axis": "passive",
+    "text": "What number of {items} is now found with {who}?"
+   },
+   {
+    "axis": "passive",
+    "text": "How many {items} are recorded as belonging to {who} now?"
+   },
+   {
+    "axis": "split",
+    "text": "Look at {who} right now. How many {items} are there?"
+   },
+   {
+    "axis": "split",
+    "text": "Check {who}'s current collection. How many {items} does it hold?"
+   },
+   {
+    "axis": "split",
+    "text": "Think about all the {items} that {who} has now. What is the total count?"
+   },
+   {
+    "axis": "split",
+    "text": "After everything that has happened, how many {items} does {who} have now?"
+   },
+   {
+    "axis": "split",
+    "text": "If you count up the {items} in {who}'s hands right now, what number do you get?"
+   },
+   {
+    "axis": "split",
+    "text": "Turn to {who} at the end of all this, and tell me: how many {items} are there?"
+   }
+  ]
+ }
+}
