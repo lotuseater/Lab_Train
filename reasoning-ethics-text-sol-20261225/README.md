@@ -11,7 +11,7 @@ is read back with the writer's inverse (`labnn/reasoning/ethics_wordings.h`) to 
 before it is written.
 
 Splits, per language (`data/uk`, `data/en`):
-- `train`: training kinds, taught sentences (11,960 rows).
+- `train`: training kinds, taught sentences (19,968 rows).
 - `dev`: the same kinds, another seed, taught sentences (1,040).
 - `held`: kinds never in training (combo_three, combo_four, no_permissible_act, consent_scoped), taught sentences (1,024).
 - `words`: the training kinds with the writer's held sentences, never in training (1,040): reading new wording.
