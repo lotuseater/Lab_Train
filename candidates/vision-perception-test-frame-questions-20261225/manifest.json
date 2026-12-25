@@ -13,28 +13,29 @@
  },
  "files": {
   "train.jsonl": {
-   "sha256": "6c5e65ae518926a6f99a4531a5a3b6abcb0cc8a8421e600980552e4c515ba0b5",
-   "rows": 2980,
+   "sha256": "2947b63694acbe5aeb81d4d077c4d317572075e7099e2905185f761081d405a7",
+   "rows": 2654,
    "videos": 240,
    "kinds": {
-    "left_of": 954,
-    "count": 710,
-    "moved_most": 312,
-    "in_line": 690,
-    "gone": 314
+    "left_of": 950,
+    "count": 676,
+    "gone": 254,
+    "in_line": 526,
+    "moved_most": 248
    }
   },
   "valid.jsonl": {
-   "sha256": "144ed844ede3fadadb7b18000f48f75cba6d9b6fc694c49aad82d99f8ec9b424",
-   "rows": 2073,
-   "videos": 60,
+   "sha256": "b8e0421cb7c0350a637e1832faef40b94636c0bcdb1221a18006ef96da9b78b9",
+   "rows": 1882,
+   "videos": 59,
    "kinds": {
-    "left_of": 708,
-    "gone": 181,
-    "in_line": 526,
-    "count": 528,
-    "moved_most": 130
+    "left_of": 696,
+    "gone": 152,
+    "in_line": 402,
+    "count": 510,
+    "moved_most": 122
    }
   }
- }
+ },
+ "off_limits": "no question or scene object is a person, a body part, or anything that may be worn (is_off_limits_label in labnn/vision_track_questions.h: garments, shoes and worn accessories are left out even when they only lie on a table, since the label cannot tell)"
 }

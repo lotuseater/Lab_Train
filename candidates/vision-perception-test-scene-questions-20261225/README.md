@@ -9,9 +9,9 @@ Benchmarks, arXiv 2305.13786). The annotations are licensed **CC BY 4.0**
 al., 2023. Source: https://github.com/google-deepmind/perception_test.
 
 ## What is here
-- `train.jsonl`: 20,731 rows from all 2,184 videos of the train split.
-- `valid.jsonl`: 9,426 rows from every 6th video (in name order) of the validation split (984 videos).
-- `train_in_line.jsonl` (6,830 rows) and `valid_in_line.jsonl` (3,132 rows, the same validation videos): the
+- `train.jsonl`: 18,851 rows from 2,181 of the 2,184 videos of the train split.
+- `valid.jsonl`: 8,547 rows from every 6th video (in name order) of the validation split (983 videos).
+- `train_in_line.jsonl` (5,430 rows) and `valid_in_line.jsonl` (2,570 rows, the same validation videos): the
   higher-order kind `in_line` ("At second S, are the A, the B and the C roughly in a line?"), built with `--in-line`
   from the same videos. Each question's twin is another triple of the same video with exactly the same pairwise
   summary (x and y ranks, every gap at least .05) and the other answer, so any rule built on pairwise relations scores
@@ -28,8 +28,11 @@ twin asks which moved least), `gone` (which of three objects of a second is not 
 named by its label only where the label is unique in the frames the question looks at.
 
 ## People
-No question asks about a person, a person's body part or what a person wears (`is_person_label`: first word person,
-people or human, or last word a body part or person word, such as person-dress, right-hand, leg). Such objects are
+No question asks about a person, a person's body part or anything that may be worn (`is_off_limits_label`: first word
+person, people or human, or last word a body part or person word, such as person-dress, right-hand, leg; or a garment,
+shoe or worn accessory, such as tshirt, pants, shorts, shoe, a whole-label cap, hat or watch). Perception Test labels a
+person's t-shirt or shorts as objects beside garments that are only handled, and the label cannot tell them apart, so
+every garment is left out (25 Dec 11:10 UTC rebuild; the first build kept them). Such objects are
 also left out of `scene`. There are no track ids in `scene` and nothing about anyone's appearance.
 
 ## How it was made
@@ -40,4 +43,4 @@ also left out of `scene`. There are no track ids in `scene` and nothing about an
    second by tens of ms), each track once.
 
 ## Blind baselines (the most frequent answer of a kind in train, scored on valid)
-left_of .50, count .49, moved_most .33, gone .35 by option position; in_line .50.
+left_of .50, count .49, moved_most .34, gone .34 by option position; in_line .50.
