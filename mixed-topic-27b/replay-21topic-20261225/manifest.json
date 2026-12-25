@@ -1,0 +1,37 @@
+{
+ "rows": 96507,
+ "by_topic": {
+  "analysis": 1123,
+  "concise": 1712,
+  "cpp": 4133,
+  "drone-navigation": 1972,
+  "english-evidence": 1056,
+  "flight-simulation": 1898,
+  "logic": 21801,
+  "machine-learning": 1598,
+  "mathematics": 4434,
+  "physics": 2804,
+  "planning": 1102,
+  "practical-pc": 1614,
+  "probability": 13378,
+  "python": 1578,
+  "recall": 1073,
+  "software-engineering": 2998,
+  "spatial": 5852,
+  "tool-use": 1239,
+  "ukrainian": 25142
+ },
+ "by_language": {
+  "uk": 43904,
+  "en": 52603
+ },
+ "sha256": {
+  "train.jsonl": "bebf66a5134207b19c7a6d1ff59a7c48f4a2753c37464a7a343545d6a74e9725",
+  "train.jsonl.gz": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24"
+ },
+ "from": {
+  "train.jsonl": "cf9ee29f2a29899487098c9d8d699ddf37314544fbdd224fab29b9c8f2bac38f",
+  "commit": "5e62761",
+  "builder": "mixed-topic-27b/candidates/refined-20261220/reviewed.py"
+ }
+}
