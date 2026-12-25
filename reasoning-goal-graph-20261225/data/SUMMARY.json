@@ -1,0 +1,72 @@
+{
+ "dev": {
+  "audit": {
+   "greedy": {
+    "pairs_both_right": 0.1955128205128205,
+    "rows_right": 0.35496794871794873
+   },
+   "no_benefit": {
+    "pairs_both_right": 0.5544871794871795,
+    "rows_right": 0.7291666666666666
+   },
+   "no_mask": {
+    "pairs_both_right": 0.5897435897435898,
+    "rows_right": 0.7339743589743589
+   }
+  },
+  "rows": {
+   "cost": 312,
+   "join": 312,
+   "mask": 312,
+   "pair": 312
+  }
+ },
+ "held": {
+  "audit": {
+   "greedy": {
+    "pairs_both_right": 0.096,
+    "rows_right": 0.2405
+   },
+   "no_benefit": {
+    "pairs_both_right": 0.37,
+    "rows_right": 0.6135
+   },
+   "no_mask": {
+    "pairs_both_right": 0.431,
+    "rows_right": 0.66
+   }
+  },
+  "rows": {
+   "deep": 1000,
+   "triple": 1000
+  }
+ },
+ "settings": {
+  "author": "program:labnn/reasoning/goal_groups.h",
+  "groups": 5000,
+  "held_groups": 1000,
+  "seed": 0
+ },
+ "train": {
+  "audit": {
+   "greedy": {
+    "pairs_both_right": 0.1986,
+    "rows_right": 0.3577
+   },
+   "no_benefit": {
+    "pairs_both_right": 0.549,
+    "rows_right": 0.7246
+   },
+   "no_mask": {
+    "pairs_both_right": 0.5842,
+    "rows_right": 0.7186
+   }
+  },
+  "rows": {
+   "cost": 2500,
+   "join": 2500,
+   "mask": 2500,
+   "pair": 2500
+  }
+ }
+}

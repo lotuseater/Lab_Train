@@ -1,0 +1,45 @@
+{
+ "bank": "reasoning-goal-graph-20261225",
+ "lab_commit": "c37aa9d4987ed30e51d9699e9a754dcc0aa0ef67",
+ "writer": "program:labnn/reasoning/goal_groups.h",
+ "command": "build_goal_bank --out DIR --groups 5000 --held-groups 1000 --seed 0",
+ "sources": {
+  "tools/lab-nn/include/labnn/reasoning/goal_groups.h": "e1ef3e21f5aca9e41bd9416fe66442f22e241964233e3636b9852a8fa8adb486",
+  "tools/lab-nn/include/labnn/reasoning/goal_graph.h": "b167ddef4c3934aa1a1a11b0131cd145657b689a3489b244aada367c3253ee27",
+  "tools/lab-nn/include/labnn/reasoning/plan_interaction.h": "3085cf0a59143ac1a6e1971ece08a187dbc575cf2817e17c91d38ce85a4d8602",
+  "tools/lab-nn/tests/build_goal_bank.cpp": "13f945716364207a0704bad6c489b79171592263ecd7a873fde21ca07a56702d"
+ },
+ "files": {
+  "train": {
+   "file": "data/train.jsonl.gz",
+   "rows": 10000,
+   "sha256_uncompressed": "24f220f0ae8a65fdb4688a164dce2eae00529c002a999a9cbe2bbb18f9b12c62",
+   "by_kind": {
+    "mask": 2500,
+    "pair": 2500,
+    "join": 2500,
+    "cost": 2500
+   }
+  },
+  "dev": {
+   "file": "data/dev.jsonl.gz",
+   "rows": 1248,
+   "sha256_uncompressed": "8b782141345ebc53cd0dd8c6f3829d9b600eff6a5d5b5ee9f446d4daf5f9db76",
+   "by_kind": {
+    "mask": 312,
+    "pair": 312,
+    "join": 312,
+    "cost": 312
+   }
+  },
+  "held": {
+   "file": "data/held.jsonl.gz",
+   "rows": 2000,
+   "sha256_uncompressed": "a5fe3de10ed535ffd3de63e2deac7a53e3b52605c69e81a5a6651e839dc2b93a",
+   "by_kind": {
+    "triple": 1000,
+    "deep": 1000
+   }
+  }
+ }
+}
