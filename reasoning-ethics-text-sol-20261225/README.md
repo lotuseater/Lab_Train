@@ -3,8 +3,8 @@
 The same ethics situations as `reasoning-ethics-text-20261225` (records, engine verdicts, sentence-to-edge alignment,
 the same kinds and held kinds), written in the sentences of a named writer who is not Claude: Sol's eth_* wordings
 (`writer: model:gpt-6.2-sol`, Lab `results/values-27b-1225/wordings.json`, PR 2208), in Ukrainian and English. It
-replaces the older bank for training: that bank's templates were written in Claude sessions and are barred by the
-Lab's data rule. Every row names its author.
+replaces the older bank because Sol's wordings are better (audited, 354 sentences corrected) and more varied. Every
+row names its author.
 
 Built by the Lab's `build_ethics_text_bank --wordings` (command, commit and source hashes in MANIFEST.json). Every row
 is read back with the writer's inverse (`labnn/reasoning/ethics_wordings.h`) to a record the engine judges the same
