@@ -28,6 +28,8 @@ targets for a specialist's input glue, and the C++ exact engine answers all 20,7
 
 ## Current multitopic candidate · 20 December 2026
 
+For general replay in a lab-native run use [replay-21topic-20261225](mixed-topic-27b/replay-21topic-20261225/README.md): the selection below as one file, without values and politics.
+
 Use the [reviewed 21-topic export](mixed-topic-27b/candidates/refined-20261220/REVIEWED.md)
 for new comparisons. It includes the [previous selection](mixed-topic-27b/candidates/refined-20261220/EXTENDED.md),
 18,472 revisions and 2,640 additional training prompts. The
