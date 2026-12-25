@@ -11,6 +11,11 @@ al., 2023. Source: https://github.com/google-deepmind/perception_test.
 ## What is here
 - `train.jsonl`: 20,731 rows from all 2,184 videos of the train split.
 - `valid.jsonl`: 9,426 rows from every 6th video (in name order) of the validation split (984 videos).
+- `train_in_line.jsonl` (6,830 rows) and `valid_in_line.jsonl` (3,132 rows, the same validation videos): the
+  higher-order kind `in_line` ("At second S, are the A, the B and the C roughly in a line?"), built with `--in-line`
+  from the same videos. Each question's twin is another triple of the same video with exactly the same pairwise
+  summary (x and y ranks, every gap at least .05) and the other answer, so any rule built on pairwise relations scores
+  .50 on the pairs. The `--in-line` build leaves every row of `train.jsonl` and `valid.jsonl` byte-identical.
 - `derivation/derive_tracks.py`: annotations to one row per box (local prep, not Lab code).
 
 Each row: `video`, `kind`, `question`, `options`, `answer` (index into options), `seconds` (the seconds it looks at),
@@ -35,4 +40,4 @@ also left out of `scene`. There are no track ids in `scene` and nothing about an
    second by tens of ms), each track once.
 
 ## Blind baselines (the most frequent answer of a kind in train, scored on valid)
-left_of .50, count .49, moved_most .33 and gone .35 by option position.
+left_of .50, count .49, moved_most .33, gone .35 by option position; in_line .50.
