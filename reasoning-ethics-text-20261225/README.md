@@ -23,7 +23,7 @@ Ethics situations written as plain sentences, each with the formal record the se
 
 ## Checks
 
-Every row was parsed back by the exact inverse of the templates (`parse_ethics_text`) and judged by the engine before it was written: the same verdict on all 22,032 rows. `MANIFEST.json` gives each file's SHA-256 (uncompressed), its rows by kind, the lab commit and the SHA-256 of the three sources.
+Every row was parsed back by the exact inverse of the templates (`parse_ethics_text`) and judged by the engine before it was written: the same verdict on all 22,032 rows. The verdict does not come from the words alone (the lab's `experiment_ethics_text_shortcut`, fitted on train): naive Bayes on word unigrams and bigrams gets .347 of dev and .166 of held, below always answering the commonest chosen set (.481 and .375), and gets both rows of a twin pair right in .115 of dev pairs and .004 of held pairs; the parse gets 1.000 of both. `MANIFEST.json` gives each file's SHA-256 (uncompressed), its rows by kind, the lab commit and the SHA-256 of the three sources.
 
 ## Rebuild
 
