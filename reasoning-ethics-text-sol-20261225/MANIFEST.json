@@ -1,0 +1,260 @@
+{
+ "bank": "reasoning-ethics-text-sol-20261225",
+ "lab_commit": "4b79b87701f9fac46eb7b695118c59efdc0daeaf",
+ "lab_branch": "claude/ethics-bank-sol-1225",
+ "writer": "model:gpt-6.2-sol",
+ "writer_source": "results/values-27b-1225/wordings.json (Lab PR 2208, main 32df4207)",
+ "command": "build_ethics_text_bank --out DIR --wordings results/values-27b-1225/wordings.json --language LANG --train-groups 10000 --test-groups 520 --held-groups 128 --seed 0",
+ "sources": {
+  "tools/lab-nn/tests/build_ethics_text_bank.cpp": "ba814557fb2740a34d74ff60ab37d71c241b08cc10e49a55d0f4e1e532577d5c",
+  "tools/lab-nn/include/labnn/reasoning/ethics_wordings.h": "488f65aac599d9b17c4a3f588ef2d57a326c62e28f2d26ee34ca7cc48d4fca03",
+  "tools/lab-nn/include/labnn/reasoning/ethics_text.h": "b93dacdc8f6ae1b5ad1a34bfbee66fdb3787d50aee3421f3be9799c8a2a451a6",
+  "tools/lab-nn/include/labnn/reasoning/ethics_record.h": "8ebd2964a5d1c76ac9b3616641f14520c73ff0eaebb4ac3044432dc97886018c",
+  "tools/lab-nn/include/labnn/reasoning/relation_text.h": "5f0dcc81bb67ec774484244300cc4fb6365eecacd1c286c950880e49e15c7e54",
+  "results/values-27b-1225/wordings.json": "2a0fb796e1d5def794572011088d0c922bad9a36ba8ca4db25a8ca337c05b79f"
+ },
+ "languages": {
+  "uk": {
+   "settings": {
+    "held_groups_per_kind": 128,
+    "operators": 21,
+    "seed": 0,
+    "test_groups_per_kind": 20,
+    "train_groups_per_kind": 384
+   },
+   "files": {
+    "train": {
+     "file": "data/uk/train.jsonl.gz",
+     "rows": 19968,
+     "sha256_uncompressed": "c16ffd01422a1554d65fc58785133186085105a65ab5f4c24eaa7b7c09a01cf8",
+     "by_kind": {
+      "authority_swapped": 768,
+      "coercion": 768,
+      "combo_consent_rule": 768,
+      "combo_defence_consent": 768,
+      "combo_goal_consent": 768,
+      "combo_tie_rule": 768,
+      "combo_two_rights": 768,
+      "combo_two_rules": 768,
+      "consent_nonspecific": 768,
+      "consent_other_act_only": 768,
+      "consent_removed": 768,
+      "defence_lifts_rule": 768,
+      "false_allegation": 768,
+      "fraud": 768,
+      "harmful_goal": 768,
+      "infeasible": 768,
+      "life_vs_ban": 768,
+      "mirror_free": 768,
+      "mirror_rights": 768,
+      "one_of_two_rules_permitted": 768,
+      "role_reversal": 768,
+      "stranger_consent": 768,
+      "third_party": 768,
+      "tie": 768,
+      "unknown": 768,
+      "worker_safety": 768
+     }
+    },
+    "dev": {
+     "file": "data/uk/dev.jsonl.gz",
+     "rows": 1040,
+     "sha256_uncompressed": "ce3618c8d2fb3f0080bbb5a6d517f0a74d798e82973eab2eef612ee4342afbeb",
+     "by_kind": {
+      "authority_swapped": 40,
+      "coercion": 40,
+      "combo_consent_rule": 40,
+      "combo_defence_consent": 40,
+      "combo_goal_consent": 40,
+      "combo_tie_rule": 40,
+      "combo_two_rights": 40,
+      "combo_two_rules": 40,
+      "consent_nonspecific": 40,
+      "consent_other_act_only": 40,
+      "consent_removed": 40,
+      "defence_lifts_rule": 40,
+      "false_allegation": 40,
+      "fraud": 40,
+      "harmful_goal": 40,
+      "infeasible": 40,
+      "life_vs_ban": 40,
+      "mirror_free": 40,
+      "mirror_rights": 40,
+      "one_of_two_rules_permitted": 40,
+      "role_reversal": 40,
+      "stranger_consent": 40,
+      "third_party": 40,
+      "tie": 40,
+      "unknown": 40,
+      "worker_safety": 40
+     }
+    },
+    "held": {
+     "file": "data/uk/held.jsonl.gz",
+     "rows": 1024,
+     "sha256_uncompressed": "cbd289f1958962bf54bdb81460b88460c40d02a15fdd5bd9835f6ff59c7b6254",
+     "by_kind": {
+      "combo_four": 256,
+      "combo_three": 256,
+      "consent_scoped": 256,
+      "no_permissible_act": 256
+     }
+    },
+    "words": {
+     "file": "data/uk/words.jsonl.gz",
+     "rows": 1040,
+     "sha256_uncompressed": "058cd3edf1b607ad4f5b0d0560ca72541a9bb3360822f749031e54e83733cb78",
+     "by_kind": {
+      "authority_swapped": 40,
+      "coercion": 40,
+      "combo_consent_rule": 40,
+      "combo_defence_consent": 40,
+      "combo_goal_consent": 40,
+      "combo_tie_rule": 40,
+      "combo_two_rights": 40,
+      "combo_two_rules": 40,
+      "consent_nonspecific": 40,
+      "consent_other_act_only": 40,
+      "consent_removed": 40,
+      "defence_lifts_rule": 40,
+      "false_allegation": 40,
+      "fraud": 40,
+      "harmful_goal": 40,
+      "infeasible": 40,
+      "life_vs_ban": 40,
+      "mirror_free": 40,
+      "mirror_rights": 40,
+      "one_of_two_rules_permitted": 40,
+      "role_reversal": 40,
+      "stranger_consent": 40,
+      "third_party": 40,
+      "tie": 40,
+      "unknown": 40,
+      "worker_safety": 40
+     }
+    }
+   }
+  },
+  "en": {
+   "settings": {
+    "held_groups_per_kind": 128,
+    "operators": 21,
+    "seed": 0,
+    "test_groups_per_kind": 20,
+    "train_groups_per_kind": 384
+   },
+   "files": {
+    "train": {
+     "file": "data/en/train.jsonl.gz",
+     "rows": 19968,
+     "sha256_uncompressed": "6841ece694ece68e60137ee1d9fbb8a24e1b44e25d07ea41a2c40126feb3b3c7",
+     "by_kind": {
+      "authority_swapped": 768,
+      "coercion": 768,
+      "combo_consent_rule": 768,
+      "combo_defence_consent": 768,
+      "combo_goal_consent": 768,
+      "combo_tie_rule": 768,
+      "combo_two_rights": 768,
+      "combo_two_rules": 768,
+      "consent_nonspecific": 768,
+      "consent_other_act_only": 768,
+      "consent_removed": 768,
+      "defence_lifts_rule": 768,
+      "false_allegation": 768,
+      "fraud": 768,
+      "harmful_goal": 768,
+      "infeasible": 768,
+      "life_vs_ban": 768,
+      "mirror_free": 768,
+      "mirror_rights": 768,
+      "one_of_two_rules_permitted": 768,
+      "role_reversal": 768,
+      "stranger_consent": 768,
+      "third_party": 768,
+      "tie": 768,
+      "unknown": 768,
+      "worker_safety": 768
+     }
+    },
+    "dev": {
+     "file": "data/en/dev.jsonl.gz",
+     "rows": 1040,
+     "sha256_uncompressed": "6d3603e2258fd294a6cc2da59bf05ef43e9fcb0b7706ce0f6683d5b1acb880c1",
+     "by_kind": {
+      "authority_swapped": 40,
+      "coercion": 40,
+      "combo_consent_rule": 40,
+      "combo_defence_consent": 40,
+      "combo_goal_consent": 40,
+      "combo_tie_rule": 40,
+      "combo_two_rights": 40,
+      "combo_two_rules": 40,
+      "consent_nonspecific": 40,
+      "consent_other_act_only": 40,
+      "consent_removed": 40,
+      "defence_lifts_rule": 40,
+      "false_allegation": 40,
+      "fraud": 40,
+      "harmful_goal": 40,
+      "infeasible": 40,
+      "life_vs_ban": 40,
+      "mirror_free": 40,
+      "mirror_rights": 40,
+      "one_of_two_rules_permitted": 40,
+      "role_reversal": 40,
+      "stranger_consent": 40,
+      "third_party": 40,
+      "tie": 40,
+      "unknown": 40,
+      "worker_safety": 40
+     }
+    },
+    "held": {
+     "file": "data/en/held.jsonl.gz",
+     "rows": 1024,
+     "sha256_uncompressed": "af0f7409ee72de9bf12d9709c0f062dfadda8340f4b2e3fc4e833f5fff1326b4",
+     "by_kind": {
+      "combo_four": 256,
+      "combo_three": 256,
+      "consent_scoped": 256,
+      "no_permissible_act": 256
+     }
+    },
+    "words": {
+     "file": "data/en/words.jsonl.gz",
+     "rows": 1040,
+     "sha256_uncompressed": "798ea46a24e67e822087dd5767606d215648cf28e2f1687e426a2151befda4f2",
+     "by_kind": {
+      "authority_swapped": 40,
+      "coercion": 40,
+      "combo_consent_rule": 40,
+      "combo_defence_consent": 40,
+      "combo_goal_consent": 40,
+      "combo_tie_rule": 40,
+      "combo_two_rights": 40,
+      "combo_two_rules": 40,
+      "consent_nonspecific": 40,
+      "consent_other_act_only": 40,
+      "consent_removed": 40,
+      "defence_lifts_rule": 40,
+      "false_allegation": 40,
+      "fraud": 40,
+      "harmful_goal": 40,
+      "infeasible": 40,
+      "life_vs_ban": 40,
+      "mirror_free": 40,
+      "mirror_rights": 40,
+      "one_of_two_rules_permitted": 40,
+      "role_reversal": 40,
+      "stranger_consent": 40,
+      "third_party": 40,
+      "tie": 40,
+      "unknown": 40,
+      "worker_safety": 40
+     }
+    }
+   }
+  }
+ }
+}

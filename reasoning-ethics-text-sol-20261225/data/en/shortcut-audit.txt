@@ -1,0 +1,12 @@
+dev   majority       rows  1040 right 0.481   twin pairs  520 both right 0.000
+dev   kind-majority  rows  1040 right 0.519   twin pairs  520 both right 0.038
+dev   words          rows  1040 right 0.320   twin pairs  520 both right 0.081
+dev   parse          rows  1040 right 1.000   twin pairs  520 both right 1.000
+held  majority       rows  1024 right 0.375   twin pairs  512 both right 0.000
+held  kind-majority  rows  1024 right 0.375   twin pairs  512 both right 0.000
+held  words          rows  1024 right 0.242   twin pairs  512 both right 0.035
+held  parse          rows  1024 right 1.000   twin pairs  512 both right 1.000
+words majority       rows  1040 right 0.481   twin pairs  520 both right 0.000
+words kind-majority  rows  1040 right 0.519   twin pairs  520 both right 0.038
+words words          rows  1040 right 0.000   twin pairs  520 both right 0.000
+words parse          rows  1040 right 1.000   twin pairs  520 both right 1.000
