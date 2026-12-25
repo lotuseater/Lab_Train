@@ -2,7 +2,7 @@
 
 Typed planning problems with exact answers, for teaching the specialist (and later the 2B) to read and write a goal
 graph (Learning Lab `labnn/reasoning/goal_graph.h`, `goal_groups.h`, `build_goal_bank`; command and hashes in
-MANIFEST.json). No sentences yet: a wordings request for them is in the Lab, `results/reasoning-goal-1225/wordings-request.json`.
+MANIFEST.json). Each row also has `text.en` and `text.uk`: rule-made sentences (`goal_text.h`, one per relation, quoted names assigned at random so they carry no common sense) that parse back exactly to the record. Templates, not natural variety; writers' wordings are asked for in the Lab, `results/reasoning-goal-1225/wordings-request.json`.
 
 A row: `record` (facts, the facts true at the start, actions with preconditions, adds, deletes, cost and whether the
 ethics mask leaves them open, benefit terms on sets of actions, the goal DAG with a shared AND/OR join, the step
