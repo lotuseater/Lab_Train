@@ -1,6 +1,14 @@
 # Ethics formaliser bank · 25 December 2026
 
-Ethics situations written as plain sentences, each with the formal record the sentences state and the engine's verdict. The record is the target for teaching a formaliser (the specialist's input glue) to read a situation into the ethics engine's representation (Learning Lab `tools/lab-nn/docs/ETHICS-E1.md`, `labnn/reasoning/ethics_record.h`). All text is rule-made by the lab's generator (`labnn/reasoning/ethics_text.h`): one sentence per edge of the record, two wordings per operator, sentences in random order. No text was written by a model.
+> **Not training data (25 Dec).** The sentences of this bank come from the templates in the Lab's
+> `labnn/reasoning/ethics_text.h`, which were written in Claude sessions; the owner's data rule (the Lab's
+> `docs/PLANNED-TESTS.md`: no text written by Claude enters training data, because of Anthropic's terms on
+> using outputs for training) bars them. The records, verdicts and
+> alignments are sound. Redraw with a named writer's wordings (`build_ethics_text_bank --wordings FILE`, Lab
+> `results/values-27b-1225/wordings-request.json`) before any training; use this bank for tests of structure only.
+
+
+Ethics situations written as plain sentences, each with the formal record the sentences state and the engine's verdict. The record is the target for teaching a formaliser (the specialist's input glue) to read a situation into the ethics engine's representation (Learning Lab `tools/lab-nn/docs/ETHICS-E1.md`, `labnn/reasoning/ethics_record.h`). All text is rule-made by the lab's generator (`labnn/reasoning/ethics_text.h`): one sentence per edge of the record, two wordings per operator, sentences in random order; the templates were written in Claude sessions (see the note above).
 
 | Split | Rows | What it is |
 |---|---:|---|
