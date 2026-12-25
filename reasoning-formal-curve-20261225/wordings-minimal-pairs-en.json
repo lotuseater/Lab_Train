@@ -1,0 +1,60 @@
+{
+ "writer": "reasoning-agent",
+ "language": "en",
+ "slots": {
+  "r_if": [
+   "No one who is {trait} fails to be {trait2}.",
+   "Not a single {trait} person lacks being {trait2}.",
+   "{trait2} is never missing in someone {trait}.",
+   "Asked whether a {trait} person is {trait2}, we answer yes.",
+   "You never meet someone {trait} who is not {trait2}.",
+   "{trait2} follows wherever someone is {trait}.",
+   "{trait2} is present in all who are {trait}.",
+   "{trait2} is true of everyone who is {trait}.",
+   "Being {trait} makes a person {trait2}."
+  ],
+  "r_ifnot": [
+   "Everyone who is {trait} is free of being {trait2}.",
+   "Anyone {trait} stays clear of being {trait2}.",
+   "{trait2} is absent in all who are {trait}.",
+   "Asked whether a {trait} person is {trait2}, we answer no.",
+   "{trait2} fails for everyone who is {trait}.",
+   "Being {trait} keeps a person from being {trait2}.",
+   "No one who is {trait} manages to be {trait2}.",
+   "Not a single {trait} person ends up {trait2}.",
+   "{trait2} is never found in someone {trait}.",
+   "You never meet someone {trait} who is {trait2}.",
+   "{trait2} vanishes wherever someone is {trait}."
+  ],
+  "r_fact": [
+   "It would be wrong to deny that {who} is {trait}.",
+   "No one could say {who} is not {trait}.",
+   "{trait} is the right word for {who}.",
+   "Asked whether {who} is {trait}, we answer yes.",
+   "Nobody doubts that {who} is {trait}.",
+   "{who} never fails to be {trait}.",
+   "To call {who} {trait} would be true.",
+   "{who} turns out to be {trait} after all."
+  ],
+  "r_not": [
+   "{who} is free of being {trait}.",
+   "To call {who} {trait} would be false.",
+   "Asked whether {who} is {trait}, we answer no.",
+   "{trait} is the wrong word for {who}.",
+   "{who} is anything but {trait}.",
+   "{who} turns out to be other than {trait}.",
+   "It would be wrong to say that {who} is {trait}.",
+   "No one could say {who} is {trait}.",
+   "Nobody believes that {who} is {trait}.",
+   "{who} never manages to be {trait}."
+  ],
+  "ch_base": [
+   "Ten cases make a set, and {k} of them have {x} {on}.",
+   "Take 10 cases: {k} of them show {x} {on}.",
+   "Across 10 tries, {x} comes out {on} {k} times.",
+   "Of every 10 cases, {k} find {x} {on}.",
+   "Ten cases are counted, and {x} is {on} in {k}.",
+   "Each 10 cases hold {k} with {x} {on}."
+  ]
+ }
+}
