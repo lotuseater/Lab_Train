@@ -5,6 +5,13 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Ethics formaliser bank · 25 December 2026
+
+[Ethics situations as rule-made sentences with their formal records](reasoning-ethics-text-20261225/README.md):
+19,968 train rows, 1,040 dev and 1,024 in four kinds never seen in training. Each row aligns every sentence to the
+record edge it states, and carries the engine's verdict; every row parses back to the same verdict. No model-written
+text.
+
 ## Vision questions with evidence · 22 December 2026
 
 [Pictures and clips with exact answers and exact evidence](candidates/vision-question-evidence-20261222/README.md):
