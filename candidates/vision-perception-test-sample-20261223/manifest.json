@@ -358,5 +358,14 @@
   "frames.sha256": "59c6b2cfb522356fbdf56c818793ec859a2be973aa946ba61932ca714b826014"
  },
  "split": "by video: every row of a video stays together; the study holds out its first calib_n videos for calibration.",
- "people": "The videos show consenting participants filmed for the benchmark (hands, faces, rooms); use for vision evaluation, no identification of anyone."
+ "people": "The videos show consenting participants filmed for the benchmark (hands, faces, rooms); use for vision evaluation, no identification of anyone.",
+ "added": {
+  "boxes.jsonl": {
+   "sha256": "0a23ddb42808c98c8b3f6111127ab77d9b5a3409e338010501ad5bb7d101008c",
+   "frames": 960,
+   "boxes": 15125,
+   "source_all_valid_json_sha256": "05445b4a14a0d893017ffa2bf8ba530eb8874f27c6031ea45642818878a861e9",
+   "derivation": "derivation/sample_boxes.py"
+  }
+ }
 }

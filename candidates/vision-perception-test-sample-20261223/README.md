@@ -43,3 +43,10 @@ area follow from those videos: physics 82, semantics 80, abstraction 55, memory 
 
 The full set (11,609 videos with object tracks, point tracks, action and sound segments, and questions) is registered
 as the external source `perception-test-v1`, without copying.
+
+## boxes.jsonl (added 25 Dec 2026)
+One row per sample frame: `video`, `frame` (0-15), `path`, `t` (seconds) and `objects`, the annotated objects at that time
+(`track`, `label`, box centre `x`, `y`, size `w`, `h` in [0, 1]), interpolated linearly between a track's two annotated
+timestamps around the frame's time when both lie within 1.1 s of it and neither is masked (`derivation/sample_boxes.py`,
+from the validation split's object-tracking annotations, CC BY 4.0). No person, body part or worn clothing.
+960 frames, 15,125 boxes.
