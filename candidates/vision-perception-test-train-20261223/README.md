@@ -28,3 +28,11 @@ memory 128.
 - Train here, test on `candidates/vision-perception-test-sample-20261223` (validation split): the two share no video.
 - The videos show consenting participants filmed for the benchmark. Use them for vision only, never to identify
   anyone.
+
+## boxes.jsonl (added 25 Dec 2026)
+One row per sample frame: `video`, `frame` (0-15), `path`, `t` (seconds, frame_ids / frame rate) and `objects`, the
+annotated objects at that time (`track`, `label`, box centre `x`, `y` and size `w`, `h` in [0, 1]). Boxes are
+interpolated linearly between a track's two annotated timestamps around the frame's time, when both lie within 1.1 s of
+it and neither is masked (`derivation/sample_boxes.py`, from the train split's object-tracking annotations, CC BY 4.0).
+No person, body part or worn clothing is included. 3,840 frames, 51,468 boxes. For the crop-descriptor identity study
+(experiment_vision_crop_identity in probabilistic-learning-lab).
