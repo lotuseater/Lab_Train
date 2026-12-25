@@ -3,10 +3,61 @@
  "digits": 1000,
  "held": 6,
  "language": "en",
+ "other": {
+  "excluded": {
+   "c_give": [
+    19
+   ],
+   "c_lose": [
+    7,
+    11,
+    12,
+    15,
+    20
+   ]
+  },
+  "file": "/tmp/fw/gem-en.json",
+  "writer": "model:gemini-4-neon"
+ },
+ "polarity_flags": {
+  "deepseek-v4.1-flash": [
+   [
+    "r_fact",
+    27
+   ],
+   [
+    "r_not",
+    23
+   ],
+   [
+    "r_not",
+    26
+   ],
+   [
+    "r_if",
+    27
+   ],
+   [
+    "r_ifnot",
+    26
+   ],
+   [
+    "r_and",
+    17
+   ],
+   [
+    "r_and",
+    27
+   ]
+  ],
+  "model:gemini-4-neon": []
+ },
  "rows": {
   "dev": 256,
   "digits": 85,
+  "held_all": 768,
   "long": 256,
+  "other": 768,
   "shown": 8,
   "train": 20000,
   "words": 256
