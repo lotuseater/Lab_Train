@@ -1,0 +1,15 @@
+{
+ "file": "replay-21topic-near-compares.jsonl",
+ "sha256": "ef687665e19816f402dbeeb67bd994065ef72bf7704f14c0b339017b2ab0ed60",
+ "rows": 720,
+ "near_rows": 419,
+ "groups": 304,
+ "set": "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz",
+ "set_sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+ "compares": {
+  "general_text_lab_train": "1b47fc43403ecbb5f1d632b3f3efbf1ded282dd1b1ce32bedb3042801a5c1291",
+  "eval_panel_v1": "b7e23b00be8b31585675f39e9dcc2d9005fb6463c85b46aa219fa073afd47360"
+ },
+ "rule": "13-word runs of normalised text (lowercase, non-word runs to one space); runs in 20+ replay rows are template; a replay row is near when it shares 10+ other runs with one compare row; every row of a group holding a near row is listed; the compare rows themselves are left out by their own ids",
+ "by": "review, board 2465/2474"
+}
