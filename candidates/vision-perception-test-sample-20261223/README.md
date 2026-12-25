@@ -49,4 +49,4 @@ One row per sample frame: `video`, `frame` (0-15), `path`, `t` (seconds) and `ob
 (`track`, `label`, box centre `x`, `y`, size `w`, `h` in [0, 1]), interpolated linearly between a track's two annotated
 timestamps around the frame's time when both lie within 1.1 s of it and neither is masked (`derivation/sample_boxes.py`,
 from the validation split's object-tracking annotations, CC BY 4.0). No person, body part or worn clothing.
-960 frames, 15,125 boxes.
+960 frames, 13,529 boxes (garments and worn accessories left out on 25 Dec 11:10 UTC, as a person, a body part or what may be worn never is).

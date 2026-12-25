@@ -8,9 +8,16 @@ import json, sys, bisect, collections
 FIRST = {"person", "persons", "people", "human"}
 LAST = {"person","people","human","man","woman","men","women","boy","girl","child","children","kid","kids","baby","hand","hands",
         "finger","fingers","thumb","arm","arms","leg","legs","foot","feet","head","face","hair","body","palm","wrist","elbow","knee"}
-def is_person(l):
-    w = l.lower().replace("_", "-").replace(" ", "-").split("-")
-    return w[0] in FIRST or w[-1] in LAST
+WORN_LAST = {"tshirt","t-shirt","shirt","pants","trousers","jeans","shorts","dress","skirt","hoodie","sweater","jumper",
+             "sweatshirt","jacket","coat","blouse","vest","sock","socks","shoe","shoes","sneaker","sneakers","boot","boots",
+             "sandal","sandals","slipper","slippers","glove","gloves","scarf","glasses","sunglasses","spectacles","uniform",
+             "pyjamas","pajamas","leggings","tights","kurta","saree","sari"}
+WORN_WHOLE = {"cap","hat","beanie","watch","wristwatch","wrist-watch","headband","bracelet","necklace","earring","earrings",
+              "ring","mask","face-mask"}
+def is_person(l):   # labnn::vision_track_questions::is_off_limits_label: a person, a body part, or what may be worn
+    whole = l.lower().replace("_", "-").replace(" ", "-")
+    w = whole.split("-")
+    return w[0] in FIRST or w[-1] in LAST or whole in WORN_WHOLE or whole in WORN_LAST or w[-1] in WORN_LAST
 videos = json.load(open(sys.argv[1]))
 want = {v["video"] for v in videos}
 tracks = collections.defaultdict(lambda: collections.defaultdict(list))   # video -> (track,label) -> [(t, cx, cy, w, h)]

@@ -34,5 +34,5 @@ One row per sample frame: `video`, `frame` (0-15), `path`, `t` (seconds, frame_i
 annotated objects at that time (`track`, `label`, box centre `x`, `y` and size `w`, `h` in [0, 1]). Boxes are
 interpolated linearly between a track's two annotated timestamps around the frame's time, when both lie within 1.1 s of
 it and neither is masked (`derivation/sample_boxes.py`, from the train split's object-tracking annotations, CC BY 4.0).
-No person, body part or worn clothing is included. 3,840 frames, 51,468 boxes. For the crop-descriptor identity study
+No person, body part or worn clothing is included. 3,840 frames, 45,632 boxes (garments and worn accessories left out on 25 Dec 11:10 UTC, as a person, a body part or what may be worn never is). For the crop-descriptor identity study
 (experiment_vision_crop_identity in probabilistic-learning-lab).
