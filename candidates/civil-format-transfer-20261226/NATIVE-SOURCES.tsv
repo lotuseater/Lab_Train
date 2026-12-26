@@ -1,0 +1,12 @@
+# probabilistic-learning-lab 5e0422d3151b91790a20b218cafb5c534180c1ee
+tools/lab-native/programs/eval_panel.cpp	c7e3156f1096bf32a78a6ff86d5483cf9910b27c
+tools/lab-native/include/labnative/json.hpp	94b961118df04b872cc168cc424a82da9f473fd0
+tools/lab-nn/include/labnn/eval_panel.h	23f82352df7f54534462e17d19f36cb5d04454e9
+tools/lab-nn/include/labnn/sha2.h	6f5ba7d7e8556ebb36c8b68ea594f60be5c75c58
+tools/lab-nn/include/labnn/paired_compare.h	ae236c05d28afbbbd9fa0031d1de89c4849420dc
+tools/lab-nn/tests/fixtures/civil_format_dev_v1.jsonl	dbdd10661fb91a90c4274e8700dc464c720faa2a
+tools/lab-nn/tests/fixtures/civil_format_dev_v1.key.jsonl	df1daee234308e745ac5da295bf3d959369f3d9a
+tools/lab-nn/tests/fixtures/civil_format_dev_v1.manifest.json	da24c8cb9b06b654c603d4a4ac5222dae28b6b87
+tools/lab-native/tests/eval_panel/result_civil_format.json	d1c2b1d6b5c006ae8dac1a2eb1d0b06b6e2d2402
+results/civil-format-1226/dev.jsonl	5b9a23facf20cc03a19cebfbb81c1cfaa8c66984
+results/civil-format-1226/dev.key.ndjson	a95693852493168ad54102d7258674bfadcf812c
