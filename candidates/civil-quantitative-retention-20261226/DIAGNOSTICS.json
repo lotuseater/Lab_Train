@@ -1,0 +1,857 @@
+{
+  "cross_split_context": {
+    "exact": 0,
+    "left": 96,
+    "right": 192,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0851063829787234
+  },
+  "cross_split_full": {
+    "exact": 0,
+    "left": 96,
+    "right": 192,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.13432835820895522
+  },
+  "inverse_checks": 288,
+  "prior_context_vs_full": {
+    "exact": 0,
+    "left": 288,
+    "right": 53448,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "prior_full": {
+    "exact": 0,
+    "left": 288,
+    "right": 53448,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.013157894736842105
+  },
+  "prior_rows": 53448,
+  "source_files": 77,
+  "splits": {
+    "dev": {
+      "controls": {
+        "dev_operation_language_majority": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            16,
+            32
+          ],
+          "both_language_correct": [
+            19,
+            48
+          ],
+          "group_macro": 0.3958333333333333,
+          "language": {
+            "en": {
+              "correct": 19,
+              "total": 48
+            },
+            "uk": {
+              "correct": 19,
+              "total": 48
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 6,
+              "total": 12
+            },
+            "ceil": {
+              "correct": 4,
+              "total": 12
+            },
+            "mean": {
+              "correct": 4,
+              "total": 12
+            },
+            "overlap": {
+              "correct": 6,
+              "total": 12
+            },
+            "pp": {
+              "correct": 4,
+              "total": 12
+            },
+            "rate": {
+              "correct": 4,
+              "total": 12
+            },
+            "relative": {
+              "correct": 6,
+              "total": 12
+            },
+            "unitdiff": {
+              "correct": 4,
+              "total": 12
+            }
+          },
+          "overall": {
+            "correct": 38,
+            "total": 96
+          },
+          "world": {
+            "base": {
+              "correct": 16,
+              "total": 32
+            },
+            "changed": {
+              "correct": 6,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 16,
+              "total": 32
+            }
+          }
+        },
+        "first_number": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            0,
+            32
+          ],
+          "both_language_correct": [
+            0,
+            48
+          ],
+          "group_macro": 0.0,
+          "language": {
+            "en": {
+              "correct": 0,
+              "total": 48
+            },
+            "uk": {
+              "correct": 0,
+              "total": 48
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 0,
+              "total": 12
+            },
+            "ceil": {
+              "correct": 0,
+              "total": 12
+            },
+            "mean": {
+              "correct": 0,
+              "total": 12
+            },
+            "overlap": {
+              "correct": 0,
+              "total": 12
+            },
+            "pp": {
+              "correct": 0,
+              "total": 12
+            },
+            "rate": {
+              "correct": 0,
+              "total": 12
+            },
+            "relative": {
+              "correct": 0,
+              "total": 12
+            },
+            "unitdiff": {
+              "correct": 0,
+              "total": 12
+            }
+          },
+          "overall": {
+            "correct": 0,
+            "total": 96
+          },
+          "world": {
+            "base": {
+              "correct": 0,
+              "total": 32
+            },
+            "changed": {
+              "correct": 0,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 0,
+              "total": 32
+            }
+          }
+        },
+        "gold": {
+          "all_group_correct": [
+            16,
+            16
+          ],
+          "both_base_changed": [
+            32,
+            32
+          ],
+          "both_base_irrelevant": [
+            32,
+            32
+          ],
+          "both_language_correct": [
+            48,
+            48
+          ],
+          "group_macro": 1.0,
+          "language": {
+            "en": {
+              "correct": 48,
+              "total": 48
+            },
+            "uk": {
+              "correct": 48,
+              "total": 48
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 12,
+              "total": 12
+            },
+            "ceil": {
+              "correct": 12,
+              "total": 12
+            },
+            "mean": {
+              "correct": 12,
+              "total": 12
+            },
+            "overlap": {
+              "correct": 12,
+              "total": 12
+            },
+            "pp": {
+              "correct": 12,
+              "total": 12
+            },
+            "rate": {
+              "correct": 12,
+              "total": 12
+            },
+            "relative": {
+              "correct": 12,
+              "total": 12
+            },
+            "unitdiff": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "overall": {
+            "correct": 96,
+            "total": 96
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 32
+            },
+            "changed": {
+              "correct": 32,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 32
+            }
+          }
+        },
+        "last_number": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            0,
+            32
+          ],
+          "both_language_correct": [
+            1,
+            48
+          ],
+          "group_macro": 0.020833333333333332,
+          "language": {
+            "en": {
+              "correct": 1,
+              "total": 48
+            },
+            "uk": {
+              "correct": 1,
+              "total": 48
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 0,
+              "total": 12
+            },
+            "ceil": {
+              "correct": 0,
+              "total": 12
+            },
+            "mean": {
+              "correct": 0,
+              "total": 12
+            },
+            "overlap": {
+              "correct": 2,
+              "total": 12
+            },
+            "pp": {
+              "correct": 0,
+              "total": 12
+            },
+            "rate": {
+              "correct": 0,
+              "total": 12
+            },
+            "relative": {
+              "correct": 0,
+              "total": 12
+            },
+            "unitdiff": {
+              "correct": 0,
+              "total": 12
+            }
+          },
+          "overall": {
+            "correct": 2,
+            "total": 96
+          },
+          "world": {
+            "base": {
+              "correct": 0,
+              "total": 32
+            },
+            "changed": {
+              "correct": 2,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 0,
+              "total": 32
+            }
+          }
+        },
+        "stale_base": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            32,
+            32
+          ],
+          "both_language_correct": [
+            32,
+            48
+          ],
+          "group_macro": 0.6666666666666666,
+          "language": {
+            "en": {
+              "correct": 32,
+              "total": 48
+            },
+            "uk": {
+              "correct": 32,
+              "total": 48
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 8,
+              "total": 12
+            },
+            "ceil": {
+              "correct": 8,
+              "total": 12
+            },
+            "mean": {
+              "correct": 8,
+              "total": 12
+            },
+            "overlap": {
+              "correct": 8,
+              "total": 12
+            },
+            "pp": {
+              "correct": 8,
+              "total": 12
+            },
+            "rate": {
+              "correct": 8,
+              "total": 12
+            },
+            "relative": {
+              "correct": 8,
+              "total": 12
+            },
+            "unitdiff": {
+              "correct": 8,
+              "total": 12
+            }
+          },
+          "overall": {
+            "correct": 64,
+            "total": 96
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 32
+            },
+            "changed": {
+              "correct": 0,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 32
+            }
+          }
+        }
+      },
+      "groups": 16,
+      "rows": 96
+    },
+    "test": {
+      "controls": {
+        "dev_operation_language_majority": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            12,
+            64
+          ],
+          "both_language_correct": [
+            19,
+            96
+          ],
+          "group_macro": 0.19791666666666666,
+          "language": {
+            "en": {
+              "correct": 19,
+              "total": 96
+            },
+            "uk": {
+              "correct": 19,
+              "total": 96
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 12,
+              "total": 24
+            },
+            "ceil": {
+              "correct": 6,
+              "total": 24
+            },
+            "mean": {
+              "correct": 2,
+              "total": 24
+            },
+            "overlap": {
+              "correct": 8,
+              "total": 24
+            },
+            "pp": {
+              "correct": 8,
+              "total": 24
+            },
+            "rate": {
+              "correct": 0,
+              "total": 24
+            },
+            "relative": {
+              "correct": 2,
+              "total": 24
+            },
+            "unitdiff": {
+              "correct": 0,
+              "total": 24
+            }
+          },
+          "overall": {
+            "correct": 38,
+            "total": 192
+          },
+          "world": {
+            "base": {
+              "correct": 12,
+              "total": 64
+            },
+            "changed": {
+              "correct": 14,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 12,
+              "total": 64
+            }
+          }
+        },
+        "first_number": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            0,
+            64
+          ],
+          "both_language_correct": [
+            0,
+            96
+          ],
+          "group_macro": 0.0,
+          "language": {
+            "en": {
+              "correct": 0,
+              "total": 96
+            },
+            "uk": {
+              "correct": 0,
+              "total": 96
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 0,
+              "total": 24
+            },
+            "ceil": {
+              "correct": 0,
+              "total": 24
+            },
+            "mean": {
+              "correct": 0,
+              "total": 24
+            },
+            "overlap": {
+              "correct": 0,
+              "total": 24
+            },
+            "pp": {
+              "correct": 0,
+              "total": 24
+            },
+            "rate": {
+              "correct": 0,
+              "total": 24
+            },
+            "relative": {
+              "correct": 0,
+              "total": 24
+            },
+            "unitdiff": {
+              "correct": 0,
+              "total": 24
+            }
+          },
+          "overall": {
+            "correct": 0,
+            "total": 192
+          },
+          "world": {
+            "base": {
+              "correct": 0,
+              "total": 64
+            },
+            "changed": {
+              "correct": 0,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 0,
+              "total": 64
+            }
+          }
+        },
+        "gold": {
+          "all_group_correct": [
+            32,
+            32
+          ],
+          "both_base_changed": [
+            64,
+            64
+          ],
+          "both_base_irrelevant": [
+            64,
+            64
+          ],
+          "both_language_correct": [
+            96,
+            96
+          ],
+          "group_macro": 1.0,
+          "language": {
+            "en": {
+              "correct": 96,
+              "total": 96
+            },
+            "uk": {
+              "correct": 96,
+              "total": 96
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 24,
+              "total": 24
+            },
+            "ceil": {
+              "correct": 24,
+              "total": 24
+            },
+            "mean": {
+              "correct": 24,
+              "total": 24
+            },
+            "overlap": {
+              "correct": 24,
+              "total": 24
+            },
+            "pp": {
+              "correct": 24,
+              "total": 24
+            },
+            "rate": {
+              "correct": 24,
+              "total": 24
+            },
+            "relative": {
+              "correct": 24,
+              "total": 24
+            },
+            "unitdiff": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "overall": {
+            "correct": 192,
+            "total": 192
+          },
+          "world": {
+            "base": {
+              "correct": 64,
+              "total": 64
+            },
+            "changed": {
+              "correct": 64,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 64,
+              "total": 64
+            }
+          }
+        },
+        "last_number": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            0,
+            64
+          ],
+          "both_language_correct": [
+            2,
+            96
+          ],
+          "group_macro": 0.020833333333333332,
+          "language": {
+            "en": {
+              "correct": 2,
+              "total": 96
+            },
+            "uk": {
+              "correct": 2,
+              "total": 96
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 0,
+              "total": 24
+            },
+            "ceil": {
+              "correct": 2,
+              "total": 24
+            },
+            "mean": {
+              "correct": 2,
+              "total": 24
+            },
+            "overlap": {
+              "correct": 0,
+              "total": 24
+            },
+            "pp": {
+              "correct": 0,
+              "total": 24
+            },
+            "rate": {
+              "correct": 0,
+              "total": 24
+            },
+            "relative": {
+              "correct": 0,
+              "total": 24
+            },
+            "unitdiff": {
+              "correct": 0,
+              "total": 24
+            }
+          },
+          "overall": {
+            "correct": 4,
+            "total": 192
+          },
+          "world": {
+            "base": {
+              "correct": 2,
+              "total": 64
+            },
+            "changed": {
+              "correct": 0,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 2,
+              "total": 64
+            }
+          }
+        },
+        "stale_base": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            64,
+            64
+          ],
+          "both_language_correct": [
+            64,
+            96
+          ],
+          "group_macro": 0.6666666666666666,
+          "language": {
+            "en": {
+              "correct": 64,
+              "total": 96
+            },
+            "uk": {
+              "correct": 64,
+              "total": 96
+            }
+          },
+          "operation": {
+            "boundary": {
+              "correct": 16,
+              "total": 24
+            },
+            "ceil": {
+              "correct": 16,
+              "total": 24
+            },
+            "mean": {
+              "correct": 16,
+              "total": 24
+            },
+            "overlap": {
+              "correct": 16,
+              "total": 24
+            },
+            "pp": {
+              "correct": 16,
+              "total": 24
+            },
+            "rate": {
+              "correct": 16,
+              "total": 24
+            },
+            "relative": {
+              "correct": 16,
+              "total": 24
+            },
+            "unitdiff": {
+              "correct": 16,
+              "total": 24
+            }
+          },
+          "overall": {
+            "correct": 128,
+            "total": 192
+          },
+          "world": {
+            "base": {
+              "correct": 64,
+              "total": 64
+            },
+            "changed": {
+              "correct": 0,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 64,
+              "total": 64
+            }
+          }
+        }
+      },
+      "groups": 32,
+      "rows": 192
+    }
+  }
+}
