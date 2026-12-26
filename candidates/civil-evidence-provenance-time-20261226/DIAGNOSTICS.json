@@ -1,0 +1,101 @@
+{
+  "cross_split": {
+    "exact_matches": 0,
+    "left_rows": 2304,
+    "right_rows": 2304,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.10632911392405063
+  },
+  "ordered_ngrams": {
+    "en": {
+      "1": {
+        "dev": {
+          "correct": 72,
+          "total": 288
+        },
+        "test": {
+          "correct": 72,
+          "total": 288
+        }
+      },
+      "2": {
+        "dev": {
+          "correct": 72,
+          "total": 288
+        },
+        "test": {
+          "correct": 74,
+          "total": 288
+        }
+      },
+      "3": {
+        "dev": {
+          "correct": 72,
+          "total": 288
+        },
+        "test": {
+          "correct": 72,
+          "total": 288
+        }
+      }
+    },
+    "uk": {
+      "1": {
+        "dev": {
+          "correct": 72,
+          "total": 288
+        },
+        "test": {
+          "correct": 72,
+          "total": 288
+        }
+      },
+      "2": {
+        "dev": {
+          "correct": 72,
+          "total": 288
+        },
+        "test": {
+          "correct": 78,
+          "total": 288
+        }
+      },
+      "3": {
+        "dev": {
+          "correct": 72,
+          "total": 288
+        },
+        "test": {
+          "correct": 72,
+          "total": 288
+        }
+      }
+    }
+  },
+  "prior": {
+    "exact_matches": 0,
+    "left_rows": 2304,
+    "right_rows": 8600,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0038314176245210726
+  },
+  "rows": 2304,
+  "transitions": {
+    "conflicting->conflicting": 36,
+    "conflicting->refuted": 12,
+    "conflicting->supported": 12,
+    "conflicting->unknown": 12,
+    "refuted->conflicting": 24,
+    "refuted->refuted": 12,
+    "refuted->supported": 12,
+    "refuted->unknown": 24,
+    "supported->conflicting": 12,
+    "supported->refuted": 12,
+    "supported->supported": 36,
+    "supported->unknown": 12,
+    "unknown->refuted": 36,
+    "unknown->supported": 12,
+    "unknown->unknown": 24
+  },
+  "worlds": 288
+}
