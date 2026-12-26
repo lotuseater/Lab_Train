@@ -1,0 +1,123 @@
+{
+  "controls": {
+    "dev": {
+      "drop_second": {
+        "closure_consistent": 192,
+        "final": 288,
+        "final_right_trace_wrong": 144,
+        "joint": 144,
+        "n": 288,
+        "stale_or_relay": 0,
+        "trace": 144,
+        "valid": 288
+      },
+      "final_wrong": {
+        "closure_consistent": 0,
+        "final": 0,
+        "final_right_trace_wrong": 0,
+        "joint": 0,
+        "n": 288,
+        "stale_or_relay": 0,
+        "trace": 288,
+        "valid": 288
+      },
+      "gold": {
+        "closure_consistent": 288,
+        "final": 288,
+        "final_right_trace_wrong": 0,
+        "joint": 288,
+        "n": 288,
+        "stale_or_relay": 0,
+        "trace": 288,
+        "valid": 288
+      },
+      "right_status_relay_trace": {
+        "closure_consistent": 240,
+        "final": 288,
+        "final_right_trace_wrong": 288,
+        "joint": 0,
+        "n": 288,
+        "stale_or_relay": 288,
+        "trace": 0,
+        "valid": 288
+      },
+      "stale_first": {
+        "closure_consistent": 240,
+        "final": 288,
+        "final_right_trace_wrong": 192,
+        "joint": 96,
+        "n": 288,
+        "stale_or_relay": 192,
+        "trace": 96,
+        "valid": 288
+      }
+    },
+    "test": {
+      "drop_second": {
+        "closure_consistent": 192,
+        "final": 288,
+        "final_right_trace_wrong": 144,
+        "joint": 144,
+        "n": 288,
+        "stale_or_relay": 0,
+        "trace": 144,
+        "valid": 288
+      },
+      "final_wrong": {
+        "closure_consistent": 0,
+        "final": 0,
+        "final_right_trace_wrong": 0,
+        "joint": 0,
+        "n": 288,
+        "stale_or_relay": 0,
+        "trace": 288,
+        "valid": 288
+      },
+      "gold": {
+        "closure_consistent": 288,
+        "final": 288,
+        "final_right_trace_wrong": 0,
+        "joint": 288,
+        "n": 288,
+        "stale_or_relay": 0,
+        "trace": 288,
+        "valid": 288
+      },
+      "right_status_relay_trace": {
+        "closure_consistent": 240,
+        "final": 288,
+        "final_right_trace_wrong": 288,
+        "joint": 0,
+        "n": 288,
+        "stale_or_relay": 288,
+        "trace": 0,
+        "valid": 288
+      },
+      "stale_first": {
+        "closure_consistent": 240,
+        "final": 288,
+        "final_right_trace_wrong": 192,
+        "joint": 96,
+        "n": 288,
+        "stale_or_relay": 192,
+        "trace": 96,
+        "valid": 288
+      }
+    }
+  },
+  "overlap": {
+    "exact": 0,
+    "files": 163,
+    "new": 576,
+    "new_unique": 576,
+    "pairs_ge_025": 0,
+    "prior_prompts": 187848,
+    "word5_max_jaccard": 0.0040650406504065045
+  },
+  "surface_diagnostic": {
+    "char_correct": 74,
+    "majority_correct": 120,
+    "n": 288,
+    "word_correct": 95
+  }
+}
