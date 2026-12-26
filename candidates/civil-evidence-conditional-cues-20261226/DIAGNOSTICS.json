@@ -1,0 +1,118 @@
+{
+  "cross_split": {
+    "exact_matches": 0,
+    "left_rows": 3456,
+    "right_rows": 3456,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.036231884057971016
+  },
+  "direction_pairs": 1728,
+  "equal_word_bag_pairs": 1728,
+  "label_changing_direction_pairs": 768,
+  "label_counts": {
+    "conflicting": 384,
+    "refuted": 1152,
+    "supported": 1152,
+    "unknown": 768
+  },
+  "label_or_count_changing_direction_pairs": 1152,
+  "ordered_ngrams": {
+    "en": {
+      "1": {
+        "dev": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 246,
+          "total": 432
+        },
+        "test": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 232,
+          "total": 432
+        }
+      },
+      "2": {
+        "dev": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 256,
+          "total": 432
+        },
+        "test": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 240,
+          "total": 432
+        }
+      },
+      "3": {
+        "dev": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 224,
+          "total": 432
+        },
+        "test": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 200,
+          "total": 432
+        }
+      }
+    },
+    "uk": {
+      "1": {
+        "dev": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 196,
+          "total": 432
+        },
+        "test": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 188,
+          "total": 432
+        }
+      },
+      "2": {
+        "dev": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 160,
+          "total": 432
+        },
+        "test": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 172,
+          "total": 432
+        }
+      },
+      "3": {
+        "dev": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 168,
+          "total": 432
+        },
+        "test": {
+          "changed_both_correct": 0,
+          "changed_pairs": 96,
+          "correct": 144,
+          "total": 432
+        }
+      }
+    }
+  },
+  "prior": {
+    "exact_matches": 0,
+    "left_rows": 3456,
+    "right_rows": 10904,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.021352313167259787
+  },
+  "rows": 3456,
+  "worlds": 216
+}
