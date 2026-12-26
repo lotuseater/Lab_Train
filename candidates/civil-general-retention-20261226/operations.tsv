@@ -1,0 +1,31 @@
+group_id	operation	answer_mode	reason
+seed-packets	arithmetic	derived	multiply packet count then subtract planted seeds
+market-baskets	arithmetic	derived	multiply basket size then add loose apples
+ribbon-pieces	arithmetic	derived	subtract cut length and divide remaining length
+paint-jars	arithmetic	derived	multiply group quantity then subtract returns
+notebook-sheets	arithmetic	derived	subtract removed sheets and divide remainder
+fruit-trays	arithmetic	derived	multiply tray count then subtract sales
+tea-break	time_calculation	derived	add two durations to start time
+walk-library	time_calculation	derived	add walking and catalogue durations
+class-calendar	time_calculation	derived	advance weekday by stated days
+parcel-collection	time_calculation	derived	add successive intervals
+choir-interval	time_calculation	derived	advance weekday by stated days
+cake-cooling	time_calculation	derived	add cooling and decoration intervals
+drawer-key	reference_binding	derived	resolve elliptical recipient and unchanged ownership
+route-map	reference_binding	derived	resolve contrasting object-recipient binding
+green-folder	reference_binding	derived	resolve elliptical document-container binding
+borrowed-book	reference_binding	derived	track transfer of atlas separately from dictionary
+shelf-label	reference_binding	derived	track unaffected container under other move
+ticket-exchange	explicit_retrieval	explicit	museum ticket recipient stated directly
+soil-balance	arithmetic	derived	subtract two measured masses
+paper-absorption	comparison	derived	compare two measured heights
+thermometer-room	comparison	derived	compare earlier and later temperature
+plant-light	comparison	derived	compare measured growth in two conditions
+dissolved-salt	comparison	derived	compare measured dissolved masses
+pendulum-count	comparison	derived	compare counts over identical intervals
+quiet-request	linguistic_inference	derived	interpret polite interrogative as requested action
+cupboard-quantifier	linguistic_inference	derived	derive existence from negated universal
+meeting-exception	explicit_retrieval	explicit	extract explicitly stated exception day
+borrow-not	explicit_retrieval	explicit	extract explicitly affirmed borrowed object
+shipment-passive	linguistic_inference	derived	distinguish passive agent and recipient
+all-but-one	explicit_retrieval	explicit	extract explicitly named exception colour

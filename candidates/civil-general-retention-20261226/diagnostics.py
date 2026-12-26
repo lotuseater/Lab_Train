@@ -38,6 +38,7 @@ def prior_rows(local_map):
     return out
 from score import exact,summarize,compare as compare_predictions
 from inverse_check import check
+from strata import literal
 def controls(rows):
     result={}
     for s in SPLITS:
@@ -55,7 +56,9 @@ def controls(rows):
             "always_yes":{r["id"]:"так" if r["language"]=="uk" else "yes" for r in rs},
             "always_no":{r["id"]:"ні" if r["language"]=="uk" else "no" for r in rs},
         }
-        result[s]=dict(gold=summarize(rs,exact(rs,gold)),stale=summarize(rs,exact(rs,stale)),
+        # Gold-dependent oracle isolates a possible scoring artefact; not an inference baseline.
+        literal_oracle={r["id"]:r["answer"] if literal(r) else "" for r in rs}
+        result[s]=dict(literal_oracle=summarize(rs,exact(rs,literal_oracle)),gold=summarize(rs,exact(rs,gold)),stale=summarize(rs,exact(rs,stale)),
             simulated_gold_to_stale=compare_predictions(rs,gold,stale),
             shortcuts={k:summarize(rs,exact(rs,p)) for k,p in pred.items()},
             gold_appears_in_context=sum(any(re.search(r"(?<!\w)"+re.escape(norm(a))+r"(?!\w)",norm(r["prompt"].split("\n")[0])) for a in r["accepted"]) for r in rs))
@@ -64,5 +67,5 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--local-map",required=True);a=p.parse_args();rows=build()
     result=dict(rows=len(rows),groups=len({r["group_id"] for r in rows}),inverse_checks=check(rows),
         cross_split=compare(rows,rows,True),prior=compare(rows,prior_rows(a.local_map)),controls=controls(rows))
-    print(json.dumps(result,sort_keys=True,indent=2))
+    print(json.dumps(result,sort_keys=True,separators=(",",":")))
 if __name__=="__main__":main()
