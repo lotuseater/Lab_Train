@@ -1,0 +1,17 @@
+# id|split|lang|claim order|asserted clause|unasserted clause
+t1|train|uk|pn|{nom} висуває твердження «{c}».|{nom} не висуває твердження «{c}».
+t1|train|en|pn|{nom} asserts: “{c}”.|{nom} does not assert: “{c}”.
+t2|train|uk|np|Повідомлення від {gen} містить твердження «{c}».|Повідомлення від {gen} не містить твердження «{c}».
+t2|train|en|np|The account from {nom} contains the assertion “{c}”.|The account from {nom} does not contain the assertion “{c}”.
+t3|train|uk|np|«{c}» — саме таке твердження висловлює {nom}.|«{c}» — такого твердження {nom} не висловлює.
+t3|train|en|np|“{c}” is an assertion made by {nom}.|“{c}” is not an assertion made by {nom}.
+t4|train|uk|pn|Від {gen} надійшло свідчення зі змістом «{c}».|Від {gen} не надійшло свідчення зі змістом «{c}».
+t4|train|en|pn|A report with the content “{c}” came from {nom}.|No report with the content “{c}” came from {nom}.
+d1|dev|uk|np|Твердження «{c}» від імені {gen} було внесено до звіту.|Твердження «{c}» від імені {gen} до звіту внесено не було.
+d1|dev|en|np|The assertion “{c}” was entered in the report in {nom}'s name.|The assertion “{c}” was not entered in the report in {nom}'s name.
+d2|dev|uk|pn|Щодо твердження «{c}»: це висновок, засвідчений {ins}.|Щодо твердження «{c}»: {nom} такого висновку не засвідчує.
+d2|dev|en|pn|Regarding the assertion “{c}”: this is a finding attested by {nom}.|Regarding the assertion “{c}”: {nom} does not attest to such a finding.
+e1|test|uk|pn|«{c}» — це висловлений {ins} висновок.|«{c}» — висновок, якого {nom} не висловлює.
+e1|test|en|pn|“{c}” — a finding expressed by {nom}.|“{c}” — a finding {nom} leaves unexpressed.
+e2|test|uk|np|Як висновок {gen} записано «{c}».|Як висновок {gen} фразу «{c}» не записано.
+e2|test|en|np|The wording “{c}” is recorded as {nom}'s finding.|The wording “{c}” is not recorded as {nom}'s finding.
