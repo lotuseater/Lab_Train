@@ -90,3 +90,29 @@ correction scope); freeze a separate nonpublic human-written test; compare
 equal-token-budget baselines on general language comprehension, ordinary
 science/math and unrelated general reasoning to detect forgetting. Neither
 this package nor the two prior civil candidates is a training authorization.
+
+## Root-identity scoring erratum (board 3281)
+
+The historical label/count metrics are unchanged. Optional prediction fields
+support_roots and against_roots are arrays of canonical A/B/C root IDs (both
+arrays supplied or neither). IDs must be valid and unique, sets disjoint,
+cardinalities exactly agree with the predicted counts. Array order does not
+matter. Absence of these fields (including on missing predictions) is
+missing root prediction; it never receives root/full correctness or
+bilingual root-consistency credit. A partial or malformed root prediction
+is rejected. root_set_exact is correct identities irrespective of label;
+full_structured_exact additionally requires label and both counts. It is not
+a free-text explanation quality metric. Snapshot and bilingual/wording
+groups get root and full exact scores; root_consistent merely measures
+agreement, NOT correctness, and requires all predictions present. Additional
+snapshot strata separate same-label/count-changing and identity-only changes.
+
+Board 3281 reproduced on all 576 original held records with intentionally
+wrong valid disjoint roots whenever an alternative with the same counts
+exists: legacy count+label 576/576 vs root/full exact 176/576 (400 wrong);
+bilingual/question worlds legacy 144/144 vs full 44/144; all 144/144
+root-consistent despite many errors. Changed-label snapshots legacy 180/180
+vs full 0/180; unchanged-label snapshots legacy 108/108 vs full 28/108.
+56 unchanged-label pairs change counts; 0 identity-only pairs on this bank.
+New four regression tests; 15/15 total local tests. No data, training
+manifest, model execution or older benchmarks altered.

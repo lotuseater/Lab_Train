@@ -157,3 +157,28 @@ equal supervised-token dose, checkpoint and optimization budgets, a replay
 baseline, independent ordinary-language retention and math panels, confusion
 by evidence label, both-correct contrast scores and group-wise uncertainty.
 No queue, pod, model or training changes made.
+
+## Versioned wording errata after blind model review (board 3303)
+
+The independent reviewer reported 287/288 held labels matching (six original
+story groups, not 288 independent cases); the single differing label was a
+reviewer slip. This was a **model review, not human validation**. The reviewer
+identified ambiguity in slides' "active" entries, an inconsistent
+locate/return duty in inventory (and unnatural "дошукати"), and irrelevant
+seating availability in lecture. These are addressed in an opt-in versioned
+held view; the original files, IDs, labels, checksums, earlier scores and
+training/dev records are unchanged. The corrected rows retain the original
+case/group/label/response and have new -r2 IDs and revision_of parent IDs.
+
+    python -m unittest test_review_v2 -v
+    python review_v2.py --output /tmp/civil-170-held-v2.jsonl
+
+Use an unused output filename outside this bank. The default produces 288
+held rows, 128 wording revisions (64 slides, 32 inventory, 32 lecture); use
+--changed-only for only the errata. Do not count these as new independent
+data or pool v1 and v2 in evaluation; compare on the same cases. No stored
+duplicate records or active training edits. Original 1152 rows and revised
+readback validate with the same gold metadata and template-level inverse
+checks, not a new semantic review. Ask the independent reviewer to assess the
+corrected subset blind (naturalness and semantic correctness separately),
+rather than treating wording correction as verified by author tests.
