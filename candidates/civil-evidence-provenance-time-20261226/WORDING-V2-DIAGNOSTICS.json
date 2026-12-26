@@ -1,0 +1,39 @@
+{
+  "balanced_bag_strata": 96,
+  "counts": {
+    "dev": {
+      "A_target_initially_unknown": 176,
+      "A_untouched_includes_unknown": 400,
+      "B_swap_includes_unknown": 392,
+      "B_untouched_unknown": 184,
+      "all_scope_snapshot_checks": 3456,
+      "metadata_identical": 576,
+      "rows": 576,
+      "two_lines_changed": 576
+    },
+    "test": {
+      "A_target_initially_unknown": 208,
+      "A_untouched_includes_unknown": 368,
+      "B_swap_includes_unknown": 392,
+      "B_untouched_unknown": 184,
+      "all_scope_snapshot_checks": 3456,
+      "metadata_identical": 576,
+      "rows": 576,
+      "two_lines_changed": 576
+    },
+    "train": {
+      "A_target_initially_unknown": 344,
+      "A_untouched_includes_unknown": 808,
+      "B_swap_includes_unknown": 744,
+      "B_untouched_unknown": 408,
+      "all_scope_snapshot_checks": 6912,
+      "metadata_identical": 1152,
+      "rows": 1152,
+      "two_lines_changed": 1152
+    }
+  },
+  "rows": 2304,
+  "source_blobs_verified": 6,
+  "template_pairs": 24,
+  "unique_prompts": 2304
+}

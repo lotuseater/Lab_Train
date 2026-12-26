@@ -1,0 +1,272 @@
+{
+  "dev": {
+    "all_negative": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 1954
+    },
+    "all_positive": {
+      "normalized_accept": 630,
+      "normalized_error": 0,
+      "strict_accept": 180,
+      "strict_error": 450,
+      "total": 630
+    },
+    "case_punctuation": {
+      "normalized_accept": 180,
+      "normalized_error": 0,
+      "strict_accept": 180,
+      "strict_error": 0,
+      "total": 180
+    },
+    "clock_12h": {
+      "normalized_accept": 12,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 12,
+      "total": 12
+    },
+    "clock_dot": {
+      "normalized_accept": 24,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 24,
+      "total": 24
+    },
+    "clock_prefix": {
+      "normalized_accept": 24,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 24,
+      "total": 24
+    },
+    "extra_text": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "integer_decimal": {
+      "normalized_accept": 72,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 72,
+      "total": 72
+    },
+    "negated": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "number_words": {
+      "normalized_accept": 48,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 48,
+      "total": 48
+    },
+    "opposite_alias": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 260
+    },
+    "opposite_world": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 422
+    },
+    "prefix": {
+      "normalized_accept": 180,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 180,
+      "total": 180
+    },
+    "prefixed_negation": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "two_answers": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "typed_alias": {
+      "normalized_accept": 90,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 90,
+      "total": 90
+    },
+    "unsupported_number_format": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 144
+    },
+    "wrong_clock": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 120
+    },
+    "wrong_number": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 288
+    }
+  },
+  "test": {
+    "all_negative": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 1956
+    },
+    "all_positive": {
+      "normalized_accept": 622,
+      "normalized_error": 0,
+      "strict_accept": 180,
+      "strict_error": 442,
+      "total": 622
+    },
+    "case_punctuation": {
+      "normalized_accept": 180,
+      "normalized_error": 0,
+      "strict_accept": 180,
+      "strict_error": 0,
+      "total": 180
+    },
+    "clock_12h": {
+      "normalized_accept": 12,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 12,
+      "total": 12
+    },
+    "clock_dot": {
+      "normalized_accept": 24,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 24,
+      "total": 24
+    },
+    "clock_prefix": {
+      "normalized_accept": 24,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 24,
+      "total": 24
+    },
+    "extra_text": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "integer_decimal": {
+      "normalized_accept": 54,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 54,
+      "total": 54
+    },
+    "negated": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "number_words": {
+      "normalized_accept": 36,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 36,
+      "total": 36
+    },
+    "opposite_alias": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 334
+    },
+    "opposite_world": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 458
+    },
+    "prefix": {
+      "normalized_accept": 180,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 180,
+      "total": 180
+    },
+    "prefixed_negation": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "two_answers": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 180
+    },
+    "typed_alias": {
+      "normalized_accept": 112,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 112,
+      "total": 112
+    },
+    "unsupported_number_format": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 108
+    },
+    "wrong_clock": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 120
+    },
+    "wrong_number": {
+      "normalized_accept": 0,
+      "normalized_error": 0,
+      "strict_accept": 0,
+      "strict_error": 0,
+      "total": 216
+    }
+  }
+}
