@@ -1,0 +1,864 @@
+{
+  "cross_split": {
+    "exact_matches": 0,
+    "left_rows": 512,
+    "right_rows": 512,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.061452513966480445
+  },
+  "matched_strata": 64,
+  "prior": {
+    "exact_matches": 0,
+    "left_rows": 512,
+    "right_rows": 14360,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.03680981595092025
+  },
+  "rows": 512,
+  "shape_equal_rows": {
+    "global": 512,
+    "position": 512
+  },
+  "structural": {
+    "en": {
+      "global-forest": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      },
+      "global-linear": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      },
+      "position-forest": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      },
+      "position-linear": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      }
+    },
+    "uk": {
+      "global-forest": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      },
+      "global-linear": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      },
+      "position-forest": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      },
+      "position-linear": {
+        "dev": {
+          "correct": 16,
+          "groups": {
+            "form-check": [
+              4,
+              16
+            ],
+            "leaf-droplet": [
+              4,
+              16
+            ],
+            "model-window": [
+              4,
+              16
+            ],
+            "workshop-slot": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "test": {
+          "correct": 16,
+          "groups": {
+            "bead-count": [
+              4,
+              16
+            ],
+            "exhibit-consent": [
+              4,
+              16
+            ],
+            "frost-pattern": [
+              4,
+              16
+            ],
+            "team-notes": [
+              4,
+              16
+            ]
+          },
+          "majority": 16,
+          "paired_both_correct": 0,
+          "paired_total": 192,
+          "total": 64
+        },
+        "train": {
+          "correct": 32,
+          "groups": {
+            "hall-feedback": [
+              4,
+              16
+            ],
+            "indicator": [
+              4,
+              16
+            ],
+            "license-note": [
+              4,
+              16
+            ],
+            "microscope": [
+              4,
+              16
+            ],
+            "paper-stand": [
+              4,
+              16
+            ],
+            "poem-permission": [
+              4,
+              16
+            ],
+            "reading-copy": [
+              4,
+              16
+            ],
+            "shared-scissors": [
+              4,
+              16
+            ]
+          },
+          "majority": 32,
+          "paired_both_correct": 0,
+          "paired_total": 384,
+          "total": 128
+        }
+      }
+    }
+  },
+  "word_char_bag_equal_rows": 512,
+  "word_ngrams": {
+    "en": {
+      "1": {
+        "dev": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        },
+        "test": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        }
+      },
+      "2": {
+        "dev": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        },
+        "test": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        }
+      },
+      "3": {
+        "dev": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        },
+        "test": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        }
+      }
+    },
+    "uk": {
+      "1": {
+        "dev": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        },
+        "test": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        }
+      },
+      "2": {
+        "dev": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        },
+        "test": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        }
+      },
+      "3": {
+        "dev": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        },
+        "test": {
+          "both_correct": 0,
+          "correct": 16,
+          "pairs": 192,
+          "total": 64
+        }
+      }
+    }
+  },
+  "worlds": 128
+}
