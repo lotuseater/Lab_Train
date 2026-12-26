@@ -1,0 +1,947 @@
+{
+  "evidence_kind": "synthetic_controls_not_model_outputs",
+  "panels": {
+    "general": {
+      "cases": {
+        "both_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 90,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 90,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 90,
+          "uk_correct": 0
+        },
+        "different_wrong": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 90,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 90,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 90,
+          "uk_correct": 0
+        },
+        "en_only": {
+          "both_known": 90,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 90,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 90,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "gold": {
+          "both_known": 90,
+          "correctness": {
+            "both_correct": 90,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 90,
+          "known_agreement": 90,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 90
+        },
+        "mixed_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 90,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 45,
+            "same_known_wrong": 0,
+            "uk_unmapped": 45
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "same_wrong": {
+          "both_known": 90,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 90,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 90,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 90,
+            "uk_unmapped": 0
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "uk_only": {
+          "both_known": 90,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 90
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 90,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 90
+        }
+      },
+      "gold_to_en_only": {
+        "both_correct": {
+          "both_correct": 0,
+          "en_only": 90,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "en_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "neither": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "uk_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        }
+      },
+      "panel": "general",
+      "rows": 180,
+      "synthetic_predictions": 1260
+    },
+    "notebook": {
+      "cases": {
+        "both_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 1536,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 1536,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 1536,
+          "uk_correct": 0
+        },
+        "different_wrong": {
+          "both_known": 1536,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 1536,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 1536,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "en_only": {
+          "both_known": 1536,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 1536,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 1536,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "gold": {
+          "both_known": 1536,
+          "correctness": {
+            "both_correct": 1536,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 1536,
+          "known_agreement": 1536,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 1536
+        },
+        "mixed_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 1536,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 768,
+            "same_known_wrong": 0,
+            "uk_unmapped": 768
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "same_wrong": {
+          "both_known": 1536,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 1536,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 1536,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 1536,
+            "uk_unmapped": 0
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "uk_only": {
+          "both_known": 1536,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 1536
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 1536,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 1536
+        }
+      },
+      "gold_to_en_only": {
+        "both_correct": {
+          "both_correct": 0,
+          "en_only": 1536,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "en_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "neither": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "uk_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        }
+      },
+      "panel": "notebook",
+      "rows": 3072,
+      "synthetic_predictions": 21504
+    },
+    "order": {
+      "cases": {
+        "both_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 2304,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 2304,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 2304,
+          "uk_correct": 0
+        },
+        "different_wrong": {
+          "both_known": 2304,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 2304,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 2304,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "en_only": {
+          "both_known": 2304,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 2304,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 2304,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "gold": {
+          "both_known": 2304,
+          "correctness": {
+            "both_correct": 2304,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 2304,
+          "known_agreement": 2304,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 2304
+        },
+        "last_A_in_presentation": {
+          "both_known": 2304,
+          "correctness": {
+            "both_correct": 1632,
+            "en_only": 0,
+            "neither": 672,
+            "uk_only": 0
+          },
+          "en_correct": 1632,
+          "known_agreement": 2304,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 672,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 1632
+        },
+        "mixed_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 2304,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 1152,
+            "same_known_wrong": 0,
+            "uk_unmapped": 1152
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "same_wrong": {
+          "both_known": 2304,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 2304,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 2304,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 2304,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "uk_only": {
+          "both_known": 2304,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 2304
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 2304,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 2304
+        }
+      },
+      "gold_to_en_only": {
+        "both_correct": {
+          "both_correct": 0,
+          "en_only": 2304,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "en_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "neither": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "uk_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        }
+      },
+      "panel": "order",
+      "rows": 4608,
+      "synthetic_predictions": 36864
+    },
+    "quant": {
+      "cases": {
+        "both_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 48,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 48,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 48,
+          "uk_correct": 0
+        },
+        "different_wrong": {
+          "both_known": 42,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 48,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 6,
+            "different_known_wrong": 42,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 6,
+          "uk_correct": 0
+        },
+        "en_only": {
+          "both_known": 48,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 48,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 48,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "gold": {
+          "both_known": 48,
+          "correctness": {
+            "both_correct": 48,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 48,
+          "known_agreement": 48,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 48
+        },
+        "mixed_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 48,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 24,
+            "same_known_wrong": 0,
+            "uk_unmapped": 24
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "same_wrong": {
+          "both_known": 48,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 48,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 48,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 48,
+            "uk_unmapped": 0
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "uk_only": {
+          "both_known": 48,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 48
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 48,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 48
+        }
+      },
+      "gold_to_en_only": {
+        "both_correct": {
+          "both_correct": 0,
+          "en_only": 48,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "en_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "neither": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "uk_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        }
+      },
+      "panel": "quant",
+      "rows": 96,
+      "synthetic_predictions": 672
+    },
+    "rule": {
+      "cases": {
+        "both_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 112,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 112,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 112,
+          "uk_correct": 0
+        },
+        "different_wrong": {
+          "both_known": 112,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 112,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 112,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "en_only": {
+          "both_known": 112,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 112,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 112,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "gold": {
+          "both_known": 112,
+          "correctness": {
+            "both_correct": 112,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 112,
+          "known_agreement": 112,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 112
+        },
+        "mixed_unmapped": {
+          "both_known": 0,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 112,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 56,
+            "same_known_wrong": 0,
+            "uk_unmapped": 56
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "same_wrong": {
+          "both_known": 112,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 112,
+            "uk_only": 0
+          },
+          "en_correct": 0,
+          "known_agreement": 112,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 112,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 0
+        },
+        "transliteration": {
+          "both_known": 96,
+          "correctness": {
+            "both_correct": 96,
+            "en_only": 16,
+            "neither": 0,
+            "uk_only": 0
+          },
+          "en_correct": 112,
+          "known_agreement": 96,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 96
+        },
+        "uk_only": {
+          "both_known": 112,
+          "correctness": {
+            "both_correct": 0,
+            "en_only": 0,
+            "neither": 0,
+            "uk_only": 112
+          },
+          "en_correct": 0,
+          "known_agreement": 0,
+          "neither": {
+            "both_unmapped": 0,
+            "different_known_wrong": 0,
+            "en_unmapped": 0,
+            "same_known_wrong": 0,
+            "uk_unmapped": 0
+          },
+          "pairs": 112,
+          "same_raw_both_unmapped": 0,
+          "uk_correct": 112
+        }
+      },
+      "gold_to_en_only": {
+        "both_correct": {
+          "both_correct": 0,
+          "en_only": 112,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "en_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "neither": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        },
+        "uk_only": {
+          "both_correct": 0,
+          "en_only": 0,
+          "neither": 0,
+          "uk_only": 0
+        }
+      },
+      "panel": "rule",
+      "rows": 224,
+      "synthetic_predictions": 1792
+    }
+  }
+}
