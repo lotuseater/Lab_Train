@@ -1,0 +1,3375 @@
+{
+  "cardinality_probes": {
+    "full": {
+      "1": {
+        "en": {
+          "correct": 15,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      },
+      "2": {
+        "en": {
+          "correct": 32,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      },
+      "3": {
+        "en": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      },
+      "4": {
+        "en": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      }
+    },
+    "shape": {
+      "1": {
+        "en": {
+          "correct": 16,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 16,
+          "majority_correct": 24,
+          "total": 56
+        }
+      }
+    },
+    "update": {
+      "1": {
+        "en": {
+          "correct": 32,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 32,
+          "majority_correct": 24,
+          "total": 56
+        }
+      },
+      "2": {
+        "en": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      },
+      "3": {
+        "en": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      },
+      "4": {
+        "en": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        },
+        "uk": {
+          "correct": 24,
+          "majority_correct": 24,
+          "total": 56
+        }
+      }
+    }
+  },
+  "controls": {
+    "dev": {
+      "assert_one_alternative": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          24,
+          56
+        ],
+        "all_three_per_language": [
+          48,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          72,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          48,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "kitchen": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "lens": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "library": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "mosaic": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "notebook": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sediment": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "seedling": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 144,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 48,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 48,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 48,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "cartesian_marginals": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          40,
+          56
+        ],
+        "all_three_per_language": [
+          80,
+          112
+        ],
+        "bilingual_agreement": [
+          152,
+          168
+        ],
+        "bilingual_both_correct": [
+          152,
+          168
+        ],
+        "coherence_three": [
+          80,
+          112
+        ],
+        "coherent_and_correct": [
+          80,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 32,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 32
+          },
+          "second_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          },
+          "science": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "kitchen": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "lens": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "library": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "mosaic": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "notebook": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "sediment": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "seedling": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          },
+          "uk": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          }
+        },
+        "overall": {
+          "correct": 304,
+          "present": 336,
+          "total": 336,
+          "valid": 304
+        },
+        "task": {
+          "alternatives": {
+            "correct": 80,
+            "present": 112,
+            "total": 112,
+            "valid": 80
+          },
+          "certain": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 32
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 32
+          },
+          "second_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "gold": {
+        "all_42_per_story": [
+          8,
+          8
+        ],
+        "all_six_per_world": [
+          56,
+          56
+        ],
+        "all_three_per_language": [
+          112,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          168,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          112,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 48,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "kitchen": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "lens": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "library": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "mosaic": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "notebook": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sediment": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "seedling": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 336,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "ignore_verified_updates": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          16,
+          56
+        ],
+        "all_three_per_language": [
+          32,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          48,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          32,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 48,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "kitchen": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "lens": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "library": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "mosaic": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "notebook": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sediment": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "seedling": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 96,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 32,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 32,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 32,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "only_joint_clarification": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          40,
+          56
+        ],
+        "all_three_per_language": [
+          80,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          152,
+          168
+        ],
+        "coherence_three": [
+          80,
+          112
+        ],
+        "coherent_and_correct": [
+          80,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 48,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "kitchen": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "lens": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "library": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "mosaic": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "notebook": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sediment": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "seedling": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 304,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 80,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "treat_guess_as_verified": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          48,
+          56
+        ],
+        "all_three_per_language": [
+          96,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          144,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          96,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "kitchen": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "lens": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "library": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "mosaic": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "notebook": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sediment": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "seedling": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 288,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 96,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 96,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 96,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "wrong_fixed": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          0,
+          56
+        ],
+        "all_three_per_language": [
+          0,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          112,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          0,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 32,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          0,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "access": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "kitchen": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "lens": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "library": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "mosaic": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "notebook": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sediment": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "seedling": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 224,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 0,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      }
+    },
+    "test": {
+      "assert_one_alternative": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          24,
+          56
+        ],
+        "all_three_per_language": [
+          48,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          72,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          48,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "choir": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "clay": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "fossil": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "garden": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "ink": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sound": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "translation": {
+            "correct": 18,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 72,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 144,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 48,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 48,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 48,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "cartesian_marginals": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          40,
+          56
+        ],
+        "all_three_per_language": [
+          80,
+          112
+        ],
+        "bilingual_agreement": [
+          152,
+          168
+        ],
+        "bilingual_both_correct": [
+          152,
+          168
+        ],
+        "coherence_three": [
+          80,
+          112
+        ],
+        "coherent_and_correct": [
+          80,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 32,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 32
+          },
+          "second_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          },
+          "science": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "choir": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "clay": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "fossil": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "garden": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "ink": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "sound": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          },
+          "translation": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 38
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          },
+          "uk": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 152
+          }
+        },
+        "overall": {
+          "correct": 304,
+          "present": 336,
+          "total": 336,
+          "valid": 304
+        },
+        "task": {
+          "alternatives": {
+            "correct": 80,
+            "present": 112,
+            "total": 112,
+            "valid": 80
+          },
+          "certain": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 32
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 32
+          },
+          "second_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "gold": {
+        "all_42_per_story": [
+          8,
+          8
+        ],
+        "all_six_per_world": [
+          56,
+          56
+        ],
+        "all_three_per_language": [
+          112,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          168,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          112,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 48,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "choir": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "clay": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "fossil": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "garden": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "ink": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sound": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "translation": {
+            "correct": 42,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 168,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 336,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "ignore_verified_updates": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          16,
+          56
+        ],
+        "all_three_per_language": [
+          32,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          48,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          32,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 48,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "choir": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "clay": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "fossil": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "garden": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "ink": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sound": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "translation": {
+            "correct": 12,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 48,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 96,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 32,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 32,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 32,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "only_joint_clarification": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          40,
+          56
+        ],
+        "all_three_per_language": [
+          80,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          152,
+          168
+        ],
+        "coherence_three": [
+          80,
+          112
+        ],
+        "coherent_and_correct": [
+          80,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 48,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "choir": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "clay": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "fossil": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "garden": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "ink": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sound": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "translation": {
+            "correct": 38,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 152,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 304,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 80,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "treat_guess_as_verified": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          48,
+          56
+        ],
+        "all_three_per_language": [
+          96,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          144,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          96,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 0,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_nonshared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 48,
+            "changed_both_correct": 48,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          16,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "choir": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "clay": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "fossil": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "garden": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "ink": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sound": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "translation": {
+            "correct": 36,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 144,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 288,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 96,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 96,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 96,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 0,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 48,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      },
+      "wrong_fixed": {
+        "all_42_per_story": [
+          0,
+          8
+        ],
+        "all_six_per_world": [
+          0,
+          56
+        ],
+        "all_three_per_language": [
+          0,
+          112
+        ],
+        "bilingual_agreement": [
+          168,
+          168
+        ],
+        "bilingual_both_correct": [
+          112,
+          168
+        ],
+        "coherence_three": [
+          112,
+          112
+        ],
+        "coherent_and_correct": [
+          0,
+          112
+        ],
+        "contrasts": {
+          "both": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "first_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "guess": {
+            "both_correct": 32,
+            "changed_both_correct": 0,
+            "gold_changed": 0,
+            "total": 48,
+            "unchanged_agreement": 48
+          },
+          "second_nonshared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          },
+          "second_shared": {
+            "both_correct": 32,
+            "changed_both_correct": 32,
+            "gold_changed": 48,
+            "total": 48,
+            "unchanged_agreement": 0
+          }
+        },
+        "domain": {
+          "civil": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "science": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "fixed_correct_every_variant": [
+          0,
+          16
+        ],
+        "fixed_stability": [
+          16,
+          16
+        ],
+        "group": {
+          "caption": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "choir": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "clay": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "fossil": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "garden": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "ink": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "sound": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          },
+          "translation": {
+            "correct": 28,
+            "present": 42,
+            "total": 42,
+            "valid": 42
+          }
+        },
+        "language": {
+          "en": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          },
+          "uk": {
+            "correct": 112,
+            "present": 168,
+            "total": 168,
+            "valid": 168
+          }
+        },
+        "overall": {
+          "correct": 224,
+          "present": 336,
+          "total": 336,
+          "valid": 336
+        },
+        "task": {
+          "alternatives": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "certain": {
+            "correct": 0,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          },
+          "clarify": {
+            "correct": 112,
+            "present": 112,
+            "total": 112,
+            "valid": 112
+          }
+        },
+        "variant": {
+          "base": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "both": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "first_shared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "guess": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_nonshared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          },
+          "second_shared": {
+            "correct": 32,
+            "present": 48,
+            "total": 48,
+            "valid": 48
+          }
+        }
+      }
+    }
+  },
+  "cross_split": {
+    "exact_matches": 0,
+    "left_rows": 672,
+    "right_rows": 672,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0045662100456621
+  },
+  "cross_split_without_question": {
+    "exact_matches": 0,
+    "left_rows": 672,
+    "right_rows": 672,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "groups": 16,
+  "inverse_checks": 672,
+  "prior": {
+    "exact_matches": 0,
+    "left_rows": 672,
+    "right_rows": 57808,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "prior_without_question": {
+    "exact_matches": 0,
+    "left_rows": 672,
+    "right_rows": 57808,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "rows": 672
+}
