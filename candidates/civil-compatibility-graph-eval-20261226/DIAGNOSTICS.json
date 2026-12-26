@@ -1,0 +1,3907 @@
+{
+  "cross_split": {
+    "exact_matches": 0,
+    "left_rows": 1536,
+    "right_rows": 1536,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.013937282229965157
+  },
+  "cross_split_without_question": {
+    "exact_matches": 0,
+    "left_rows": 1536,
+    "right_rows": 1536,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "inverse_checks": 1536,
+  "prior": {
+    "exact_matches": 0,
+    "left_rows": 1536,
+    "right_rows": 58480,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.031746031746031744
+  },
+  "prior_without_question": {
+    "exact_matches": 0,
+    "left_rows": 1536,
+    "right_rows": 58480,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.015
+  },
+  "rows": 1536,
+  "split": {
+    "dev": {
+      "controls": {
+        "cartesian_marginals": {
+          "all3": [
+            216,
+            256
+          ],
+          "all6": [
+            108,
+            128
+          ],
+          "all96": [
+            3,
+            8
+          ],
+          "bilingual_both": [
+            356,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            216,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 74,
+              "correct_pair": 76,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 26,
+              "correct_pair": 76,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 76,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 74,
+              "correct_pair": 76,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 52,
+              "correct_pair": 76,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 68,
+              "correct_pair": 76,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 56,
+              "correct_pair": 76,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 348,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 364,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              66,
+              94
+            ],
+            "alternatives_unchanged": [
+              34,
+              34
+            ],
+            "certain_changed": [
+              82,
+              82
+            ],
+            "certain_unchanged": [
+              46,
+              46
+            ],
+            "changed": [
+              198,
+              242
+            ],
+            "clarify_changed": [
+              50,
+              66
+            ],
+            "clarify_unchanged": [
+              62,
+              62
+            ],
+            "unchanged": [
+              142,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 88,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 624,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 88,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 356,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 356,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 712,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 712,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 216,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 240,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 88,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 88,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "choose_one": {
+          "all3": [
+            116,
+            256
+          ],
+          "all6": [
+            58,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            174,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            116,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 4,
+              "correct_pair": 6,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 6,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 6,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 4,
+              "correct_pair": 6,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 6,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 4,
+              "correct_pair": 6,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 6,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 174,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 174,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              14,
+              94
+            ],
+            "alternatives_unchanged": [
+              26,
+              34
+            ],
+            "certain_changed": [
+              14,
+              82
+            ],
+            "certain_unchanged": [
+              26,
+              46
+            ],
+            "changed": [
+              28,
+              242
+            ],
+            "clarify_changed": [
+              0,
+              66
+            ],
+            "clarify_unchanged": [
+              40,
+              62
+            ],
+            "unchanged": [
+              92,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 72,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 6,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 288,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 174,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 174,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 348,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 348,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 116,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 116,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 116,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 6,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 6,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 48,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "gold": {
+          "all3": [
+            256,
+            256
+          ],
+          "all6": [
+            128,
+            128
+          ],
+          "all96": [
+            8,
+            8
+          ],
+          "bilingual_both": [
+            384,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            256,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 94,
+              "correct_pair": 96,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 42,
+              "correct_pair": 96,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 96,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 94,
+              "correct_pair": 96,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 72,
+              "correct_pair": 96,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 88,
+              "correct_pair": 96,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 72,
+              "correct_pair": 96,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              94,
+              94
+            ],
+            "alternatives_unchanged": [
+              34,
+              34
+            ],
+            "certain_changed": [
+              82,
+              82
+            ],
+            "certain_unchanged": [
+              46,
+              46
+            ],
+            "changed": [
+              242,
+              242
+            ],
+            "clarify_changed": [
+              66,
+              66
+            ],
+            "clarify_unchanged": [
+              62,
+              62
+            ],
+            "unchanged": [
+              142,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 672,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 768,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 768,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "ignore_graph_change": {
+          "all3": [
+            162,
+            256
+          ],
+          "all6": [
+            81,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            263,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            162,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 52,
+              "correct_pair": 52,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 30,
+              "correct_pair": 54,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 56,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 56,
+              "correct_pair": 56,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 44,
+              "correct_pair": 50,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 42,
+              "correct_pair": 48,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 36,
+              "correct_pair": 52,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 270,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 256,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              0,
+              94
+            ],
+            "alternatives_unchanged": [
+              34,
+              34
+            ],
+            "certain_changed": [
+              0,
+              82
+            ],
+            "certain_unchanged": [
+              46,
+              46
+            ],
+            "changed": [
+              0,
+              242
+            ],
+            "clarify_changed": [
+              0,
+              66
+            ],
+            "clarify_unchanged": [
+              62,
+              62
+            ],
+            "unchanged": [
+              142,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 466,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 263,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 263,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 526,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 526,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 162,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 174,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 190,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 56,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 86,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 56,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 56,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "ignore_relation_23": {
+          "all3": [
+            174,
+            256
+          ],
+          "all6": [
+            87,
+            128
+          ],
+          "all96": [
+            4,
+            8
+          ],
+          "bilingual_both": [
+            282,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            174,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 56,
+              "correct_pair": 56,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 32,
+              "correct_pair": 58,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 60,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 60,
+              "correct_pair": 60,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 48,
+              "correct_pair": 54,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 46,
+              "correct_pair": 52,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 38,
+              "correct_pair": 50,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 282,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 282,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              52,
+              94
+            ],
+            "alternatives_unchanged": [
+              26,
+              34
+            ],
+            "certain_changed": [
+              46,
+              82
+            ],
+            "certain_unchanged": [
+              38,
+              46
+            ],
+            "changed": [
+              136,
+              242
+            ],
+            "clarify_changed": [
+              38,
+              66
+            ],
+            "clarify_unchanged": [
+              52,
+              62
+            ],
+            "unchanged": [
+              116,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 52,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 38,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 512,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 52,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 282,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 282,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 564,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 564,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 174,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 196,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 194,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 82,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 64,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 92,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 72,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 72,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "ignore_verified_updates": {
+          "all3": [
+            100,
+            256
+          ],
+          "all6": [
+            50,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            153,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            100,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 0,
+              "correct_pair": 2,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 54,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 96,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 0,
+              "correct_pair": 2,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 24,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 0,
+              "correct_pair": 8,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 24,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 138,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 168,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              44,
+              94
+            ],
+            "alternatives_unchanged": [
+              0,
+              34
+            ],
+            "certain_changed": [
+              34,
+              82
+            ],
+            "certain_unchanged": [
+              10,
+              46
+            ],
+            "changed": [
+              112,
+              242
+            ],
+            "clarify_changed": [
+              34,
+              66
+            ],
+            "clarify_unchanged": [
+              10,
+              62
+            ],
+            "unchanged": [
+              20,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 30,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 270,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 153,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 153,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 306,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 306,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 100,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 100,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 106,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 2,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 2,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 8,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "variant_table": {
+          "all3": [
+            94,
+            256
+          ],
+          "all6": [
+            47,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            155,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            94,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 18,
+              "correct_pair": 18,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 18,
+              "gold_changed": 42,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 18,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 18,
+              "correct_pair": 18,
+              "gold_changed": 94,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 18,
+              "gold_changed": 72,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 18,
+              "correct_pair": 18,
+              "gold_changed": 88,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 18,
+              "correct_pair": 18,
+              "gold_changed": 72,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 132,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 178,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              0,
+              94
+            ],
+            "alternatives_unchanged": [
+              24,
+              34
+            ],
+            "certain_changed": [
+              0,
+              82
+            ],
+            "certain_unchanged": [
+              24,
+              46
+            ],
+            "changed": [
+              0,
+              242
+            ],
+            "clarify_changed": [
+              0,
+              66
+            ],
+            "clarify_unchanged": [
+              38,
+              62
+            ],
+            "unchanged": [
+              86,
+              142
+            ]
+          },
+          "group": {
+            "g01": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g02": {
+              "correct": 6,
+              "total": 96,
+              "valid": 96
+            },
+            "g03": {
+              "correct": 38,
+              "total": 96,
+              "valid": 96
+            },
+            "g04": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "g05": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            },
+            "g06": {
+              "correct": 34,
+              "total": 96,
+              "valid": 96
+            },
+            "g07": {
+              "correct": 14,
+              "total": 96,
+              "valid": 96
+            },
+            "g08": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 250,
+              "total": 672,
+              "valid": 672
+            },
+            "switch": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 155,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 155,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 310,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 310,
+              "total": 768,
+              "valid": 768
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 94,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 94,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 122,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 58,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 26,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 36,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        }
+      },
+      "structure": {
+        "base_cardinality": {
+          "1": 1,
+          "2": 7,
+          "3": 2,
+          "4": 5,
+          "5": 1
+        },
+        "status_counts": {
+          "inconsistent": 29,
+          "multiple": 70,
+          "unique": 29
+        },
+        "unique_topologies": 16,
+        "world_cardinality": {
+          "0": 29,
+          "1": 29,
+          "2": 47,
+          "3": 8,
+          "4": 13,
+          "5": 2
+        },
+        "worlds": 128,
+        "worlds_with_repeated_codes": 99
+      },
+      "surface": {
+        "char": {
+          "changed_gold": 242,
+          "equal_feature": 96,
+          "equal_feature_changed_gold": 64,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            704,
+            768
+          ]
+        },
+        "word1": {
+          "changed_gold": 242,
+          "equal_feature": 96,
+          "equal_feature_changed_gold": 64,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            704,
+            768
+          ]
+        },
+        "word2": {
+          "changed_gold": 242,
+          "equal_feature": 0,
+          "equal_feature_changed_gold": 0,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            768,
+            768
+          ]
+        },
+        "word3": {
+          "changed_gold": 242,
+          "equal_feature": 0,
+          "equal_feature_changed_gold": 0,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            768,
+            768
+          ]
+        },
+        "word4": {
+          "changed_gold": 242,
+          "equal_feature": 0,
+          "equal_feature_changed_gold": 0,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            768,
+            768
+          ]
+        }
+      }
+    },
+    "test": {
+      "controls": {
+        "cartesian_marginals": {
+          "all3": [
+            184,
+            256
+          ],
+          "all6": [
+            92,
+            128
+          ],
+          "all96": [
+            1,
+            8
+          ],
+          "bilingual_both": [
+            327,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            184,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 32,
+              "correct_pair": 56,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 52,
+              "correct_pair": 62,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 62,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 52,
+              "correct_pair": 62,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 56,
+              "correct_pair": 62,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 50,
+              "correct_pair": 60,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 36,
+              "correct_pair": 60,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 324,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 330,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              54,
+              102
+            ],
+            "alternatives_unchanged": [
+              24,
+              26
+            ],
+            "certain_changed": [
+              82,
+              82
+            ],
+            "certain_unchanged": [
+              46,
+              46
+            ],
+            "changed": [
+              156,
+              238
+            ],
+            "clarify_changed": [
+              20,
+              54
+            ],
+            "clarify_unchanged": [
+              72,
+              74
+            ],
+            "unchanged": [
+              142,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 78,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 88,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 74,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 74,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 320,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 334,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 327,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 327,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 654,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 342,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 88,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 148,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 184,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 214,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 78,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 92,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 92,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "choose_one": {
+          "all3": [
+            146,
+            256
+          ],
+          "all6": [
+            73,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            219,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            146,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 0,
+              "correct_pair": 18,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 12,
+              "correct_pair": 18,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 18,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 8,
+              "correct_pair": 18,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 12,
+              "correct_pair": 18,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 8,
+              "correct_pair": 18,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 4,
+              "correct_pair": 18,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 198,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 240,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              34,
+              102
+            ],
+            "alternatives_unchanged": [
+              24,
+              26
+            ],
+            "certain_changed": [
+              34,
+              82
+            ],
+            "certain_unchanged": [
+              24,
+              46
+            ],
+            "changed": [
+              68,
+              238
+            ],
+            "clarify_changed": [
+              0,
+              54
+            ],
+            "clarify_unchanged": [
+              58,
+              74
+            ],
+            "unchanged": [
+              106,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 78,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 192,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 246,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 219,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 219,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 438,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 258,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 42,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 146,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 146,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 146,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 48,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 72,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 90,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 84,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "gold": {
+          "all3": [
+            256,
+            256
+          ],
+          "all6": [
+            128,
+            128
+          ],
+          "all96": [
+            8,
+            8
+          ],
+          "bilingual_both": [
+            384,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            256,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 70,
+              "correct_pair": 96,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 84,
+              "correct_pair": 96,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 96,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 86,
+              "correct_pair": 96,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 90,
+              "correct_pair": 96,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 86,
+              "correct_pair": 96,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 64,
+              "correct_pair": 96,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              102,
+              102
+            ],
+            "alternatives_unchanged": [
+              26,
+              26
+            ],
+            "certain_changed": [
+              82,
+              82
+            ],
+            "certain_unchanged": [
+              46,
+              46
+            ],
+            "changed": [
+              238,
+              238
+            ],
+            "clarify_changed": [
+              54,
+              54
+            ],
+            "clarify_unchanged": [
+              74,
+              74
+            ],
+            "unchanged": [
+              146,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 768,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 384,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 192,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 256,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "ignore_graph_change": {
+          "all3": [
+            154,
+            256
+          ],
+          "all6": [
+            77,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            265,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            154,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 40,
+              "correct_pair": 52,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 48,
+              "correct_pair": 52,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 58,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 48,
+              "correct_pair": 52,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 48,
+              "correct_pair": 52,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 48,
+              "correct_pair": 52,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 36,
+              "correct_pair": 54,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 262,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 268,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              0,
+              102
+            ],
+            "alternatives_unchanged": [
+              26,
+              26
+            ],
+            "certain_changed": [
+              0,
+              82
+            ],
+            "certain_unchanged": [
+              46,
+              46
+            ],
+            "changed": [
+              0,
+              238
+            ],
+            "clarify_changed": [
+              0,
+              54
+            ],
+            "clarify_unchanged": [
+              74,
+              74
+            ],
+            "unchanged": [
+              146,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 70,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 60,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 64,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 74,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 264,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 266,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 265,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 265,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 530,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 258,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 64,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 140,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 154,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 174,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 202,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 58,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 62,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 58,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 78,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 76,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 70,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 66,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "ignore_relation_23": {
+          "all3": [
+            112,
+            256
+          ],
+          "all6": [
+            56,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            227,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            112,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 26,
+              "correct_pair": 32,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 24,
+              "correct_pair": 28,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 40,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 32,
+              "correct_pair": 32,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 34,
+              "correct_pair": 34,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 24,
+              "correct_pair": 24,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 26,
+              "correct_pair": 32,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 276,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 178,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              20,
+              102
+            ],
+            "alternatives_unchanged": [
+              20,
+              26
+            ],
+            "certain_changed": [
+              24,
+              82
+            ],
+            "certain_unchanged": [
+              42,
+              46
+            ],
+            "changed": [
+              60,
+              238
+            ],
+            "clarify_changed": [
+              16,
+              54
+            ],
+            "clarify_unchanged": [
+              54,
+              74
+            ],
+            "unchanged": [
+              116,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 48,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 68,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 46,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 72,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 30,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 80,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 56,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 242,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 212,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 227,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 227,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 454,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 234,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 30,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 80,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 110,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 112,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 172,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 170,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 40,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 54,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 40,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 78,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 80,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 46,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 74,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "ignore_verified_updates": {
+          "all3": [
+            88,
+            256
+          ],
+          "all6": [
+            44,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            144,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            88,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 0,
+              "correct_pair": 26,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 12,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 96,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 0,
+              "correct_pair": 10,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 6,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 0,
+              "correct_pair": 10,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 32,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 144,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 144,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              36,
+              102
+            ],
+            "alternatives_unchanged": [
+              0,
+              26
+            ],
+            "certain_changed": [
+              24,
+              82
+            ],
+            "certain_unchanged": [
+              12,
+              46
+            ],
+            "changed": [
+              88,
+              238
+            ],
+            "clarify_changed": [
+              28,
+              54
+            ],
+            "clarify_unchanged": [
+              8,
+              74
+            ],
+            "unchanged": [
+              20,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 44,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 30,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 50,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 42,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 26,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 48,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 24,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 146,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 142,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 144,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 144,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 288,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 166,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 26,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 48,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 48,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 88,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 88,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 112,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 26,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 12,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 96,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 10,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 6,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 10,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 32,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        },
+        "variant_table": {
+          "all3": [
+            30,
+            256
+          ],
+          "all6": [
+            15,
+            128
+          ],
+          "all96": [
+            0,
+            8
+          ],
+          "bilingual_both": [
+            75,
+            384
+          ],
+          "coherence_three": [
+            256,
+            256
+          ],
+          "coherent_and_correct": [
+            30,
+            256
+          ],
+          "contrasts": {
+            "first0": {
+              "changed_correct_pair": 0,
+              "correct_pair": 0,
+              "gold_changed": 70,
+              "total": 96
+            },
+            "firstlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 0,
+              "gold_changed": 84,
+              "total": 96
+            },
+            "guess": {
+              "changed_correct_pair": 0,
+              "correct_pair": 2,
+              "gold_changed": 0,
+              "total": 96
+            },
+            "pair00": {
+              "changed_correct_pair": 2,
+              "correct_pair": 2,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "pairlast": {
+              "changed_correct_pair": 0,
+              "correct_pair": 0,
+              "gold_changed": 90,
+              "total": 96
+            },
+            "second0": {
+              "changed_correct_pair": 2,
+              "correct_pair": 2,
+              "gold_changed": 86,
+              "total": 96
+            },
+            "thirdlast": {
+              "changed_correct_pair": 2,
+              "correct_pair": 2,
+              "gold_changed": 64,
+              "total": 96
+            }
+          },
+          "domain": {
+            "civil": {
+              "correct": 72,
+              "total": 384,
+              "valid": 384
+            },
+            "science": {
+              "correct": 78,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "graph_pairs": {
+            "alternatives_changed": [
+              0,
+              102
+            ],
+            "alternatives_unchanged": [
+              10,
+              26
+            ],
+            "certain_changed": [
+              0,
+              82
+            ],
+            "certain_unchanged": [
+              10,
+              46
+            ],
+            "changed": [
+              0,
+              238
+            ],
+            "clarify_changed": [
+              0,
+              54
+            ],
+            "clarify_unchanged": [
+              36,
+              74
+            ],
+            "unchanged": [
+              56,
+              146
+            ]
+          },
+          "group": {
+            "g09": {
+              "correct": 32,
+              "total": 96,
+              "valid": 96
+            },
+            "g10": {
+              "correct": 28,
+              "total": 96,
+              "valid": 96
+            },
+            "g11": {
+              "correct": 26,
+              "total": 96,
+              "valid": 96
+            },
+            "g12": {
+              "correct": 14,
+              "total": 96,
+              "valid": 96
+            },
+            "g13": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            },
+            "g14": {
+              "correct": 16,
+              "total": 96,
+              "valid": 96
+            },
+            "g15": {
+              "correct": 2,
+              "total": 96,
+              "valid": 96
+            },
+            "g16": {
+              "correct": 14,
+              "total": 96,
+              "valid": 96
+            }
+          },
+          "kind": {
+            "replace": {
+              "correct": 82,
+              "total": 384,
+              "valid": 384
+            },
+            "switch": {
+              "correct": 68,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "language": {
+            "en": {
+              "correct": 75,
+              "total": 384,
+              "valid": 384
+            },
+            "uk": {
+              "correct": 75,
+              "total": 384,
+              "valid": 384
+            }
+          },
+          "overall": {
+            "correct": 150,
+            "total": 768,
+            "valid": 768
+          },
+          "size": {
+            "[2, 2, 2]": {
+              "correct": 100,
+              "total": 384,
+              "valid": 384
+            },
+            "[2, 2, 3]": {
+              "correct": 18,
+              "total": 96,
+              "valid": 96
+            },
+            "[2, 3, 3]": {
+              "correct": 16,
+              "total": 96,
+              "valid": 96
+            },
+            "[3, 3, 3]": {
+              "correct": 16,
+              "total": 192,
+              "valid": 192
+            }
+          },
+          "task": {
+            "alternatives": {
+              "correct": 30,
+              "total": 256,
+              "valid": 256
+            },
+            "certain": {
+              "correct": 30,
+              "total": 256,
+              "valid": 256
+            },
+            "clarify": {
+              "correct": 90,
+              "total": 256,
+              "valid": 256
+            }
+          },
+          "variant": {
+            "base": {
+              "correct": 2,
+              "total": 96,
+              "valid": 96
+            },
+            "first0": {
+              "correct": 20,
+              "total": 96,
+              "valid": 96
+            },
+            "firstlast": {
+              "correct": 0,
+              "total": 96,
+              "valid": 96
+            },
+            "guess": {
+              "correct": 2,
+              "total": 96,
+              "valid": 96
+            },
+            "pair00": {
+              "correct": 70,
+              "total": 96,
+              "valid": 96
+            },
+            "pairlast": {
+              "correct": 8,
+              "total": 96,
+              "valid": 96
+            },
+            "second0": {
+              "correct": 34,
+              "total": 96,
+              "valid": 96
+            },
+            "thirdlast": {
+              "correct": 14,
+              "total": 96,
+              "valid": 96
+            }
+          }
+        }
+      },
+      "structure": {
+        "base_cardinality": {
+          "1": 3,
+          "2": 5,
+          "3": 4,
+          "7": 1,
+          "8": 1,
+          "9": 2
+        },
+        "status_counts": {
+          "inconsistent": 33,
+          "multiple": 55,
+          "unique": 40
+        },
+        "unique_topologies": 16,
+        "world_cardinality": {
+          "0": 33,
+          "1": 40,
+          "2": 28,
+          "3": 16,
+          "4": 2,
+          "5": 1,
+          "7": 2,
+          "8": 2,
+          "9": 4
+        },
+        "worlds": 128,
+        "worlds_with_repeated_codes": 91
+      },
+      "surface": {
+        "char": {
+          "changed_gold": 238,
+          "equal_feature": 240,
+          "equal_feature_changed_gold": 140,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            628,
+            768
+          ]
+        },
+        "word1": {
+          "changed_gold": 238,
+          "equal_feature": 240,
+          "equal_feature_changed_gold": 140,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            628,
+            768
+          ]
+        },
+        "word2": {
+          "changed_gold": 238,
+          "equal_feature": 0,
+          "equal_feature_changed_gold": 0,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            768,
+            768
+          ]
+        },
+        "word3": {
+          "changed_gold": 238,
+          "equal_feature": 0,
+          "equal_feature_changed_gold": 0,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            768,
+            768
+          ]
+        },
+        "word4": {
+          "changed_gold": 238,
+          "equal_feature": 0,
+          "equal_feature_changed_gold": 0,
+          "pairs": 384,
+          "pairwise_oracle_upper_bound": [
+            768,
+            768
+          ]
+        }
+      }
+    }
+  },
+  "variant_table": {
+    "base": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "first0": [],
+    "firstlast": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "guess": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "pair00": [],
+    "pairlast": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "second0": [],
+    "thirdlast": [
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  }
+}
