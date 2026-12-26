@@ -1,0 +1,272 @@
+{
+  "banks": {
+    "ethics": {
+      "dev": {
+        "empirical_ceiling": {
+          "en": {
+            "question_only": [
+              24,
+              48
+            ],
+            "word_bag": [
+              24,
+              48
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              48
+            ]
+          },
+          "uk": {
+            "question_only": [
+              24,
+              48
+            ],
+            "word_bag": [
+              24,
+              48
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              48
+            ]
+          }
+        },
+        "equal_bag_strata": 12,
+        "groups": 3,
+        "labels": {
+          "consistent": 48,
+          "inconsistent": 48
+        },
+        "rows": 96,
+        "worlds": 24
+      },
+      "test": {
+        "empirical_ceiling": {
+          "en": {
+            "question_only": [
+              24,
+              48
+            ],
+            "word_bag": [
+              24,
+              48
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              48
+            ]
+          },
+          "uk": {
+            "question_only": [
+              24,
+              48
+            ],
+            "word_bag": [
+              24,
+              48
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              48
+            ]
+          }
+        },
+        "equal_bag_strata": 12,
+        "groups": 3,
+        "labels": {
+          "consistent": 48,
+          "inconsistent": 48
+        },
+        "rows": 96,
+        "worlds": 24
+      },
+      "train": {
+        "empirical_ceiling": {
+          "en": {
+            "question_only": [
+              48,
+              96
+            ],
+            "word_bag": [
+              48,
+              96
+            ],
+            "word_bag_char_bag_length": [
+              48,
+              96
+            ]
+          },
+          "uk": {
+            "question_only": [
+              48,
+              96
+            ],
+            "word_bag": [
+              48,
+              96
+            ],
+            "word_bag_char_bag_length": [
+              48,
+              96
+            ]
+          }
+        },
+        "equal_bag_strata": 24,
+        "groups": 6,
+        "labels": {
+          "consistent": 96,
+          "inconsistent": 96
+        },
+        "rows": 192,
+        "worlds": 48
+      }
+    },
+    "evidence": {
+      "dev": {
+        "empirical_ceiling": {
+          "en": {
+            "question_only": [
+              24,
+              96
+            ],
+            "word_bag": [
+              24,
+              96
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              96
+            ]
+          },
+          "uk": {
+            "question_only": [
+              24,
+              96
+            ],
+            "word_bag": [
+              24,
+              96
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              96
+            ]
+          }
+        },
+        "equal_bag_strata": 12,
+        "groups": 3,
+        "labels": {
+          "conflicting": 48,
+          "refuted": 48,
+          "supported": 48,
+          "unknown": 48
+        },
+        "rows": 192,
+        "worlds": 48
+      },
+      "test": {
+        "empirical_ceiling": {
+          "en": {
+            "question_only": [
+              24,
+              96
+            ],
+            "word_bag": [
+              24,
+              96
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              96
+            ]
+          },
+          "uk": {
+            "question_only": [
+              24,
+              96
+            ],
+            "word_bag": [
+              24,
+              96
+            ],
+            "word_bag_char_bag_length": [
+              24,
+              96
+            ]
+          }
+        },
+        "equal_bag_strata": 12,
+        "groups": 3,
+        "labels": {
+          "conflicting": 48,
+          "refuted": 48,
+          "supported": 48,
+          "unknown": 48
+        },
+        "rows": 192,
+        "worlds": 48
+      },
+      "train": {
+        "empirical_ceiling": {
+          "en": {
+            "question_only": [
+              48,
+              192
+            ],
+            "word_bag": [
+              48,
+              192
+            ],
+            "word_bag_char_bag_length": [
+              48,
+              192
+            ]
+          },
+          "uk": {
+            "question_only": [
+              48,
+              192
+            ],
+            "word_bag": [
+              48,
+              192
+            ],
+            "word_bag_char_bag_length": [
+              48,
+              192
+            ]
+          }
+        },
+        "equal_bag_strata": 24,
+        "groups": 6,
+        "labels": {
+          "conflicting": 96,
+          "refuted": 96,
+          "supported": 96,
+          "unknown": 96
+        },
+        "rows": 384,
+        "worlds": 96
+      }
+    }
+  },
+  "normalized_prompt_duplicates": 0,
+  "split_identity_overlaps": 0,
+  "stored_sha256": {
+    "ethics-dev.jsonl.gz": "96e97ca187a111d0d6d093fe2327d303b8ee635a7245b7595b21c3e97f151752",
+    "ethics-test.jsonl.gz": "eb5959d159b0c6bb034d7fba78b71faf51370d1e92fd0471363f29ffe3b4aac4",
+    "ethics-train.jsonl.gz": "25c77f36719f71a759a4209628c2a2b3bb3d2311a1dcf74b63adeffbaa78e600",
+    "evidence-dev.jsonl.gz": "afd30d5a62670c71ef62d22563055195607deec647c8cecbe5e8f50c3eab32ef",
+    "evidence-test.jsonl.gz": "59253c377cc09251009dda8c7844a6cea55ac49a003fc297d7c535deb204142b",
+    "evidence-train.jsonl.gz": "0a0e421683262c510d69f1e3b7bcd387f8724522f7cdd51a9895dcb053b73aaf"
+  },
+  "uncompressed_sha256": {
+    "ethics-dev.jsonl.gz": "a32b37ad7a8e8b7892633e60c1b64e4d82c6ea336177a1c7778f15f6c8ad69e5",
+    "ethics-test.jsonl.gz": "a3872e06291a23d81fac09a43fd823cf62965cfaa82f139a095fd4347adc42e4",
+    "ethics-train.jsonl.gz": "16aa336976625e324394fdc3105bbdb41879b4ca8405be121c9a8d2902b9e6a8",
+    "evidence-dev.jsonl.gz": "9af9bf2d9e4f5f9e1247eeef7f074734923c4ad2c793ff98c10b308c4fb8756d",
+    "evidence-test.jsonl.gz": "98a932d53d418c3ea28f44537633b7e2ae4313591fd414daeef3c72e103914f9",
+    "evidence-train.jsonl.gz": "f130956e0b3e94437ed8c67579e644c807182335a0665ffc8766501c4e2a1f15"
+  }
+}
