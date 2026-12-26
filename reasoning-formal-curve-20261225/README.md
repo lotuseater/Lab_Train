@@ -41,3 +41,17 @@ Literature note 166 measured w12c's train: the one-word rule "a negation word me
 `words`, `held_all`, `other` and `digits` are byte-identical to w12's and w12c's, so runs on w12, w12c and w12m pair as a dose curve. `w12m/REVIEW-minimal-pairs.md` renders every template with one problem's values; its polarity flags on the added forms are by design.
 
 Made by: `build_formal_wordings_bank ... --out w12m --taught 12 --held 6 --seed 0 --digits 1000 --held-all 1 --other wordings-gemini-en.json --other-exclude 'c_lose:7,11,12,15,20;c_give:19' --review REVIEW-minimal-pairs.md --extra wordings-minimal-pairs-en.json --extra-share 0.75` (Lab #2527). Every row checked by the exact engine and grounded, as above.
+
+## `w24g`: w24 plus a second writer's templates, taught (added 26 December)
+
+formal-v1 and `w24` teach the same 24 templates a slot (lessons' whole taught list; `w24`'s `train` is formal-v1's set told again), so "train on w24" adds no wording variety beyond formal-v1. Stage 3's long run (4000 more updates on formal-v1) gave no held-wording gain and read logic statements worse (Lab board, review), so the open question is whether variety, not dose, helps the input glue read held wordings. `w24g` keeps lessons' 24 taught templates and adds the second writer's (`wordings-gemini-en.json`, writer `model:gemini-4-neon`) as taught extras (`build_formal_wordings_bank --extra`): every taught template of a slot is as likely, so about half of a taught sentence's templates are the second writer's.
+
+What was left out of the second writer's 24 a slot (`w24g/gemini-extra-en.json` lists each with its reason):
+
+- the six the coordinator set aside on reading (c_lose 7, 11, 12, 15, 20; c_give 19; board 2692), as for `other`;
+- nine that are, word for word, one of lessons' taught templates (the builder refuses a template given twice);
+- 15 whose words are close to one of lessons' six HELD templates of the slot (token Jaccard >= .70, placeholders as tokens; for example c_give "From {who} to {other} go {n} of them." against the held "To {other} go {n} of them, from {who}."), so that `words` and `held_all` stay held.
+
+`words` (bb07c688) and `held_all` (e333617a) are byte-identical to every other folder's, so a run on `w24g` pairs row for row with runs on `w3`...`w24`, `w12c` and with formal-v1's stage C rows read on a w-bank. `other` is not written: the second writer's templates are taught here, so they are no held set for this folder. `REVIEW.md` renders every template with one problem's values.
+
+Made by the Lab's C++ `build_formal_wordings_bank` (main of 26 Dec): `--bank reasoning-formal-20261222/data --wordings wordings.json --extra w24g/gemini-extra-en.json --out w24g --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`. The same command without `--extra`, with `--other`, gives `w24` byte for byte (checked: all seven files). Rows: train 20,000, shown 8, dev, long, words 256, digits 85, held_all 768.
