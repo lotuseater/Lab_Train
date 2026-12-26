@@ -1,0 +1,8 @@
+# probabilistic-learning-lab 437a8e3e888f640488331e4351d910175dc44fb3; path and Git blob SHA
+tools/lab-nn/include/labnn/eval_panel.h	23f82352df7f54534462e17d19f36cb5d04454e9
+tools/lab-nn/include/labnn/paired_compare.h	ae236c05d28afbbbd9fa0031d1de89c4849420dc
+results/civil-quant-1226/dev.jsonl	5a35b2db049b7f6af2605a7d914effd19ad6dedc
+tools/lab-nn/tests/fixtures/civil_quant_dev_v1.jsonl	f71832622008622bd53606bfc160bb340d0044ba
+tools/lab-nn/tests/fixtures/civil_quant_dev_v1.key.jsonl	a5556f332e0dc4fb1b9c4be870b417e797b621df
+tools/lab-native/tests/eval_panel/result_civil_worlds.json	fa5a6361a2edd6fd579864435d59b60063b40670
+tools/lab-nn/tests/fixtures/civil_quant_dev_v1.manifest.json	9b82a369df5a7ee30e68c3a7fa8509cd61da82b8

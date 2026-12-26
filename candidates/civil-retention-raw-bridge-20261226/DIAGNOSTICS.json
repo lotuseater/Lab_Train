@@ -1,0 +1,2408 @@
+{
+  "metric_columns": [
+    "before",
+    "after",
+    "improved",
+    "regressed",
+    "total"
+  ],
+  "native": {
+    "comparison": {
+      "first_pairs": {
+        "base_changed": [
+          32,
+          32,
+          0,
+          0,
+          32
+        ],
+        "base_irrelevant": [
+          32,
+          32,
+          0,
+          0,
+          32
+        ]
+      },
+      "metrics": {
+        "first_correct": [
+          96,
+          96,
+          0,
+          0,
+          96
+        ],
+        "first_valid": [
+          96,
+          96,
+          0,
+          0,
+          96
+        ],
+        "native_correct": [
+          96,
+          96,
+          0,
+          0,
+          96
+        ],
+        "whole_correct": [
+          96,
+          0,
+          0,
+          96,
+          96
+        ],
+        "whole_valid": [
+          96,
+          0,
+          0,
+          96,
+          96
+        ]
+      },
+      "native_vs_whole": {
+        "after": {
+          "both_correct": 0,
+          "both_wrong": 0,
+          "native_only": 96,
+          "strict_only": 0
+        },
+        "before": {
+          "both_correct": 96,
+          "both_wrong": 0,
+          "native_only": 0,
+          "strict_only": 0
+        },
+        "revision": "437a8e3e888f640488331e4351d910175dc44fb3"
+      },
+      "stop_metadata_known": {
+        "after": 0,
+        "before": 0,
+        "total_per_arm": 96
+      },
+      "stop_metrics_omitted": true,
+      "whole_pairs": {
+        "base_changed": [
+          32,
+          0,
+          0,
+          32,
+          32
+        ],
+        "base_irrelevant": [
+          32,
+          0,
+          0,
+          32,
+          32
+        ]
+      }
+    },
+    "fixture": {
+      "authored_groups": 16,
+      "exact_all_fields": true,
+      "fixture_sha256": "45d90d985290f49a0cb0b4439e6a05c0f88b0117ded1a5f381f1e2bb9bf81768",
+      "key_sha256": "3fb882b172ba9bdbd8886490c593c49f6d3b782fe20de1ee8564a96df6a0f669",
+      "lab_revision": "437a8e3e888f640488331e4351d910175dc44fb3",
+      "manifest_verified": true,
+      "rows": 96,
+      "source_sha256": "5bd57f24f9931157dc52791dade203ab252e90f01502b759f09fd99050b676d6"
+    },
+    "incomplete_fixture_rejected": true,
+    "synthetic_outputs": 192
+  },
+  "note": "All raw outputs are synthetic; native fixture is actual pinned source, no model receipt.",
+  "quant": {
+    "dev": {
+      "cases": {
+        "conflict": {
+          "first_pairs": {
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct_and_clean": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "whole_correct": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_valid": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 96,
+            "before": 96,
+            "total_per_arm": 96
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ]
+          }
+        },
+        "finish_only": {
+          "first_pairs": {
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "first_correct": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "first_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "whole_correct": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "whole_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 96,
+            "before": 96,
+            "total_per_arm": 96
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ]
+          }
+        },
+        "repeat": {
+          "first_pairs": {
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct_and_clean": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "whole_correct": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_valid": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 96,
+            "before": 96,
+            "total_per_arm": 96
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ]
+          }
+        },
+        "unparsed_tail": {
+          "first_pairs": {
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct_and_clean": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "whole_correct": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_valid": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 96,
+            "before": 96,
+            "total_per_arm": 96
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ]
+          }
+        },
+        "wrong": {
+          "first_pairs": {
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "first_correct": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "first_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "first_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ],
+            "whole_correct": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_correct_and_clean": [
+              96,
+              0,
+              0,
+              96,
+              96
+            ],
+            "whole_valid": [
+              96,
+              96,
+              0,
+              0,
+              96
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 96,
+            "before": 96,
+            "total_per_arm": 96
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ]
+          }
+        }
+      },
+      "groups": 16,
+      "rows": 96,
+      "synthetic_outputs": 960
+    },
+    "test": {
+      "cases": {
+        "conflict": {
+          "first_pairs": {
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct_and_clean": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "whole_correct": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_valid": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 192,
+            "before": 192,
+            "total_per_arm": 192
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ]
+          }
+        },
+        "finish_only": {
+          "first_pairs": {
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "first_correct": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "first_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "whole_correct": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "whole_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 192,
+            "before": 192,
+            "total_per_arm": 192
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ]
+          }
+        },
+        "repeat": {
+          "first_pairs": {
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct_and_clean": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "whole_correct": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_valid": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 192,
+            "before": 192,
+            "total_per_arm": 192
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ]
+          }
+        },
+        "unparsed_tail": {
+          "first_pairs": {
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct_and_clean": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "whole_correct": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_valid": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 192,
+            "before": 192,
+            "total_per_arm": 192
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ]
+          }
+        },
+        "wrong": {
+          "first_pairs": {
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "first_correct": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "first_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "first_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ],
+            "whole_correct": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_correct_and_clean": [
+              192,
+              0,
+              0,
+              192,
+              192
+            ],
+            "whole_valid": [
+              192,
+              192,
+              0,
+              0,
+              192
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 192,
+            "before": 192,
+            "total_per_arm": 192
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ]
+          }
+        }
+      },
+      "groups": 32,
+      "rows": 192,
+      "synthetic_outputs": 1920
+    }
+  },
+  "rules": {
+    "dev": {
+      "cases": {
+        "conflict": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              20,
+              20,
+              0,
+              0,
+              20
+            ],
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_missing": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              12,
+              0,
+              0,
+              12
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct_and_clean": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "whole_correct": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_valid": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 224,
+            "before": 224,
+            "total_per_arm": 224
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              20,
+              0,
+              0,
+              20,
+              20
+            ],
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_missing": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              0,
+              0,
+              12,
+              12
+            ]
+          }
+        },
+        "finish_only": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              20,
+              20,
+              0,
+              0,
+              20
+            ],
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_missing": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              12,
+              0,
+              0,
+              12
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "first_correct": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "first_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "whole_correct": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "whole_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 224,
+            "before": 224,
+            "total_per_arm": 224
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              20,
+              20,
+              0,
+              0,
+              20
+            ],
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_missing": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              12,
+              0,
+              0,
+              12
+            ]
+          }
+        },
+        "repeat": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              20,
+              20,
+              0,
+              0,
+              20
+            ],
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_missing": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              12,
+              0,
+              0,
+              12
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct_and_clean": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "whole_correct": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_valid": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 224,
+            "before": 224,
+            "total_per_arm": 224
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              20,
+              0,
+              0,
+              20,
+              20
+            ],
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_missing": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              0,
+              0,
+              12,
+              12
+            ]
+          }
+        },
+        "unparsed_tail": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              20,
+              20,
+              0,
+              0,
+              20
+            ],
+            "base_changed": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "base_missing": [
+              32,
+              32,
+              0,
+              0,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              12,
+              0,
+              0,
+              12
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct_and_clean": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "whole_correct": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_valid": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 224,
+            "before": 224,
+            "total_per_arm": 224
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              20,
+              0,
+              0,
+              20,
+              20
+            ],
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_missing": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              0,
+              0,
+              12,
+              12
+            ]
+          }
+        },
+        "wrong": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              20,
+              0,
+              0,
+              20,
+              20
+            ],
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_missing": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              0,
+              0,
+              12,
+              12
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "first_correct": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "first_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "first_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ],
+            "whole_correct": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_correct_and_clean": [
+              224,
+              0,
+              0,
+              224,
+              224
+            ],
+            "whole_valid": [
+              224,
+              224,
+              0,
+              0,
+              224
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 224,
+            "before": 224,
+            "total_per_arm": 224
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              20,
+              0,
+              0,
+              20,
+              20
+            ],
+            "base_changed": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_irrelevant": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "base_missing": [
+              32,
+              0,
+              0,
+              32,
+              32
+            ],
+            "symmetric_permutation": [
+              12,
+              0,
+              0,
+              12,
+              12
+            ]
+          }
+        }
+      },
+      "groups": 16,
+      "rows": 224,
+      "synthetic_outputs": 2240
+    },
+    "test": {
+      "cases": {
+        "conflict": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              40,
+              40,
+              0,
+              0,
+              40
+            ],
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_missing": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              24,
+              0,
+              0,
+              24
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct_and_clean": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "whole_correct": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_valid": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 448,
+            "before": 448,
+            "total_per_arm": 448
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              40,
+              0,
+              0,
+              40,
+              40
+            ],
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_missing": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              0,
+              0,
+              24,
+              24
+            ]
+          }
+        },
+        "finish_only": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              40,
+              40,
+              0,
+              0,
+              40
+            ],
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_missing": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              24,
+              0,
+              0,
+              24
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "first_correct": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "first_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "whole_correct": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "whole_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 448,
+            "before": 448,
+            "total_per_arm": 448
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              40,
+              40,
+              0,
+              0,
+              40
+            ],
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_missing": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              24,
+              0,
+              0,
+              24
+            ]
+          }
+        },
+        "repeat": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              40,
+              40,
+              0,
+              0,
+              40
+            ],
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_missing": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              24,
+              0,
+              0,
+              24
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct_and_clean": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "whole_correct": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_valid": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 448,
+            "before": 448,
+            "total_per_arm": 448
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              40,
+              0,
+              0,
+              40,
+              40
+            ],
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_missing": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              0,
+              0,
+              24,
+              24
+            ]
+          }
+        },
+        "unparsed_tail": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              40,
+              40,
+              0,
+              0,
+              40
+            ],
+            "base_changed": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "base_missing": [
+              64,
+              64,
+              0,
+              0,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              24,
+              0,
+              0,
+              24
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct_and_clean": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "whole_correct": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_valid": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 448,
+            "before": 448,
+            "total_per_arm": 448
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              40,
+              0,
+              0,
+              40,
+              40
+            ],
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_missing": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              0,
+              0,
+              24,
+              24
+            ]
+          }
+        },
+        "wrong": {
+          "first_pairs": {
+            "asymmetric_permutation": [
+              40,
+              0,
+              0,
+              40,
+              40
+            ],
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_missing": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              0,
+              0,
+              24,
+              24
+            ]
+          },
+          "metrics": {
+            "clean_stop": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "first_correct": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "first_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "first_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ],
+            "whole_correct": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_correct_and_clean": [
+              448,
+              0,
+              0,
+              448,
+              448
+            ],
+            "whole_valid": [
+              448,
+              448,
+              0,
+              0,
+              448
+            ]
+          },
+          "native_vs_whole": null,
+          "stop_metadata_known": {
+            "after": 448,
+            "before": 448,
+            "total_per_arm": 448
+          },
+          "stop_metrics_omitted": false,
+          "whole_pairs": {
+            "asymmetric_permutation": [
+              40,
+              0,
+              0,
+              40,
+              40
+            ],
+            "base_changed": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_irrelevant": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "base_missing": [
+              64,
+              0,
+              0,
+              64,
+              64
+            ],
+            "symmetric_permutation": [
+              24,
+              0,
+              0,
+              24,
+              24
+            ]
+          }
+        }
+      },
+      "groups": 32,
+      "rows": 448,
+      "synthetic_outputs": 4480
+    }
+  }
+}
