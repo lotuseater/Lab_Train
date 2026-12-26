@@ -1,0 +1,11 @@
+# probabilistic-learning-lab 43687e04e5726082b01ffd956443fb162aa798b8; path, local file, blob SHA
+results/civil-rule-1226/dev.jsonl	dev.jsonl	9e7eb13e65a8a9258a400110646cb42408291cba
+tools/lab-nn/tests/fixtures/civil_rule_dev_v1.jsonl	fixture.jsonl	adca040de0de566aeddd3e4f464d5b23ab0dad0e
+tools/lab-nn/tests/fixtures/civil_rule_dev_v1.key.jsonl	key.jsonl	c57140df40e93dfb4a4fda244be4f23cdf07bafe
+tools/lab-nn/tests/fixtures/civil_rule_dev_v1.manifest.json	fixture.manifest.json	78e31d217050153581cdeb27dd1231f93e7b849e
+tools/lab-native/tests/eval_panel/result_civil_rule_worlds.json	partial-fixture.json	efe64d6bf298a9587a4a5b13887928a81d255123
+tools/lab-nn/include/labnn/eval_panel.h	labnn/eval_panel.h	23f82352df7f54534462e17d19f36cb5d04454e9
+tools/lab-nn/include/labnn/paired_compare.h	labnn/paired_compare.h	ae236c05d28afbbbd9fa0031d1de89c4849420dc
+tools/lab-native/programs/eval_panel.cpp	eval_panel.cpp	06c77c89a8b5ddb3eb98bf5154a610bbb5c65201
+tools/lab-native/tests/eval_panel.cmake	eval_panel.cmake	8a406cc36decb996d22482e7f37834c642d7b7e4
+docs/EVAL-PANEL.md	EVAL-PANEL.md	0d1937fe35d8b9e5c6335ff7979b916c15fb2621
