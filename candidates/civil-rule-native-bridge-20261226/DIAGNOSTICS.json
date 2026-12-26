@@ -1,0 +1,916 @@
+{
+  "cases": {
+    "contradictory_suffix": {
+      "first_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          224,
+          224
+        ]
+      },
+      "known_stop_rows": 0,
+      "native_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          224,
+          224
+        ]
+      },
+      "native_stale": [
+        0,
+        32
+      ],
+      "whole_correct": {
+        "pairs": {
+          "base_changed": [
+            0,
+            32
+          ],
+          "base_irrelevant": [
+            0,
+            32
+          ],
+          "missing_partial_decided": [
+            0,
+            32
+          ],
+          "permutation_all": [
+            0,
+            32
+          ],
+          "permutation_asymmetric": [
+            0,
+            20
+          ],
+          "permutation_symmetric": [
+            0,
+            12
+          ]
+        },
+        "rows": [
+          0,
+          224
+        ]
+      }
+    },
+    "count_permutation": {
+      "first_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            12,
+            32
+          ],
+          "permutation_asymmetric": [
+            0,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          204,
+          224
+        ]
+      },
+      "known_stop_rows": 0,
+      "native_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            12,
+            32
+          ],
+          "permutation_asymmetric": [
+            0,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          204,
+          224
+        ]
+      },
+      "native_stale": [
+        0,
+        32
+      ],
+      "whole_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            12,
+            32
+          ],
+          "permutation_asymmetric": [
+            0,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          204,
+          224
+        ]
+      }
+    },
+    "foreign_language": {
+      "first_correct": {
+        "pairs": {
+          "base_changed": [
+            0,
+            32
+          ],
+          "base_irrelevant": [
+            0,
+            32
+          ],
+          "missing_partial_decided": [
+            0,
+            32
+          ],
+          "permutation_all": [
+            0,
+            32
+          ],
+          "permutation_asymmetric": [
+            0,
+            20
+          ],
+          "permutation_symmetric": [
+            0,
+            12
+          ]
+        },
+        "rows": [
+          0,
+          224
+        ]
+      },
+      "known_stop_rows": 0,
+      "native_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          224,
+          224
+        ]
+      },
+      "native_stale": [
+        0,
+        32
+      ],
+      "whole_correct": {
+        "pairs": {
+          "base_changed": [
+            0,
+            32
+          ],
+          "base_irrelevant": [
+            0,
+            32
+          ],
+          "missing_partial_decided": [
+            0,
+            32
+          ],
+          "permutation_all": [
+            0,
+            32
+          ],
+          "permutation_asymmetric": [
+            0,
+            20
+          ],
+          "permutation_symmetric": [
+            0,
+            12
+          ]
+        },
+        "rows": [
+          0,
+          224
+        ]
+      }
+    },
+    "gold": {
+      "first_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          224,
+          224
+        ]
+      },
+      "known_stop_rows": 0,
+      "native_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          224,
+          224
+        ]
+      },
+      "native_stale": [
+        0,
+        32
+      ],
+      "whole_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            32,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          224,
+          224
+        ]
+      }
+    },
+    "missing_means_unknown": {
+      "first_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            0,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          192,
+          224
+        ]
+      },
+      "known_stop_rows": 0,
+      "native_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            0,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          192,
+          224
+        ]
+      },
+      "native_stale": [
+        0,
+        32
+      ],
+      "whole_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            0,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          192,
+          224
+        ]
+      }
+    },
+    "uk_transliteration": {
+      "first_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            16,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          208,
+          224
+        ]
+      },
+      "known_stop_rows": 0,
+      "native_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            16,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          208,
+          224
+        ]
+      },
+      "native_stale": [
+        0,
+        32
+      ],
+      "whole_correct": {
+        "pairs": {
+          "base_changed": [
+            32,
+            32
+          ],
+          "base_irrelevant": [
+            32,
+            32
+          ],
+          "missing_partial_decided": [
+            16,
+            32
+          ],
+          "permutation_all": [
+            32,
+            32
+          ],
+          "permutation_asymmetric": [
+            20,
+            20
+          ],
+          "permutation_symmetric": [
+            12,
+            12
+          ]
+        },
+        "rows": [
+          208,
+          224
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "base_changed": {
+      "groups": {
+        "all_rows_correct_transition": {
+          "after": 16,
+          "before": 16,
+          "both_correct": 16,
+          "both_incorrect": 0,
+          "improved": 0,
+          "regressed": 0,
+          "total": 16
+        },
+        "any_improvement": 0,
+        "any_regression": 0,
+        "both_gain_and_regression": 0,
+        "conditional_iid_any_regression_upper": {
+          "0.005": 0.28189884496637735,
+          "0.05": 0.17074972298248092
+        },
+        "group_deltas": {
+          "book-display": 0.0,
+          "clay-design": 0.0,
+          "clay-shape": 0.0,
+          "craft-label": 0.0,
+          "field-notebook": 0.0,
+          "leaf-colours": 0.0,
+          "notebook-type": 0.0,
+          "paper-inlay": 0.0,
+          "paper-shapes": 0.0,
+          "photo-set": 0.0,
+          "pond-sheet": 0.0,
+          "poster-series": 0.0,
+          "seed-drawing": 0.0,
+          "shell-cards": 0.0,
+          "stamp-sheet": 0.0,
+          "stone-label": 0.0
+        },
+        "group_macro_delta": 0.0,
+        "groups": 16
+      },
+      "rows": {
+        "after": 32,
+        "before": 32,
+        "both_correct": 32,
+        "both_incorrect": 0,
+        "improved": 0,
+        "regressed": 0,
+        "total": 32
+      }
+    },
+    "base_irrelevant": {
+      "groups": {
+        "all_rows_correct_transition": {
+          "after": 16,
+          "before": 16,
+          "both_correct": 16,
+          "both_incorrect": 0,
+          "improved": 0,
+          "regressed": 0,
+          "total": 16
+        },
+        "any_improvement": 0,
+        "any_regression": 0,
+        "both_gain_and_regression": 0,
+        "conditional_iid_any_regression_upper": {
+          "0.005": 0.28189884496637735,
+          "0.05": 0.17074972298248092
+        },
+        "group_deltas": {
+          "book-display": 0.0,
+          "clay-design": 0.0,
+          "clay-shape": 0.0,
+          "craft-label": 0.0,
+          "field-notebook": 0.0,
+          "leaf-colours": 0.0,
+          "notebook-type": 0.0,
+          "paper-inlay": 0.0,
+          "paper-shapes": 0.0,
+          "photo-set": 0.0,
+          "pond-sheet": 0.0,
+          "poster-series": 0.0,
+          "seed-drawing": 0.0,
+          "shell-cards": 0.0,
+          "stamp-sheet": 0.0,
+          "stone-label": 0.0
+        },
+        "group_macro_delta": 0.0,
+        "groups": 16
+      },
+      "rows": {
+        "after": 32,
+        "before": 32,
+        "both_correct": 32,
+        "both_incorrect": 0,
+        "improved": 0,
+        "regressed": 0,
+        "total": 32
+      }
+    },
+    "missing_partial_decided": {
+      "groups": {
+        "all_rows_correct_transition": {
+          "after": 16,
+          "before": 16,
+          "both_correct": 16,
+          "both_incorrect": 0,
+          "improved": 0,
+          "regressed": 0,
+          "total": 16
+        },
+        "any_improvement": 0,
+        "any_regression": 0,
+        "both_gain_and_regression": 0,
+        "conditional_iid_any_regression_upper": {
+          "0.005": 0.28189884496637735,
+          "0.05": 0.17074972298248092
+        },
+        "group_deltas": {
+          "book-display": 0.0,
+          "clay-design": 0.0,
+          "clay-shape": 0.0,
+          "craft-label": 0.0,
+          "field-notebook": 0.0,
+          "leaf-colours": 0.0,
+          "notebook-type": 0.0,
+          "paper-inlay": 0.0,
+          "paper-shapes": 0.0,
+          "photo-set": 0.0,
+          "pond-sheet": 0.0,
+          "poster-series": 0.0,
+          "seed-drawing": 0.0,
+          "shell-cards": 0.0,
+          "stamp-sheet": 0.0,
+          "stone-label": 0.0
+        },
+        "group_macro_delta": 0.0,
+        "groups": 16
+      },
+      "rows": {
+        "after": 32,
+        "before": 32,
+        "both_correct": 32,
+        "both_incorrect": 0,
+        "improved": 0,
+        "regressed": 0,
+        "total": 32
+      }
+    },
+    "permutation_all": {
+      "groups": {
+        "all_rows_correct_transition": {
+          "after": 6,
+          "before": 16,
+          "both_correct": 6,
+          "both_incorrect": 0,
+          "improved": 0,
+          "regressed": 10,
+          "total": 16
+        },
+        "any_improvement": 0,
+        "any_regression": 10,
+        "both_gain_and_regression": 0,
+        "conditional_iid_any_regression_upper": {
+          "0.005": 0.8913849930989546,
+          "0.05": 0.8222341483124116
+        },
+        "group_deltas": {
+          "book-display": -1.0,
+          "clay-design": 0.0,
+          "clay-shape": -1.0,
+          "craft-label": -1.0,
+          "field-notebook": 0.0,
+          "leaf-colours": 0.0,
+          "notebook-type": -1.0,
+          "paper-inlay": 0.0,
+          "paper-shapes": -1.0,
+          "photo-set": 0.0,
+          "pond-sheet": -1.0,
+          "poster-series": -1.0,
+          "seed-drawing": -1.0,
+          "shell-cards": -1.0,
+          "stamp-sheet": 0.0,
+          "stone-label": -1.0
+        },
+        "group_macro_delta": -0.625,
+        "groups": 16
+      },
+      "rows": {
+        "after": 12,
+        "before": 32,
+        "both_correct": 12,
+        "both_incorrect": 0,
+        "improved": 0,
+        "regressed": 20,
+        "total": 32
+      }
+    },
+    "permutation_asymmetric": {
+      "groups": {
+        "all_rows_correct_transition": {
+          "after": 0,
+          "before": 10,
+          "both_correct": 0,
+          "both_incorrect": 0,
+          "improved": 0,
+          "regressed": 10,
+          "total": 10
+        },
+        "any_improvement": 0,
+        "any_regression": 10,
+        "both_gain_and_regression": 0,
+        "conditional_iid_any_regression_upper": {
+          "0.005": 1.0,
+          "0.05": 1.0
+        },
+        "group_deltas": {
+          "book-display": -1.0,
+          "clay-shape": -1.0,
+          "craft-label": -1.0,
+          "notebook-type": -1.0,
+          "paper-shapes": -1.0,
+          "pond-sheet": -1.0,
+          "poster-series": -1.0,
+          "seed-drawing": -1.0,
+          "shell-cards": -1.0,
+          "stone-label": -1.0
+        },
+        "group_macro_delta": -1.0,
+        "groups": 10
+      },
+      "rows": {
+        "after": 0,
+        "before": 20,
+        "both_correct": 0,
+        "both_incorrect": 0,
+        "improved": 0,
+        "regressed": 20,
+        "total": 20
+      }
+    },
+    "permutation_symmetric": {
+      "groups": {
+        "all_rows_correct_transition": {
+          "after": 6,
+          "before": 6,
+          "both_correct": 6,
+          "both_incorrect": 0,
+          "improved": 0,
+          "regressed": 0,
+          "total": 6
+        },
+        "any_improvement": 0,
+        "any_regression": 0,
+        "both_gain_and_regression": 0,
+        "conditional_iid_any_regression_upper": {
+          "0.005": 0.5864814457999863,
+          "0.05": 0.39303776899708276
+        },
+        "group_deltas": {
+          "clay-design": 0.0,
+          "field-notebook": 0.0,
+          "leaf-colours": 0.0,
+          "paper-inlay": 0.0,
+          "photo-set": 0.0,
+          "stamp-sheet": 0.0
+        },
+        "group_macro_delta": 0.0,
+        "groups": 6
+      },
+      "rows": {
+        "after": 12,
+        "before": 12,
+        "both_correct": 12,
+        "both_incorrect": 0,
+        "improved": 0,
+        "regressed": 0,
+        "total": 12
+      }
+    }
+  },
+  "evidence_kind": "synthetic_only",
+  "fixture": {
+    "exact_every_field": true,
+    "groups": 16,
+    "hash_order_verified": true,
+    "key_sha256": "0a596e17bb79e2d60987c89a8314a30496e6d3c147610422b0903a4e3e3039fd",
+    "manifest_verified": true,
+    "panel_sha256": "326150b85818b57cd139b0862ffe8dfb08b8bd4061d23391883d8c32d5d9c3d6",
+    "revision": "43687e04e5726082b01ffd956443fb162aa798b8",
+    "rows": 224,
+    "source_sha256": "7a3a48200c1a989537a6a48030fe3a87082b133109823abfcd00da67e67a81af"
+  },
+  "partial_fixture_rejected": true,
+  "synthetic_outputs": 1344
+}
