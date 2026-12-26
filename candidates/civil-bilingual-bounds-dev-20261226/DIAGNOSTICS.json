@@ -1,0 +1,678 @@
+{
+  "evidence_kind": "synthetic_only",
+  "panels": {
+    "general": {
+      "cases": {
+        "both_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                90
+              ],
+              "rows": 90,
+              "unmapped": 90
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                90
+              ],
+              "rows": 90,
+              "unmapped": 90
+            }
+          },
+          "pairs": 90,
+          "semantic_both_correct_interval": [
+            0,
+            90
+          ],
+          "unmapped_either": 90
+        },
+        "gold": {
+          "adjudicable_both": 90,
+          "by_language": {
+            "en": {
+              "exact": 90,
+              "mapped": 90,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                90,
+                90
+              ],
+              "rows": 90,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 90,
+              "mapped": 90,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                90,
+                90
+              ],
+              "rows": 90,
+              "unmapped": 0
+            }
+          },
+          "pairs": 90,
+          "semantic_both_correct_interval": [
+            90,
+            90
+          ],
+          "unmapped_either": 0
+        },
+        "uk_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 90,
+              "mapped": 90,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                90,
+                90
+              ],
+              "rows": 90,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                90
+              ],
+              "rows": 90,
+              "unmapped": 90
+            }
+          },
+          "pairs": 90,
+          "semantic_both_correct_interval": [
+            0,
+            90
+          ],
+          "unmapped_either": 90
+        }
+      },
+      "delta_gold_to_uk_unmapped": [
+        -90,
+        0
+      ],
+      "panel": "general"
+    },
+    "notebook": {
+      "cases": {
+        "both_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                1536
+              ],
+              "rows": 1536,
+              "unmapped": 1536
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                1536
+              ],
+              "rows": 1536,
+              "unmapped": 1536
+            }
+          },
+          "pairs": 1536,
+          "semantic_both_correct_interval": [
+            0,
+            1536
+          ],
+          "unmapped_either": 1536
+        },
+        "gold": {
+          "adjudicable_both": 1536,
+          "by_language": {
+            "en": {
+              "exact": 1536,
+              "mapped": 1536,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                1536,
+                1536
+              ],
+              "rows": 1536,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 1536,
+              "mapped": 1536,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                1536,
+                1536
+              ],
+              "rows": 1536,
+              "unmapped": 0
+            }
+          },
+          "pairs": 1536,
+          "semantic_both_correct_interval": [
+            1536,
+            1536
+          ],
+          "unmapped_either": 0
+        },
+        "uk_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 1536,
+              "mapped": 1536,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                1536,
+                1536
+              ],
+              "rows": 1536,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                1536
+              ],
+              "rows": 1536,
+              "unmapped": 1536
+            }
+          },
+          "pairs": 1536,
+          "semantic_both_correct_interval": [
+            0,
+            1536
+          ],
+          "unmapped_either": 1536
+        }
+      },
+      "delta_gold_to_uk_unmapped": [
+        -1536,
+        0
+      ],
+      "panel": "notebook"
+    },
+    "order": {
+      "cases": {
+        "both_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                2304
+              ],
+              "rows": 2304,
+              "unmapped": 2304
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                2304
+              ],
+              "rows": 2304,
+              "unmapped": 2304
+            }
+          },
+          "pairs": 2304,
+          "semantic_both_correct_interval": [
+            0,
+            2304
+          ],
+          "unmapped_either": 2304
+        },
+        "gold": {
+          "adjudicable_both": 2304,
+          "by_language": {
+            "en": {
+              "exact": 2304,
+              "mapped": 2304,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                2304,
+                2304
+              ],
+              "rows": 2304,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 2304,
+              "mapped": 2304,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                2304,
+                2304
+              ],
+              "rows": 2304,
+              "unmapped": 0
+            }
+          },
+          "pairs": 2304,
+          "semantic_both_correct_interval": [
+            2304,
+            2304
+          ],
+          "unmapped_either": 0
+        },
+        "uk_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 2304,
+              "mapped": 2304,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                2304,
+                2304
+              ],
+              "rows": 2304,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                2304
+              ],
+              "rows": 2304,
+              "unmapped": 2304
+            }
+          },
+          "pairs": 2304,
+          "semantic_both_correct_interval": [
+            0,
+            2304
+          ],
+          "unmapped_either": 2304
+        }
+      },
+      "delta_gold_to_uk_unmapped": [
+        -2304,
+        0
+      ],
+      "panel": "order"
+    },
+    "quant": {
+      "cases": {
+        "both_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                48
+              ],
+              "rows": 48,
+              "unmapped": 48
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                48
+              ],
+              "rows": 48,
+              "unmapped": 48
+            }
+          },
+          "pairs": 48,
+          "semantic_both_correct_interval": [
+            0,
+            48
+          ],
+          "unmapped_either": 48
+        },
+        "gold": {
+          "adjudicable_both": 48,
+          "by_language": {
+            "en": {
+              "exact": 48,
+              "mapped": 48,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                48,
+                48
+              ],
+              "rows": 48,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 48,
+              "mapped": 48,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                48,
+                48
+              ],
+              "rows": 48,
+              "unmapped": 0
+            }
+          },
+          "pairs": 48,
+          "semantic_both_correct_interval": [
+            48,
+            48
+          ],
+          "unmapped_either": 0
+        },
+        "uk_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 48,
+              "mapped": 48,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                48,
+                48
+              ],
+              "rows": 48,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                48
+              ],
+              "rows": 48,
+              "unmapped": 48
+            }
+          },
+          "pairs": 48,
+          "semantic_both_correct_interval": [
+            0,
+            48
+          ],
+          "unmapped_either": 48
+        }
+      },
+      "delta_gold_to_uk_unmapped": [
+        -48,
+        0
+      ],
+      "panel": "quant",
+      "strata": [
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "boundary",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "ceil",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "mean",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "overlap",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "pp",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "rate",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "relative",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        },
+        {
+          "inclusion_fraction": 0.3333333333333333,
+          "population_pairs": 6,
+          "sample_pairs": 2,
+          "stratum": [
+            "unitdiff",
+            "exact",
+            "exact",
+            "unmapped",
+            "exact"
+          ]
+        }
+      ],
+      "synthetic_sample_pairs": 16,
+      "synthetic_sample_population": 48
+    },
+    "rule": {
+      "cases": {
+        "both_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 112
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 112
+            }
+          },
+          "pairs": 112,
+          "semantic_both_correct_interval": [
+            0,
+            112
+          ],
+          "unmapped_either": 112
+        },
+        "gold": {
+          "adjudicable_both": 112,
+          "by_language": {
+            "en": {
+              "exact": 112,
+              "mapped": 112,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                112,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 112,
+              "mapped": 112,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                112,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 0
+            }
+          },
+          "pairs": 112,
+          "semantic_both_correct_interval": [
+            112,
+            112
+          ],
+          "unmapped_either": 0
+        },
+        "transliteration": {
+          "adjudicable_both": 96,
+          "by_language": {
+            "en": {
+              "exact": 112,
+              "mapped": 112,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                112,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 96,
+              "mapped": 96,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                96,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 16
+            }
+          },
+          "pairs": 112,
+          "semantic_both_correct_interval": [
+            96,
+            112
+          ],
+          "unmapped_either": 16
+        },
+        "uk_unmapped": {
+          "adjudicable_both": 0,
+          "by_language": {
+            "en": {
+              "exact": 112,
+              "mapped": 112,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                112,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 0
+            },
+            "uk": {
+              "exact": 0,
+              "mapped": 0,
+              "mapped_wrong": 0,
+              "possible_correct_interval": [
+                0,
+                112
+              ],
+              "rows": 112,
+              "unmapped": 112
+            }
+          },
+          "pairs": 112,
+          "semantic_both_correct_interval": [
+            0,
+            112
+          ],
+          "unmapped_either": 112
+        }
+      },
+      "delta_gold_to_uk_unmapped": [
+        -112,
+        0
+      ],
+      "panel": "rule"
+    }
+  }
+}
