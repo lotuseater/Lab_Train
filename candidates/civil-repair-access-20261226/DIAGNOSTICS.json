@@ -1,0 +1,5771 @@
+{
+  "context_overlap": {
+    "left": 32,
+    "right": 71304,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "controls": {
+    "dev": {
+      "access_from_preference": {
+        "counts": {
+          "access": [
+            1152,
+            2304
+          ],
+          "access:a:invariant": [
+            1152,
+            2304
+          ],
+          "access:attr:invariant": [
+            0,
+            1152
+          ],
+          "access:b:invariant": [
+            1152,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            0,
+            1152
+          ],
+          "access:copy:invariant": [
+            576,
+            1152
+          ],
+          "access:en": [
+            576,
+            1152
+          ],
+          "access:gold:False": [
+            576,
+            1152
+          ],
+          "access:gold:True": [
+            576,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            576,
+            1152
+          ],
+          "access:target:changed": [
+            576,
+            1152
+          ],
+          "access:uk": [
+            576,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1152,
+            2304
+          ],
+          "joint:a": [
+            1152,
+            2304
+          ],
+          "joint:attr": [
+            0,
+            1152
+          ],
+          "joint:b": [
+            1152,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "joint:booking": [
+            0,
+            1152
+          ],
+          "joint:copy": [
+            576,
+            1152
+          ],
+          "joint:en": [
+            576,
+            1152
+          ],
+          "joint:role": [
+            576,
+            1152
+          ],
+          "joint:target": [
+            576,
+            1152
+          ],
+          "joint:uk": [
+            576,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5,
+        "groups": {
+          "r09": [
+            288,
+            576
+          ],
+          "r10": [
+            288,
+            576
+          ],
+          "r11": [
+            288,
+            576
+          ],
+          "r12": [
+            288,
+            576
+          ]
+        }
+      },
+      "access_from_role": {
+        "counts": {
+          "access": [
+            1152,
+            2304
+          ],
+          "access:a:invariant": [
+            1152,
+            2304
+          ],
+          "access:attr:invariant": [
+            576,
+            1152
+          ],
+          "access:b:invariant": [
+            1152,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            0,
+            1152
+          ],
+          "access:copy:invariant": [
+            576,
+            1152
+          ],
+          "access:en": [
+            576,
+            1152
+          ],
+          "access:gold:False": [
+            576,
+            1152
+          ],
+          "access:gold:True": [
+            576,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            0,
+            1152
+          ],
+          "access:target:changed": [
+            576,
+            1152
+          ],
+          "access:uk": [
+            576,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1152,
+            2304
+          ],
+          "joint:a": [
+            1152,
+            2304
+          ],
+          "joint:attr": [
+            576,
+            1152
+          ],
+          "joint:b": [
+            1152,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "joint:booking": [
+            0,
+            1152
+          ],
+          "joint:copy": [
+            576,
+            1152
+          ],
+          "joint:en": [
+            576,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            576,
+            1152
+          ],
+          "joint:uk": [
+            576,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5,
+        "groups": {
+          "r09": [
+            288,
+            576
+          ],
+          "r10": [
+            288,
+            576
+          ],
+          "r11": [
+            288,
+            576
+          ],
+          "r12": [
+            288,
+            576
+          ]
+        }
+      },
+      "author_implies_repair": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            1152,
+            2304
+          ],
+          "duty:a:invariant": [
+            640,
+            2304
+          ],
+          "duty:attr:invariant": [
+            576,
+            1152
+          ],
+          "duty:b:invariant": [
+            640,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            576,
+            1152
+          ],
+          "duty:copy:invariant": [
+            576,
+            1152
+          ],
+          "duty:en": [
+            576,
+            1152
+          ],
+          "duty:gold:False": [
+            768,
+            1152
+          ],
+          "duty:gold:True": [
+            384,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            0,
+            1152
+          ],
+          "duty:target:changed": [
+            384,
+            1152
+          ],
+          "duty:uk": [
+            576,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1152,
+            2304
+          ],
+          "joint:a": [
+            640,
+            2304
+          ],
+          "joint:attr": [
+            576,
+            1152
+          ],
+          "joint:b": [
+            640,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "joint:booking": [
+            576,
+            1152
+          ],
+          "joint:copy": [
+            576,
+            1152
+          ],
+          "joint:en": [
+            576,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            384,
+            1152
+          ],
+          "joint:uk": [
+            576,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5,
+        "groups": {
+          "r09": [
+            288,
+            576
+          ],
+          "r10": [
+            288,
+            576
+          ],
+          "r11": [
+            288,
+            576
+          ],
+          "r12": [
+            288,
+            576
+          ]
+        }
+      },
+      "copy_majority": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            256,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2048,
+            2304
+          ],
+          "evidence:a:changed": [
+            1280,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1024,
+            1152
+          ],
+          "evidence:b:changed": [
+            1280,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1024,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1024,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            896,
+            1152
+          ],
+          "evidence:en": [
+            1024,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            256,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1024,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            256,
+            384
+          ],
+          "evidence:uk": [
+            1024,
+            1152
+          ],
+          "joint": [
+            2048,
+            2304
+          ],
+          "joint:a": [
+            1792,
+            2304
+          ],
+          "joint:attr": [
+            1024,
+            1152
+          ],
+          "joint:b": [
+            1792,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            1024,
+            1152
+          ],
+          "joint:booking": [
+            1024,
+            1152
+          ],
+          "joint:copy": [
+            896,
+            1152
+          ],
+          "joint:en": [
+            1024,
+            1152
+          ],
+          "joint:role": [
+            1024,
+            1152
+          ],
+          "joint:target": [
+            1024,
+            1152
+          ],
+          "joint:uk": [
+            1024,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.8888888888888888,
+        "groups": {
+          "r09": [
+            512,
+            576
+          ],
+          "r10": [
+            512,
+            576
+          ],
+          "r11": [
+            512,
+            576
+          ],
+          "r12": [
+            512,
+            576
+          ]
+        }
+      },
+      "duty_implies_author": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            0,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            768,
+            2304
+          ],
+          "evidence:a:changed": [
+            0,
+            1792
+          ],
+          "evidence:a:invariant": [
+            256,
+            512
+          ],
+          "evidence:attr:invariant": [
+            384,
+            1152
+          ],
+          "evidence:b:changed": [
+            0,
+            1792
+          ],
+          "evidence:b:invariant": [
+            256,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            384,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            384,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            384,
+            1152
+          ],
+          "evidence:en": [
+            384,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            0,
+            512
+          ],
+          "evidence:gold:open": [
+            0,
+            256
+          ],
+          "evidence:gold:refute": [
+            384,
+            768
+          ],
+          "evidence:gold:support": [
+            384,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            0,
+            1152
+          ],
+          "evidence:target:changed": [
+            384,
+            768
+          ],
+          "evidence:target:invariant": [
+            0,
+            384
+          ],
+          "evidence:uk": [
+            384,
+            1152
+          ],
+          "joint": [
+            768,
+            2304
+          ],
+          "joint:a": [
+            256,
+            2304
+          ],
+          "joint:attr": [
+            384,
+            1152
+          ],
+          "joint:b": [
+            256,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            384,
+            1152
+          ],
+          "joint:booking": [
+            384,
+            1152
+          ],
+          "joint:copy": [
+            384,
+            1152
+          ],
+          "joint:en": [
+            384,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            384,
+            1152
+          ],
+          "joint:uk": [
+            384,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            0,
+            256
+          ],
+          "settled_direction": [
+            768,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.3333333333333333,
+        "groups": {
+          "r09": [
+            192,
+            576
+          ],
+          "r10": [
+            192,
+            576
+          ],
+          "r11": [
+            192,
+            576
+          ],
+          "r12": [
+            192,
+            576
+          ]
+        }
+      },
+      "exclude_supported": {
+        "counts": {
+          "access": [
+            1920,
+            2304
+          ],
+          "access:a:invariant": [
+            1664,
+            2304
+          ],
+          "access:attr:invariant": [
+            960,
+            1152
+          ],
+          "access:b:invariant": [
+            1664,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            960,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            768,
+            1152
+          ],
+          "access:copy:invariant": [
+            960,
+            1152
+          ],
+          "access:en": [
+            960,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            768,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            960,
+            1152
+          ],
+          "access:target:changed": [
+            768,
+            1152
+          ],
+          "access:uk": [
+            960,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1920,
+            2304
+          ],
+          "joint:a": [
+            1664,
+            2304
+          ],
+          "joint:attr": [
+            960,
+            1152
+          ],
+          "joint:b": [
+            1664,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            960,
+            1152
+          ],
+          "joint:booking": [
+            768,
+            1152
+          ],
+          "joint:copy": [
+            960,
+            1152
+          ],
+          "joint:en": [
+            960,
+            1152
+          ],
+          "joint:role": [
+            960,
+            1152
+          ],
+          "joint:target": [
+            768,
+            1152
+          ],
+          "joint:uk": [
+            960,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.8333333333333334,
+        "groups": {
+          "r09": [
+            480,
+            576
+          ],
+          "r10": [
+            480,
+            576
+          ],
+          "r11": [
+            480,
+            576
+          ],
+          "r12": [
+            480,
+            576
+          ]
+        }
+      },
+      "gold": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            2304,
+            2304
+          ],
+          "joint:a": [
+            2304,
+            2304
+          ],
+          "joint:attr": [
+            1152,
+            1152
+          ],
+          "joint:b": [
+            2304,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "joint:booking": [
+            1152,
+            1152
+          ],
+          "joint:copy": [
+            1152,
+            1152
+          ],
+          "joint:en": [
+            1152,
+            1152
+          ],
+          "joint:role": [
+            1152,
+            1152
+          ],
+          "joint:target": [
+            1152,
+            1152
+          ],
+          "joint:uk": [
+            1152,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 1.0,
+        "groups": {
+          "r09": [
+            576,
+            576
+          ],
+          "r10": [
+            576,
+            576
+          ],
+          "r11": [
+            576,
+            576
+          ],
+          "r12": [
+            576,
+            576
+          ]
+        }
+      },
+      "last_B": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            0,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            1280,
+            2304
+          ],
+          "evidence:a:changed": [
+            0,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            640,
+            1152
+          ],
+          "evidence:b:changed": [
+            768,
+            1792
+          ],
+          "evidence:b:invariant": [
+            0,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            640,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            640,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            640,
+            1152
+          ],
+          "evidence:en": [
+            640,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            0,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            512,
+            768
+          ],
+          "evidence:gold:support": [
+            512,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            640,
+            1152
+          ],
+          "evidence:target:changed": [
+            512,
+            768
+          ],
+          "evidence:target:invariant": [
+            128,
+            384
+          ],
+          "evidence:uk": [
+            640,
+            1152
+          ],
+          "joint": [
+            1280,
+            2304
+          ],
+          "joint:a": [
+            512,
+            2304
+          ],
+          "joint:attr": [
+            640,
+            1152
+          ],
+          "joint:b": [
+            768,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            640,
+            1152
+          ],
+          "joint:booking": [
+            640,
+            1152
+          ],
+          "joint:copy": [
+            640,
+            1152
+          ],
+          "joint:en": [
+            640,
+            1152
+          ],
+          "joint:role": [
+            640,
+            1152
+          ],
+          "joint:target": [
+            640,
+            1152
+          ],
+          "joint:uk": [
+            640,
+            1152
+          ],
+          "nonopen_false_open": [
+            512,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1024,
+            1536
+          ],
+          "settled_false_open": [
+            512,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5555555555555556,
+        "groups": {
+          "r09": [
+            320,
+            576
+          ],
+          "r10": [
+            320,
+            576
+          ],
+          "r11": [
+            320,
+            576
+          ],
+          "r12": [
+            320,
+            576
+          ]
+        }
+      },
+      "open_all": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            0,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            256,
+            2304
+          ],
+          "evidence:a:changed": [
+            0,
+            1792
+          ],
+          "evidence:a:invariant": [
+            0,
+            512
+          ],
+          "evidence:attr:invariant": [
+            128,
+            1152
+          ],
+          "evidence:b:changed": [
+            0,
+            1792
+          ],
+          "evidence:b:invariant": [
+            0,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            128,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            128,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            128,
+            1152
+          ],
+          "evidence:en": [
+            128,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            0,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            0,
+            768
+          ],
+          "evidence:gold:support": [
+            0,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            128,
+            1152
+          ],
+          "evidence:target:changed": [
+            0,
+            768
+          ],
+          "evidence:target:invariant": [
+            128,
+            384
+          ],
+          "evidence:uk": [
+            128,
+            1152
+          ],
+          "joint": [
+            256,
+            2304
+          ],
+          "joint:a": [
+            0,
+            2304
+          ],
+          "joint:attr": [
+            128,
+            1152
+          ],
+          "joint:b": [
+            0,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            128,
+            1152
+          ],
+          "joint:booking": [
+            128,
+            1152
+          ],
+          "joint:copy": [
+            128,
+            1152
+          ],
+          "joint:en": [
+            128,
+            1152
+          ],
+          "joint:role": [
+            128,
+            1152
+          ],
+          "joint:target": [
+            128,
+            1152
+          ],
+          "joint:uk": [
+            128,
+            1152
+          ],
+          "nonopen_false_open": [
+            2048,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            0,
+            1536
+          ],
+          "settled_false_open": [
+            1536,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.1111111111111111,
+        "groups": {
+          "r09": [
+            64,
+            576
+          ],
+          "r10": [
+            64,
+            576
+          ],
+          "r11": [
+            64,
+            576
+          ],
+          "r12": [
+            64,
+            576
+          ]
+        }
+      },
+      "train_word_nb": {
+        "counts": {
+          "access": [
+            1152,
+            2304
+          ],
+          "access:a:invariant": [
+            1152,
+            2304
+          ],
+          "access:attr:invariant": [
+            576,
+            1152
+          ],
+          "access:b:invariant": [
+            1152,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            0,
+            1152
+          ],
+          "access:copy:invariant": [
+            576,
+            1152
+          ],
+          "access:en": [
+            576,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            0,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            576,
+            1152
+          ],
+          "access:target:changed": [
+            0,
+            1152
+          ],
+          "access:uk": [
+            576,
+            1152
+          ],
+          "conflict_recall": [
+            96,
+            512
+          ],
+          "duty": [
+            1152,
+            2304
+          ],
+          "duty:a:invariant": [
+            1152,
+            2304
+          ],
+          "duty:attr:invariant": [
+            576,
+            1152
+          ],
+          "duty:b:invariant": [
+            1152,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            576,
+            1152
+          ],
+          "duty:copy:invariant": [
+            576,
+            1152
+          ],
+          "duty:en": [
+            576,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            0,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            0,
+            1152
+          ],
+          "duty:target:changed": [
+            0,
+            1152
+          ],
+          "duty:uk": [
+            576,
+            1152
+          ],
+          "evidence": [
+            1008,
+            2304
+          ],
+          "evidence:a:changed": [
+            240,
+            1792
+          ],
+          "evidence:a:invariant": [
+            208,
+            512
+          ],
+          "evidence:attr:invariant": [
+            504,
+            1152
+          ],
+          "evidence:b:changed": [
+            240,
+            1792
+          ],
+          "evidence:b:invariant": [
+            208,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            64,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            64,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            504,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            480,
+            1152
+          ],
+          "evidence:en": [
+            496,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            96,
+            512
+          ],
+          "evidence:gold:open": [
+            192,
+            256
+          ],
+          "evidence:gold:refute": [
+            336,
+            768
+          ],
+          "evidence:gold:support": [
+            384,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            504,
+            1152
+          ],
+          "evidence:target:changed": [
+            0,
+            768
+          ],
+          "evidence:target:invariant": [
+            144,
+            384
+          ],
+          "evidence:uk": [
+            512,
+            1152
+          ],
+          "joint": [
+            252,
+            2304
+          ],
+          "joint:a": [
+            112,
+            2304
+          ],
+          "joint:attr": [
+            126,
+            1152
+          ],
+          "joint:b": [
+            112,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            16,
+            1152
+          ],
+          "joint:booking": [
+            0,
+            1152
+          ],
+          "joint:copy": [
+            120,
+            1152
+          ],
+          "joint:en": [
+            124,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            0,
+            1152
+          ],
+          "joint:uk": [
+            128,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            192,
+            256
+          ],
+          "settled_direction": [
+            720,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.109375,
+        "groups": {
+          "r09": [
+            64,
+            576
+          ],
+          "r10": [
+            64,
+            576
+          ],
+          "r11": [
+            64,
+            576
+          ],
+          "r12": [
+            60,
+            576
+          ]
+        }
+      }
+    },
+    "test": {
+      "access_from_preference": {
+        "counts": {
+          "access": [
+            1152,
+            2304
+          ],
+          "access:a:invariant": [
+            1152,
+            2304
+          ],
+          "access:attr:invariant": [
+            0,
+            1152
+          ],
+          "access:b:invariant": [
+            1152,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            0,
+            1152
+          ],
+          "access:copy:invariant": [
+            576,
+            1152
+          ],
+          "access:en": [
+            576,
+            1152
+          ],
+          "access:gold:False": [
+            576,
+            1152
+          ],
+          "access:gold:True": [
+            576,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            576,
+            1152
+          ],
+          "access:target:changed": [
+            576,
+            1152
+          ],
+          "access:uk": [
+            576,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1152,
+            2304
+          ],
+          "joint:a": [
+            1152,
+            2304
+          ],
+          "joint:attr": [
+            0,
+            1152
+          ],
+          "joint:b": [
+            1152,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "joint:booking": [
+            0,
+            1152
+          ],
+          "joint:copy": [
+            576,
+            1152
+          ],
+          "joint:en": [
+            576,
+            1152
+          ],
+          "joint:role": [
+            576,
+            1152
+          ],
+          "joint:target": [
+            576,
+            1152
+          ],
+          "joint:uk": [
+            576,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5,
+        "groups": {
+          "r13": [
+            288,
+            576
+          ],
+          "r14": [
+            288,
+            576
+          ],
+          "r15": [
+            288,
+            576
+          ],
+          "r16": [
+            288,
+            576
+          ]
+        }
+      },
+      "access_from_role": {
+        "counts": {
+          "access": [
+            1152,
+            2304
+          ],
+          "access:a:invariant": [
+            1152,
+            2304
+          ],
+          "access:attr:invariant": [
+            576,
+            1152
+          ],
+          "access:b:invariant": [
+            1152,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            0,
+            1152
+          ],
+          "access:copy:invariant": [
+            576,
+            1152
+          ],
+          "access:en": [
+            576,
+            1152
+          ],
+          "access:gold:False": [
+            576,
+            1152
+          ],
+          "access:gold:True": [
+            576,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            0,
+            1152
+          ],
+          "access:target:changed": [
+            576,
+            1152
+          ],
+          "access:uk": [
+            576,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1152,
+            2304
+          ],
+          "joint:a": [
+            1152,
+            2304
+          ],
+          "joint:attr": [
+            576,
+            1152
+          ],
+          "joint:b": [
+            1152,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "joint:booking": [
+            0,
+            1152
+          ],
+          "joint:copy": [
+            576,
+            1152
+          ],
+          "joint:en": [
+            576,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            576,
+            1152
+          ],
+          "joint:uk": [
+            576,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5,
+        "groups": {
+          "r13": [
+            288,
+            576
+          ],
+          "r14": [
+            288,
+            576
+          ],
+          "r15": [
+            288,
+            576
+          ],
+          "r16": [
+            288,
+            576
+          ]
+        }
+      },
+      "author_implies_repair": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            1152,
+            2304
+          ],
+          "duty:a:invariant": [
+            640,
+            2304
+          ],
+          "duty:attr:invariant": [
+            576,
+            1152
+          ],
+          "duty:b:invariant": [
+            640,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            576,
+            1152
+          ],
+          "duty:copy:invariant": [
+            576,
+            1152
+          ],
+          "duty:en": [
+            576,
+            1152
+          ],
+          "duty:gold:False": [
+            768,
+            1152
+          ],
+          "duty:gold:True": [
+            384,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            0,
+            1152
+          ],
+          "duty:target:changed": [
+            384,
+            1152
+          ],
+          "duty:uk": [
+            576,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1152,
+            2304
+          ],
+          "joint:a": [
+            640,
+            2304
+          ],
+          "joint:attr": [
+            576,
+            1152
+          ],
+          "joint:b": [
+            640,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "joint:booking": [
+            576,
+            1152
+          ],
+          "joint:copy": [
+            576,
+            1152
+          ],
+          "joint:en": [
+            576,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            384,
+            1152
+          ],
+          "joint:uk": [
+            576,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5,
+        "groups": {
+          "r13": [
+            288,
+            576
+          ],
+          "r14": [
+            288,
+            576
+          ],
+          "r15": [
+            288,
+            576
+          ],
+          "r16": [
+            288,
+            576
+          ]
+        }
+      },
+      "copy_majority": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            256,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2048,
+            2304
+          ],
+          "evidence:a:changed": [
+            1280,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1024,
+            1152
+          ],
+          "evidence:b:changed": [
+            1280,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1024,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1024,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            896,
+            1152
+          ],
+          "evidence:en": [
+            1024,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            256,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1024,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            256,
+            384
+          ],
+          "evidence:uk": [
+            1024,
+            1152
+          ],
+          "joint": [
+            2048,
+            2304
+          ],
+          "joint:a": [
+            1792,
+            2304
+          ],
+          "joint:attr": [
+            1024,
+            1152
+          ],
+          "joint:b": [
+            1792,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            1024,
+            1152
+          ],
+          "joint:booking": [
+            1024,
+            1152
+          ],
+          "joint:copy": [
+            896,
+            1152
+          ],
+          "joint:en": [
+            1024,
+            1152
+          ],
+          "joint:role": [
+            1024,
+            1152
+          ],
+          "joint:target": [
+            1024,
+            1152
+          ],
+          "joint:uk": [
+            1024,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.8888888888888888,
+        "groups": {
+          "r13": [
+            512,
+            576
+          ],
+          "r14": [
+            512,
+            576
+          ],
+          "r15": [
+            512,
+            576
+          ],
+          "r16": [
+            512,
+            576
+          ]
+        }
+      },
+      "duty_implies_author": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            0,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            768,
+            2304
+          ],
+          "evidence:a:changed": [
+            0,
+            1792
+          ],
+          "evidence:a:invariant": [
+            256,
+            512
+          ],
+          "evidence:attr:invariant": [
+            384,
+            1152
+          ],
+          "evidence:b:changed": [
+            0,
+            1792
+          ],
+          "evidence:b:invariant": [
+            256,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            384,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            384,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            384,
+            1152
+          ],
+          "evidence:en": [
+            384,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            0,
+            512
+          ],
+          "evidence:gold:open": [
+            0,
+            256
+          ],
+          "evidence:gold:refute": [
+            384,
+            768
+          ],
+          "evidence:gold:support": [
+            384,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            0,
+            1152
+          ],
+          "evidence:target:changed": [
+            384,
+            768
+          ],
+          "evidence:target:invariant": [
+            0,
+            384
+          ],
+          "evidence:uk": [
+            384,
+            1152
+          ],
+          "joint": [
+            768,
+            2304
+          ],
+          "joint:a": [
+            256,
+            2304
+          ],
+          "joint:attr": [
+            384,
+            1152
+          ],
+          "joint:b": [
+            256,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            384,
+            1152
+          ],
+          "joint:booking": [
+            384,
+            1152
+          ],
+          "joint:copy": [
+            384,
+            1152
+          ],
+          "joint:en": [
+            384,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            384,
+            1152
+          ],
+          "joint:uk": [
+            384,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            0,
+            256
+          ],
+          "settled_direction": [
+            768,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.3333333333333333,
+        "groups": {
+          "r13": [
+            192,
+            576
+          ],
+          "r14": [
+            192,
+            576
+          ],
+          "r15": [
+            192,
+            576
+          ],
+          "r16": [
+            192,
+            576
+          ]
+        }
+      },
+      "exclude_supported": {
+        "counts": {
+          "access": [
+            1920,
+            2304
+          ],
+          "access:a:invariant": [
+            1664,
+            2304
+          ],
+          "access:attr:invariant": [
+            960,
+            1152
+          ],
+          "access:b:invariant": [
+            1664,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            960,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            768,
+            1152
+          ],
+          "access:copy:invariant": [
+            960,
+            1152
+          ],
+          "access:en": [
+            960,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            768,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            960,
+            1152
+          ],
+          "access:target:changed": [
+            768,
+            1152
+          ],
+          "access:uk": [
+            960,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            1920,
+            2304
+          ],
+          "joint:a": [
+            1664,
+            2304
+          ],
+          "joint:attr": [
+            960,
+            1152
+          ],
+          "joint:b": [
+            1664,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            960,
+            1152
+          ],
+          "joint:booking": [
+            768,
+            1152
+          ],
+          "joint:copy": [
+            960,
+            1152
+          ],
+          "joint:en": [
+            960,
+            1152
+          ],
+          "joint:role": [
+            960,
+            1152
+          ],
+          "joint:target": [
+            768,
+            1152
+          ],
+          "joint:uk": [
+            960,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.8333333333333334,
+        "groups": {
+          "r13": [
+            480,
+            576
+          ],
+          "r14": [
+            480,
+            576
+          ],
+          "r15": [
+            480,
+            576
+          ],
+          "r16": [
+            480,
+            576
+          ]
+        }
+      },
+      "gold": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            512,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            2304,
+            2304
+          ],
+          "evidence:a:changed": [
+            1792,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:b:changed": [
+            1792,
+            1792
+          ],
+          "evidence:b:invariant": [
+            512,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:en": [
+            1152,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            512,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            768,
+            768
+          ],
+          "evidence:gold:support": [
+            768,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            1152,
+            1152
+          ],
+          "evidence:target:changed": [
+            768,
+            768
+          ],
+          "evidence:target:invariant": [
+            384,
+            384
+          ],
+          "evidence:uk": [
+            1152,
+            1152
+          ],
+          "joint": [
+            2304,
+            2304
+          ],
+          "joint:a": [
+            2304,
+            2304
+          ],
+          "joint:attr": [
+            1152,
+            1152
+          ],
+          "joint:b": [
+            2304,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "joint:booking": [
+            1152,
+            1152
+          ],
+          "joint:copy": [
+            1152,
+            1152
+          ],
+          "joint:en": [
+            1152,
+            1152
+          ],
+          "joint:role": [
+            1152,
+            1152
+          ],
+          "joint:target": [
+            1152,
+            1152
+          ],
+          "joint:uk": [
+            1152,
+            1152
+          ],
+          "nonopen_false_open": [
+            0,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1536,
+            1536
+          ],
+          "settled_false_open": [
+            0,
+            1536
+          ]
+        },
+        "group_macro_joint": 1.0,
+        "groups": {
+          "r13": [
+            576,
+            576
+          ],
+          "r14": [
+            576,
+            576
+          ],
+          "r15": [
+            576,
+            576
+          ],
+          "r16": [
+            576,
+            576
+          ]
+        }
+      },
+      "last_B": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            0,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            1280,
+            2304
+          ],
+          "evidence:a:changed": [
+            0,
+            1792
+          ],
+          "evidence:a:invariant": [
+            512,
+            512
+          ],
+          "evidence:attr:invariant": [
+            640,
+            1152
+          ],
+          "evidence:b:changed": [
+            768,
+            1792
+          ],
+          "evidence:b:invariant": [
+            0,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            640,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            640,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            640,
+            1152
+          ],
+          "evidence:en": [
+            640,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            0,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            512,
+            768
+          ],
+          "evidence:gold:support": [
+            512,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            640,
+            1152
+          ],
+          "evidence:target:changed": [
+            512,
+            768
+          ],
+          "evidence:target:invariant": [
+            128,
+            384
+          ],
+          "evidence:uk": [
+            640,
+            1152
+          ],
+          "joint": [
+            1280,
+            2304
+          ],
+          "joint:a": [
+            512,
+            2304
+          ],
+          "joint:attr": [
+            640,
+            1152
+          ],
+          "joint:b": [
+            768,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            640,
+            1152
+          ],
+          "joint:booking": [
+            640,
+            1152
+          ],
+          "joint:copy": [
+            640,
+            1152
+          ],
+          "joint:en": [
+            640,
+            1152
+          ],
+          "joint:role": [
+            640,
+            1152
+          ],
+          "joint:target": [
+            640,
+            1152
+          ],
+          "joint:uk": [
+            640,
+            1152
+          ],
+          "nonopen_false_open": [
+            512,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            1024,
+            1536
+          ],
+          "settled_false_open": [
+            512,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.5555555555555556,
+        "groups": {
+          "r13": [
+            320,
+            576
+          ],
+          "r14": [
+            320,
+            576
+          ],
+          "r15": [
+            320,
+            576
+          ],
+          "r16": [
+            320,
+            576
+          ]
+        }
+      },
+      "open_all": {
+        "counts": {
+          "access": [
+            2304,
+            2304
+          ],
+          "access:a:invariant": [
+            2304,
+            2304
+          ],
+          "access:attr:invariant": [
+            1152,
+            1152
+          ],
+          "access:b:invariant": [
+            2304,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            1152,
+            1152
+          ],
+          "access:copy:invariant": [
+            1152,
+            1152
+          ],
+          "access:en": [
+            1152,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            1152,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            1152,
+            1152
+          ],
+          "access:target:changed": [
+            1152,
+            1152
+          ],
+          "access:uk": [
+            1152,
+            1152
+          ],
+          "conflict_recall": [
+            0,
+            512
+          ],
+          "duty": [
+            2304,
+            2304
+          ],
+          "duty:a:invariant": [
+            2304,
+            2304
+          ],
+          "duty:attr:invariant": [
+            1152,
+            1152
+          ],
+          "duty:b:invariant": [
+            2304,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            1152,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            1152,
+            1152
+          ],
+          "duty:copy:invariant": [
+            1152,
+            1152
+          ],
+          "duty:en": [
+            1152,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            1152,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            1152,
+            1152
+          ],
+          "duty:target:changed": [
+            1152,
+            1152
+          ],
+          "duty:uk": [
+            1152,
+            1152
+          ],
+          "evidence": [
+            256,
+            2304
+          ],
+          "evidence:a:changed": [
+            0,
+            1792
+          ],
+          "evidence:a:invariant": [
+            0,
+            512
+          ],
+          "evidence:attr:invariant": [
+            128,
+            1152
+          ],
+          "evidence:b:changed": [
+            0,
+            1792
+          ],
+          "evidence:b:invariant": [
+            0,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            128,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            128,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            128,
+            1152
+          ],
+          "evidence:en": [
+            128,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            0,
+            512
+          ],
+          "evidence:gold:open": [
+            256,
+            256
+          ],
+          "evidence:gold:refute": [
+            0,
+            768
+          ],
+          "evidence:gold:support": [
+            0,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            128,
+            1152
+          ],
+          "evidence:target:changed": [
+            0,
+            768
+          ],
+          "evidence:target:invariant": [
+            128,
+            384
+          ],
+          "evidence:uk": [
+            128,
+            1152
+          ],
+          "joint": [
+            256,
+            2304
+          ],
+          "joint:a": [
+            0,
+            2304
+          ],
+          "joint:attr": [
+            128,
+            1152
+          ],
+          "joint:b": [
+            0,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            128,
+            1152
+          ],
+          "joint:booking": [
+            128,
+            1152
+          ],
+          "joint:copy": [
+            128,
+            1152
+          ],
+          "joint:en": [
+            128,
+            1152
+          ],
+          "joint:role": [
+            128,
+            1152
+          ],
+          "joint:target": [
+            128,
+            1152
+          ],
+          "joint:uk": [
+            128,
+            1152
+          ],
+          "nonopen_false_open": [
+            2048,
+            2048
+          ],
+          "open_recall": [
+            256,
+            256
+          ],
+          "settled_direction": [
+            0,
+            1536
+          ],
+          "settled_false_open": [
+            1536,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.1111111111111111,
+        "groups": {
+          "r13": [
+            64,
+            576
+          ],
+          "r14": [
+            64,
+            576
+          ],
+          "r15": [
+            64,
+            576
+          ],
+          "r16": [
+            64,
+            576
+          ]
+        }
+      },
+      "train_word_nb": {
+        "counts": {
+          "access": [
+            1152,
+            2304
+          ],
+          "access:a:invariant": [
+            1152,
+            2304
+          ],
+          "access:attr:invariant": [
+            576,
+            1152
+          ],
+          "access:b:invariant": [
+            1152,
+            2304
+          ],
+          "access:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "access:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "access:booking:changed": [
+            0,
+            1152
+          ],
+          "access:copy:invariant": [
+            576,
+            1152
+          ],
+          "access:en": [
+            576,
+            1152
+          ],
+          "access:gold:False": [
+            1152,
+            1152
+          ],
+          "access:gold:True": [
+            0,
+            1152
+          ],
+          "access:invalid": [
+            0,
+            2304
+          ],
+          "access:role:invariant": [
+            576,
+            1152
+          ],
+          "access:target:changed": [
+            0,
+            1152
+          ],
+          "access:uk": [
+            576,
+            1152
+          ],
+          "conflict_recall": [
+            64,
+            512
+          ],
+          "duty": [
+            1152,
+            2304
+          ],
+          "duty:a:invariant": [
+            1152,
+            2304
+          ],
+          "duty:attr:invariant": [
+            576,
+            1152
+          ],
+          "duty:b:invariant": [
+            1152,
+            2304
+          ],
+          "duty:bilingual_both_correct": [
+            576,
+            1152
+          ],
+          "duty:bilingual_known_agreement": [
+            1152,
+            1152
+          ],
+          "duty:booking:invariant": [
+            576,
+            1152
+          ],
+          "duty:copy:invariant": [
+            576,
+            1152
+          ],
+          "duty:en": [
+            576,
+            1152
+          ],
+          "duty:gold:False": [
+            1152,
+            1152
+          ],
+          "duty:gold:True": [
+            0,
+            1152
+          ],
+          "duty:invalid": [
+            0,
+            2304
+          ],
+          "duty:role:changed": [
+            0,
+            1152
+          ],
+          "duty:target:changed": [
+            0,
+            1152
+          ],
+          "duty:uk": [
+            576,
+            1152
+          ],
+          "evidence": [
+            800,
+            2304
+          ],
+          "evidence:a:changed": [
+            160,
+            1792
+          ],
+          "evidence:a:invariant": [
+            160,
+            512
+          ],
+          "evidence:attr:invariant": [
+            400,
+            1152
+          ],
+          "evidence:b:changed": [
+            160,
+            1792
+          ],
+          "evidence:b:invariant": [
+            160,
+            512
+          ],
+          "evidence:bilingual_both_correct": [
+            64,
+            1152
+          ],
+          "evidence:bilingual_known_agreement": [
+            64,
+            1152
+          ],
+          "evidence:booking:invariant": [
+            400,
+            1152
+          ],
+          "evidence:copy:invariant": [
+            352,
+            1152
+          ],
+          "evidence:en": [
+            256,
+            1152
+          ],
+          "evidence:gold:conflict": [
+            64,
+            512
+          ],
+          "evidence:gold:open": [
+            192,
+            256
+          ],
+          "evidence:gold:refute": [
+            192,
+            768
+          ],
+          "evidence:gold:support": [
+            352,
+            768
+          ],
+          "evidence:invalid": [
+            0,
+            2304
+          ],
+          "evidence:role:invariant": [
+            400,
+            1152
+          ],
+          "evidence:target:changed": [
+            0,
+            768
+          ],
+          "evidence:target:invariant": [
+            128,
+            384
+          ],
+          "evidence:uk": [
+            544,
+            1152
+          ],
+          "joint": [
+            200,
+            2304
+          ],
+          "joint:a": [
+            80,
+            2304
+          ],
+          "joint:attr": [
+            100,
+            1152
+          ],
+          "joint:b": [
+            80,
+            2304
+          ],
+          "joint:bilingual_both_correct": [
+            16,
+            1152
+          ],
+          "joint:booking": [
+            0,
+            1152
+          ],
+          "joint:copy": [
+            88,
+            1152
+          ],
+          "joint:en": [
+            64,
+            1152
+          ],
+          "joint:role": [
+            0,
+            1152
+          ],
+          "joint:target": [
+            0,
+            1152
+          ],
+          "joint:uk": [
+            136,
+            1152
+          ],
+          "nonopen_false_open": [
+            512,
+            2048
+          ],
+          "open_recall": [
+            192,
+            256
+          ],
+          "settled_direction": [
+            544,
+            1536
+          ],
+          "settled_false_open": [
+            384,
+            1536
+          ]
+        },
+        "group_macro_joint": 0.08680555555555555,
+        "groups": {
+          "r13": [
+            56,
+            576
+          ],
+          "r14": [
+            44,
+            576
+          ],
+          "r15": [
+            56,
+            576
+          ],
+          "r16": [
+            44,
+            576
+          ]
+        }
+      }
+    }
+  },
+  "evidence_kind": "symbolic_and_weak_lexical_controls_only",
+  "prior_exact": 0,
+  "prior_rows": 71304,
+  "sample_overlap": {
+    "left": 128,
+    "right": 71304,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "sample_rule": "a,b in (0,0),(0,1),(1,0),(2,2), role/booking/attr/target/copy=0, all stories and languages",
+  "source_files": 93,
+  "splits": {
+    "dev": 2304,
+    "test": 2304,
+    "train": 4608
+  },
+  "unique_new": 9216
+}
