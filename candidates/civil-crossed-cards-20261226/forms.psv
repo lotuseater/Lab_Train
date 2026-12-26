@@ -1,0 +1,13 @@
+# form|split|lang|card template|question|undefined wording|order
+r1|train|en|In the envelope marked «{name}», they assigned P: {p} and Q: {q}.|Work out {expr} for «{target}»; put «{foil}» aside.|left unassigned|AB
+r1|train|uk|У конверті з позначкою «{name}» записали P: {p} і Q: {q}.|Обчисліть {expr} для «{target}»; відкладіть «{foil}» убік.|залишено без значення|AB
+r2|train|en|Slip «{name}» gives Q as {q}, and P as {p}.|Choose «{target}» over «{foil}» for the calculation {expr}.|not set|BA
+r2|train|uk|На аркушику «{name}» Q задано як {q}, а P як {p}.|Для обчислення {expr} оберіть «{target}», а не «{foil}».|не встановлено|BA
+v1|dev|en|Under «{name}» the two assignments are P: {p}, Q: {q}.|Set aside «{foil}» and evaluate {expr} from «{target}».|not specified|BA
+v1|dev|uk|Під назвою «{name}» вказані два значення: P: {p}, Q: {q}.|Відкладіть «{foil}» і обчисліть {expr} за даними з «{target}».|не наведено|BA
+v2|dev|en|For the worksheet «{name}», Q was recorded as {q}; P was recorded as {p}.|Calculate {expr} on «{target}», separately from «{foil}».|no value given|AB
+v2|dev|uk|Для аркуша «{name}» записали Q як {q}; P як {p}.|Обчисліть {expr} на «{target}» незалежно від «{foil}».|значення не подано|AB
+w1|test|en|The label «{name}» accompanies P: {p} and Q: {q}.|The requested expression is {expr} on «{target}», not on «{foil}».|without an assignment|AB
+w1|test|uk|Біля позначки «{name}» стоять записи P: {p} і Q: {q}.|Потрібно обчислити вираз {expr} за «{target}», а не за «{foil}».|без заданого значення|AB
+w2|test|en|For exercise «{name}» use the local entries Q: {q}, P: {p}.|Keep «{foil}» separate and use «{target}» to find {expr}.|no assignment|BA
+w2|test|uk|Для вправи «{name}» використовуйте місцеві записи Q: {q}, P: {p}.|Відокремте «{foil}» і знайдіть {expr} за записами в «{target}».|немає присвоєного значення|BA
