@@ -1,0 +1,13 @@
+# form|split|language|card|query|missing|order
+t1|train|en|Card «{name}» lists P = {p}; Q = {q}.|Use card «{target}», not «{foil}», to evaluate {expr}.|unassigned|AB
+t1|train|uk|На картці «{name}» записано P = {p}; Q = {q}.|Обчисліть {expr} за карткою «{target}», а не за карткою «{foil}».|не задано|AB
+t2|train|en|On sheet «{name}», Q = {q}; P = {p} are the local definitions.|For {expr}, refer to «{target}» rather than «{foil}».|not defined|BA
+t2|train|uk|На аркуші «{name}» локально задано Q = {q}; P = {p}.|Для виразу {expr} зверніться до «{target}», а не до «{foil}».|не визначено|BA
+d1|dev|en|The entries in «{name}» are P = {p}; Q = {q}.|Read the values from «{target}», leaving «{foil}» unused, and find {expr}.|no assigned value|BA
+d1|dev|uk|Записи в «{name}» такі: P = {p}; Q = {q}.|Прочитайте значення з «{target}», не використовуючи «{foil}», та знайдіть {expr}.|значення не вказано|BA
+d2|dev|en|For «{name}», the definitions were written as Q = {q}; P = {p}.|Evaluate {expr} using «{target}» alone, excluding «{foil}».|not assigned|AB
+d2|dev|uk|Для «{name}» визначення записали так: Q = {q}; P = {p}.|Обчисліть {expr}, використовуючи лише «{target}», не «{foil}».|не присвоєно|AB
+h1|test|en|The sheet headed «{name}» has these assignments: Q = {q}; P = {p}.|In «{target}» alone (ignore «{foil}»), calculate {expr}.|value absent|AB
+h1|test|uk|На аркуші під назвою «{name}» наведено такі значення: Q = {q}; P = {p}.|Лише за «{target}» (не беріть до уваги «{foil}») обчисліть {expr}.|значення відсутнє|AB
+h2|test|en|Entries for the exercise «{name}»: P = {p}; Q = {q}.|Take {expr} from the definitions in «{target}» instead of «{foil}».|unspecified|BA
+h2|test|uk|Записи для вправи «{name}»: P = {p}; Q = {q}.|Для {expr} скористайтеся визначеннями в «{target}» замість «{foil}».|не зазначено|BA
