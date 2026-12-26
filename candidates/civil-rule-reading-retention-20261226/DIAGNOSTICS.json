@@ -1,0 +1,1404 @@
+{
+  "cross_split_context": {
+    "exact": 0,
+    "left": 224,
+    "right": 448,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.05194805194805195
+  },
+  "cross_split_full": {
+    "exact": 0,
+    "left": 224,
+    "right": 448,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.22857142857142856
+  },
+  "exhaustive_truth_table_checks": 216,
+  "inverse_checks": 672,
+  "prior_context_vs_full": {
+    "exact": 0,
+    "left": 672,
+    "right": 53736,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "prior_full": {
+    "exact": 0,
+    "left": 672,
+    "right": 53736,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "prior_rows": 53736,
+  "source_files": 79,
+  "splits": {
+    "dev": {
+      "controls": {
+        "dev_language_majority": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            16,
+            32
+          ],
+          "both_base_missing": [
+            0,
+            32
+          ],
+          "both_language_correct": [
+            52,
+            112
+          ],
+          "group_macro": 0.46428571428571425,
+          "language": {
+            "en": {
+              "correct": 52,
+              "total": 112
+            },
+            "uk": {
+              "correct": 52,
+              "total": 112
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 18,
+              "total": 28
+            },
+            "and_or": {
+              "correct": 12,
+              "total": 28
+            },
+            "at_least_two": {
+              "correct": 8,
+              "total": 28
+            },
+            "exactly_one": {
+              "correct": 18,
+              "total": 28
+            },
+            "exception": {
+              "correct": 12,
+              "total": 28
+            },
+            "or_and": {
+              "correct": 12,
+              "total": 28
+            },
+            "override": {
+              "correct": 12,
+              "total": 28
+            },
+            "switch": {
+              "correct": 12,
+              "total": 28
+            }
+          },
+          "overall": {
+            "correct": 104,
+            "total": 224
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              20
+            ],
+            "symmetric": [
+              8,
+              12
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 16,
+              "total": 32
+            },
+            "changed": {
+              "correct": 16,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 16,
+              "total": 32
+            },
+            "missing": {
+              "correct": 0,
+              "total": 32
+            },
+            "partial_decided": {
+              "correct": 20,
+              "total": 32
+            },
+            "perm_a": {
+              "correct": 14,
+              "total": 32
+            },
+            "perm_b": {
+              "correct": 22,
+              "total": 32
+            }
+          }
+        },
+        "dev_status_count_and_op_majority": {
+          "all_group_correct": [
+            6,
+            16
+          ],
+          "both_base_changed": [
+            32,
+            32
+          ],
+          "both_base_irrelevant": [
+            32,
+            32
+          ],
+          "both_base_missing": [
+            32,
+            32
+          ],
+          "both_language_correct": [
+            98,
+            112
+          ],
+          "group_macro": 0.875,
+          "language": {
+            "en": {
+              "correct": 98,
+              "total": 112
+            },
+            "uk": {
+              "correct": 98,
+              "total": 112
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 28,
+              "total": 28
+            },
+            "and_or": {
+              "correct": 24,
+              "total": 28
+            },
+            "at_least_two": {
+              "correct": 28,
+              "total": 28
+            },
+            "exactly_one": {
+              "correct": 28,
+              "total": 28
+            },
+            "exception": {
+              "correct": 20,
+              "total": 28
+            },
+            "or_and": {
+              "correct": 24,
+              "total": 28
+            },
+            "override": {
+              "correct": 22,
+              "total": 28
+            },
+            "switch": {
+              "correct": 22,
+              "total": 28
+            }
+          },
+          "overall": {
+            "correct": 196,
+            "total": 224
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              20
+            ],
+            "symmetric": [
+              12,
+              12
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 32
+            },
+            "changed": {
+              "correct": 32,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 32
+            },
+            "missing": {
+              "correct": 32,
+              "total": 32
+            },
+            "partial_decided": {
+              "correct": 24,
+              "total": 32
+            },
+            "perm_a": {
+              "correct": 20,
+              "total": 32
+            },
+            "perm_b": {
+              "correct": 24,
+              "total": 32
+            }
+          }
+        },
+        "dev_status_count_majority": {
+          "all_group_correct": [
+            2,
+            16
+          ],
+          "both_base_changed": [
+            16,
+            32
+          ],
+          "both_base_irrelevant": [
+            22,
+            32
+          ],
+          "both_base_missing": [
+            16,
+            32
+          ],
+          "both_language_correct": [
+            67,
+            112
+          ],
+          "group_macro": 0.5982142857142857,
+          "language": {
+            "en": {
+              "correct": 67,
+              "total": 112
+            },
+            "uk": {
+              "correct": 67,
+              "total": 112
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 10,
+              "total": 28
+            },
+            "and_or": {
+              "correct": 24,
+              "total": 28
+            },
+            "at_least_two": {
+              "correct": 28,
+              "total": 28
+            },
+            "exactly_one": {
+              "correct": 6,
+              "total": 28
+            },
+            "exception": {
+              "correct": 8,
+              "total": 28
+            },
+            "or_and": {
+              "correct": 24,
+              "total": 28
+            },
+            "override": {
+              "correct": 12,
+              "total": 28
+            },
+            "switch": {
+              "correct": 22,
+              "total": 28
+            }
+          },
+          "overall": {
+            "correct": 134,
+            "total": 224
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              20
+            ],
+            "symmetric": [
+              6,
+              12
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 22,
+              "total": 32
+            },
+            "changed": {
+              "correct": 22,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 22,
+              "total": 32
+            },
+            "missing": {
+              "correct": 20,
+              "total": 32
+            },
+            "partial_decided": {
+              "correct": 16,
+              "total": 32
+            },
+            "perm_a": {
+              "correct": 10,
+              "total": 32
+            },
+            "perm_b": {
+              "correct": 22,
+              "total": 32
+            }
+          }
+        },
+        "gold": {
+          "all_group_correct": [
+            16,
+            16
+          ],
+          "both_base_changed": [
+            32,
+            32
+          ],
+          "both_base_irrelevant": [
+            32,
+            32
+          ],
+          "both_base_missing": [
+            32,
+            32
+          ],
+          "both_language_correct": [
+            112,
+            112
+          ],
+          "group_macro": 1.0,
+          "language": {
+            "en": {
+              "correct": 112,
+              "total": 112
+            },
+            "uk": {
+              "correct": 112,
+              "total": 112
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 28,
+              "total": 28
+            },
+            "and_or": {
+              "correct": 28,
+              "total": 28
+            },
+            "at_least_two": {
+              "correct": 28,
+              "total": 28
+            },
+            "exactly_one": {
+              "correct": 28,
+              "total": 28
+            },
+            "exception": {
+              "correct": 28,
+              "total": 28
+            },
+            "or_and": {
+              "correct": 28,
+              "total": 28
+            },
+            "override": {
+              "correct": 28,
+              "total": 28
+            },
+            "switch": {
+              "correct": 28,
+              "total": 28
+            }
+          },
+          "overall": {
+            "correct": 224,
+            "total": 224
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              20,
+              20
+            ],
+            "symmetric": [
+              12,
+              12
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 32
+            },
+            "changed": {
+              "correct": 32,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 32
+            },
+            "missing": {
+              "correct": 32,
+              "total": 32
+            },
+            "partial_decided": {
+              "correct": 32,
+              "total": 32
+            },
+            "perm_a": {
+              "correct": 32,
+              "total": 32
+            },
+            "perm_b": {
+              "correct": 32,
+              "total": 32
+            }
+          }
+        },
+        "stale_base": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            32,
+            32
+          ],
+          "both_base_missing": [
+            0,
+            32
+          ],
+          "both_language_correct": [
+            62,
+            112
+          ],
+          "group_macro": 0.5535714285714286,
+          "language": {
+            "en": {
+              "correct": 62,
+              "total": 112
+            },
+            "uk": {
+              "correct": 62,
+              "total": 112
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 14,
+              "total": 28
+            },
+            "and_or": {
+              "correct": 16,
+              "total": 28
+            },
+            "at_least_two": {
+              "correct": 16,
+              "total": 28
+            },
+            "exactly_one": {
+              "correct": 14,
+              "total": 28
+            },
+            "exception": {
+              "correct": 16,
+              "total": 28
+            },
+            "or_and": {
+              "correct": 16,
+              "total": 28
+            },
+            "override": {
+              "correct": 16,
+              "total": 28
+            },
+            "switch": {
+              "correct": 16,
+              "total": 28
+            }
+          },
+          "overall": {
+            "correct": 124,
+            "total": 224
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              20
+            ],
+            "symmetric": [
+              6,
+              12
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 32
+            },
+            "changed": {
+              "correct": 0,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 32
+            },
+            "missing": {
+              "correct": 0,
+              "total": 32
+            },
+            "partial_decided": {
+              "correct": 28,
+              "total": 32
+            },
+            "perm_a": {
+              "correct": 14,
+              "total": 32
+            },
+            "perm_b": {
+              "correct": 18,
+              "total": 32
+            }
+          }
+        },
+        "unknown_cue_else_dev_majority": {
+          "all_group_correct": [
+            0,
+            16
+          ],
+          "both_base_changed": [
+            0,
+            32
+          ],
+          "both_base_irrelevant": [
+            16,
+            32
+          ],
+          "both_base_missing": [
+            16,
+            32
+          ],
+          "both_language_correct": [
+            58,
+            112
+          ],
+          "group_macro": 0.5178571428571428,
+          "language": {
+            "en": {
+              "correct": 58,
+              "total": 112
+            },
+            "uk": {
+              "correct": 58,
+              "total": 112
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 18,
+              "total": 28
+            },
+            "and_or": {
+              "correct": 14,
+              "total": 28
+            },
+            "at_least_two": {
+              "correct": 10,
+              "total": 28
+            },
+            "exactly_one": {
+              "correct": 18,
+              "total": 28
+            },
+            "exception": {
+              "correct": 14,
+              "total": 28
+            },
+            "or_and": {
+              "correct": 14,
+              "total": 28
+            },
+            "override": {
+              "correct": 14,
+              "total": 28
+            },
+            "switch": {
+              "correct": 14,
+              "total": 28
+            }
+          },
+          "overall": {
+            "correct": 116,
+            "total": 224
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              20
+            ],
+            "symmetric": [
+              8,
+              12
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 16,
+              "total": 32
+            },
+            "changed": {
+              "correct": 16,
+              "total": 32
+            },
+            "irrelevant": {
+              "correct": 16,
+              "total": 32
+            },
+            "missing": {
+              "correct": 32,
+              "total": 32
+            },
+            "partial_decided": {
+              "correct": 0,
+              "total": 32
+            },
+            "perm_a": {
+              "correct": 14,
+              "total": 32
+            },
+            "perm_b": {
+              "correct": 22,
+              "total": 32
+            }
+          }
+        }
+      },
+      "groups": 16,
+      "labels": {
+        "en": {
+          "no": 52,
+          "unknown": 16,
+          "yes": 44
+        },
+        "uk": {
+          "\u043d\u0435\u0432\u0456\u0434\u043e\u043c\u043e": 16,
+          "\u043d\u0456": 52,
+          "\u0442\u0430\u043a": 44
+        }
+      },
+      "rows": 224
+    },
+    "test": {
+      "controls": {
+        "dev_language_majority": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            32,
+            64
+          ],
+          "both_base_missing": [
+            0,
+            64
+          ],
+          "both_language_correct": [
+            106,
+            224
+          ],
+          "group_macro": 0.4732142857142857,
+          "language": {
+            "en": {
+              "correct": 106,
+              "total": 224
+            },
+            "uk": {
+              "correct": 106,
+              "total": 224
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 36,
+              "total": 56
+            },
+            "and_or": {
+              "correct": 24,
+              "total": 56
+            },
+            "at_least_two": {
+              "correct": 24,
+              "total": 56
+            },
+            "exactly_one": {
+              "correct": 32,
+              "total": 56
+            },
+            "exception": {
+              "correct": 24,
+              "total": 56
+            },
+            "or_and": {
+              "correct": 24,
+              "total": 56
+            },
+            "override": {
+              "correct": 24,
+              "total": 56
+            },
+            "switch": {
+              "correct": 24,
+              "total": 56
+            }
+          },
+          "overall": {
+            "correct": 212,
+            "total": 448
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              40
+            ],
+            "symmetric": [
+              18,
+              24
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 64
+            },
+            "changed": {
+              "correct": 32,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 64
+            },
+            "missing": {
+              "correct": 0,
+              "total": 64
+            },
+            "partial_decided": {
+              "correct": 40,
+              "total": 64
+            },
+            "perm_a": {
+              "correct": 36,
+              "total": 64
+            },
+            "perm_b": {
+              "correct": 40,
+              "total": 64
+            }
+          }
+        },
+        "dev_status_count_and_op_majority": {
+          "all_group_correct": [
+            6,
+            32
+          ],
+          "both_base_changed": [
+            42,
+            64
+          ],
+          "both_base_irrelevant": [
+            50,
+            64
+          ],
+          "both_base_missing": [
+            30,
+            64
+          ],
+          "both_language_correct": [
+            158,
+            224
+          ],
+          "group_macro": 0.7053571428571428,
+          "language": {
+            "en": {
+              "correct": 158,
+              "total": 224
+            },
+            "uk": {
+              "correct": 158,
+              "total": 224
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 46,
+              "total": 56
+            },
+            "and_or": {
+              "correct": 48,
+              "total": 56
+            },
+            "at_least_two": {
+              "correct": 56,
+              "total": 56
+            },
+            "exactly_one": {
+              "correct": 48,
+              "total": 56
+            },
+            "exception": {
+              "correct": 32,
+              "total": 56
+            },
+            "or_and": {
+              "correct": 48,
+              "total": 56
+            },
+            "override": {
+              "correct": 22,
+              "total": 56
+            },
+            "switch": {
+              "correct": 16,
+              "total": 56
+            }
+          },
+          "overall": {
+            "correct": 316,
+            "total": 448
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              40
+            ],
+            "symmetric": [
+              24,
+              24
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 50,
+              "total": 64
+            },
+            "changed": {
+              "correct": 52,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 50,
+              "total": 64
+            },
+            "missing": {
+              "correct": 30,
+              "total": 64
+            },
+            "partial_decided": {
+              "correct": 46,
+              "total": 64
+            },
+            "perm_a": {
+              "correct": 40,
+              "total": 64
+            },
+            "perm_b": {
+              "correct": 48,
+              "total": 64
+            }
+          }
+        },
+        "dev_status_count_majority": {
+          "all_group_correct": [
+            4,
+            32
+          ],
+          "both_base_changed": [
+            28,
+            64
+          ],
+          "both_base_irrelevant": [
+            40,
+            64
+          ],
+          "both_base_missing": [
+            28,
+            64
+          ],
+          "both_language_correct": [
+            124,
+            224
+          ],
+          "group_macro": 0.5535714285714286,
+          "language": {
+            "en": {
+              "correct": 124,
+              "total": 224
+            },
+            "uk": {
+              "correct": 124,
+              "total": 224
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 12,
+              "total": 56
+            },
+            "and_or": {
+              "correct": 48,
+              "total": 56
+            },
+            "at_least_two": {
+              "correct": 56,
+              "total": 56
+            },
+            "exactly_one": {
+              "correct": 8,
+              "total": 56
+            },
+            "exception": {
+              "correct": 22,
+              "total": 56
+            },
+            "or_and": {
+              "correct": 48,
+              "total": 56
+            },
+            "override": {
+              "correct": 30,
+              "total": 56
+            },
+            "switch": {
+              "correct": 24,
+              "total": 56
+            }
+          },
+          "overall": {
+            "correct": 248,
+            "total": 448
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              40
+            ],
+            "symmetric": [
+              8,
+              24
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 40,
+              "total": 64
+            },
+            "changed": {
+              "correct": 38,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 40,
+              "total": 64
+            },
+            "missing": {
+              "correct": 42,
+              "total": 64
+            },
+            "partial_decided": {
+              "correct": 32,
+              "total": 64
+            },
+            "perm_a": {
+              "correct": 28,
+              "total": 64
+            },
+            "perm_b": {
+              "correct": 28,
+              "total": 64
+            }
+          }
+        },
+        "gold": {
+          "all_group_correct": [
+            32,
+            32
+          ],
+          "both_base_changed": [
+            64,
+            64
+          ],
+          "both_base_irrelevant": [
+            64,
+            64
+          ],
+          "both_base_missing": [
+            64,
+            64
+          ],
+          "both_language_correct": [
+            224,
+            224
+          ],
+          "group_macro": 1.0,
+          "language": {
+            "en": {
+              "correct": 224,
+              "total": 224
+            },
+            "uk": {
+              "correct": 224,
+              "total": 224
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 56,
+              "total": 56
+            },
+            "and_or": {
+              "correct": 56,
+              "total": 56
+            },
+            "at_least_two": {
+              "correct": 56,
+              "total": 56
+            },
+            "exactly_one": {
+              "correct": 56,
+              "total": 56
+            },
+            "exception": {
+              "correct": 56,
+              "total": 56
+            },
+            "or_and": {
+              "correct": 56,
+              "total": 56
+            },
+            "override": {
+              "correct": 56,
+              "total": 56
+            },
+            "switch": {
+              "correct": 56,
+              "total": 56
+            }
+          },
+          "overall": {
+            "correct": 448,
+            "total": 448
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              40,
+              40
+            ],
+            "symmetric": [
+              24,
+              24
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 64,
+              "total": 64
+            },
+            "changed": {
+              "correct": 64,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 64,
+              "total": 64
+            },
+            "missing": {
+              "correct": 64,
+              "total": 64
+            },
+            "partial_decided": {
+              "correct": 64,
+              "total": 64
+            },
+            "perm_a": {
+              "correct": 64,
+              "total": 64
+            },
+            "perm_b": {
+              "correct": 64,
+              "total": 64
+            }
+          }
+        },
+        "stale_base": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            64,
+            64
+          ],
+          "both_base_missing": [
+            0,
+            64
+          ],
+          "both_language_correct": [
+            122,
+            224
+          ],
+          "group_macro": 0.5446428571428571,
+          "language": {
+            "en": {
+              "correct": 122,
+              "total": 224
+            },
+            "uk": {
+              "correct": 122,
+              "total": 224
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 28,
+              "total": 56
+            },
+            "and_or": {
+              "correct": 32,
+              "total": 56
+            },
+            "at_least_two": {
+              "correct": 24,
+              "total": 56
+            },
+            "exactly_one": {
+              "correct": 32,
+              "total": 56
+            },
+            "exception": {
+              "correct": 32,
+              "total": 56
+            },
+            "or_and": {
+              "correct": 32,
+              "total": 56
+            },
+            "override": {
+              "correct": 32,
+              "total": 56
+            },
+            "switch": {
+              "correct": 32,
+              "total": 56
+            }
+          },
+          "overall": {
+            "correct": 244,
+            "total": 448
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              40
+            ],
+            "symmetric": [
+              10,
+              24
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 64,
+              "total": 64
+            },
+            "changed": {
+              "correct": 0,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 64,
+              "total": 64
+            },
+            "missing": {
+              "correct": 0,
+              "total": 64
+            },
+            "partial_decided": {
+              "correct": 56,
+              "total": 64
+            },
+            "perm_a": {
+              "correct": 36,
+              "total": 64
+            },
+            "perm_b": {
+              "correct": 24,
+              "total": 64
+            }
+          }
+        },
+        "unknown_cue_else_dev_majority": {
+          "all_group_correct": [
+            0,
+            32
+          ],
+          "both_base_changed": [
+            0,
+            64
+          ],
+          "both_base_irrelevant": [
+            32,
+            64
+          ],
+          "both_base_missing": [
+            32,
+            64
+          ],
+          "both_language_correct": [
+            118,
+            224
+          ],
+          "group_macro": 0.5267857142857143,
+          "language": {
+            "en": {
+              "correct": 118,
+              "total": 224
+            },
+            "uk": {
+              "correct": 118,
+              "total": 224
+            }
+          },
+          "operation": {
+            "all_or_none": {
+              "correct": 36,
+              "total": 56
+            },
+            "and_or": {
+              "correct": 28,
+              "total": 56
+            },
+            "at_least_two": {
+              "correct": 28,
+              "total": 56
+            },
+            "exactly_one": {
+              "correct": 32,
+              "total": 56
+            },
+            "exception": {
+              "correct": 28,
+              "total": 56
+            },
+            "or_and": {
+              "correct": 28,
+              "total": 56
+            },
+            "override": {
+              "correct": 28,
+              "total": 56
+            },
+            "switch": {
+              "correct": 28,
+              "total": 56
+            }
+          },
+          "overall": {
+            "correct": 236,
+            "total": 448
+          },
+          "permutation_pair_both_correct": {
+            "asymmetric": [
+              0,
+              40
+            ],
+            "symmetric": [
+              18,
+              24
+            ]
+          },
+          "world": {
+            "base": {
+              "correct": 32,
+              "total": 64
+            },
+            "changed": {
+              "correct": 32,
+              "total": 64
+            },
+            "irrelevant": {
+              "correct": 32,
+              "total": 64
+            },
+            "missing": {
+              "correct": 64,
+              "total": 64
+            },
+            "partial_decided": {
+              "correct": 0,
+              "total": 64
+            },
+            "perm_a": {
+              "correct": 36,
+              "total": 64
+            },
+            "perm_b": {
+              "correct": 40,
+              "total": 64
+            }
+          }
+        }
+      },
+      "groups": 32,
+      "labels": {
+        "en": {
+          "no": 106,
+          "unknown": 32,
+          "yes": 86
+        },
+        "uk": {
+          "\u043d\u0435\u0432\u0456\u0434\u043e\u043c\u043e": 32,
+          "\u043d\u0456": 106,
+          "\u0442\u0430\u043a": 86
+        }
+      },
+      "rows": 448
+    }
+  }
+}
