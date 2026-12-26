@@ -1,0 +1,23 @@
+{
+ "file": "pack-1210-near-compares.jsonl",
+ "sha256": "c3565a1290ede7a7ba4d12349a228d5fc76d014f8fa8c68749f4f3c16431b40f",
+ "rows": 11282,
+ "by_compare": {
+  "general_text_lab_train": 11282,
+  "eval_panel_v1": 0
+ },
+ "by_topic": {
+  "logic-probability-reasoning": 8957,
+  "ukrainian": 41,
+  "cpp-software": 2280,
+  "values": 4
+ },
+ "set": "mixed-topic-27b/data/pack-1210/train-0654014ad3ab/train.jsonl.gz",
+ "set_sha256": "8407b08a16c0036806bca78b7381a9bb9671cf95b42bf4641accdc002b856705",
+ "compares": {
+  "general_text_lab_train": "1b47fc43403ecbb5f1d632b3f3efbf1ded282dd1b1ce32bedb3042801a5c1291",
+  "eval_panel_v1": "b7e23b00be8b31585675f39e9dcc2d9005fb6463c85b46aa219fa073afd47360"
+ },
+ "rule": "as replay-21topic near_compares_v2: same normalised prompt (or prompt and response), or 10+ shared 13-word runs with one compare row, leaving out only runs found in 3+ compare rows; each row its own group (mix4 has no group_id); compare ids left to their own exclusion",
+ "by": "review, board 3624/3650"
+}
