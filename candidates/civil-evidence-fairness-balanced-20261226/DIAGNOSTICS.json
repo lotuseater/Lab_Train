@@ -1,0 +1,686 @@
+{
+  "cross_split": {
+    "exact_matches": 0,
+    "examples": [],
+    "left_rows": 1152,
+    "right_rows": 1152,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.008064516129032258
+  },
+  "ordered_word_ngram_nb": {
+    "ethics": {
+      "en": {
+        "1": {
+          "dev": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          },
+          "test": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          }
+        },
+        "2": {
+          "dev": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          },
+          "test": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          }
+        },
+        "3": {
+          "dev": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          },
+          "test": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          }
+        }
+      },
+      "uk": {
+        "1": {
+          "dev": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          },
+          "test": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          }
+        },
+        "2": {
+          "dev": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          },
+          "test": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          }
+        },
+        "3": {
+          "dev": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          },
+          "test": {
+            "confusion": {
+              "consistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              },
+              "inconsistent": {
+                "consistent": 24,
+                "inconsistent": 0
+              }
+            },
+            "correct": 24,
+            "total": 48
+          }
+        }
+      }
+    },
+    "evidence": {
+      "en": {
+        "1": {
+          "dev": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          },
+          "test": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          }
+        },
+        "2": {
+          "dev": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          },
+          "test": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          }
+        },
+        "3": {
+          "dev": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          },
+          "test": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          }
+        }
+      },
+      "uk": {
+        "1": {
+          "dev": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          },
+          "test": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          }
+        },
+        "2": {
+          "dev": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          },
+          "test": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          }
+        },
+        "3": {
+          "dev": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          },
+          "test": {
+            "confusion": {
+              "conflicting": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "refuted": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "supported": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              },
+              "unknown": {
+                "conflicting": 0,
+                "refuted": 0,
+                "supported": 24,
+                "unknown": 0
+              }
+            },
+            "correct": 24,
+            "total": 96
+          }
+        }
+      }
+    }
+  },
+  "prior": [
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "train.jsonl",
+      "left_rows": 1152,
+      "right_rows": 112,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.015748031496062992
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "dev.jsonl",
+      "left_rows": 1152,
+      "right_rows": 64,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "test.jsonl",
+      "left_rows": 1152,
+      "right_rows": 64,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.008264462809917356
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "prior0.jsonl",
+      "left_rows": 1152,
+      "right_rows": 40,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "prior1.jsonl",
+      "left_rows": 1152,
+      "right_rows": 800,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "prior2.jsonl",
+      "left_rows": 1152,
+      "right_rows": 800,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "additions.jsonl.gz",
+      "left_rows": 1152,
+      "right_rows": 1152,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "public.jsonl.gz",
+      "left_rows": 1152,
+      "right_rows": 288,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "ethics-uk-dev.jsonl.gz",
+      "left_rows": 1152,
+      "right_rows": 1040,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "ethics-uk-held.jsonl.gz",
+      "left_rows": 1152,
+      "right_rows": 1024,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "ethics-en-dev.jsonl.gz",
+      "left_rows": 1152,
+      "right_rows": 1040,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    },
+    {
+      "exact_matches": 0,
+      "examples": [],
+      "file": "ethics-en-held.jsonl.gz",
+      "left_rows": 1152,
+      "right_rows": 1024,
+      "word5_ge_025": 0,
+      "word5_jaccard_max": 0.0
+    }
+  ]
+}
