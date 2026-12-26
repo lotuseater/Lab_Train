@@ -1,0 +1,23 @@
+# Lab_Train 18093dbf1af5759c1b6e6814fabb89fc152076b1; repo-relative path and Git blob SHA
+candidates/civil-anchored-order-eval-20261226/build.py	fd0b7e4f00b771ffe87154582004dd6358f21064
+candidates/civil-anchored-order-eval-20261226/dev.jsonl.gz	39c5c216dfb04734c38b94e66f98e4c32ebeaedd
+candidates/civil-anchored-order-eval-20261226/graph.py	0cd2b4842c40f40c133114027148e4748efe3e07
+candidates/civil-anchored-order-eval-20261226/graphs.json	9d7d2ae6dd41f2ac60d83818468addcb36591a41
+candidates/civil-anchored-order-eval-20261226/score.py	9304a25bfd5323cc9abaa88f29179b1658f8688d
+candidates/civil-anchored-order-eval-20261226/stories.json	16a1115cf990aa05ddcc34d15ce70a4093706fbe
+candidates/civil-anchored-order-eval-20261226/test.jsonl.gz	a3030324cd85482d4de8a76e601bbd86a7e46b29
+candidates/civil-general-retention-20261226/NORMALIZATION-V1-SOURCES.tsv	2174441c923aece9f4ad87d417c2f81f6ea22297
+candidates/civil-general-retention-20261226/NORMALIZATION-V2-SOURCES.tsv	c6ef0a5e97f9c8a72e0b414a9982f19e5c691aaa
+candidates/civil-general-retention-20261226/OVERLAP-SOURCES.tsv	d71ec41fd2108900f1e252582d05b9c1ef875e2f
+candidates/civil-general-retention-20261226/build.py	409b4f4afc1aae2a2ecc30cd308a440ee0c2ba92
+candidates/civil-general-retention-20261226/dev.jsonl.gz	a3c1cd9749616106d1c27ce23db2a427c6b9da75
+candidates/civil-general-retention-20261226/normalization-v1.psv	50a44b8fa033c6aa50d7e64977a6031101f4aae7
+candidates/civil-general-retention-20261226/normalization-v2.psv	4a12b45a912b9a0702d202d9d9636cef0caba40b
+candidates/civil-general-retention-20261226/operations.tsv	e610fd250cb1565b44a301e1a2792b3fe3e196ac
+candidates/civil-general-retention-20261226/protocol.py	61789ea8bd22b1a9ab0ee2b5a300291cc570f505
+candidates/civil-general-retention-20261226/score.py	174dfcbcc6f2b8ba4c0e0ef7e8987fb4d26fcdbb
+candidates/civil-general-retention-20261226/score_dual.py	7a1620680e6ca80bd57b3fa0164e5b4c36ca999a
+candidates/civil-general-retention-20261226/score_triple.py	923574f1cc814311fde049896e73b361d1d6020e
+candidates/civil-general-retention-20261226/stories.psv	d19d8d69f0ddd3147ad2f52f78475e6bdeeb5467
+candidates/civil-general-retention-20261226/strata.py	c6f3440405a3cdd7eb0b0adc117d5777cda63737
+candidates/civil-general-retention-20261226/test.jsonl.gz	1b5b5fa979dcbd943ce59f35ba2f7e743ecb2079
