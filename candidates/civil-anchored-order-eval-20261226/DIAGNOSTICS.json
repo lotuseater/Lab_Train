@@ -1,0 +1,4394 @@
+{
+  "cross_split": {
+    "exact_matches": 0,
+    "left_rows": 640,
+    "right_rows": 640,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.01276595744680851
+  },
+  "cross_split_without_question": {
+    "exact_matches": 0,
+    "left_rows": 640,
+    "right_rows": 640,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.010256410256410256
+  },
+  "dev_slot_table": [
+    [
+      0,
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ]
+  ],
+  "inverse_checks": 640,
+  "prior": {
+    "exact_matches": 0,
+    "left_rows": 640,
+    "right_rows": 60016,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.00980392156862745
+  },
+  "prior_without_question": {
+    "exact_matches": 0,
+    "left_rows": 640,
+    "right_rows": 60016,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.009433962264150943
+  },
+  "rows": 640,
+  "splits": {
+    "dev": {
+      "controls": {
+        "canonical_slot_table": {
+          "all20": [
+            1,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            4,
+            64
+          ],
+          "bilingual_both_correct": [
+            44,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 32,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 56,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              8,
+              32
+            ],
+            "certain_changed": [
+              0,
+              8
+            ],
+            "certain_unchanged": [
+              8,
+              24
+            ],
+            "changed": [
+              0,
+              72
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              8,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              12
+            ],
+            "query_reverse_unchanged": [
+              8,
+              20
+            ],
+            "unchanged": [
+              32,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            4,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 4,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 4,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 44,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 44,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 88,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              8,
+              40
+            ],
+            "unchanged": [
+              4,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            44,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 88,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            4,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 4,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 16,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 16,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 28,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 24,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "choose_one": {
+          "all20": [
+            2,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            8,
+            64
+          ],
+          "bilingual_both_correct": [
+            84,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 96,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 72,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              0,
+              8
+            ],
+            "certain_unchanged": [
+              0,
+              24
+            ],
+            "changed": [
+              0,
+              72
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              12
+            ],
+            "query_reverse_unchanged": [
+              16,
+              20
+            ],
+            "unchanged": [
+              60,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            64,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 84,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 84,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 168,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              8,
+              40
+            ],
+            "unchanged": [
+              20,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            84,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 168,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 8,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 8,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 44,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 44,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "display_order": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            36,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 32,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 40,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              8,
+              32
+            ],
+            "certain_changed": [
+              0,
+              8
+            ],
+            "certain_unchanged": [
+              0,
+              24
+            ],
+            "changed": [
+              0,
+              72
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              12
+            ],
+            "query_reverse_unchanged": [
+              8,
+              20
+            ],
+            "unchanged": [
+              28,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            12,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 4,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 36,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 36,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 72,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              0,
+              40
+            ],
+            "unchanged": [
+              12,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            36,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 72,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            20,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 16,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 24,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "first_mention_anchor": {
+          "all20": [
+            16,
+            16
+          ],
+          "all40": [
+            8,
+            8
+          ],
+          "all5": [
+            64,
+            64
+          ],
+          "bilingual_both_correct": [
+            160,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              32,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              8,
+              8
+            ],
+            "certain_unchanged": [
+              24,
+              24
+            ],
+            "changed": [
+              72,
+              72
+            ],
+            "query_forward_changed": [
+              20,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              12,
+              12
+            ],
+            "query_reverse_unchanged": [
+              20,
+              20
+            ],
+            "unchanged": [
+              88,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            64,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 320,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              40,
+              40
+            ],
+            "unchanged": [
+              24,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            160,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 320,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "global_reverse": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            24,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 16,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 32,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              0,
+              32
+            ],
+            "certain_changed": [
+              0,
+              8
+            ],
+            "certain_unchanged": [
+              0,
+              24
+            ],
+            "changed": [
+              0,
+              72
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              0,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              12
+            ],
+            "query_reverse_unchanged": [
+              0,
+              20
+            ],
+            "unchanged": [
+              0,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            0,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 24,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 24,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 48,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              0,
+              40
+            ],
+            "unchanged": [
+              24,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            24,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 48,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            0,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 24,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 24,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "gold": {
+          "all20": [
+            16,
+            16
+          ],
+          "all40": [
+            8,
+            8
+          ],
+          "all5": [
+            64,
+            64
+          ],
+          "bilingual_both_correct": [
+            160,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              32,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              8,
+              8
+            ],
+            "certain_unchanged": [
+              24,
+              24
+            ],
+            "changed": [
+              72,
+              72
+            ],
+            "query_forward_changed": [
+              20,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              12,
+              12
+            ],
+            "query_reverse_unchanged": [
+              20,
+              20
+            ],
+            "unchanged": [
+              88,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            64,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 320,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              40,
+              40
+            ],
+            "unchanged": [
+              24,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            160,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 320,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "ignore_anchor": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            74,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 76,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 72,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              0,
+              8
+            ],
+            "certain_unchanged": [
+              0,
+              24
+            ],
+            "changed": [
+              24,
+              72
+            ],
+            "query_forward_changed": [
+              12,
+              20
+            ],
+            "query_forward_unchanged": [
+              4,
+              12
+            ],
+            "query_reverse_changed": [
+              12,
+              12
+            ],
+            "query_reverse_unchanged": [
+              8,
+              20
+            ],
+            "unchanged": [
+              44,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            0,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            0,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 74,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 74,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 148,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              12,
+              40
+            ],
+            "unchanged": [
+              8,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            74,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 148,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            0,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 40,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 44,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "ignore_graph_edit": {
+          "all20": [
+            8,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            32,
+            64
+          ],
+          "bilingual_both_correct": [
+            124,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 120,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 128,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              0,
+              8
+            ],
+            "certain_unchanged": [
+              24,
+              24
+            ],
+            "changed": [
+              0,
+              72
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              12
+            ],
+            "query_reverse_unchanged": [
+              20,
+              20
+            ],
+            "unchanged": [
+              88,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            40,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 124,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 124,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 248,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              12,
+              40
+            ],
+            "unchanged": [
+              20,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            124,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 248,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            40,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 56,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 44,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 52,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "ignore_rename": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            32,
+            64
+          ],
+          "bilingual_both_correct": [
+            112,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              16,
+              32
+            ],
+            "anchor_unchanged": [
+              16,
+              32
+            ],
+            "certain_changed": [
+              4,
+              8
+            ],
+            "certain_unchanged": [
+              12,
+              24
+            ],
+            "changed": [
+              52,
+              72
+            ],
+            "query_forward_changed": [
+              20,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              12,
+              12
+            ],
+            "query_reverse_unchanged": [
+              20,
+              20
+            ],
+            "unchanged": [
+              60,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            32,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            38,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 224,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              40,
+              40
+            ],
+            "unchanged": [
+              24,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            64,
+            160
+          ],
+          "rename_equivariance": [
+            64,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 224,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            32,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "query_reverse_only": {
+          "all20": [
+            6,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            24,
+            64
+          ],
+          "bilingual_both_correct": [
+            120,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 128,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              32,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              8,
+              8
+            ],
+            "certain_unchanged": [
+              24,
+              24
+            ],
+            "changed": [
+              40,
+              72
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              0,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              12
+            ],
+            "query_reverse_unchanged": [
+              0,
+              20
+            ],
+            "unchanged": [
+              56,
+              88
+            ]
+          },
+          "grounded_coherence": [
+            24,
+            64
+          ],
+          "group": {
+            "a01": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a02": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a03": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a04": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a05": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a06": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a07": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a08": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            24,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 120,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 120,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 240,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              0,
+              40
+            ],
+            "unchanged": [
+              24,
+              24
+            ]
+          },
+          "rename_both_correct": [
+            120,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 240,
+              "total": 320,
+              "valid": 320
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 24,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 24,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        }
+      },
+      "structure": {
+        "anchored_cardinality": {
+          "1": 2,
+          "2": 4,
+          "3": 2,
+          "4": 8
+        },
+        "query_status_counts": {
+          "certain": 2,
+          "excluded": 20,
+          "possible": 10
+        },
+        "stories": 8,
+        "topologies": 16,
+        "unconstrained_cardinality": {
+          "3": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 4,
+          "9": 1,
+          "10": 2,
+          "11": 1,
+          "12": 2,
+          "14": 2
+        }
+      },
+      "surface": {
+        "graph": {
+          "char": {
+            "changed": 72,
+            "equal_feature": 40,
+            "equal_feature_changed": 20,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              300,
+              320
+            ]
+          },
+          "word1": {
+            "changed": 72,
+            "equal_feature": 40,
+            "equal_feature_changed": 20,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              300,
+              320
+            ]
+          },
+          "word2": {
+            "changed": 72,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word3": {
+            "changed": 72,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word4": {
+            "changed": 72,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          }
+        },
+        "query": {
+          "char": {
+            "changed": 40,
+            "equal_feature": 64,
+            "equal_feature_changed": 40,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              88,
+              128
+            ]
+          },
+          "word1": {
+            "changed": 40,
+            "equal_feature": 64,
+            "equal_feature_changed": 40,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              88,
+              128
+            ]
+          },
+          "word2": {
+            "changed": 40,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              128,
+              128
+            ]
+          },
+          "word3": {
+            "changed": 40,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              128,
+              128
+            ]
+          },
+          "word4": {
+            "changed": 40,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              128,
+              128
+            ]
+          }
+        },
+        "rename": {
+          "char": {
+            "changed": 96,
+            "equal_feature": 4,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word1": {
+            "changed": 96,
+            "equal_feature": 4,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word2": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word3": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word4": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "controls": {
+        "canonical_slot_table": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            36,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 28,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 44,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              0,
+              32
+            ],
+            "certain_changed": [
+              0,
+              12
+            ],
+            "certain_unchanged": [
+              0,
+              20
+            ],
+            "changed": [
+              0,
+              80
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              16
+            ],
+            "query_reverse_unchanged": [
+              8,
+              16
+            ],
+            "unchanged": [
+              20,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            0,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 4,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 36,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 36,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 72,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              12,
+              44
+            ],
+            "unchanged": [
+              12,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            36,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 24,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 48,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            0,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 40,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "choose_one": {
+          "all20": [
+            3,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            12,
+            64
+          ],
+          "bilingual_both_correct": [
+            88,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 108,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 68,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              0,
+              12
+            ],
+            "certain_unchanged": [
+              0,
+              20
+            ],
+            "changed": [
+              4,
+              80
+            ],
+            "query_forward_changed": [
+              4,
+              20
+            ],
+            "query_forward_unchanged": [
+              8,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              16
+            ],
+            "query_reverse_unchanged": [
+              16,
+              16
+            ],
+            "unchanged": [
+              56,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            64,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 88,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 88,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 176,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              12,
+              44
+            ],
+            "unchanged": [
+              16,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            88,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 84,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 92,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 12,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 12,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 40,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 48,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "display_order": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            40,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 44,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 36,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              0,
+              32
+            ],
+            "certain_changed": [
+              0,
+              12
+            ],
+            "certain_unchanged": [
+              0,
+              20
+            ],
+            "changed": [
+              0,
+              80
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              8,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              16
+            ],
+            "query_reverse_unchanged": [
+              16,
+              16
+            ],
+            "unchanged": [
+              24,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            0,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 4,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 40,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 40,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 80,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              4,
+              44
+            ],
+            "unchanged": [
+              16,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            40,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 32,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 48,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            12,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 48,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "first_mention_anchor": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            32,
+            64
+          ],
+          "bilingual_both_correct": [
+            128,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 144,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 144,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              32,
+              32
+            ],
+            "anchor_unchanged": [
+              16,
+              32
+            ],
+            "certain_changed": [
+              12,
+              12
+            ],
+            "certain_unchanged": [
+              20,
+              20
+            ],
+            "changed": [
+              80,
+              80
+            ],
+            "query_forward_changed": [
+              20,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              16,
+              16
+            ],
+            "query_reverse_unchanged": [
+              16,
+              16
+            ],
+            "unchanged": [
+              64,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            32,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 36,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            32,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 128,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 288,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              44,
+              44
+            ],
+            "unchanged": [
+              20,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            144,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 144,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 144,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "global_reverse": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            20,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 16,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 24,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              0,
+              32
+            ],
+            "certain_changed": [
+              0,
+              12
+            ],
+            "certain_unchanged": [
+              0,
+              20
+            ],
+            "changed": [
+              0,
+              80
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              0,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              16
+            ],
+            "query_reverse_unchanged": [
+              0,
+              16
+            ],
+            "unchanged": [
+              0,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            0,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 0,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 8,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 20,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 20,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 40,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              0,
+              44
+            ],
+            "unchanged": [
+              20,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            20,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 8,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 32,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            0,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 20,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 20,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "gold": {
+          "all20": [
+            16,
+            16
+          ],
+          "all40": [
+            8,
+            8
+          ],
+          "all5": [
+            64,
+            64
+          ],
+          "bilingual_both_correct": [
+            160,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              32,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              12,
+              12
+            ],
+            "certain_unchanged": [
+              20,
+              20
+            ],
+            "changed": [
+              80,
+              80
+            ],
+            "query_forward_changed": [
+              20,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              16,
+              16
+            ],
+            "query_reverse_unchanged": [
+              16,
+              16
+            ],
+            "unchanged": [
+              80,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            64,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 40,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 320,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              44,
+              44
+            ],
+            "unchanged": [
+              20,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            160,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 160,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "ignore_anchor": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            0,
+            64
+          ],
+          "bilingual_both_correct": [
+            76,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 64,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 88,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              0,
+              12
+            ],
+            "certain_unchanged": [
+              0,
+              20
+            ],
+            "changed": [
+              20,
+              80
+            ],
+            "query_forward_changed": [
+              4,
+              20
+            ],
+            "query_forward_unchanged": [
+              8,
+              12
+            ],
+            "query_reverse_changed": [
+              16,
+              16
+            ],
+            "query_reverse_unchanged": [
+              4,
+              16
+            ],
+            "unchanged": [
+              44,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            0,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 12,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 16,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 20,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            0,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 76,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 76,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 152,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              20,
+              44
+            ],
+            "unchanged": [
+              12,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            76,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 80,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 72,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            0,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 0,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 40,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 48,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "ignore_graph_edit": {
+          "all20": [
+            8,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            32,
+            64
+          ],
+          "bilingual_both_correct": [
+            120,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 116,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 124,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              0,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              0,
+              12
+            ],
+            "certain_unchanged": [
+              20,
+              20
+            ],
+            "changed": [
+              0,
+              80
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              16
+            ],
+            "query_reverse_unchanged": [
+              16,
+              16
+            ],
+            "unchanged": [
+              80,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            36,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            64,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 120,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 120,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 240,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              20,
+              44
+            ],
+            "unchanged": [
+              12,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            120,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 116,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 124,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            36,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 52,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 44,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 48,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "ignore_rename": {
+          "all20": [
+            0,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            32,
+            64
+          ],
+          "bilingual_both_correct": [
+            112,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              16,
+              32
+            ],
+            "anchor_unchanged": [
+              16,
+              32
+            ],
+            "certain_changed": [
+              6,
+              12
+            ],
+            "certain_unchanged": [
+              10,
+              20
+            ],
+            "changed": [
+              58,
+              80
+            ],
+            "query_forward_changed": [
+              20,
+              20
+            ],
+            "query_forward_unchanged": [
+              12,
+              12
+            ],
+            "query_reverse_changed": [
+              16,
+              16
+            ],
+            "query_reverse_unchanged": [
+              16,
+              16
+            ],
+            "unchanged": [
+              54,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            32,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 28,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            44,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 224,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              44,
+              44
+            ],
+            "unchanged": [
+              20,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            64,
+            160
+          ],
+          "rename_equivariance": [
+            64,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            32,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 32,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        },
+        "query_reverse_only": {
+          "all20": [
+            5,
+            16
+          ],
+          "all40": [
+            0,
+            8
+          ],
+          "all5": [
+            20,
+            64
+          ],
+          "bilingual_both_correct": [
+            116,
+            160
+          ],
+          "domain": {
+            "civil": {
+              "correct": 112,
+              "total": 160,
+              "valid": 160
+            },
+            "science": {
+              "correct": 120,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "graph_twins": {
+            "alternatives_changed": [
+              32,
+              32
+            ],
+            "anchor_unchanged": [
+              32,
+              32
+            ],
+            "certain_changed": [
+              12,
+              12
+            ],
+            "certain_unchanged": [
+              20,
+              20
+            ],
+            "changed": [
+              44,
+              80
+            ],
+            "query_forward_changed": [
+              0,
+              20
+            ],
+            "query_forward_unchanged": [
+              0,
+              12
+            ],
+            "query_reverse_changed": [
+              0,
+              16
+            ],
+            "query_reverse_unchanged": [
+              0,
+              16
+            ],
+            "unchanged": [
+              52,
+              80
+            ]
+          },
+          "grounded_coherence": [
+            20,
+            64
+          ],
+          "group": {
+            "a09": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a10": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a11": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a12": {
+              "correct": 24,
+              "total": 40,
+              "valid": 40
+            },
+            "a13": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a14": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a15": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            },
+            "a16": {
+              "correct": 32,
+              "total": 40,
+              "valid": 40
+            }
+          },
+          "internal_coherence": [
+            20,
+            64
+          ],
+          "language": {
+            "en": {
+              "correct": 116,
+              "total": 160,
+              "valid": 160
+            },
+            "uk": {
+              "correct": 116,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "overall": {
+            "correct": 232,
+            "total": 320,
+            "valid": 320
+          },
+          "query_reverse": {
+            "changed": [
+              0,
+              44
+            ],
+            "unchanged": [
+              20,
+              20
+            ]
+          },
+          "rename_both_correct": [
+            116,
+            160
+          ],
+          "rename_equivariance": [
+            160,
+            160
+          ],
+          "size": {
+            "4": {
+              "correct": 104,
+              "total": 160,
+              "valid": 160
+            },
+            "5": {
+              "correct": 128,
+              "total": 160,
+              "valid": 160
+            }
+          },
+          "structural_valid_feasible_set": [
+            64,
+            64
+          ],
+          "task": {
+            "alternatives": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "anchor": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "certain": {
+              "correct": 64,
+              "total": 64,
+              "valid": 64
+            },
+            "query_forward": {
+              "correct": 20,
+              "total": 64,
+              "valid": 64
+            },
+            "query_reverse": {
+              "correct": 20,
+              "total": 64,
+              "valid": 64
+            }
+          }
+        }
+      },
+      "structure": {
+        "anchored_cardinality": {
+          "1": 3,
+          "2": 4,
+          "3": 1,
+          "4": 2,
+          "5": 5,
+          "6": 1
+        },
+        "query_status_counts": {
+          "certain": 3,
+          "excluded": 19,
+          "possible": 10
+        },
+        "stories": 8,
+        "topologies": 16,
+        "unconstrained_cardinality": {
+          "3": 4,
+          "4": 2,
+          "7": 1,
+          "9": 1,
+          "10": 3,
+          "12": 1,
+          "16": 3,
+          "17": 1
+        }
+      },
+      "surface": {
+        "graph": {
+          "char": {
+            "changed": 80,
+            "equal_feature": 80,
+            "equal_feature_changed": 40,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              280,
+              320
+            ]
+          },
+          "word1": {
+            "changed": 80,
+            "equal_feature": 80,
+            "equal_feature_changed": 40,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              280,
+              320
+            ]
+          },
+          "word2": {
+            "changed": 80,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word3": {
+            "changed": 80,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word4": {
+            "changed": 80,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          }
+        },
+        "query": {
+          "char": {
+            "changed": 44,
+            "equal_feature": 64,
+            "equal_feature_changed": 44,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              84,
+              128
+            ]
+          },
+          "word1": {
+            "changed": 44,
+            "equal_feature": 64,
+            "equal_feature_changed": 44,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              84,
+              128
+            ]
+          },
+          "word2": {
+            "changed": 44,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              128,
+              128
+            ]
+          },
+          "word3": {
+            "changed": 44,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              128,
+              128
+            ]
+          },
+          "word4": {
+            "changed": 44,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 64,
+            "pairwise_oracle_upper_bound": [
+              128,
+              128
+            ]
+          }
+        },
+        "rename": {
+          "char": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word1": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word2": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word3": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          },
+          "word4": {
+            "changed": 96,
+            "equal_feature": 0,
+            "equal_feature_changed": 0,
+            "pairs": 160,
+            "pairwise_oracle_upper_bound": [
+              320,
+              320
+            ]
+          }
+        }
+      }
+    }
+  }
+}
