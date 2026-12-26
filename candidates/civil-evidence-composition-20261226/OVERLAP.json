@@ -1,0 +1,56 @@
+[
+  {
+    "file": "prior0.jsonl",
+    "old_rows": 40,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "prior1.jsonl",
+    "old_rows": 800,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "prior2.jsonl",
+    "old_rows": 800,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "additions.jsonl.gz",
+    "old_rows": 1152,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "public.jsonl.gz",
+    "old_rows": 288,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "ethics-uk-dev.jsonl.gz",
+    "old_rows": 1040,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "ethics-uk-held.jsonl.gz",
+    "old_rows": 1024,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "ethics-en-dev.jsonl.gz",
+    "old_rows": 1040,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  },
+  {
+    "file": "ethics-en-held.jsonl.gz",
+    "old_rows": 1024,
+    "exact_prompt_pair_matches": 0,
+    "max_word5_jaccard": 0.0
+  }
+]

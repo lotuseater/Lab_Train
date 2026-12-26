@@ -1,0 +1,10 @@
+local_name	repository_path	git_blob_sha
+prior0.jsonl	mixed-topic-27b/candidates/values-politics-dilemmas-20261213/train/evidence-and-initiative.jsonl	d5163ef9949da26ffdf477acd71737640ba357bb
+prior1.jsonl	mixed-topic-27b/candidates/values-politics-bilingual-20261213-v3/train/evidence-1.jsonl	fdd1c391bfeb8fe8c9cab6753b8a23bda24f47e3
+prior2.jsonl	mixed-topic-27b/candidates/values-politics-bilingual-20261213-v3/train/evidence-2.jsonl	44a8efd05b2e884608d69503bc6caa79cf7b1a56
+additions.jsonl.gz	reasoning-rebalanced-20261220/additions.jsonl.gz	a2d5a0b25ff4efa229b2fb229340d1239ea7cb87
+public.jsonl.gz	reasoning-rebalanced-20261220/public.jsonl.gz	1a66255f641b5eaf1c3ea2e4e803591e18fe5f5b
+ethics-uk-dev.jsonl.gz	reasoning-ethics-text-sol-20261225/data/uk/dev.jsonl.gz	84275604e2d9458ec0777b967f5b0d1bfdbc8720
+ethics-uk-held.jsonl.gz	reasoning-ethics-text-sol-20261225/data/uk/held.jsonl.gz	bbdabbab90f60353dd94bb8f7423694d9e057e1a
+ethics-en-dev.jsonl.gz	reasoning-ethics-text-sol-20261225/data/en/dev.jsonl.gz	1f1e9927a238e9c499b5fb256ff119bba843684e
+ethics-en-held.jsonl.gz	reasoning-ethics-text-sol-20261225/data/en/held.jsonl.gz	3e4226d0daf6da08f44759afa61543f4c187907c
