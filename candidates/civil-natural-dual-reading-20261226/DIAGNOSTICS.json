@@ -1,0 +1,2438 @@
+{
+  "kind": "artificial scorer controls; not LLM",
+  "overlap": {
+    "exact_pairs": 0,
+    "files": 159,
+    "new": 96,
+    "new_unique": 96,
+    "pairs_ge_025": 0,
+    "prior_prompts": 187656,
+    "word5_max_jaccard": 0.004878048780487805
+  },
+  "splits": {
+    "dev": {
+      "controls": {
+        "detail_spillover": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d02": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d03": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d04": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d05": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d06": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 12,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 24,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "evidence_spillover": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d02": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d03": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d04": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d05": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d06": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 24,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 12,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 24,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "fixed_both": {
+          "bilingual": {
+            "joint_endpoints_correct": 6,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "d02": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "d03": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "d04": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "d05": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "d06": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 6,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 6,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 24,
+            "invalid": 0,
+            "joint": 12,
+            "n": 48
+          }
+        },
+        "fixed_detail": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d02": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d03": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d04": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d05": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d06": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "fixed_evidence": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d02": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d03": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d04": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d05": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d06": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 24,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "gold": {
+          "bilingual": {
+            "joint_endpoints_correct": 24,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d02": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d03": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d04": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d05": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d06": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 6,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 48,
+            "n": 48
+          }
+        },
+        "invalid": {
+          "bilingual": {
+            "joint_endpoints_correct": 0,
+            "n": 24,
+            "semantic_agreement": 0
+          },
+          "by_family": {
+            "d01": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "d02": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "d03": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "d04": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "d05": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "d06": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 24,
+              "joint": 0,
+              "n": 24
+            },
+            "uk": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 24,
+              "joint": 0,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 16,
+              "joint": 0,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 16,
+              "joint": 0,
+              "n": 16
+            },
+            "time": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 16,
+              "joint": 0,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 0,
+            "evidence": 0,
+            "invalid": 48,
+            "joint": 0,
+            "n": 48
+          }
+        },
+        "wrong_both": {
+          "bilingual": {
+            "joint_endpoints_correct": 0,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "d02": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "d03": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "d04": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "d05": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "d06": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 24
+            },
+            "uk": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 16
+            },
+            "time": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 24
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 24
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 0,
+            "evidence": 0,
+            "invalid": 0,
+            "joint": 0,
+            "n": 48
+          }
+        }
+      },
+      "paired_gold_to_detail_spillover": {
+        "baseline": {
+          "bilingual": {
+            "joint_endpoints_correct": 24,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d02": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d03": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d04": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d05": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "d06": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 6,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 48,
+            "n": 48
+          }
+        },
+        "candidate": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "d01": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d02": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d03": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d04": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d05": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "d06": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 12,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 24,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "families_with_any_detail_loss": 6,
+        "families_with_any_evidence_loss": 0,
+        "transitions": {
+          "detail": {
+            "both_right": 24,
+            "both_wrong": 0,
+            "loss": 24,
+            "repair": 0
+          },
+          "evidence": {
+            "both_right": 48,
+            "both_wrong": 0,
+            "loss": 0,
+            "repair": 0
+          },
+          "joint": {
+            "both_right": 24,
+            "both_wrong": 0,
+            "loss": 24,
+            "repair": 0
+          }
+        }
+      },
+      "surface": {
+        "detail": {
+          "n": 24,
+          "same_char_count": 16,
+          "same_word_count": 24,
+          "same_word_multiset": 14
+        },
+        "evidence": {
+          "n": 24,
+          "same_char_count": 0,
+          "same_word_count": 2,
+          "same_word_multiset": 0
+        }
+      }
+    },
+    "test": {
+      "controls": {
+        "detail_spillover": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t02": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t03": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t04": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t05": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t06": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 12,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 24,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "evidence_spillover": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t02": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t03": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t04": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t05": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t06": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 24,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 12,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 24,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "fixed_both": {
+          "bilingual": {
+            "joint_endpoints_correct": 6,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "t02": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "t03": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "t04": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "t05": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            },
+            "t06": {
+              "detail": 4,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 2,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 6,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 6,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 24,
+            "invalid": 0,
+            "joint": 12,
+            "n": 48
+          }
+        },
+        "fixed_detail": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t02": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t03": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t04": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t05": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t06": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "fixed_evidence": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t02": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t03": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t04": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t05": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t06": {
+              "detail": 8,
+              "evidence": 4,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 12,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 12,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 12
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 24,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "gold": {
+          "bilingual": {
+            "joint_endpoints_correct": 24,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t02": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t03": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t04": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t05": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t06": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 6,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 48,
+            "n": 48
+          }
+        },
+        "invalid": {
+          "bilingual": {
+            "joint_endpoints_correct": 0,
+            "n": 24,
+            "semantic_agreement": 0
+          },
+          "by_family": {
+            "t01": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "t02": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "t03": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "t04": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "t05": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            },
+            "t06": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 8,
+              "joint": 0,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 24,
+              "joint": 0,
+              "n": 24
+            },
+            "uk": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 24,
+              "joint": 0,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 16,
+              "joint": 0,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 16,
+              "joint": 0,
+              "n": 16
+            },
+            "time": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 16,
+              "joint": 0,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 0,
+            "evidence": 0,
+            "invalid": 48,
+            "joint": 0,
+            "n": 48
+          }
+        },
+        "wrong_both": {
+          "bilingual": {
+            "joint_endpoints_correct": 0,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "t02": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "t03": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "t04": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "t05": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            },
+            "t06": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 24
+            },
+            "uk": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 16
+            },
+            "time": {
+              "detail": 0,
+              "evidence": 0,
+              "invalid": 0,
+              "joint": 0,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 24
+            },
+            "evidence": {
+              "changed_field_correct": 0,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 24
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 0,
+            "evidence": 0,
+            "invalid": 0,
+            "joint": 0,
+            "n": 48
+          }
+        }
+      },
+      "paired_gold_to_detail_spillover": {
+        "baseline": {
+          "bilingual": {
+            "joint_endpoints_correct": 24,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t02": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t03": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t04": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t05": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            },
+            "t06": {
+              "detail": 8,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 8,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            },
+            "uk": {
+              "detail": 24,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 24,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            },
+            "time": {
+              "detail": 16,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 16,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 24,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 6,
+          "families": 6,
+          "overall": {
+            "detail": 48,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 48,
+            "n": 48
+          }
+        },
+        "candidate": {
+          "bilingual": {
+            "joint_endpoints_correct": 12,
+            "n": 24,
+            "semantic_agreement": 24
+          },
+          "by_family": {
+            "t01": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t02": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t03": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t04": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t05": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            },
+            "t06": {
+              "detail": 4,
+              "evidence": 8,
+              "invalid": 0,
+              "joint": 4,
+              "n": 8
+            }
+          },
+          "by_language": {
+            "en": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            },
+            "uk": {
+              "detail": 12,
+              "evidence": 24,
+              "invalid": 0,
+              "joint": 12,
+              "n": 24
+            }
+          },
+          "by_topic": {
+            "ethics": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "provenance": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            },
+            "time": {
+              "detail": 8,
+              "evidence": 16,
+              "invalid": 0,
+              "joint": 8,
+              "n": 16
+            }
+          },
+          "edges": {
+            "detail": {
+              "changed_field_correct": 12,
+              "invariant_field_correct": 24,
+              "joint_endpoints_correct": 12,
+              "n": 24,
+              "recognized_spillover": 0,
+              "wrong_invariant": 0
+            },
+            "evidence": {
+              "changed_field_correct": 24,
+              "invariant_field_correct": 0,
+              "joint_endpoints_correct": 0,
+              "n": 24,
+              "recognized_spillover": 24,
+              "wrong_invariant": 0
+            }
+          },
+          "exact_families": 0,
+          "families": 6,
+          "overall": {
+            "detail": 24,
+            "evidence": 48,
+            "invalid": 0,
+            "joint": 24,
+            "n": 48
+          }
+        },
+        "families_with_any_detail_loss": 6,
+        "families_with_any_evidence_loss": 0,
+        "transitions": {
+          "detail": {
+            "both_right": 24,
+            "both_wrong": 0,
+            "loss": 24,
+            "repair": 0
+          },
+          "evidence": {
+            "both_right": 48,
+            "both_wrong": 0,
+            "loss": 0,
+            "repair": 0
+          },
+          "joint": {
+            "both_right": 24,
+            "both_wrong": 0,
+            "loss": 24,
+            "repair": 0
+          }
+        }
+      },
+      "surface": {
+        "detail": {
+          "n": 24,
+          "same_char_count": 14,
+          "same_word_count": 20,
+          "same_word_multiset": 8
+        },
+        "evidence": {
+          "n": 24,
+          "same_char_count": 4,
+          "same_word_count": 4,
+          "same_word_multiset": 0
+        }
+      }
+    }
+  }
+}
