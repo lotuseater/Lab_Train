@@ -1,0 +1,2493 @@
+{
+  "banks": {
+    "170-ethics": {
+      "en": {
+        "global-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 96
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 96
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 8,
+            "paired_total": 192,
+            "total": 96
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 96
+          }
+        }
+      },
+      "uk": {
+        "global-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 96
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 96
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 8,
+            "paired_total": 192,
+            "total": 96
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-display": [
+                8,
+                16
+              ],
+              "cefb26-ethics-ledger": [
+                8,
+                16
+              ],
+              "cefb26-ethics-readingclub": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-ethics-inventory": [
+                8,
+                16
+              ],
+              "cefb26-ethics-lecture": [
+                8,
+                16
+              ],
+              "cefb26-ethics-postcard": [
+                8,
+                16
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 48
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-ethics-gardenplot": [
+                8,
+                16
+              ],
+              "cefb26-ethics-musicclass": [
+                8,
+                16
+              ],
+              "cefb26-ethics-newsletter": [
+                8,
+                16
+              ],
+              "cefb26-ethics-notebook": [
+                8,
+                16
+              ],
+              "cefb26-ethics-studio": [
+                8,
+                16
+              ],
+              "cefb26-ethics-workshop": [
+                8,
+                16
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 96
+          }
+        }
+      }
+    },
+    "170-evidence": {
+      "en": {
+        "global-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        }
+      },
+      "uk": {
+        "global-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-glaze": [
+                8,
+                32
+              ],
+              "cefb26-evidence-seats": [
+                8,
+                32
+              ],
+              "cefb26-evidence-weatherlog": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "test": {
+            "correct": 24,
+            "groups": {
+              "cefb26-evidence-rehearsal": [
+                8,
+                32
+              ],
+              "cefb26-evidence-rulers": [
+                8,
+                32
+              ],
+              "cefb26-evidence-slides": [
+                8,
+                32
+              ]
+            },
+            "majority": 24,
+            "paired_both_correct": 0,
+            "paired_total": 576,
+            "total": 96
+          },
+          "train": {
+            "correct": 48,
+            "groups": {
+              "cefb26-evidence-applause": [
+                8,
+                32
+              ],
+              "cefb26-evidence-aquarium": [
+                8,
+                32
+              ],
+              "cefb26-evidence-calendar": [
+                8,
+                32
+              ],
+              "cefb26-evidence-folders": [
+                8,
+                32
+              ],
+              "cefb26-evidence-reading": [
+                8,
+                32
+              ],
+              "cefb26-evidence-samples": [
+                8,
+                32
+              ]
+            },
+            "majority": 48,
+            "paired_both_correct": 0,
+            "paired_total": 1152,
+            "total": 192
+          }
+        }
+      }
+    },
+    "171": {
+      "en": {
+        "global-forest": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 144,
+            "groups": {
+              "busboard": [
+                24,
+                96
+              ],
+              "ferment": [
+                24,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                24,
+                96
+              ],
+              "weaving": [
+                24,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 4,
+            "paired_total": 180,
+            "total": 576
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 144,
+            "groups": {
+              "busboard": [
+                24,
+                96
+              ],
+              "ferment": [
+                24,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                24,
+                96
+              ],
+              "weaving": [
+                24,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 180,
+            "total": 576
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 226,
+            "groups": {
+              "busboard": [
+                78,
+                96
+              ],
+              "ferment": [
+                36,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                34,
+                96
+              ],
+              "weaving": [
+                30,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 14,
+            "paired_total": 180,
+            "total": 576
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 210,
+            "groups": {
+              "busboard": [
+                62,
+                96
+              ],
+              "ferment": [
+                36,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                34,
+                96
+              ],
+              "weaving": [
+                30,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 180,
+            "total": 576
+          }
+        }
+      },
+      "uk": {
+        "global-forest": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 144,
+            "groups": {
+              "busboard": [
+                24,
+                96
+              ],
+              "ferment": [
+                24,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                24,
+                96
+              ],
+              "weaving": [
+                24,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 4,
+            "paired_total": 180,
+            "total": 576
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 144,
+            "groups": {
+              "busboard": [
+                24,
+                96
+              ],
+              "ferment": [
+                24,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                24,
+                96
+              ],
+              "weaving": [
+                24,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 180,
+            "total": 576
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 226,
+            "groups": {
+              "busboard": [
+                78,
+                96
+              ],
+              "ferment": [
+                36,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                34,
+                96
+              ],
+              "weaving": [
+                30,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 14,
+            "paired_total": 180,
+            "total": 576
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 72,
+            "groups": {
+              "birdnotes": [
+                24,
+                96
+              ],
+              "sorting": [
+                24,
+                96
+              ],
+              "watercolor": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "test": {
+            "correct": 72,
+            "groups": {
+              "buttons": [
+                24,
+                96
+              ],
+              "claystamp": [
+                24,
+                96
+              ],
+              "observatory": [
+                24,
+                96
+              ]
+            },
+            "majority": 72,
+            "paired_both_correct": 0,
+            "paired_total": 90,
+            "total": 288
+          },
+          "train": {
+            "correct": 210,
+            "groups": {
+              "busboard": [
+                62,
+                96
+              ],
+              "ferment": [
+                36,
+                96
+              ],
+              "mosaic": [
+                24,
+                96
+              ],
+              "printer": [
+                24,
+                96
+              ],
+              "soundstage": [
+                34,
+                96
+              ],
+              "weaving": [
+                30,
+                96
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 180,
+            "total": 576
+          }
+        }
+      }
+    },
+    "172": {
+      "en": {
+        "global-forest": {
+          "dev": {
+            "correct": 212,
+            "groups": {
+              "photo-label": [
+                76,
+                144
+              ],
+              "puzzle-card": [
+                72,
+                144
+              ],
+              "repair-worksheet": [
+                64,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 238,
+            "groups": {
+              "map-sheet": [
+                92,
+                144
+              ],
+              "music-ticket": [
+                78,
+                144
+              ],
+              "pottery-tag": [
+                68,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 638,
+            "groups": {
+              "archive-tabs": [
+                104,
+                144
+              ],
+              "book-swap": [
+                108,
+                144
+              ],
+              "choir-page": [
+                110,
+                144
+              ],
+              "exhibit-card": [
+                108,
+                144
+              ],
+              "greenhouse-note": [
+                104,
+                144
+              ],
+              "recipe-sheet": [
+                104,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 190,
+            "groups": {
+              "photo-label": [
+                60,
+                144
+              ],
+              "puzzle-card": [
+                64,
+                144
+              ],
+              "repair-worksheet": [
+                66,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 196,
+            "groups": {
+              "map-sheet": [
+                60,
+                144
+              ],
+              "music-ticket": [
+                80,
+                144
+              ],
+              "pottery-tag": [
+                56,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 504,
+            "groups": {
+              "archive-tabs": [
+                76,
+                144
+              ],
+              "book-swap": [
+                100,
+                144
+              ],
+              "choir-page": [
+                82,
+                144
+              ],
+              "exhibit-card": [
+                64,
+                144
+              ],
+              "greenhouse-note": [
+                84,
+                144
+              ],
+              "recipe-sheet": [
+                98,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 183,
+            "groups": {
+              "photo-label": [
+                53,
+                144
+              ],
+              "puzzle-card": [
+                64,
+                144
+              ],
+              "repair-worksheet": [
+                66,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 200,
+            "groups": {
+              "map-sheet": [
+                70,
+                144
+              ],
+              "music-ticket": [
+                62,
+                144
+              ],
+              "pottery-tag": [
+                68,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 657,
+            "groups": {
+              "archive-tabs": [
+                108,
+                144
+              ],
+              "book-swap": [
+                112,
+                144
+              ],
+              "choir-page": [
+                112,
+                144
+              ],
+              "exhibit-card": [
+                109,
+                144
+              ],
+              "greenhouse-note": [
+                112,
+                144
+              ],
+              "recipe-sheet": [
+                104,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 162,
+            "groups": {
+              "photo-label": [
+                30,
+                144
+              ],
+              "puzzle-card": [
+                75,
+                144
+              ],
+              "repair-worksheet": [
+                57,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 193,
+            "groups": {
+              "map-sheet": [
+                57,
+                144
+              ],
+              "music-ticket": [
+                62,
+                144
+              ],
+              "pottery-tag": [
+                74,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 615,
+            "groups": {
+              "archive-tabs": [
+                100,
+                144
+              ],
+              "book-swap": [
+                101,
+                144
+              ],
+              "choir-page": [
+                104,
+                144
+              ],
+              "exhibit-card": [
+                100,
+                144
+              ],
+              "greenhouse-note": [
+                106,
+                144
+              ],
+              "recipe-sheet": [
+                104,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        }
+      },
+      "uk": {
+        "global-forest": {
+          "dev": {
+            "correct": 200,
+            "groups": {
+              "photo-label": [
+                68,
+                144
+              ],
+              "puzzle-card": [
+                64,
+                144
+              ],
+              "repair-worksheet": [
+                68,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 210,
+            "groups": {
+              "map-sheet": [
+                64,
+                144
+              ],
+              "music-ticket": [
+                64,
+                144
+              ],
+              "pottery-tag": [
+                82,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 664,
+            "groups": {
+              "archive-tabs": [
+                112,
+                144
+              ],
+              "book-swap": [
+                112,
+                144
+              ],
+              "choir-page": [
+                110,
+                144
+              ],
+              "exhibit-card": [
+                110,
+                144
+              ],
+              "greenhouse-note": [
+                108,
+                144
+              ],
+              "recipe-sheet": [
+                112,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        },
+        "global-linear": {
+          "dev": {
+            "correct": 148,
+            "groups": {
+              "photo-label": [
+                44,
+                144
+              ],
+              "puzzle-card": [
+                48,
+                144
+              ],
+              "repair-worksheet": [
+                56,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 134,
+            "groups": {
+              "map-sheet": [
+                32,
+                144
+              ],
+              "music-ticket": [
+                48,
+                144
+              ],
+              "pottery-tag": [
+                54,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 566,
+            "groups": {
+              "archive-tabs": [
+                96,
+                144
+              ],
+              "book-swap": [
+                86,
+                144
+              ],
+              "choir-page": [
+                96,
+                144
+              ],
+              "exhibit-card": [
+                84,
+                144
+              ],
+              "greenhouse-note": [
+                104,
+                144
+              ],
+              "recipe-sheet": [
+                100,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        },
+        "position-forest": {
+          "dev": {
+            "correct": 177,
+            "groups": {
+              "photo-label": [
+                41,
+                144
+              ],
+              "puzzle-card": [
+                64,
+                144
+              ],
+              "repair-worksheet": [
+                72,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 195,
+            "groups": {
+              "map-sheet": [
+                64,
+                144
+              ],
+              "music-ticket": [
+                64,
+                144
+              ],
+              "pottery-tag": [
+                67,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 659,
+            "groups": {
+              "archive-tabs": [
+                112,
+                144
+              ],
+              "book-swap": [
+                112,
+                144
+              ],
+              "choir-page": [
+                112,
+                144
+              ],
+              "exhibit-card": [
+                99,
+                144
+              ],
+              "greenhouse-note": [
+                112,
+                144
+              ],
+              "recipe-sheet": [
+                112,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        },
+        "position-linear": {
+          "dev": {
+            "correct": 181,
+            "groups": {
+              "photo-label": [
+                64,
+                144
+              ],
+              "puzzle-card": [
+                60,
+                144
+              ],
+              "repair-worksheet": [
+                57,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "test": {
+            "correct": 172,
+            "groups": {
+              "map-sheet": [
+                53,
+                144
+              ],
+              "music-ticket": [
+                48,
+                144
+              ],
+              "pottery-tag": [
+                71,
+                144
+              ]
+            },
+            "majority": 144,
+            "paired_both_correct": 0,
+            "paired_total": 96,
+            "total": 432
+          },
+          "train": {
+            "correct": 609,
+            "groups": {
+              "archive-tabs": [
+                111,
+                144
+              ],
+              "book-swap": [
+                90,
+                144
+              ],
+              "choir-page": [
+                104,
+                144
+              ],
+              "exhibit-card": [
+                98,
+                144
+              ],
+              "greenhouse-note": [
+                106,
+                144
+              ],
+              "recipe-sheet": [
+                100,
+                144
+              ]
+            },
+            "majority": 288,
+            "paired_both_correct": 0,
+            "paired_total": 192,
+            "total": 864
+          }
+        }
+      }
+    }
+  },
+  "sklearn": "1.8.0"
+}

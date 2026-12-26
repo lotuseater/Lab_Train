@@ -1,0 +1,13 @@
+bank	repository_path	git_blob_sha
+170-evidence	candidates/civil-evidence-fairness-balanced-20261226/evidence-dev.jsonl.gz	687efe5b98de7ef2fdc37077e5a89a7c2f7cbdb8
+170-evidence	candidates/civil-evidence-fairness-balanced-20261226/evidence-test.jsonl.gz	cd1195f29500013477d27d4632392812a84e7ff3
+170-evidence	candidates/civil-evidence-fairness-balanced-20261226/evidence-train.jsonl.gz	7ef92d9a68165ced2406487300b07c43537f20d2
+170-ethics	candidates/civil-evidence-fairness-balanced-20261226/ethics-dev.jsonl.gz	79332d905e1ec8cdaf32e6d10e194875c53d4ca3
+170-ethics	candidates/civil-evidence-fairness-balanced-20261226/ethics-test.jsonl.gz	e4960bbc37947128554228f173ec6882421bc305
+170-ethics	candidates/civil-evidence-fairness-balanced-20261226/ethics-train.jsonl.gz	1c5420c102b100639ec74f334073028862d034e8
+171	candidates/civil-evidence-provenance-time-20261226/dev.jsonl.gz	6f8ef9194676a24b256ac44fc8af800b1f5e7c94
+171	candidates/civil-evidence-provenance-time-20261226/test.jsonl.gz	28d446252a528973c9a25cd648bf987a242a5583
+171	candidates/civil-evidence-provenance-time-20261226/train.jsonl.gz	6f43551583799b6302ffb84f7651258f9fbec291
+172	candidates/civil-evidence-conditional-cues-20261226/dev.jsonl.gz	148ad677d65867830eb0f5c3181c26cd95f15099
+172	candidates/civil-evidence-conditional-cues-20261226/test.jsonl.gz	59cb5d2c6d13c1018117ff94c82e7f6f1ec7198b
+172	candidates/civil-evidence-conditional-cues-20261226/train.jsonl.gz	a1dd6a317419e65cad42579f402eae21a1d9e468
