@@ -1,0 +1,97 @@
+{
+  "cross_split_shared_group_case_template_or_root": 0,
+  "equal_bag_opposite_label_pairs": 12,
+  "exact_normalized_prompt_duplicates": 0,
+  "groups": {
+    "dev": 4,
+    "test": 4,
+    "train": 7
+  },
+  "labels": {
+    "dev": {
+      "conflicting": 16,
+      "refuted": 16,
+      "supported": 16,
+      "unknown": 16
+    },
+    "test": {
+      "conflicting": 16,
+      "refuted": 16,
+      "supported": 16,
+      "unknown": 16
+    },
+    "train": {
+      "conflicting": 28,
+      "refuted": 28,
+      "supported": 28,
+      "unknown": 28
+    }
+  },
+  "max_cross_split_word5_jaccard": 0.047619047619047616,
+  "rows": {
+    "dev": 64,
+    "test": 64,
+    "train": 112
+  },
+  "sha256": {
+    "dev.jsonl": "804cc9f6373f6a474c733650ce38ac9332a155d33c2cc53f5d9f2c0042e000a2",
+    "test.jsonl": "ffbb5e8dafd85dd3263463641861373c133c84c29e8d5bc9e88c699af2ebcf4b",
+    "train.jsonl": "c522ca7cea0eaaebd8a38f7a857e1951fd851b8c0a480b26799a941b3161545d"
+  },
+  "shortcuts": {
+    "question_only": {
+      "dev_en": [
+        8,
+        32
+      ],
+      "dev_uk": [
+        8,
+        32
+      ],
+      "test_en": [
+        8,
+        32
+      ],
+      "test_uk": [
+        8,
+        32
+      ]
+    },
+    "surface": {
+      "dev_en": [
+        16,
+        32
+      ],
+      "dev_uk": [
+        10,
+        32
+      ],
+      "test_en": [
+        14,
+        32
+      ],
+      "test_uk": [
+        14,
+        32
+      ]
+    },
+    "unigram": {
+      "dev_en": [
+        15,
+        32
+      ],
+      "dev_uk": [
+        7,
+        32
+      ],
+      "test_en": [
+        20,
+        32
+      ],
+      "test_uk": [
+        13,
+        32
+      ]
+    }
+  }
+}
