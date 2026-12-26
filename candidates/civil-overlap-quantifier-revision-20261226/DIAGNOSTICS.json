@@ -1,0 +1,2062 @@
+{
+  "baselines": {
+    "en": {
+      "dev": {
+        "char_lr": {
+          "counts": {
+            "all_three_queries": [
+              24,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              84,
+              288
+            ],
+            "domain:science": [
+              76,
+              288
+            ],
+            "group:q09": [
+              39,
+              144
+            ],
+            "group:q10": [
+              39,
+              144
+            ],
+            "group:q11": [
+              37,
+              144
+            ],
+            "group:q12": [
+              45,
+              144
+            ],
+            "invariant_pair": [
+              35,
+              120
+            ],
+            "label:inconsistent": [
+              0,
+              192
+            ],
+            "label:no": [
+              36,
+              136
+            ],
+            "label:unknown": [
+              99,
+              112
+            ],
+            "label:yes": [
+              25,
+              136
+            ],
+            "language:en": [
+              160,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              13,
+              200
+            ],
+            "requires_second": [
+              21,
+              200
+            ],
+            "row": [
+              160,
+              576
+            ],
+            "second_changed_pair": [
+              2,
+              168
+            ],
+            "second_invariant_pair": [
+              21,
+              120
+            ]
+          },
+          "group_macro": 0.2777777777777778
+        },
+        "ignore_second_report": {
+          "counts": {
+            "all_three_queries": [
+              80,
+              192
+            ],
+            "changed_pair": [
+              112,
+              168
+            ],
+            "domain:ethics": [
+              188,
+              288
+            ],
+            "domain:science": [
+              188,
+              288
+            ],
+            "group:q09": [
+              94,
+              144
+            ],
+            "group:q10": [
+              94,
+              144
+            ],
+            "group:q11": [
+              94,
+              144
+            ],
+            "group:q12": [
+              94,
+              144
+            ],
+            "invariant_pair": [
+              40,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              84,
+              136
+            ],
+            "label:unknown": [
+              112,
+              112
+            ],
+            "label:yes": [
+              84,
+              136
+            ],
+            "language:en": [
+              376,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              160,
+              200
+            ],
+            "requires_second": [
+              0,
+              200
+            ],
+            "row": [
+              376,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              120,
+              120
+            ]
+          },
+          "group_macro": 0.6527777777777778
+        },
+        "stale_original": {
+          "counts": {
+            "all_three_queries": [
+              32,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              120,
+              288
+            ],
+            "domain:science": [
+              120,
+              288
+            ],
+            "group:q09": [
+              60,
+              144
+            ],
+            "group:q10": [
+              60,
+              144
+            ],
+            "group:q11": [
+              60,
+              144
+            ],
+            "group:q12": [
+              60,
+              144
+            ],
+            "invariant_pair": [
+              120,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              56,
+              136
+            ],
+            "label:unknown": [
+              32,
+              112
+            ],
+            "label:yes": [
+              56,
+              136
+            ],
+            "language:en": [
+              240,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              0,
+              200
+            ],
+            "requires_second": [
+              128,
+              200
+            ],
+            "row": [
+              240,
+              576
+            ],
+            "second_changed_pair": [
+              48,
+              168
+            ],
+            "second_invariant_pair": [
+              16,
+              120
+            ]
+          },
+          "group_macro": 0.4166666666666667
+        },
+        "train_majority": {
+          "counts": {
+            "all_three_queries": [
+              64,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              96,
+              288
+            ],
+            "domain:science": [
+              96,
+              288
+            ],
+            "group:q09": [
+              48,
+              144
+            ],
+            "group:q10": [
+              48,
+              144
+            ],
+            "group:q11": [
+              48,
+              144
+            ],
+            "group:q12": [
+              48,
+              144
+            ],
+            "invariant_pair": [
+              48,
+              120
+            ],
+            "label:inconsistent": [
+              192,
+              192
+            ],
+            "label:no": [
+              0,
+              136
+            ],
+            "label:unknown": [
+              0,
+              112
+            ],
+            "label:yes": [
+              0,
+              136
+            ],
+            "language:en": [
+              192,
+              576
+            ],
+            "requires_both": [
+              24,
+              40
+            ],
+            "requires_current": [
+              96,
+              200
+            ],
+            "requires_second": [
+              96,
+              200
+            ],
+            "row": [
+              192,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              48,
+              120
+            ]
+          },
+          "group_macro": 0.3333333333333333
+        },
+        "word_nb": {
+          "counts": {
+            "all_three_queries": [
+              36,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              96,
+              288
+            ],
+            "domain:science": [
+              90,
+              288
+            ],
+            "group:q09": [
+              34,
+              144
+            ],
+            "group:q10": [
+              35,
+              144
+            ],
+            "group:q11": [
+              56,
+              144
+            ],
+            "group:q12": [
+              61,
+              144
+            ],
+            "invariant_pair": [
+              46,
+              120
+            ],
+            "label:inconsistent": [
+              39,
+              192
+            ],
+            "label:no": [
+              47,
+              136
+            ],
+            "label:unknown": [
+              81,
+              112
+            ],
+            "label:yes": [
+              19,
+              136
+            ],
+            "language:en": [
+              186,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              30,
+              200
+            ],
+            "requires_second": [
+              40,
+              200
+            ],
+            "row": [
+              186,
+              576
+            ],
+            "second_changed_pair": [
+              4,
+              168
+            ],
+            "second_invariant_pair": [
+              35,
+              120
+            ]
+          },
+          "group_macro": 0.3229166666666667
+        }
+      },
+      "test": {
+        "char_lr": {
+          "counts": {
+            "all_three_queries": [
+              61,
+              192
+            ],
+            "changed_pair": [
+              1,
+              168
+            ],
+            "domain:ethics": [
+              129,
+              288
+            ],
+            "domain:science": [
+              102,
+              288
+            ],
+            "group:q13": [
+              54,
+              144
+            ],
+            "group:q14": [
+              63,
+              144
+            ],
+            "group:q15": [
+              48,
+              144
+            ],
+            "group:q16": [
+              66,
+              144
+            ],
+            "invariant_pair": [
+              60,
+              120
+            ],
+            "label:inconsistent": [
+              140,
+              192
+            ],
+            "label:no": [
+              35,
+              136
+            ],
+            "label:unknown": [
+              35,
+              112
+            ],
+            "label:yes": [
+              21,
+              136
+            ],
+            "language:en": [
+              231,
+              576
+            ],
+            "requires_both": [
+              8,
+              40
+            ],
+            "requires_current": [
+              80,
+              200
+            ],
+            "requires_second": [
+              84,
+              200
+            ],
+            "row": [
+              231,
+              576
+            ],
+            "second_changed_pair": [
+              8,
+              168
+            ],
+            "second_invariant_pair": [
+              51,
+              120
+            ]
+          },
+          "group_macro": 0.40104166666666663
+        },
+        "ignore_second_report": {
+          "counts": {
+            "all_three_queries": [
+              80,
+              192
+            ],
+            "changed_pair": [
+              112,
+              168
+            ],
+            "domain:ethics": [
+              188,
+              288
+            ],
+            "domain:science": [
+              188,
+              288
+            ],
+            "group:q13": [
+              94,
+              144
+            ],
+            "group:q14": [
+              94,
+              144
+            ],
+            "group:q15": [
+              94,
+              144
+            ],
+            "group:q16": [
+              94,
+              144
+            ],
+            "invariant_pair": [
+              40,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              84,
+              136
+            ],
+            "label:unknown": [
+              112,
+              112
+            ],
+            "label:yes": [
+              84,
+              136
+            ],
+            "language:en": [
+              376,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              160,
+              200
+            ],
+            "requires_second": [
+              0,
+              200
+            ],
+            "row": [
+              376,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              120,
+              120
+            ]
+          },
+          "group_macro": 0.6527777777777778
+        },
+        "stale_original": {
+          "counts": {
+            "all_three_queries": [
+              32,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              120,
+              288
+            ],
+            "domain:science": [
+              120,
+              288
+            ],
+            "group:q13": [
+              60,
+              144
+            ],
+            "group:q14": [
+              60,
+              144
+            ],
+            "group:q15": [
+              60,
+              144
+            ],
+            "group:q16": [
+              60,
+              144
+            ],
+            "invariant_pair": [
+              120,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              56,
+              136
+            ],
+            "label:unknown": [
+              32,
+              112
+            ],
+            "label:yes": [
+              56,
+              136
+            ],
+            "language:en": [
+              240,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              0,
+              200
+            ],
+            "requires_second": [
+              128,
+              200
+            ],
+            "row": [
+              240,
+              576
+            ],
+            "second_changed_pair": [
+              48,
+              168
+            ],
+            "second_invariant_pair": [
+              16,
+              120
+            ]
+          },
+          "group_macro": 0.4166666666666667
+        },
+        "train_majority": {
+          "counts": {
+            "all_three_queries": [
+              64,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              96,
+              288
+            ],
+            "domain:science": [
+              96,
+              288
+            ],
+            "group:q13": [
+              48,
+              144
+            ],
+            "group:q14": [
+              48,
+              144
+            ],
+            "group:q15": [
+              48,
+              144
+            ],
+            "group:q16": [
+              48,
+              144
+            ],
+            "invariant_pair": [
+              48,
+              120
+            ],
+            "label:inconsistent": [
+              192,
+              192
+            ],
+            "label:no": [
+              0,
+              136
+            ],
+            "label:unknown": [
+              0,
+              112
+            ],
+            "label:yes": [
+              0,
+              136
+            ],
+            "language:en": [
+              192,
+              576
+            ],
+            "requires_both": [
+              24,
+              40
+            ],
+            "requires_current": [
+              96,
+              200
+            ],
+            "requires_second": [
+              96,
+              200
+            ],
+            "row": [
+              192,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              48,
+              120
+            ]
+          },
+          "group_macro": 0.3333333333333333
+        },
+        "word_nb": {
+          "counts": {
+            "all_three_queries": [
+              35,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              113,
+              288
+            ],
+            "domain:science": [
+              71,
+              288
+            ],
+            "group:q13": [
+              28,
+              144
+            ],
+            "group:q14": [
+              52,
+              144
+            ],
+            "group:q15": [
+              43,
+              144
+            ],
+            "group:q16": [
+              61,
+              144
+            ],
+            "invariant_pair": [
+              49,
+              120
+            ],
+            "label:inconsistent": [
+              45,
+              192
+            ],
+            "label:no": [
+              31,
+              136
+            ],
+            "label:unknown": [
+              58,
+              112
+            ],
+            "label:yes": [
+              50,
+              136
+            ],
+            "language:en": [
+              184,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              42,
+              200
+            ],
+            "requires_second": [
+              52,
+              200
+            ],
+            "row": [
+              184,
+              576
+            ],
+            "second_changed_pair": [
+              3,
+              168
+            ],
+            "second_invariant_pair": [
+              37,
+              120
+            ]
+          },
+          "group_macro": 0.3194444444444444
+        }
+      }
+    },
+    "uk": {
+      "dev": {
+        "char_lr": {
+          "counts": {
+            "all_three_queries": [
+              26,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              83,
+              288
+            ],
+            "domain:science": [
+              84,
+              288
+            ],
+            "group:q09": [
+              39,
+              144
+            ],
+            "group:q10": [
+              36,
+              144
+            ],
+            "group:q11": [
+              45,
+              144
+            ],
+            "group:q12": [
+              47,
+              144
+            ],
+            "invariant_pair": [
+              40,
+              120
+            ],
+            "label:inconsistent": [
+              12,
+              192
+            ],
+            "label:no": [
+              76,
+              136
+            ],
+            "label:unknown": [
+              78,
+              112
+            ],
+            "label:yes": [
+              1,
+              136
+            ],
+            "language:uk": [
+              167,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              18,
+              200
+            ],
+            "requires_second": [
+              33,
+              200
+            ],
+            "row": [
+              167,
+              576
+            ],
+            "second_changed_pair": [
+              8,
+              168
+            ],
+            "second_invariant_pair": [
+              20,
+              120
+            ]
+          },
+          "group_macro": 0.2899305555555556
+        },
+        "ignore_second_report": {
+          "counts": {
+            "all_three_queries": [
+              80,
+              192
+            ],
+            "changed_pair": [
+              112,
+              168
+            ],
+            "domain:ethics": [
+              188,
+              288
+            ],
+            "domain:science": [
+              188,
+              288
+            ],
+            "group:q09": [
+              94,
+              144
+            ],
+            "group:q10": [
+              94,
+              144
+            ],
+            "group:q11": [
+              94,
+              144
+            ],
+            "group:q12": [
+              94,
+              144
+            ],
+            "invariant_pair": [
+              40,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              84,
+              136
+            ],
+            "label:unknown": [
+              112,
+              112
+            ],
+            "label:yes": [
+              84,
+              136
+            ],
+            "language:uk": [
+              376,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              160,
+              200
+            ],
+            "requires_second": [
+              0,
+              200
+            ],
+            "row": [
+              376,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              120,
+              120
+            ]
+          },
+          "group_macro": 0.6527777777777778
+        },
+        "stale_original": {
+          "counts": {
+            "all_three_queries": [
+              32,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              120,
+              288
+            ],
+            "domain:science": [
+              120,
+              288
+            ],
+            "group:q09": [
+              60,
+              144
+            ],
+            "group:q10": [
+              60,
+              144
+            ],
+            "group:q11": [
+              60,
+              144
+            ],
+            "group:q12": [
+              60,
+              144
+            ],
+            "invariant_pair": [
+              120,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              56,
+              136
+            ],
+            "label:unknown": [
+              32,
+              112
+            ],
+            "label:yes": [
+              56,
+              136
+            ],
+            "language:uk": [
+              240,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              0,
+              200
+            ],
+            "requires_second": [
+              128,
+              200
+            ],
+            "row": [
+              240,
+              576
+            ],
+            "second_changed_pair": [
+              48,
+              168
+            ],
+            "second_invariant_pair": [
+              16,
+              120
+            ]
+          },
+          "group_macro": 0.4166666666666667
+        },
+        "train_majority": {
+          "counts": {
+            "all_three_queries": [
+              64,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              96,
+              288
+            ],
+            "domain:science": [
+              96,
+              288
+            ],
+            "group:q09": [
+              48,
+              144
+            ],
+            "group:q10": [
+              48,
+              144
+            ],
+            "group:q11": [
+              48,
+              144
+            ],
+            "group:q12": [
+              48,
+              144
+            ],
+            "invariant_pair": [
+              48,
+              120
+            ],
+            "label:inconsistent": [
+              192,
+              192
+            ],
+            "label:no": [
+              0,
+              136
+            ],
+            "label:unknown": [
+              0,
+              112
+            ],
+            "label:yes": [
+              0,
+              136
+            ],
+            "language:uk": [
+              192,
+              576
+            ],
+            "requires_both": [
+              24,
+              40
+            ],
+            "requires_current": [
+              96,
+              200
+            ],
+            "requires_second": [
+              96,
+              200
+            ],
+            "row": [
+              192,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              48,
+              120
+            ]
+          },
+          "group_macro": 0.3333333333333333
+        },
+        "word_nb": {
+          "counts": {
+            "all_three_queries": [
+              32,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              101,
+              288
+            ],
+            "domain:science": [
+              98,
+              288
+            ],
+            "group:q09": [
+              55,
+              144
+            ],
+            "group:q10": [
+              44,
+              144
+            ],
+            "group:q11": [
+              43,
+              144
+            ],
+            "group:q12": [
+              57,
+              144
+            ],
+            "invariant_pair": [
+              56,
+              120
+            ],
+            "label:inconsistent": [
+              18,
+              192
+            ],
+            "label:no": [
+              58,
+              136
+            ],
+            "label:unknown": [
+              72,
+              112
+            ],
+            "label:yes": [
+              51,
+              136
+            ],
+            "language:uk": [
+              199,
+              576
+            ],
+            "requires_both": [
+              3,
+              40
+            ],
+            "requires_current": [
+              37,
+              200
+            ],
+            "requires_second": [
+              49,
+              200
+            ],
+            "row": [
+              199,
+              576
+            ],
+            "second_changed_pair": [
+              9,
+              168
+            ],
+            "second_invariant_pair": [
+              36,
+              120
+            ]
+          },
+          "group_macro": 0.3454861111111111
+        }
+      },
+      "test": {
+        "char_lr": {
+          "counts": {
+            "all_three_queries": [
+              46,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              118,
+              288
+            ],
+            "domain:science": [
+              111,
+              288
+            ],
+            "group:q13": [
+              46,
+              144
+            ],
+            "group:q14": [
+              66,
+              144
+            ],
+            "group:q15": [
+              65,
+              144
+            ],
+            "group:q16": [
+              52,
+              144
+            ],
+            "invariant_pair": [
+              63,
+              120
+            ],
+            "label:inconsistent": [
+              75,
+              192
+            ],
+            "label:no": [
+              85,
+              136
+            ],
+            "label:unknown": [
+              54,
+              112
+            ],
+            "label:yes": [
+              15,
+              136
+            ],
+            "language:uk": [
+              229,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              50,
+              200
+            ],
+            "requires_second": [
+              72,
+              200
+            ],
+            "row": [
+              229,
+              576
+            ],
+            "second_changed_pair": [
+              21,
+              168
+            ],
+            "second_invariant_pair": [
+              33,
+              120
+            ]
+          },
+          "group_macro": 0.3975694444444444
+        },
+        "ignore_second_report": {
+          "counts": {
+            "all_three_queries": [
+              80,
+              192
+            ],
+            "changed_pair": [
+              112,
+              168
+            ],
+            "domain:ethics": [
+              188,
+              288
+            ],
+            "domain:science": [
+              188,
+              288
+            ],
+            "group:q13": [
+              94,
+              144
+            ],
+            "group:q14": [
+              94,
+              144
+            ],
+            "group:q15": [
+              94,
+              144
+            ],
+            "group:q16": [
+              94,
+              144
+            ],
+            "invariant_pair": [
+              40,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              84,
+              136
+            ],
+            "label:unknown": [
+              112,
+              112
+            ],
+            "label:yes": [
+              84,
+              136
+            ],
+            "language:uk": [
+              376,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              160,
+              200
+            ],
+            "requires_second": [
+              0,
+              200
+            ],
+            "row": [
+              376,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              120,
+              120
+            ]
+          },
+          "group_macro": 0.6527777777777778
+        },
+        "stale_original": {
+          "counts": {
+            "all_three_queries": [
+              32,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              120,
+              288
+            ],
+            "domain:science": [
+              120,
+              288
+            ],
+            "group:q13": [
+              60,
+              144
+            ],
+            "group:q14": [
+              60,
+              144
+            ],
+            "group:q15": [
+              60,
+              144
+            ],
+            "group:q16": [
+              60,
+              144
+            ],
+            "invariant_pair": [
+              120,
+              120
+            ],
+            "label:inconsistent": [
+              96,
+              192
+            ],
+            "label:no": [
+              56,
+              136
+            ],
+            "label:unknown": [
+              32,
+              112
+            ],
+            "label:yes": [
+              56,
+              136
+            ],
+            "language:uk": [
+              240,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              0,
+              200
+            ],
+            "requires_second": [
+              128,
+              200
+            ],
+            "row": [
+              240,
+              576
+            ],
+            "second_changed_pair": [
+              48,
+              168
+            ],
+            "second_invariant_pair": [
+              16,
+              120
+            ]
+          },
+          "group_macro": 0.4166666666666667
+        },
+        "train_majority": {
+          "counts": {
+            "all_three_queries": [
+              64,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              96,
+              288
+            ],
+            "domain:science": [
+              96,
+              288
+            ],
+            "group:q13": [
+              48,
+              144
+            ],
+            "group:q14": [
+              48,
+              144
+            ],
+            "group:q15": [
+              48,
+              144
+            ],
+            "group:q16": [
+              48,
+              144
+            ],
+            "invariant_pair": [
+              48,
+              120
+            ],
+            "label:inconsistent": [
+              192,
+              192
+            ],
+            "label:no": [
+              0,
+              136
+            ],
+            "label:unknown": [
+              0,
+              112
+            ],
+            "label:yes": [
+              0,
+              136
+            ],
+            "language:uk": [
+              192,
+              576
+            ],
+            "requires_both": [
+              24,
+              40
+            ],
+            "requires_current": [
+              96,
+              200
+            ],
+            "requires_second": [
+              96,
+              200
+            ],
+            "row": [
+              192,
+              576
+            ],
+            "second_changed_pair": [
+              0,
+              168
+            ],
+            "second_invariant_pair": [
+              48,
+              120
+            ]
+          },
+          "group_macro": 0.3333333333333333
+        },
+        "word_nb": {
+          "counts": {
+            "all_three_queries": [
+              51,
+              192
+            ],
+            "changed_pair": [
+              0,
+              168
+            ],
+            "domain:ethics": [
+              131,
+              288
+            ],
+            "domain:science": [
+              112,
+              288
+            ],
+            "group:q13": [
+              45,
+              144
+            ],
+            "group:q14": [
+              66,
+              144
+            ],
+            "group:q15": [
+              67,
+              144
+            ],
+            "group:q16": [
+              65,
+              144
+            ],
+            "invariant_pair": [
+              68,
+              120
+            ],
+            "label:inconsistent": [
+              84,
+              192
+            ],
+            "label:no": [
+              59,
+              136
+            ],
+            "label:unknown": [
+              47,
+              112
+            ],
+            "label:yes": [
+              53,
+              136
+            ],
+            "language:uk": [
+              243,
+              576
+            ],
+            "requires_both": [
+              0,
+              40
+            ],
+            "requires_current": [
+              71,
+              200
+            ],
+            "requires_second": [
+              80,
+              200
+            ],
+            "row": [
+              243,
+              576
+            ],
+            "second_changed_pair": [
+              12,
+              168
+            ],
+            "second_invariant_pair": [
+              53,
+              120
+            ]
+          },
+          "group_macro": 0.421875
+        }
+      }
+    }
+  },
+  "inverse_checks": 4608,
+  "normalized_new_unique": 4608,
+  "paired_word_multiset_and_byte_length_checks": 2304,
+  "prior_context": {
+    "left": 32,
+    "right": 54408,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "prior_exact": 0,
+  "prior_rows": 54408,
+  "prior_sample": {
+    "left": 64,
+    "right": 54408,
+    "word5_ge_025": 0,
+    "word5_jaccard_max": 0.0
+  },
+  "sample_rule": "all/notall, other some, direct unknown, target 0; 64 full prompts",
+  "source_files": 81,
+  "split_counts": {
+    "dev": {
+      "gold": {
+        "counts": {
+          "all_three_queries": [
+            384,
+            384
+          ],
+          "changed_pair": [
+            336,
+            336
+          ],
+          "domain:ethics": [
+            576,
+            576
+          ],
+          "domain:science": [
+            576,
+            576
+          ],
+          "group:q09": [
+            288,
+            288
+          ],
+          "group:q10": [
+            288,
+            288
+          ],
+          "group:q11": [
+            288,
+            288
+          ],
+          "group:q12": [
+            288,
+            288
+          ],
+          "invariant_pair": [
+            240,
+            240
+          ],
+          "label:inconsistent": [
+            384,
+            384
+          ],
+          "label:no": [
+            272,
+            272
+          ],
+          "label:unknown": [
+            224,
+            224
+          ],
+          "label:yes": [
+            272,
+            272
+          ],
+          "language:en": [
+            576,
+            576
+          ],
+          "language:uk": [
+            576,
+            576
+          ],
+          "requires_both": [
+            80,
+            80
+          ],
+          "requires_current": [
+            400,
+            400
+          ],
+          "requires_second": [
+            400,
+            400
+          ],
+          "row": [
+            1152,
+            1152
+          ],
+          "second_changed_pair": [
+            336,
+            336
+          ],
+          "second_invariant_pair": [
+            240,
+            240
+          ],
+          "translation_pair": [
+            576,
+            576
+          ]
+        },
+        "group_macro": 1.0
+      },
+      "groups": 4,
+      "labels": {
+        "inconsistent": 384,
+        "no": 272,
+        "unknown": 224,
+        "yes": 272
+      },
+      "rows": 1152
+    },
+    "test": {
+      "gold": {
+        "counts": {
+          "all_three_queries": [
+            384,
+            384
+          ],
+          "changed_pair": [
+            336,
+            336
+          ],
+          "domain:ethics": [
+            576,
+            576
+          ],
+          "domain:science": [
+            576,
+            576
+          ],
+          "group:q13": [
+            288,
+            288
+          ],
+          "group:q14": [
+            288,
+            288
+          ],
+          "group:q15": [
+            288,
+            288
+          ],
+          "group:q16": [
+            288,
+            288
+          ],
+          "invariant_pair": [
+            240,
+            240
+          ],
+          "label:inconsistent": [
+            384,
+            384
+          ],
+          "label:no": [
+            272,
+            272
+          ],
+          "label:unknown": [
+            224,
+            224
+          ],
+          "label:yes": [
+            272,
+            272
+          ],
+          "language:en": [
+            576,
+            576
+          ],
+          "language:uk": [
+            576,
+            576
+          ],
+          "requires_both": [
+            80,
+            80
+          ],
+          "requires_current": [
+            400,
+            400
+          ],
+          "requires_second": [
+            400,
+            400
+          ],
+          "row": [
+            1152,
+            1152
+          ],
+          "second_changed_pair": [
+            336,
+            336
+          ],
+          "second_invariant_pair": [
+            240,
+            240
+          ],
+          "translation_pair": [
+            576,
+            576
+          ]
+        },
+        "group_macro": 1.0
+      },
+      "groups": 4,
+      "labels": {
+        "inconsistent": 384,
+        "no": 272,
+        "unknown": 224,
+        "yes": 272
+      },
+      "rows": 1152
+    },
+    "train": {
+      "gold": {
+        "counts": {
+          "all_three_queries": [
+            768,
+            768
+          ],
+          "changed_pair": [
+            672,
+            672
+          ],
+          "domain:ethics": [
+            1152,
+            1152
+          ],
+          "domain:science": [
+            1152,
+            1152
+          ],
+          "group:q01": [
+            288,
+            288
+          ],
+          "group:q02": [
+            288,
+            288
+          ],
+          "group:q03": [
+            288,
+            288
+          ],
+          "group:q04": [
+            288,
+            288
+          ],
+          "group:q05": [
+            288,
+            288
+          ],
+          "group:q06": [
+            288,
+            288
+          ],
+          "group:q07": [
+            288,
+            288
+          ],
+          "group:q08": [
+            288,
+            288
+          ],
+          "invariant_pair": [
+            480,
+            480
+          ],
+          "label:inconsistent": [
+            768,
+            768
+          ],
+          "label:no": [
+            544,
+            544
+          ],
+          "label:unknown": [
+            448,
+            448
+          ],
+          "label:yes": [
+            544,
+            544
+          ],
+          "language:en": [
+            1152,
+            1152
+          ],
+          "language:uk": [
+            1152,
+            1152
+          ],
+          "requires_both": [
+            160,
+            160
+          ],
+          "requires_current": [
+            800,
+            800
+          ],
+          "requires_second": [
+            800,
+            800
+          ],
+          "row": [
+            2304,
+            2304
+          ],
+          "second_changed_pair": [
+            672,
+            672
+          ],
+          "second_invariant_pair": [
+            480,
+            480
+          ],
+          "translation_pair": [
+            1152,
+            1152
+          ]
+        },
+        "group_macro": 1.0
+      },
+      "groups": 8,
+      "labels": {
+        "inconsistent": 768,
+        "no": 544,
+        "unknown": 448,
+        "yes": 544
+      },
+      "rows": 2304
+    }
+  }
+}
