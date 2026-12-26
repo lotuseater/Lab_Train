@@ -115,3 +115,37 @@ scope is ordinary comprehension, not a standardized evaluation of broad
 language/mathematics/scientific ability. Public results may be contaminated;
 do not count variants as independent samples. No automatic admission into
 any training program, no GPU/LLM experiments or human-quality certification.
+
+## Operation and literal-answer strata (Sol review, board 3413)
+
+`operations.tsv` is a new manual story-level rubric, not learned from any
+model prediction. Each story is assigned an operation and an answer mode.
+Explicit retrieval means an answer relation is directly stated in a clause
+(e.g. the named exception or explicitly affirmed object); derived means an
+arithmetic/time computation, comparison, reference binding/ellipsis/transfer
+tracking, or pragmatic/grammatical/logical inference is necessary under the
+authored question. This is an intentionally limited, debatable rubric, not a
+psychometric distinction or independent human annotation. Even retrieval
+requires understanding the question. A derived answer may appear literally
+in the text; conversely an explicitly stated answer may need inflection.
+
+The scorer reports successes/rows and distinct groups by operation, answer
+mode, lexical literal presence (any accepted alias in context, never question)
+and their cross-tab; world-pair accuracy by operation and answer mode;
+group-macro deltas by operation and answer mode. Counts of groups for lexical
+strata can overlap. The existing aggregate scores and prediction format remain.
+Three additional regression tests passed (17/17 total). The two gzip files
+and all row IDs remain unchanged.
+
+| Split | Explicit retrieval | Derived with literal alias | Derived without literal alias |
+|---|---:|---:|---:|
+| dev | 12 rows / 1 group | 68 / 6 | 100 / 9 |
+| test | 36 rows / 3 groups | 72 / 6 | 72 / 6 |
+
+Gold-dependent literal oracle (NOT a model or a valid prompt-only shortcut)
+gets 108/180 held test, 36/36 explicit and 72/144 derived. Its derived
+group-macro difference from gold is -0.50; explicit is 0. Thus literal
+presence and semantic derivation are not equivalent, even in this bounded
+panel. Small unequal strata are descriptive only; avoid tuning on this
+public test. See updated DIAGNOSTICS.json, and use independent blind
+authored panels for final retention conclusions.
