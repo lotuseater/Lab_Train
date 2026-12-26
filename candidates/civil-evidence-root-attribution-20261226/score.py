@@ -13,7 +13,7 @@ def roots(p,n):
     m=[]
     for k,c in zip(ROOT_KEYS,COUNTS):
         v=p[k]
-        if not isinstance(v,list) or any(not isinstance(x,str) or x not in ALL_ROOTS[:n] for x in v):raise ValueError("invalid root")
+        if not isinstance(v,list) or any(not isinstance(x,str) or x not in set(ALL_ROOTS[:n]) for x in v):raise ValueError("invalid root")
         if len(v)!=len(set(v)) or len(v)!=p[c]:raise ValueError("bad cardinality")
         m.append(frozenset(v))
     if m[0]&m[1]:raise ValueError("overlapping roots")

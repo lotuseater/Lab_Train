@@ -22,7 +22,7 @@ def check(row,f):
         prefix=f"Запис {i}, код автора " if lang=="uk" else f"Record {i}, author code "
         if not line.startswith(prefix):raise ValueError("record")
         r,phrase=line[len(prefix):].split(": ",1)
-        if r not in "ABCD"[:n] or r in signed:raise ValueError("root")
+        if r not in set("ABCD"[:n]) or r in signed:raise ValueError("root")
         mapping={p:"p",neg:"n",u:"u"}
         if len(mapping)!=3 or phrase not in mapping:raise ValueError("observation")
         signed[r]=mapping[phrase]

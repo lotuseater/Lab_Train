@@ -102,3 +102,52 @@ Keep as a separate diagnostic candidate; independently blind-review
 both languages and labels before promotion. For any later training,
 measure general-language/math/logic retention on untouched held controls
 at matched budget and compare root-aware and label-only evaluation.
+
+## Optional identifier-equivariance diagnostic (board 3359)
+
+A pure consistent renaming of source codes is not an author correction:
+it must rename the correct root sets while preserving the evidence label,
+counts, report content, chronology and correction itself. The earlier
+identity-only temporal contrasts remain unchanged. The new generator
+acts only on explicit identifier slots in record headings, dependent
+relay and amendment; it never globally replaces letters (e.g. English
+article "A"). The original data files are unchanged.
+
+    python equivariance.py generate --split test --mode cycle > renamed-prompts.jsonl
+    python equivariance.py generate --split test --mode all > all-renamed-prompts.jsonl
+    python equivariance.py controls --split test --mode all
+    python equivariance.py score --split test --mode all --original original-predictions.jsonl --renamed renamed-predictions.jsonl
+
+Generated prompts contain only opaque example ID and prompt; the scorer
+reconstructs expected answers and bijections locally. Do not train on
+renamed views or count them as newly authored data. Cycle uses one
+nonidentity cyclic permutation per world. All enumerates each nonidentity
+bijection of the local 2/3/4 source codes (1/5/23 per row). The independently
+parsed transformed views were checked in all splits: 16,056 train, 8,028
+dev, 8,028 test (32,112 transformations, not independent examples).
+There are still only three held test story groups.
+
+Test exhaustive controls (synthetic, not model outputs):
+
+| Control | Label + counts correct on renamed | Equivariant pairs | Both original and renamed full exact |
+|---|---:|---:|---:|
+| Gold | 8028/8028 | 8028/8028 | 8028/8028 |
+| Retain original codes | 8028/8028 | 1260/8028 | 1260/8028 |
+| Always unknown, empty root sets | 116/8028 | 8028/8028 | 116/8028 |
+
+Of 8,028 test pairs, 6,768 change gold root identity and 1,260 preserve it.
+Stale identifiers score 0/6,768 changed-root pairs; consistent-but-wrong
+constant predictions illustrate why equivariance alone is insufficient.
+Missing root arrays/predictions receive no equivariance credit. The
+optional scorer reports exact and equivariant separately, by group and N.
+It checks full correctness, not free-text answer reconstruction. This is
+a restricted bijective-code diagnostic, not broad paraphrase robustness.
+
+Fixed a strict validation edge case: Python substring membership in the
+old scorer accidentally accepted empty or multi-letter strings such as
+"AB" as in-range source IDs. Validation now requires membership in a set
+of individual root symbols, with regressions for malformed IDs. The inverse
+parser likewise requires an individual code. 19/19 local tests passed
+(11 original plus 8 new), including roundtrip, preservation of observation
+text, exhaustive test count, missing predictions and malformed strings.
+The earlier #175 scorer uses a tuple of single root symbols and is unaffected.

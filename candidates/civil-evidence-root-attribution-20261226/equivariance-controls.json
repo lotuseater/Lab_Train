@@ -1,0 +1,455 @@
+{
+  "constant_unknown": {
+    "original": {
+      "bilingual": {
+        "both_full_exact": 6,
+        "both_label_counts": 6,
+        "total": 234
+      },
+      "by_group": {
+        "group-card": [
+          4,
+          36
+        ],
+        "photo-display": [
+          4,
+          324
+        ],
+        "water-dot": [
+          4,
+          108
+        ]
+      },
+      "by_nprimary": {
+        "2": [
+          4,
+          36
+        ],
+        "3": [
+          4,
+          108
+        ],
+        "4": [
+          4,
+          324
+        ]
+      },
+      "full_exact": 12,
+      "identity_only_changed": {
+        "both_full_exact": 0,
+        "both_label_counts": 0,
+        "total": 156
+      },
+      "label_correct": 12,
+      "label_counts_correct": 12,
+      "root_present": 468,
+      "root_set_exact": 12,
+      "total": 468,
+      "unchanged": {
+        "both_full_exact": 6,
+        "both_label_counts": 6,
+        "total": 78
+      }
+    },
+    "pairs": {
+      "all": {
+        "both_full_exact": 116,
+        "equivariant": 8028,
+        "total": 8028
+      },
+      "changed_roots": {
+        "both_full_exact": 0,
+        "equivariant": 6768,
+        "total": 6768
+      },
+      "group=group-card": {
+        "both_full_exact": 4,
+        "equivariant": 36,
+        "total": 36
+      },
+      "group=photo-display": {
+        "both_full_exact": 92,
+        "equivariant": 7452,
+        "total": 7452
+      },
+      "group=water-dot": {
+        "both_full_exact": 20,
+        "equivariant": 540,
+        "total": 540
+      },
+      "invariant_roots": {
+        "both_full_exact": 116,
+        "equivariant": 1260,
+        "total": 1260
+      },
+      "n=2": {
+        "both_full_exact": 4,
+        "equivariant": 36,
+        "total": 36
+      },
+      "n=3": {
+        "both_full_exact": 20,
+        "equivariant": 540,
+        "total": 540
+      },
+      "n=4": {
+        "both_full_exact": 92,
+        "equivariant": 7452,
+        "total": 7452
+      }
+    },
+    "renamed": {
+      "bilingual": {
+        "both_full_exact": 58,
+        "both_label_counts": 58,
+        "total": 4014
+      },
+      "by_group": {
+        "group-card": [
+          4,
+          36
+        ],
+        "photo-display": [
+          92,
+          7452
+        ],
+        "water-dot": [
+          20,
+          540
+        ]
+      },
+      "by_nprimary": {
+        "2": [
+          4,
+          36
+        ],
+        "3": [
+          20,
+          540
+        ],
+        "4": [
+          92,
+          7452
+        ]
+      },
+      "full_exact": 116,
+      "identity_only_changed": {
+        "both_full_exact": 0,
+        "both_label_counts": 0,
+        "total": 2676
+      },
+      "label_correct": 116,
+      "label_counts_correct": 116,
+      "root_present": 8028,
+      "root_set_exact": 116,
+      "total": 8028,
+      "unchanged": {
+        "both_full_exact": 58,
+        "both_label_counts": 58,
+        "total": 1338
+      }
+    }
+  },
+  "gold": {
+    "original": {
+      "bilingual": {
+        "both_full_exact": 234,
+        "both_label_counts": 234,
+        "total": 234
+      },
+      "by_group": {
+        "group-card": [
+          36,
+          36
+        ],
+        "photo-display": [
+          324,
+          324
+        ],
+        "water-dot": [
+          108,
+          108
+        ]
+      },
+      "by_nprimary": {
+        "2": [
+          36,
+          36
+        ],
+        "3": [
+          108,
+          108
+        ],
+        "4": [
+          324,
+          324
+        ]
+      },
+      "full_exact": 468,
+      "identity_only_changed": {
+        "both_full_exact": 156,
+        "both_label_counts": 156,
+        "total": 156
+      },
+      "label_correct": 468,
+      "label_counts_correct": 468,
+      "root_present": 468,
+      "root_set_exact": 468,
+      "total": 468,
+      "unchanged": {
+        "both_full_exact": 78,
+        "both_label_counts": 78,
+        "total": 78
+      }
+    },
+    "pairs": {
+      "all": {
+        "both_full_exact": 8028,
+        "equivariant": 8028,
+        "total": 8028
+      },
+      "changed_roots": {
+        "both_full_exact": 6768,
+        "equivariant": 6768,
+        "total": 6768
+      },
+      "group=group-card": {
+        "both_full_exact": 36,
+        "equivariant": 36,
+        "total": 36
+      },
+      "group=photo-display": {
+        "both_full_exact": 7452,
+        "equivariant": 7452,
+        "total": 7452
+      },
+      "group=water-dot": {
+        "both_full_exact": 540,
+        "equivariant": 540,
+        "total": 540
+      },
+      "invariant_roots": {
+        "both_full_exact": 1260,
+        "equivariant": 1260,
+        "total": 1260
+      },
+      "n=2": {
+        "both_full_exact": 36,
+        "equivariant": 36,
+        "total": 36
+      },
+      "n=3": {
+        "both_full_exact": 540,
+        "equivariant": 540,
+        "total": 540
+      },
+      "n=4": {
+        "both_full_exact": 7452,
+        "equivariant": 7452,
+        "total": 7452
+      }
+    },
+    "renamed": {
+      "bilingual": {
+        "both_full_exact": 4014,
+        "both_label_counts": 4014,
+        "total": 4014
+      },
+      "by_group": {
+        "group-card": [
+          36,
+          36
+        ],
+        "photo-display": [
+          7452,
+          7452
+        ],
+        "water-dot": [
+          540,
+          540
+        ]
+      },
+      "by_nprimary": {
+        "2": [
+          36,
+          36
+        ],
+        "3": [
+          540,
+          540
+        ],
+        "4": [
+          7452,
+          7452
+        ]
+      },
+      "full_exact": 8028,
+      "identity_only_changed": {
+        "both_full_exact": 2676,
+        "both_label_counts": 2676,
+        "total": 2676
+      },
+      "label_correct": 8028,
+      "label_counts_correct": 8028,
+      "root_present": 8028,
+      "root_set_exact": 8028,
+      "total": 8028,
+      "unchanged": {
+        "both_full_exact": 1338,
+        "both_label_counts": 1338,
+        "total": 1338
+      }
+    }
+  },
+  "stale_ids": {
+    "original": {
+      "bilingual": {
+        "both_full_exact": 234,
+        "both_label_counts": 234,
+        "total": 234
+      },
+      "by_group": {
+        "group-card": [
+          36,
+          36
+        ],
+        "photo-display": [
+          324,
+          324
+        ],
+        "water-dot": [
+          108,
+          108
+        ]
+      },
+      "by_nprimary": {
+        "2": [
+          36,
+          36
+        ],
+        "3": [
+          108,
+          108
+        ],
+        "4": [
+          324,
+          324
+        ]
+      },
+      "full_exact": 468,
+      "identity_only_changed": {
+        "both_full_exact": 156,
+        "both_label_counts": 156,
+        "total": 156
+      },
+      "label_correct": 468,
+      "label_counts_correct": 468,
+      "root_present": 468,
+      "root_set_exact": 468,
+      "total": 468,
+      "unchanged": {
+        "both_full_exact": 78,
+        "both_label_counts": 78,
+        "total": 78
+      }
+    },
+    "pairs": {
+      "all": {
+        "both_full_exact": 1260,
+        "equivariant": 1260,
+        "total": 8028
+      },
+      "changed_roots": {
+        "both_full_exact": 0,
+        "equivariant": 0,
+        "total": 6768
+      },
+      "group=group-card": {
+        "both_full_exact": 12,
+        "equivariant": 12,
+        "total": 36
+      },
+      "group=photo-display": {
+        "both_full_exact": 1116,
+        "equivariant": 1116,
+        "total": 7452
+      },
+      "group=water-dot": {
+        "both_full_exact": 132,
+        "equivariant": 132,
+        "total": 540
+      },
+      "invariant_roots": {
+        "both_full_exact": 1260,
+        "equivariant": 1260,
+        "total": 1260
+      },
+      "n=2": {
+        "both_full_exact": 12,
+        "equivariant": 12,
+        "total": 36
+      },
+      "n=3": {
+        "both_full_exact": 132,
+        "equivariant": 132,
+        "total": 540
+      },
+      "n=4": {
+        "both_full_exact": 1116,
+        "equivariant": 1116,
+        "total": 7452
+      }
+    },
+    "renamed": {
+      "bilingual": {
+        "both_full_exact": 630,
+        "both_label_counts": 4014,
+        "total": 4014
+      },
+      "by_group": {
+        "group-card": [
+          12,
+          36
+        ],
+        "photo-display": [
+          1116,
+          7452
+        ],
+        "water-dot": [
+          132,
+          540
+        ]
+      },
+      "by_nprimary": {
+        "2": [
+          12,
+          36
+        ],
+        "3": [
+          132,
+          540
+        ],
+        "4": [
+          1116,
+          7452
+        ]
+      },
+      "full_exact": 1260,
+      "identity_only_changed": {
+        "both_full_exact": 36,
+        "both_label_counts": 2676,
+        "total": 2676
+      },
+      "label_correct": 8028,
+      "label_counts_correct": 8028,
+      "root_present": 8028,
+      "root_set_exact": 1260,
+      "total": 8028,
+      "unchanged": {
+        "both_full_exact": 354,
+        "both_label_counts": 1338,
+        "total": 1338
+      }
+    }
+  }
+}
