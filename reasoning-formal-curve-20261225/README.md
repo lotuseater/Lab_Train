@@ -68,3 +68,13 @@ Made by the Lab's C++ `build_formal_wordings_bank` (main of 26 Dec): `--bank rea
 `build_formal_wordings_bank --bank reasoning-formal-20261222/data --wordings wordings.json --extra reasoning-formal-curve-20261225/w24g/gemini-extra-en.json --other reasoning-formal-curve-20261225/gluetrain-held-en.json --out w24g --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`
 
 A first reading by the writer of every rendered template (`w24g/REVIEW.md`) rewrote 36 whose grammar broke at a count of 1 ("1 more come", "a 8 in 10 chance"). Not done: an independent reader's review of the third writer's templates by slot (asked on the Lab board, row 6081), and a Ukrainian file. Small slots in the held file (`q_chance` 6, `q_logic` 11) follow from the rule: a question that must name its answer's form shares most of its words with every other.
+
+## `w72`: w24g plus the third writer's far templates, taught (added 27 December; a candidate for the curve's next point)
+
+The frozen-host curve had not flattened at 24 templates a slot (held wordings, statements right: .44, .48, .65, .72 at 3, 6, 12, 24), and the point at 48 (`w24g`) is queued. `w72` is the bank for the point after it: lessons' 24 a slot, the second writer's taught ones (`w24g/gemini-extra-en.json`) and the third writer's 399 that are far from lessons' held six (`gluetrain-extra-en.json`), 70 to 78 a slot. `w72/extra-en.json` is the two extra files joined in that order, no template given twice; the builder takes one `--extra`.
+
+`words` (bb07c688) and `held_all` (e333617a) are byte-identical to every other folder's, so a run on `w72` pairs row for row with the whole curve. `train` (b597886e), `dev`, `long`, `digits` and `shown` are its own. **No `other` yet, and `w24g/other` is not a held set for it:** the third writer is taught here. Its own held writer has to be a fourth (asked of the Lab's helper agent, board 6095).
+
+Every row passed the exact engine and the grounding check in the builder. Not done: an independent reader's review of the third writer's templates (they are an agent's, read once by their writer).
+
+`build_formal_wordings_bank --bank reasoning-formal-20261222/data --wordings wordings.json --extra reasoning-formal-curve-20261225/w72/extra-en.json --out w72 --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`
