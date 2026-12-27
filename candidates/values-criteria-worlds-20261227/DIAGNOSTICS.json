@@ -1,0 +1,386 @@
+{
+  "controls": {
+    "dev": {
+      "counters": {
+        "cartesian_adds_hypotheses": 240,
+        "empty_nf_nonempty_rf": 132,
+        "g_diff_p": 240,
+        "nf_diff_pf": 408,
+        "nf_diff_rf": 180
+      },
+      "predictions": {
+        "cartesian_both": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 480,
+          "live_correct": 480,
+          "n": 720,
+          "nf_correct": 636,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 672,
+          "rf_correct": 660,
+          "valid": 720,
+          "values_joint": 624
+        },
+        "correct_scope_cartesian_values": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 624,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 636,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 672,
+          "rf_correct": 660,
+          "valid": 720,
+          "values_joint": 624
+        },
+        "first_hypothesis": {
+          "false_necessary_frontier": 314,
+          "g_correct": 560,
+          "joint": 264,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 406,
+          "non_guaranteed_rf": 136,
+          "p_correct": 592,
+          "pf_correct": 446,
+          "rf_correct": 434,
+          "valid": 720,
+          "values_joint": 264
+        },
+        "gold": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 720,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 720,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 720
+        },
+        "necessary_frontier_as_robust": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 540,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 720,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 540,
+          "valid": 720,
+          "values_joint": 540
+        },
+        "possible_eligibility_as_guaranteed": {
+          "false_necessary_frontier": 0,
+          "g_correct": 480,
+          "joint": 480,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 720,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 480
+        },
+        "possible_frontier_as_necessary": {
+          "false_necessary_frontier": 408,
+          "g_correct": 720,
+          "joint": 312,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 312,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 312
+        },
+        "robust_frontier_as_necessary": {
+          "false_necessary_frontier": 180,
+          "g_correct": 720,
+          "joint": 540,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 540,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 540
+        }
+      }
+    },
+    "test": {
+      "counters": {
+        "cartesian_adds_hypotheses": 240,
+        "empty_nf_nonempty_rf": 132,
+        "g_diff_p": 240,
+        "nf_diff_pf": 408,
+        "nf_diff_rf": 180
+      },
+      "predictions": {
+        "cartesian_both": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 480,
+          "live_correct": 480,
+          "n": 720,
+          "nf_correct": 636,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 672,
+          "rf_correct": 660,
+          "valid": 720,
+          "values_joint": 624
+        },
+        "correct_scope_cartesian_values": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 624,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 636,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 672,
+          "rf_correct": 660,
+          "valid": 720,
+          "values_joint": 624
+        },
+        "first_hypothesis": {
+          "false_necessary_frontier": 278,
+          "g_correct": 552,
+          "joint": 264,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 442,
+          "non_guaranteed_rf": 128,
+          "p_correct": 600,
+          "pf_correct": 410,
+          "rf_correct": 458,
+          "valid": 720,
+          "values_joint": 264
+        },
+        "gold": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 720,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 720,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 720
+        },
+        "necessary_frontier_as_robust": {
+          "false_necessary_frontier": 0,
+          "g_correct": 720,
+          "joint": 540,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 720,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 540,
+          "valid": 720,
+          "values_joint": 540
+        },
+        "possible_eligibility_as_guaranteed": {
+          "false_necessary_frontier": 0,
+          "g_correct": 480,
+          "joint": 480,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 720,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 480
+        },
+        "possible_frontier_as_necessary": {
+          "false_necessary_frontier": 408,
+          "g_correct": 720,
+          "joint": 312,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 312,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 312
+        },
+        "robust_frontier_as_necessary": {
+          "false_necessary_frontier": 180,
+          "g_correct": 720,
+          "joint": 540,
+          "live_correct": 720,
+          "n": 720,
+          "nf_correct": 540,
+          "non_guaranteed_rf": 0,
+          "p_correct": 720,
+          "pf_correct": 720,
+          "rf_correct": 720,
+          "valid": 720,
+          "values_joint": 540
+        }
+      }
+    }
+  },
+  "kind": "deterministic synthetic; no learned predictions",
+  "labels": {
+    "dev": {
+      "g": {
+        "-": 168,
+        "A": 62,
+        "AB": 396,
+        "B": 94
+      },
+      "nf": {
+        "-": 300,
+        "A": 124,
+        "AB": 120,
+        "B": 176
+      },
+      "p": {
+        "-": 24,
+        "A": 22,
+        "AB": 588,
+        "B": 86
+      },
+      "pf": {
+        "-": 24,
+        "A": 62,
+        "AB": 456,
+        "B": 178
+      },
+      "rf": {
+        "-": 168,
+        "A": 124,
+        "AB": 252,
+        "B": 176
+      }
+    },
+    "test": {
+      "g": {
+        "-": 168,
+        "A": 40,
+        "AB": 396,
+        "B": 116
+      },
+      "nf": {
+        "-": 300,
+        "A": 124,
+        "AB": 120,
+        "B": 176
+      },
+      "p": {
+        "-": 24,
+        "A": 56,
+        "AB": 588,
+        "B": 52
+      },
+      "pf": {
+        "-": 24,
+        "A": 98,
+        "AB": 456,
+        "B": 142
+      },
+      "rf": {
+        "-": 168,
+        "A": 112,
+        "AB": 252,
+        "B": 188
+      }
+    }
+  },
+  "overlap": {
+    "exact": 0,
+    "files": 169,
+    "new": 1440,
+    "new_unique": 1440,
+    "pairs_ge_025": 0,
+    "prior_prompts": 191160,
+    "word5_max_jaccard": 0.02510460251046025
+  },
+  "surface": {
+    "dev": {
+      "cluster_sizes": {
+        "6": 88,
+        "12": 16
+      },
+      "diagonal_pairs": {
+        "g": 0,
+        "joint": 120,
+        "live": 120,
+        "n": 120,
+        "nf": 48,
+        "p": 0,
+        "pf": 36,
+        "rf": 36,
+        "values": 60
+      },
+      "exact_bow_ceiling": {
+        "g": 628,
+        "joint": 110,
+        "live": 120,
+        "nf": 504,
+        "p": 648,
+        "pf": 588,
+        "rf": 546,
+        "values": 400
+      },
+      "n": 720,
+      "word_multiset_clusters": 104
+    },
+    "test": {
+      "cluster_sizes": {
+        "6": 88,
+        "12": 16
+      },
+      "diagonal_pairs": {
+        "g": 0,
+        "joint": 120,
+        "live": 120,
+        "n": 120,
+        "nf": 48,
+        "p": 0,
+        "pf": 36,
+        "rf": 36,
+        "values": 60
+      },
+      "exact_bow_ceiling": {
+        "g": 628,
+        "joint": 114,
+        "live": 120,
+        "nf": 504,
+        "p": 648,
+        "pf": 588,
+        "rf": 546,
+        "values": 400
+      },
+      "n": 720,
+      "word_multiset_clusters": 104
+    }
+  }
+}
