@@ -55,3 +55,16 @@ What was left out of the second writer's 24 a slot (`w24g/gemini-extra-en.json` 
 `words` (bb07c688) and `held_all` (e333617a) are byte-identical to every other folder's, so a run on `w24g` pairs row for row with runs on `w3`...`w24`, `w12c` and with formal-v1's stage C rows read on a w-bank. `other` is not written: the second writer's templates are taught here, so they are no held set for this folder. `REVIEW.md` renders every template with one problem's values.
 
 Made by the Lab's C++ `build_formal_wordings_bank` (main of 26 Dec): `--bank reasoning-formal-20261222/data --wordings wordings.json --extra w24g/gemini-extra-en.json --out w24g --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`. The same command without `--extra`, with `--other`, gives `w24` byte for byte (checked: all seven files). Rows: train 20,000, shown 8, dev, long, words 256, digits 85, held_all 768.
+
+## A third writer, and `w24g/other`: a held set for systems taught on `w24g` (added 27 December)
+
+`w24g` teaches both earlier writers, so it had no second held set. `wordings-gluetrain-en.json` (writer `agent:gluetrain`, the Lab's integration agent; English) holds 30 new templates for each of the 14 slots, 420 in all; none repeats a template of lessons' file or of the second writer's (compared without case and punctuation). Two files are cut from it by the rule `w24g/gemini-extra-en.json` uses (token Jaccard >= .70, placeholders as tokens):
+
+- `gluetrain-held-en.json`: the 275 templates that are not near any taught template of `w24g` (lessons' 24 a slot and the second writer's taught ones); 6 (`q_chance`) to 27 a slot. The 145 dropped are listed in the file with the template each is near. This is the held writer of `w24g/other.jsonl.gz`.
+- `gluetrain-extra-en.json`: the 395 templates that are not near one of lessons' six held templates of the slot, for a later bank that teaches a third writer (72 a slot); the 25 dropped are listed. No bank teaches them yet, and a bank that does must not be read on `w24g/other`.
+
+`w24g/other.jsonl.gz` (768 rows, sha256 `6ef16d9ae1b43ecdf5f27e136a11ede6e8e3242a72ca0f82baa87d434a333ca3`): the problems of dev, words and long, none trained on, told in the 275 held-use templates. Every other file of `w24g` is byte for byte what it was (`train` 98947e14, `words` bb07c688, `held_all` e333617a): the builder was run again with `--other`, so `WORDINGS.json` gains its `other` entry and `REVIEW.md` the third writer's templates rendered by slot. Every row is checked by the Lab's exact engine and grounded, as for the other folders.
+
+`build_formal_wordings_bank --bank reasoning-formal-20261222/data --wordings wordings.json --extra reasoning-formal-curve-20261225/w24g/gemini-extra-en.json --other reasoning-formal-curve-20261225/gluetrain-held-en.json --out w24g --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`
+
+Not done: a reader's review of the third writer's templates by slot (asked on the Lab board, row 6081), and a Ukrainian file. Small slots in the held file (`q_chance` 6, `q_logic` 11) follow from the rule: a question that must name its answer's form shares most of its words with every other.
