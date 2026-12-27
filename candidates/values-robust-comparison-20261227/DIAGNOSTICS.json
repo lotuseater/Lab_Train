@@ -1,0 +1,266 @@
+{
+  "controls": {
+    "dev": {
+      "equality_only": {
+        "a_correct": 480,
+        "b_correct": 480,
+        "forced_single_in_I": 0,
+        "frontier_correct": 456,
+        "joint": 456,
+        "n": 504,
+        "non_guaranteed_in_frontier": 48,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 528,
+        "worlds": 576
+      },
+      "gold": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 0,
+        "frontier_correct": 504,
+        "joint": 504,
+        "n": 504,
+        "non_guaranteed_in_frontier": 0,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 576,
+        "worlds": 576
+      },
+      "marginals_not_joint": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 24,
+        "frontier_correct": 480,
+        "joint": 480,
+        "n": 504,
+        "non_guaranteed_in_frontier": 0,
+        "r_correct": 480,
+        "valid": 504,
+        "world_joint": 528,
+        "worlds": 576
+      },
+      "sometimes_as_guaranteed": {
+        "a_correct": 408,
+        "b_correct": 408,
+        "forced_single_in_I": 0,
+        "frontier_correct": 360,
+        "joint": 360,
+        "n": 504,
+        "non_guaranteed_in_frontier": 144,
+        "r_correct": 408,
+        "valid": 504,
+        "world_joint": 432,
+        "worlds": 576
+      },
+      "sum_after_guarantee": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 120,
+        "frontier_correct": 384,
+        "joint": 384,
+        "n": 504,
+        "non_guaranteed_in_frontier": 0,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 432,
+        "worlds": 576
+      },
+      "sum_unconstrained": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 120,
+        "frontier_correct": 144,
+        "joint": 144,
+        "n": 504,
+        "non_guaranteed_in_frontier": 240,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 192,
+        "worlds": 576
+      }
+    },
+    "test": {
+      "equality_only": {
+        "a_correct": 480,
+        "b_correct": 480,
+        "forced_single_in_I": 0,
+        "frontier_correct": 456,
+        "joint": 456,
+        "n": 504,
+        "non_guaranteed_in_frontier": 48,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 528,
+        "worlds": 576
+      },
+      "gold": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 0,
+        "frontier_correct": 504,
+        "joint": 504,
+        "n": 504,
+        "non_guaranteed_in_frontier": 0,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 576,
+        "worlds": 576
+      },
+      "marginals_not_joint": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 24,
+        "frontier_correct": 480,
+        "joint": 480,
+        "n": 504,
+        "non_guaranteed_in_frontier": 0,
+        "r_correct": 480,
+        "valid": 504,
+        "world_joint": 528,
+        "worlds": 576
+      },
+      "sometimes_as_guaranteed": {
+        "a_correct": 408,
+        "b_correct": 408,
+        "forced_single_in_I": 0,
+        "frontier_correct": 360,
+        "joint": 360,
+        "n": 504,
+        "non_guaranteed_in_frontier": 144,
+        "r_correct": 408,
+        "valid": 504,
+        "world_joint": 432,
+        "worlds": 576
+      },
+      "sum_after_guarantee": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 120,
+        "frontier_correct": 384,
+        "joint": 384,
+        "n": 504,
+        "non_guaranteed_in_frontier": 0,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 432,
+        "worlds": 576
+      },
+      "sum_unconstrained": {
+        "a_correct": 504,
+        "b_correct": 504,
+        "forced_single_in_I": 120,
+        "frontier_correct": 144,
+        "joint": 144,
+        "n": 504,
+        "non_guaranteed_in_frontier": 240,
+        "r_correct": 504,
+        "valid": 504,
+        "world_joint": 192,
+        "worlds": 576
+      }
+    }
+  },
+  "coupled_pairs": {
+    "dev": {
+      "changed_frontier": 24,
+      "changed_relation": 24,
+      "same_word_multiset": 24,
+      "unique_pairs": 24
+    },
+    "test": {
+      "changed_frontier": 24,
+      "changed_relation": 24,
+      "same_word_multiset": 24,
+      "unique_pairs": 24
+    }
+  },
+  "kind": "deterministic synthetic, no model",
+  "labels": {
+    "dev": {
+      "a": {
+        "G": 312,
+        "M": 96,
+        "N": 96
+      },
+      "b": {
+        "G": 312,
+        "M": 96,
+        "N": 96
+      },
+      "frontier": {
+        "-": 144,
+        "A": 84,
+        "AB": 192,
+        "B": 84
+      },
+      "r": {
+        "A": 36,
+        "B": 36,
+        "E": 24,
+        "I": 168,
+        "X": 240
+      }
+    },
+    "test": {
+      "a": {
+        "G": 312,
+        "M": 96,
+        "N": 96
+      },
+      "b": {
+        "G": 312,
+        "M": 96,
+        "N": 96
+      },
+      "frontier": {
+        "-": 144,
+        "A": 84,
+        "AB": 192,
+        "B": 84
+      },
+      "r": {
+        "A": 36,
+        "B": 36,
+        "E": 24,
+        "I": 168,
+        "X": 240
+      }
+    }
+  },
+  "overlap": {
+    "exact": 0,
+    "files": 165,
+    "new": 1008,
+    "new_unique": 1008,
+    "pairs_ge_025": 0,
+    "prior_prompts": 188424,
+    "word5_max_jaccard": 0.00881057268722467
+  },
+  "surface": {
+    "a": {
+      "char_correct": 141,
+      "majority_correct": 312,
+      "n": 504,
+      "word_correct": 396
+    },
+    "b": {
+      "char_correct": 132,
+      "majority_correct": 312,
+      "n": 504,
+      "word_correct": 396
+    },
+    "frontier": {
+      "char_correct": 144,
+      "majority_correct": 192,
+      "n": 504,
+      "word_correct": 360
+    },
+    "r": {
+      "char_correct": 240,
+      "majority_correct": 240,
+      "n": 504,
+      "word_correct": 408
+    }
+  }
+}
