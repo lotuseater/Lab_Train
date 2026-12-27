@@ -1,13 +1,19 @@
 {
- "bank": "/tmp/vp/ltclone/reasoning-formal-20261222/data",
+ "bank": "reasoning-formal-20261222/data",
  "digits": 1000,
  "extra": {
-  "file": "gemini-extra-en.json",
+  "file": "reasoning-formal-curve-20261225/w24g/gemini-extra-en.json",
   "writer": "model:gemini-4-neon"
  },
  "held": 6,
  "language": "en",
+ "other": {
+  "excluded": {},
+  "file": "reasoning-formal-curve-20261225/gluetrain-held-en.json",
+  "writer": "agent:gluetrain"
+ },
  "polarity_flags": {
+  "agent:gluetrain": [],
   "deepseek-v4.1-flash": [
    [
     "r_fact",
@@ -44,6 +50,7 @@
   "digits": 85,
   "held_all": 768,
   "long": 256,
+  "other": 768,
   "shown": 8,
   "train": 20000,
   "words": 256
