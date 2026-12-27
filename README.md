@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Book rows, first inventory · 27 December 2026
+
+[Continuation rows from the owner's books](candidates/books-rows-20261227/README.md): a manifest of 42 text files
+(31,409 rows if all were used) and, as text, only the six works free to copy (2,223 train and 116 held rows, English).
+A candidate: raw extraction, wired into no experiment.
+
 ## Ethics formaliser bank · 25 December 2026
 
 [Ethics situations as rule-made sentences with their formal records](reasoning-ethics-text-20261225/README.md):
