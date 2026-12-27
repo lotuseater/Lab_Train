@@ -810,7 +810,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 5 [mixed] Among the naive people we do not find Pavel.
 - 6 [mixed] Pavel is not naive, plain and simple.
 - 7 [mixed] The word naive does not fit Pavel.
-- 8 [mixed] Pavel is not to be described as naive.
+- 8 [mixed] Naive is an incorrect description of Pavel.  **FLAG: polarity**
 - 9 [mixed] We can take it that Pavel is not naive.
 - 10 [mixed] Being naive is not true of Pavel.
 - 11 [mixed] Pavel cannot be called naive.
@@ -1035,7 +1035,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 12 [mixed] Subtract 3 from what Tilda has.
 - 13 [mixed] Soon Tilda has lost 3.
 - 14 [mixed] The pile of Tilda gets 3 smaller.
-- 15 [mixed] Tilda leaves 3 of them behind for good.
+- 15 [mixed] After that, Tilda has 3 fewer of them.
 - 16 [mixed] A hole in the bag costs Tilda 3 of them.
 - 17 [mixed] Tilda forgets 3 of them somewhere.
 - 18 [mixed] Tilda gets rid of 3 of them.

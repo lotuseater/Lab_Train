@@ -165,7 +165,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} is not to be described as {trait}."
+    "text": "{trait} is an incorrect description of {who}."
    },
    {
     "axis": "mixed",
@@ -1489,7 +1489,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} leaves {n} of them behind for good."
+    "text": "After that, {who} has {n} fewer of them."
    },
    {
     "axis": "mixed",
