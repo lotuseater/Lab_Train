@@ -937,11 +937,10 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 5 [mixed] The odds that the piglet is awake stand at 8 of 10 cases.
 - 6 [mixed] As a base rate, the piglet is awake in 8 of 10 cases.
 - 7 [mixed] With nothing else known, the piglet is awake in 8 of the 10 cases.
-- 8 [mixed] There are 8 cases in 10 where the piglet is awake.
-- 9 [mixed] Observe the piglet in 10 cases and it is awake in 8 of them.
-- 10 [mixed] Look at 10 cases and the piglet will be awake in 8.
-- 11 [mixed] The piglet has a 8 in 10 chance of being awake.
-- 12 [mixed] In the long run the piglet is awake in 8 cases per 10.
+- 8 [mixed] Observe the piglet in 10 cases and it is awake in 8 of them.
+- 9 [mixed] Look at 10 cases and the piglet will be awake in 8.
+- 10 [mixed] The piglet has a chance of 8 in 10 of being awake.
+- 11 [mixed] In the long run the piglet is awake in 8 cases per 10.
 
 ### ch_rule {"k":6,"on":"awake","state":"asleep","x":"the goat","y":"the dove"}
 
@@ -953,13 +952,12 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 5 [mixed] 6 in 10: that is how often the goat is awake while the dove is asleep.
 - 6 [mixed] Knowing that the dove is asleep, count the goat as awake in 6 of 10 cases.
 - 7 [mixed] Assuming the dove is asleep, the odds that the goat is awake stand at 6 of 10 cases.
-- 8 [mixed] There are 6 cases in 10 where the goat is awake, counting only those with the dove asleep.
-- 9 [mixed] Restricted to the dove asleep, 6 cases of 10 show the goat awake.
-- 10 [mixed] Look only at cases with the dove asleep: the goat will be awake in 6 of 10.
-- 11 [mixed] The goat has a 6 in 10 chance of being awake when the dove is found asleep.
-- 12 [mixed] For 10 cases in which the dove is asleep, the number with the goat awake is 6.
-- 13 [mixed] On seeing the dove asleep, put the goat at awake in 6 of every 10 cases.
-- 14 [mixed] In the event of the dove being asleep, the goat sits awake in 6 of 10 cases.
+- 8 [mixed] Counting only cases with the dove asleep, the number in 10 where the goat is awake is 6.
+- 9 [mixed] Look only at cases with the dove asleep: the goat will be awake in 6 of 10.
+- 10 [mixed] The goat has a chance of 6 in 10 of being awake when the dove is found asleep.
+- 11 [mixed] For 10 cases in which the dove is asleep, the number with the goat awake is 6.
+- 12 [mixed] On seeing the dove asleep, put the goat at awake in 6 of every 10 cases.
+- 13 [mixed] In the event of the dove being asleep, the goat sits awake in 6 of 10 cases.
 
 ### q_chance {"on":"awake","x":"the goat"}
 
@@ -995,79 +993,80 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 
 ### c_find {"n":1,"who":"Zofia"}
 
-- 0 [mixed] Then 1 more turn up for Zofia.
+- 0 [mixed] Then Zofia comes by 1 more.
 - 1 [mixed] Zofia gets 1 extra.
-- 2 [mixed] 1 more come into the hands of Zofia.
+- 2 [mixed] Zofia takes in 1 more.
 - 3 [mixed] Zofia adds 1 to the pile.
 - 4 [mixed] Luck brings Zofia 1 more of them.
 - 5 [mixed] Zofia discovers 1 more.
 - 6 [mixed] The count of Zofia goes up by 1.
 - 7 [mixed] Zofia now has 1 more than before.
-- 8 [mixed] Zofia stumbles on 1 more of them.
-- 9 [mixed] Later Zofia obtains 1 more.
-- 10 [mixed] Zofia is lucky and finds 1 more of them.
-- 11 [mixed] For Zofia, 1 more appear.
-- 12 [mixed] Zofia spots 1 more and keeps them.
-- 13 [mixed] An extra 1 end up with Zofia.
-- 14 [mixed] Zofia gathers 1 additional ones.
-- 15 [mixed] Add 1 to what Zofia has.
-- 16 [mixed] Zofia acquires 1 more.
-- 17 [mixed] Soon Zofia is up by 1.
-- 18 [mixed] 1 new ones join the pile of Zofia.
-- 19 [mixed] Zofia turns up 1 more of them.
-- 20 [mixed] What Zofia has grows by 1.
-- 21 [mixed] Zofia happens upon 1 further ones.
-- 22 [mixed] By chance 1 more land with Zofia.
-- 23 [mixed] Zofia increases the pile by 1.
-- 24 [mixed] Plus 1 for Zofia.
+- 8 [mixed] Another 1: found by Zofia.
+- 9 [mixed] Zofia stumbles on 1 more of them.
+- 10 [mixed] Later Zofia obtains 1 more.
+- 11 [mixed] Zofia is lucky and finds 1 more of them.
+- 12 [mixed] For Zofia, the find is 1 more.
+- 13 [mixed] Zofia spots 1 more and keeps the find.
+- 14 [mixed] Zofia ends up with an extra 1.
+- 15 [mixed] Zofia gathers an additional 1.
+- 16 [mixed] Add 1 to what Zofia has.
+- 17 [mixed] Zofia acquires 1 more.
+- 18 [mixed] Soon Zofia is up by 1.
+- 19 [mixed] The pile of Zofia gets 1 bigger.
+- 20 [mixed] Zofia turns up 1 more of them.
+- 21 [mixed] What Zofia has grows by 1.
+- 22 [mixed] Zofia happens upon a further 1.
+- 23 [mixed] By chance Zofia lands 1 more.
+- 24 [mixed] Zofia increases the pile by 1.
+- 25 [mixed] Plus 1 for Zofia.
 
 ### c_lose {"n":3,"who":"Tilda"}
 
-- 0 [mixed] Tilda drops 3 of them and they are gone.
-- 1 [mixed] Then Tilda finds that 3 of them are missing.
+- 0 [mixed] Tilda drops 3 of them for good.
+- 1 [mixed] Then Tilda finds 3 of them missing.
 - 2 [mixed] Tilda misplaces 3 of them.
 - 3 [mixed] Tilda is down by 3.
-- 4 [mixed] After that, 3 of them slip away from Tilda.
-- 5 [mixed] 3 of them vanish from the hands of Tilda.
-- 6 [mixed] Tilda takes 3 off the pile and throws them away.
-- 7 [mixed] Bad luck costs Tilda 3 of them.
-- 8 [mixed] The count of Tilda goes down by 3.
-- 9 [mixed] Tilda now has 3 fewer than before.
-- 10 [mixed] Tilda wastes 3 of them.
-- 11 [mixed] For Tilda, 3 of them disappear.
-- 12 [mixed] Tilda sees 3 of them roll away for good.
-- 13 [mixed] Subtract 3 from what Tilda has.
-- 14 [mixed] Soon Tilda has lost 3.
-- 15 [mixed] 3 leave the pile of Tilda and do not come back.
-- 16 [mixed] Tilda ruins 3 of them.
-- 17 [mixed] A hole in the bag costs Tilda 3 of them.
-- 18 [mixed] Tilda forgets 3 of them somewhere.
-- 19 [mixed] Tilda gets rid of 3 of them.
-- 20 [mixed] Tilda ends up with 3 less.
-- 21 [mixed] What Tilda has shrinks by 3.
-- 22 [mixed] Tilda lets 3 of them get away.
-- 23 [mixed] By mischance 3 of them are gone from Tilda.
-- 24 [mixed] Tilda reduces the pile by 3.
-- 25 [mixed] Minus 3 for Tilda.
-- 26 [mixed] Tilda can no longer find 3 of them.
+- 4 [mixed] After that, Tilda lets 3 of them slip away.
+- 5 [mixed] Tilda watches 3 of them vanish.
+- 6 [mixed] Bad luck costs Tilda 3 of them.
+- 7 [mixed] The count of Tilda goes down by 3.
+- 8 [mixed] Tilda now has 3 fewer than before.
+- 9 [mixed] Tilda wastes 3 of them.
+- 10 [mixed] Later Tilda is short by 3.
+- 11 [mixed] Tilda sees 3 of them roll away for good.
+- 12 [mixed] Subtract 3 from what Tilda has.
+- 13 [mixed] Soon Tilda has lost 3.
+- 14 [mixed] The pile of Tilda gets 3 smaller.
+- 15 [mixed] Tilda ruins 3 of them.
+- 16 [mixed] A hole in the bag costs Tilda 3 of them.
+- 17 [mixed] Tilda forgets 3 of them somewhere.
+- 18 [mixed] Tilda gets rid of 3 of them.
+- 19 [mixed] Tilda ends up with 3 less.
+- 20 [mixed] What Tilda has shrinks by 3.
+- 21 [mixed] Tilda lets 3 of them get away.
+- 22 [mixed] By mischance Tilda is 3 poorer.
+- 23 [mixed] Tilda reduces the pile by 3.
+- 24 [mixed] Minus 3 for Tilda.
+- 25 [mixed] Tilda can no longer find 3 of them.
 
 ### c_give {"n":1,"other":"Zofia","who":"Tilda"}
 
 - 0 [mixed] Tilda lets Zofia have 1 of them.
 - 1 [mixed] Tilda makes Zofia a gift of 1 of them.
-- 2 [mixed] From the pile of Tilda, 1 go to Zofia.
-- 3 [mixed] To Zofia go 1 of the ones Tilda had.
-- 4 [mixed] Zofia takes 1 of them that Tilda gives away.
-- 5 [mixed] Tilda gives away 1 of them, and Zofia is the one who gets them.
-- 6 [mixed] What Tilda does next is give Zofia 1 of them.
-- 7 [mixed] Tilda presents Zofia with 1 of them.
-- 8 [mixed] Zofia now holds 1 of them that came from Tilda.
-- 9 [mixed] It is Zofia who ends up with 1 of them from Tilda.
-- 10 [mixed] Tilda moves 1 of them into the hands of Zofia.
-- 11 [mixed] Zofia gains 1 of them at the expense of Tilda.
-- 12 [mixed] Tilda leaves 1 of them with Zofia.
-- 13 [mixed] Tilda gives up 1 of them in favour of Zofia.
-- 14 [mixed] The next 1 of them pass out of the hands of Tilda and into those of Zofia.
+- 2 [mixed] From the pile of Tilda, Zofia is given 1.
+- 3 [mixed] A handover of 1 of them, from Tilda to Zofia.
+- 4 [mixed] Zofia is the new owner of 1 of the ones Tilda had.
+- 5 [mixed] Zofia takes 1 of them that Tilda gives away.
+- 6 [mixed] Tilda gives away 1 of them, and Zofia is the one who benefits.
+- 7 [mixed] What Tilda does next is give Zofia 1 of them.
+- 8 [mixed] Tilda presents Zofia with 1 of them.
+- 9 [mixed] Zofia now holds 1 of them that came from Tilda.
+- 10 [mixed] It is Zofia who ends up with 1 of them from Tilda.
+- 11 [mixed] Tilda moves 1 of them into the hands of Zofia.
+- 12 [mixed] Zofia gains 1 of them at the expense of Tilda.
+- 13 [mixed] Tilda leaves 1 of them with Zofia.
+- 14 [mixed] Tilda gives up 1 of them in favour of Zofia.
+- 15 [mixed] Tilda lets 1 of them pass out of hand and into the keeping of Zofia.
 
 ### q_count {"items":"books","who":"Zofia"}
 

@@ -589,10 +589,6 @@
    },
    {
     "axis": "mixed",
-    "text": "There are {k} cases in 10 where {x} is {on}."
-   },
-   {
-    "axis": "mixed",
     "text": "Observe {x} in 10 cases and it is {on} in {k} of them."
    },
    {
@@ -601,7 +597,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{x} has a {k} in 10 chance of being {on}."
+    "text": "{x} has a chance of {k} in 10 of being {on}."
    },
    {
     "axis": "mixed",
@@ -643,11 +639,7 @@
    },
    {
     "axis": "mixed",
-    "text": "There are {k} cases in 10 where {x} is {on}, counting only those with {y} {state}."
-   },
-   {
-    "axis": "mixed",
-    "text": "Restricted to {y} {state}, {k} cases of 10 show {x} {on}."
+    "text": "Counting only cases with {y} {state}, the number in 10 where {x} is {on} is {k}."
    },
    {
     "axis": "mixed",
@@ -655,7 +647,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{x} has a {k} in 10 chance of being {on} when {y} is found {state}."
+    "text": "{x} has a chance of {k} in 10 of being {on} when {y} is found {state}."
    },
    {
     "axis": "mixed",
@@ -781,7 +773,7 @@
   "c_find": [
    {
     "axis": "mixed",
-    "text": "Then {n} more turn up for {who}."
+    "text": "Then {who} comes by {n} more."
    },
    {
     "axis": "mixed",
@@ -789,7 +781,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{n} more come into the hands of {who}."
+    "text": "{who} takes in {n} more."
    },
    {
     "axis": "mixed",
@@ -813,6 +805,10 @@
    },
    {
     "axis": "mixed",
+    "text": "Another {n}: found by {who}."
+   },
+   {
+    "axis": "mixed",
     "text": "{who} stumbles on {n} more of them."
    },
    {
@@ -825,19 +821,19 @@
    },
    {
     "axis": "mixed",
-    "text": "For {who}, {n} more appear."
+    "text": "For {who}, the find is {n} more."
    },
    {
     "axis": "mixed",
-    "text": "{who} spots {n} more and keeps them."
+    "text": "{who} spots {n} more and keeps the find."
    },
    {
     "axis": "mixed",
-    "text": "An extra {n} end up with {who}."
+    "text": "{who} ends up with an extra {n}."
    },
    {
     "axis": "mixed",
-    "text": "{who} gathers {n} additional ones."
+    "text": "{who} gathers an additional {n}."
    },
    {
     "axis": "mixed",
@@ -853,7 +849,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{n} new ones join the pile of {who}."
+    "text": "The pile of {who} gets {n} bigger."
    },
    {
     "axis": "mixed",
@@ -865,11 +861,11 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} happens upon {n} further ones."
+    "text": "{who} happens upon a further {n}."
    },
    {
     "axis": "mixed",
-    "text": "By chance {n} more land with {who}."
+    "text": "By chance {who} lands {n} more."
    },
    {
     "axis": "mixed",
@@ -883,11 +879,11 @@
   "c_lose": [
    {
     "axis": "mixed",
-    "text": "{who} drops {n} of them and they are gone."
+    "text": "{who} drops {n} of them for good."
    },
    {
     "axis": "mixed",
-    "text": "Then {who} finds that {n} of them are missing."
+    "text": "Then {who} finds {n} of them missing."
    },
    {
     "axis": "mixed",
@@ -899,15 +895,11 @@
    },
    {
     "axis": "mixed",
-    "text": "After that, {n} of them slip away from {who}."
+    "text": "After that, {who} lets {n} of them slip away."
    },
    {
     "axis": "mixed",
-    "text": "{n} of them vanish from the hands of {who}."
-   },
-   {
-    "axis": "mixed",
-    "text": "{who} takes {n} off the pile and throws them away."
+    "text": "{who} watches {n} of them vanish."
    },
    {
     "axis": "mixed",
@@ -927,7 +919,7 @@
    },
    {
     "axis": "mixed",
-    "text": "For {who}, {n} of them disappear."
+    "text": "Later {who} is short by {n}."
    },
    {
     "axis": "mixed",
@@ -943,7 +935,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{n} leave the pile of {who} and do not come back."
+    "text": "The pile of {who} gets {n} smaller."
    },
    {
     "axis": "mixed",
@@ -975,7 +967,7 @@
    },
    {
     "axis": "mixed",
-    "text": "By mischance {n} of them are gone from {who}."
+    "text": "By mischance {who} is {n} poorer."
    },
    {
     "axis": "mixed",
@@ -1001,11 +993,15 @@
    },
    {
     "axis": "mixed",
-    "text": "From the pile of {who}, {n} go to {other}."
+    "text": "From the pile of {who}, {other} is given {n}."
    },
    {
     "axis": "mixed",
-    "text": "To {other} go {n} of the ones {who} had."
+    "text": "A handover of {n} of them, from {who} to {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{other} is the new owner of {n} of the ones {who} had."
    },
    {
     "axis": "mixed",
@@ -1013,7 +1009,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} gives away {n} of them, and {other} is the one who gets them."
+    "text": "{who} gives away {n} of them, and {other} is the one who benefits."
    },
    {
     "axis": "mixed",
@@ -1049,7 +1045,7 @@
    },
    {
     "axis": "mixed",
-    "text": "The next {n} of them pass out of the hands of {who} and into those of {other}."
+    "text": "{who} lets {n} of them pass out of hand and into the keeping of {other}."
    }
   ],
   "q_count": [
@@ -1493,9 +1489,9 @@
   {
    "slot": "ch_base",
    "index": 10,
-   "text": "Of every 10 cases, {k} have {x} {on}.",
-   "near": "{k} of the 10 cases have {x} {on}.",
-   "jaccard": 0.78
+   "text": "Of every 10 cases, {x} is {on} in {k}.",
+   "near": "{x} is {on} in {k} of 10 cases.",
+   "jaccard": 0.89
   },
   {
    "slot": "ch_base",
@@ -1517,6 +1513,13 @@
    "text": "To start with, {x} is {on} in {k} cases of 10.",
    "near": "{x} is {on} in {k} of 10 cases.",
    "jaccard": 0.73
+  },
+  {
+   "slot": "ch_base",
+   "index": 18,
+   "text": "The number of cases in 10 where {x} is {on} is {k}.",
+   "near": "The tally is {x} {on} in {k} of 10 cases.",
+   "jaccard": 0.75
   },
   {
    "slot": "ch_base",
@@ -1549,9 +1552,9 @@
   {
    "slot": "ch_base",
    "index": 24,
-   "text": "Generally, {k} cases of 10 show {x} {on}.",
-   "near": "{k} of every 10 cases show {x} {on}.",
-   "jaccard": 0.78
+   "text": "Generally, {x} shows {on} in {k} of 10 cases.",
+   "near": "{x} is {on} in {k} of 10 cases.",
+   "jaccard": 0.7
   },
   {
    "slot": "ch_base",
@@ -1612,9 +1615,9 @@
   {
    "slot": "ch_rule",
    "index": 7,
-   "text": "Out of 10 cases with {y} {state}, {k} have {x} {on}.",
-   "near": "With {y} {state}, out of ten cases in total, {k} have {x} {on}.",
-   "jaccard": 0.71
+   "text": "Out of 10 cases with {y} {state}, {x} is {on} in {k}.",
+   "near": "With {y} {state}, {x} is {on} in {k} of 10 cases.",
+   "jaccard": 0.92
   },
   {
    "slot": "ch_rule",
@@ -1671,6 +1674,13 @@
    "text": "Where {y} is {state}, {x} is {on} in {k} of 10 cases.",
    "near": "In {k} of 10 cases where {y} is {state}, {x} is {on}.",
    "jaccard": 1.0
+  },
+  {
+   "slot": "ch_rule",
+   "index": 24,
+   "text": "Restricted to {y} {state}, {x} shows {on} in {k} of 10 cases.",
+   "near": "With {y} {state} fixed, {x} shows {on} in {k} of 10 cases.",
+   "jaccard": 0.71
   },
   {
    "slot": "q_chance",
@@ -1933,13 +1943,6 @@
   },
   {
    "slot": "c_find",
-   "index": 11,
-   "text": "Another {n} are found by {who}.",
-   "near": "{n} more are found by {who}.",
-   "jaccard": 0.71
-  },
-  {
-   "slot": "c_find",
    "index": 29,
    "text": "{who} ends up finding {n} more.",
    "near": "{who} ends up with {n} more.",
@@ -1947,16 +1950,23 @@
   },
   {
    "slot": "c_lose",
-   "index": 10,
-   "text": "{n} of them are lost by {who}.",
-   "near": "Then {n} of them are lost by {who}.",
-   "jaccard": 0.88
+   "index": 6,
+   "text": "{who} throws {n} of them away.",
+   "near": "{who} throws away {n} of them.",
+   "jaccard": 1.0
   },
   {
    "slot": "c_lose",
-   "index": 12,
-   "text": "Later {n} of them are gone from {who}.",
-   "near": "{n} of them are gone from what {who} holds.",
+   "index": 10,
+   "text": "Lost by {who}: {n} of them.",
+   "near": "Then {n} of them are lost by {who}.",
+   "jaccard": 0.75
+  },
+  {
+   "slot": "c_lose",
+   "index": 13,
+   "text": "For {who}, the loss is {n} of them.",
+   "near": "There is a loss of {n} of them for {who}.",
    "jaccard": 0.7
   },
   {
@@ -1982,13 +1992,6 @@
   },
   {
    "slot": "c_give",
-   "index": 5,
-   "text": "{n} of them change hands, from {who} to {other}.",
-   "near": "{who} hands over {n} of them to {other}.",
-   "jaccard": 0.7
-  },
-  {
-   "slot": "c_give",
    "index": 6,
    "text": "{who} sends {n} of them over to {other}.",
    "near": "{who} turns {n} of them over to {other}.",
@@ -2004,7 +2007,7 @@
   {
    "slot": "c_give",
    "index": 8,
-   "text": "{who} offers {n} of them to {other}, who takes them.",
+   "text": "{who} offers {n} of them to {other}, who accepts.",
    "near": "Next, {who} offers {n} of them to {other}.",
    "jaccard": 0.7
   },
@@ -2018,9 +2021,9 @@
   {
    "slot": "c_give",
    "index": 15,
-   "text": "{n} of them are given by {who} to {other}.",
+   "text": "Given by {who} to {other}: {n} of them.",
    "near": "{n} of them are given to {other} by {who}.",
-   "jaccard": 1.0
+   "jaccard": 0.89
   },
   {
    "slot": "c_give",
@@ -2067,9 +2070,9 @@
   {
    "slot": "c_give",
    "index": 27,
-   "text": "{n} of them travel from {who} to {other}.",
-   "near": "Which of them go to {other}? {n}, from {who}.",
-   "jaccard": 0.7
+   "text": "A transfer of {n} of them runs from {who} to {other}.",
+   "near": "There is a transfer of {n} of them from {who} to {other}.",
+   "jaccard": 0.75
   },
   {
    "slot": "q_count",
