@@ -33,7 +33,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} has always been {trait}."
+    "text": "{who} is {trait}, plain and simple."
    },
    {
     "axis": "mixed",
@@ -123,7 +123,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} has never been {trait}."
+    "text": "{who} is not {trait}, plain and simple."
    },
    {
     "axis": "mixed",
@@ -131,7 +131,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} never comes across as {trait}."
+    "text": "{who} is not to be described as {trait}."
    },
    {
     "axis": "mixed",
@@ -237,7 +237,7 @@
    },
    {
     "axis": "mixed",
-    "text": "Show me someone {trait} and I will show you someone {trait2}."
+    "text": "Pick anyone {trait}: that same person is {trait2}."
    },
    {
     "axis": "mixed",
@@ -339,7 +339,7 @@
    },
    {
     "axis": "mixed",
-    "text": "Show me someone {trait} and I will show you someone who is not {trait2}."
+    "text": "Pick anyone {trait}: that same person is not {trait2}."
    },
    {
     "axis": "mixed",
@@ -577,7 +577,7 @@
    },
    {
     "axis": "mixed",
-    "text": "The odds that {x} is {on} stand at {k} of 10 cases."
+    "text": "The probability that {x} is {on} stands at {k} in 10."
    },
    {
     "axis": "mixed",
@@ -611,15 +611,7 @@
    },
    {
     "axis": "mixed",
-    "text": "The chance that {x} is {on} becomes {k} in 10 as soon as {y} is {state}."
-   },
-   {
-    "axis": "mixed",
     "text": "In case {y} is {state}, {x} is {on} with a chance of {k} out of 10."
-   },
-   {
-    "axis": "mixed",
-    "text": "{y} being {state} makes {x} {on} in {k} of 10 cases."
    },
    {
     "axis": "mixed",
@@ -635,7 +627,7 @@
    },
    {
     "axis": "mixed",
-    "text": "Assuming {y} is {state}, the odds that {x} is {on} stand at {k} of 10 cases."
+    "text": "Assuming {y} is {state}, the probability that {x} is {on} stands at {k} in 10."
    },
    {
     "axis": "mixed",
@@ -939,7 +931,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} ruins {n} of them."
+    "text": "{who} leaves {n} of them behind for good."
    },
    {
     "axis": "mixed",
@@ -1621,9 +1613,23 @@
   },
   {
    "slot": "ch_rule",
+   "index": 8,
+   "text": "The chance that {x} is {on} is {k} in 10 in the cases where {y} is {state}.",
+   "near": "In {k} of the 10 cases where {y} is {state}, {x} is {on}.",
+   "jaccard": 0.79
+  },
+  {
+   "slot": "ch_rule",
    "index": 10,
    "text": "Every time {y} is {state}, {x} is {on} in {k} of 10 cases.",
    "near": "{x} is {on} in {k} of 10 cases whenever {y} is {state}.",
+   "jaccard": 0.77
+  },
+  {
+   "slot": "ch_rule",
+   "index": 11,
+   "text": "{y} being {state} goes with {x} being {on} in {k} of 10 cases.",
+   "near": "With {y} {state}, {x} is {on} in {k} of 10 cases.",
    "jaccard": 0.77
   },
   {

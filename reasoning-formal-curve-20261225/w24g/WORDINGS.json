@@ -2,14 +2,14 @@
  "bank": "reasoning-formal-20261222/data",
  "digits": 1000,
  "extra": {
-  "file": "reasoning-formal-curve-20261225/w24g/gemini-extra-en.json",
+  "file": "/home/user/lab_train/reasoning-formal-curve-20261225/w24g/gemini-extra-en.json",
   "writer": "model:gemini-4-neon"
  },
  "held": 6,
  "language": "en",
  "other": {
   "excluded": {},
-  "file": "reasoning-formal-curve-20261225/gluetrain-held-en.json",
+  "file": "/home/user/lab_train/reasoning-formal-curve-20261225/gluetrain-held-en.json",
   "writer": "agent:gluetrain"
  },
  "polarity_flags": {

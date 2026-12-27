@@ -783,7 +783,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 4 [mixed] Everybody knows Vera to be graceful.
 - 5 [mixed] The word for Vera is graceful.
 - 6 [mixed] Call Vera graceful; it is accurate.
-- 7 [mixed] Vera has always been graceful.
+- 7 [mixed] Vera is graceful, plain and simple.
 - 8 [mixed] People describe Vera as graceful, and rightly.
 - 9 [mixed] We can take it that Vera is graceful.
 - 10 [mixed] On the list of graceful people stands Vera.
@@ -808,9 +808,9 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 3 [mixed] It would be false to say that Pavel is naive.
 - 4 [mixed] Pavel isn't naive.
 - 5 [mixed] Among the naive people we do not find Pavel.
-- 6 [mixed] Pavel has never been naive.
+- 6 [mixed] Pavel is not naive, plain and simple.
 - 7 [mixed] The word naive does not fit Pavel.
-- 8 [mixed] Pavel never comes across as naive.
+- 8 [mixed] Pavel is not to be described as naive.
 - 9 [mixed] We can take it that Pavel is not naive.
 - 10 [mixed] Being naive is not true of Pavel.
 - 11 [mixed] Pavel cannot be called naive.
@@ -839,7 +839,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 4 [mixed] Patient implies polite.
 - 5 [mixed] Each person who is patient is polite also.
 - 6 [mixed] From being patient it follows that one is polite.
-- 7 [mixed] Show me someone patient and I will show you someone polite.
+- 7 [mixed] Pick anyone patient: that same person is polite.
 - 8 [mixed] The patient are all polite.
 - 9 [mixed] Polite is a mark of everyone patient.
 - 10 [mixed] Wherever someone is patient, that someone is polite.
@@ -867,7 +867,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 4 [mixed] Once someone is naive, they cannot be polite.
 - 5 [mixed] Polite is excluded for anyone naive.
 - 6 [mixed] From being naive it follows that one is not polite.
-- 7 [mixed] Show me someone naive and I will show you someone who is not polite.
+- 7 [mixed] Pick anyone naive: that same person is not polite.
 - 8 [mixed] The naive are never polite.
 - 9 [mixed] There is not one naive person who is polite.
 - 10 [mixed] Wherever someone is naive, that someone is not polite.
@@ -934,7 +934,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 2 [mixed] For the piglet, the state awake comes up in 8 of 10 cases.
 - 3 [mixed] The piglet is awake with a chance of 8 out of 10.
 - 4 [mixed] By itself, the piglet ends up awake in 8 cases out of 10.
-- 5 [mixed] The odds that the piglet is awake stand at 8 of 10 cases.
+- 5 [mixed] The probability that the piglet is awake stands at 8 in 10.
 - 6 [mixed] As a base rate, the piglet is awake in 8 of 10 cases.
 - 7 [mixed] With nothing else known, the piglet is awake in 8 of the 10 cases.
 - 8 [mixed] Observe the piglet in 10 cases and it is awake in 8 of them.
@@ -945,19 +945,17 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 ### ch_rule {"k":6,"on":"awake","state":"asleep","x":"the goat","y":"the dove"}
 
 - 0 [mixed] With the dove being asleep, we find the goat awake in 6 cases of every 10.
-- 1 [mixed] The chance that the goat is awake becomes 6 in 10 as soon as the dove is asleep.
-- 2 [mixed] In case the dove is asleep, the goat is awake with a chance of 6 out of 10.
-- 3 [mixed] The dove being asleep makes the goat awake in 6 of 10 cases.
-- 4 [mixed] Under the condition that the dove is asleep, the goat ends up awake in 6 cases out of 10.
-- 5 [mixed] 6 in 10: that is how often the goat is awake while the dove is asleep.
-- 6 [mixed] Knowing that the dove is asleep, count the goat as awake in 6 of 10 cases.
-- 7 [mixed] Assuming the dove is asleep, the odds that the goat is awake stand at 6 of 10 cases.
-- 8 [mixed] Counting only cases with the dove asleep, the number in 10 where the goat is awake is 6.
-- 9 [mixed] Look only at cases with the dove asleep: the goat will be awake in 6 of 10.
-- 10 [mixed] The goat has a chance of 6 in 10 of being awake when the dove is found asleep.
-- 11 [mixed] For 10 cases in which the dove is asleep, the number with the goat awake is 6.
-- 12 [mixed] On seeing the dove asleep, put the goat at awake in 6 of every 10 cases.
-- 13 [mixed] In the event of the dove being asleep, the goat sits awake in 6 of 10 cases.
+- 1 [mixed] In case the dove is asleep, the goat is awake with a chance of 6 out of 10.
+- 2 [mixed] Under the condition that the dove is asleep, the goat ends up awake in 6 cases out of 10.
+- 3 [mixed] 6 in 10: that is how often the goat is awake while the dove is asleep.
+- 4 [mixed] Knowing that the dove is asleep, count the goat as awake in 6 of 10 cases.
+- 5 [mixed] Assuming the dove is asleep, the probability that the goat is awake stands at 6 in 10.
+- 6 [mixed] Counting only cases with the dove asleep, the number in 10 where the goat is awake is 6.
+- 7 [mixed] Look only at cases with the dove asleep: the goat will be awake in 6 of 10.
+- 8 [mixed] The goat has a chance of 6 in 10 of being awake when the dove is found asleep.
+- 9 [mixed] For 10 cases in which the dove is asleep, the number with the goat awake is 6.
+- 10 [mixed] On seeing the dove asleep, put the goat at awake in 6 of every 10 cases.
+- 11 [mixed] In the event of the dove being asleep, the goat sits awake in 6 of 10 cases.
 
 ### q_chance {"on":"awake","x":"the goat"}
 
@@ -1037,7 +1035,7 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 12 [mixed] Subtract 3 from what Tilda has.
 - 13 [mixed] Soon Tilda has lost 3.
 - 14 [mixed] The pile of Tilda gets 3 smaller.
-- 15 [mixed] Tilda ruins 3 of them.
+- 15 [mixed] Tilda leaves 3 of them behind for good.
 - 16 [mixed] A hole in the bag costs Tilda 3 of them.
 - 17 [mixed] Tilda forgets 3 of them somewhere.
 - 18 [mixed] Tilda gets rid of 3 of them.

@@ -41,7 +41,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} has always been {trait}."
+    "text": "{who} is {trait}, plain and simple."
    },
    {
     "axis": "mixed",
@@ -157,7 +157,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} has never been {trait}."
+    "text": "{who} is not {trait}, plain and simple."
    },
    {
     "axis": "mixed",
@@ -165,7 +165,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} never comes across as {trait}."
+    "text": "{who} is not to be described as {trait}."
    },
    {
     "axis": "mixed",
@@ -297,7 +297,7 @@
    },
    {
     "axis": "mixed",
-    "text": "Show me someone {trait} and I will show you someone {trait2}."
+    "text": "Pick anyone {trait}: that same person is {trait2}."
    },
    {
     "axis": "mixed",
@@ -425,7 +425,7 @@
    },
    {
     "axis": "mixed",
-    "text": "Show me someone {trait} and I will show you someone who is not {trait2}."
+    "text": "Pick anyone {trait}: that same person is not {trait2}."
    },
    {
     "axis": "mixed",
@@ -821,7 +821,7 @@
    },
    {
     "axis": "mixed",
-    "text": "The odds that {x} is {on} stand at {k} of 10 cases."
+    "text": "The probability that {x} is {on} stands at {k} in 10."
    },
    {
     "axis": "mixed",
@@ -933,7 +933,7 @@
    },
    {
     "axis": "mixed",
-    "text": "The chance that {x} is {on} becomes {k} in 10 as soon as {y} is {state}."
+    "text": "The chance that {x} is {on} is {k} in 10 in the cases where {y} is {state}."
    },
    {
     "axis": "mixed",
@@ -945,7 +945,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{y} being {state} makes {x} {on} in {k} of 10 cases."
+    "text": "{y} being {state} goes with {x} being {on} in {k} of 10 cases."
    },
    {
     "axis": "mixed",
@@ -985,7 +985,7 @@
    },
    {
     "axis": "mixed",
-    "text": "Assuming {y} is {state}, the odds that {x} is {on} stand at {k} of 10 cases."
+    "text": "Assuming {y} is {state}, the probability that {x} is {on} stands at {k} in 10."
    },
    {
     "axis": "mixed",
@@ -1489,7 +1489,7 @@
    },
    {
     "axis": "mixed",
-    "text": "{who} ruins {n} of them."
+    "text": "{who} leaves {n} of them behind for good."
    },
    {
     "axis": "mixed",
