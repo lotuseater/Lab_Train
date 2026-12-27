@@ -22,6 +22,10 @@
     26
    ],
    [
+    "r_not",
+    58
+   ],
+   [
     "r_if",
     27
    ],
@@ -1337,7 +1341,7 @@
      "axis": "mixed",
      "extra": true,
      "index": 65,
-     "text": "{who} leaves {n} of them behind for good."
+     "text": "After that, {who} has {n} fewer of them."
     },
     {
      "axis": "mixed",
@@ -6347,7 +6351,7 @@
      "axis": "mixed",
      "extra": true,
      "index": 58,
-     "text": "{who} is not to be described as {trait}."
+     "text": "{trait} is an incorrect description of {who}."
     },
     {
      "axis": "mixed",

@@ -13,7 +13,12 @@
   "writer": "agent:gluetrain"
  },
  "polarity_flags": {
-  "agent:gluetrain": [],
+  "agent:gluetrain": [
+   [
+    "r_not",
+    8
+   ]
+  ],
   "deepseek-v4.1-flash": [
    [
     "r_fact",
