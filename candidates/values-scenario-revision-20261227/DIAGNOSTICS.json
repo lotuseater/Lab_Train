@@ -1,0 +1,320 @@
+{
+  "controls": {
+    "dev": {
+      "always_all_worlds": {
+        "a_correct": 720,
+        "b_correct": 720,
+        "frontier_correct": 684,
+        "ineligible_frontier": 0,
+        "joint": 432,
+        "live_correct": 432,
+        "n": 864,
+        "r_correct": 780,
+        "valid": 864,
+        "values_joint": 648
+      },
+      "always_declared_pair": {
+        "a_correct": 720,
+        "b_correct": 720,
+        "frontier_correct": 684,
+        "ineligible_frontier": 156,
+        "joint": 432,
+        "live_correct": 432,
+        "n": 864,
+        "r_correct": 780,
+        "valid": 864,
+        "values_joint": 648
+      },
+      "gold": {
+        "a_correct": 864,
+        "b_correct": 864,
+        "frontier_correct": 864,
+        "ineligible_frontier": 0,
+        "joint": 864,
+        "live_correct": 864,
+        "n": 864,
+        "r_correct": 864,
+        "valid": 864,
+        "values_joint": 864
+      },
+      "previous_signed": {
+        "a_correct": 576,
+        "b_correct": 576,
+        "frontier_correct": 504,
+        "ineligible_frontier": 156,
+        "joint": 0,
+        "live_correct": 0,
+        "n": 864,
+        "r_correct": 696,
+        "valid": 864,
+        "values_joint": 432
+      },
+      "right_scope_wrong_values_all": {
+        "a_correct": 720,
+        "b_correct": 720,
+        "frontier_correct": 684,
+        "ineligible_frontier": 0,
+        "joint": 648,
+        "live_correct": 864,
+        "n": 864,
+        "r_correct": 780,
+        "valid": 864,
+        "values_joint": 648
+      },
+      "right_values_stale_scope": {
+        "a_correct": 864,
+        "b_correct": 864,
+        "frontier_correct": 864,
+        "ineligible_frontier": 0,
+        "joint": 72,
+        "live_correct": 72,
+        "n": 864,
+        "r_correct": 864,
+        "valid": 864,
+        "values_joint": 864
+      },
+      "stale_archive": {
+        "a_correct": 528,
+        "b_correct": 528,
+        "frontier_correct": 538,
+        "ineligible_frontier": 196,
+        "joint": 72,
+        "live_correct": 72,
+        "n": 864,
+        "r_correct": 728,
+        "valid": 864,
+        "values_joint": 412
+      }
+    },
+    "test": {
+      "always_all_worlds": {
+        "a_correct": 720,
+        "b_correct": 720,
+        "frontier_correct": 684,
+        "ineligible_frontier": 0,
+        "joint": 432,
+        "live_correct": 432,
+        "n": 864,
+        "r_correct": 780,
+        "valid": 864,
+        "values_joint": 648
+      },
+      "always_declared_pair": {
+        "a_correct": 720,
+        "b_correct": 720,
+        "frontier_correct": 684,
+        "ineligible_frontier": 156,
+        "joint": 432,
+        "live_correct": 432,
+        "n": 864,
+        "r_correct": 780,
+        "valid": 864,
+        "values_joint": 648
+      },
+      "gold": {
+        "a_correct": 864,
+        "b_correct": 864,
+        "frontier_correct": 864,
+        "ineligible_frontier": 0,
+        "joint": 864,
+        "live_correct": 864,
+        "n": 864,
+        "r_correct": 864,
+        "valid": 864,
+        "values_joint": 864
+      },
+      "previous_signed": {
+        "a_correct": 576,
+        "b_correct": 576,
+        "frontier_correct": 504,
+        "ineligible_frontier": 156,
+        "joint": 0,
+        "live_correct": 0,
+        "n": 864,
+        "r_correct": 696,
+        "valid": 864,
+        "values_joint": 432
+      },
+      "right_scope_wrong_values_all": {
+        "a_correct": 720,
+        "b_correct": 720,
+        "frontier_correct": 684,
+        "ineligible_frontier": 0,
+        "joint": 648,
+        "live_correct": 864,
+        "n": 864,
+        "r_correct": 780,
+        "valid": 864,
+        "values_joint": 648
+      },
+      "right_values_stale_scope": {
+        "a_correct": 864,
+        "b_correct": 864,
+        "frontier_correct": 864,
+        "ineligible_frontier": 0,
+        "joint": 72,
+        "live_correct": 72,
+        "n": 864,
+        "r_correct": 864,
+        "valid": 864,
+        "values_joint": 864
+      },
+      "stale_archive": {
+        "a_correct": 528,
+        "b_correct": 486,
+        "frontier_correct": 466,
+        "ineligible_frontier": 298,
+        "joint": 72,
+        "live_correct": 72,
+        "n": 864,
+        "r_correct": 676,
+        "valid": 864,
+        "values_joint": 378
+      }
+    }
+  },
+  "kind": "synthetic exact diagnostics; no learned predictions",
+  "labels": {
+    "dev": {
+      "a": {
+        "G": 252,
+        "M": 576,
+        "N": 36
+      },
+      "b": {
+        "G": 252,
+        "M": 576,
+        "N": 36
+      },
+      "frontier": {
+        "-": 564,
+        "A": 72,
+        "AB": 156,
+        "B": 72
+      },
+      "r": {
+        "A": 24,
+        "B": 24,
+        "E": 24,
+        "I": 132,
+        "X": 660
+      }
+    },
+    "test": {
+      "a": {
+        "G": 252,
+        "M": 576,
+        "N": 36
+      },
+      "b": {
+        "G": 252,
+        "M": 576,
+        "N": 36
+      },
+      "frontier": {
+        "-": 564,
+        "A": 72,
+        "AB": 156,
+        "B": 72
+      },
+      "r": {
+        "A": 24,
+        "B": 24,
+        "E": 24,
+        "I": 132,
+        "X": 660
+      }
+    }
+  },
+  "overlap": {
+    "exact": 0,
+    "files": 167,
+    "new": 1728,
+    "new_unique": 1728,
+    "pairs_ge_025": 0,
+    "prior_prompts": 189432,
+    "word5_max_jaccard": 0.01927710843373494
+  },
+  "surface": {
+    "dev": {
+      "all": {
+        "best_possible_bow": {
+          "a": 720,
+          "b": 720,
+          "frontier": 684,
+          "joint": 432,
+          "live": 432,
+          "r": 780,
+          "values_joint": 648
+        },
+        "n": 864
+      },
+      "declaration": {
+        "best_possible_bow": {
+          "a": 288,
+          "b": 288,
+          "frontier": 264,
+          "joint": 72,
+          "live": 72,
+          "r": 348,
+          "values_joint": 228
+        },
+        "n": 432
+      },
+      "groups": 72,
+      "matched_pairs": {
+        "a": 144,
+        "b": 144,
+        "frontier": 180,
+        "joint": 432,
+        "live": 432,
+        "n": 432,
+        "r": 84,
+        "values_joint": 216
+      },
+      "size_hist": {
+        "12": 72
+      }
+    },
+    "test": {
+      "all": {
+        "best_possible_bow": {
+          "a": 720,
+          "b": 720,
+          "frontier": 684,
+          "joint": 432,
+          "live": 432,
+          "r": 780,
+          "values_joint": 648
+        },
+        "n": 864
+      },
+      "declaration": {
+        "best_possible_bow": {
+          "a": 288,
+          "b": 288,
+          "frontier": 264,
+          "joint": 72,
+          "live": 72,
+          "r": 348,
+          "values_joint": 228
+        },
+        "n": 432
+      },
+      "groups": 72,
+      "matched_pairs": {
+        "a": 144,
+        "b": 144,
+        "frontier": 180,
+        "joint": 432,
+        "live": 432,
+        "n": 432,
+        "r": 84,
+        "values_joint": 216
+      },
+      "size_hist": {
+        "12": 72
+      }
+    }
+  }
+}
