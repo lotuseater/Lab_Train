@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Textual order and implication · 28 December 2026
+
+[Conditional surface-order diagnostic](reasoning-conditional-surface-order-20261228/README.md)
+tests direction and three logically equivalent wording constructions.
+
 ## Proof support under added context · 28 December 2026
 
 [Matched proof-support control](reasoning-proof-support-controls-20261228/README.md)
