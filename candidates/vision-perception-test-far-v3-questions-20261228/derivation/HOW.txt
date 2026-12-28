@@ -1,0 +1,1 @@
+pool v2 train+valid; test = first 60 far_where videos and half the foil-only videos by sha256('far-v3|'+video); rows unchanged
