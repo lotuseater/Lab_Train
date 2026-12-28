@@ -1,0 +1,27 @@
+{
+  "by_language_form": {
+    "en/desk": {
+      "fits_at_512": 216,
+      "max_with_reserve": 303,
+      "rows": 216
+    },
+    "en/review": {
+      "fits_at_512": 216,
+      "max_with_reserve": 302,
+      "rows": 216
+    },
+    "uk/desk": {
+      "fits_at_512": 216,
+      "max_with_reserve": 448,
+      "rows": 216
+    },
+    "uk/review": {
+      "fits_at_512": 216,
+      "max_with_reserve": 442,
+      "rows": 216
+    }
+  },
+  "reserve_tokens": 64,
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "input.jsonl.gz": "089c6e92f075e42cc962c0e95ac776438e607880336c5809499e288a065730fc",
+    "key.jsonl.gz": "fb9edd798f6f4dc9e4c5e9530bc876387214f18610c35d901ea8c061ee9130c6"
+  },
+  "license": "CC0-1.0",
+  "parent_files": {
+    "held-input.jsonl.gz": "7bfe12a78da703a803a36b07dc8d3d93667125be8d9b9b6ad6cfe98802dd62f5",
+    "held-key.jsonl.gz": "8e63301ec7a6fe5787bf7e5193e4d22214ea49c5fb1cff1a434f6484edea68e5"
+  },
+  "rows": 864,
+  "source": "Original operation paraphrases over #263 held ledgers",
+  "worlds": 18
+}

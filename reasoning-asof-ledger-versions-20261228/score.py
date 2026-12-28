@@ -29,30 +29,34 @@ def encode(result, lang):
     return f"{LABELS[lang][state]}\n{amount if amount is not None else '-'}\n{' '.join(support) or '-'}"
 
 
+def grade(k, answer):
+    lines = [
+        unicodedata.normalize("NFC", line.strip()).casefold()
+        for line in answer.splitlines()
+        if line.strip()
+    ]
+    label, amount, support = (lines + [""] * 3)[:3]
+    state = label == LABELS[k["language"]][k["state"]]
+    value = (
+        amount in ("-", "—")
+        if k["amount"] is None
+        else bool(re.fullmatch(r"[0-9]{1,8}", amount)) and int(amount) == k["amount"]
+    )
+    evidence = (
+        support in ("-", "—")
+        if not k["support"]
+        else sorted(support.split()) == sorted(x.casefold() for x in k["support"])
+    )
+    return state, value, evidence
+
+
 def score(keys, outputs):
     keys, outputs = index(keys), index(outputs)
     if outputs.keys() - keys.keys():
         raise ValueError("unexpected ID")
     strata, cells, worlds = defaultdict(Counter), defaultdict(dict), defaultdict(list)
     for ident, k in keys.items():
-        lines = [
-            unicodedata.normalize("NFC", line.strip()).casefold()
-            for line in outputs.get(ident, {}).get("answer", "").splitlines()
-            if line.strip()
-        ]
-        label, amount, support = (lines + [""] * 3)[:3]
-        state = label == LABELS[k["language"]][k["state"]]
-        value = (
-            amount in ("-", "—")
-            if k["amount"] is None
-            else bool(re.fullmatch(r"[0-9]{1,8}", amount))
-            and int(amount) == k["amount"]
-        )
-        evidence = (
-            support in ("-", "—")
-            if not k["support"]
-            else sorted(support.split()) == sorted(x.casefold() for x in k["support"])
-        )
+        state, value, evidence = grade(k, outputs.get(ident, {}).get("answer", ""))
         exact = state and value and evidence
         for name in ("all", k["language"], k["mode"], k["time"], k["operation"]):
             strata[name].update(

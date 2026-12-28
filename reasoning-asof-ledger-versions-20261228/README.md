@@ -23,3 +23,5 @@ python -B context_budget.py --tokenizer "$TOKENIZER" --chat-template "$CHAT_TEMP
 ```
 
 Predictions have `id` and `answer`. Use the [#242 audit inputs](../mixed-topic-27b/candidates/ce-pilot-20261228/README.md) with `qualify.py`, and the [#261 template pin](../reasoning-alias-slot-control-20261228/README.md#held-chat-context). Files are original CC0-1.0, and the manifest pins counts and hashes. No learned outputs were used.
+
+For a matched change to query wording with fixed ledger evidence, see [operation paraphrases](PARAPHRASES.md).
