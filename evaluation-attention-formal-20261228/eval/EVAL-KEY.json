@@ -1,0 +1,17 @@
+{
+  "family_counts": {
+    "ahead": 1024,
+    "counts": 1024,
+    "logic": 2048
+  },
+  "key": {
+    "file": "eval-key.jsonl.gz",
+    "jsonl_sha256": "2a965cd04e6239fd6092dc735990e25879dc1e68b9fc175c775fba2948c51f3c",
+    "rows": 4096,
+    "sha256": "fc39cf479cda77ec0adfc17cc553968bac2d01dee16b143d7da5a3106d1360e3"
+  },
+  "source": {
+    "file": "held_all.jsonl.gz",
+    "sha256": "b0957d1c5da78db02c8f7b1644d21d1d91d4e065ad42380c33e48185de4b4da0"
+  }
+}

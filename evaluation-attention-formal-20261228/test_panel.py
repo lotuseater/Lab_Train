@@ -2,11 +2,39 @@ from collections import Counter
 import gzip
 import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from build import COUNTS, HERE, digest, existing, proof_depth, record_id
+from eval_key import KEY_NAME, make_key
 
 
 class FormalAttentionTest(unittest.TestCase):
+    def test_evaluator_key_matches_every_native_row(self):
+        data = HERE / "data"
+        source = data / "held_all.jsonl.gz"
+        release = HERE / "eval"
+        with TemporaryDirectory() as out:
+            output = Path(out)
+            make_key(source, output)
+            for name in (KEY_NAME, "EVAL-KEY.json"):
+                self.assertEqual(
+                    (release / name).read_bytes(), (output / name).read_bytes()
+                )
+        with gzip.open(source, "rt", encoding="utf-8") as formal:
+            with gzip.open(release / KEY_NAME, "rt", encoding="utf-8") as keys:
+                for row, key in zip(
+                    map(json.loads, formal), map(json.loads, keys), strict=True
+                ):
+                    expected = {
+                        field: row[field]
+                        for field in ("id", "world_id", "answer", "language", "length")
+                    }
+                    self.assertEqual(key, {**expected, "family": row["subject"]})
+        with TemporaryDirectory() as out:
+            with self.assertRaisesRegex(ValueError, "byte-identical"):
+                make_key(release / KEY_NAME, Path(out))
+
     def test_pins_order_and_depth(self):
         data = HERE / "data"
         manifest = json.loads((data / "MANIFEST.json").read_text())
