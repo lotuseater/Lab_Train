@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Payment aliases and withdrawal · 28 December 2026
+
+[Alias and payment evidence](reasoning-alias-ledger-support-20261228/README.md): 1,920 bilingual worked rows
+and 960 public held rows test alias binding, complete payment support and independent withdrawals.
+
 ## Fixed-evidence query changes · 28 December 2026
 
 [Query-target ledgers](reasoning-query-only-ledgers-20261228/README.md): 864 English and Ukrainian development

@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "held": {
+      "ambiguity": 72,
+      "known": 540,
+      "no_amount": 132,
+      "no_link": 216
+    },
+    "train": {
+      "ambiguity": 144,
+      "known": 1080,
+      "no_amount": 264,
+      "no_link": 432
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 960,
+      "sha256": "13d41200c5fa71213bcb8801d2d454439eecf524c408ef8bcc6e99477a4d269e"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 960,
+      "sha256": "8aeb97ba6ea251ae258caf55fe5ef134863a01e4831b2432646c2f791d3ec81a"
+    },
+    "train.jsonl.gz": {
+      "rows": 1920,
+      "sha256": "d3f7fe328dd40f666357f161afe16deaec63efcae109469e1659e100df8aa0b3"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 75717558,
+  "source": "Original civilian payment ledgers",
+  "worlds": {
+    "held": 24,
+    "train": 48
+  }
+}

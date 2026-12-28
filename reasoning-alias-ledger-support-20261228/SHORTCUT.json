@@ -1,0 +1,164 @@
+{
+  "complete_worlds": 0,
+  "pairs": {
+    "absent/amount/invariant": {
+      "both_complete": 96,
+      "pairs": 96
+    },
+    "absent/link/invariant": {
+      "both_complete": 96,
+      "pairs": 96
+    },
+    "amount/changed": {
+      "both_complete": 0,
+      "pairs": 132
+    },
+    "amount/invariant": {
+      "both_complete": 324,
+      "pairs": 348
+    },
+    "link/changed": {
+      "both_complete": 0,
+      "pairs": 96
+    },
+    "link/invariant": {
+      "both_complete": 336,
+      "pairs": 384
+    },
+    "lookup/amount/invariant": {
+      "both_complete": 96,
+      "pairs": 96
+    },
+    "lookup/link/invariant": {
+      "both_complete": 96,
+      "pairs": 96
+    },
+    "shared/amount/changed": {
+      "both_complete": 0,
+      "pairs": 36
+    },
+    "shared/amount/invariant": {
+      "both_complete": 36,
+      "pairs": 60
+    },
+    "shared/link/changed": {
+      "both_complete": 0,
+      "pairs": 96
+    },
+    "sum/amount/changed": {
+      "both_complete": 0,
+      "pairs": 96
+    },
+    "sum/link/invariant": {
+      "both_complete": 48,
+      "pairs": 96
+    },
+    "unrelated/amount/invariant": {
+      "both_complete": 96,
+      "pairs": 96
+    },
+    "unrelated/link/invariant": {
+      "both_complete": 96,
+      "pairs": 96
+    }
+  },
+  "rows": {
+    "absent": {
+      "amount": 192,
+      "complete": 192,
+      "missing": 0,
+      "rows": 192,
+      "status": 192,
+      "support": 192
+    },
+    "all": {
+      "amount": 804,
+      "complete": 744,
+      "missing": 0,
+      "rows": 960,
+      "status": 744,
+      "support": 804
+    },
+    "ambiguity": {
+      "amount": 72,
+      "complete": 72,
+      "missing": 0,
+      "rows": 72,
+      "status": 72,
+      "support": 72
+    },
+    "en": {
+      "amount": 402,
+      "complete": 372,
+      "missing": 0,
+      "rows": 480,
+      "status": 372,
+      "support": 402
+    },
+    "known": {
+      "amount": 480,
+      "complete": 480,
+      "missing": 0,
+      "rows": 540,
+      "status": 480,
+      "support": 480
+    },
+    "lookup": {
+      "amount": 192,
+      "complete": 192,
+      "missing": 0,
+      "rows": 192,
+      "status": 192,
+      "support": 192
+    },
+    "no_amount": {
+      "amount": 36,
+      "complete": 0,
+      "missing": 0,
+      "rows": 132,
+      "status": 0,
+      "support": 36
+    },
+    "no_link": {
+      "amount": 216,
+      "complete": 192,
+      "missing": 0,
+      "rows": 216,
+      "status": 192,
+      "support": 216
+    },
+    "shared": {
+      "amount": 132,
+      "complete": 72,
+      "missing": 0,
+      "rows": 192,
+      "status": 72,
+      "support": 132
+    },
+    "sum": {
+      "amount": 96,
+      "complete": 96,
+      "missing": 0,
+      "rows": 192,
+      "status": 96,
+      "support": 96
+    },
+    "uk": {
+      "amount": 402,
+      "complete": 372,
+      "missing": 0,
+      "rows": 480,
+      "status": 372,
+      "support": 402
+    },
+    "unrelated": {
+      "amount": 192,
+      "complete": 192,
+      "missing": 0,
+      "rows": 192,
+      "status": 192,
+      "support": 192
+    }
+  },
+  "worlds": 24
+}
