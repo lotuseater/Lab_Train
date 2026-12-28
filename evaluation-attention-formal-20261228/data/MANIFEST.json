@@ -1,0 +1,45 @@
+{
+  "cells": {
+    "ahead/long": 512,
+    "ahead/short": 512,
+    "counts/long": 512,
+    "counts/short": 512,
+    "logic/long": 1024,
+    "logic/short": 1024
+  },
+  "decisive_logic_depth": {
+    "long/7": 358,
+    "long/8": 325,
+    "short/1": 138,
+    "short/2": 128,
+    "short/3": 150,
+    "short/4": 131,
+    "short/5": 136
+  },
+  "dedup_prior_gzip_sha256": {
+    "dev": "7d949fc982c376bce21f93ec66932ab0099cb958bcd2a779a9b59c3954dde1c5",
+    "long": "bb402a73638c30b86cdb0ea3278a9c67376c89521ec8e83a4865395a7a586846",
+    "shown": "fce7e893f7debad65ae32de6ba432d1ecfb4c7909a2e99d0e77c6a38e1360466",
+    "train": "32b2b02ac73efeb907ca314ad4414f10b9e7dc149e12d9c54a8da9b76588895b",
+    "words": "41b247eb84e7effebfce1989230b0027671fc0426c2b2e66ceccbe4324911c6d"
+  },
+  "file": "held_all.jsonl.gz",
+  "logic_verdicts": {
+    "logic/long/false": 341,
+    "logic/long/true": 342,
+    "logic/long/unknown": 341,
+    "logic/short/false": 341,
+    "logic/short/true": 342,
+    "logic/short/unknown": 341
+  },
+  "provenance": "Lab-generated from the native formal-v1 lesson sampler using held templates only",
+  "rows": 4096,
+  "seed": 80447993,
+  "sha256": "b0957d1c5da78db02c8f7b1644d21d1d91d4e065ad42380c33e48185de4b4da0",
+  "source_pins": {
+    "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
+    "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
+    "wordings.json": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59"
+  },
+  "source_revision": "8407f0997ff0b9c029e73f95423d93cc3bd92cae"
+}
