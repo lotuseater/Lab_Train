@@ -1,0 +1,45 @@
+{
+  "audit": {
+    "held": {
+      "active_break_pairs": 384,
+      "always_include_closing": 384,
+      "closed_breaks": 384,
+      "empty_rows": 66,
+      "endpoint_pairs": 384,
+      "ignore_active_breaks": 0,
+      "rows": 768,
+      "worlds": 96,
+      "zero_phase": 24
+    },
+    "train": {
+      "active_break_pairs": 768,
+      "always_include_closing": 768,
+      "closed_breaks": 430,
+      "empty_rows": 132,
+      "endpoint_pairs": 768,
+      "ignore_active_breaks": 768,
+      "rows": 1536,
+      "worlds": 192,
+      "zero_phase": 108
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 768,
+      "sha256": "c5d7284fcc530819fcbc4851ea8505b125b4100c23bcf4c11a5c47d528c4e377"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 768,
+      "sha256": "84cfdb786310bf8e6a6ccb4668f6665ac1e666eff3b41ed7a3947d4cf356eba1"
+    },
+    "train.jsonl.gz": {
+      "rows": 1536,
+      "sha256": "56805500d01cb60b740b95f298a7da6848a11e709a3edfe8fd46a0eb140b5154"
+    }
+  },
+  "generator_sha256": "0d215a057254c7b09d6589123d6efb70d269a178259138ddd2022ef2d90314da",
+  "id": "schedule-boundaries-20261228",
+  "license": "CC0-1.0",
+  "seed": 740624,
+  "source": "Original civilian timetable tasks"
+}
