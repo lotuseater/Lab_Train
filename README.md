@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Alias fanout and payment multiplicity · 28 December 2026
+
+[Matched ledger controls](reasoning-alias-multiplicity-20261228/README.md): 768 bilingual evaluation variants
+separate irrelevant alias fanout, an additional payment and duplicate publication over 24 frozen worlds.
+
 ## Payment slot and alias selection · 28 December 2026
 
 [Single-payment slot controls](reasoning-alias-slot-control-20261228/README.md): 2,304 bilingual worked rows
