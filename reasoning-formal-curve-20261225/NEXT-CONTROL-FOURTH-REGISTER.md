@@ -9,18 +9,18 @@ The Stage B2 reproduction record in the companion repository reports six passing
 
 The exposure audit (BOARD 8665) finds the 48 and 72 banks contain the same 20,000 worlds, 137,109 statements, 157,109 wording slots and 3,000 x 32 updates. The wording draw changes from 642 to 1,041 distinct (operator, template) pairs; the 72 bank has 2.5% fewer prompt characters, while exact tokenizer-token totals were not reported. Thus unique worlds, slots and row reads do not explain the gain. Remaining uncertainties include author/register diversity, exact token exposure, operation-family generalisation, and the absent upstream host weight/tokenizer fingerprint.
 
-## Recommended next control: fixed 72-template dose, three vs four training registers
+## Recommended next control: fixed 48-template dose, three vs four training registers
 
 Do not simply append another 24 templates and call the result a register-diversity effect. That would confound writer count with template count and token dose.
 
 Build two new, immutable training banks from the same 20,000 training worlds and the same formal records:
 
-- **72-3R balanced:** 24 templates per slot from each of the three existing taught writers.
-- **72-4R balanced:** 18 templates per slot from each of those three writers plus 18 from a genuinely new fourth training writer.
+- **48-3R balanced:** 16 templates per slot from each of the three existing taught writers (lesson writer, Gemini, GlueTrain).
+- **48-4R balanced:** 12 templates per slot from each of those three writers plus 12 from a genuinely new fourth training writer.
 
-Both arms therefore have exactly 72 distinct taught templates per slot, identical world/statement/slot counts, the same target masks and row order, and no extra supervised examples. Select forms deterministically with a recorded seed and stratify by slot, polarity, construction family and token-length bin. Use the pinned Qwen tokenizer to report exact input and target token counts. Prefer exact token-budget matching; if exact equality is impossible without changing examples, pre-register a tight tolerance and report both raw counts and per-slot distributions. Keep updates, batch, optimiser, LR, sampling order, cache, host, specialist, glue architecture and all other settings identical. Run at least the existing two seeds; a third seed is useful if capacity allows, but do not consume active GPU resources or duplicate queued work.
+The inventories support this exact match: the smallest existing writer/slot inventory is 17 Gemini templates, so 16 per writer is feasible for 48-3R; the new author need supply only 12 accepted templates per slot for 48-4R. Both arms therefore have exactly 48 distinct taught templates per slot, identical world/statement/slot counts, the same target masks and row order, and no extra supervised examples. Select forms deterministically with a recorded seed and stratify by slot, polarity, construction family and token-length bin. Use the pinned Qwen tokenizer to report exact input and target token counts. Prefer exact token-budget matching; if exact equality is impossible without changing examples, pre-register a tight tolerance and report both raw counts and per-slot distributions. Keep updates, batch, optimiser, LR, sampling order, cache, host, specialist, glue architecture and all other settings identical. Run at least the existing two seeds; a third seed is useful if capacity allows, but do not consume active GPU resources or duplicate queued work.
 
-This is the cleanest next causal control: it holds total template dose fixed while changing how many independent registers contribute. Retain the existing 72-3-writer checkpoint as the reference candidate; do not overwrite its bank or receipts.
+This is the cleanest next causal control: it holds total template dose fixed while changing how many independent registers contribute. It deliberately uses a matched 48-template dose rather than appending to the 72 bank, so it does not confound writer count with total template count. Retain the existing 72-3-writer checkpoint as the current candidate; do not overwrite its bank or receipts.
 
 ## Obtaining a genuinely new fourth training register without held-world leakage
 
@@ -32,11 +32,11 @@ Commission a new independent author (a different author/model identity from the 
 - grammatical constraints for English and Ukrainian if bilingual coverage is intended;
 - adversarial semantic checks expressed as abstract invariants, not rendered held examples.
 
-Do not provide the author with any train/dev/held prompts, rendered templates from existing writers, words, other, held_all, world IDs, answer keys, or prior failure examples. Ask for a larger candidate pool (e.g. 30 constructions per slot) with explicit author provenance and a short construction rationale. The author should work from schema and placeholders only, not from concrete worlds.
+Do not provide the author with any train/dev/held prompts, rendered templates from existing writers, words, other, held_all, world IDs, answer keys, or prior failure examples. Ask for a larger candidate pool (e.g. 24 constructions per slot, so at least 12 survive screening) with explicit author provenance and a short construction rationale. The author should work from schema and placeholders only, not from concrete worlds.
 
 Before rendering, freeze and hash the world split and the author brief. Independently screen candidates for semantic equivalence, grammaticality, novelty against all existing taught and held templates, and slot/polarity correctness. Use the exact engine and mechanically generated boundary cases on a separate development-only set; record rejected candidates and reasons. Do not tune the author or rewrite candidates after anyone has inspected the sealed evaluation outputs.
 
-For the balanced training arm, select 18 accepted templates per slot from the new author and render them only on training-world IDs. Keep all dev/words/long/held_all/other world IDs and answer keys out of the training pack. Generate the held evaluation file separately from the frozen holdout IDs after the templates and split are sealed. The existing 417-template GlueSol other remains an independent external-register test; also reserve six or more disjoint templates from the new author as a same-author unseen-template check. The held evaluator should join by immutable world IDs and template IDs, not row position.
+For the balanced training arm, select 12 accepted templates per slot from the new author and render them only on training-world IDs. Keep all dev/words/long/held_all/other world IDs and answer keys out of the training pack. Generate the held evaluation file separately from the frozen holdout IDs after the templates and split are sealed. The existing 417-template GlueSol other remains an independent external-register test; also reserve six or more disjoint templates from the new author as a same-author unseen-template check. The held evaluator should join by immutable world IDs and template IDs, not row position.
 
 ## Evaluation and leakage controls
 
