@@ -1,0 +1,1726 @@
+{
+ "writer": "agent:gluesol",
+ "language": "en",
+ "slots": {
+  "r_fact": [
+   {
+    "axis": "mixed",
+    "text": "The attribute list for {who} includes the description {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For {who}, the applicable description is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In this case the individual {who} exhibits the property {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The entry describing {who} contains the characteristic {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The individual {who} belongs to the category of people described as {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property of being {trait} holds for the particular individual {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The attribute {trait} is possessed by {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The individual named {who} has the assigned property {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The record for {who} specifies the characteristic {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A characteristic of {who} is captured by the word {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the individual called {who}, {trait} is an accurate attribute."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property expressed by {trait} is a fact about the individual {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The entry for {who} identifies this person as {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The word {trait} gives a correct factual description of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The adjective {trait} correctly describes the individual {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In describing {who}, the characteristic to include is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The category marked {trait} includes the individual {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Among applicable attributes for {who} is the quality {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "It is accurate to classify {who} among people who are {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The personal characteristic recorded for {who} is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In the record of people and their traits, {who} falls under {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The classification of {who} places this person in the {trait} category."
+   },
+   {
+    "axis": "mixed",
+    "text": "The label {trait} is applicable to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "This information identifies {who} as someone who is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The given personal attribute of {who} is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For purposes of this description, {who} is classified as {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The set of individuals described as {trait} includes {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The fact concerning {who} assigns the characteristic {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The membership information puts {who} in the class of {trait} people."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property attributed here to {who} is being {trait}."
+   }
+  ],
+  "r_not": [
+   {
+    "axis": "mixed",
+    "text": "The attribute {trait} does not apply to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The category of {trait} people does not include {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The label {trait} is not applicable to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Classifying {who} among individuals who are {trait} is not correct."
+   },
+   {
+    "axis": "mixed",
+    "text": "For {who}, being {trait} is not an applicable characteristic."
+   },
+   {
+    "axis": "mixed",
+    "text": "The record states that the attribute {trait} is not present in {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} does not have the characteristic denoted by {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Membership in the class of {trait} individuals is false for {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property {trait} does not characterize the individual named {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The trait description {trait} is false in the case of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In this classification, {who} is outside the set of {trait} individuals."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the person named {who}, the predicate {trait} is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "The personal attribute {trait} is not present in the case of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "It is not accurate to include {who} among people who are {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The claim of {who} possessing the characteristic {trait} is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "Consider the category marked {trait}; {who} is not a member."
+   },
+   {
+    "axis": "mixed",
+    "text": "The information given rules out being {trait} for {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The statement describing {who} by the label {trait} is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "This individual, {who}, has no such property as being {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The classification puts {who} outside the group characterized as {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Describing {who} with the adjective {trait} is not correct."
+   },
+   {
+    "axis": "mixed",
+    "text": "The characteristic {trait} is not among the actual properties of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The supplied fact states that {who} does not belong to the class {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the stated individual {who}, the designation {trait} is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "The personal record states that {who} does not possess the quality {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Being {trait} is a property that {who} does not possess."
+   },
+   {
+    "axis": "mixed",
+    "text": "The category with adjective {trait} has {who} explicitly outside it."
+   },
+   {
+    "axis": "mixed",
+    "text": "The record for {who} has the predicate {trait} marked false."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} does not meet the description given by {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The supplied information states that the description {trait} does not apply to {who}."
+   }
+  ],
+  "r_if": [
+   {
+    "axis": "mixed",
+    "text": "The set of {trait} individuals is contained in the set of {trait2} individuals."
+   },
+   {
+    "axis": "mixed",
+    "text": "Membership in the category {trait} entails membership in the category {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The condition of being {trait} suffices to establish that the same person is {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For every individual, the attribute {trait} implies the attribute {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Classifying somebody as {trait} entails classifying that individual as {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The entire class of people described as {trait} lies within the class described as {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The rule assigns {trait2} to each person possessing the characteristic {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For every individual, a description of {trait} entails a further description of that person as {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Being {trait} is a sufficient condition for being {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Every member of the {trait} category belongs to the {trait2} category."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property {trait2} holds throughout the group of {trait} people."
+   },
+   {
+    "axis": "mixed",
+    "text": "A person with the quality {trait} necessarily possesses the quality {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In this classification the category {trait} is a subset of the category {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For an arbitrary person, possessing {trait} guarantees that they are {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property of being {trait2} follows for every individual who is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "One may infer that a person is {trait2} from that same person being {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Apply the following rule to each individual: possession of {trait} entails possession of {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The implication runs from a person's being {trait} to their being {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Take the class of {trait} people; every member satisfies the description {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The description {trait} of an individual establishes the further description {trait2} of that individual."
+   },
+   {
+    "axis": "mixed",
+    "text": "People characterized by {trait} form part of the population characterized by {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Every individual classified by the label {trait} receives the label {trait2} as well."
+   },
+   {
+    "axis": "mixed",
+    "text": "For each person the presence of {trait} is enough to infer {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The rule is universally applicable from the attribute {trait} to the attribute {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The category of people with the property {trait} sits entirely inside the category with the property {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The characteristic {trait} is a condition sufficient for the characteristic {trait2} in any person."
+   },
+   {
+    "axis": "mixed",
+    "text": "Each person satisfying the description {trait} thereby satisfies the description {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The conclusion that somebody is {trait2} is warranted whenever that individual is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "On an individual basis the predicate {trait} entails the predicate {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "All members of the class designated {trait} are included in the class designated {trait2}."
+   }
+  ],
+  "r_ifnot": [
+   {
+    "axis": "mixed",
+    "text": "For someone in the set of {trait} people, membership in the set of {trait2} people is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "Being {trait} entails not being {trait2} for each individual."
+   },
+   {
+    "axis": "mixed",
+    "text": "For every person possessing the attribute {trait}, the attribute {trait2} does not apply."
+   },
+   {
+    "axis": "mixed",
+    "text": "Each individual in the class marked {trait} lies outside the class marked {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Being {trait} is sufficient to establish that the same person is not {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "No member of the category {trait} belongs to the category {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Anyone classified as {trait} must be excluded from the classification {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The rule assigns the value false to {trait2} for each person possessing {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "When the description {trait} holds for a person, the description {trait2} does not hold for that person."
+   },
+   {
+    "axis": "mixed",
+    "text": "For each individual in the {trait} class, membership in the {trait2} class is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "Take a person with the quality {trait}; that individual does not possess the quality {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property {trait2} does not hold in any individual whose property is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Every member of the group described by {trait} falls outside the group described by {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The category {trait} contains no individual characterized as {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Given a person's attribute {trait}, it is false that the same person is {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Membership in the class {trait} entails that membership in the class {trait2} is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "For any individual, possession of {trait} implies that they do not possess {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The predicate {trait} of a person implies that the predicate {trait2} of that person is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "The statement that an individual is {trait2} is false whenever that same individual is {trait}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The label {trait} guarantees that the same person does not carry the label {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Membership in the category {trait} rules out membership in the category {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Individuals characterized as {trait} do not possess the characteristic {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property of being {trait} is sufficient to infer that being {trait2} is false."
+   },
+   {
+    "axis": "mixed",
+    "text": "The group of {trait} people stands wholly outside the class of {trait2} people."
+   },
+   {
+    "axis": "mixed",
+    "text": "The rule says of each person in the class {trait} that they are not in the class {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "On the stated classification, no person who is {trait} satisfies the description {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A person who satisfies the predicate {trait} fails the predicate {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Whenever the characteristic {trait} applies to an individual, the characteristic {trait2} does not apply to that individual."
+   },
+   {
+    "axis": "mixed",
+    "text": "The implication for each person runs from {trait} to not having the property {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Each individual assigned the label {trait} is excluded from the category labeled {trait2}."
+   }
+  ],
+  "r_and": [
+   {
+    "axis": "mixed",
+    "text": "The intersection of the {trait} and {trait2} categories lies within the {trait3} category."
+   },
+   {
+    "axis": "mixed",
+    "text": "For every person, possessing the attributes {trait} and {trait2} entails possessing the attribute {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Joint membership in the classes {trait} and {trait2} implies membership in the class {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Anyone satisfying both predicates {trait} and {trait2} satisfies the predicate {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The combined condition of being {trait} and {trait2} suffices to establish that the person is {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Take a person belonging to both the {trait} class and the {trait2} class; they belong to the {trait3} class as well."
+   },
+   {
+    "axis": "mixed",
+    "text": "The property {trait3} holds for every individual characterized by both {trait} and {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "All individuals at the intersection of the {trait} and {trait2} groups are classified as {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "When the same person has the qualities {trait} and {trait2}, that person has the quality {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Each person who satisfies the two descriptions {trait} and {trait2} thereby satisfies the description {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Joint possession of the qualities {trait} and {trait2} is sufficient for possession of the quality {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The rule assigns the attribute {trait3} to every person possessing both {trait} and {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "People falling simultaneously under the labels {trait} and {trait2} also fall under the label {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In this classification, the common members of the categories {trait} and {trait2} belong to the category {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The conjunction of the attributes {trait} and {trait2} implies the attribute {trait3} for the same individual."
+   },
+   {
+    "axis": "mixed",
+    "text": "For a person, the combination of being {trait} with being {trait2} guarantees being {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Every individual having the characteristics {trait} plus {trait2} has the characteristic {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A person who lies in both sets of people, {trait} and {trait2}, lies in the set of {trait3} people."
+   },
+   {
+    "axis": "mixed",
+    "text": "The predicate {trait3} follows whenever the two predicates {trait} and {trait2} hold for a single person."
+   },
+   {
+    "axis": "mixed",
+    "text": "One may infer {trait3} of somebody from that person's possession of {trait} and {trait2} together."
+   },
+   {
+    "axis": "mixed",
+    "text": "People described by the pair of adjectives {trait} and {trait2} are each accurately described by {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Every member common to the two classes labeled {trait} and {trait2} is included in the class labeled {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For each individual, the presence of both {trait} and {trait2} establishes the presence of {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Each person with the dual classification {trait} and {trait2} qualifies for the classification {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The class {trait3} contains every person in the overlapping region of the classes {trait} and {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Whenever an individual's attributes include both {trait} and {trait2}, they include {trait3} as well."
+   },
+   {
+    "axis": "mixed",
+    "text": "To possess both {trait} and {trait2} suffices for a person to possess {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For a single individual, the two attributes {trait} and {trait2} jointly entail the third attribute {trait3}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The stated condition for inferring {trait3} is a person having both {trait} and {trait2}."
+   },
+   {
+    "axis": "mixed",
+    "text": "All people having the properties {trait} and {trait2} together belong among the people having the property {trait3}."
+   }
+  ],
+  "q_logic": [
+   {
+    "axis": "mixed",
+    "text": "Which truth value, true, false or unknown, belongs to the claim that {who} is {trait}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "How would the proposition concerning {who} possessing the trait {trait} be evaluated: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For {who}, does the given information make the predicate {trait} true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which of the statuses true, false or unknown applies to membership of {who} in the category {trait}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "According to the facts and rules, is the classification of {who} as {trait} true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What truth status should be assigned to the label {trait} for {who}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For the proposition that {who} possesses the attribute {trait}, which answer applies: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Can the description of {who} by the adjective {trait} be labeled true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "If the claim being evaluated assigns {trait} to {who}, which verdict follows: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What truth status belongs to the membership claim placing {who} in the class of {trait} people: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What result follows for the predicate {trait} applied to the individual {who}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "The property {trait} for the individual {who} has which logical status, true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Is the proposition assigning the property {trait} to {who} true, false or unknown under the supplied rules?"
+   },
+   {
+    "axis": "mixed",
+    "text": "After applying the rules, how should we classify the claim that {who} is {trait}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For the individual named {who}, is the proposition expressed by the adjective {trait} true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Given the information, which label fits the claim of {who} being {trait}, true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "How should membership of {who} in the group of {trait} individuals be evaluated: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the logical verdict on attributing the characteristic {trait} to {who}, true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For this classification question, is the label {trait} on {who} true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Using only the supplied statements, is it true, false or unknown that {who} qualifies as {trait}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "How do the given premises settle whether {who} possesses the property {trait}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which logical answer applies to the assertion that {who} has the trait {trait}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Is the statement of {who} having the quality {trait} true, false or unknown according to these premises?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What truth value follows when testing the membership of {who} in the {trait} category: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Is it true, false or unknown that the individual {who} belongs among people who are {trait}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "By reasoning over these facts, which status fits the attribute {trait} for {who}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What classification follows concerning {who} and the predicate {trait}, choosing true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "On the information given, does the proposition of {who} being {trait} evaluate to true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which truth judgment is appropriate for the assertion of the quality {trait} in {who}: true, false or unknown?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Using the premises, is the assertion that {who} belongs among {trait} people true, false or unknown?"
+   }
+  ],
+  "ch_base": [
+   {
+    "axis": "mixed",
+    "text": "The probability measure assigned to the event of {x} being {on} equals {k}/10."
+   },
+   {
+    "axis": "mixed",
+    "text": "Among ten equally weighted possibilities, {k} have {x} in the {on} state."
+   },
+   {
+    "axis": "mixed",
+    "text": "Take the event that {x} is {on}; its probability on a scale of ten is {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability mass of the state {on} for {x} amounts to {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the event described by {x} being {on}, the probability fraction is {k} divided by ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "The distribution for {x} gives the state {on} a weight of {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "In the probability table, the entry for {x} in state {on} reads {k} out of ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "The event of {x} being {on} occupies {k} tenths of the total probability."
+   },
+   {
+    "axis": "mixed",
+    "text": "The likelihood value for {x} in state {on}, expressed in tenths, is {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "On a ten-point probability scale, {x} being {on} has value {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability of the state {on} of {x} is specified as {k} tenths of unity."
+   },
+   {
+    "axis": "mixed",
+    "text": "Of the probability mass available to {x}, {k} tenths correspond to state {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The entry giving the chance of {x} in state {on} is the fraction {k} over ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "Set the probability weight of {x} being {on} equal to {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "For {x}, the probability associated with the label {on} amounts to {k} parts in ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "With total probability represented by ten units, {k} units belong to the event {x} is {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The chance entry for {x} being {on} has numerator {k} over denominator ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "The event in question is {x} being {on}, allocated a probability of {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "A fraction consisting of {k} tenths gives the probability of {x} in state {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The underlying distribution assigns {k} tenths to the possibility of {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The chance attached to state {on} for {x}, when measured in tenths, has magnitude {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In terms of ten equal portions of probability, the event of {x} being {on} receives {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability for the specified state {on} of {x} has numeric value {k}/10."
+   },
+   {
+    "axis": "mixed",
+    "text": "The chance measure for {x} being {on} corresponds to {k} of ten equal probability units."
+   },
+   {
+    "axis": "mixed",
+    "text": "Probability information for {x} puts precisely {k} tenths on the state {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the state {on}, the normalized probability of {x} is {k} over ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability statement gives {k} tenths for the event described as {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A probability of {k} parts out of ten is associated with {x} in the state {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Expressed as a fraction with denominator ten, the chance of {x} being {on} has numerator {k}."
+   }
+  ],
+  "ch_rule": [
+   {
+    "axis": "mixed",
+    "text": "The stipulated probability row for {y} in state {state} gives {x} in state {on} a chance of {k}/10."
+   },
+   {
+    "axis": "mixed",
+    "text": "In the conditional distribution indexed by {y} in state {state}, the probability assigned to {x} in state {on} is {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "The prescribed distribution for the condition {y} is {state} places probability {k} tenths on {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability table for {x} in state {on} has entry {k} over ten under the condition that {y} is {state}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Conditional on the event of {y} being {state}, the probability measure of {x} being {on} is {k} divided by ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "The conditional chance of {x} being {on}, using {y} in state {state} as the conditioning event, amounts to {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "The specified conditional table assigns the fraction {k}/10 to {x} being {on} in the row for {y} being {state}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The declared conditional distribution associated with state {state} of {y} assigns the event of {x} being {on} probability {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "Take {y} being {state} as the given information; the resulting conditional probability of {x} being {on} is {k} over ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "The fraction {k} over ten specifies the conditional probability of {x} being {on} given the event {y} is {state}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Under the condition that {y} is {state}, allocate {k} of ten equal probability units to {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The conditional probability entry with outcome {x} in state {on} and condition {y} in state {state} reads {k}/10."
+   },
+   {
+    "axis": "mixed",
+    "text": "If the conditioning event is {y} being {state}, the probability for the outcome {x} being {on} has numerator {k} and denominator ten."
+   },
+   {
+    "axis": "mixed",
+    "text": "In the stipulated distribution for the condition {y} is {state}, the outcome {x} being {on} has weight {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the probability law conditioned on {y} being {state}, the weight of outcome {x} in state {on} is {k}/10."
+   },
+   {
+    "axis": "mixed",
+    "text": "The conditional chance specified for {x} being {on} in the row indexed by {y} being {state} is {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "The event {x} is {on} has conditional probability {k} out of ten relative to the event {y} is {state}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Use the state {state} of {y} as the condition, and assign {k} tenths of conditional probability to the state {on} of {x}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability fraction stipulated for {x} being {on} in the table row labeled {y} is {state} equals {k}/10."
+   },
+   {
+    "axis": "mixed",
+    "text": "For {x} in state {on}, the probability specified by the conditional row keyed by {y} being {state} is {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "The row of the conditional table labeled by {y} being {state} assigns {k} parts of ten to {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Within the probability distribution conditioned upon {y} in the {state} state, the event {x} in the {on} state receives {k} tenths."
+   },
+   {
+    "axis": "mixed",
+    "text": "The probability expressed in tenths for {x} being {on}, with {y} being {state} specified as the condition, is {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The supplied conditional probability specification identifies {y} being {state} as the condition and {k} out of ten as the chance of {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A conditioning event of {y} being {state} is associated with a probability of {k}/10 for {x} being {on}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The conditional likelihood value, in tenths, for state {on} of {x} under state {state} of {y} is {k}."
+   },
+   {
+    "axis": "mixed",
+    "text": "On a ten-unit scale of conditional probability, the state {on} for {x} receives {k} when {y} is {state}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The chance for {x} in state {on} is written as numerator {k} over ten in the conditional distribution for {y} in state {state}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The stipulated row of probabilities for {y} being {state} allocates {k} tenths of its mass to {x} being {on}."
+   }
+  ],
+  "q_chance": [
+   {
+    "axis": "mixed",
+    "text": "Which probability percentage in steps of ten is nearest to the calculated value for the event of {x} being {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What percentage expresses the probability of {x} being {on}, rounded to the nearest multiple of ten (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which percentage, rounded to a multiple of ten, expresses the likelihood of {x} in state {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "After combining the probability information, what is the chance of {x} being {on} rounded to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What probability mass does the state {on} of {x} receive, expressed to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For the event described by {x} being {on}, which probability results when rounded to a ten-percent increment (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the inferred likelihood of state {on} for {x}, to the closest multiple of ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "At ten-percentage-point precision, what chance is assigned to {x} being {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the probability of the outcome {x} is {on}, rounded in steps of ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "On a scale from zero to ten tenths, what is the closest probability for {x} being {on}, expressed as a percentage (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which percentage corresponds to the probability of {x} in state {on}, after rounding the probability fraction to a tenth (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What numerical chance, expressed as a percentage in increments of ten, follows for {x} being {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "How much of the total probability belongs to the outcome of {x} being {on}, rounded to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which probability measure applies to the state {on} of {x} when quantized to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For {x} in the state {on}, what percentage probability follows from the supplied data, rounded to a multiple of ten (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the final probability allocated to {x} being {on} after rounding to the closest ten percentage points (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "In terms of probability rounded to tenths, what percentage should be assigned to the outcome {x} is {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the nearest ten-percent probability value for the state {on} associated with {x} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "From the specified probability relationships, what chance do we obtain for {x} being {on}, to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the chance of the requested outcome, {x} being {on}, expressed as the closest multiple of ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which multiple of ten percent most closely represents the inferred chance that {x} is {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Using the given distribution, what is the probability for {x} in state {on} with rounding to ten-percent increments (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What rounded probability, at a resolution of ten percentage points, is associated with {x} being {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "If probabilities are reported in ten-percent steps, what is the value for the event of {x} being {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What percentage probability should be reported for {x} being {on}, rounded to the nearest multiple of ten (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which ten-percent increment is closest to the calculated probability of the event {x} is {on} (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Considering all the probability rows, what is the resulting chance for state {on} of {x}, rounded to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For the specified event of {x} being {on}, how large is its probability when rounded to the nearest multiple of ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What percentage represents the probability of {x} being {on} after rounding the probability fraction to a tenth (answer as a percentage, with exact halfway values rounded upward)?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What chance results for {x} in state {on} when reported in whole multiples of ten percent (answer as a percentage, with exact halfway values rounded upward)?"
+   }
+  ],
+  "c_start": [
+   {
+    "axis": "mixed",
+    "text": "The opening stock of {items} assigned to {who} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The initial count in {who}'s supply of {items} equals {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For {who}, the number of {items} in the starting inventory is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The starting quantity of {items} possessed by {who} amounts to {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The first balance of {items} recorded for {who} reads {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The inventory of {items} for {who} opens at a total of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Set {who}'s initial holding of {items} to the quantity {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Before the subsequent transactions, the count of {items} belonging to {who} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The initial numerical entry for the {items} held by {who} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The baseline quantity of {items} for {who} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "At the outset, the stock of {items} in {who}'s possession equals {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The opening balance for {who}, measured in {items}, is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Record {n} as the initial number of {items} belonging to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The count of {items} available to {who} at the start totals {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The starting inventory entry for {who} contains a count of {n} for {items}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In the initial distribution, {who}'s allocation of {items} totals {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The quantity of {items} originally held by {who} is recorded as {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The initial position of {who} in terms of {items} is a stock of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A starting count of {n} applies to the {items} belonging to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The opening tally of {items} in the possession of {who} stands at {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The starting total for {who} in the inventory of {items} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Initially, the number recorded beside {who} in the list of {items} holdings is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The baseline number of {items} held in {who}'s stock amounts to {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "At the opening of the account, {who}'s balance of {items} comes to {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Before any changes in ownership, the inventory of {items} for {who} equals {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "For the opening inventory, enter {n} as the count of {items} for {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The initial amount credited to {who} in the inventory of {items} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The original holding of {items} under {who}'s name has quantity {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In the starting state, the count of {items} attributable to {who} stands at {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The first tally gives a balance of {n} for the {items} held by {who}."
+   }
+  ],
+  "c_find": [
+   {
+    "axis": "mixed",
+    "text": "The stock belonging to {who} increases by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "An acquisition adds {n} to the number in {who}'s possession."
+   },
+   {
+    "axis": "mixed",
+    "text": "The inventory total for {who} rises by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A gain of {n} is added to {who}'s stock."
+   },
+   {
+    "axis": "mixed",
+    "text": "The amount held by {who} is increased by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} acquires an additional quantity of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The number owned by {who} goes up by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "An increment of {n} occurs in the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who}'s personal inventory receives an addition of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The tally of holdings for {who} is augmented by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A further quantity amounting to {n} enters the possession of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} adds a quantity of {n} to the existing holdings."
+   },
+   {
+    "axis": "mixed",
+    "text": "The updated count for {who} is the previous count plus {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The supply of {who} grows by an amount of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The total in {who}'s possession increases by a quantity of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "An additional quantity totaling {n} becomes the property of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "There is an increase of {n} in the inventory belonging to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who}'s holdings are augmented through an acquisition of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A new addition of {n} enlarges the stock of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The acquired quantity adds {n} to the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The transaction increases the count for {who} by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} now possesses {n} more than the previous amount."
+   },
+   {
+    "axis": "mixed",
+    "text": "The personal stock for {who} registers a gain of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "An increase in possessions of magnitude {n} occurs for {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A quantity of {n} is newly acquired by {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "An increment of {n} is recorded against the inventory of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A further {n} is acquired and becomes part of the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The possession count for {who} changes upward by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The tally for {who} receives a positive adjustment of {n}."
+   }
+  ],
+  "c_lose": [
+   {
+    "axis": "mixed",
+    "text": "The stock belonging to {who} decreases by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A loss reduces the number in {who}'s possession by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The inventory total for {who} falls by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} loses a quantity of {n} from the existing supply."
+   },
+   {
+    "axis": "mixed",
+    "text": "The count of possessions of {who} is reduced by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The amount held by {who} is decreased by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} suffers a loss amounting to {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The number owned by {who} goes down by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A decrement of {n} occurs in the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who}'s personal inventory sustains a reduction of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The tally of holdings for {who} is diminished by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A quantity amounting to {n} ceases to be in the possession of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} loses {n} from the previously held quantity."
+   },
+   {
+    "axis": "mixed",
+    "text": "The updated count for {who} is the previous count minus {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The supply of {who} shrinks by an amount of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The total in {who}'s possession decreases by a quantity of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A quantity totaling {n} ceases to belong to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "There is a reduction of {n} in the inventory belonging to {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who}'s holdings are diminished through a loss of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A loss of {n} reduces the stock of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The loss subtracts {n} from the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The event decreases the count for {who} by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} now possesses {n} fewer than the previous amount."
+   },
+   {
+    "axis": "mixed",
+    "text": "The personal stock for {who} registers a loss of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A decrease in possessions of magnitude {n} occurs for {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A quantity of {n} is lost from the stock owned by {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A decrement of {n} is recorded against the inventory of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The holdings attributed to {who} decrease by exactly {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The possession count for {who} changes downward by {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The tally for {who} receives a downward adjustment of {n}."
+   }
+  ],
+  "c_give": [
+   {
+    "axis": "mixed",
+    "text": "A quantity of {n} changes ownership from {who} to {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "From the stock belonging to {who}, a quantity of {n} is transferred into that belonging to {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The quantity transferred by {who} to {other} amounts to {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "An amount of {n} leaves the holdings of {who} and enters those of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The transaction from {who} to {other} shifts a quantity of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{other}'s gain of {n} comes directly from the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A transfer of ownership of magnitude {n} goes from {who} to {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} relinquishes ownership of {n} in favor of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The source of the quantity {n} received by {other} is the stock of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The inventory movement subtracts from {who} and adds to {other} the quantity {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} conveys a quantity of {n} to the possession of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The receiving owner is {other}, with {n} taken from the holdings of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The change of possession transfers {n} out of {who}'s supply and into {other}'s."
+   },
+   {
+    "axis": "mixed",
+    "text": "From {who}'s stock, a quantity of {n} becomes the property of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "Ownership passes to {other} from {who} for a quantity totaling {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who} transfers into {other}'s possession a quantity of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The outgoing amount from {who} destined for {other} equals {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The amount {n} is transferred out of {who}'s inventory into that of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A quantity totaling {n} is ceded to {other} by {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The exchange consists of a one-way transfer from {who} to {other} of {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The transfer changes the owner of a quantity of {n} from {who} to {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "{who}'s stock supplies {other} with an amount of {n} that changes ownership."
+   },
+   {
+    "axis": "mixed",
+    "text": "A portion of size {n} moves from the possessions of {who} to those of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "A quantity of {n} formerly belonging to {who} now belongs to {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The inventory of {other} receives {n} at the expense of the inventory of {who}."
+   },
+   {
+    "axis": "mixed",
+    "text": "In this transfer of possessions, {who} is the donor, {other} the recipient and {n} the quantity."
+   },
+   {
+    "axis": "mixed",
+    "text": "The amount given from the holdings of {who} into the possession of {other} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The amount acquired by {other} from the existing supply of {who} is {n}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The holdings of {who} provide a quantity of {n} that passes into the ownership of {other}."
+   },
+   {
+    "axis": "mixed",
+    "text": "The change records a transfer of quantity {n} with sender {who} and recipient {other}."
+   }
+  ],
+  "q_count": [
+   {
+    "axis": "mixed",
+    "text": "What is the final inventory total for the {items} belonging to {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "After the stated changes, what is the count of {items} in {who}'s stock?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What balance of {items} remains in the possession of {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What ending quantity of {items} is computed for {who}'s inventory?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What number should the final entry for {who} in the list of {items} holdings contain?"
+   },
+   {
+    "axis": "mixed",
+    "text": "In terms of {items}, what is the final stock attributed to {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the resulting number of {items} under {who}'s ownership?"
+   },
+   {
+    "axis": "mixed",
+    "text": "After accounting for the transactions, what count of {items} belongs to {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "For {who}, what is the closing inventory of {items}, expressed as a count?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What numerical total of {items} is held by {who} at the end?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What count should be recorded for {who}'s remaining supply of {items}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which quantity of {items} is in the final possession of {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What value does the closing balance of {items} for {who} take?"
+   },
+   {
+    "axis": "mixed",
+    "text": "How large is the final stock of {items} associated with {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the resulting tally for the {items} in {who}'s possession?"
+   },
+   {
+    "axis": "mixed",
+    "text": "After processing every change, what number of {items} belongs to {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Which count represents the ending amount of {items} owned by {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What quantity is left in {who}'s inventory of {items} at the close?"
+   },
+   {
+    "axis": "mixed",
+    "text": "From the sequence of events, what is the updated number of {items} for {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the count of {items} the final inventory assigns to {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Taking all the gains and losses into account, what stock of {items} does {who} have?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What final number should be entered for {who} in the inventory of {items}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "After completing the stock updates, what amount of {items} is owned by {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the numerical balance of {items} currently in the holdings of {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "With all transactions completed, what is the quantity of {items} belonging to {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What resulting stock count does {who} have for the {items}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What number of {items} does the final state assign to the holdings of {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the closing total, measured in {items}, for {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "Given the complete sequence, what tally of {items} remains with {who}?"
+   },
+   {
+    "axis": "mixed",
+    "text": "What is the final value of the count tracking {who}'s ownership of {items}?"
+   }
+  ]
+ },
+ "near_rule": "token Jaccard >= .70 (placeholders as tokens), the rule of w24g/gemini-extra-en.json, against every taught template of w72 (lessons' taught ones and w72/extra-en.json)",
+ "dropped_near_taught": [],
+ "source": "lotuseater/probabilistic-learning-lab, branch gluesol-fourth-wordings-1227 at ad4b8082c3, results/reasoning-formal-1225/wordings-gluesol-en.json (draft PR 3385), whole file",
+ "dropped_review": [
+  {
+   "slot": "ch_base",
+   "index": 10,
+   "text": "The ratio of favorable possibilities for {x} being {on} is {k} to ten total.",
+   "reason": "\"a ratio of {k} to ten total\" can be read as odds of {k} to ten"
+  },
+  {
+   "slot": "ch_rule",
+   "index": 12,
+   "text": "The given probability entry for the case {y} is {state} assigns the outcome {x} being {on} a ratio of {k} to ten.",
+   "reason": "\"a ratio of {k} to ten\" can be read as odds of {k} to ten"
+  },
+  {
+   "slot": "c_find",
+   "index": 3,
+   "text": "{who} supplements the existing supply with {n} additional units.",
+   "reason": "grammar at a count of one (\"1 additional units\")"
+  }
+ ],
+ "review": "read once by the integration agent (agent:gluetrain) as rendered in REVIEW.md, 28 Dec 2026, after the writer's own revision on Hope's read (Lab board 6250); three left out, none rewritten"
+}

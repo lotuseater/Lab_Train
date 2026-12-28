@@ -2,12 +2,18 @@
  "bank": "reasoning-formal-20261222/data",
  "digits": 1000,
  "extra": {
-  "file": "/home/user/lab_train/reasoning-formal-curve-20261225/w72/extra-en.json",
+  "file": "reasoning-formal-curve-20261225/w72/extra-en.json",
   "writer": "merged: model:gemini-4-neon + agent:gluetrain"
  },
  "held": 6,
  "language": "en",
+ "other": {
+  "excluded": {},
+  "file": "reasoning-formal-curve-20261225/gluesol-held-en.json",
+  "writer": "agent:gluesol"
+ },
  "polarity_flags": {
+  "agent:gluesol": [],
   "deepseek-v4.1-flash": [
    [
     "r_fact",
@@ -48,6 +54,7 @@
   "digits": 85,
   "held_all": 768,
   "long": 256,
+  "other": 768,
   "shown": 8,
   "train": 20000,
   "words": 256
