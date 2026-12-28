@@ -1,0 +1,35 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 432,
+      "sha256": "7bfe12a78da703a803a36b07dc8d3d93667125be8d9b9b6ad6cfe98802dd62f5"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 432,
+      "sha256": "8e63301ec7a6fe5787bf7e5193e4d22214ea49c5fb1cff1a434f6484edea68e5"
+    },
+    "train.jsonl.gz": {
+      "rows": 864,
+      "sha256": "76a43d42a9ab5d449d024405bd1fb39e44f00dcb608d48d6224d9c0a6625b253"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 76287613,
+  "source": "Original civilian reimbursement records",
+  "states": {
+    "held": {
+      "conflict": 72,
+      "known": 288,
+      "withdrawn": 72
+    },
+    "train": {
+      "conflict": 144,
+      "known": 576,
+      "withdrawn": 144
+    }
+  },
+  "worlds": {
+    "held": 18,
+    "train": 36
+  }
+}

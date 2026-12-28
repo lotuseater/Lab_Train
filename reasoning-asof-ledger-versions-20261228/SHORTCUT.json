@@ -1,0 +1,210 @@
+{
+  "always_early": {
+    "complete_worlds": 0,
+    "cutoff_pairs": {
+      "all": {
+        "both_correct": 0,
+        "pairs": 216
+      },
+      "conflict": {
+        "both_correct": 0,
+        "pairs": 72
+      },
+      "correction": {
+        "both_correct": 0,
+        "pairs": 72
+      },
+      "withdrawal": {
+        "both_correct": 0,
+        "pairs": 72
+      }
+    },
+    "rows": {
+      "all": {
+        "amount": 216,
+        "complete": 216,
+        "missing": 0,
+        "rows": 432,
+        "state": 288,
+        "support": 216
+      },
+      "conflict": {
+        "amount": 72,
+        "complete": 72,
+        "missing": 0,
+        "rows": 144,
+        "state": 72,
+        "support": 72
+      },
+      "correction": {
+        "amount": 72,
+        "complete": 72,
+        "missing": 0,
+        "rows": 144,
+        "state": 144,
+        "support": 72
+      },
+      "early": {
+        "amount": 216,
+        "complete": 216,
+        "missing": 0,
+        "rows": 216,
+        "state": 216,
+        "support": 216
+      },
+      "en": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "late": {
+        "amount": 0,
+        "complete": 0,
+        "missing": 0,
+        "rows": 216,
+        "state": 72,
+        "support": 0
+      },
+      "one": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "sum": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "uk": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "withdrawal": {
+        "amount": 72,
+        "complete": 72,
+        "missing": 0,
+        "rows": 144,
+        "state": 72,
+        "support": 72
+      }
+    },
+    "worlds": 18
+  },
+  "always_late": {
+    "complete_worlds": 0,
+    "cutoff_pairs": {
+      "all": {
+        "both_correct": 0,
+        "pairs": 216
+      },
+      "conflict": {
+        "both_correct": 0,
+        "pairs": 72
+      },
+      "correction": {
+        "both_correct": 0,
+        "pairs": 72
+      },
+      "withdrawal": {
+        "both_correct": 0,
+        "pairs": 72
+      }
+    },
+    "rows": {
+      "all": {
+        "amount": 216,
+        "complete": 216,
+        "missing": 0,
+        "rows": 432,
+        "state": 288,
+        "support": 216
+      },
+      "conflict": {
+        "amount": 72,
+        "complete": 72,
+        "missing": 0,
+        "rows": 144,
+        "state": 72,
+        "support": 72
+      },
+      "correction": {
+        "amount": 72,
+        "complete": 72,
+        "missing": 0,
+        "rows": 144,
+        "state": 144,
+        "support": 72
+      },
+      "early": {
+        "amount": 0,
+        "complete": 0,
+        "missing": 0,
+        "rows": 216,
+        "state": 72,
+        "support": 0
+      },
+      "en": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "late": {
+        "amount": 216,
+        "complete": 216,
+        "missing": 0,
+        "rows": 216,
+        "state": 216,
+        "support": 216
+      },
+      "one": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "sum": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "uk": {
+        "amount": 108,
+        "complete": 108,
+        "missing": 0,
+        "rows": 216,
+        "state": 144,
+        "support": 108
+      },
+      "withdrawal": {
+        "amount": 72,
+        "complete": 72,
+        "missing": 0,
+        "rows": 144,
+        "state": 72,
+        "support": 72
+      }
+    },
+    "worlds": 18
+  }
+}
