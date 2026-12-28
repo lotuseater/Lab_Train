@@ -1,0 +1,19 @@
+{
+  "files": {
+    "dev-input.jsonl.gz": "1200e40d4593a77907a857b216219d4fb6f643bc12d2fe15b1e08a0fdce88b0c",
+    "dev-key.jsonl.gz": "3348e6dd58c3ca3b5a4609dd99c1c139d13ca0557acc6281029d9adf721a4708"
+  },
+  "id": "quantified-polarity-dev-20261228",
+  "labels": {
+    "false": 1728,
+    "true": 576,
+    "unknown": 1152
+  },
+  "license": "CC0-1.0",
+  "question_mode_ceiling": 1728,
+  "rows": 3456,
+  "seed": 747616,
+  "split": "development-only",
+  "swap_pairs": 1728,
+  "worlds": 72
+}
