@@ -21,3 +21,20 @@ python3 -B witness.py --predictions predictions.jsonl
 ```
 
 The export creates a new file in prompt-hash order. The ID is a join key only. Pass only prompt text to the model, reset state between examples, and keep labels outside evaluation inputs. The original ID suffix and row index modulo eight encode verdicts. Supply one JSONL object with id and answer per exported record. The first nonempty line is scored as in score.py. Missing, duplicate and extra IDs fail. The export SHA-256 on Linux is 0cb5858698e5a6f67e77c33eb53a492c98f46db28edb049727c04dacbc43c88b.
+
+## Paired comparison by world
+
+Pass two complete prediction files from the same export to compare arms:
+
+```sh
+python3 -B witness.py --predictions candidate.jsonl --reference reference.jsonl
+```
+
+The report gives counts and candidate-minus-reference percentage points for
+base rows, both-correct verdict flips, both-correct invariant pairs and
+complete triplets. It resamples the **18 worlds** with replacement, drawing
+the same worlds in both arms and retaining both languages and all variants
+within each draw. The 95% interval uses the 2.5th and 97.5th bootstrap
+percentiles over 10,000 fixed-seed replicates. These intervals describe
+variation across generated worlds, not variation across training seeds.
+Keep this comparison separate from the original direction score.
