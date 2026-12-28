@@ -1,0 +1,14 @@
+{
+  "format": "One lowercase ISO 639-1 tag per selection row; ASCII LF; no header",
+  "language_file_sha256": "b079844265047f06a792062f1e8a8427d35410787536548d8537cfda9ff1d20f",
+  "rows": {
+    "en": 9519,
+    "uk": 9394
+  },
+  "selection_sha256": "497508139b6b8c066c675064468a36a4fc12e02fe5bc5f2a22ad181fc5b93492",
+  "supervised_tokens": {
+    "en": 351657,
+    "uk": 493822
+  },
+  "train_sha256": "d3fba723c2c268f0d14197e6531ecdc65cfaacef6c14d75bbbbe7910ea7e5cbb"
+}
