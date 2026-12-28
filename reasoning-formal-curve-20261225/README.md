@@ -88,3 +88,9 @@ Every row passed the exact engine and the grounding check in the builder. The th
 What it measures: a system taught on 72 wordings a slot, read in a writer and a register it never saw. It is one writer, and a register chosen to be far from the taught ones, so it says nothing about ordinary prose.
 
 `build_formal_wordings_bank --bank reasoning-formal-20261222/data --wordings wordings.json --extra reasoning-formal-curve-20261225/w72/extra-en.json --other reasoning-formal-curve-20261225/gluesol-held-en.json --out w72 --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`
+
+### `w24g-o4`: the same held writer for systems taught on `w24g` (added 28 December)
+
+The fourth writer's split depends only on the problems and the held templates: built against `w24g` it is byte for byte `w72/other.jsonl.gz` (975ab9ec). No template of the fourth writer is near a taught template of `w24g` either (its taught set is a subset of `w72`'s). `w24g-o4` therefore holds `w24g`'s own data files unchanged (`cmp`: train 98947e14, dev, long, words, held_all, digits, shown) with that split as `other`, so that a glue taught on 48 wordings a slot and one taught on 72 are read on the same 768 rows of a writer neither saw. It is a folder of its own because a bank names one `other` file, and `w24g/other` (the third writer) is already read by runs.
+
+`build_formal_wordings_bank --bank reasoning-formal-20261222/data --wordings wordings.json --extra reasoning-formal-curve-20261225/w24g/gemini-extra-en.json --other reasoning-formal-curve-20261225/gluesol-held-en.json --out w24g-o4 --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`
