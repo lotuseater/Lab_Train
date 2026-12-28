@@ -9,12 +9,17 @@ from pathlib import Path
 import re
 import unicodedata
 
+from build import LABELS
 from score import index, read, score
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 CONTRACT = "query-ledger-trace.v1"
 ARMS = ("natural", "gold_record", "gold_verdict")
+CROSSED_CONTRACT = "query-ledger-trace.v2"
+CROSSED_ARMS = (*ARMS, "wrong_verdict", "gold_both", "gold_record_wrong_verdict")
+CYCLE = {"true": "false", "false": "unknown", "unknown": "true"}
+VERDICTS = (*CYCLE, None)
 PINNED = {
     "dev-input.jsonl.gz": "0a8eb1996bc4cee51ddc49405d10d07ac3b4d277d7f32bb02d0535ecf491dd3f",
     "dev-key.jsonl.gz": "f4d8e31d0d703b105c92e0e8a866b7299421cff87fdbbbd77eb9f152b275cc80",
@@ -125,9 +130,84 @@ def normalized(answer):
     return unicodedata.normalize("NFC", line).casefold().strip(' «»".!')
 
 
+def validate_crossed(row, key):
+    """Require matched output boundaries and exact ordinary-path parity."""
+    arms = row["arms"]
+    verdict = key["verdict"]
+    wrong = CYCLE[verdict]
+    for native, correct, incorrect in (
+        ("natural", "gold_verdict", "wrong_verdict"),
+        ("gold_record", "gold_both", "gold_record_wrong_verdict"),
+    ):
+        raw = arms[native]["specialist"]
+        if any(
+            arms[arm]["raw_specialist"] != raw for arm in (native, correct, incorrect)
+        ):
+            raise ValueError(
+                f"pre-intervention specialist mismatch: {row['id']}/{native}"
+            )
+        if (
+            arms[correct]["specialist"] != verdict
+            or arms[incorrect]["specialist"] != wrong
+        ):
+            raise ValueError(f"correct or cyclic clamp mismatch: {row['id']}/{native}")
+    for arm, item in arms.items():
+        if item["choice"] not in VERDICTS:
+            raise ValueError(f"invalid first-choice verdict: {row['id']}/{arm}")
+    normal = row["normal_path"]
+    if any(
+        arms["natural"][field] != normal[field]
+        for field in ("answer", "choice", "specialist")
+    ):
+        raise ValueError(f"normal-path parity failed: {row['id']}")
+
+
+def count_factorial(arms, key, effects, interactions):
+    for metric in ("answer", "choice"):
+        observed = {arm: item[metric] for arm, item in arms.items()}
+        if metric == "answer":
+            observed = {arm: normalized(answer) for arm, answer in observed.items()}
+        gold = key["label" if metric == "answer" else "verdict"]
+        correct = {arm: output == gold for arm, output in observed.items()}
+        for left, right in (
+            ("natural", "gold_verdict"),
+            ("natural", "wrong_verdict"),
+            ("gold_record", "gold_both"),
+            ("gold_record", "gold_record_wrong_verdict"),
+            ("natural", "gold_record"),
+            ("gold_verdict", "gold_both"),
+            ("wrong_verdict", "gold_record_wrong_verdict"),
+        ):
+            effects[metric][f"{left}/{right}"].update(
+                rows=1,
+                changed=observed[left] != observed[right],
+                recovered=not correct[left] and correct[right],
+                regressed=correct[left] and not correct[right],
+            )
+        for tag, natural_arm, gold_arm in (
+            ("correct", "gold_verdict", "gold_both"),
+            ("cyclic_wrong", "wrong_verdict", "gold_record_wrong_verdict"),
+        ):
+            interaction = (correct[gold_arm] - correct["gold_record"]) - (
+                correct[natural_arm] - correct["natural"]
+            )
+            interactions[metric][tag].update(rows=1, effect_sum=interaction)
+        interactions[metric]["both_correct_single_arms_wrong"].update(
+            rows=1,
+            count=correct["gold_both"]
+            and not correct["gold_verdict"]
+            and not correct["gold_record"],
+        )
+
+
 def evaluate(receipt, formal_path):
+    contract = receipt["binding"]["contract"]
+    if contract not in (CONTRACT, CROSSED_CONTRACT):
+        raise ValueError("unknown receipt contract")
+    crossed = contract == CROSSED_CONTRACT
+    inventory = CROSSED_ARMS if crossed else ARMS
     binding = {
-        "contract": CONTRACT,
+        "contract": contract,
         "input_sha256": PINNED["dev-input.jsonl.gz"],
         "key_sha256": PINNED["dev-key.jsonl.gz"],
         "formal_sha256": digest(formal_path.read_bytes()),
@@ -143,7 +223,10 @@ def evaluate(receipt, formal_path):
         raise ValueError("missing or unexpected receipt IDs")
 
     stages = defaultdict(Counter)
-    outputs = {arm: [] for arm in ARMS}
+    outputs = {arm: [] for arm in inventory}
+    choices = {arm: [] for arm in inventory}
+    crossed_effects = defaultdict(lambda: defaultdict(Counter))
+    interactions = defaultdict(lambda: defaultdict(Counter))
     paired_effects = defaultdict(Counter)
     stage_pairs = defaultdict(dict)
     for ident, row in observations.items():
@@ -151,23 +234,26 @@ def evaluate(receipt, formal_path):
         if row["prompt_sha256"] != gold["prompt_sha256"]:
             raise ValueError(f"prompt SHA mismatch: {ident}")
         arms = row["arms"]
-        if set(arms) != set(ARMS):
+        if set(arms) != set(inventory):
             raise ValueError(f"wrong arm inventory: {ident}")
         natural = arms["natural"]
         record = natural["record"]
         if record is not None and not valid_record(record):
             raise ValueError(f"malformed natural record: {ident}")
         for arm, item in arms.items():
-            if item["specialist"] not in (
-                "true",
-                "false",
-                "unknown",
-                None,
-            ) or not isinstance(item["answer"], str):
+            if item["specialist"] not in VERDICTS or not isinstance(
+                item["answer"], str
+            ):
                 raise ValueError(f"malformed output: {ident}/{arm}")
             outputs[arm].append({"id": ident, "answer": item["answer"]})
         if arms["gold_verdict"]["specialist"] != key["verdict"]:
             raise ValueError(f"incorrect injected verdict: {ident}")
+        if crossed:
+            validate_crossed(row, key)
+            count_factorial(arms, key, crossed_effects, interactions)
+            for arm, item in arms.items():
+                label = LABELS[key["language"]].get(item["choice"], "")
+                choices[arm].append({"id": ident, "answer": label})
         checks = {
             "parsed": record is not None,
             "correct_target": record is not None
@@ -227,7 +313,7 @@ def evaluate(receipt, formal_path):
         )
         for field in gold_checks
     }
-    return {
+    report = {
         "stage_rows": stages,
         "stage_triplets": triplets,
         "paired_response_effects": paired_effects,
@@ -235,6 +321,17 @@ def evaluate(receipt, formal_path):
             arm: score(list(keys.values()), values) for arm, values in outputs.items()
         },
     }
+    if crossed:
+        report["factorial"] = {
+            "normal_path_parity_rows": len(keys),
+            "paired_effects": crossed_effects,
+            "interactions": interactions,
+            "first_decisive_choice": {
+                arm: score(list(keys.values()), values)
+                for arm, values in choices.items()
+            },
+        }
+    return report
 
 
 if __name__ == "__main__":
@@ -244,7 +341,9 @@ if __name__ == "__main__":
     build.add_argument("--out", type=Path, required=True)
     run = commands.add_parser("score")
     run.add_argument("--receipt", type=Path, required=True)
-    run.add_argument("--formal", type=Path, default=HERE / "trace" / "formal-records.jsonl.gz")
+    run.add_argument(
+        "--formal", type=Path, default=HERE / "trace" / "formal-records.jsonl.gz"
+    )
     args = parser.parse_args()
     if args.command == "export":
         export(args.out)
