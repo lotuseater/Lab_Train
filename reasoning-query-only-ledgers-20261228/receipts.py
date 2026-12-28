@@ -244,7 +244,7 @@ if __name__ == "__main__":
     build.add_argument("--out", type=Path, required=True)
     run = commands.add_parser("score")
     run.add_argument("--receipt", type=Path, required=True)
-    run.add_argument("--formal", type=Path, default=DATA / "formal-records.jsonl.gz")
+    run.add_argument("--formal", type=Path, default=HERE / "trace" / "formal-records.jsonl.gz")
     args = parser.parse_args()
     if args.command == "export":
         export(args.out)

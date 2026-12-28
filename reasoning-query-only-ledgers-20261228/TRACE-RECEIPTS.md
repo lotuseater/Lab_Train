@@ -30,6 +30,6 @@ The report separates target accuracy, all-entry evidence accuracy, class implied
 ```sh
 python -B -m unittest -v
 python -B receipts.py export --out /tmp/reference-records.jsonl.gz
-cmp /tmp/reference-records.jsonl.gz data/formal-records.jsonl.gz
+cmp /tmp/reference-records.jsonl.gz trace/formal-records.jsonl.gz
 python -B receipts.py score --receipt receipt.json
 ```

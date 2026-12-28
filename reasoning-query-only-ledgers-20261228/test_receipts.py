@@ -5,7 +5,7 @@ import unittest
 
 from receipts import CONTRACT, DATA, PINNED, digest, evaluate, export, gold_rows, read
 
-FORMAL = DATA / "formal-records.jsonl.gz"
+FORMAL = DATA.parent / "trace" / "formal-records.jsonl.gz"
 
 
 def fixture():
