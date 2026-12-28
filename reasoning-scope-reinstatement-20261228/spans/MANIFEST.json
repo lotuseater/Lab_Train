@@ -1,0 +1,21 @@
+{
+  "held_input_sha256": "dcdc8b60ce9dd46fbdc4fdf0f2c08ed87c9c5665c5c3fc6b234f7ddc1e7ab125",
+  "held_key_sha256": "a598da4e874bbab40a17df5ab722b2bef6015873d5065caf7cc3c5b45565f502",
+  "metrics": {
+    "en": {
+      "fits_512": 144,
+      "max_chat_plus_reserve": 330,
+      "rows": 144
+    },
+    "uk": {
+      "fits_512": 144,
+      "max_chat_plus_reserve": 473,
+      "rows": 144
+    }
+  },
+  "range": "zero-based half-open token indices",
+  "reserve": 64,
+  "spans_sha256": "7a21fb3069b034e1cfc29e2422776bc88050f569d242cffb0a2d466a3805ff30",
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
