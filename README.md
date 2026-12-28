@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Everyday exceptions and language retention · 28 December 2026
+
+[Matched exception notices](ordinary-language-exceptions-20261228/README.md): 72 English and Ukrainian
+development prompts in 18 situations with paired human adjudication of free rephrasing.
+
 ## Payment aliases and withdrawal · 28 December 2026
 
 [Alias and payment evidence](reasoning-alias-ledger-support-20261228/README.md): 1,920 bilingual worked rows
