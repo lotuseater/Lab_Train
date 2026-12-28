@@ -1,0 +1,23 @@
+{
+  "audit": {
+    "all_batches_joint_rows": 0,
+    "equal_batch_joint_rows": 0,
+    "pairs": 192,
+    "raw_table_only_complete_pairs": 0,
+    "raw_table_only_max_joint_rows": 192,
+    "rows": 384,
+    "swapped_conditionals_joint_rows": 0,
+    "uniform_item_joint_rows": 0,
+    "worlds": 96
+  },
+  "files": {
+    "dev-input.jsonl.gz": "ffbd260a0794157977f2aa2d57120840d6f1467fd0853676c610b9969a27745b",
+    "dev-key.jsonl.gz": "22b023ca21db4ac7c378f7a7e602f5b10c6aab4409bc948cf72d92714efb390d"
+  },
+  "generator_sha256": "793bbc286279ee5142da2e6831c4ce91e2111cad2b8feb6a196c8facd9265386",
+  "id": "conditional-diagnostic-20261228",
+  "license": "CC0-1.0",
+  "seed": 737946,
+  "source": "original civilian finite-population examples",
+  "split": "development-only"
+}
