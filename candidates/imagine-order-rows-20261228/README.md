@@ -49,6 +49,12 @@ diamond orders of depth 2 to 4 (`order-unseen-…`), a shape `train.jsonl` never
 - The layouts are made from the generator's own relations, not from a system's reading of the text: they are the
   exact (gold) construction, the bound for a system that would lay the problem out itself.
 
+## A second pack with other layouts
+
+[`imagine-order-rows-spread-20261228`](../imagine-order-rows-spread-20261228/README.md) holds the same rows with the
+three layouts picked to show the most of what the statements leave open (the unknown questions shown as open rise
+from 101 to 142 of the 229 in `valid.jsonl`).
+
 ## How it was made
 
 `export_imagine_order_rows OUT_DIR` (probabilistic-learning-lab `tools/lab-nn/tests/export_imagine_order_rows.cpp`)

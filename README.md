@@ -10,6 +10,8 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 [Order problems with three layouts that fit them](candidates/imagine-order-rows-20261228/README.md): 3,600 train
 and 720 validation rows in the scene-row form, for the joined trainer's first rows on imagined entries
 (`scene_set order`). Made by the Lab's generator; the layouts are exact constructions, not a system's own.
+[The same rows with the layouts picked for spread](candidates/imagine-order-rows-spread-20261228/README.md)
+(`scene_set order-spread`).
 
 ## Conditional second draws · 28 December 2026
 

@@ -1,0 +1,30 @@
+{
+ "name": "imagine-order-rows-spread-20261228",
+ "license": "made by the Lab's generator; free to copy",
+ "builder": {
+  "program": "export_imagine_order_rows (probabilistic-learning-lab tools/lab-nn/tests)",
+  "args": "--worlds spread --train-n 1200 --valid-n 120 --seed 0 --side 336 --margin 0.12",
+  "realisations": 12,
+  "layouts_a_row": 3
+ },
+ "same_questions_as": "candidates/imagine-order-rows-20261228",
+ "files": {
+  "train.jsonl": {
+   "sha256": "0903a057c5358a42a47253347d93dd91198b27fdb9c040bc05ed0f7b89a56ddd",
+   "rows": 3600,
+   "problems": 1200,
+   "classes": {"decided": 2369, "unknown": 1231},
+   "unknown_shown_both_ways": 841,
+   "unknown_open_among_twelve": 909
+  },
+  "valid.jsonl": {
+   "sha256": "03befda872ecd792c0e21b637cf554885b6cb46d10f9abdbb308ca4501a2a085",
+   "rows": 720,
+   "problems": 240,
+   "classes": {"decided": 491, "unknown": 229},
+   "unknown_shown_both_ways": 142,
+   "unknown_open_among_twelve": 158
+  }
+ },
+ "writer": "agent:gluetrain"
+}
