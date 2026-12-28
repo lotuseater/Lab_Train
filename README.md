@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Signed rule wording and scope · 28 December 2026
+
+[Rule-wording controls](reasoning-rule-scope-language-20261228/README.md): 2,304 bilingual development prompts
+cross equivalent wording, relevant signed rules and irrelevant signed rules.
+
 ## Ledger revisions at a cutoff · 28 December 2026
 
 [As-of reimbursement ledgers](reasoning-asof-ledger-versions-20261228/README.md): 864 bilingual worked rows
