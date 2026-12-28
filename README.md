@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Essential conjunction · 28 December 2026
+
+[Signed conjunctive reasoning](reasoning-conjunction-20261228/README.md): 5,832 bilingual worked train rows
+and 3,888 held rows. One numerical fact changes a necessary second or third antecedent while the primary topology
+is fixed. The full oracle passes every verdict and unary-only closure conflicts on every row.
+
 ## Bilingual replay supply · 28 December 2026
 
 [Reasoning and language replay inventory](mixed-topic-27b/candidates/bilingual-supply-20261228/README.md):
