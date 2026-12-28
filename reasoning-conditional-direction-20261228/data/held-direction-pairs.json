@@ -1,0 +1,1025 @@
+{
+  "pairs": [
+    {
+      "forward_id": "direction-held-00-en-000",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-00-en-100"
+    },
+    {
+      "forward_id": "direction-held-00-en-001",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-00-en-101"
+    },
+    {
+      "forward_id": "direction-held-00-en-010",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-00-en-110"
+    },
+    {
+      "forward_id": "direction-held-00-en-011",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-00-en-111"
+    },
+    {
+      "forward_id": "direction-held-00-uk-000",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-00-uk-100"
+    },
+    {
+      "forward_id": "direction-held-00-uk-001",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-00-uk-101"
+    },
+    {
+      "forward_id": "direction-held-00-uk-010",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-00-uk-110"
+    },
+    {
+      "forward_id": "direction-held-00-uk-011",
+      "group_id": "direction-held-00",
+      "id": "direction-held-00/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-00-uk-111"
+    },
+    {
+      "forward_id": "direction-held-01-en-000",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-01-en-100"
+    },
+    {
+      "forward_id": "direction-held-01-en-001",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-01-en-101"
+    },
+    {
+      "forward_id": "direction-held-01-en-010",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-01-en-110"
+    },
+    {
+      "forward_id": "direction-held-01-en-011",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-01-en-111"
+    },
+    {
+      "forward_id": "direction-held-01-uk-000",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-01-uk-100"
+    },
+    {
+      "forward_id": "direction-held-01-uk-001",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-01-uk-101"
+    },
+    {
+      "forward_id": "direction-held-01-uk-010",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-01-uk-110"
+    },
+    {
+      "forward_id": "direction-held-01-uk-011",
+      "group_id": "direction-held-01",
+      "id": "direction-held-01/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-01-uk-111"
+    },
+    {
+      "forward_id": "direction-held-02-en-000",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-02-en-100"
+    },
+    {
+      "forward_id": "direction-held-02-en-001",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-02-en-101"
+    },
+    {
+      "forward_id": "direction-held-02-en-010",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-02-en-110"
+    },
+    {
+      "forward_id": "direction-held-02-en-011",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-02-en-111"
+    },
+    {
+      "forward_id": "direction-held-02-uk-000",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-02-uk-100"
+    },
+    {
+      "forward_id": "direction-held-02-uk-001",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-02-uk-101"
+    },
+    {
+      "forward_id": "direction-held-02-uk-010",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-02-uk-110"
+    },
+    {
+      "forward_id": "direction-held-02-uk-011",
+      "group_id": "direction-held-02",
+      "id": "direction-held-02/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-02-uk-111"
+    },
+    {
+      "forward_id": "direction-held-03-en-000",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-03-en-100"
+    },
+    {
+      "forward_id": "direction-held-03-en-001",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-03-en-101"
+    },
+    {
+      "forward_id": "direction-held-03-en-010",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-03-en-110"
+    },
+    {
+      "forward_id": "direction-held-03-en-011",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-03-en-111"
+    },
+    {
+      "forward_id": "direction-held-03-uk-000",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-03-uk-100"
+    },
+    {
+      "forward_id": "direction-held-03-uk-001",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-03-uk-101"
+    },
+    {
+      "forward_id": "direction-held-03-uk-010",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-03-uk-110"
+    },
+    {
+      "forward_id": "direction-held-03-uk-011",
+      "group_id": "direction-held-03",
+      "id": "direction-held-03/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-03-uk-111"
+    },
+    {
+      "forward_id": "direction-held-04-en-000",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-04-en-100"
+    },
+    {
+      "forward_id": "direction-held-04-en-001",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-04-en-101"
+    },
+    {
+      "forward_id": "direction-held-04-en-010",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-04-en-110"
+    },
+    {
+      "forward_id": "direction-held-04-en-011",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-04-en-111"
+    },
+    {
+      "forward_id": "direction-held-04-uk-000",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-04-uk-100"
+    },
+    {
+      "forward_id": "direction-held-04-uk-001",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-04-uk-101"
+    },
+    {
+      "forward_id": "direction-held-04-uk-010",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-04-uk-110"
+    },
+    {
+      "forward_id": "direction-held-04-uk-011",
+      "group_id": "direction-held-04",
+      "id": "direction-held-04/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-04-uk-111"
+    },
+    {
+      "forward_id": "direction-held-05-en-000",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-05-en-100"
+    },
+    {
+      "forward_id": "direction-held-05-en-001",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-05-en-101"
+    },
+    {
+      "forward_id": "direction-held-05-en-010",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-05-en-110"
+    },
+    {
+      "forward_id": "direction-held-05-en-011",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-05-en-111"
+    },
+    {
+      "forward_id": "direction-held-05-uk-000",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-05-uk-100"
+    },
+    {
+      "forward_id": "direction-held-05-uk-001",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-05-uk-101"
+    },
+    {
+      "forward_id": "direction-held-05-uk-010",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-05-uk-110"
+    },
+    {
+      "forward_id": "direction-held-05-uk-011",
+      "group_id": "direction-held-05",
+      "id": "direction-held-05/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-05-uk-111"
+    },
+    {
+      "forward_id": "direction-held-06-en-000",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-06-en-100"
+    },
+    {
+      "forward_id": "direction-held-06-en-001",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-06-en-101"
+    },
+    {
+      "forward_id": "direction-held-06-en-010",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-06-en-110"
+    },
+    {
+      "forward_id": "direction-held-06-en-011",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-06-en-111"
+    },
+    {
+      "forward_id": "direction-held-06-uk-000",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-06-uk-100"
+    },
+    {
+      "forward_id": "direction-held-06-uk-001",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-06-uk-101"
+    },
+    {
+      "forward_id": "direction-held-06-uk-010",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-06-uk-110"
+    },
+    {
+      "forward_id": "direction-held-06-uk-011",
+      "group_id": "direction-held-06",
+      "id": "direction-held-06/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-06-uk-111"
+    },
+    {
+      "forward_id": "direction-held-07-en-000",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-07-en-100"
+    },
+    {
+      "forward_id": "direction-held-07-en-001",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-07-en-101"
+    },
+    {
+      "forward_id": "direction-held-07-en-010",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-07-en-110"
+    },
+    {
+      "forward_id": "direction-held-07-en-011",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-07-en-111"
+    },
+    {
+      "forward_id": "direction-held-07-uk-000",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-07-uk-100"
+    },
+    {
+      "forward_id": "direction-held-07-uk-001",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-07-uk-101"
+    },
+    {
+      "forward_id": "direction-held-07-uk-010",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-07-uk-110"
+    },
+    {
+      "forward_id": "direction-held-07-uk-011",
+      "group_id": "direction-held-07",
+      "id": "direction-held-07/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-07-uk-111"
+    },
+    {
+      "forward_id": "direction-held-08-en-000",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-08-en-100"
+    },
+    {
+      "forward_id": "direction-held-08-en-001",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-08-en-101"
+    },
+    {
+      "forward_id": "direction-held-08-en-010",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-08-en-110"
+    },
+    {
+      "forward_id": "direction-held-08-en-011",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-08-en-111"
+    },
+    {
+      "forward_id": "direction-held-08-uk-000",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-08-uk-100"
+    },
+    {
+      "forward_id": "direction-held-08-uk-001",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-08-uk-101"
+    },
+    {
+      "forward_id": "direction-held-08-uk-010",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-08-uk-110"
+    },
+    {
+      "forward_id": "direction-held-08-uk-011",
+      "group_id": "direction-held-08",
+      "id": "direction-held-08/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-08-uk-111"
+    },
+    {
+      "forward_id": "direction-held-09-en-000",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-09-en-100"
+    },
+    {
+      "forward_id": "direction-held-09-en-001",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-09-en-101"
+    },
+    {
+      "forward_id": "direction-held-09-en-010",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-09-en-110"
+    },
+    {
+      "forward_id": "direction-held-09-en-011",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-09-en-111"
+    },
+    {
+      "forward_id": "direction-held-09-uk-000",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-09-uk-100"
+    },
+    {
+      "forward_id": "direction-held-09-uk-001",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-09-uk-101"
+    },
+    {
+      "forward_id": "direction-held-09-uk-010",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-09-uk-110"
+    },
+    {
+      "forward_id": "direction-held-09-uk-011",
+      "group_id": "direction-held-09",
+      "id": "direction-held-09/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-09-uk-111"
+    },
+    {
+      "forward_id": "direction-held-10-en-000",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-10-en-100"
+    },
+    {
+      "forward_id": "direction-held-10-en-001",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-10-en-101"
+    },
+    {
+      "forward_id": "direction-held-10-en-010",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-10-en-110"
+    },
+    {
+      "forward_id": "direction-held-10-en-011",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-10-en-111"
+    },
+    {
+      "forward_id": "direction-held-10-uk-000",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-10-uk-100"
+    },
+    {
+      "forward_id": "direction-held-10-uk-001",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-10-uk-101"
+    },
+    {
+      "forward_id": "direction-held-10-uk-010",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-10-uk-110"
+    },
+    {
+      "forward_id": "direction-held-10-uk-011",
+      "group_id": "direction-held-10",
+      "id": "direction-held-10/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-10-uk-111"
+    },
+    {
+      "forward_id": "direction-held-11-en-000",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-11-en-100"
+    },
+    {
+      "forward_id": "direction-held-11-en-001",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-11-en-101"
+    },
+    {
+      "forward_id": "direction-held-11-en-010",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-11-en-110"
+    },
+    {
+      "forward_id": "direction-held-11-en-011",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-11-en-111"
+    },
+    {
+      "forward_id": "direction-held-11-uk-000",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-11-uk-100"
+    },
+    {
+      "forward_id": "direction-held-11-uk-001",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-11-uk-101"
+    },
+    {
+      "forward_id": "direction-held-11-uk-010",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-11-uk-110"
+    },
+    {
+      "forward_id": "direction-held-11-uk-011",
+      "group_id": "direction-held-11",
+      "id": "direction-held-11/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-11-uk-111"
+    },
+    {
+      "forward_id": "direction-held-12-en-000",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-12-en-100"
+    },
+    {
+      "forward_id": "direction-held-12-en-001",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-12-en-101"
+    },
+    {
+      "forward_id": "direction-held-12-en-010",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-12-en-110"
+    },
+    {
+      "forward_id": "direction-held-12-en-011",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-12-en-111"
+    },
+    {
+      "forward_id": "direction-held-12-uk-000",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-12-uk-100"
+    },
+    {
+      "forward_id": "direction-held-12-uk-001",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-12-uk-101"
+    },
+    {
+      "forward_id": "direction-held-12-uk-010",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-12-uk-110"
+    },
+    {
+      "forward_id": "direction-held-12-uk-011",
+      "group_id": "direction-held-12",
+      "id": "direction-held-12/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-12-uk-111"
+    },
+    {
+      "forward_id": "direction-held-13-en-000",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-13-en-100"
+    },
+    {
+      "forward_id": "direction-held-13-en-001",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-13-en-101"
+    },
+    {
+      "forward_id": "direction-held-13-en-010",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-13-en-110"
+    },
+    {
+      "forward_id": "direction-held-13-en-011",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-13-en-111"
+    },
+    {
+      "forward_id": "direction-held-13-uk-000",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-13-uk-100"
+    },
+    {
+      "forward_id": "direction-held-13-uk-001",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-13-uk-101"
+    },
+    {
+      "forward_id": "direction-held-13-uk-010",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-13-uk-110"
+    },
+    {
+      "forward_id": "direction-held-13-uk-011",
+      "group_id": "direction-held-13",
+      "id": "direction-held-13/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-13-uk-111"
+    },
+    {
+      "forward_id": "direction-held-14-en-000",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-14-en-100"
+    },
+    {
+      "forward_id": "direction-held-14-en-001",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-14-en-101"
+    },
+    {
+      "forward_id": "direction-held-14-en-010",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-14-en-110"
+    },
+    {
+      "forward_id": "direction-held-14-en-011",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-14-en-111"
+    },
+    {
+      "forward_id": "direction-held-14-uk-000",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-14-uk-100"
+    },
+    {
+      "forward_id": "direction-held-14-uk-001",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-14-uk-101"
+    },
+    {
+      "forward_id": "direction-held-14-uk-010",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-14-uk-110"
+    },
+    {
+      "forward_id": "direction-held-14-uk-011",
+      "group_id": "direction-held-14",
+      "id": "direction-held-14/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-14-uk-111"
+    },
+    {
+      "forward_id": "direction-held-15-en-000",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-15-en-100"
+    },
+    {
+      "forward_id": "direction-held-15-en-001",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-15-en-101"
+    },
+    {
+      "forward_id": "direction-held-15-en-010",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-15-en-110"
+    },
+    {
+      "forward_id": "direction-held-15-en-011",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-15-en-111"
+    },
+    {
+      "forward_id": "direction-held-15-uk-000",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-15-uk-100"
+    },
+    {
+      "forward_id": "direction-held-15-uk-001",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-15-uk-101"
+    },
+    {
+      "forward_id": "direction-held-15-uk-010",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-15-uk-110"
+    },
+    {
+      "forward_id": "direction-held-15-uk-011",
+      "group_id": "direction-held-15",
+      "id": "direction-held-15/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-15-uk-111"
+    },
+    {
+      "forward_id": "direction-held-16-en-000",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-16-en-100"
+    },
+    {
+      "forward_id": "direction-held-16-en-001",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-16-en-101"
+    },
+    {
+      "forward_id": "direction-held-16-en-010",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-16-en-110"
+    },
+    {
+      "forward_id": "direction-held-16-en-011",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-16-en-111"
+    },
+    {
+      "forward_id": "direction-held-16-uk-000",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-16-uk-100"
+    },
+    {
+      "forward_id": "direction-held-16-uk-001",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-16-uk-101"
+    },
+    {
+      "forward_id": "direction-held-16-uk-010",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-16-uk-110"
+    },
+    {
+      "forward_id": "direction-held-16-uk-011",
+      "group_id": "direction-held-16",
+      "id": "direction-held-16/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-16-uk-111"
+    },
+    {
+      "forward_id": "direction-held-17-en-000",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/en/0/0",
+      "language": "en",
+      "reverse_id": "direction-held-17-en-100"
+    },
+    {
+      "forward_id": "direction-held-17-en-001",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/en/0/1",
+      "language": "en",
+      "reverse_id": "direction-held-17-en-101"
+    },
+    {
+      "forward_id": "direction-held-17-en-010",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/en/1/0",
+      "language": "en",
+      "reverse_id": "direction-held-17-en-110"
+    },
+    {
+      "forward_id": "direction-held-17-en-011",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/en/1/1",
+      "language": "en",
+      "reverse_id": "direction-held-17-en-111"
+    },
+    {
+      "forward_id": "direction-held-17-uk-000",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/uk/0/0",
+      "language": "uk",
+      "reverse_id": "direction-held-17-uk-100"
+    },
+    {
+      "forward_id": "direction-held-17-uk-001",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/uk/0/1",
+      "language": "uk",
+      "reverse_id": "direction-held-17-uk-101"
+    },
+    {
+      "forward_id": "direction-held-17-uk-010",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/uk/1/0",
+      "language": "uk",
+      "reverse_id": "direction-held-17-uk-110"
+    },
+    {
+      "forward_id": "direction-held-17-uk-011",
+      "group_id": "direction-held-17",
+      "id": "direction-held-17/uk/1/1",
+      "language": "uk",
+      "reverse_id": "direction-held-17-uk-111"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "input": {
+      "file": "held-input.jsonl.gz",
+      "rows": 288,
+      "sha256": "46b935773dd4e2881e49cab11fca4cc7fc69db22cdb69ffc531a6a9094cdfdc2"
+    },
+    "key": {
+      "file": "held-key.jsonl.gz",
+      "rows": 288,
+      "sha256": "14fb2590060b7b7e2bd6d3eb8b94b885227e6b213b8bf04227d87f24695085ea"
+    }
+  }
+}

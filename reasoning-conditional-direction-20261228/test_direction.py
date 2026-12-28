@@ -1,10 +1,12 @@
+import json
 import re
 from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from build import HERE, build, rows
+from build import build, rows
+from pair_index import DATA, OUTPUT, build as build_pair_index
 from score import converse_shortcut, score
 
 
@@ -13,10 +15,11 @@ class DirectionTest(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             out = Path(tmp)
             build(out)
-            for expected in (HERE / "data").iterdir():
-                self.assertEqual(
-                    expected.read_bytes(), (out / expected.name).read_bytes()
-                )
+            manifest = json.loads((DATA / "MANIFEST.json").read_text(encoding="utf-8"))
+            filenames = {"MANIFEST.json", *manifest["files"]}
+            self.assertEqual(filenames, {path.name for path in out.iterdir()})
+            for name in filenames:
+                self.assertEqual((DATA / name).read_bytes(), (out / name).read_bytes())
         train = list(rows("train"))
         held = list(rows("held"))
         self.assertEqual((len(train), len(held)), (576, 288))
@@ -41,6 +44,22 @@ class DirectionTest(unittest.TestCase):
             else:
                 prompts[pair] = words, key["label"]
         self.assertFalse(prompts)
+
+    def test_explicit_pair_index_covers_every_held_row_once(self):
+        published = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        self.assertEqual(published, build_pair_index(DATA))
+        pairs = published["pairs"]
+        self.assertEqual(len({pair["id"] for pair in pairs}), 144)
+        member_ids = Counter(
+            pair[field] for pair in pairs for field in ("forward_id", "reverse_id")
+        )
+        self.assertEqual(
+            member_ids, Counter(sample["id"] for sample, _ in rows("held"))
+        )
+        for pair in pairs:
+            self.assertEqual(
+                set(pair), {"id", "group_id", "language", "forward_id", "reverse_id"}
+            )
 
     def test_pair_scores(self):
         keys = [key for _, key in rows("held")]
