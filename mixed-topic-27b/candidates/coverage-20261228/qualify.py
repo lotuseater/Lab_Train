@@ -30,6 +30,14 @@ def qualify(external, tokenizer_file, base, out, lab=None, json_include=None):
     if pilot.digest(base) != expected:
         raise ValueError("baseline pack differs from #242")
     data = HERE / "data"
+    manifest_path = data / "MANIFEST.json"
+    manifest_bytes = manifest_path.read_bytes()
+    manifest = json.loads(manifest_bytes)
+    def check_bank():
+        if (manifest_path.read_bytes() != manifest_bytes or any(
+                pilot.digest(data / name) != info["sha256"] for name, info in manifest["files"].items())):
+            raise ValueError("coverage bank does not match its frozen manifest")
+    check_bank()
     old_guards = {name: path for name, path in inputs.items()
                   if name not in pilot.PACK_TOPICS and name != "topics21"}
     frozen_index = pilot.HoldoutIndex(old_guards)
@@ -121,6 +129,7 @@ def qualify(external, tokenizer_file, base, out, lab=None, json_include=None):
                 maximum = max(maximum, int(statements))
         audit["native_addon"] = {"rows": len(addon), "max_statements": maximum,
                                  "tsv_sha256": pilot.digest(layout_path)}
+    check_bank()
     (out / "ADMISSION.json").write_text(json.dumps(audit, indent=2, sort_keys=True) + "\n")
 
 
