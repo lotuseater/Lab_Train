@@ -1,0 +1,43 @@
+{
+  "audit": {
+    "held": {
+      "aggregate_only_complete_pairs": 0,
+      "aggregate_only_joint_ceiling": 288,
+      "ignore_batch_scope_joint_rows": 0,
+      "independence_joint_rows": 0,
+      "reverse_direction_joint_rows": 0,
+      "rows": 576,
+      "same_margins_and_aggregate_pairs": 288,
+      "worlds": 144
+    },
+    "train": {
+      "aggregate_only_complete_pairs": 0,
+      "aggregate_only_joint_ceiling": 576,
+      "ignore_batch_scope_joint_rows": 0,
+      "independence_joint_rows": 0,
+      "reverse_direction_joint_rows": 0,
+      "rows": 1152,
+      "same_margins_and_aggregate_pairs": 576,
+      "worlds": 288
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 576,
+      "sha256": "10a8b0239bebf70ca81573176dc4756700c00d28688edb9a3363ad3763d906ae"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 576,
+      "sha256": "ed762a9f6dd9d0bbae62bfa6ead7efae3c30264d3c89ddc4ac32ef771a4d8a4c"
+    },
+    "train.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "5e7c82a02d0f65f85a91153fa3faab61e7b8e6f8e41163d34fb54e62d72f60be"
+    }
+  },
+  "generator_sha256": "b9f9138a938b249e26b12239c48b37d4b2c9e855f49b83c3bb6f56fb15df0273",
+  "id": "conditional-joint-20261228",
+  "license": "CC0-1.0",
+  "seed": 736220,
+  "source": "Original civilian finite-population examples"
+}
