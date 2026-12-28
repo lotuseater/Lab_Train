@@ -21,15 +21,19 @@
    ],
    [
     "r_fact",
-    56
-   ],
-   [
-    "r_fact",
-    57
+    54
    ],
    [
     "r_fact",
     58
+   ],
+   [
+    "r_fact",
+    59
+   ],
+   [
+    "r_fact",
+    60
    ],
    [
     "r_not",
@@ -45,7 +49,19 @@
    ],
    [
     "r_not",
+    51
+   ],
+   [
+    "r_not",
     52
+   ],
+   [
+    "r_not",
+    53
+   ],
+   [
+    "r_not",
+    54
    ],
    [
     "r_if",
@@ -81,6 +97,10 @@
    ],
    [
     "r_ifnot",
+    54
+   ],
+   [
+    "r_ifnot",
     55
    ],
    [
@@ -89,7 +109,11 @@
    ],
    [
     "r_ifnot",
-    61
+    59
+   ],
+   [
+    "r_ifnot",
+    63
    ],
    [
     "r_and",
@@ -1884,13 +1908,13 @@
      "axis": "frame-order",
      "extra": true,
      "index": 52,
-     "text": "{x} is {on} {k} times out of 10 under {y} {state}."
+     "text": "{x} is {on} {k} times out of 10 in the cases with {y} {state}."
     },
     {
      "axis": "frame-nominal",
      "extra": true,
      "index": 53,
-     "text": "{y} {state} goes along with {x} {on} {k} times in 10."
+     "text": "Given {y} {state}, the count for {x} {on} is {k} in 10."
     },
     {
      "axis": "frame-order",
@@ -3432,30 +3456,42 @@
      "axis": "frame-qa",
      "extra": true,
      "index": 54,
-     "text": "Is it true that {who} is {trait}? It is."
+     "text": "Is it false that {who} is {trait}? No."
     },
     {
      "axis": "frame-qa",
      "extra": true,
      "index": 55,
+     "text": "Would it be wrong to call {who} {trait}? No."
+    },
+    {
+     "axis": "frame-qa",
+     "extra": true,
+     "index": 56,
+     "text": "Is it true that {who} is {trait}? It is."
+    },
+    {
+     "axis": "frame-qa",
+     "extra": true,
+     "index": 57,
      "text": "Does the word {trait} fit {who}? It does."
     },
     {
      "axis": "frame-neg",
      "extra": true,
-     "index": 56,
+     "index": 58,
      "text": "Nobody denies that {who} is {trait}."
     },
     {
      "axis": "frame-neg",
      "extra": true,
-     "index": 57,
+     "index": 59,
      "text": "No one doubts that {who} is {trait}."
     },
     {
      "axis": "frame-neg",
      "extra": true,
-     "index": 58,
+     "index": 60,
      "text": "It would be wrong to say that {who} is not {trait}."
     }
    ]
@@ -4128,48 +4164,60 @@
      "axis": "frame-qa",
      "extra": true,
      "index": 54,
-     "text": "Are those who are {trait} also {trait2}? None of them."
+     "text": "Does being {trait} rule out being {trait2}? Yes."
     },
     {
      "axis": "frame-qa",
      "extra": true,
      "index": 55,
-     "text": "Can someone be {trait} and {trait2}? No."
+     "text": "Is it impossible to be {trait} and {trait2} at once? Yes."
     },
     {
      "axis": "frame-qa",
      "extra": true,
      "index": 56,
+     "text": "Are those who are {trait} also {trait2}? None of them."
+    },
+    {
+     "axis": "frame-qa",
+     "extra": true,
+     "index": 57,
+     "text": "Can someone be {trait} and {trait2}? No."
+    },
+    {
+     "axis": "frame-qa",
+     "extra": true,
+     "index": 58,
      "text": "Does being {trait} allow being {trait2}? It does not."
     },
     {
      "axis": "frame-nominal",
      "extra": true,
-     "index": 57,
+     "index": 59,
      "text": "Being {trait} excludes being {trait2}."
     },
     {
      "axis": "frame-nominal",
      "extra": true,
-     "index": 58,
+     "index": 60,
      "text": "Where there is {trait}, there is no {trait2}."
     },
     {
      "axis": "frame-nominal",
      "extra": true,
-     "index": 59,
+     "index": 61,
      "text": "{trait} and {trait2} never go together in one person."
     },
     {
      "axis": "frame-order",
      "extra": true,
-     "index": 60,
+     "index": 62,
      "text": "{trait2} is false of anyone {trait}."
     },
     {
      "axis": "frame-order",
      "extra": true,
-     "index": 61,
+     "index": 63,
      "text": "Not {trait2}: that goes for everyone {trait}."
     }
    ]
@@ -4455,21 +4503,33 @@
      "text": "Is {who} {trait}? No."
     },
     {
-     "axis": "frame-neg",
+     "axis": "frame-qa",
      "extra": true,
      "index": 51,
-     "text": "Nobody would say that {who} is {trait}."
+     "text": "Would it be wrong to call {who} {trait}? Yes."
+    },
+    {
+     "axis": "frame-qa",
+     "extra": true,
+     "index": 52,
+     "text": "Is the word {trait} wrong for {who}? Yes."
     },
     {
      "axis": "frame-neg",
      "extra": true,
-     "index": 52,
+     "index": 53,
+     "text": "{who} is anything but {trait}."
+    },
+    {
+     "axis": "frame-neg",
+     "extra": true,
+     "index": 54,
      "text": "There is nothing {trait} about {who}."
     },
     {
      "axis": "frame-order",
      "extra": true,
-     "index": 53,
+     "index": 55,
      "text": "{trait} is not the word for {who}."
     }
    ]

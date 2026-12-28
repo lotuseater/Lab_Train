@@ -60,11 +60,13 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 51 [split] As for Vera, everyone who checks finds that the person is graceful.
 - 52 [split] Turning to Vera, we have a settled truth, namely that being graceful applies.
 - 53 [frame-qa] Is Vera graceful? Yes.
-- 54 [frame-qa] Is it true that Vera is graceful? It is.
-- 55 [frame-qa] Does the word graceful fit Vera? It does.
-- 56 [frame-neg] Nobody denies that Vera is graceful.  **FLAG: polarity**
-- 57 [frame-neg] No one doubts that Vera is graceful.  **FLAG: polarity**
-- 58 [frame-neg] It would be wrong to say that Vera is not graceful.  **FLAG: polarity**
+- 54 [frame-qa] Is it false that Vera is graceful? No.  **FLAG: polarity**
+- 55 [frame-qa] Would it be wrong to call Vera graceful? No.
+- 56 [frame-qa] Is it true that Vera is graceful? It is.
+- 57 [frame-qa] Does the word graceful fit Vera? It does.
+- 58 [frame-neg] Nobody denies that Vera is graceful.  **FLAG: polarity**
+- 59 [frame-neg] No one doubts that Vera is graceful.  **FLAG: polarity**
+- 60 [frame-neg] It would be wrong to say that Vera is not graceful.  **FLAG: polarity**
 
 ### r_not {"trait":"naive","who":"Pavel"}
 
@@ -119,9 +121,11 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 48 [negation] Pavel fails to be naive.
 - 49 [negation] Pavel is in no way naive.
 - 50 [frame-qa] Is Pavel naive? No.  **FLAG: polarity**
-- 51 [frame-neg] Nobody would say that Pavel is naive.
-- 52 [frame-neg] There is nothing naive about Pavel.  **FLAG: polarity**
-- 53 [frame-order] Naive is not the word for Pavel.
+- 51 [frame-qa] Would it be wrong to call Pavel naive? Yes.  **FLAG: polarity**
+- 52 [frame-qa] Is the word naive wrong for Pavel? Yes.  **FLAG: polarity**
+- 53 [frame-neg] Pavel is anything but naive.  **FLAG: polarity**
+- 54 [frame-neg] There is nothing naive about Pavel.  **FLAG: polarity**
+- 55 [frame-order] Naive is not the word for Pavel.
 
 ### r_if {"trait":"patient","trait2":"polite"}
 
@@ -247,14 +251,16 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 51 [negation] Anyone who is naive cannot be polite.
 - 52 [negation] Whoever is naive is by no means polite.
 - 53 [frame-qa] Is any naive person polite? No, none.
-- 54 [frame-qa] Are those who are naive also polite? None of them.
-- 55 [frame-qa] Can someone be naive and polite? No.  **FLAG: polarity**
-- 56 [frame-qa] Does being naive allow being polite? It does not.
-- 57 [frame-nominal] Being naive excludes being polite.  **FLAG: polarity**
-- 58 [frame-nominal] Where there is naive, there is no polite.
-- 59 [frame-nominal] Naive and polite never go together in one person.
-- 60 [frame-order] Polite is false of anyone naive.
-- 61 [frame-order] Not polite: that goes for everyone naive.  **FLAG: polarity**
+- 54 [frame-qa] Does being naive rule out being polite? Yes.  **FLAG: polarity**
+- 55 [frame-qa] Is it impossible to be naive and polite at once? Yes.  **FLAG: polarity**
+- 56 [frame-qa] Are those who are naive also polite? None of them.
+- 57 [frame-qa] Can someone be naive and polite? No.  **FLAG: polarity**
+- 58 [frame-qa] Does being naive allow being polite? It does not.
+- 59 [frame-nominal] Being naive excludes being polite.  **FLAG: polarity**
+- 60 [frame-nominal] Where there is naive, there is no polite.
+- 61 [frame-nominal] Naive and polite never go together in one person.
+- 62 [frame-order] Polite is false of anyone naive.
+- 63 [frame-order] Not polite: that goes for everyone naive.  **FLAG: polarity**
 
 ### r_and {"trait":"thoughtful","trait2":"careful","trait3":"reliable"}
 
@@ -490,8 +496,8 @@ Check that each sentence states exactly its record: who acts, who receives, whic
 - 49 [frame-qa] Suppose the dove is asleep. What share of 10 cases then has the goat awake? 6.
 - 50 [frame-order] The goat turns out awake 6 times in 10 where the dove is asleep.
 - 51 [frame-order] Awake is the state of the goat in 6 of 10 cases, provided the dove is asleep.
-- 52 [frame-order] The goat is awake 6 times out of 10 under the dove asleep.
-- 53 [frame-nominal] The dove asleep goes along with the goat awake 6 times in 10.
+- 52 [frame-order] The goat is awake 6 times out of 10 in the cases with the dove asleep.
+- 53 [frame-nominal] Given the dove asleep, the count for the goat awake is 6 in 10.
 - 54 [frame-order] Take 10 cases where the dove is asleep: the goat is awake in 6.
 
 ### q_chance {"on":"awake","x":"the goat"}
