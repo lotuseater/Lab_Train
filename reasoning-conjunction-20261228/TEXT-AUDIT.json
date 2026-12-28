@@ -1,0 +1,12 @@
+{
+  "held": {
+    "cnf_match": 3888,
+    "proof_depth_match": 3888,
+    "unary_conflict": 3888
+  },
+  "train": {
+    "cnf_match": 5832,
+    "proof_depth_match": 5832,
+    "unary_conflict": 5832
+  }
+}
