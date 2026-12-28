@@ -1,0 +1,179 @@
+{
+  "counts": {
+    "alias-ledger-support": {
+      "held_en": 480,
+      "held_uk": 480,
+      "held_worlds": 24,
+      "train_en": 960,
+      "train_uk": 960,
+      "train_worlds": 48
+    },
+    "alias-slot-control": {
+      "held_en": 576,
+      "held_uk": 576,
+      "held_worlds": 12,
+      "train_en": 1152,
+      "train_uk": 1152,
+      "train_worlds": 24
+    },
+    "asof-ledger-versions": {
+      "held_en": 216,
+      "held_uk": 216,
+      "held_worlds": 18,
+      "train_en": 432,
+      "train_uk": 432,
+      "train_worlds": 36
+    },
+    "scope-reinstatement": {
+      "held_en": 144,
+      "held_uk": 144,
+      "held_worlds": 12,
+      "train_en": 288,
+      "train_uk": 288,
+      "train_worlds": 24
+    },
+    "shared-cutoff-gaps": {
+      "held_en": 648,
+      "held_uk": 648,
+      "held_worlds": 12,
+      "train_en": 1296,
+      "train_uk": 1296,
+      "train_worlds": 24
+    },
+    "uncertain-shared-cutoff": {
+      "held_en": 144,
+      "held_uk": 144,
+      "held_worlds": 12,
+      "train_en": 288,
+      "train_uk": 288,
+      "train_worlds": 24
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 4416,
+      "sha256": "85645e7df350060c4950565bf5bf44478ffc9f98b71a002affca55693df2b944"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 4416,
+      "sha256": "2d78b5cf90019b344979266ddd80260564a2ec911726845e23d732789604ce33"
+    },
+    "train.jsonl.gz": {
+      "rows": 8832,
+      "sha256": "850ce2dececcfaf1a5376785d8a4f4d8aa0c77451a38a97c164216fb8e24be8b"
+    }
+  },
+  "license": "CC0-1.0",
+  "packed_text_field": "prompt plus LF plus response (native default text field)",
+  "sources": {
+    "alias-ledger-support": {
+      "files": {
+        "held-input.jsonl.gz": {
+          "rows": 960,
+          "sha256": "13d41200c5fa71213bcb8801d2d454439eecf524c408ef8bcc6e99477a4d269e"
+        },
+        "held-key.jsonl.gz": {
+          "rows": 960,
+          "sha256": "8aeb97ba6ea251ae258caf55fe5ef134863a01e4831b2432646c2f791d3ec81a"
+        },
+        "train.jsonl.gz": {
+          "rows": 1920,
+          "sha256": "d3f7fe328dd40f666357f161afe16deaec63efcae109469e1659e100df8aa0b3"
+        }
+      },
+      "pr": "259",
+      "source_manifest_sha256": "ee342de1433ff415a6ddb8bef9b06d98ba9a4e43dffd4dbd2ad834cc2ef2ac5d"
+    },
+    "alias-slot-control": {
+      "files": {
+        "held-input.jsonl.gz": {
+          "rows": 1152,
+          "sha256": "a5349d3f2e67e6099c0ddffcb09a32e0e3eb0eb40bd07193c6ac643e95cf073d"
+        },
+        "held-key.jsonl.gz": {
+          "rows": 1152,
+          "sha256": "fbc74f1b4ce872347f86920384366e4c83358402198ac9aafba3fbacdd5dc780"
+        },
+        "train.jsonl.gz": {
+          "rows": 2304,
+          "sha256": "1bdf511e4b787623878f1e6dd346ed390d286577b640ee4b48b26f0c26e31391"
+        }
+      },
+      "pr": "261",
+      "source_manifest_sha256": "06c41f4aa903689b97e29d505414bb2416c35135154cde9e0cf92f6ac3a87cc8"
+    },
+    "asof-ledger-versions": {
+      "files": {
+        "held-input.jsonl.gz": {
+          "rows": 432,
+          "sha256": "7bfe12a78da703a803a36b07dc8d3d93667125be8d9b9b6ad6cfe98802dd62f5"
+        },
+        "held-key.jsonl.gz": {
+          "rows": 432,
+          "sha256": "8e63301ec7a6fe5787bf7e5193e4d22214ea49c5fb1cff1a434f6484edea68e5"
+        },
+        "train.jsonl.gz": {
+          "rows": 864,
+          "sha256": "76a43d42a9ab5d449d024405bd1fb39e44f00dcb608d48d6224d9c0a6625b253"
+        }
+      },
+      "pr": "263",
+      "source_manifest_sha256": "0e85a4075640acb1b34ff666c397abea0c6dded529d881d66fd151ea74c6ac23"
+    },
+    "scope-reinstatement": {
+      "files": {
+        "held-input.jsonl.gz": {
+          "rows": 288,
+          "sha256": "dcdc8b60ce9dd46fbdc4fdf0f2c08ed87c9c5665c5c3fc6b234f7ddc1e7ab125"
+        },
+        "held-key.jsonl.gz": {
+          "rows": 288,
+          "sha256": "a598da4e874bbab40a17df5ab722b2bef6015873d5065caf7cc3c5b45565f502"
+        },
+        "train.jsonl.gz": {
+          "rows": 576,
+          "sha256": "8929732b9bbbac454c8ce89c00c1e19724cbf2cfdc55c91a35f5152c32074d0b"
+        }
+      },
+      "pr": "268",
+      "source_manifest_sha256": "5299863edeb34b78db4704d3b3636c01108dc6b1e5f61c3eaf03fffb687d6e7b"
+    },
+    "shared-cutoff-gaps": {
+      "files": {
+        "held-input.jsonl.gz": {
+          "rows": 1296,
+          "sha256": "d54c1827a1e1cee609b63a1336ffd4cab923f38b55313f7c3ca9de64f4105bcf"
+        },
+        "held-key.jsonl.gz": {
+          "rows": 1296,
+          "sha256": "24d44969c6a93f431f491fd4971217f0ce95c7a111db5c72b46ffc1414d15e90"
+        },
+        "train.jsonl.gz": {
+          "rows": 2592,
+          "sha256": "6e2807dfbfb0390ae34d51c34703c8a7c5f644371f50561c8394e2e8bceebdad"
+        }
+      },
+      "pr": "266",
+      "source_manifest_sha256": "e7a14c82b4c83cb6af3c6a4419d90fe75e6f15b122ceb6ed1966f333995d897e"
+    },
+    "uncertain-shared-cutoff": {
+      "files": {
+        "held-input.jsonl.gz": {
+          "rows": 288,
+          "sha256": "2ffd0015825cd1483f1e17e0f10a8e1379d4757bdefcc90be7a52f7d97b39726"
+        },
+        "held-key.jsonl.gz": {
+          "rows": 288,
+          "sha256": "3bc73234160895cf67368d450ce695a05b16cb77862fe107faa0fc890a535bf8"
+        },
+        "train.jsonl.gz": {
+          "rows": 576,
+          "sha256": "aed0b10e48dfe87e170ddc5cc360218622d14f2b2a1a24580d6d025cb2c897b9"
+        }
+      },
+      "pr": "267",
+      "source_manifest_sha256": "ba630404b41a282abe38d8e26bd17f583814aa821aa46fc0b790bbcc2de52b0c"
+    }
+  },
+  "version": "ledger-text-family-v1"
+}
