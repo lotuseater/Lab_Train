@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Payment slot and alias selection · 28 December 2026
+
+[Single-payment slot controls](reasoning-alias-slot-control-20261228/README.md): 2,304 bilingual worked rows
+and 1,152 public held rows cross which payment is requested with which link or payment is withdrawn.
+
 ## Everyday exceptions and language retention · 28 December 2026
 
 [Matched exception notices](ordinary-language-exceptions-20261228/README.md): 72 English and Ukrainian

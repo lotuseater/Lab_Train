@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "held": {
+      "ambiguity": 96,
+      "known": 576,
+      "no_amount": 144,
+      "no_link": 336
+    },
+    "train": {
+      "ambiguity": 192,
+      "known": 1152,
+      "no_amount": 288,
+      "no_link": 672
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "a5349d3f2e67e6099c0ddffcb09a32e0e3eb0eb40bd07193c6ac643e95cf073d"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "fbc74f1b4ce872347f86920384366e4c83358402198ac9aafba3fbacdd5dc780"
+    },
+    "train.jsonl.gz": {
+      "rows": 2304,
+      "sha256": "1bdf511e4b787623878f1e6dd346ed390d286577b640ee4b48b26f0c26e31391"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 75877596,
+  "source": "Original civilian expense ledgers",
+  "worlds": {
+    "held": 12,
+    "train": 24
+  }
+}

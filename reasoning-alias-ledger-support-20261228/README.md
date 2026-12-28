@@ -22,3 +22,5 @@ python -B score.py --key data/held-key.jsonl.gz --ignore-withdrawals data/held-i
 ```
 
 The manifest records provenance, splits and hashes. The qualification report records the named overlap and tokenizer checks and the native Stage C train reader at 512. Run `qualify.py --help` with the pinned [#242 baseline inputs](../mixed-topic-27b/candidates/ce-pilot-20261228/README.md). The held key and synthetic scoring controls remain outside CE.
+
+For a separate cross of payment number, alias type, and the two withdrawal mechanisms, see [the slot control](../reasoning-alias-slot-control-20261228/README.md).
