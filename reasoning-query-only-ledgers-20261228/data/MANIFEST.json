@@ -1,0 +1,17 @@
+{
+  "files": {
+    "dev-input.jsonl.gz": "0a8eb1996bc4cee51ddc49405d10d07ac3b4d277d7f32bb02d0535ecf491dd3f",
+    "dev-key.jsonl.gz": "f4d8e31d0d703b105c92e0e8a866b7299421cff87fdbbbd77eb9f152b275cc80"
+  },
+  "license": "CC0-1.0",
+  "rows": 864,
+  "seed": 7510254,
+  "source": "Original civilian bookkeeping tasks",
+  "triplets": 288,
+  "verdicts": {
+    "false": 288,
+    "true": 288,
+    "unknown": 288
+  },
+  "worlds": 72
+}

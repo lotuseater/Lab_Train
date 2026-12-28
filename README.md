@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Fixed-evidence query changes · 28 December 2026
+
+[Query-target ledgers](reasoning-query-only-ledgers-20261228/README.md): 864 English and Ukrainian development
+prompts. Each matched triplet keeps the ledger fixed and changes only the queried counter.
+
 ## Bounded whole-pack choice · 28 December 2026
 
 [Pack choice in English and Ukrainian](reasoning-pack-feasibility-20261228/README.md): 768 worked train
