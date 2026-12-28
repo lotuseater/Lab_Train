@@ -1,0 +1,30 @@
+{
+  "source_artifacts": {
+    "held-input.jsonl.gz": {
+      "rows": 3888,
+      "sha256_gzip": "a1c5d6ccb4a84ec411b058b0e6d0f3ee6d6d435521f7cbaf603ac0d06592f54a",
+      "sha256_uncompressed": "a4b4641028284ae51f8bae189a2d59510a8830406e065eba4bdb9337a37581cc"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 3888,
+      "sha256_gzip": "88e9dc7535979722ae191ff75bce33e5a40273fe961d91c08bb0a9a6665cb230",
+      "sha256_uncompressed": "1964e9246ad25e3a4ea28a65d4e5dddd37396baa145692b55ba604a37a527964"
+    },
+    "train.jsonl.gz": {
+      "rows": 5832,
+      "sha256_gzip": "f894289876ce4581ad81d6ca54e962c033fb63404c92b5fb58e7bc76f56a3592",
+      "sha256_uncompressed": "fef9d3ee32a7e5a075025a65129599940705c68c32909090ce082b096f1711f6"
+    }
+  },
+  "source_merge": "e7a0f39e52af1552cef1b6d10ac96e1d912a0131",
+  "splits": {
+    "held": {
+      "arithmetic_sign_rule_right": 3888,
+      "rows": 3888
+    },
+    "train": {
+      "arithmetic_sign_rule_right": 5832,
+      "rows": 5832
+    }
+  }
+}

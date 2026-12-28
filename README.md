@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Graph binding for signed conjunctions · 28 December 2026
+
+[Graph-binding cross](reasoning-graph-binding-20261228/README.md): 7,680 bilingual worked train rows and
+7,680 public held rows. Independent graph edits change the verdict at fixed arithmetic. The graph-blind,
+word-bag and identifier-masked positional baselines each have a 50% row ceiling and zero complete worlds.
+
 ## Probability coverage and percentage reporting · 28 December 2026
 
 [Percent coverage and exact finite sampling](reasoning-probability-coverage-20261228/README.md): a pinned 9B
