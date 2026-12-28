@@ -41,6 +41,9 @@ class AttentionScreenTest(unittest.TestCase):
     def test_exact_pair_units_and_strict_row_identity(self):
         r = paired([True, True, True, False], [False, False, True, True])
         self.assertEqual((r["wins"], r["losses"], r["delta_pp"]), (2, 1, 25))
+        decisive = paired([True] * 2048, [False] * 2048)
+        self.assertIsNone(decisive["mcnemar_exact_p"])
+        self.assertLess(decisive["mcnemar_exact_log10_p"], -615)
         k = list(read(HERE / "data/held-key.jsonl.gz").values())[0]
         with self.assertRaisesRegex(ValueError, "exactly the held IDs"):
             score({k["id"]: k}, {"candidate": {"bad": {"answer": "4"}}})

@@ -47,9 +47,14 @@ counts and exact hashes.
   across readers.
 
 The scorer gives pooled and stratified counts, paired wins and losses,
-exact McNemar p and 95% paired world percentile intervals from 10,000
+exact McNemar p (log10 p when too small to print as a float) and 95%
+paired world percentile intervals from 10,000
 fixed-seed resamples. The primary panel has one row per world. Subgroup
 comparisons are descriptive and unadjusted.
+
+Always answering zero gets 1,149 of 4,096 rows correct, including
+534 allocation and 559 overlap rows. Use the same answer protocol in
+each arm and inspect the family breakdown.
 
 The panel has 4,096 generated worlds across four task families. Common
 wording and shared item design can correlate errors across worlds. Its

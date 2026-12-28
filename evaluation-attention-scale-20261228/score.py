@@ -79,12 +79,15 @@ def paired(left, right):
         draws.append(100 * (2 * good - contested) / n)
     cuts = quantiles(draws, n=40, method="inclusive")
     tail = sum(math.comb(discordant, k) for k in range(min(wins, losses) + 1))
+    p_log10 = min(0.0, math.log10(2 * tail) - discordant * math.log10(2))
+    p_value = min(1.0, 2 * tail / (1 << discordant))
     return {
         "wins": wins,
         "losses": losses,
         "delta_pp": 100 * (wins - losses) / n,
         "paired_ci95_pp": [cuts[0], cuts[-1]],
-        "mcnemar_exact_p": min(1.0, 2 * tail / (1 << discordant)),
+        "mcnemar_exact_p": p_value or None,
+        "mcnemar_exact_log10_p": p_log10,
     }
 
 
