@@ -1,0 +1,18 @@
+{
+  "files": {
+    "dev-input.jsonl.gz": "96530f21156db7841ebac483ce69d46516c5b317cfe4e082f918ec901be8a662",
+    "dev-key.jsonl.gz": "f8cbb39bbbd603b71f94d6f214e0888aefe5d93ed3fd64bd68b13fb81f32502e"
+  },
+  "labels": {
+    "false": 576,
+    "true": 576,
+    "unknown": 576
+  },
+  "license": "CC0-1.0",
+  "oracle_sha256": "ffef2893597c586eecd06200dc746645f27e052ab893a1dc0ec747d4bd1f6645",
+  "rows": 1728,
+  "seed": 742824,
+  "source": "Original civilian rule logs and synthetic placeholder codes",
+  "split": "development-only",
+  "worlds": 72
+}
