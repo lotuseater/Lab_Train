@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Bilingual proof depth · 28 December 2026
+
+[Signed-rule proof-depth candidate](reasoning-proof-panel-20261228/README.md): 13,824 worked train rows in
+1,152 worlds and 5,184 public challenge rows in 216 new worlds. The challenge crosses proof depths 1–6,
+three answer classes, and premise, adjacency, rename and layout edits in English and Ukrainian.
+
 ## Book rows, first inventory · 27 December 2026
 
 [Continuation rows from the owner's books](candidates/books-rows-20261227/README.md): a manifest of 42 text files
