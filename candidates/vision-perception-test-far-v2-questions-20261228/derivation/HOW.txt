@@ -1,0 +1,1 @@
+boxes_tsv.py BOXES OUT.tsv; build_vision_track_questions --tsv OUT.tsv --out q.jsonl --scene --far 8 --per-kind 6 --seed 1228 --far-foil --far-balance; add_frame_paths.py BOXES q.jsonl OUT.jsonl; frames prefixed by the package
