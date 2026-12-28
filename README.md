@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Bilingual replay supply · 28 December 2026
+
+[Reasoning and language replay inventory](mixed-topic-27b/candidates/bilingual-supply-20261228/README.md):
+64,589 eligible rows across seven topics after the v2 exclusion and whole-group selection, with Qwen context and
+response-token counts by language and topic.
+
 ## Ordinary-language retention · 28 December 2026
 
 [Public English and Ukrainian retention panel](ordinary-language-retention-20261228/README.md): 96 evaluation

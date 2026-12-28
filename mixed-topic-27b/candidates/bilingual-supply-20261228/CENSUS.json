@@ -1,0 +1,110 @@
+{
+  "excluded_rows": 6956,
+  "partially_in_scope_groups_omitted": 76,
+  "replay_rows": 96507,
+  "schema": "lab_train.bilingual_supply_census.v1",
+  "selected": {
+    "by_topic_language": {
+      "concise/en": {
+        "groups": 45,
+        "raw_response_tokens": 10886,
+        "rows": 856,
+        "whole_group_rows_at_1024": 856,
+        "whole_group_rows_at_512": 856
+      },
+      "concise/uk": {
+        "groups": 45,
+        "raw_response_tokens": 15075,
+        "rows": 856,
+        "whole_group_rows_at_1024": 856,
+        "whole_group_rows_at_512": 856
+      },
+      "english-evidence/en": {
+        "groups": 936,
+        "raw_response_tokens": 17976,
+        "rows": 996,
+        "whole_group_rows_at_1024": 996,
+        "whole_group_rows_at_512": 996
+      },
+      "logic/en": {
+        "groups": 17832,
+        "raw_response_tokens": 222287,
+        "rows": 18702,
+        "whole_group_rows_at_1024": 18702,
+        "whole_group_rows_at_512": 16156
+      },
+      "logic/uk": {
+        "groups": 1942,
+        "raw_response_tokens": 106647,
+        "rows": 2812,
+        "whole_group_rows_at_1024": 2812,
+        "whole_group_rows_at_512": 2705
+      },
+      "mathematics/en": {
+        "groups": 2178,
+        "raw_response_tokens": 52416,
+        "rows": 2366,
+        "whole_group_rows_at_1024": 2366,
+        "whole_group_rows_at_512": 2366
+      },
+      "mathematics/uk": {
+        "groups": 1452,
+        "raw_response_tokens": 61783,
+        "rows": 1639,
+        "whole_group_rows_at_1024": 1639,
+        "whole_group_rows_at_512": 1639
+      },
+      "probability/en": {
+        "groups": 6977,
+        "raw_response_tokens": 85111,
+        "rows": 7824,
+        "whole_group_rows_at_1024": 7824,
+        "whole_group_rows_at_512": 7433
+      },
+      "probability/uk": {
+        "groups": 1516,
+        "raw_response_tokens": 94627,
+        "rows": 2358,
+        "whole_group_rows_at_1024": 2358,
+        "whole_group_rows_at_512": 1913
+      },
+      "recall/en": {
+        "groups": 480,
+        "raw_response_tokens": 1452,
+        "rows": 540,
+        "whole_group_rows_at_1024": 540,
+        "whole_group_rows_at_512": 540
+      },
+      "recall/uk": {
+        "groups": 473,
+        "raw_response_tokens": 1631,
+        "rows": 533,
+        "whole_group_rows_at_1024": 533,
+        "whole_group_rows_at_512": 533
+      },
+      "ukrainian/uk": {
+        "groups": 24771,
+        "raw_response_tokens": 579450,
+        "rows": 25107,
+        "whole_group_rows_at_1024": 25099,
+        "whole_group_rows_at_512": 24602
+      }
+    },
+    "groups": 57361,
+    "rows": 64589
+  },
+  "sources_sha256": {
+    "exclusions": "5541f19a68eee79326dd15f7f082ea9de95c1bdc2194998054954a0365f7d404",
+    "replay": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+    "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  "topics": [
+    "concise",
+    "english-evidence",
+    "logic",
+    "mathematics",
+    "probability",
+    "recall",
+    "ukrainian"
+  ]
+}
