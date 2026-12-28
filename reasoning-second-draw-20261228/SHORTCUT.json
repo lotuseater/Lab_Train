@@ -1,0 +1,48 @@
+{
+  "complete_worlds": 0,
+  "pairs": {
+    "all": {
+      "both_correct": 0,
+      "changed": 0,
+      "pairs": 576
+    },
+    "en": {
+      "both_correct": 0,
+      "changed": 0,
+      "pairs": 288
+    },
+    "uk": {
+      "both_correct": 0,
+      "changed": 0,
+      "pairs": 288
+    }
+  },
+  "rows": {
+    "all": {
+      "correct": 576,
+      "reduced": 576,
+      "rows": 1152
+    },
+    "en": {
+      "correct": 288,
+      "reduced": 288,
+      "rows": 576
+    },
+    "uk": {
+      "correct": 288,
+      "reduced": 288,
+      "rows": 576
+    },
+    "with": {
+      "correct": 576,
+      "reduced": 576,
+      "rows": 576
+    },
+    "without": {
+      "correct": 0,
+      "reduced": 0,
+      "rows": 576
+    }
+  },
+  "worlds": 144
+}
