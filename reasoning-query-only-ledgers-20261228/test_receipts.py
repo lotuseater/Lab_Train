@@ -3,7 +3,18 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from receipts import CONTRACT, DATA, PINNED, digest, evaluate, export, gold_rows, read
+from receipts import (
+    CONTRACT,
+    CROSSED_CONTRACT,
+    CYCLE,
+    DATA,
+    PINNED,
+    digest,
+    evaluate,
+    export,
+    gold_rows,
+    read,
+)
 
 FORMAL = DATA.parent / "trace" / "formal-records.jsonl.gz"
 
@@ -38,6 +49,22 @@ def fixture():
         },
         "rows": observations,
     }
+
+
+def crossed_fixture():
+    receipt = fixture()
+    receipt["binding"]["contract"] = CROSSED_CONTRACT
+    for row in receipt["rows"]:
+        arms = row["arms"]
+        natural = arms["natural"]
+        verdict = natural["specialist"]
+        row["normal_path"] = dict(natural, choice=verdict)
+        for item in arms.values():
+            item.update(raw_specialist=verdict, choice=verdict)
+        arms["gold_both"] = dict(arms["gold_verdict"])
+        for arm in ("wrong_verdict", "gold_record_wrong_verdict"):
+            arms[arm] = dict(arms["gold_verdict"], specialist=CYCLE[verdict])
+    return receipt
 
 
 class TestReceipts(unittest.TestCase):
@@ -86,6 +113,45 @@ class TestReceipts(unittest.TestCase):
         row["prompt_sha256"] = sha
         row["arms"]["gold_verdict"]["specialist"] = None
         with self.assertRaisesRegex(ValueError, "injected verdict"):
+            evaluate(receipt, FORMAL)
+
+    def test_crossed_interaction_and_first_choice(self):
+        receipt = crossed_fixture()
+        row = receipt["rows"][0]
+        for arm in ("natural", "gold_record", "gold_verdict"):
+            row["arms"][arm]["answer"] = "invalid"
+        row["normal_path"]["answer"] = "invalid"
+        report = evaluate(receipt, FORMAL)
+        result = report["factorial"]
+        self.assertEqual(result["normal_path_parity_rows"], 864)
+        self.assertEqual(result["interactions"]["answer"]["correct"]["effect_sum"], 1)
+        self.assertEqual(result["interactions"]["choice"]["correct"]["effect_sum"], 0)
+        self.assertEqual(
+            result["interactions"]["answer"]["both_correct_single_arms_wrong"]["count"],
+            1,
+        )
+        self.assertEqual(
+            result["paired_effects"]["answer"]["gold_record/gold_both"]["recovered"], 1
+        )
+        self.assertEqual(
+            result["first_decisive_choice"]["natural"]["complete_worlds"], 72
+        )
+
+    def test_crossed_parity_and_clamps_fail_closed(self):
+        receipt = crossed_fixture()
+        row = receipt["rows"][0]
+        row["normal_path"]["answer"] = "invalid"
+        with self.assertRaisesRegex(ValueError, "parity failed"):
+            evaluate(receipt, FORMAL)
+        row["normal_path"]["answer"] = row["arms"]["natural"]["answer"]
+        arm = row["arms"]["gold_record_wrong_verdict"]
+        previous = arm["specialist"]
+        arm["specialist"] = row["arms"]["gold_record"]["specialist"]
+        with self.assertRaisesRegex(ValueError, "cyclic clamp"):
+            evaluate(receipt, FORMAL)
+        arm["specialist"] = previous
+        arm["raw_specialist"] = None
+        with self.assertRaisesRegex(ValueError, "pre-intervention specialist"):
             evaluate(receipt, FORMAL)
 
 
