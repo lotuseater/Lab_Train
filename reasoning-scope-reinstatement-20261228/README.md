@@ -25,3 +25,5 @@ python -B score.py --key data/held-key.jsonl.gz --predictions predictions.jsonl
 ```
 
 Prediction rows contain `id` and `answer`. Use the [#242 audit inputs](../mixed-topic-27b/candidates/ce-pilot-20261228/README.md) with `qualify.py` and the [#261 template pin](../reasoning-alias-slot-control-20261228/README.md#held-chat-context). The original data is CC0-1.0. The version history is synthetic and tests only one reinstatement per targeted account.
+
+See the [matched stale-text and position controls](TEXT-CONTROLS.md) for full-text intervention comparisons.
