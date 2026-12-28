@@ -1,0 +1,20 @@
+{
+  "proof28": {
+    "exact_prompt_matches": 0,
+    "file_sha256": "6320d139f0062bb7c0875d4ec10fdb78829a46af4db803725d7e411fb5c018b8",
+    "rows": 13824,
+    "rows_sharing_a_13_word_window": 0
+  },
+  "topics21-replay": {
+    "exact_prompt_matches": 0,
+    "file_sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+    "rows": 96507,
+    "rows_sharing_a_13_word_window": 0
+  },
+  "worked-v2": {
+    "exact_prompt_matches": 0,
+    "file_sha256": "b4f154856f2fc34c3ccc0018f30847ebb2171da6525780d39b4a608db09f3bc6",
+    "rows": 36309,
+    "rows_sharing_a_13_word_window": 0
+  }
+}

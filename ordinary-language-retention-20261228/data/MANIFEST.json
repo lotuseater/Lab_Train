@@ -1,0 +1,30 @@
+{
+  "files": {
+    "input.jsonl": {
+      "rows": 96,
+      "sha256": "e20cdcffe728bcd73c6c1d7bee4e0c8316aab883b09e9729cfcdd82fa7847001"
+    },
+    "key.jsonl": {
+      "rows": 96,
+      "sha256": "e637220db8f8889e8e9950d1189d01586b92ef4023f676da1dae3c4cf04c18e7"
+    }
+  },
+  "groups": 24,
+  "licence": "CC0-1.0",
+  "provenance": "Original bilingual examples authored for this release in Codex, without source documents.",
+  "rows_by_language": {
+    "en": 48,
+    "uk": 48
+  },
+  "rows_by_task": {
+    "instruction": 32,
+    "latest-plan": 32,
+    "referent": 32
+  },
+  "schema": "lab_train.ordinary_language_retention.v1",
+  "source_sha256": {
+    "cases.tsv": "7a77e2fc51d4c831ba80258c6d5526ab061ccd5f8a672f16a62ec38dbb2351ce",
+    "panel.py": "9b5f41cb8837dc170ab43b74989ea7c0db085915ed3d3f288619533d181e69f1"
+  },
+  "split": "public_held_only"
+}
