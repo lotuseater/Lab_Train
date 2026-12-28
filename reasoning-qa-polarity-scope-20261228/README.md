@@ -5,7 +5,7 @@ can say “Yes” to “Does its label have the setting excluded?” or “No”
 same question with “included”. Both records exclude the label. The request
 asks whether a separate signed statement follows from the complete record.
 
-- **Train** contains 576 worked rows across 24 worlds with decisive proof depths 1–3.
+- **Train** contains 576 labeled rows across 24 worlds with decisive proof depths 1–3.
 - **Held** contains 288 prompt rows across 12 worlds with matched depths 2–4.
   Each language has 48 true, 48 false and 48 unknown rows. Feed
   `data/held-input.jsonl.gz` to the evaluator and keep the public key out of prompts

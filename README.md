@@ -8,8 +8,8 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 ## Question polarity in registry dialogues · 28 December 2026
 
 [Paired question polarity](reasoning-qa-polarity-scope-20261228/README.md) covers
-576 bilingual worked rows and 288 held rows where question polarity changes
-the interpretation of the same literal reply.
+576 bilingual labeled train rows and 288 held rows where equivalent records
+use opposite reply words.
 
 ## Ledger text stream and paired held panel · 28 December 2026
 
