@@ -1,0 +1,1234 @@
+# Review sheet: every template with one problem's values
+
+Check that each sentence states exactly its record: who acts, who receives, which way a rule goes, negation, the number. Flagged: polarity words that do not fit the slot.
+
+## deepseek-v4.1-flash
+
+### r_fact {"trait":"graceful","who":"Vera"}
+
+- 0 [] Vera is graceful.
+- 1 [] We know that Vera is graceful.
+- 2 [] It is a fact that Vera is graceful.
+- 3 [] One is told that Vera is graceful.
+- 4 [] Vera is graceful, as it happens.
+- 5 [] The record says Vera is graceful.
+- 6 [] As we know, Vera is graceful.
+- 7 [] It is noted that Vera is graceful.
+- 8 [] Vera happens to be graceful.
+- 9 [] Here is a fact: Vera is graceful.
+- 10 [] We are told that Vera is graceful.
+- 11 [] It turns out that Vera is graceful.
+- 12 [] According to what we have, Vera is graceful.
+- 13 [] The facts state that Vera is graceful.
+- 14 [] Vera is known to be graceful.
+- 15 [] You may take it that Vera is graceful.
+- 16 [] As a matter of fact, Vera is graceful.
+- 17 [] Vera can be described as graceful.
+- 18 [] We hold it as true that Vera is graceful.
+- 19 [] Bear in mind that Vera is graceful.
+- 20 [] Graceful, then, is what Vera is.
+- 21 [] The list has it that Vera is graceful.
+- 22 [] Beyond doubt, Vera is graceful.
+- 23 [] All agree that Vera is graceful.
+- 24 (held) [] It is graceful that Vera happens to be.
+- 25 (held) [] Of Vera, this much is certain: graceful.
+- 26 (held) [] Would you say Vera is graceful? Yes.
+- 27 (held) [] There is no doubt about Vera: graceful.  **FLAG: polarity**
+- 28 (held) [] Whatever else happens, Vera is graceful.
+- 29 (held) [] The one sure thing about Vera is graceful.
+- 30 [order] Being graceful describes Vera.
+- 31 [order] Among those who are graceful stands Vera.
+- 32 [order] That Vera is graceful, everyone acknowledges.
+- 33 [order] The quality of being graceful belongs to Vera.
+- 34 [order] To be graceful holds true of Vera.
+- 35 [order] In the group of those who are graceful, we find Vera.
+- 36 [synonym] Everyone recognizes that Vera is graceful.
+- 37 [synonym] We know with certainty that Vera is graceful.
+- 38 [synonym] Vera clearly qualifies as graceful.
+- 39 [synonym] Facts show that Vera counts as graceful.
+- 40 [synonym] Vera genuinely turns out to be graceful.
+- 41 [synonym] Without doubt, Vera proves to be graceful.
+- 42 [passive] It is established that Vera is graceful.
+- 43 [passive] It is confirmed by all that Vera is graceful.
+- 44 [passive] Vera is recognized as being graceful.
+- 45 [passive] It holds as a fact that Vera is graceful.
+- 46 [passive] Vera is counted among those who are graceful.
+- 47 [split] Consider Vera. This person is graceful.
+- 48 [split] Let us look at Vera. Being graceful is a fact here.
+- 49 [split] There is a clear fact concerning Vera. The individual in question is graceful.
+- 50 [split] When we examine what is known about Vera, we see that the person is graceful.
+- 51 [split] As for Vera, everyone who checks finds that the person is graceful.
+- 52 [split] Turning to Vera, we have a settled truth, namely that being graceful applies.
+
+### r_not {"trait":"naive","who":"Pavel"}
+
+- 0 [] Pavel is not naive.
+- 1 [] We know that Pavel is not naive.
+- 2 [] It is a fact that Pavel is not naive.
+- 3 [] Pavel is not naive at all.
+- 4 [] The record says Pavel is not naive.
+- 5 [] As we know, Pavel is not naive.
+- 6 [] It is noted that Pavel is not naive.
+- 7 [] Pavel happens not to be naive.
+- 8 [] Here is a fact: Pavel is not naive.
+- 9 [] We are told that Pavel is not naive.
+- 10 [] It turns out that Pavel is not naive.
+- 11 [] The facts state that Pavel is not naive.
+- 12 [] Pavel is known not to be naive.
+- 13 [] You may take it that Pavel is not naive.
+- 14 [] As a matter of fact, Pavel is not naive.
+- 15 [] We hold it as true that Pavel is not naive.
+- 16 [] Bear in mind that Pavel is not naive.
+- 17 [] Not naive, not at all, is Pavel.
+- 18 [] The list has it that Pavel is not naive.
+- 19 [] According to the facts, Pavel is not naive.
+- 20 [] It is not the case that Pavel is naive.
+- 21 [] Settled beyond doubt: Pavel is not naive.
+- 22 [] All agree that Pavel is not naive.
+- 23 [] Pavel is far from naive.  **FLAG: polarity**
+- 24 (held) [] It is not naive that Pavel is.
+- 25 (held) [] Of Pavel, this much is certain: not naive.
+- 26 (held) [] Would you say Pavel is naive? No.  **FLAG: polarity**
+- 27 (held) [] There is no doubt about Pavel: not naive.
+- 28 (held) [] Whatever else happens, Pavel is not naive.
+- 29 (held) [] The one sure thing about Pavel is that naive does not apply.
+- 30 [order] Being naive does not describe Pavel.
+- 31 [order] That Pavel is not naive is a settled fact.
+- 32 [order] Among those who are naive, you will not find Pavel.
+- 33 [order] The quality of being naive does not belong to Pavel.
+- 34 [order] Being naive is not a trait of Pavel.
+- 35 [synonym] Everyone knows that Pavel does not count as naive.
+- 36 [synonym] We are certain that Pavel does not qualify as naive.
+- 37 [synonym] Facts confirm that Pavel is not naive.
+- 38 [synonym] The truth is that Pavel does not prove to be naive.
+- 39 [synonym] All agree that Pavel does not turn out to be naive.
+- 40 [passive] Pavel is excluded from those who are naive.
+- 41 [passive] Pavel is not counted as being naive.
+- 42 [split] Consider Pavel. That person is not naive.
+- 43 [split] Look at Pavel first. Being naive does not apply here.
+- 44 [split] Take the case of Pavel. We know for sure that this individual is not naive.
+- 45 [split] When we check what holds for Pavel, we find that the person is not naive.
+- 46 [split] As for Pavel, all the facts agree that being naive is not the case.
+- 47 [negation] Pavel is by no means naive.
+- 48 [negation] Pavel fails to be naive.
+- 49 [negation] Pavel is in no way naive.
+
+### r_if {"trait":"patient","trait2":"polite"}
+
+- 0 [] Everyone who is patient is also polite.
+- 1 [] Anyone who is patient is polite as well.
+- 2 [] If somebody is patient, they are polite.
+- 3 [] All who are patient are polite.
+- 4 [] Whoever is patient is polite too.
+- 5 [] Anyone patient is polite.
+- 6 [] Being patient means being polite.
+- 7 [] Every patient person is polite.
+- 8 [] Those who are patient are also polite.
+- 9 [] If a person is patient, that person is polite.
+- 10 [] Any person who is patient is polite.
+- 11 [] Whenever someone is patient, they are polite.
+- 12 [] Whoever is patient is also polite.
+- 13 [] All patient people are polite.
+- 14 [] If someone is patient, then that one is polite.
+- 15 [] You will find that anyone patient is polite.
+- 16 [] It holds that everyone patient is polite.
+- 17 [] Anyone who happens to be patient is polite.
+- 18 [] If you are patient, you are polite.
+- 19 [] By all accounts, everyone who is patient is also polite.
+- 20 [] To be exact, anyone who is patient is polite as well.
+- 21 [] All in all, if somebody is patient, they are polite.
+- 22 [] As it happens, all who are patient are polite.
+- 23 [] We learn that whoever is patient is polite too.
+- 24 (held) [] It is polite that comes with patient.
+- 25 (held) [] Of anyone patient, this holds: polite.
+- 26 (held) [] Is someone patient ever polite? Always.
+- 27 (held) [] There is no patient person without polite.  **FLAG: polarity**
+- 28 (held) [] Whatever else happens, patient brings polite with it.
+- 29 (held) [] Polite is what you get with every patient person.
+- 30 [order] Someone is polite if they are patient.
+- 31 [order] Being polite always follows from being patient.
+- 32 [order] A person is polite whenever that person is patient.
+- 33 [order] You are polite provided that you are patient.
+- 34 [order] Being polite holds for everyone who is patient.
+- 35 [order] To be polite applies to every individual who is patient.
+- 36 [synonym] Every individual who is patient also qualifies as polite.
+- 37 [synonym] Being patient guarantees being polite.
+- 38 [synonym] All people who count as patient prove to be polite.
+- 39 [synonym] Anyone who turns out to be patient must be polite.
+- 40 [synonym] Whoever qualifies as patient is likewise sure to be polite.
+- 41 [passive] It is known that anyone who is patient is polite.
+- 42 [passive] Everyone who is patient is counted as being polite.
+- 43 [passive] It holds as a rule that whoever is patient is polite.
+- 44 [passive] Those who are patient are recognized as being polite.
+- 45 [passive] It is established that being patient entails being polite.
+- 46 [passive] Anyone found to be patient is also judged to be polite.
+- 47 [split] Suppose someone is patient. Then that person is polite.
+- 48 [split] Take any person who is patient. Being polite holds for that person as well.
+- 49 [split] Consider everyone who happens to be patient. Each of them is polite.
+- 50 [split] Whenever we meet an individual who is patient, we know at once that this individual is polite.
+- 51 [split] If you pick any person from the group that is patient, you will find that the person is polite.
+- 52 [split] There is a rule about anyone who is patient: without exception, that person is polite.
+
+### r_ifnot {"trait":"naive","trait2":"polite"}
+
+- 0 [] Nobody who is naive is polite.
+- 1 [] No one who is naive is polite.
+- 2 [] If somebody is naive, they are not polite.
+- 3 [] None who are naive are polite.
+- 4 [] Whoever is naive is not polite.
+- 5 [] Anyone naive is not polite.
+- 6 [] Being naive means not being polite.
+- 7 [] No naive person is polite.
+- 8 [] Those who are naive are not polite.
+- 9 [] If a person is naive, that person is not polite.
+- 10 [] No one naive is polite.
+- 11 [] Any person who is naive is not polite.
+- 12 [] Whenever someone is naive, they are not polite.
+- 13 [] No naive people are polite.
+- 14 [] If someone is naive, then that one is not polite.
+- 15 [] You will find that anyone naive is not polite.
+- 16 [] It holds that nobody naive is polite.
+- 17 [] Anyone who happens to be naive is not polite.
+- 18 [] If you are naive, you are not polite.
+- 19 [] By all accounts, nobody who is naive is polite.
+- 20 [] To be exact, no one who is naive is polite.
+- 21 [] All in all, if somebody is naive, they are not polite.
+- 22 [] As it happens, none who are naive are polite.
+- 23 [] We learn that whoever is naive is not polite.
+- 24 (held) [] It is never polite that comes with naive.
+- 25 (held) [] Of anyone naive, this holds: not polite.
+- 26 (held) [] Is someone naive ever polite? Never.  **FLAG: polarity**
+- 27 (held) [] There is no naive person who is polite.
+- 28 (held) [] Whatever else happens, naive rules out polite.
+- 29 (held) [] Polite is what you never get with those who are naive.
+- 30 [order] You are not polite if you are naive.
+- 31 [order] Being polite does not hold for anyone who is naive.
+- 32 [order] Someone is not polite whenever they are naive.
+- 33 [order] To be polite does not apply to whoever is naive.
+- 34 [order] A person does not count as polite if that person is naive.
+- 35 [synonym] Whoever is naive does not qualify as polite.
+- 36 [synonym] Anyone who counts as naive is not polite.
+- 37 [synonym] If someone is naive, that person is not polite.
+- 38 [synonym] Those who prove to be naive do not turn out to be polite.
+- 39 [synonym] Any person who is naive stays outside the group of those who are polite.
+- 40 [passive] It is established that whoever is naive is not polite.
+- 41 [passive] Anyone who is naive is excluded from being polite.
+- 42 [passive] It holds as a rule that a person who is naive is not polite.
+- 43 [passive] Those who are naive are not counted as being polite.
+- 44 [split] Suppose someone is naive. Then that person is not polite.
+- 45 [split] Take any individual who is naive. Being polite does not apply there.
+- 46 [split] Consider all people who are naive. None of them is polite.
+- 47 [split] Whenever we find a person who is naive, we know right away that this person is not polite.
+- 48 [split] There is a clear rule for everyone who is naive, namely that they are not polite.
+- 49 [negation] Whoever is naive fails to be polite.
+- 50 [negation] Being naive rules out being polite.
+- 51 [negation] Anyone who is naive cannot be polite.
+- 52 [negation] Whoever is naive is by no means polite.
+
+### r_and {"trait":"thoughtful","trait2":"careful","trait3":"reliable"}
+
+- 0 [] Everyone who is both thoughtful and careful is reliable.
+- 1 [] Anyone who is thoughtful and careful is also reliable.
+- 2 [] If somebody is thoughtful and careful, they are reliable.
+- 3 [] All who are thoughtful and careful are reliable.
+- 4 [] Whoever is thoughtful and careful is reliable too.
+- 5 [] Anyone thoughtful and careful is reliable.
+- 6 [] Being thoughtful and careful means being reliable.
+- 7 [] Every person who is thoughtful and careful is reliable.
+- 8 [] Those who are thoughtful and careful are also reliable.
+- 9 [] If a person is thoughtful and careful, that person is reliable.
+- 10 [] Whenever someone is thoughtful and careful, they are reliable.
+- 11 [] Whoever is thoughtful and careful is also reliable.
+- 12 [] Everyone who is thoughtful and careful is reliable as well.
+- 13 [] If someone is thoughtful and careful, then that one is reliable.
+- 14 [] It holds that everyone thoughtful and careful is reliable.
+- 15 [] Anyone who happens to be thoughtful and careful is reliable.
+- 16 [] If you are thoughtful and careful, you are reliable.
+- 17 [] No one who is thoughtful and careful fails to be reliable.  **FLAG: polarity**
+- 18 [] By all accounts, everyone who is both thoughtful and careful is reliable.
+- 19 [] To be exact, anyone who is thoughtful and careful is also reliable.
+- 20 [] All in all, if somebody is thoughtful and careful, they are reliable.
+- 21 [] As it happens, all who are thoughtful and careful are reliable.
+- 22 [] We learn that whoever is thoughtful and careful is reliable too.
+- 23 [] The account runs that anyone thoughtful and careful is reliable.
+- 24 (held) [] It is reliable that comes with thoughtful and careful together.
+- 25 (held) [] Of anyone both thoughtful and careful, this holds: reliable.
+- 26 (held) [] Is a person who is thoughtful and careful also reliable? Always.
+- 27 (held) [] There is no one thoughtful and careful who is not reliable.  **FLAG: polarity**
+- 28 (held) [] Whatever else happens, thoughtful with careful brings reliable.
+- 29 (held) [] Reliable is what you get when thoughtful and careful meet.
+- 30 [order] Someone is reliable if they are both thoughtful and careful.
+- 31 [order] Being reliable follows whenever a person is thoughtful and careful.
+- 32 [order] A person is reliable provided they are thoughtful as well as careful.
+- 33 [order] Whoever is careful and thoughtful is reliable too.
+- 34 [order] Being reliable holds for everyone who is thoughtful and careful.
+- 35 [order] You are reliable whenever you are careful and thoughtful.
+- 36 [synonym] Anyone who is both thoughtful and careful qualifies as reliable.
+- 37 [synonym] Being thoughtful as well as careful guarantees being reliable.
+- 38 [synonym] Every person who counts as thoughtful and careful proves to be reliable.
+- 39 [synonym] If someone is thoughtful along with being careful, that person is reliable.
+- 40 [synonym] All individuals who combine being thoughtful with being careful must be reliable.
+- 41 [synonym] Whoever is simultaneously thoughtful and careful counts as reliable.
+- 42 [passive] It is known that anyone who is thoughtful and careful is reliable.
+- 43 [passive] People who are thoughtful and careful are counted as being reliable.
+- 44 [passive] It holds as a rule that whoever is both thoughtful and careful is reliable.
+- 45 [passive] Everyone found to be thoughtful and careful is recognized as being reliable.
+- 46 [passive] It is established that being thoughtful and careful entails being reliable.
+- 47 [passive] All those judged to be thoughtful and careful are taken to be reliable.
+- 48 [split] Suppose a person is thoughtful and careful. Then that person is reliable.
+- 49 [split] Take someone who is thoughtful. If that same person is also careful, they are reliable.
+- 50 [split] Consider everyone who is both thoughtful and careful. Each of them is reliable.
+- 51 [split] Whenever we meet an individual who is thoughtful and careful, we know that this individual is reliable.
+- 52 [split] If you pick any person who happens to be thoughtful and careful, you will see that the person is reliable.
+- 53 [split] There is a rule for people who are thoughtful and careful: without exception, every such person is reliable.
+
+### q_logic {"trait":"polite","who":"Pavel"}
+
+- 0 [] Is it true, false or unknown that Pavel is polite?
+- 1 [] Answer true, false or unknown: is Pavel polite?
+- 2 [] Is Pavel polite? Say true, false or unknown.
+- 3 [] For Pavel being polite, answer true, false or unknown.
+- 4 [] Say whether it is true, false or unknown that Pavel is polite.
+- 5 [] Is the claim that Pavel is polite true, false or unknown?
+- 6 [] Tell me true, false or unknown for this: Pavel is polite.
+- 7 [] Answer with true, false or unknown: Pavel is polite.
+- 8 [] Is it true that Pavel is polite? Answer true, false or unknown.
+- 9 [] Give true, false or unknown: Pavel is polite.
+- 10 [] Is Pavel polite? The answer is true, false or unknown.
+- 11 [] Which is it for Pavel being polite: true, false or unknown?
+- 12 [] Say true, false or unknown about this: Pavel is polite.
+- 13 [] Is the fact of Pavel being polite true, false or unknown?
+- 14 [] Say true, false or unknown: is it so that Pavel is polite?
+- 15 [] Tell me if Pavel is polite: true, false or unknown.
+- 16 [] For the claim that Pavel is polite, say true, false or unknown.
+- 17 [] By the close, is it true, false or unknown that Pavel is polite?
+- 18 [] At the very end, answer true, false or unknown: is Pavel polite?
+- 19 [] Tell me again, is Pavel polite? Say true, false or unknown.
+- 20 [] For the last time, for Pavel being polite, answer true, false or unknown.
+- 21 [] As the story ends, say whether it is true, false or unknown that Pavel is polite.
+- 22 [] When all is done, is the claim that Pavel is polite true, false or unknown?
+- 23 [] Right at the end, tell me true, false or unknown for this: Pavel is polite.
+- 24 (held) [] Settle the matter as true, false or unknown: Pavel is polite.
+- 25 (held) [] For Pavel and polite, the label is true, false or unknown.
+- 26 (held) [] Kindly settle it: is Pavel polite, true, false or unknown?
+- 27 (held) [] There is a claim that Pavel is polite; is it true, false or unknown?
+- 28 (held) [] Whatever the case, say true, false or unknown: Pavel is polite.
+- 29 (held) [] Tell me the verdict, true, false or unknown, on Pavel being polite.
+- 30 [order] That Pavel is polite: is this true, false, or unknown?
+- 31 [order] For Pavel, is being polite true, false, or unknown?
+- 32 [order] Is being polite true, false, or unknown in the case of Pavel?
+- 33 [order] As for being polite, is it true, false, or unknown that this applies to Pavel?
+- 34 [order] Would you say that Pavel is polite is true, false, or unknown?
+- 35 [synonym] Should we mark it true, false, or unknown that Pavel is polite?
+- 36 [synonym] Does the status come out true, false, or unknown for whether Pavel qualifies as polite?
+- 37 [synonym] Which answer — true, false, or unknown — holds for whether Pavel counts as polite?
+- 38 [synonym] Can we call it true, false, or unknown that Pavel proves to be polite?
+- 39 [synonym] Pick true, false, or unknown: does Pavel turn out to be polite?
+- 40 [synonym] Which of true, false, or unknown fits the claim that Pavel is polite?
+- 41 [passive] Is the claim that Pavel is polite judged to be true, false, or unknown?
+- 42 [passive] Is it established as true, false, or unknown that Pavel is polite?
+- 43 [passive] Should the statement that Pavel is polite be rated true, false, or unknown?
+- 44 [passive] Is Pavel found to be polite: true, false, or unknown?
+- 45 [passive] Should Pavel being polite be taken as true, false, or unknown?
+- 46 [passive] Is the proposition that Pavel is polite considered true, false, or unknown?
+- 47 [split] Consider the statement that Pavel is polite. Is it true, false, or unknown?
+- 48 [split] Look at Pavel and the quality of being polite. Should we answer true, false, or unknown?
+- 49 [split] We want to check whether Pavel is polite. Which of true, false, or unknown is right?
+- 50 [split] Think about Pavel. When asked whether this person is polite, is the answer true, false, or unknown?
+- 51 [split] Looking at everything given about Pavel, would the claim of being polite be true, false, or unknown?
+- 52 [split] Take the question of whether Pavel is polite, and tell me: does it stand as true, false, or unknown?
+
+### ch_base {"k":8,"on":"awake","x":"the piglet"}
+
+- 0 [] The piglet is awake in 8 of 10 cases.
+- 1 [] In 8 of 10 cases, the piglet is awake.
+- 2 [] 8 times out of 10, the piglet is awake.
+- 3 [] We count 8 of 10 cases with the piglet awake.
+- 4 [] Out of 10 cases, 8 have the piglet awake.
+- 5 [] 8 of every 10 cases show the piglet awake.
+- 6 [] In 8 cases out of 10, the piglet is awake.
+- 7 [] The piglet is awake in 8 cases out of 10.
+- 8 [] Count 8 of 10 cases where the piglet is awake.
+- 9 [] The cases with the piglet awake number 8 in 10.
+- 10 [] The piglet is awake on 8 of 10 occasions.
+- 11 [] Of 10 cases, 8 leave the piglet awake.
+- 12 [] 8 of the 10 cases have the piglet awake.
+- 13 [] In 8 of 10 cases the state of the piglet is awake.
+- 14 [] The piglet comes out awake in 8 of 10 cases.
+- 15 [] On 8 out of 10 occasions, the piglet is awake.
+- 16 [] 8 in 10 cases find the piglet awake.
+- 17 [] For 8 of the 10 cases, the piglet is awake.
+- 18 [] The tally is the piglet awake in 8 of 10 cases.
+- 19 [] 8 of 10 cases present the piglet as awake.
+- 20 [] Run 10 cases and 8 of them show the piglet awake.
+- 21 [] We see the piglet awake in 8 of the 10 cases.
+- 22 [] Across 8 of 10 cases, the piglet stays awake.
+- 23 [] In 8 of 10 cases the answer for the piglet is awake.
+- 24 (held) [] It is awake that the piglet is in 8 of 10 cases.
+- 25 (held) [] Awake describes the piglet across 8 cases in each set of 10.
+- 26 (held) [] How often does the piglet turn up awake? In 8 cases of 10.
+- 27 (held) [] There are 10 cases, and in 8 of them the piglet is awake.
+- 28 (held) [] Whatever else happens, the piglet is awake in 8 cases of 10.
+- 29 (held) [] Counting 10 cases gives the piglet awake in 8 of them.
+- 30 [order] The piglet being awake happens in 8 of 10 cases.
+- 31 [order] The chance that the piglet is awake equals 8 of 10.
+- 32 [order] Being awake occurs for the piglet in 8 of 10 cases.
+- 33 [order] For the piglet, being awake appears in 8 of 10 cases.
+- 34 [synonym] 8 in 10 trials show the piglet awake.
+- 35 [synonym] In 8 of 10 runs, the piglet turns out to be awake.
+- 36 [synonym] A share of 8 in 10 instances finds the piglet awake.
+- 37 [synonym] Across 8 of 10 observations, the piglet is awake.
+- 38 [synonym] In 8 of 10 outcomes, the piglet ends up awake.
+- 39 [passive] In 8 of 10 cases, the piglet is observed to be awake.
+- 40 [passive] In 8 of the 10 cases, the piglet is confirmed as being awake.
+- 41 [passive] It is recorded that 8 of 10 cases show the piglet as awake.
+- 42 [split] Take 10 typical cases. In 8 of them, the piglet is awake.
+- 43 [split] Look at the piglet across 10 cases. Being awake occurs in 8 of them.
+- 44 [split] Picture a set of 10 cases. Among them, 8 have the piglet awake.
+- 45 [split] If you examine 10 cases in all, you will see that the piglet is awake in 8 of them.
+- 46 [split] Of the 10 cases that can arise, there are 8 in which the piglet is awake.
+- 47 [numbers] 8 out of ten cases have the piglet awake.
+- 48 [numbers] 8 of every ten cases have the piglet awake.
+- 49 [numbers] Every ten cases include 8 where the piglet is awake.
+- 50 [numbers] 8 in every 10 cases show the piglet as awake.
+- 51 [numbers] Out of ten cases in total, 8 have the piglet awake.
+
+### ch_rule {"k":6,"on":"awake","state":"asleep","x":"the goat","y":"the dove"}
+
+- 0 [] When the dove is asleep, the goat is awake in 6 of 10 cases.
+- 1 [] Whenever the dove is asleep, the goat is awake 6 times in 10.
+- 2 [] With the dove asleep, the goat is awake in 6 of 10 cases.
+- 3 [] In 6 of 10 cases with the dove asleep, the goat is awake.
+- 4 [] If the dove is asleep, then the goat is awake in 6 of 10 cases.
+- 5 [] On 6 of 10 occasions with the dove asleep, the goat is awake.
+- 6 [] When the dove is asleep, 6 of 10 cases have the goat awake.
+- 7 [] The goat is awake in 6 of 10 cases in which the dove is asleep.
+- 8 [] Should the dove be asleep, the goat is awake in 6 of 10 cases.
+- 9 [] If the dove asleep, the goat is awake in 6 cases out of 10.
+- 10 [] When the dove is asleep, the goat is awake 6 times in every 10.
+- 11 [] The goat is awake in 6 of 10 cases when the dove is asleep.
+- 12 [] With the dove in the asleep state, the goat is awake in 6 of 10 cases.
+- 13 [] In 6 of the 10 cases where the dove is asleep, the goat is awake.
+- 14 [] If the dove is asleep, 6 of 10 cases leave the goat awake.
+- 15 [] 6 of 10 cases give the goat awake whenever the dove is asleep.
+- 16 [] When the dove is asleep, the goat is awake on 6 of 10 occasions.
+- 17 [] For every 10 cases with the dove asleep, 6 have the goat awake.
+- 18 [] By all accounts, whenever the dove is asleep, the goat is awake 6 times in 10.
+- 19 [] To be exact, with the dove asleep, the goat is awake in 6 of 10 cases.
+- 20 [] All in all, if the dove is asleep, then the goat is awake in 6 of 10 cases.
+- 21 [] As it happens, on 6 of 10 occasions with the dove asleep, the goat is awake.
+- 22 [] With the dove asleep fixed, the goat shows awake in 6 of 10 cases.
+- 23 [] The account runs that should the dove be asleep, the goat is awake in 6 of 10 cases.
+- 24 (held) [] It is awake that the goat is in 6 of 10 cases when the dove is asleep.
+- 25 (held) [] Awake is what the goat shows 6 times in 10 with the dove asleep.
+- 26 (held) [] How often is the goat awake given the dove asleep? In 6 of 10 cases.
+- 27 (held) [] There are 10 cases with the dove asleep, and 6 of them have the goat awake.
+- 28 (held) [] Whatever else happens, the dove asleep brings the goat awake in 6 of 10 cases.
+- 29 (held) [] Of 10 cases with the dove asleep, 6 find the goat awake.
+- 30 [order] The goat is awake in 6 of 10 cases whenever the dove is asleep.
+- 31 [order] In 6 of 10 cases where the dove is asleep, the goat is awake.
+- 32 [order] The chance that the goat is awake, given the dove being asleep, is 6 in 10.
+- 33 [synonym] When the dove is asleep, the goat turns out to be awake in 6 of 10 trials.
+- 34 [synonym] Given that the dove is asleep, the goat is awake in 6 of 10 instances.
+- 35 [synonym] Whenever the dove is asleep, the goat ends up awake in 6 of 10 runs.
+- 36 [synonym] If the dove is asleep, the goat proves to be awake in 6 of 10 observations.
+- 37 [synonym] Assuming the dove is asleep, the goat is awake at a rate of 6 in 10.
+- 38 [passive] When the dove is found asleep, the goat is observed to be awake in 6 of 10 cases.
+- 39 [passive] With the dove recorded as asleep, the goat is seen to be awake in 6 of 10 cases.
+- 40 [split] Suppose the dove is asleep. Then the goat is awake in 6 of 10 cases.
+- 41 [split] Take 10 cases in which the dove is asleep. In 6 of them, the goat is awake.
+- 42 [split] Start from the condition that the dove is asleep. Under that condition, 6 of 10 cases have the goat awake.
+- 43 [split] If we look only at 10 cases where the dove is asleep, we find that the goat is awake in 6 of those cases.
+- 44 [split] Whenever the situation has the dove asleep, you can count on the goat being awake in 6 out of 10 cases.
+- 45 [numbers] With the dove asleep, the goat shows awake in 6 out of ten cases.
+- 46 [numbers] With the dove asleep, the goat is awake in 6 of every ten cases.
+- 47 [numbers] When the dove is asleep, every ten cases contain 6 where the goat is awake.
+- 48 [numbers] With the dove asleep, out of ten cases in total, 6 have the goat awake.
+
+### q_chance {"on":"awake","x":"the goat"}
+
+- 0 [] How likely is it that the goat is awake?
+- 1 [] What is the chance that the goat is awake?
+- 2 [] Give the chance of the goat being awake, to the nearest ten percent.
+- 3 [] To the nearest ten percent, how likely is the goat awake?
+- 4 [] What chance is there that the goat is awake?
+- 5 [] How likely is the goat awake, to the nearest ten percent?
+- 6 [] Estimate the chance that the goat is awake, to the nearest ten percent.
+- 7 [] Say how likely the goat is to be awake, to the nearest ten percent.
+- 8 [] What is the likelihood of the goat awake, to the nearest ten percent?
+- 9 [] To the nearest ten percent, what chance is there of the goat awake?
+- 10 [] How likely is it, to the nearest ten percent, that the goat is awake?
+- 11 [] Tell me the chance of the goat being awake, to the nearest ten percent.
+- 12 [] What are the odds that the goat is awake, in tens of percent?
+- 13 [] How likely is the goat to be awake? Round to the nearest ten percent.
+- 14 [] Give the likelihood that the goat is awake, to the nearest ten percent.
+- 15 [] What is the likelihood, to the nearest ten percent, that the goat is awake?
+- 16 [] How likely is it that the goat is awake? Answer to the nearest ten percent.
+- 17 [] Estimate, to the nearest ten percent, the chance that the goat is awake.
+- 18 [] In tens of percent, how likely is the goat to be awake?
+- 19 [] What would you say the chance is that the goat is awake?
+- 20 [] To the nearest ten percent, how likely is it that the goat is awake?
+- 21 [] Say the chance of the goat awake to the nearest ten percent.
+- 22 [] How probable is it that the goat is awake, to the nearest ten percent?
+- 23 [] By the close, how likely is it that the goat is awake?
+- 24 (held) [] The chance that the goat is awake is what, in tens of percent?
+- 25 (held) [] Which chance belongs to the goat being awake, to the nearest ten percent?
+- 26 (held) [] Name the likelihood of the goat awake, in steps of ten percent.
+- 27 (held) [] As you weigh it up, how likely is the goat awake?
+- 28 (held) [] Once everything is weighed, what are the chances of the goat awake?
+- 29 (held) [] Tell me, to the nearest ten percent, the likelihood of the goat being awake.
+- 30 [order] That the goat is awake — how likely is it, to the nearest ten percent?
+- 31 [order] For the goat to be awake, what is the likelihood, to the nearest ten percent?
+- 32 [order] For the goat, how likely is being awake, to the nearest ten percent?
+- 33 [order] How likely is the goat to be awake, to the nearest ten percent?
+- 34 [order] With the goat being awake as the outcome, how likely is it, to the nearest ten percent?
+- 35 [synonym] What is the probability, to the nearest ten percent, that the goat is awake?
+- 36 [synonym] What is the chance, to the nearest ten percent, that the goat turns out to be awake?
+- 37 [synonym] What percentage chance, to the nearest ten percent, is there that the goat is awake?
+- 38 [synonym] What is the likelihood, rounded to the closest ten percent, that the goat proves to be awake?
+- 39 [synonym] What chance, rounded to the nearest 10 percent, is there that the goat is awake?
+- 40 [synonym] What share of cases, to the nearest ten percent, have the goat awake?
+- 41 [passive] What chance is found, to the nearest ten percent, that the goat is awake?
+- 42 [passive] To the nearest ten percent, what probability is assigned to the goat being awake?
+- 43 [passive] What chance is estimated, to the nearest ten percent, for the goat to be awake?
+- 44 [passive] How probable is it found to be, to the nearest ten percent, that the goat is awake?
+- 45 [passive] To the nearest ten percent, what likelihood is given for the goat being awake?
+- 46 [passive] How likely is the goat to be found awake, rounded to the nearest ten percent?
+- 47 [split] Consider whether the goat is awake. To the nearest ten percent, how likely is that?
+- 48 [split] Look at the goat. What is the chance, to the nearest ten percent, that being awake happens?
+- 49 [split] We want the probability that the goat is awake. What is it, rounded to the nearest ten percent?
+- 50 [split] Think about the outcome where the goat is awake. How probable is it to the nearest ten percent?
+- 51 [split] If you round your answer to the nearest ten percent, what is the chance that the goat is awake?
+- 52 [split] Taking everything into account and rounding to the nearest ten percent, how likely is it that the goat is awake?
+
+### c_start {"items":"books","n":11,"who":"Zofia"}
+
+- 0 [] At the start Zofia has 11 books.
+- 1 [] Zofia begins with 11 books.
+- 2 [] To begin with, Zofia has 11 books.
+- 3 [] Zofia starts out with 11 books.
+- 4 [] At first, Zofia has 11 books.
+- 5 [] Initially, Zofia owns 11 books.
+- 6 [] The story opens with Zofia holding 11 books.
+- 7 [] Zofia counts 11 books at the beginning.
+- 8 [] When the story starts, Zofia has 11 books.
+- 9 [] Zofia has 11 books to start with.
+- 10 [] Before anything happens, Zofia has 11 books.
+- 11 [] Zofia is holding 11 books at the start.
+- 12 [] We begin with Zofia having 11 books.
+- 13 [] As it begins, Zofia has 11 books.
+- 14 [] At the beginning, Zofia keeps 11 books.
+- 15 [] Zofia has 11 books when we begin.
+- 16 [] The starting point has Zofia with 11 books.
+- 17 [] Zofia begins the scene with 11 books.
+- 18 [] First of all, Zofia has 11 books.
+- 19 [] Zofia owns 11 books when the story opens.
+- 20 [] It is with 11 books that Zofia is credited at the start.
+- 21 [] 11 books sit with Zofia when the story opens.
+- 22 [] All in all, the story opens with Zofia holding 11 books.
+- 23 [] At the start, the count for Zofia stands at 11 books.
+- 24 (held) [] It is 11 books that Zofia has at the start.
+- 25 (held) [] With 11 books in hand, Zofia begins.
+- 26 (held) [] How many books does Zofia begin with? 11.
+- 27 (held) [] There are 11 books in the possession of Zofia at the start.
+- 28 (held) [] Whatever else happens, Zofia starts with 11 books.
+- 29 (held) [] The opening tally for Zofia: 11 books.
+- 30 [order] Zofia has 11 books to begin with.
+- 31 [order] 11 books belong to Zofia at the start.
+- 32 [order] 11 books are what Zofia holds initially.
+- 33 [order] In Zofia's possession at the outset are 11 books.
+- 34 [order] The initial count of books for Zofia is 11.
+- 35 [synonym] Initially, Zofia holds 11 books.
+- 36 [synonym] At the start, Zofia owns 11 books.
+- 37 [synonym] To begin with, Zofia possesses 11 books.
+- 38 [synonym] In the beginning, Zofia carries 11 books.
+- 39 [synonym] At the outset, Zofia keeps 11 books.
+- 40 [synonym] Before anything happens, Zofia starts with 11 books.
+- 41 [passive] At the start, 11 books are held by Zofia.
+- 42 [passive] There are 11 books in Zofia's possession at the beginning.
+- 43 [passive] 11 books are initially owned by Zofia.
+- 44 [passive] It begins with Zofia having 11 books.
+- 45 [passive] Zofia is found to have 11 books at the outset.
+- 46 [passive] A count of 11 books is recorded for Zofia at the start.
+- 47 [split] Let us start with Zofia. At the beginning, the count is 11 books.
+- 48 [split] Look at Zofia at the outset. There are 11 books on hand.
+- 49 [split] We begin our count with Zofia. Right at the start, 11 books are there.
+- 50 [split] When everything begins, Zofia is the one who already has 11 books.
+- 51 [split] Before any change takes place, we can see that Zofia holds 11 books.
+- 52 [split] As the story opens, the starting collection that Zofia holds consists of 11 books.
+
+### c_find {"n":1,"who":"Zofia"}
+
+- 0 [] Zofia finds 1 more.
+- 1 [] Then Zofia gets 1 more.
+- 2 [] Zofia comes across 1 more.
+- 3 [] Next, Zofia picks up 1 more.
+- 4 [] After that, Zofia finds 1 more somewhere.
+- 5 [] Then Zofia stumbles on 1 more.
+- 6 [] Next, Zofia obtains 1 more.
+- 7 [] Zofia finds another 1 of them.
+- 8 [] After a while, Zofia finds 1 more.
+- 9 [] Then Zofia gets hold of 1 more.
+- 10 [] Next, Zofia is given 1 more.
+- 11 [] Then Zofia picks 1 more up.
+- 12 [] Zofia finds 1 more of them.
+- 13 [] Next, Zofia happens on 1 more.
+- 14 [] Zofia ends up with 1 more.
+- 15 [] Then Zofia finds 1 extra.
+- 16 [] Zofia gets 1 more from somewhere.
+- 17 [] Next, Zofia comes upon 1 more.
+- 18 [] After that, Zofia finds 1 more lying about.
+- 19 [] It is 1 more that turn up for Zofia.
+- 20 [] Lucky for Zofia: 1 more arrive.
+- 21 [] Which number comes to Zofia from nowhere? 1 more.
+- 22 [] For Zofia, the count rises by 1 more.
+- 23 [] 1 more find their way to Zofia.
+- 24 (held) [] It is 1 more that Zofia comes across.
+- 25 (held) [] More arrive for Zofia: 1 of them.
+- 26 (held) [] How many more does Zofia find? 1.
+- 27 (held) [] There are 1 more, and Zofia finds them.
+- 28 (held) [] Whatever else happens, Zofia gains 1 more.
+- 29 (held) [] Into the hands of Zofia come 1 more.
+- 30 [order] 1 more come into Zofia's hands.
+- 31 [order] Another 1 join what Zofia has.
+- 32 [order] Zofia finds 1 more after that.
+- 33 [order] 1 additional ones go to Zofia.
+- 34 [order] A further 1 end up with Zofia.
+- 35 [order] 1 more fall into Zofia's possession.
+- 36 [synonym] Then Zofia finds 1 more.
+- 37 [synonym] Afterward, Zofia picks up another 1.
+- 38 [synonym] Later, Zofia receives 1 additional ones.
+- 39 [synonym] Subsequently, Zofia acquires 1 more of them.
+- 40 [synonym] Zofia gathers 1 extra ones.
+- 41 [synonym] Zofia obtains another 1 of them.
+- 42 [passive] 1 more are found by Zofia.
+- 43 [passive] Zofia is given another 1 of them.
+- 44 [passive] Another 1 are picked up by Zofia.
+- 45 [passive] 1 more get added to what Zofia holds.
+- 46 [passive] There is a gain of 1 more for Zofia.
+- 47 [passive] Zofia is handed 1 additional ones.
+- 48 [split] Turn back to Zofia. Another 1 are gained.
+- 49 [split] Something changes for Zofia. The total goes up by 1.
+- 50 [split] Watch what happens next to Zofia. An extra 1 of them are collected.
+- 51 [split] As things move along, Zofia manages to pick up 1 more.
+- 52 [split] In the next step, we see that Zofia gets an additional 1 of them.
+- 53 [split] Looking at Zofia again, we notice that the stock increases by 1.
+
+### c_lose {"n":3,"who":"Tilda"}
+
+- 0 [] Tilda loses 3 of them.
+- 1 [] Then Tilda eats 3 of them.
+- 2 [] Next, Tilda sells 3 of them.
+- 3 [] Tilda drops and loses 3 of them.
+- 4 [] After that, Tilda uses up 3 of them.
+- 5 [] Tilda throws away 3 of them.
+- 6 [] Then 3 of them are lost by Tilda.
+- 7 [] Tilda has 3 of them taken away.
+- 8 [] After a while, Tilda loses 3 of them.
+- 9 [] Then Tilda loses 3 of them for good.
+- 10 [] Tilda breaks 3 of them by accident.
+- 11 [] Next, Tilda disposes of 3 of them.
+- 12 [] Tilda uses 3 of them up.
+- 13 [] Then 3 of them go missing from Tilda.
+- 14 [] Tilda loses hold of 3 of them.
+- 15 [] After that, Tilda loses 3 of them somewhere.
+- 16 [] It is 3 of them that are gone from the count of Tilda.
+- 17 [] 3 of them are lost, and Tilda is poorer for it.
+- 18 [] Which of them no longer belong to Tilda? 3.
+- 19 [] The count of Tilda falls by 3 of them.
+- 20 [] Spoiled beyond use are 3 of them, at the hands of Tilda.
+- 21 [] 3 of them leave the hands of Tilda for good.
+- 22 [] Sold off by Tilda are 3 of them.
+- 23 [] In fact, Tilda loses 3 of them on the spot.
+- 24 (held) [] It is 3 of them that Tilda no longer has.
+- 25 (held) [] Gone are 3 of them, lost by Tilda.
+- 26 (held) [] How many of them does Tilda lose? 3.
+- 27 (held) [] There are 3 of them that Tilda loses for good.
+- 28 (held) [] Whatever else happens, 3 of them slip away from Tilda.
+- 29 (held) [] Out of the count of Tilda go 3 of them.
+- 30 [order] Out of Tilda's hands go 3 of them.
+- 31 [order] 3 of them are gone from what Tilda holds.
+- 32 [order] Away from Tilda go 3 of them.
+- 33 [order] A total of 3 of them vanish from Tilda's stock.
+- 34 [order] 3 fewer remain with Tilda after that.
+- 35 [synonym] Tilda gives up 3 from the lot.
+- 36 [synonym] Tilda happens to misplace 3 of them.
+- 37 [synonym] Tilda uses up a total of 3 of them.
+- 38 [passive] A group of 3 of them gets lost by Tilda.
+- 39 [passive] Tilda is left with 3 fewer of them.
+- 40 [passive] There is a loss of 3 of them for Tilda.
+- 41 [passive] 3 from Tilda's share are discarded.
+- 42 [split] Look at Tilda next. A batch of 3 of them is lost.
+- 43 [split] Check Tilda's share now. The count drops by 3.
+- 44 [split] As things go on, Tilda ends up dropping 3 of them.
+- 45 [split] In the following step, we see that Tilda throws away 3 of them.
+- 46 [split] Returning to Tilda, we find that the count goes down by 3.
+
+### c_give {"n":1,"other":"Zofia","who":"Tilda"}
+
+- 0 [] Tilda gives 1 of them to Zofia.
+- 1 [] Then Tilda hands 1 of them to Zofia.
+- 2 [] Tilda passes 1 of them over to Zofia.
+- 3 [] Next, Tilda gives 1 of them away to Zofia.
+- 4 [] Tilda hands over 1 of them to Zofia.
+- 5 [] After that, Tilda gives 1 of them to Zofia.
+- 6 [] Tilda gives Zofia 1 of them.
+- 7 [] Next, Tilda offers 1 of them to Zofia.
+- 8 [] Then Tilda gives 1 of them to Zofia as a gift.
+- 9 [] After that, Tilda hands 1 of them across to Zofia.
+- 10 [] Tilda gives Zofia 1 of the ones they have.
+- 11 [] Next, Tilda hands 1 of them over to Zofia.
+- 12 [] Then Tilda gives 1 of them to Zofia to keep.
+- 13 [] Next, Tilda gives 1 of them to Zofia and keeps the rest.
+- 14 [] It is Zofia who receives 1 of them from Tilda.
+- 15 [] Across to Zofia pass 1 of them, handed on by Tilda.
+- 16 [] Which of them go to Zofia? 1, from Tilda.
+- 17 [] Counting out 1 of them, Tilda gives them to Zofia.
+- 18 [] The gift of Tilda to Zofia is 1 of them.
+- 19 [] In fact, Tilda gives 1 of them to Zofia without a word.
+- 20 [] Above all, Tilda passes 1 of them over to Zofia at once.
+- 21 [] Sure enough, Tilda hands over 1 of them to Zofia on the spot.
+- 22 [] As expected, Tilda gives Zofia 1 of them right there.
+- 23 [] In short, Tilda gives Zofia 1 of the ones they have.
+- 24 (held) [] It is 1 of them that Tilda hands to Zofia.
+- 25 (held) [] To Zofia go 1 of them, from Tilda.
+- 26 (held) [] How many of them does Tilda hand to Zofia? 1.
+- 27 (held) [] There are 1 of them, and they pass from Tilda to Zofia.
+- 28 (held) [] Whatever else happens, Zofia gets 1 of them from Tilda.
+- 29 (held) [] Out of the hands of Tilda, 1 of them reach Zofia.
+- 30 [order] To Zofia, Tilda passes 1 of them.
+- 31 [order] Zofia receives 1 of them from Tilda.
+- 32 [order] Zofia gets 1 of them straight from Tilda.
+- 33 [synonym] Tilda donates 1 of them to Zofia.
+- 34 [synonym] Tilda transfers a total of 1 of them to Zofia.
+- 35 [synonym] Tilda passes 1 of them along to Zofia.
+- 36 [synonym] Tilda delivers 1 of the ones on hand to Zofia.
+- 37 [synonym] Tilda turns 1 of them over to Zofia.
+- 38 [synonym] Tilda sends 1 of them across to Zofia.
+- 39 [passive] 1 of them are given to Zofia by Tilda.
+- 40 [passive] Zofia is handed 1 of them by Tilda.
+- 41 [passive] A batch of 1 of them is passed to Zofia by Tilda.
+- 42 [passive] Zofia is supplied with 1 of them by Tilda.
+- 43 [passive] There is a transfer of 1 of them from Tilda to Zofia.
+- 44 [split] Tilda parts with 1 of them. They all go to Zofia.
+- 45 [split] Take 1 of them from what Tilda holds. Those now belong to Zofia.
+- 46 [split] In the next move, Tilda takes 1 of them and hands them over to Zofia.
+- 47 [split] When Tilda sets aside 1 of them, they go directly into the hands of Zofia.
+- 48 [split] As things proceed, we see Tilda passing 1 of them directly to Zofia.
+
+### q_count {"items":"books","who":"Zofia"}
+
+- 0 [] How many books does Zofia have now?
+- 1 [] How many books has Zofia got at the end?
+- 2 [] At the end, how many books does Zofia have?
+- 3 [] Tell me how many books Zofia has now.
+- 4 [] What number of books does Zofia have at the end?
+- 5 [] How many books is Zofia holding now?
+- 6 [] How many books are left with Zofia?
+- 7 [] Say how many books Zofia has now.
+- 8 [] How many books does Zofia count at the end?
+- 9 [] Now, how many books does Zofia have?
+- 10 [] How many books does Zofia end up with?
+- 11 [] What is the total of books that Zofia has now?
+- 12 [] How many books remain with Zofia?
+- 13 [] Do you know how many books Zofia has now?
+- 14 [] Count them: how many books does Zofia have now?
+- 15 [] How many books does Zofia own by the end?
+- 16 [] How many books are in the hands of Zofia now?
+- 17 [] How many books does Zofia have at the end of it?
+- 18 [] What count of books does Zofia reach at the end?
+- 19 [] How many books does Zofia have after all that?
+- 20 [] Please say how many books Zofia has at the end.
+- 21 [] By the close, how many books does Zofia have now?
+- 22 [] At the very end, how many books has Zofia got at the end?
+- 23 [] Tell me again, tell me how many books Zofia has now.
+- 24 (held) [] The books of Zofia now number how many?
+- 25 (held) [] Which number of books is Zofia left with?
+- 26 (held) [] Name the count of books that Zofia now has.
+- 27 (held) [] As the story closes, how many books has Zofia got?
+- 28 (held) [] How many books, once everything is done, does Zofia hold?
+- 29 (held) [] Tell me the final count of books for Zofia.
+- 30 [order] For Zofia, how many books are there now?
+- 31 [order] Zofia now has how many books?
+- 32 [order] At this point, what is Zofia's count of books?
+- 33 [order] As for Zofia, how many books remain now?
+- 34 [order] With Zofia right now, how many books are on hand?
+- 35 [synonym] What number of books does Zofia own at present?
+- 36 [synonym] What total of books does Zofia possess currently?
+- 37 [synonym] How many books does Zofia keep at this point?
+- 38 [synonym] What count of books does Zofia carry in the end?
+- 39 [synonym] How many books belong to Zofia currently?
+- 40 [synonym] What tally of books does Zofia hold right now?
+- 41 [passive] How many books are held by Zofia now?
+- 42 [passive] How many books are currently owned by Zofia?
+- 43 [passive] What count of books is left in Zofia's possession now?
+- 44 [passive] How many books are kept by Zofia at this point?
+- 45 [passive] What number of books is now found with Zofia?
+- 46 [passive] How many books are recorded as belonging to Zofia now?
+- 47 [split] Look at Zofia right now. How many books are there?
+- 48 [split] Check Zofia's current collection. How many books does it hold?
+- 49 [split] Think about all the books that Zofia has now. What is the total count?
+- 50 [split] After everything that has happened, how many books does Zofia have now?
+- 51 [split] If you count up the books in Zofia's hands right now, what number do you get?
+- 52 [split] Turn to Zofia at the end of all this, and tell me: how many books are there?
+
+## agent:gluesol
+
+### r_fact {"trait":"graceful","who":"Vera"}
+
+- 0 [mixed] The attribute list for Vera includes the description graceful.
+- 1 [mixed] For Vera, the applicable description is graceful.
+- 2 [mixed] In this case the individual Vera exhibits the property graceful.
+- 3 [mixed] The entry describing Vera contains the characteristic graceful.
+- 4 [mixed] The individual Vera belongs to the category of people described as graceful.
+- 5 [mixed] The property of being graceful holds for the particular individual Vera.
+- 6 [mixed] The attribute graceful is possessed by Vera.
+- 7 [mixed] The individual named Vera has the assigned property graceful.
+- 8 [mixed] The record for Vera specifies the characteristic graceful.
+- 9 [mixed] A characteristic of Vera is captured by the word graceful.
+- 10 [mixed] For the individual called Vera, graceful is an accurate attribute.
+- 11 [mixed] The property expressed by graceful is a fact about the individual Vera.
+- 12 [mixed] The entry for Vera identifies this person as graceful.
+- 13 [mixed] The word graceful gives a correct factual description of Vera.
+- 14 [mixed] The adjective graceful correctly describes the individual Vera.
+- 15 [mixed] In describing Vera, the characteristic to include is graceful.
+- 16 [mixed] The category marked graceful includes the individual Vera.
+- 17 [mixed] Among applicable attributes for Vera is the quality graceful.
+- 18 [mixed] It is accurate to classify Vera among people who are graceful.
+- 19 [mixed] The personal characteristic recorded for Vera is graceful.
+- 20 [mixed] In the record of people and their traits, Vera falls under graceful.
+- 21 [mixed] The classification of Vera places this person in the graceful category.
+- 22 [mixed] The label graceful is applicable to Vera.
+- 23 [mixed] This information identifies Vera as someone who is graceful.
+- 24 [mixed] The given personal attribute of Vera is graceful.
+- 25 [mixed] For purposes of this description, Vera is classified as graceful.
+- 26 [mixed] The set of individuals described as graceful includes Vera.
+- 27 [mixed] The fact concerning Vera assigns the characteristic graceful.
+- 28 [mixed] The membership information puts Vera in the class of graceful people.
+- 29 [mixed] The property attributed here to Vera is being graceful.
+
+### r_not {"trait":"naive","who":"Pavel"}
+
+- 0 [mixed] The attribute naive does not apply to Pavel.
+- 1 [mixed] The category of naive people does not include Pavel.
+- 2 [mixed] The label naive is not applicable to Pavel.
+- 3 [mixed] Classifying Pavel among individuals who are naive is not correct.
+- 4 [mixed] For Pavel, being naive is not an applicable characteristic.
+- 5 [mixed] The record states that the attribute naive is not present in Pavel.
+- 6 [mixed] Pavel does not have the characteristic denoted by naive.
+- 7 [mixed] Membership in the class of naive individuals is false for Pavel.
+- 8 [mixed] The property naive does not characterize the individual named Pavel.
+- 9 [mixed] The trait description naive is false in the case of Pavel.
+- 10 [mixed] In this classification, Pavel is outside the set of naive individuals.
+- 11 [mixed] For the person named Pavel, the predicate naive is false.
+- 12 [mixed] The personal attribute naive is not present in the case of Pavel.
+- 13 [mixed] It is not accurate to include Pavel among people who are naive.
+- 14 [mixed] The claim of Pavel possessing the characteristic naive is false.
+- 15 [mixed] Consider the category marked naive; Pavel is not a member.
+- 16 [mixed] The information given rules out being naive for Pavel.
+- 17 [mixed] The statement describing Pavel by the label naive is false.
+- 18 [mixed] This individual, Pavel, has no such property as being naive.
+- 19 [mixed] The classification puts Pavel outside the group characterized as naive.
+- 20 [mixed] Describing Pavel with the adjective naive is not correct.
+- 21 [mixed] The characteristic naive is not among the actual properties of Pavel.
+- 22 [mixed] The supplied fact states that Pavel does not belong to the class naive.
+- 23 [mixed] For the stated individual Pavel, the designation naive is false.
+- 24 [mixed] The personal record states that Pavel does not possess the quality naive.
+- 25 [mixed] Being naive is a property that Pavel does not possess.
+- 26 [mixed] The category with adjective naive has Pavel explicitly outside it.
+- 27 [mixed] The record for Pavel has the predicate naive marked false.
+- 28 [mixed] Pavel does not meet the description given by naive.
+- 29 [mixed] The supplied information states that the description naive does not apply to Pavel.
+
+### r_if {"trait":"patient","trait2":"polite"}
+
+- 0 [mixed] The set of patient individuals is contained in the set of polite individuals.
+- 1 [mixed] Membership in the category patient entails membership in the category polite.
+- 2 [mixed] The condition of being patient suffices to establish that the same person is polite.
+- 3 [mixed] For every individual, the attribute patient implies the attribute polite.
+- 4 [mixed] Classifying somebody as patient entails classifying that individual as polite.
+- 5 [mixed] The entire class of people described as patient lies within the class described as polite.
+- 6 [mixed] The rule assigns polite to each person possessing the characteristic patient.
+- 7 [mixed] For every individual, a description of patient entails a further description of that person as polite.
+- 8 [mixed] Being patient is a sufficient condition for being polite.
+- 9 [mixed] Every member of the patient category belongs to the polite category.
+- 10 [mixed] The property polite holds throughout the group of patient people.
+- 11 [mixed] A person with the quality patient necessarily possesses the quality polite.
+- 12 [mixed] In this classification the category patient is a subset of the category polite.
+- 13 [mixed] For an arbitrary person, possessing patient guarantees that they are polite.
+- 14 [mixed] The property of being polite follows for every individual who is patient.
+- 15 [mixed] One may infer that a person is polite from that same person being patient.
+- 16 [mixed] Apply the following rule to each individual: possession of patient entails possession of polite.
+- 17 [mixed] The implication runs from a person's being patient to their being polite.
+- 18 [mixed] Take the class of patient people; every member satisfies the description polite.
+- 19 [mixed] The description patient of an individual establishes the further description polite of that individual.
+- 20 [mixed] People characterized by patient form part of the population characterized by polite.
+- 21 [mixed] Every individual classified by the label patient receives the label polite as well.
+- 22 [mixed] For each person the presence of patient is enough to infer polite.
+- 23 [mixed] The rule is universally applicable from the attribute patient to the attribute polite.
+- 24 [mixed] The category of people with the property patient sits entirely inside the category with the property polite.
+- 25 [mixed] The characteristic patient is a condition sufficient for the characteristic polite in any person.
+- 26 [mixed] Each person satisfying the description patient thereby satisfies the description polite.
+- 27 [mixed] The conclusion that somebody is polite is warranted whenever that individual is patient.
+- 28 [mixed] On an individual basis the predicate patient entails the predicate polite.
+- 29 [mixed] All members of the class designated patient are included in the class designated polite.
+
+### r_ifnot {"trait":"naive","trait2":"polite"}
+
+- 0 [mixed] For someone in the set of naive people, membership in the set of polite people is false.
+- 1 [mixed] Being naive entails not being polite for each individual.
+- 2 [mixed] For every person possessing the attribute naive, the attribute polite does not apply.
+- 3 [mixed] Each individual in the class marked naive lies outside the class marked polite.
+- 4 [mixed] Being naive is sufficient to establish that the same person is not polite.
+- 5 [mixed] No member of the category naive belongs to the category polite.
+- 6 [mixed] Anyone classified as naive must be excluded from the classification polite.
+- 7 [mixed] The rule assigns the value false to polite for each person possessing naive.
+- 8 [mixed] When the description naive holds for a person, the description polite does not hold for that person.
+- 9 [mixed] For each individual in the naive class, membership in the polite class is false.
+- 10 [mixed] Take a person with the quality naive; that individual does not possess the quality polite.
+- 11 [mixed] The property polite does not hold in any individual whose property is naive.
+- 12 [mixed] Every member of the group described by naive falls outside the group described by polite.
+- 13 [mixed] The category naive contains no individual characterized as polite.
+- 14 [mixed] Given a person's attribute naive, it is false that the same person is polite.
+- 15 [mixed] Membership in the class naive entails that membership in the class polite is false.
+- 16 [mixed] For any individual, possession of naive implies that they do not possess polite.
+- 17 [mixed] The predicate naive of a person implies that the predicate polite of that person is false.
+- 18 [mixed] The statement that an individual is polite is false whenever that same individual is naive.
+- 19 [mixed] The label naive guarantees that the same person does not carry the label polite.
+- 20 [mixed] Membership in the category naive rules out membership in the category polite.
+- 21 [mixed] Individuals characterized as naive do not possess the characteristic polite.
+- 22 [mixed] The property of being naive is sufficient to infer that being polite is false.
+- 23 [mixed] The group of naive people stands wholly outside the class of polite people.
+- 24 [mixed] The rule says of each person in the class naive that they are not in the class polite.
+- 25 [mixed] On the stated classification, no person who is naive satisfies the description polite.
+- 26 [mixed] A person who satisfies the predicate naive fails the predicate polite.
+- 27 [mixed] Whenever the characteristic naive applies to an individual, the characteristic polite does not apply to that individual.
+- 28 [mixed] The implication for each person runs from naive to not having the property polite.
+- 29 [mixed] Each individual assigned the label naive is excluded from the category labeled polite.
+
+### r_and {"trait":"thoughtful","trait2":"careful","trait3":"reliable"}
+
+- 0 [mixed] The intersection of the thoughtful and careful categories lies within the reliable category.
+- 1 [mixed] For every person, possessing the attributes thoughtful and careful entails possessing the attribute reliable.
+- 2 [mixed] Joint membership in the classes thoughtful and careful implies membership in the class reliable.
+- 3 [mixed] Anyone satisfying both predicates thoughtful and careful satisfies the predicate reliable.
+- 4 [mixed] The combined condition of being thoughtful and careful suffices to establish that the person is reliable.
+- 5 [mixed] Take a person belonging to both the thoughtful class and the careful class; they belong to the reliable class as well.
+- 6 [mixed] The property reliable holds for every individual characterized by both thoughtful and careful.
+- 7 [mixed] All individuals at the intersection of the thoughtful and careful groups are classified as reliable.
+- 8 [mixed] When the same person has the qualities thoughtful and careful, that person has the quality reliable.
+- 9 [mixed] Each person who satisfies the two descriptions thoughtful and careful thereby satisfies the description reliable.
+- 10 [mixed] Joint possession of the qualities thoughtful and careful is sufficient for possession of the quality reliable.
+- 11 [mixed] The rule assigns the attribute reliable to every person possessing both thoughtful and careful.
+- 12 [mixed] People falling simultaneously under the labels thoughtful and careful also fall under the label reliable.
+- 13 [mixed] In this classification, the common members of the categories thoughtful and careful belong to the category reliable.
+- 14 [mixed] The conjunction of the attributes thoughtful and careful implies the attribute reliable for the same individual.
+- 15 [mixed] For a person, the combination of being thoughtful with being careful guarantees being reliable.
+- 16 [mixed] Every individual having the characteristics thoughtful plus careful has the characteristic reliable.
+- 17 [mixed] A person who lies in both sets of people, thoughtful and careful, lies in the set of reliable people.
+- 18 [mixed] The predicate reliable follows whenever the two predicates thoughtful and careful hold for a single person.
+- 19 [mixed] One may infer reliable of somebody from that person's possession of thoughtful and careful together.
+- 20 [mixed] People described by the pair of adjectives thoughtful and careful are each accurately described by reliable.
+- 21 [mixed] Every member common to the two classes labeled thoughtful and careful is included in the class labeled reliable.
+- 22 [mixed] For each individual, the presence of both thoughtful and careful establishes the presence of reliable.
+- 23 [mixed] Each person with the dual classification thoughtful and careful qualifies for the classification reliable.
+- 24 [mixed] The class reliable contains every person in the overlapping region of the classes thoughtful and careful.
+- 25 [mixed] Whenever an individual's attributes include both thoughtful and careful, they include reliable as well.
+- 26 [mixed] To possess both thoughtful and careful suffices for a person to possess reliable.
+- 27 [mixed] For a single individual, the two attributes thoughtful and careful jointly entail the third attribute reliable.
+- 28 [mixed] The stated condition for inferring reliable is a person having both thoughtful and careful.
+- 29 [mixed] All people having the properties thoughtful and careful together belong among the people having the property reliable.
+
+### q_logic {"trait":"polite","who":"Pavel"}
+
+- 0 [mixed] Which truth value, true, false or unknown, belongs to the claim that Pavel is polite?
+- 1 [mixed] How would the proposition concerning Pavel possessing the trait polite be evaluated: true, false or unknown?
+- 2 [mixed] For Pavel, does the given information make the predicate polite true, false or unknown?
+- 3 [mixed] Which of the statuses true, false or unknown applies to membership of Pavel in the category polite?
+- 4 [mixed] According to the facts and rules, is the classification of Pavel as polite true, false or unknown?
+- 5 [mixed] What truth status should be assigned to the label polite for Pavel: true, false or unknown?
+- 6 [mixed] For the proposition that Pavel possesses the attribute polite, which answer applies: true, false or unknown?
+- 7 [mixed] Can the description of Pavel by the adjective polite be labeled true, false or unknown?
+- 8 [mixed] If the claim being evaluated assigns polite to Pavel, which verdict follows: true, false or unknown?
+- 9 [mixed] What truth status belongs to the membership claim placing Pavel in the class of polite people: true, false or unknown?
+- 10 [mixed] What result follows for the predicate polite applied to the individual Pavel: true, false or unknown?
+- 11 [mixed] The property polite for the individual Pavel has which logical status, true, false or unknown?
+- 12 [mixed] Is the proposition assigning the property polite to Pavel true, false or unknown under the supplied rules?
+- 13 [mixed] After applying the rules, how should we classify the claim that Pavel is polite: true, false or unknown?
+- 14 [mixed] For the individual named Pavel, is the proposition expressed by the adjective polite true, false or unknown?
+- 15 [mixed] Given the information, which label fits the claim of Pavel being polite, true, false or unknown?
+- 16 [mixed] How should membership of Pavel in the group of polite individuals be evaluated: true, false or unknown?
+- 17 [mixed] What is the logical verdict on attributing the characteristic polite to Pavel, true, false or unknown?
+- 18 [mixed] For this classification question, is the label polite on Pavel true, false or unknown?
+- 19 [mixed] Using only the supplied statements, is it true, false or unknown that Pavel qualifies as polite?
+- 20 [mixed] How do the given premises settle whether Pavel possesses the property polite: true, false or unknown?
+- 21 [mixed] Which logical answer applies to the assertion that Pavel has the trait polite: true, false or unknown?
+- 22 [mixed] Is the statement of Pavel having the quality polite true, false or unknown according to these premises?
+- 23 [mixed] What truth value follows when testing the membership of Pavel in the polite category: true, false or unknown?
+- 24 [mixed] Is it true, false or unknown that the individual Pavel belongs among people who are polite?
+- 25 [mixed] By reasoning over these facts, which status fits the attribute polite for Pavel: true, false or unknown?
+- 26 [mixed] What classification follows concerning Pavel and the predicate polite, choosing true, false or unknown?
+- 27 [mixed] On the information given, does the proposition of Pavel being polite evaluate to true, false or unknown?
+- 28 [mixed] Which truth judgment is appropriate for the assertion of the quality polite in Pavel: true, false or unknown?
+- 29 [mixed] Using the premises, is the assertion that Pavel belongs among polite people true, false or unknown?
+
+### ch_base {"k":8,"on":"awake","x":"the piglet"}
+
+- 0 [mixed] The probability measure assigned to the event of the piglet being awake equals 8/10.
+- 1 [mixed] Among ten equally weighted possibilities, 8 have the piglet in the awake state.
+- 2 [mixed] Take the event that the piglet is awake; its probability on a scale of ten is 8.
+- 3 [mixed] The probability mass of the state awake for the piglet amounts to 8 tenths.
+- 4 [mixed] For the event described by the piglet being awake, the probability fraction is 8 divided by ten.
+- 5 [mixed] The distribution for the piglet gives the state awake a weight of 8 tenths.
+- 6 [mixed] In the probability table, the entry for the piglet in state awake reads 8 out of ten.
+- 7 [mixed] The event of the piglet being awake occupies 8 tenths of the total probability.
+- 8 [mixed] The likelihood value for the piglet in state awake, expressed in tenths, is 8.
+- 9 [mixed] On a ten-point probability scale, the piglet being awake has value 8.
+- 10 [mixed] The probability of the state awake of the piglet is specified as 8 tenths of unity.
+- 11 [mixed] Of the probability mass available to the piglet, 8 tenths correspond to state awake.
+- 12 [mixed] The entry giving the chance of the piglet in state awake is the fraction 8 over ten.
+- 13 [mixed] Set the probability weight of the piglet being awake equal to 8 tenths.
+- 14 [mixed] For the piglet, the probability associated with the label awake amounts to 8 parts in ten.
+- 15 [mixed] With total probability represented by ten units, 8 units belong to the event the piglet is awake.
+- 16 [mixed] The chance entry for the piglet being awake has numerator 8 over denominator ten.
+- 17 [mixed] The event in question is the piglet being awake, allocated a probability of 8 tenths.
+- 18 [mixed] A fraction consisting of 8 tenths gives the probability of the piglet in state awake.
+- 19 [mixed] The underlying distribution assigns 8 tenths to the possibility of the piglet being awake.
+- 20 [mixed] The chance attached to state awake for the piglet, when measured in tenths, has magnitude 8.
+- 21 [mixed] In terms of ten equal portions of probability, the event of the piglet being awake receives 8.
+- 22 [mixed] The probability for the specified state awake of the piglet has numeric value 8/10.
+- 23 [mixed] The chance measure for the piglet being awake corresponds to 8 of ten equal probability units.
+- 24 [mixed] Probability information for the piglet puts precisely 8 tenths on the state awake.
+- 25 [mixed] For the state awake, the normalized probability of the piglet is 8 over ten.
+- 26 [mixed] The probability statement gives 8 tenths for the event described as the piglet being awake.
+- 27 [mixed] A probability of 8 parts out of ten is associated with the piglet in the state awake.
+- 28 [mixed] Expressed as a fraction with denominator ten, the chance of the piglet being awake has numerator 8.
+
+### ch_rule {"k":6,"on":"awake","state":"asleep","x":"the goat","y":"the dove"}
+
+- 0 [mixed] The stipulated probability row for the dove in state asleep gives the goat in state awake a chance of 6/10.
+- 1 [mixed] In the conditional distribution indexed by the dove in state asleep, the probability assigned to the goat in state awake is 6 tenths.
+- 2 [mixed] The prescribed distribution for the condition the dove is asleep places probability 6 tenths on the goat being awake.
+- 3 [mixed] The probability table for the goat in state awake has entry 6 over ten under the condition that the dove is asleep.
+- 4 [mixed] Conditional on the event of the dove being asleep, the probability measure of the goat being awake is 6 divided by ten.
+- 5 [mixed] The conditional chance of the goat being awake, using the dove in state asleep as the conditioning event, amounts to 6 tenths.
+- 6 [mixed] The specified conditional table assigns the fraction 6/10 to the goat being awake in the row for the dove being asleep.
+- 7 [mixed] The declared conditional distribution associated with state asleep of the dove assigns the event of the goat being awake probability 6 tenths.
+- 8 [mixed] Take the dove being asleep as the given information; the resulting conditional probability of the goat being awake is 6 over ten.
+- 9 [mixed] The fraction 6 over ten specifies the conditional probability of the goat being awake given the event the dove is asleep.
+- 10 [mixed] Under the condition that the dove is asleep, allocate 6 of ten equal probability units to the goat being awake.
+- 11 [mixed] The conditional probability entry with outcome the goat in state awake and condition the dove in state asleep reads 6/10.
+- 12 [mixed] If the conditioning event is the dove being asleep, the probability for the outcome the goat being awake has numerator 6 and denominator ten.
+- 13 [mixed] In the stipulated distribution for the condition the dove is asleep, the outcome the goat being awake has weight 6 tenths.
+- 14 [mixed] For the probability law conditioned on the dove being asleep, the weight of outcome the goat in state awake is 6/10.
+- 15 [mixed] The conditional chance specified for the goat being awake in the row indexed by the dove being asleep is 6 tenths.
+- 16 [mixed] The event the goat is awake has conditional probability 6 out of ten relative to the event the dove is asleep.
+- 17 [mixed] Use the state asleep of the dove as the condition, and assign 6 tenths of conditional probability to the state awake of the goat.
+- 18 [mixed] The probability fraction stipulated for the goat being awake in the table row labeled the dove is asleep equals 6/10.
+- 19 [mixed] For the goat in state awake, the probability specified by the conditional row keyed by the dove being asleep is 6 tenths.
+- 20 [mixed] The row of the conditional table labeled by the dove being asleep assigns 6 parts of ten to the goat being awake.
+- 21 [mixed] Within the probability distribution conditioned upon the dove in the asleep state, the event the goat in the awake state receives 6 tenths.
+- 22 [mixed] The probability expressed in tenths for the goat being awake, with the dove being asleep specified as the condition, is 6.
+- 23 [mixed] The supplied conditional probability specification identifies the dove being asleep as the condition and 6 out of ten as the chance of the goat being awake.
+- 24 [mixed] A conditioning event of the dove being asleep is associated with a probability of 6/10 for the goat being awake.
+- 25 [mixed] The conditional likelihood value, in tenths, for state awake of the goat under state asleep of the dove is 6.
+- 26 [mixed] On a ten-unit scale of conditional probability, the state awake for the goat receives 6 when the dove is asleep.
+- 27 [mixed] The chance for the goat in state awake is written as numerator 6 over ten in the conditional distribution for the dove in state asleep.
+- 28 [mixed] The stipulated row of probabilities for the dove being asleep allocates 6 tenths of its mass to the goat being awake.
+
+### q_chance {"on":"awake","x":"the goat"}
+
+- 0 [mixed] Which probability percentage in steps of ten is nearest to the calculated value for the event of the goat being awake (answer as a percentage, with exact halfway values rounded upward)?
+- 1 [mixed] What percentage expresses the probability of the goat being awake, rounded to the nearest multiple of ten (answer as a percentage, with exact halfway values rounded upward)?
+- 2 [mixed] Which percentage, rounded to a multiple of ten, expresses the likelihood of the goat in state awake (answer as a percentage, with exact halfway values rounded upward)?
+- 3 [mixed] After combining the probability information, what is the chance of the goat being awake rounded to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 4 [mixed] What probability mass does the state awake of the goat receive, expressed to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 5 [mixed] For the event described by the goat being awake, which probability results when rounded to a ten-percent increment (answer as a percentage, with exact halfway values rounded upward)?
+- 6 [mixed] What is the inferred likelihood of state awake for the goat, to the closest multiple of ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 7 [mixed] At ten-percentage-point precision, what chance is assigned to the goat being awake (answer as a percentage, with exact halfway values rounded upward)?
+- 8 [mixed] What is the probability of the outcome the goat is awake, rounded in steps of ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 9 [mixed] On a scale from zero to ten tenths, what is the closest probability for the goat being awake, expressed as a percentage (answer as a percentage, with exact halfway values rounded upward)?
+- 10 [mixed] Which percentage corresponds to the probability of the goat in state awake, after rounding the probability fraction to a tenth (answer as a percentage, with exact halfway values rounded upward)?
+- 11 [mixed] What numerical chance, expressed as a percentage in increments of ten, follows for the goat being awake (answer as a percentage, with exact halfway values rounded upward)?
+- 12 [mixed] How much of the total probability belongs to the outcome of the goat being awake, rounded to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 13 [mixed] Which probability measure applies to the state awake of the goat when quantized to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 14 [mixed] For the goat in the state awake, what percentage probability follows from the supplied data, rounded to a multiple of ten (answer as a percentage, with exact halfway values rounded upward)?
+- 15 [mixed] What is the final probability allocated to the goat being awake after rounding to the closest ten percentage points (answer as a percentage, with exact halfway values rounded upward)?
+- 16 [mixed] In terms of probability rounded to tenths, what percentage should be assigned to the outcome the goat is awake (answer as a percentage, with exact halfway values rounded upward)?
+- 17 [mixed] What is the nearest ten-percent probability value for the state awake associated with the goat (answer as a percentage, with exact halfway values rounded upward)?
+- 18 [mixed] From the specified probability relationships, what chance do we obtain for the goat being awake, to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 19 [mixed] What is the chance of the requested outcome, the goat being awake, expressed as the closest multiple of ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 20 [mixed] Which multiple of ten percent most closely represents the inferred chance that the goat is awake (answer as a percentage, with exact halfway values rounded upward)?
+- 21 [mixed] Using the given distribution, what is the probability for the goat in state awake with rounding to ten-percent increments (answer as a percentage, with exact halfway values rounded upward)?
+- 22 [mixed] What rounded probability, at a resolution of ten percentage points, is associated with the goat being awake (answer as a percentage, with exact halfway values rounded upward)?
+- 23 [mixed] If probabilities are reported in ten-percent steps, what is the value for the event of the goat being awake (answer as a percentage, with exact halfway values rounded upward)?
+- 24 [mixed] What percentage probability should be reported for the goat being awake, rounded to the nearest multiple of ten (answer as a percentage, with exact halfway values rounded upward)?
+- 25 [mixed] Which ten-percent increment is closest to the calculated probability of the event the goat is awake (answer as a percentage, with exact halfway values rounded upward)?
+- 26 [mixed] Considering all the probability rows, what is the resulting chance for state awake of the goat, rounded to the nearest ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 27 [mixed] For the specified event of the goat being awake, how large is its probability when rounded to the nearest multiple of ten percent (answer as a percentage, with exact halfway values rounded upward)?
+- 28 [mixed] What percentage represents the probability of the goat being awake after rounding the probability fraction to a tenth (answer as a percentage, with exact halfway values rounded upward)?
+- 29 [mixed] What chance results for the goat in state awake when reported in whole multiples of ten percent (answer as a percentage, with exact halfway values rounded upward)?
+
+### c_start {"items":"books","n":11,"who":"Zofia"}
+
+- 0 [mixed] The opening stock of books assigned to Zofia is 11.
+- 1 [mixed] The initial count in Zofia's supply of books equals 11.
+- 2 [mixed] For Zofia, the number of books in the starting inventory is 11.
+- 3 [mixed] The starting quantity of books possessed by Zofia amounts to 11.
+- 4 [mixed] The first balance of books recorded for Zofia reads 11.
+- 5 [mixed] The inventory of books for Zofia opens at a total of 11.
+- 6 [mixed] Set Zofia's initial holding of books to the quantity 11.
+- 7 [mixed] Before the subsequent transactions, the count of books belonging to Zofia is 11.
+- 8 [mixed] The initial numerical entry for the books held by Zofia is 11.
+- 9 [mixed] The baseline quantity of books for Zofia is 11.
+- 10 [mixed] At the outset, the stock of books in Zofia's possession equals 11.
+- 11 [mixed] The opening balance for Zofia, measured in books, is 11.
+- 12 [mixed] Record 11 as the initial number of books belonging to Zofia.
+- 13 [mixed] The count of books available to Zofia at the start totals 11.
+- 14 [mixed] The starting inventory entry for Zofia contains a count of 11 for books.
+- 15 [mixed] In the initial distribution, Zofia's allocation of books totals 11.
+- 16 [mixed] The quantity of books originally held by Zofia is recorded as 11.
+- 17 [mixed] The initial position of Zofia in terms of books is a stock of 11.
+- 18 [mixed] A starting count of 11 applies to the books belonging to Zofia.
+- 19 [mixed] The opening tally of books in the possession of Zofia stands at 11.
+- 20 [mixed] The starting total for Zofia in the inventory of books is 11.
+- 21 [mixed] Initially, the number recorded beside Zofia in the list of books holdings is 11.
+- 22 [mixed] The baseline number of books held in Zofia's stock amounts to 11.
+- 23 [mixed] At the opening of the account, Zofia's balance of books comes to 11.
+- 24 [mixed] Before any changes in ownership, the inventory of books for Zofia equals 11.
+- 25 [mixed] For the opening inventory, enter 11 as the count of books for Zofia.
+- 26 [mixed] The initial amount credited to Zofia in the inventory of books is 11.
+- 27 [mixed] The original holding of books under Zofia's name has quantity 11.
+- 28 [mixed] In the starting state, the count of books attributable to Zofia stands at 11.
+- 29 [mixed] The first tally gives a balance of 11 for the books held by Zofia.
+
+### c_find {"n":1,"who":"Zofia"}
+
+- 0 [mixed] The stock belonging to Zofia increases by 1.
+- 1 [mixed] An acquisition adds 1 to the number in Zofia's possession.
+- 2 [mixed] The inventory total for Zofia rises by 1.
+- 3 [mixed] A gain of 1 is added to Zofia's stock.
+- 4 [mixed] The amount held by Zofia is increased by 1.
+- 5 [mixed] Zofia acquires an additional quantity of 1.
+- 6 [mixed] The number owned by Zofia goes up by 1.
+- 7 [mixed] An increment of 1 occurs in the holdings of Zofia.
+- 8 [mixed] Zofia's personal inventory receives an addition of 1.
+- 9 [mixed] The tally of holdings for Zofia is augmented by 1.
+- 10 [mixed] A further quantity amounting to 1 enters the possession of Zofia.
+- 11 [mixed] Zofia adds a quantity of 1 to the existing holdings.
+- 12 [mixed] The updated count for Zofia is the previous count plus 1.
+- 13 [mixed] The supply of Zofia grows by an amount of 1.
+- 14 [mixed] The total in Zofia's possession increases by a quantity of 1.
+- 15 [mixed] An additional quantity totaling 1 becomes the property of Zofia.
+- 16 [mixed] There is an increase of 1 in the inventory belonging to Zofia.
+- 17 [mixed] Zofia's holdings are augmented through an acquisition of 1.
+- 18 [mixed] A new addition of 1 enlarges the stock of Zofia.
+- 19 [mixed] The acquired quantity adds 1 to the holdings of Zofia.
+- 20 [mixed] The transaction increases the count for Zofia by 1.
+- 21 [mixed] Zofia now possesses 1 more than the previous amount.
+- 22 [mixed] The personal stock for Zofia registers a gain of 1.
+- 23 [mixed] An increase in possessions of magnitude 1 occurs for Zofia.
+- 24 [mixed] A quantity of 1 is newly acquired by Zofia.
+- 25 [mixed] An increment of 1 is recorded against the inventory of Zofia.
+- 26 [mixed] A further 1 is acquired and becomes part of the holdings of Zofia.
+- 27 [mixed] The possession count for Zofia changes upward by 1.
+- 28 [mixed] The tally for Zofia receives a positive adjustment of 1.
+
+### c_lose {"n":3,"who":"Tilda"}
+
+- 0 [mixed] The stock belonging to Tilda decreases by 3.
+- 1 [mixed] A loss reduces the number in Tilda's possession by 3.
+- 2 [mixed] The inventory total for Tilda falls by 3.
+- 3 [mixed] Tilda loses a quantity of 3 from the existing supply.
+- 4 [mixed] The count of possessions of Tilda is reduced by 3.
+- 5 [mixed] The amount held by Tilda is decreased by 3.
+- 6 [mixed] Tilda suffers a loss amounting to 3.
+- 7 [mixed] The number owned by Tilda goes down by 3.
+- 8 [mixed] A decrement of 3 occurs in the holdings of Tilda.
+- 9 [mixed] Tilda's personal inventory sustains a reduction of 3.
+- 10 [mixed] The tally of holdings for Tilda is diminished by 3.
+- 11 [mixed] A quantity amounting to 3 ceases to be in the possession of Tilda.
+- 12 [mixed] Tilda loses 3 from the previously held quantity.
+- 13 [mixed] The updated count for Tilda is the previous count minus 3.
+- 14 [mixed] The supply of Tilda shrinks by an amount of 3.
+- 15 [mixed] The total in Tilda's possession decreases by a quantity of 3.
+- 16 [mixed] A quantity totaling 3 ceases to belong to Tilda.
+- 17 [mixed] There is a reduction of 3 in the inventory belonging to Tilda.
+- 18 [mixed] Tilda's holdings are diminished through a loss of 3.
+- 19 [mixed] A loss of 3 reduces the stock of Tilda.
+- 20 [mixed] The loss subtracts 3 from the holdings of Tilda.
+- 21 [mixed] The event decreases the count for Tilda by 3.
+- 22 [mixed] Tilda now possesses 3 fewer than the previous amount.
+- 23 [mixed] The personal stock for Tilda registers a loss of 3.
+- 24 [mixed] A decrease in possessions of magnitude 3 occurs for Tilda.
+- 25 [mixed] A quantity of 3 is lost from the stock owned by Tilda.
+- 26 [mixed] A decrement of 3 is recorded against the inventory of Tilda.
+- 27 [mixed] The holdings attributed to Tilda decrease by exactly 3.
+- 28 [mixed] The possession count for Tilda changes downward by 3.
+- 29 [mixed] The tally for Tilda receives a downward adjustment of 3.
+
+### c_give {"n":1,"other":"Zofia","who":"Tilda"}
+
+- 0 [mixed] A quantity of 1 changes ownership from Tilda to Zofia.
+- 1 [mixed] From the stock belonging to Tilda, a quantity of 1 is transferred into that belonging to Zofia.
+- 2 [mixed] The quantity transferred by Tilda to Zofia amounts to 1.
+- 3 [mixed] An amount of 1 leaves the holdings of Tilda and enters those of Zofia.
+- 4 [mixed] The transaction from Tilda to Zofia shifts a quantity of 1.
+- 5 [mixed] Zofia's gain of 1 comes directly from the holdings of Tilda.
+- 6 [mixed] A transfer of ownership of magnitude 1 goes from Tilda to Zofia.
+- 7 [mixed] Tilda relinquishes ownership of 1 in favor of Zofia.
+- 8 [mixed] The source of the quantity 1 received by Zofia is the stock of Tilda.
+- 9 [mixed] The inventory movement subtracts from Tilda and adds to Zofia the quantity 1.
+- 10 [mixed] Tilda conveys a quantity of 1 to the possession of Zofia.
+- 11 [mixed] The receiving owner is Zofia, with 1 taken from the holdings of Tilda.
+- 12 [mixed] The change of possession transfers 1 out of Tilda's supply and into Zofia's.
+- 13 [mixed] From Tilda's stock, a quantity of 1 becomes the property of Zofia.
+- 14 [mixed] Ownership passes to Zofia from Tilda for a quantity totaling 1.
+- 15 [mixed] Tilda transfers into Zofia's possession a quantity of 1.
+- 16 [mixed] The outgoing amount from Tilda destined for Zofia equals 1.
+- 17 [mixed] The amount 1 is transferred out of Tilda's inventory into that of Zofia.
+- 18 [mixed] A quantity totaling 1 is ceded to Zofia by Tilda.
+- 19 [mixed] The exchange consists of a one-way transfer from Tilda to Zofia of 1.
+- 20 [mixed] The transfer changes the owner of a quantity of 1 from Tilda to Zofia.
+- 21 [mixed] Tilda's stock supplies Zofia with an amount of 1 that changes ownership.
+- 22 [mixed] A portion of size 1 moves from the possessions of Tilda to those of Zofia.
+- 23 [mixed] A quantity of 1 formerly belonging to Tilda now belongs to Zofia.
+- 24 [mixed] The inventory of Zofia receives 1 at the expense of the inventory of Tilda.
+- 25 [mixed] In this transfer of possessions, Tilda is the donor, Zofia the recipient and 1 the quantity.
+- 26 [mixed] The amount given from the holdings of Tilda into the possession of Zofia is 1.
+- 27 [mixed] The amount acquired by Zofia from the existing supply of Tilda is 1.
+- 28 [mixed] The holdings of Tilda provide a quantity of 1 that passes into the ownership of Zofia.
+- 29 [mixed] The change records a transfer of quantity 1 with sender Tilda and recipient Zofia.
+
+### q_count {"items":"books","who":"Zofia"}
+
+- 0 [mixed] What is the final inventory total for the books belonging to Zofia?
+- 1 [mixed] After the stated changes, what is the count of books in Zofia's stock?
+- 2 [mixed] What balance of books remains in the possession of Zofia?
+- 3 [mixed] What ending quantity of books is computed for Zofia's inventory?
+- 4 [mixed] What number should the final entry for Zofia in the list of books holdings contain?
+- 5 [mixed] In terms of books, what is the final stock attributed to Zofia?
+- 6 [mixed] What is the resulting number of books under Zofia's ownership?
+- 7 [mixed] After accounting for the transactions, what count of books belongs to Zofia?
+- 8 [mixed] For Zofia, what is the closing inventory of books, expressed as a count?
+- 9 [mixed] What numerical total of books is held by Zofia at the end?
+- 10 [mixed] What count should be recorded for Zofia's remaining supply of books?
+- 11 [mixed] Which quantity of books is in the final possession of Zofia?
+- 12 [mixed] What value does the closing balance of books for Zofia take?
+- 13 [mixed] How large is the final stock of books associated with Zofia?
+- 14 [mixed] What is the resulting tally for the books in Zofia's possession?
+- 15 [mixed] After processing every change, what number of books belongs to Zofia?
+- 16 [mixed] Which count represents the ending amount of books owned by Zofia?
+- 17 [mixed] What quantity is left in Zofia's inventory of books at the close?
+- 18 [mixed] From the sequence of events, what is the updated number of books for Zofia?
+- 19 [mixed] What is the count of books the final inventory assigns to Zofia?
+- 20 [mixed] Taking all the gains and losses into account, what stock of books does Zofia have?
+- 21 [mixed] What final number should be entered for Zofia in the inventory of books?
+- 22 [mixed] After completing the stock updates, what amount of books is owned by Zofia?
+- 23 [mixed] What is the numerical balance of books currently in the holdings of Zofia?
+- 24 [mixed] With all transactions completed, what is the quantity of books belonging to Zofia?
+- 25 [mixed] What resulting stock count does Zofia have for the books?
+- 26 [mixed] What number of books does the final state assign to the holdings of Zofia?
+- 27 [mixed] What is the closing total, measured in books, for Zofia?
+- 28 [mixed] Given the complete sequence, what tally of books remains with Zofia?
+- 29 [mixed] What is the final value of the count tracking Zofia's ownership of books?
