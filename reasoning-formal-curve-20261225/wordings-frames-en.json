@@ -11,6 +11,14 @@
    },
    {
     "axis": "frame-qa",
+    "text": "Is it false that {who} is {trait}? No."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Would it be wrong to call {who} {trait}? No."
+   },
+   {
+    "axis": "frame-qa",
     "text": "Is it true that {who} is {trait}? It is."
    },
    {
@@ -36,8 +44,16 @@
     "text": "Is {who} {trait}? No."
    },
    {
+    "axis": "frame-qa",
+    "text": "Would it be wrong to call {who} {trait}? Yes."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Is the word {trait} wrong for {who}? Yes."
+   },
+   {
     "axis": "frame-neg",
-    "text": "Nobody would say that {who} is {trait}."
+    "text": "{who} is anything but {trait}."
    },
    {
     "axis": "frame-neg",
@@ -102,6 +118,14 @@
    {
     "axis": "frame-qa",
     "text": "Is any {trait} person {trait2}? No, none."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Does being {trait} rule out being {trait2}? Yes."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Is it impossible to be {trait} and {trait2} at once? Yes."
    },
    {
     "axis": "frame-qa",
@@ -203,11 +227,11 @@
    },
    {
     "axis": "frame-order",
-    "text": "{x} is {on} {k} times out of 10 under {y} {state}."
+    "text": "{x} is {on} {k} times out of 10 in the cases with {y} {state}."
    },
    {
     "axis": "frame-nominal",
-    "text": "{y} {state} goes along with {x} {on} {k} times in 10."
+    "text": "Given {y} {state}, the count for {x} {on} is {k} in 10."
    },
    {
     "axis": "frame-order",
@@ -240,6 +264,13 @@
  "dropped_near_held": [
   {
    "slot": "r_fact",
+   "text": "Is the word {trait} wrong for {who}? No.",
+   "near": "The word for {who} is {trait}.",
+   "set": "third-writer-held",
+   "jaccard": 0.75
+  },
+  {
+   "slot": "r_fact",
    "text": "{trait} is the word for {who}.",
    "near": "The word for {who} is {trait}.",
    "set": "third-writer-held",
@@ -251,6 +282,13 @@
    "near": "As for {who}: {trait}.",
    "set": "third-writer-held",
    "jaccard": 1.0
+  },
+  {
+   "slot": "r_not",
+   "text": "Is it false that {who} is {trait}? Yes.",
+   "near": "That {who} is {trait} is false.",
+   "set": "third-writer-held",
+   "jaccard": 0.71
   },
   {
    "slot": "r_not",
