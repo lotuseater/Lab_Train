@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "held-input/en/prompt": {
+      "max": 616,
+      "median": 405,
+      "min": 249,
+      "over_1024": 0,
+      "over_512": 394,
+      "p95": 541,
+      "rows": 2592,
+      "sum": 1038864
+    },
+    "held-input/uk/prompt": {
+      "max": 935,
+      "median": 647,
+      "min": 418,
+      "over_1024": 0,
+      "over_512": 2025,
+      "p95": 854,
+      "rows": 2592,
+      "sum": 1669257
+    },
+    "train/en/prompt": {
+      "max": 501,
+      "median": 323,
+      "min": 174,
+      "over_1024": 0,
+      "over_512": 0,
+      "p95": 468,
+      "rows": 6912,
+      "sum": 2249617
+    },
+    "train/en/prompt-and-response": {
+      "max": 667,
+      "median": 381,
+      "min": 193,
+      "over_1024": 0,
+      "over_512": 1386,
+      "p95": 610,
+      "rows": 6912,
+      "sum": 2704109
+    },
+    "train/uk/prompt": {
+      "max": 668,
+      "median": 464,
+      "min": 271,
+      "over_1024": 0,
+      "over_512": 2449,
+      "p95": 640,
+      "rows": 6912,
+      "sum": 3186835
+    },
+    "train/uk/prompt-and-response": {
+      "max": 882,
+      "median": 541,
+      "min": 297,
+      "over_1024": 0,
+      "over_512": 4026,
+      "p95": 826,
+      "rows": 6912,
+      "sum": 3819339
+    }
+  },
+  "format": "Raw prompt; train also raw prompt plus LF plus raw response; no special tokens or chat template.",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
