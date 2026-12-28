@@ -36,6 +36,15 @@ a 64-token reserve, the maximum is 201 EN and 254 UK. The frozen-pool
 pilot screen detected zero collisions across 204,131 named prior rows,
 including #293 and #295. [Qualification](QUALIFICATION.json)
 
+Delta is kept-out minus put-back, using rational arithmetic. The dev
+scorer reports exact delta and correct sign separately from both answers
+being correct. There are 512 zero, 256 positive and 256 negative pairs.
+A pair with either response missing a valid probability fraction fails
+the delta metrics. A common answer offset can preserve exact delta while
+both answers are wrong. The self-test checks this distinction. The
+existing panel crosses language and sign with one report wording per
+language, so it does not isolate within-language paraphrase transfer.
+
 The second control has access to the paired change by construction. It
 demonstrates that requiring a changed output cannot solve the invariant
 class even with the correct counterfactual correction elsewhere. This
