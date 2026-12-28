@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Imagined layouts of order problems · 28 December 2026
+
+[Order problems with three layouts that fit them](candidates/imagine-order-rows-20261228/README.md): 3,600 train
+and 720 validation rows in the scene-row form, for the joined trainer's first rows on imagined entries
+(`scene_set order`). Made by the Lab's generator; the layouts are exact constructions, not a system's own.
+
 ## Conditional second draws · 28 December 2026
 
 [Second-draw replacement diagnostic](reasoning-second-draw-20261228/README.md)
