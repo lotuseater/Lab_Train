@@ -1,0 +1,31 @@
+{
+  "alias_by_verdict": {
+    "X/false": 576,
+    "X/true": 576,
+    "X/unknown": 576,
+    "Y/false": 576,
+    "Y/true": 576,
+    "Y/unknown": 576,
+    "Z/false": 576,
+    "Z/true": 576,
+    "Z/unknown": 576
+  },
+  "files": {
+    "input.jsonl.gz": "7ceb068991380f7c7c8a1ebe408211c086349e0b2caf8b87a6622120424ddc7f",
+    "key.jsonl.gz": "a05663bc92a4227601fd05ee2074192d1bf18c55b0e0694b57dd8b4528e7b74e"
+  },
+  "length_matched_to_original": 5184,
+  "parent_files": {
+    "dev-input.jsonl.gz": "0a8eb1996bc4cee51ddc49405d10d07ac3b4d277d7f32bb02d0535ecf491dd3f",
+    "dev-key.jsonl.gz": "f4d8e31d0d703b105c92e0e8a866b7299421cff87fdbbbd77eb9f152b275cc80"
+  },
+  "raw_prompt_maxima": {
+    "en": 125,
+    "uk": 199
+  },
+  "rows": 5184,
+  "source": "Consistent aliases for original CC0-1.0 #255 development rows",
+  "source_rows": 864,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "worlds": 72
+}
