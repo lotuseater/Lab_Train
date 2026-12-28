@@ -17,3 +17,5 @@ python -B score.py --key data/dev-key.jsonl.gz --predictions predictions.jsonl
 Prediction rows contain `id` and `answer`. Report both-correct query pairs by verdict combination, complete triplets and complete bilingual worlds. Output change alone measures sensitivity. Use the [pinned #242 inputs](../mixed-topic-27b/candidates/ce-pilot-20261228/README.md) for the named overlap and tokenizer audit.
 
 For stage-by-stage intervention scoring, see [formal records and receipt contract](TRACE-RECEIPTS.md).
+
+For matched alias permutations and verdict retention, see [the rename control](RENAMES.md).
