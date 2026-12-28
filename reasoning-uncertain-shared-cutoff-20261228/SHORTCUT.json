@@ -1,0 +1,110 @@
+{
+  "complete_worlds": 0,
+  "rows": {
+    "all": {
+      "false_positive_mass": 96,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 96,
+      "reduced_correct": 96,
+      "rows": 288
+    },
+    "correction": {
+      "false_positive_mass": 48,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 48,
+      "reduced_correct": 48,
+      "rows": 144
+    },
+    "en": {
+      "false_positive_mass": 48,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 48,
+      "reduced_correct": 48,
+      "rows": 144
+    },
+    "impossible_pair": {
+      "false_positive_mass": 48,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 0,
+      "reduced_correct": 0,
+      "rows": 48
+    },
+    "impossible_sum": {
+      "false_positive_mass": 48,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 0,
+      "reduced_correct": 0,
+      "rows": 48
+    },
+    "last_value": {
+      "false_positive_mass": 0,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 48,
+      "reduced_correct": 48,
+      "rows": 48
+    },
+    "nonzero": {
+      "false_positive_mass": 0,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 72,
+      "reduced_correct": 72,
+      "rows": 168
+    },
+    "observed_pair": {
+      "false_positive_mass": 0,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 0,
+      "reduced_correct": 0,
+      "rows": 48
+    },
+    "observed_sum": {
+      "false_positive_mass": 0,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 0,
+      "reduced_correct": 0,
+      "rows": 48
+    },
+    "uk": {
+      "false_positive_mass": 48,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 48,
+      "reduced_correct": 48,
+      "rows": 144
+    },
+    "unavailable": {
+      "false_positive_mass": 0,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 48,
+      "reduced_correct": 48,
+      "rows": 48
+    },
+    "withdrawal": {
+      "false_positive_mass": 48,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 48,
+      "reduced_correct": 48,
+      "rows": 144
+    },
+    "zero": {
+      "false_positive_mass": 96,
+      "invalid": 0,
+      "missing": 0,
+      "probability_correct": 24,
+      "reduced_correct": 24,
+      "rows": 120
+    }
+  },
+  "worlds": 12
+}

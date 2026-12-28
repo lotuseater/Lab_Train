@@ -1,0 +1,33 @@
+{
+  "census": {
+    "held": {
+      "nonzero": 168,
+      "zero": 120
+    },
+    "train": {
+      "nonzero": 336,
+      "zero": 240
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 288,
+      "sha256": "2ffd0015825cd1483f1e17e0f10a8e1379d4757bdefcc90be7a52f7d97b39726"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 288,
+      "sha256": "3bc73234160895cf67368d450ce695a05b16cb77862fe107faa0fc890a535bf8"
+    },
+    "train.jsonl.gz": {
+      "rows": 576,
+      "sha256": "aed0b10e48dfe87e170ddc5cc360218622d14f2b2a1a24580d6d025cb2c897b9"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 76887676,
+  "source": "Original bilingual probability ledger tasks",
+  "worlds": {
+    "held": 12,
+    "train": 24
+  }
+}

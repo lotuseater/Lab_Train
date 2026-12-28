@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Probability under a shared uncertain cutoff · 28 December 2026
+
+[One random ledger cutoff](reasoning-uncertain-shared-cutoff-20261228/README.md): 576 bilingual worked rows
+and 288 public held rows test exact joint probabilities and impossible mixed-version outcomes.
+
 ## Shared ledger cutoffs between publications · 28 December 2026
 
 [Shared-cutoff expense records](reasoning-shared-cutoff-gaps-20261228/README.md): 2,592 bilingual worked rows
