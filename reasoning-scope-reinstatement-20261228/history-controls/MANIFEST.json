@@ -1,0 +1,75 @@
+{
+  "context": {
+    "en/0": {
+      "fits_2048": 24,
+      "fits_512": 24,
+      "fits_8192": 24,
+      "max_chat_with_reserve": 339,
+      "rows": 24
+    },
+    "en/128": {
+      "fits_2048": 0,
+      "fits_512": 0,
+      "fits_8192": 96,
+      "max_chat_with_reserve": 5243,
+      "rows": 96
+    },
+    "en/32": {
+      "fits_2048": 96,
+      "fits_512": 0,
+      "fits_8192": 96,
+      "max_chat_with_reserve": 1537,
+      "rows": 96
+    },
+    "en/8": {
+      "fits_2048": 96,
+      "fits_512": 0,
+      "fits_8192": 96,
+      "max_chat_with_reserve": 627,
+      "rows": 96
+    },
+    "uk/0": {
+      "fits_2048": 24,
+      "fits_512": 24,
+      "fits_8192": 24,
+      "max_chat_with_reserve": 474,
+      "rows": 24
+    },
+    "uk/128": {
+      "fits_2048": 0,
+      "fits_512": 0,
+      "fits_8192": 96,
+      "max_chat_with_reserve": 7938,
+      "rows": 96
+    },
+    "uk/32": {
+      "fits_2048": 0,
+      "fits_512": 0,
+      "fits_8192": 96,
+      "max_chat_with_reserve": 2312,
+      "rows": 96
+    },
+    "uk/8": {
+      "fits_2048": 96,
+      "fits_512": 0,
+      "fits_8192": 96,
+      "max_chat_with_reserve": 922,
+      "rows": 96
+    }
+  },
+  "files": {
+    "input.jsonl.gz": "829aec9c303b73dcd0975cc45453a60b3962c0d85eb85cff5e4911f25f1bec2d",
+    "key.jsonl.gz": "75d8276444464f90f9a9f186181b18aa4c6df628d83293f2dcd4c74276afa271"
+  },
+  "license": "CC0-1.0",
+  "parent_files": {
+    "held-input.jsonl.gz": "dcdc8b60ce9dd46fbdc4fdf0f2c08ed87c9c5665c5c3fc6b234f7ddc1e7ab125",
+    "held-key.jsonl.gz": "a598da4e874bbab40a17df5ab722b2bef6015873d5065caf7cc3c5b45565f502"
+  },
+  "reserve": 64,
+  "rows": 624,
+  "source": "Matched additions to public #268 held ledgers",
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "worlds": 12
+}
