@@ -48,14 +48,16 @@ class DirectionTest(unittest.TestCase):
     def test_explicit_pair_index_covers_every_held_row_once(self):
         published = json.loads(OUTPUT.read_text(encoding="utf-8"))
         self.assertEqual(published, build_pair_index(DATA))
+        held = list(rows("held"))
+        order = published["evaluation_order"]
+        self.assertEqual(Counter(order), Counter(sample["id"] for sample, _ in held))
+        self.assertNotEqual(order, [sample["id"] for sample, _ in held])
         pairs = published["pairs"]
         self.assertEqual(len({pair["id"] for pair in pairs}), 144)
         member_ids = Counter(
             pair[field] for pair in pairs for field in ("forward_id", "reverse_id")
         )
-        self.assertEqual(
-            member_ids, Counter(sample["id"] for sample, _ in rows("held"))
-        )
+        self.assertEqual(member_ids, Counter(sample["id"] for sample, _ in held))
         for pair in pairs:
             self.assertEqual(
                 set(pair), {"id", "group_id", "language", "forward_id", "reverse_id"}

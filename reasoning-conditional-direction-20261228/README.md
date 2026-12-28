@@ -44,9 +44,13 @@ The [v1 pair index](data/held-direction-pairs.json) pins both frozen #278
 sources and lists 144 explicit pair IDs, each with `language`, `group_id`,
 `forward_id` and `reverse_id`. The two member fields join to the held-input row
 `id`. Each held row appears exactly once, with 72 pairs per language. This
-index contains no labels or answers. Supply only prompt text to the model and
-use `held-key.jsonl.gz` for scoring. A pair is correct when both members are
-correct. The last command below rebuilds the index.
+index contains no labels or answers. Follow the fixed, label-independent
+`evaluation_order`, using the same order for every arm. Send only prompt text
+and reset state between rows. Keep IDs at the reader for joining predictions to
+`held-key.jsonl.gz`. Original ID suffixes and file positions encode the design
+cells and deterministically predict the verdict. A pair is correct when both
+members are correct. Use the world as the resampling unit for uncertainty.
+The last command below rebuilds the index.
 
 This synthetic control covers a single directed rule over a complete finite
 sample list. It measures use of direction and scope. It does not establish

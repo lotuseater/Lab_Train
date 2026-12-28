@@ -55,7 +55,19 @@ def build(data):
         )
     if Counter(pair["language"] for pair in pairs) != {"en": 72, "uk": 72}:
         raise ValueError("unexpected language count for frozen #278 panel")
-    return {"schema_version": 1, "sources": pinned, "pairs": pairs}
+    # Sort by a domain-separated hash of the opaque row identity, before any
+    # scoring. Never use the pair index or output order as model input.
+    order_namespace = "conditional-direction-278-eval-v1:"
+    order = sorted(
+        records["input"],
+        key=lambda ident: hashlib.sha256((order_namespace + ident).encode()).digest(),
+    )
+    return {
+        "schema_version": 1,
+        "sources": pinned,
+        "evaluation_order": order,
+        "pairs": pairs,
+    }
 
 
 if __name__ == "__main__":
