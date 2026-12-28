@@ -1,0 +1,35 @@
+{
+  "files": {
+    "cards-a.jsonl": {
+      "rows": 128,
+      "sha256": "c9e7f5da200c6700971f36e84d9337f5da32669e0c54978c653f64bcb2066771"
+    },
+    "cards-b.jsonl": {
+      "rows": 128,
+      "sha256": "2863d652b6a666e1c5c8807c06dc3841ba05bd445d78c57abee6b8120e08a206"
+    },
+    "key-a.jsonl": {
+      "rows": 128,
+      "sha256": "e16f45310036b64c0c5259ff2e182513ac2080adece4c3b61e786a244b58cc37"
+    },
+    "key-b.jsonl": {
+      "rows": 128,
+      "sha256": "e79f9bcfccb0b23b328cceabcdf5446b123e83136c12e53d87e838c54503eb53"
+    }
+  },
+  "independent_situations": 16,
+  "inputs": {
+    "build.py": "ec49ddb96c8aeca9df60f2778e53a43bc6e6d094602ac8133f90fd5bb021b119",
+    "cases.tsv": "05af3bc3152eb099639787d36b2379818fded3d1a84f142e8f8a22194a9a1d6e"
+  },
+  "license": "CC0-1.0",
+  "seed": 738791,
+  "source": "Original authored rehearsal prompts and controlled responses",
+  "split": "review-calibration-only",
+  "variants_per_language": {
+    "contradiction": 16,
+    "grounded": 16,
+    "omission": 16,
+    "paraphrase": 16
+  }
+}
