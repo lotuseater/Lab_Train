@@ -1,0 +1,84 @@
+{
+  "complete_worlds": 0,
+  "middle_late_pairs": {
+    "middle_to_late": {
+      "both_correct": 48,
+      "pairs": 96
+    },
+    "no_reinstatement": {
+      "both_correct": 48,
+      "pairs": 48
+    },
+    "reinstatement": {
+      "both_correct": 0,
+      "pairs": 48
+    }
+  },
+  "rows": {
+    "all": {
+      "amount": 240,
+      "complete": 240,
+      "included": 240,
+      "missing": 0,
+      "rows": 288,
+      "support": 288
+    },
+    "en": {
+      "amount": 120,
+      "complete": 120,
+      "included": 120,
+      "missing": 0,
+      "rows": 144,
+      "support": 144
+    },
+    "other": {
+      "amount": 240,
+      "complete": 240,
+      "included": 240,
+      "missing": 0,
+      "rows": 240,
+      "support": 240
+    },
+    "phase/0": {
+      "amount": 96,
+      "complete": 96,
+      "included": 96,
+      "missing": 0,
+      "rows": 96,
+      "support": 96
+    },
+    "phase/1": {
+      "amount": 96,
+      "complete": 96,
+      "included": 96,
+      "missing": 0,
+      "rows": 96,
+      "support": 96
+    },
+    "phase/2": {
+      "amount": 48,
+      "complete": 48,
+      "included": 48,
+      "missing": 0,
+      "rows": 96,
+      "support": 96
+    },
+    "reinstatement": {
+      "amount": 0,
+      "complete": 0,
+      "included": 0,
+      "missing": 0,
+      "rows": 48,
+      "support": 48
+    },
+    "uk": {
+      "amount": 120,
+      "complete": 120,
+      "included": 120,
+      "missing": 0,
+      "rows": 144,
+      "support": 144
+    }
+  },
+  "worlds": 12
+}

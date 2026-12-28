@@ -1,0 +1,35 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 288,
+      "sha256": "dcdc8b60ce9dd46fbdc4fdf0f2c08ed87c9c5665c5c3fc6b234f7ddc1e7ab125"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 288,
+      "sha256": "a598da4e874bbab40a17df5ab722b2bef6015873d5065caf7cc3c5b45565f502"
+    },
+    "train.jsonl.gz": {
+      "rows": 576,
+      "sha256": "8929732b9bbbac454c8ce89c00c1e19724cbf2cfdc55c91a35f5152c32074d0b"
+    }
+  },
+  "included_counts": {
+    "held": {
+      "0": 24,
+      "1": 144,
+      "2": 120
+    },
+    "train": {
+      "0": 48,
+      "1": 288,
+      "2": 240
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 77247722,
+  "source": "Original bilingual reimbursement directives",
+  "worlds": {
+    "held": 12,
+    "train": 24
+  }
+}

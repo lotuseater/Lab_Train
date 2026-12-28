@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Reinstatement after exclusion · 28 December 2026
+
+[Scope reinstatement ledgers](reasoning-scope-reinstatement-20261228/README.md): 576 bilingual worked rows
+and 288 held rows test superseded directives, reinstated IDs and support for fixed-position masking.
+
 ## Probability under a shared uncertain cutoff · 28 December 2026
 
 [One random ledger cutoff](reasoning-uncertain-shared-cutoff-20261228/README.md): 576 bilingual worked rows
