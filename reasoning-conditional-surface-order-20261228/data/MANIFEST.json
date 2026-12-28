@@ -1,0 +1,21 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 2304,
+      "sha256": "a6a3f18984924d02f6ab6a121407ff1903756c01a9f8428a274602feaa3a235d"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 2304,
+      "sha256": "77b3f68b86fea6097c2a45c7d83abf34bf9f46c3cd2637c78d648bef15779602"
+    }
+  },
+  "labels": {
+    "false": 576,
+    "true": 576,
+    "unknown": 1152
+  },
+  "license": "CC0-1.0",
+  "seed": 80388127,
+  "source": "Original bilingual label-card prompts",
+  "worlds": 48
+}
