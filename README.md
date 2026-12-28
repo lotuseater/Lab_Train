@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Proof support under added context · 28 December 2026
+
+[Matched proof-support control](reasoning-proof-support-controls-20261228/README.md)
+crosses distractor count and alternate sufficient paths in 120 bilingual worlds.
+
 ## Bilingual attention scale screen · 28 December 2026
 
 [Fixed held screening panel](evaluation-attention-scale-20261228/README.md)
