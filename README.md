@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Question polarity in registry dialogues · 28 December 2026
+
+[Paired question polarity](reasoning-qa-polarity-scope-20261228/README.md) covers
+576 bilingual labeled train rows and 288 held rows where equivalent records
+use opposite reply words.
+
 ## Ledger text stream and paired held panel · 28 December 2026
 
 [Ledger second family](ledger-text-family-20261228/README.md): a frozen Stage C text stream

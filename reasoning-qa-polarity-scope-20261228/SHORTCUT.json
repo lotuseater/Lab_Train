@@ -1,0 +1,68 @@
+{
+  "complete_worlds": 0,
+  "pairs": {
+    "reply_echo/invariant": {
+      "both_correct": 48,
+      "output_changed": 32,
+      "pairs": 144
+    },
+    "rule_sign/flip": {
+      "both_correct": 6,
+      "output_changed": 16,
+      "pairs": 96
+    },
+    "rule_sign/invariant": {
+      "both_correct": 48,
+      "output_changed": 0,
+      "pairs": 48
+    }
+  },
+  "rows": {
+    "all": {
+      "correct": 108,
+      "missing": 0,
+      "rows": 288
+    },
+    "depth/2": {
+      "correct": 36,
+      "missing": 0,
+      "rows": 96
+    },
+    "depth/3": {
+      "correct": 32,
+      "missing": 0,
+      "rows": 96
+    },
+    "depth/4": {
+      "correct": 40,
+      "missing": 0,
+      "rows": 96
+    },
+    "en": {
+      "correct": 54,
+      "missing": 0,
+      "rows": 144
+    },
+    "false": {
+      "correct": 6,
+      "missing": 0,
+      "rows": 96
+    },
+    "true": {
+      "correct": 6,
+      "missing": 0,
+      "rows": 96
+    },
+    "uk": {
+      "correct": 54,
+      "missing": 0,
+      "rows": 144
+    },
+    "unknown": {
+      "correct": 96,
+      "missing": 0,
+      "rows": 96
+    }
+  },
+  "worlds": 12
+}
