@@ -1,0 +1,48 @@
+{
+  "audit": {
+    "held": {
+      "cheapest_unit_price_cost_and_plan": 338,
+      "empty": 66,
+      "ignore_stock_complete": 98,
+      "ignore_upper_complete": 282,
+      "pairs/feasibility": 66,
+      "pairs/plans": 60,
+      "pairs/price": 66,
+      "pairs_allow_identical_complete_answer": 6,
+      "rows": 384,
+      "tied": 70,
+      "worlds": 96
+    },
+    "train": {
+      "cheapest_unit_price_cost_and_plan": 702,
+      "empty": 132,
+      "ignore_stock_complete": 214,
+      "ignore_upper_complete": 668,
+      "pairs/feasibility": 132,
+      "pairs/plans": 126,
+      "pairs/price": 126,
+      "pairs_allow_identical_complete_answer": 4,
+      "rows": 768,
+      "tied": 86,
+      "worlds": 192
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 384,
+      "sha256": "b0b02099832eb9720b75fc5ad5b6296c1a6e36b789b6961b3f42c0d013dbbc25"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 384,
+      "sha256": "8f064ee47849061154ec946c467aa4fac63d45271a5de36c83a8f1ba6a389a37"
+    },
+    "train.jsonl.gz": {
+      "rows": 768,
+      "sha256": "f06602f3279d82ab16017eb6ed4be7a9be93f2af8851b7cbe4825fe0fcb4f9b8"
+    }
+  },
+  "id": "pack-feasibility-20261228",
+  "license": "CC0-1.0",
+  "seed": 74847476,
+  "source": "Original civilian purchasing tasks"
+}
