@@ -1,0 +1,328 @@
+{
+  "base_244_sha256": "e9dd179ca19085608d303d501327ffb38f51a801bcc13a42959196b200ae05f0",
+  "blocked_groups": {},
+  "blocked_rows": 0,
+  "context_cap": 512,
+  "exposure": {
+    "plus-246": {
+      "coverage-graph-244": {
+        "draw_probability": 0.03017603,
+        "expected_normalized_ce": 0.0494869,
+        "groups": 144,
+        "rows": 4608
+      },
+      "coverage-prose-244": {
+        "draw_probability": 0.00502934,
+        "expected_normalized_ce": 0.00856307,
+        "groups": 24,
+        "rows": 48
+      },
+      "language/en": {
+        "draw_probability": 0.53967589,
+        "expected_normalized_ce": 0.47201754,
+        "groups": null,
+        "rows": 12423
+      },
+      "language/uk": {
+        "draw_probability": 0.46032411,
+        "expected_normalized_ce": 0.52798246,
+        "groups": null,
+        "rows": 12298
+      },
+      "pilot/and": {
+        "draw_probability": 0.03017603,
+        "expected_normalized_ce": 0.05720495,
+        "groups": 144,
+        "rows": 864
+      },
+      "pilot/arithmetic-units": {
+        "draw_probability": 0.25146689,
+        "expected_normalized_ce": 0.22582676,
+        "groups": 1200,
+        "rows": 1855
+      },
+      "pilot/graph": {
+        "draw_probability": 0.01005868,
+        "expected_normalized_ce": 0.0213892,
+        "groups": 48,
+        "rows": 3072
+      },
+      "pilot/language": {
+        "draw_probability": 0.25146689,
+        "expected_normalized_ce": 0.11919554,
+        "groups": 1200,
+        "rows": 3678
+      },
+      "pilot/open": {
+        "draw_probability": 0.00251467,
+        "expected_normalized_ce": 0.00494232,
+        "groups": 12,
+        "rows": 24
+      },
+      "pilot/probability": {
+        "draw_probability": 0.02682313,
+        "expected_normalized_ce": 0.04367613,
+        "groups": 128,
+        "rows": 512
+      },
+      "pilot/proof": {
+        "draw_probability": 0.06035205,
+        "expected_normalized_ce": 0.08220677,
+        "groups": 288,
+        "rows": 3456
+      },
+      "pilot/short-reasoning": {
+        "draw_probability": 0.25146689,
+        "expected_normalized_ce": 0.2289621,
+        "groups": 1200,
+        "rows": 3916
+      },
+      "pilot/transfer": {
+        "draw_probability": 0.02011735,
+        "expected_normalized_ce": 0.02676915,
+        "groups": 96,
+        "rows": 1536
+      },
+      "probability-246": {
+        "draw_probability": 0.06035205,
+        "expected_normalized_ce": 0.13177713,
+        "groups": 288,
+        "rows": 1152
+      }
+    },
+    "plus-246-and-249": {
+      "coverage-graph-244": {
+        "draw_probability": 0.02900886,
+        "expected_normalized_ce": 0.04593307,
+        "groups": 144,
+        "rows": 4608
+      },
+      "coverage-prose-244": {
+        "draw_probability": 0.00483481,
+        "expected_normalized_ce": 0.00791633,
+        "groups": 24,
+        "rows": 48
+      },
+      "language/en": {
+        "draw_probability": 0.53814128,
+        "expected_normalized_ce": 0.46653332,
+        "groups": null,
+        "rows": 13191
+      },
+      "language/uk": {
+        "draw_probability": 0.46185872,
+        "expected_normalized_ce": 0.53346668,
+        "groups": null,
+        "rows": 13066
+      },
+      "pilot/and": {
+        "draw_probability": 0.02900886,
+        "expected_normalized_ce": 0.05304079,
+        "groups": 144,
+        "rows": 864
+      },
+      "pilot/arithmetic-units": {
+        "draw_probability": 0.24174053,
+        "expected_normalized_ce": 0.20819769,
+        "groups": 1200,
+        "rows": 1855
+      },
+      "pilot/graph": {
+        "draw_probability": 0.00966962,
+        "expected_normalized_ce": 0.01984379,
+        "groups": 48,
+        "rows": 3072
+      },
+      "pilot/language": {
+        "draw_probability": 0.24174053,
+        "expected_normalized_ce": 0.10937413,
+        "groups": 1200,
+        "rows": 3678
+      },
+      "pilot/open": {
+        "draw_probability": 0.00241741,
+        "expected_normalized_ce": 0.00457722,
+        "groups": 12,
+        "rows": 24
+      },
+      "pilot/probability": {
+        "draw_probability": 0.02578566,
+        "expected_normalized_ce": 0.04034879,
+        "groups": 128,
+        "rows": 512
+      },
+      "pilot/proof": {
+        "draw_probability": 0.05801773,
+        "expected_normalized_ce": 0.0758666,
+        "groups": 288,
+        "rows": 3456
+      },
+      "pilot/short-reasoning": {
+        "draw_probability": 0.24174053,
+        "expected_normalized_ce": 0.21121572,
+        "groups": 1200,
+        "rows": 3916
+      },
+      "pilot/transfer": {
+        "draw_probability": 0.01933924,
+        "expected_normalized_ce": 0.02467726,
+        "groups": 96,
+        "rows": 1536
+      },
+      "probability-246": {
+        "draw_probability": 0.05801773,
+        "expected_normalized_ce": 0.12221577,
+        "groups": 288,
+        "rows": 1152
+      },
+      "schedule-249": {
+        "draw_probability": 0.03867849,
+        "expected_normalized_ce": 0.07679284,
+        "groups": 192,
+        "rows": 1536
+      }
+    },
+    "protected-base": {
+      "coverage-graph-244": {
+        "draw_probability": 0.03211418,
+        "expected_normalized_ce": 0.05633171,
+        "groups": 144,
+        "rows": 4608
+      },
+      "coverage-prose-244": {
+        "draw_probability": 0.00535236,
+        "expected_normalized_ce": 0.00982269,
+        "groups": 24,
+        "rows": 48
+      },
+      "language/en": {
+        "draw_probability": 0.5422242,
+        "expected_normalized_ce": 0.48021777,
+        "groups": null,
+        "rows": 11847
+      },
+      "language/uk": {
+        "draw_probability": 0.4577758,
+        "expected_normalized_ce": 0.51978223,
+        "groups": null,
+        "rows": 11722
+      },
+      "pilot/and": {
+        "draw_probability": 0.03211418,
+        "expected_normalized_ce": 0.06524905,
+        "groups": 144,
+        "rows": 864
+      },
+      "pilot/arithmetic-units": {
+        "draw_probability": 0.2676182,
+        "expected_normalized_ce": 0.26043876,
+        "groups": 1200,
+        "rows": 1855
+      },
+      "pilot/graph": {
+        "draw_probability": 0.01070473,
+        "expected_normalized_ce": 0.02436837,
+        "groups": 48,
+        "rows": 3072
+      },
+      "pilot/language": {
+        "draw_probability": 0.2676182,
+        "expected_normalized_ce": 0.13872719,
+        "groups": 1200,
+        "rows": 3678
+      },
+      "pilot/open": {
+        "draw_probability": 0.00267618,
+        "expected_normalized_ce": 0.00564966,
+        "groups": 12,
+        "rows": 24
+      },
+      "pilot/probability": {
+        "draw_probability": 0.02854594,
+        "expected_normalized_ce": 0.05016955,
+        "groups": 128,
+        "rows": 512
+      },
+      "pilot/proof": {
+        "draw_probability": 0.06422837,
+        "expected_normalized_ce": 0.09461856,
+        "groups": 288,
+        "rows": 3456
+      },
+      "pilot/short-reasoning": {
+        "draw_probability": 0.2676182,
+        "expected_normalized_ce": 0.2637481,
+        "groups": 1200,
+        "rows": 3916
+      },
+      "pilot/transfer": {
+        "draw_probability": 0.02140946,
+        "expected_normalized_ce": 0.03087635,
+        "groups": 96,
+        "rows": 1536
+      }
+    }
+  },
+  "files": {
+    "selection.jsonl.gz": "e7f971bae30a5f2adcbbcc78d6ca3d2155d58fcf4a671a26e5532f747c6e2deb",
+    "train.jsonl.gz": "099774f3e6e2bd2ffba1dc6f6a7b20641c24ea8fb641b9f7d362192f32b02328"
+  },
+  "groups": 4964,
+  "iid_replay_draws_per_update": 8,
+  "native": {
+    "max_statements": 29,
+    "receipt_sha256": "16005bd18aed2c06c42f47d81e9584c8b8f8ffd82a0dde2c2164baea48f9e605",
+    "revision": "77ada5e54f3bd9e3e994fd2bb999e4a9e499948e",
+    "rows": 26257
+  },
+  "protected_rows": {
+    "and-held": 3888,
+    "and-key": 3888,
+    "coverage-20261228/graph-held-input.jsonl.gz": 1920,
+    "coverage-20261228/graph-held-key.jsonl.gz": 1920,
+    "coverage-20261228/prose-held-input.jsonl.gz": 120,
+    "coverage-20261228/prose-held-key.jsonl.gz": 120,
+    "eval_check_v1": 400,
+    "eval_check_v2": 400,
+    "eval_confirm_v1": 505,
+    "eval_panel_v1": 354,
+    "formal-dev": 256,
+    "formal-long": 256,
+    "formal-words": 256,
+    "general_text_lab_train": 128,
+    "general_text_v1": 128,
+    "graph-held": 7680,
+    "graph-key": 7680,
+    "lf1": 24,
+    "lfx": 96,
+    "lfx-prose": 24,
+    "lfx-prose-distractor": 16,
+    "operand-development-20261228/dev-input.jsonl.gz": 1536,
+    "operand-development-20261228/dev-key.jsonl.gz": 1536,
+    "ordinary-language-review-calibration-20261228/cards-a.jsonl": 128,
+    "ordinary-language-review-calibration-20261228/cards-b.jsonl": 128,
+    "ordinary-retention": 96,
+    "ordinary-retention-key": 96,
+    "perspective-control": 144,
+    "perspective-control-key": 144,
+    "perspective-held": 1296,
+    "perspective-key": 1296,
+    "probability-held": 1152,
+    "probability-key": 1152,
+    "proof-held": 5184,
+    "proof-key": 5184,
+    "reasoning-conditional-diagnostic-20261228/dev-input.jsonl.gz": 384,
+    "reasoning-conditional-diagnostic-20261228/dev-key.jsonl.gz": 384,
+    "reasoning-conditional-joint-20261228/held-input.jsonl.gz": 576,
+    "reasoning-conditional-joint-20261228/held-key.jsonl.gz": 576,
+    "reasoning-schedule-boundaries-20261228/held-input.jsonl.gz": 768,
+    "reasoning-schedule-boundaries-20261228/held-key.jsonl.gz": 768,
+    "rebalanced-public": 288,
+    "topics21-near": 6956,
+    "transfer-held": 1536,
+    "transfer-key": 1536
+  },
+  "rows": 26257,
+  "supervised_tokens_per_pass": 1332604,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
