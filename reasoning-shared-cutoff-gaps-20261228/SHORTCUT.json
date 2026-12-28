@@ -1,0 +1,416 @@
+{
+  "latest_all": {
+    "complete_scope_triplets": 144,
+    "complete_worlds": 0,
+    "cutoff_pairs": {
+      "changed": {
+        "both_correct": 0,
+        "pairs": 1008
+      },
+      "invariant": {
+        "both_correct": 144,
+        "pairs": 288
+      }
+    },
+    "rows": {
+      "all": {
+        "complete": 576,
+        "future_support": 528,
+        "missing": 0,
+        "operands": 576,
+        "rows": 1296,
+        "state": 896,
+        "support": 576,
+        "total": 656
+      },
+      "both": {
+        "complete": 144,
+        "future_support": 240,
+        "missing": 0,
+        "operands": 144,
+        "rows": 432,
+        "state": 248,
+        "support": 144,
+        "total": 224
+      },
+      "conflict": {
+        "complete": 192,
+        "future_support": 144,
+        "missing": 0,
+        "operands": 192,
+        "rows": 432,
+        "state": 256,
+        "support": 192,
+        "total": 232
+      },
+      "correction": {
+        "complete": 192,
+        "future_support": 240,
+        "missing": 0,
+        "operands": 192,
+        "rows": 432,
+        "state": 384,
+        "support": 192,
+        "total": 192
+      },
+      "cutoff/0": {
+        "complete": 0,
+        "future_support": 336,
+        "missing": 0,
+        "operands": 0,
+        "rows": 432,
+        "state": 176,
+        "support": 0,
+        "total": 32
+      },
+      "cutoff/1": {
+        "complete": 144,
+        "future_support": 192,
+        "missing": 0,
+        "operands": 144,
+        "rows": 432,
+        "state": 288,
+        "support": 144,
+        "total": 192
+      },
+      "cutoff/2": {
+        "complete": 432,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 432,
+        "rows": 432,
+        "state": 432,
+        "support": 432,
+        "total": 432
+      },
+      "en": {
+        "complete": 288,
+        "future_support": 264,
+        "missing": 0,
+        "operands": 288,
+        "rows": 648,
+        "state": 448,
+        "support": 288,
+        "total": 328
+      },
+      "only_a": {
+        "complete": 216,
+        "future_support": 72,
+        "missing": 0,
+        "operands": 216,
+        "rows": 432,
+        "state": 288,
+        "support": 216,
+        "total": 216
+      },
+      "only_b": {
+        "complete": 216,
+        "future_support": 216,
+        "missing": 0,
+        "operands": 216,
+        "rows": 432,
+        "state": 360,
+        "support": 216,
+        "total": 216
+      },
+      "uk": {
+        "complete": 288,
+        "future_support": 264,
+        "missing": 0,
+        "operands": 288,
+        "rows": 648,
+        "state": 448,
+        "support": 288,
+        "total": 328
+      },
+      "withdrawal": {
+        "complete": 192,
+        "future_support": 144,
+        "missing": 0,
+        "operands": 192,
+        "rows": 432,
+        "state": 256,
+        "support": 192,
+        "total": 232
+      }
+    },
+    "scope_triplets": 432,
+    "worlds": 12
+  },
+  "mixed_cutoff": {
+    "complete_scope_triplets": 216,
+    "complete_worlds": 0,
+    "cutoff_pairs": {
+      "changed": {
+        "both_correct": 648,
+        "pairs": 1008
+      },
+      "invariant": {
+        "both_correct": 288,
+        "pairs": 288
+      }
+    },
+    "rows": {
+      "all": {
+        "complete": 1080,
+        "future_support": 216,
+        "missing": 0,
+        "operands": 1080,
+        "rows": 1296,
+        "state": 1224,
+        "support": 1080,
+        "total": 1128
+      },
+      "both": {
+        "complete": 216,
+        "future_support": 216,
+        "missing": 0,
+        "operands": 216,
+        "rows": 432,
+        "state": 360,
+        "support": 216,
+        "total": 264
+      },
+      "conflict": {
+        "complete": 360,
+        "future_support": 72,
+        "missing": 0,
+        "operands": 360,
+        "rows": 432,
+        "state": 408,
+        "support": 360,
+        "total": 384
+      },
+      "correction": {
+        "complete": 360,
+        "future_support": 72,
+        "missing": 0,
+        "operands": 360,
+        "rows": 432,
+        "state": 408,
+        "support": 360,
+        "total": 360
+      },
+      "cutoff/0": {
+        "complete": 288,
+        "future_support": 144,
+        "missing": 0,
+        "operands": 288,
+        "rows": 432,
+        "state": 384,
+        "support": 288,
+        "total": 288
+      },
+      "cutoff/1": {
+        "complete": 360,
+        "future_support": 72,
+        "missing": 0,
+        "operands": 360,
+        "rows": 432,
+        "state": 408,
+        "support": 360,
+        "total": 408
+      },
+      "cutoff/2": {
+        "complete": 432,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 432,
+        "rows": 432,
+        "state": 432,
+        "support": 432,
+        "total": 432
+      },
+      "en": {
+        "complete": 540,
+        "future_support": 108,
+        "missing": 0,
+        "operands": 540,
+        "rows": 648,
+        "state": 612,
+        "support": 540,
+        "total": 564
+      },
+      "only_a": {
+        "complete": 432,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 432,
+        "rows": 432,
+        "state": 432,
+        "support": 432,
+        "total": 432
+      },
+      "only_b": {
+        "complete": 432,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 432,
+        "rows": 432,
+        "state": 432,
+        "support": 432,
+        "total": 432
+      },
+      "uk": {
+        "complete": 540,
+        "future_support": 108,
+        "missing": 0,
+        "operands": 540,
+        "rows": 648,
+        "state": 612,
+        "support": 540,
+        "total": 564
+      },
+      "withdrawal": {
+        "complete": 360,
+        "future_support": 72,
+        "missing": 0,
+        "operands": 360,
+        "rows": 432,
+        "state": 408,
+        "support": 360,
+        "total": 384
+      }
+    },
+    "scope_triplets": 432,
+    "worlds": 12
+  },
+  "strict_equality": {
+    "complete_scope_triplets": 0,
+    "complete_worlds": 0,
+    "cutoff_pairs": {
+      "changed": {
+        "both_correct": 0,
+        "pairs": 1008
+      },
+      "invariant": {
+        "both_correct": 24,
+        "pairs": 288
+      }
+    },
+    "rows": {
+      "all": {
+        "complete": 72,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 232,
+        "rows": 1296,
+        "state": 72,
+        "support": 232,
+        "total": 416
+      },
+      "both": {
+        "complete": 0,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 16,
+        "rows": 432,
+        "state": 0,
+        "support": 16,
+        "total": 200
+      },
+      "conflict": {
+        "complete": 24,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 104,
+        "rows": 432,
+        "state": 24,
+        "support": 104,
+        "total": 184
+      },
+      "correction": {
+        "complete": 24,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 24,
+        "rows": 432,
+        "state": 24,
+        "support": 24,
+        "total": 48
+      },
+      "cutoff/0": {
+        "complete": 48,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 48,
+        "rows": 432,
+        "state": 48,
+        "support": 48,
+        "total": 96
+      },
+      "cutoff/1": {
+        "complete": 24,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 88,
+        "rows": 432,
+        "state": 24,
+        "support": 88,
+        "total": 128
+      },
+      "cutoff/2": {
+        "complete": 0,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 96,
+        "rows": 432,
+        "state": 0,
+        "support": 96,
+        "total": 192
+      },
+      "en": {
+        "complete": 36,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 116,
+        "rows": 648,
+        "state": 36,
+        "support": 116,
+        "total": 208
+      },
+      "only_a": {
+        "complete": 0,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 144,
+        "rows": 432,
+        "state": 0,
+        "support": 144,
+        "total": 144
+      },
+      "only_b": {
+        "complete": 72,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 72,
+        "rows": 432,
+        "state": 72,
+        "support": 72,
+        "total": 72
+      },
+      "uk": {
+        "complete": 36,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 116,
+        "rows": 648,
+        "state": 36,
+        "support": 116,
+        "total": 208
+      },
+      "withdrawal": {
+        "complete": 24,
+        "future_support": 0,
+        "missing": 0,
+        "operands": 104,
+        "rows": 432,
+        "state": 24,
+        "support": 104,
+        "total": 184
+      }
+    },
+    "scope_triplets": 432,
+    "worlds": 12
+  }
+}

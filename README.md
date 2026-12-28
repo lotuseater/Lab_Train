@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Shared ledger cutoffs between publications · 28 December 2026
+
+[Shared-cutoff expense records](reasoning-shared-cutoff-gaps-20261228/README.md): 2,592 bilingual worked rows
+and 1,296 held rows with scoped IDs, per-operand evidence and gaps between the cutoff and known versions.
+
 ## Signed rule wording and scope · 28 December 2026
 
 [Rule-wording controls](reasoning-rule-scope-language-20261228/README.md): 2,304 bilingual development prompts
