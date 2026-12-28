@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Ordinary-language retention · 28 December 2026
+
+[Public English and Ukrainian retention panel](ordinary-language-retention-20261228/README.md): 96 evaluation
+prompts in 24 independent situations for reference resolution, confirmed plans and bounded text edits.
+
 ## Bilingual proof depth · 28 December 2026
 
 [Signed-rule proof-depth candidate](reasoning-proof-panel-20261228/README.md): 13,824 worked train rows in
