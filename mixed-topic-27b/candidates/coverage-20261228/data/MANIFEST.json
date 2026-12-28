@@ -1,0 +1,93 @@
+{
+  "files": {
+    "graph-held-input.jsonl.gz": {
+      "rows": 1920,
+      "sha256": "315e95a21cc26ed7664de15917afe726a108840d67efd111cf4a64a4aebc02ff"
+    },
+    "graph-held-key.jsonl.gz": {
+      "rows": 1920,
+      "sha256": "69b4afb9741c71ef4fbecc3ff53ec38ad608cfb214c80a6e37754b0cd71c48f3"
+    },
+    "graph-train.jsonl.gz": {
+      "rows": 4608,
+      "sha256": "81355e8bc865229fe6bf77b420062393591bb9ac6c662f13574e74fffa5c9f49"
+    },
+    "prose-held-input.jsonl.gz": {
+      "rows": 120,
+      "sha256": "c96c7988f31a733f56d81290ec4b804efd27c2ef5c335141c6f106358cad8107"
+    },
+    "prose-held-key.jsonl.gz": {
+      "rows": 120,
+      "sha256": "65561b7c3bd1f551e6ac4eb4194d422275389ba01cb6b01fb98aea7d283b3f5a"
+    },
+    "prose-train.jsonl.gz": {
+      "rows": 48,
+      "sha256": "3ac040a36d476db01a922ad00289d32da780e2021bd1d88da60a2e54bad61ee9"
+    }
+  },
+  "id": "bilingual-coverage-20261228",
+  "inputs": {
+    "build.py": "f03fd9dc8388ba32f3bf0bd311f3621e18914dd709a861f67d5099dc3278b368",
+    "graph.py": "ffef2893597c586eecd06200dc746645f27e052ab893a1dc0ec747d4bd1f6645",
+    "prose-held.tsv": "4b64313ae4cf8550918d814c0f5cd4aab5bc423cb60534ddcbc97f8fdaf1125a",
+    "prose-train.tsv": "1b2e4a07374eeac33f16129a4fffcb3fa637f967cc0550fd257a51512b2035ea"
+  },
+  "license": "CC0-1.0",
+  "reports": {
+    "graph/held": {
+      "depth/3": 8,
+      "depth/4": 224,
+      "depth/5": 344,
+      "depth/6": 384,
+      "depth/None": 960,
+      "essential_arm_removals": 2880,
+      "false": 480,
+      "fixed_evidence_ceiling": 960,
+      "rows": 1920,
+      "true": 480,
+      "unary_complete_worlds": 0,
+      "unary_correct": 960,
+      "unknown": 960,
+      "worlds": 60
+    },
+    "graph/train": {
+      "depth/3": 88,
+      "depth/4": 248,
+      "depth/5": 544,
+      "depth/6": 864,
+      "depth/7": 560,
+      "depth/None": 2304,
+      "essential_arm_removals": 4608,
+      "false": 1152,
+      "fixed_evidence_ceiling": 2304,
+      "rows": 4608,
+      "true": 1152,
+      "unary_complete_worlds": 0,
+      "unary_correct": 2304,
+      "unknown": 2304,
+      "worlds": 144
+    },
+    "prose/held": {
+      "families": {
+        "coordination": 20,
+        "editorial": 20,
+        "evidence": 20,
+        "plain": 20,
+        "sequence": 20,
+        "tradeoff": 20
+      },
+      "rows": 120,
+      "worlds": 60
+    },
+    "prose/train": {
+      "families": {
+        "feedback": 16,
+        "interpretation": 16,
+        "reflection": 16
+      },
+      "rows": 48,
+      "worlds": 24
+    }
+  },
+  "source": "Original synthetic graphs and authored prose"
+}
