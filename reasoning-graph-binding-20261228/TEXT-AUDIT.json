@@ -1,0 +1,50 @@
+{
+  "held": {
+    "rows": {
+      "cnf_match": 7680,
+      "depth_match": 7680,
+      "unary_conflict": 7680
+    },
+    "shortcut_ceilings": {
+      "no_graph": {
+        "cells": 960,
+        "max_rows_right": 3840,
+        "mixed_label_cells": 960
+      },
+      "ordered_without_identifiers": {
+        "cells": 960,
+        "max_rows_right": 3840,
+        "mixed_label_cells": 960
+      },
+      "word_number_bag": {
+        "cells": 240,
+        "max_rows_right": 3840,
+        "mixed_label_cells": 240
+      }
+    }
+  },
+  "train": {
+    "rows": {
+      "cnf_match": 7680,
+      "depth_match": 7680,
+      "unary_conflict": 7680
+    },
+    "shortcut_ceilings": {
+      "no_graph": {
+        "cells": 960,
+        "max_rows_right": 3840,
+        "mixed_label_cells": 960
+      },
+      "ordered_without_identifiers": {
+        "cells": 960,
+        "max_rows_right": 3840,
+        "mixed_label_cells": 960
+      },
+      "word_number_bag": {
+        "cells": 240,
+        "max_rows_right": 3840,
+        "mixed_label_cells": 240
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "audits": {
+    "held": {
+      "counts": {
+        "cnf_checked": 7680,
+        "false": 1920,
+        "groups": 60,
+        "rows": 7680,
+        "true": 1920,
+        "unary_conflict": 7680,
+        "unknown": 3840
+      },
+      "max_complete_worlds_with_each_shortcut": 0,
+      "shortcut_ceilings": {
+        "no_graph": {
+          "cells": 960,
+          "max_rows_right": 3840,
+          "mixed_label_cells": 960
+        },
+        "ordered_without_identifiers": {
+          "cells": 960,
+          "max_rows_right": 3840,
+          "mixed_label_cells": 960
+        },
+        "word_number_bag": {
+          "cells": 240,
+          "max_rows_right": 3840,
+          "mixed_label_cells": 240
+        }
+      }
+    },
+    "train": {
+      "counts": {
+        "cnf_checked": 7680,
+        "false": 1920,
+        "groups": 120,
+        "rows": 7680,
+        "true": 1920,
+        "unary_conflict": 7680,
+        "unknown": 3840
+      },
+      "max_complete_worlds_with_each_shortcut": 0,
+      "shortcut_ceilings": {
+        "no_graph": {
+          "cells": 960,
+          "max_rows_right": 3840,
+          "mixed_label_cells": 960
+        },
+        "ordered_without_identifiers": {
+          "cells": 960,
+          "max_rows_right": 3840,
+          "mixed_label_cells": 960
+        },
+        "word_number_bag": {
+          "cells": 240,
+          "max_rows_right": 3840,
+          "mixed_label_cells": 240
+        }
+      }
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 7680,
+      "sha256_gzip": "26d8d0dd898678067a990165b1a1102a5e3824f3c88ee20bc206cf25a61d39fb",
+      "sha256_uncompressed": "798356366b6073bb7712a5f1500d43c3d3dde9c77abba1d8b47982021c8511cd"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 7680,
+      "sha256_gzip": "4f20f87901fbc92f12718f8e2af170f41cd1c06896863e1a4abc4c1d442103a9",
+      "sha256_uncompressed": "c9cc2553fd55299c0b6ce9d076ed7f35fd22a5e113ffb52d2bccebef28247564"
+    },
+    "train.jsonl.gz": {
+      "rows": 7680,
+      "sha256_gzip": "7ded5f524c91b8d6053bc36c65e5759273c7ce776413da48802ce99696eb6742",
+      "sha256_uncompressed": "40c46a97819745900fa4190c887e5801e433ef13dc44fae39db40d785082071f"
+    }
+  },
+  "groups_per_domain_depth": {
+    "held": 4,
+    "train": 8
+  },
+  "licence": "CC0-1.0",
+  "provenance": "Original controlled bilingual civilian arithmetic and signed-rule templates.",
+  "schema": "lab_train.graph_binding_cross.v1",
+  "seed": 2026122804,
+  "source_sha256": {
+    "../reasoning-proof-panel-20261228/oracle.py": "f561fe77f227b560a6edc520f70cf5ae773013738b9e51d71f3df2be127e7868",
+    "build.py": "85ff03cae69ccef4848689f9eac06f07a402c884f9b0d336a9387cf3793cd019"
+  }
+}
