@@ -1,0 +1,37 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 1296,
+      "sha256": "d54c1827a1e1cee609b63a1336ffd4cab923f38b55313f7c3ca9de64f4105bcf"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1296,
+      "sha256": "24d44969c6a93f431f491fd4971217f0ce95c7a111db5c72b46ffc1414d15e90"
+    },
+    "train.jsonl.gz": {
+      "rows": 2592,
+      "sha256": "6e2807dfbfb0390ae34d51c34703c8a7c5f644371f50561c8394e2e8bceebdad"
+    }
+  },
+  "license": "CC0-1.0",
+  "operand_states": {
+    "held": {
+      "conflict": 144,
+      "known": 1296,
+      "missing": 144,
+      "withdrawn": 144
+    },
+    "train": {
+      "conflict": 288,
+      "known": 2592,
+      "missing": 288,
+      "withdrawn": 288
+    }
+  },
+  "seed": 76707676,
+  "source": "Original bilingual civilian expense records",
+  "worlds": {
+    "held": 12,
+    "train": 24
+  }
+}
