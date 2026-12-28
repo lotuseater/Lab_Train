@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "held": {
+      "distinct_canonical_groups": 144,
+      "equal_bag_pairs": 576,
+      "groups": 144,
+      "halfway_rounding_cases": 9,
+      "numerical_oracle_matches": 288,
+      "pairs_erased_by_flattening_factor_1": 72,
+      "pairs_erased_by_flattening_factor_2": 72,
+      "rows": 1152
+    },
+    "train": {
+      "distinct_canonical_groups": 384,
+      "equal_bag_pairs": 768,
+      "groups": 384,
+      "halfway_rounding_cases": 73,
+      "numerical_oracle_matches": 768,
+      "rows": 1536
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256_gzip": "b311000c835e8bd0145ab64bf4651c5afec54fc02a8bcda66a034f766098a9e3",
+      "sha256_uncompressed": "590bc8bd9266a7bdeccb25cf811fce5973e74a8725489c40c5a7f42440c78a98"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1152,
+      "sha256_gzip": "28921daef144d3b241405f5c6331292b886a199a615a4a971623783bd25d1d27",
+      "sha256_uncompressed": "bf949877fecf4517d3e9eec9667af1b5dc60dcffbf19e097fb468459fd2fe029"
+    },
+    "train.jsonl.gz": {
+      "rows": 1536,
+      "sha256_gzip": "788d819a5f8cc6d78f844aae4ac7b5f30281894b908e172cc473530ca0e04d59",
+      "sha256_uncompressed": "c4bd48eae5f6bedea40f229d3dad2fad17e8659c7458e420dc13e82c91b1f715"
+    }
+  },
+  "groups_per_domain_and_family_or_axis": {
+    "held": 24,
+    "train": 64
+  },
+  "licence": "CC0-1.0",
+  "provenance": "Original author-controlled English/Ukrainian scenarios and deterministic finite sampling models.",
+  "schema": "lab_train.probability_percent_control.v1",
+  "seed": 2026122803,
+  "source_sha256": {
+    "build.py": "16b3fb3cff3047d3dba590eadcb4a87fbd48d5d9dfbd7aca08b9d4e034b95dbb"
+  }
+}

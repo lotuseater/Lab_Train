@@ -1,0 +1,38 @@
+{
+  "formal-train": {
+    "file_sha256": "32b2b02ac73efeb907ca314ad4414f10b9e7dc149e12d9c54a8da9b76588895b",
+    "held_matches": 0,
+    "rows": 20000,
+    "train_matches": 0
+  },
+  "formal-words": {
+    "file_sha256": "41b247eb84e7effebfce1989230b0027671fc0426c2b2e66ceccbe4324911c6d",
+    "held_matches": 0,
+    "rows": 256,
+    "train_matches": 0
+  },
+  "pr99-dev": {
+    "file_sha256": "4bec3513430c1ea7418c2b0534ac1fbe66db47c5dcd474de9868ca67bd4a2cc4",
+    "held_matches": 0,
+    "rows": 6144,
+    "train_matches": 0
+  },
+  "pr99-train": {
+    "file_sha256": "13766176e94dca7c98f7aa020a9ac2eeabba8527be02f52230d2532e28d4aa2f",
+    "held_matches": 0,
+    "rows": 17664,
+    "train_matches": 0
+  },
+  "replay": {
+    "file_sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+    "held_matches": 0,
+    "rows": 96507,
+    "train_matches": 0
+  },
+  "worked-v2": {
+    "file_sha256": "b4f154856f2fc34c3ccc0018f30847ebb2171da6525780d39b4a608db09f3bc6",
+    "held_matches": 0,
+    "rows": 36309,
+    "train_matches": 0
+  }
+}

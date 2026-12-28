@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Probability coverage and percentage reporting · 28 December 2026
+
+[Percent coverage and exact finite sampling](reasoning-probability-coverage-20261228/README.md): a pinned 9B
+audit of 85 historical probability questions, 1,536 bilingual worked train rows, and 1,152 public held rows.
+The new scorer evaluates reduced fractions, whole percentages and matched counterfactual pairs separately.
+
 ## Essential conjunction · 28 December 2026
 
 [Signed conjunctive reasoning](reasoning-conjunction-20261228/README.md): 5,832 bilingual worked train rows
