@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Bounded whole-pack choice · 28 December 2026
+
+[Pack choice in English and Ukrainian](reasoning-pack-feasibility-20261228/README.md): 768 worked train
+rows and 384 public held rows. Paired stock swaps test feasibility, minimum cost and alternative optimal plans.
+
 ## Inventory transfers and event attribution · 28 December 2026
 
 [Transfer-count audit and control](reasoning-transfer-count-20261228/README.md): 85 historical 9B
