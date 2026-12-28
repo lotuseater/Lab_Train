@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Bilingual attention scale screen · 28 December 2026
+
+[Fixed held screening panel](evaluation-attention-scale-20261228/README.md)
+with 4,096 mathematical and role-binding worlds and matched-arm scoring.
+
 ## Conditional direction and complementary readings · 28 December 2026
 
 [Paired conditional direction](reasoning-conditional-direction-20261228/README.md)
