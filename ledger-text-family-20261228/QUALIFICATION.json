@@ -1,0 +1,128 @@
+{
+  "held_prompt_with_64_output_reserve": {
+    "alias-ledger-support": {
+      "fits_512": 480,
+      "fits_576": 960,
+      "max_chat_with_64": 569,
+      "rows": 960
+    },
+    "alias-slot-control": {
+      "fits_512": 576,
+      "fits_576": 1152,
+      "max_chat_with_64": 541,
+      "rows": 1152
+    },
+    "all": {
+      "fits_512": 3360,
+      "fits_576": 4416,
+      "max_chat_with_64": 569,
+      "rows": 4416
+    },
+    "asof-ledger-versions": {
+      "fits_512": 432,
+      "fits_576": 432,
+      "max_chat_with_64": 430,
+      "rows": 432
+    },
+    "en": {
+      "fits_512": 2208,
+      "fits_576": 2208,
+      "max_chat_with_64": 438,
+      "rows": 2208
+    },
+    "scope-reinstatement": {
+      "fits_512": 288,
+      "fits_576": 288,
+      "max_chat_with_64": 473,
+      "rows": 288
+    },
+    "shared-cutoff-gaps": {
+      "fits_512": 1296,
+      "fits_576": 1296,
+      "max_chat_with_64": 457,
+      "rows": 1296
+    },
+    "uk": {
+      "fits_512": 1152,
+      "fits_576": 2208,
+      "max_chat_with_64": 569,
+      "rows": 2208
+    },
+    "uncertain-shared-cutoff": {
+      "fits_512": 288,
+      "fits_576": 288,
+      "max_chat_with_64": 393,
+      "rows": 288
+    }
+  },
+  "native_layout_sha256": "22a88870fb8455393aee2a32ae01f150610bfc40fd4829006c6cc466ee59a128",
+  "native_revision": "77ada5e54f3bd9e3e994fd2bb999e4a9e499948e",
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "train": {
+    "alias-ledger-support": {
+      "complete_at_384": 960,
+      "complete_at_512": 1920,
+      "max_tokens": 452,
+      "rows": 1920,
+      "supervised_tokens": 43542
+    },
+    "alias-slot-control": {
+      "complete_at_384": 1152,
+      "complete_at_512": 2304,
+      "max_tokens": 429,
+      "rows": 2304,
+      "supervised_tokens": 55956
+    },
+    "all": {
+      "complete_at_384": 6720,
+      "complete_at_512": 8832,
+      "max_tokens": 452,
+      "rows": 8832,
+      "supervised_tokens": 172538
+    },
+    "asof-ledger-versions": {
+      "complete_at_384": 864,
+      "complete_at_512": 864,
+      "max_tokens": 294,
+      "rows": 864,
+      "supervised_tokens": 11030
+    },
+    "en": {
+      "complete_at_384": 4416,
+      "complete_at_512": 4416,
+      "max_tokens": 310,
+      "rows": 4416,
+      "supervised_tokens": 73099
+    },
+    "scope-reinstatement": {
+      "complete_at_384": 576,
+      "complete_at_512": 576,
+      "max_tokens": 295,
+      "rows": 576,
+      "supervised_tokens": 8946
+    },
+    "shared-cutoff-gaps": {
+      "complete_at_384": 2592,
+      "complete_at_512": 2592,
+      "max_tokens": 347,
+      "rows": 2592,
+      "supervised_tokens": 50670
+    },
+    "uk": {
+      "complete_at_384": 2304,
+      "complete_at_512": 4416,
+      "max_tokens": 452,
+      "rows": 4416,
+      "supervised_tokens": 99439
+    },
+    "uncertain-shared-cutoff": {
+      "complete_at_384": 576,
+      "complete_at_512": 576,
+      "max_tokens": 271,
+      "rows": 576,
+      "supervised_tokens": 2394
+    }
+  },
+  "train_held_lexical_id_group_collisions": 0
+}
