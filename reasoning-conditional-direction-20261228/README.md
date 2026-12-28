@@ -38,6 +38,20 @@ the exact shared w24g-f and w24g-o4 held file. Keep only the
 `prompt` field in the evaluation request and the public scoring key outside CE.
 The fourth writer and its evaluation are unchanged.
 
+## Direction pair index
+
+The [v1 pair index](data/held-direction-pairs.json) pins both frozen #278
+sources and lists 144 explicit pair IDs, each with `language`, `group_id`,
+`forward_id` and `reverse_id`. The two member fields join to the held-input row
+`id`. Each held row appears exactly once, with 72 pairs per language. This
+index contains no labels or answers. Follow the fixed, label-independent
+`evaluation_order`, using the same order for every arm. Send only prompt text
+and reset state between rows. Keep IDs at the reader for joining predictions to
+`held-key.jsonl.gz`. Original ID suffixes and file positions encode the design
+cells and deterministically predict the verdict. A pair is correct when both
+members are correct. Use the world as the resampling unit for uncertainty.
+The last command below rebuilds the index.
+
 This synthetic control covers a single directed rule over a complete finite
 sample list. It measures use of direction and scope. It does not establish
 deep proof performance or gains in model training. The held artifact was
@@ -48,6 +62,7 @@ python -B reasoning-conditional-direction-20261228/build.py
 python -B -m unittest discover -s reasoning-conditional-direction-20261228
 python -B reasoning-conditional-direction-20261228/score.py \
   --key reasoning-conditional-direction-20261228/data/held-key.jsonl.gz --converse-shortcut
+python -B reasoning-conditional-direction-20261228/pair_index.py
 ```
 
 For evaluator output, replace `--converse-shortcut` with `--predictions FILE`.
