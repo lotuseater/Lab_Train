@@ -1,0 +1,23 @@
+{
+  "files": {
+    "input.jsonl.gz": "6ce0fce00a47458251c764cec257237313cb9cc6e39d8e7310092ec634b4d570",
+    "key.jsonl.gz": "a9b54752619256fa409f1fdf06d7dc3caebcf36daff770f24d219a0f0783fe7e",
+    "positions.jsonl.gz": "de3d6ef59042e80f8fc2d9f0a08c8a821fc1c40a8c5693bbd9774265ffc4424d"
+  },
+  "license": "CC0-1.0",
+  "max_chat_plus_reserve": {
+    "en": 330,
+    "uk": 465
+  },
+  "parent_files": {
+    "held-input.jsonl.gz": "dcdc8b60ce9dd46fbdc4fdf0f2c08ed87c9c5665c5c3fc6b234f7ddc1e7ab125",
+    "held-key.jsonl.gz": "a598da4e874bbab40a17df5ab722b2bef6015873d5065caf7cc3c5b45565f502"
+  },
+  "range": "zero-based half-open token indices",
+  "reserve": 64,
+  "rows": 288,
+  "source": "Matched interventions on original #268 held scope ledgers",
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "worlds": 12
+}
