@@ -11,6 +11,8 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 pairs matched draw procedures in 144 bilingual worlds. The separate
 [worked library add-on](reasoning-second-draw-worked-20261228/README.md)
 provides 576 optional training rows from a different setting.
+The separate [invariance development test](reasoning-second-draw-invariance-dev-20261228/README.md)
+includes replacement pairs whose correct answer stays the same.
 
 ## Textual order and implication · 28 December 2026
 

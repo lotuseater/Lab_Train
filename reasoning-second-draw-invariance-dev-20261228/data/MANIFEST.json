@@ -1,0 +1,21 @@
+{
+  "census": {
+    "changed": 1024,
+    "invariant": 1024
+  },
+  "files": {
+    "dev-input.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "527d1d5e454f7c7d91ed6461246f7c789c91efe0449cf5a987933692a2824f7c"
+    },
+    "dev-key.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "9a06e7ff590712ecae4f68eaa3d21cb621ff504131fcb96b71e574a6034ed0b0"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 83898424,
+  "source": "Original bilingual tile-selection examples",
+  "split": "development_only",
+  "worlds": 128
+}
