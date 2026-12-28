@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Ledger revisions at a cutoff · 28 December 2026
+
+[As-of reimbursement ledgers](reasoning-asof-ledger-versions-20261228/README.md): 864 bilingual worked rows
+and 432 separate held rows test revision cutoff, exact repeats, withdrawals and conflicting latest amounts.
+
 ## Alias fanout and payment multiplicity · 28 December 2026
 
 [Matched ledger controls](reasoning-alias-multiplicity-20261228/README.md): 768 bilingual evaluation variants
