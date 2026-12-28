@@ -1,0 +1,24 @@
+{
+  "completion_protocol": "exact separately encoded continuation token path including terminal LF",
+  "files": {
+    "prompts.jsonl.gz": "dfb560dd51b5bbcdbe062a8fde146c0847a6494587243809892c70822dec66b2",
+    "trees.json": "f4bf60b14f6adf2808813ec03b8097af8f3760241f6a127badd1c441599e6c9b"
+  },
+  "panel": {
+    "dev-input.jsonl.gz": "96530f21156db7841ebac483ce69d46516c5b317cfe4e082f918ec901be8a662",
+    "dev-key.jsonl.gz": "f8cbb39bbbd603b71f94d6f214e0888aefe5d93ed3fd64bd68b13fb81f32502e"
+  },
+  "prompt_protocol": "raw prompt plus LF, separately encoded without specials",
+  "prompt_rows": 1728,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "trees": {
+    "en": {
+      "edges": 72,
+      "paths": 36
+    },
+    "uk": {
+      "edges": 107,
+      "paths": 36
+    }
+  }
+}
