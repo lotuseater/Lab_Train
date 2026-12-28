@@ -1,0 +1,10 @@
+{
+ "name": "vision-perception-test-far-questions-20261228",
+ "license": "CC BY 4.0 (Perception Test annotations and frames)",
+ "frames_from": ["vision-perception-test-train-20261223", "vision-perception-test-sample-20261223"],
+ "builder": {"program": "build_vision_track_questions", "seed": 1228, "args": "--scene --far 8 --per-kind 6"},
+ "files": {
+  "train.jsonl": {"sha256": "b91ef484086c344058a65f66450001c4c21393e39864c933cd869b398aae5706", "rows": 1892, "videos": 240, "kinds": {"far_where": 1234, "far_gone": 658}},
+  "valid.jsonl": {"sha256": "a47ec6d074637cad328d73e50bc4a16aea58be25c2ee5304cd3efcba90abb417", "rows": 528, "kinds": {"far_where": 372, "far_gone": 156}}
+ }
+}
