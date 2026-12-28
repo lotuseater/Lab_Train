@@ -9,6 +9,8 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 
 [Fixed held screening panel](evaluation-attention-scale-20261228/README.md)
 with 4,096 mathematical and role-binding worlds and matched-arm scoring.
+The [separate formal Stage C fixture](evaluation-attention-formal-20261228/README.md)
+has 4,096 worlds in the native formal row format, including proved 7–8-round logic.
 
 ## Conditional direction and complementary readings · 28 December 2026
 
