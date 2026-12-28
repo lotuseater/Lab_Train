@@ -1,0 +1,38 @@
+{
+  "census": {
+    "held": {
+      "false": 72,
+      "true": 72,
+      "unknown": 144
+    },
+    "train": {
+      "false": 144,
+      "true": 144,
+      "unknown": 288
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 288,
+      "sha256": "46b935773dd4e2881e49cab11fca4cc7fc69db22cdb69ffc531a6a9094cdfdc2"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 288,
+      "sha256": "14fb2590060b7b7e2bd6d3eb8b94b885227e6b213b8bf04227d87f24695085ea"
+    },
+    "train.jsonl.gz": {
+      "rows": 576,
+      "sha256": "897a613db2b15b2851b2692730f8cd1f668ab2d3225c2b125508d372ae499b2f"
+    }
+  },
+  "license": "CC0-1.0",
+  "seeds": {
+    "held": 791407,
+    "train": 791401
+  },
+  "source": "Original bilingual sample logs",
+  "worlds": {
+    "held": 18,
+    "train": 36
+  }
+}

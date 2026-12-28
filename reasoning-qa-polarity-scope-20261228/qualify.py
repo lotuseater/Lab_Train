@@ -9,7 +9,6 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-
 HERE = Path(__file__).resolve().parent
 CANDIDATES = HERE.parent / "mixed-topic-27b/candidates"
 
@@ -22,7 +21,18 @@ def load(path, name):
     return module
 
 
-def qualify(external, tokenizer_path, base, lab, json_include):
+def qualify(
+    external,
+    tokenizer_path,
+    base,
+    lab,
+    json_include,
+    *,
+    data=None,
+    extra_prior_roots=(),
+    extra_protected=None,
+    pair_identity=("swap", "target"),
+):
     pilot_dir = CANDIDATES / "ce-pilot-20261228"
     pilot = load(pilot_dir / "build.py", "joint_pilot_build")
     native = load(pilot_dir / "native_probe.py", "joint_pilot_probe")
@@ -34,14 +44,15 @@ def qualify(external, tokenizer_path, base, lab, json_include):
     ]
     if pilot.digest(base) != base_hash:
         raise ValueError("wrong #242 materialized release")
-    data = HERE / "data"
+    data = HERE / "data" if data is None else data
     manifest = json.loads((data / "MANIFEST.json").read_text())
     guards = {
         name: path
         for name, path in sources.items()
         if name not in pilot.PACK_TOPICS and name != "topics21"
     }
-    named = {"frozen-ce242": base, **sources}
+    guards.update(extra_protected or {})
+    named = {"frozen-ce242": base, **sources, **(extra_protected or {})}
     previous_roots = (
         CANDIDATES / "coverage-20261228",
         CANDIDATES / "operand-development-20261228",
@@ -62,7 +73,7 @@ def qualify(external, tokenizer_path, base, lab, json_include):
         HERE.parent / "reasoning-uncertain-shared-cutoff-20261228",
         HERE.parent / "reasoning-scope-reinstatement-20261228",
     )
-    for folder in previous_roots:
+    for folder in (*previous_roots, *extra_prior_roots):
         previous = folder / "data"
         inventory = json.loads((previous / "MANIFEST.json").read_text())["files"]
         for name, entry in inventory.items():
@@ -153,12 +164,12 @@ def qualify(external, tokenizer_path, base, lab, json_include):
         lang = key["language"]
         size = len(code.ids)
         held_metrics[lang] = max(held_metrics[lang], size)
-        cell = key["group_id"], lang, key["swap"], key["target"]
+        cell = key["group_id"], lang, *(key[field] for field in pair_identity)
         pair_metrics.setdefault(cell, []).append(size)
     matching = Counter()
-    for (_, lang, _, _), lengths in pair_metrics.items():
+    for (_, lang, *_), lengths in pair_metrics.items():
         if len(lengths) != 2:
-            raise ValueError("incomplete held polarity paraphrase pair")
+            raise ValueError("incomplete held matched pair")
         matching[lang] += len(set(lengths)) == 1
     for name, entry in manifest["files"].items():
         if pilot.digest(data / name) != entry["sha256"]:

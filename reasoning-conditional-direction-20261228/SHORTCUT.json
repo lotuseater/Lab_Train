@@ -1,0 +1,78 @@
+{
+  "complete_worlds": 0,
+  "pairs": {
+    "direction/flip": {
+      "both_correct": 0,
+      "output_changed": 0,
+      "pairs": 144
+    },
+    "direction_and_state/flip": {
+      "both_correct": 72,
+      "output_changed": 72,
+      "pairs": 72
+    },
+    "direction_and_state/invariant": {
+      "both_correct": 0,
+      "output_changed": 72,
+      "pairs": 72
+    },
+    "quantifier/flip": {
+      "both_correct": 72,
+      "output_changed": 72,
+      "pairs": 72
+    },
+    "quantifier/invariant": {
+      "both_correct": 0,
+      "output_changed": 72,
+      "pairs": 72
+    },
+    "state/flip": {
+      "both_correct": 0,
+      "output_changed": 144,
+      "pairs": 144
+    }
+  },
+  "rows": {
+    "all": {
+      "correct": 144,
+      "missing": 0,
+      "rows": 288
+    },
+    "en": {
+      "correct": 72,
+      "missing": 0,
+      "rows": 144
+    },
+    "exists": {
+      "correct": 72,
+      "missing": 0,
+      "rows": 144
+    },
+    "false": {
+      "correct": 72,
+      "missing": 0,
+      "rows": 72
+    },
+    "none": {
+      "correct": 72,
+      "missing": 0,
+      "rows": 144
+    },
+    "true": {
+      "correct": 72,
+      "missing": 0,
+      "rows": 72
+    },
+    "uk": {
+      "correct": 72,
+      "missing": 0,
+      "rows": 144
+    },
+    "unknown": {
+      "correct": 0,
+      "missing": 0,
+      "rows": 144
+    }
+  },
+  "worlds": 18
+}
