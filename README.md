@@ -8,7 +8,9 @@ model checkpoints, execution receipts, and private/blind evaluation material.
 ## Conditional second draws · 28 December 2026
 
 [Second-draw replacement diagnostic](reasoning-second-draw-20261228/README.md)
-pairs matched draw procedures in 144 bilingual worlds.
+pairs matched draw procedures in 144 bilingual worlds. The separate
+[worked library add-on](reasoning-second-draw-worked-20261228/README.md)
+provides 576 optional training rows from a different setting.
 
 ## Textual order and implication · 28 December 2026
 

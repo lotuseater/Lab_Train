@@ -1,0 +1,17 @@
+{
+  "files": {
+    "train.jsonl.gz": {
+      "rows": 576,
+      "sha256": "b82b7086f4af849d08a2ec706d9b66aeae0c0c1f7144c33c896e068b86461e53"
+    }
+  },
+  "language": {
+    "en": 288,
+    "uk": 288
+  },
+  "license": "CC0-1.0",
+  "seed": 83658376,
+  "source": "Original bilingual worked library sampling",
+  "split": "optional_train_only",
+  "worlds": 144
+}
