@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Conditional direction and complementary readings · 28 December 2026
+
+[Paired conditional direction](reasoning-conditional-direction-20261228/README.md)
+adds 576 bilingual worked examples and 288 held prompts for role reversal,
+complementary readings and negative existential questions.
+
 ## Question polarity in registry dialogues · 28 December 2026
 
 [Paired question polarity](reasoning-qa-polarity-scope-20261228/README.md) covers
