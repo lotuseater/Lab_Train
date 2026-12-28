@@ -1,0 +1,20 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "bc3f24eddbfb04bb2e2ce40fc21c9d60a7d7487e9cc93aa4213d80915a90dd80"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "c0864298e2a357092ba5d2e779852a0bd98b0bd5b97ced4159553f39a3336795"
+    }
+  },
+  "license": "CC0-1.0",
+  "paired_effect_signs_by_held_row": {
+    "decrease": 560,
+    "increase": 592
+  },
+  "seed": 8356292,
+  "source": "Original bilingual ticket-draw questions",
+  "worlds": 144
+}

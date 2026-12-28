@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Conditional second draws · 28 December 2026
+
+[Second-draw replacement diagnostic](reasoning-second-draw-20261228/README.md)
+pairs matched draw procedures in 144 bilingual worlds.
+
 ## Textual order and implication · 28 December 2026
 
 [Conditional surface-order diagnostic](reasoning-conditional-surface-order-20261228/README.md)
