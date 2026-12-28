@@ -46,6 +46,24 @@ Native queue request. The benchmark shares an established grammar, so use
 its observed paired discordance and independent confirmation to judge
 power and generalization.
 
+## Fixed evaluator key
+
+The [answer-only key](eval/eval-key.jsonl.gz) preserves all 4,096 native
+IDs, worlds, answers and row order. The only field mapping is native
+subject to evaluator family. The key deliberately carries no prompt, worked
+answer or formal record. Keep it off-model. Use the native ordered-record
+metric separately, since event order can matter for counting.
+The [key manifest](eval/EVAL-KEY.json) pins its source and compressed and
+uncompressed bytes. The key is outside the frozen data directory. Rebuild it
+with eval_key.py.
+
+The existing integer-only mode of the #283 C++ screen must not score
+this key. Native #284 answers include true, false, unknown and percentages.
+Use a whole-answer text mode fixed before reading any arms. Keep all
+4,096 generated answers separate from teacher-forced results and the
+64-row generation sample. Preserve generated_tokens, elapsed_ms, prompt
+tokens and the stop reason in free-answer receipts where available.
+
 ## Reproduce
 
 Use a checkout of the Lab at the source revision in the manifest. The
