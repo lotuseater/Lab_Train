@@ -1,0 +1,321 @@
+{
+  "held": {
+    "paired/all": {
+      "always_focal_sender_joint": 648,
+      "always_gain_joint": 648,
+      "opening_plus_focal_joint": 96,
+      "positive_change": 648,
+      "rows": 1296,
+      "zero_final": 16
+    },
+    "paired/en": {
+      "always_focal_sender_joint": 324,
+      "always_gain_joint": 324,
+      "opening_plus_focal_joint": 48,
+      "positive_change": 324,
+      "rows": 648,
+      "zero_final": 8
+    },
+    "paired/en/10": {
+      "always_focal_sender_joint": 108,
+      "always_gain_joint": 108,
+      "opening_plus_focal_joint": 8,
+      "positive_change": 108,
+      "rows": 216,
+      "zero_final": 0
+    },
+    "paired/en/6": {
+      "always_focal_sender_joint": 108,
+      "always_gain_joint": 108,
+      "opening_plus_focal_joint": 32,
+      "positive_change": 108,
+      "rows": 216,
+      "zero_final": 4
+    },
+    "paired/en/8": {
+      "always_focal_sender_joint": 108,
+      "always_gain_joint": 108,
+      "opening_plus_focal_joint": 8,
+      "positive_change": 108,
+      "rows": 216,
+      "zero_final": 4
+    },
+    "paired/uk": {
+      "always_focal_sender_joint": 324,
+      "always_gain_joint": 324,
+      "opening_plus_focal_joint": 48,
+      "positive_change": 324,
+      "rows": 648,
+      "zero_final": 8
+    },
+    "paired/uk/10": {
+      "always_focal_sender_joint": 108,
+      "always_gain_joint": 108,
+      "opening_plus_focal_joint": 8,
+      "positive_change": 108,
+      "rows": 216,
+      "zero_final": 0
+    },
+    "paired/uk/6": {
+      "always_focal_sender_joint": 108,
+      "always_gain_joint": 108,
+      "opening_plus_focal_joint": 32,
+      "positive_change": 108,
+      "rows": 216,
+      "zero_final": 4
+    },
+    "paired/uk/8": {
+      "always_focal_sender_joint": 108,
+      "always_gain_joint": 108,
+      "opening_plus_focal_joint": 8,
+      "positive_change": 108,
+      "rows": 216,
+      "zero_final": 4
+    },
+    "paired/worlds": {
+      "always_focal_sender_complete": 0,
+      "always_gain_complete": 0,
+      "opening_plus_focal_complete": 1,
+      "worlds": 81
+    }
+  },
+  "held-control": {
+    "untouched/all": {
+      "always_focal_sender_joint": 36,
+      "always_gain_joint": 36,
+      "opening_plus_focal_joint": 8,
+      "positive_change": 36,
+      "rows": 72,
+      "zero_final": 2
+    },
+    "untouched/en": {
+      "always_focal_sender_joint": 18,
+      "always_gain_joint": 18,
+      "opening_plus_focal_joint": 4,
+      "positive_change": 18,
+      "rows": 36,
+      "zero_final": 1
+    },
+    "untouched/en/10": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 0,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "untouched/en/6": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 3,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "untouched/en/8": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 1,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 1
+    },
+    "untouched/uk": {
+      "always_focal_sender_joint": 18,
+      "always_gain_joint": 18,
+      "opening_plus_focal_joint": 4,
+      "positive_change": 18,
+      "rows": 36,
+      "zero_final": 1
+    },
+    "untouched/uk/10": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 0,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "untouched/uk/6": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 3,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "untouched/uk/8": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 1,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 1
+    },
+    "untouched/worlds": {
+      "always_focal_sender_complete": 0,
+      "always_gain_complete": 0,
+      "opening_plus_focal_complete": 0,
+      "worlds": 18
+    },
+    "zero_eligible/all": {
+      "always_focal_sender_joint": 36,
+      "always_gain_joint": 36,
+      "opening_plus_focal_joint": 8,
+      "positive_change": 36,
+      "rows": 72,
+      "zero_final": 0
+    },
+    "zero_eligible/en": {
+      "always_focal_sender_joint": 18,
+      "always_gain_joint": 18,
+      "opening_plus_focal_joint": 4,
+      "positive_change": 18,
+      "rows": 36,
+      "zero_final": 0
+    },
+    "zero_eligible/en/10": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 0,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "zero_eligible/en/6": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 2,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "zero_eligible/en/8": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 2,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "zero_eligible/uk": {
+      "always_focal_sender_joint": 18,
+      "always_gain_joint": 18,
+      "opening_plus_focal_joint": 4,
+      "positive_change": 18,
+      "rows": 36,
+      "zero_final": 0
+    },
+    "zero_eligible/uk/10": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 0,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "zero_eligible/uk/6": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 2,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "zero_eligible/uk/8": {
+      "always_focal_sender_joint": 6,
+      "always_gain_joint": 6,
+      "opening_plus_focal_joint": 2,
+      "positive_change": 6,
+      "rows": 12,
+      "zero_final": 0
+    },
+    "zero_eligible/worlds": {
+      "always_focal_sender_complete": 0,
+      "always_gain_complete": 0,
+      "opening_plus_focal_complete": 0,
+      "worlds": 18
+    }
+  },
+  "train": {
+    "paired/all": {
+      "always_focal_sender_joint": 1296,
+      "always_gain_joint": 1296,
+      "opening_plus_focal_joint": 168,
+      "positive_change": 1296,
+      "rows": 2592,
+      "zero_final": 44
+    },
+    "paired/en": {
+      "always_focal_sender_joint": 648,
+      "always_gain_joint": 648,
+      "opening_plus_focal_joint": 84,
+      "positive_change": 648,
+      "rows": 1296,
+      "zero_final": 22
+    },
+    "paired/en/10": {
+      "always_focal_sender_joint": 216,
+      "always_gain_joint": 216,
+      "opening_plus_focal_joint": 36,
+      "positive_change": 216,
+      "rows": 432,
+      "zero_final": 6
+    },
+    "paired/en/6": {
+      "always_focal_sender_joint": 216,
+      "always_gain_joint": 216,
+      "opening_plus_focal_joint": 16,
+      "positive_change": 216,
+      "rows": 432,
+      "zero_final": 8
+    },
+    "paired/en/8": {
+      "always_focal_sender_joint": 216,
+      "always_gain_joint": 216,
+      "opening_plus_focal_joint": 32,
+      "positive_change": 216,
+      "rows": 432,
+      "zero_final": 8
+    },
+    "paired/uk": {
+      "always_focal_sender_joint": 648,
+      "always_gain_joint": 648,
+      "opening_plus_focal_joint": 84,
+      "positive_change": 648,
+      "rows": 1296,
+      "zero_final": 22
+    },
+    "paired/uk/10": {
+      "always_focal_sender_joint": 216,
+      "always_gain_joint": 216,
+      "opening_plus_focal_joint": 36,
+      "positive_change": 216,
+      "rows": 432,
+      "zero_final": 6
+    },
+    "paired/uk/6": {
+      "always_focal_sender_joint": 216,
+      "always_gain_joint": 216,
+      "opening_plus_focal_joint": 16,
+      "positive_change": 216,
+      "rows": 432,
+      "zero_final": 8
+    },
+    "paired/uk/8": {
+      "always_focal_sender_joint": 216,
+      "always_gain_joint": 216,
+      "opening_plus_focal_joint": 32,
+      "positive_change": 216,
+      "rows": 432,
+      "zero_final": 8
+    },
+    "paired/worlds": {
+      "always_focal_sender_complete": 0,
+      "always_gain_complete": 0,
+      "opening_plus_focal_complete": 1,
+      "worlds": 162
+    }
+  },
+  "unique_shape_count": 279
+}
