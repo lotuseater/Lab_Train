@@ -1,0 +1,347 @@
+{
+ "writer": "agent:gluetrain",
+ "language": "en",
+ "purpose": "frame families missing from the taught set of w24g (question with its answer, double negation, nominal and inverted order), chosen after reading which lessons-held templates the 48-wordings glue still misreads; see README",
+ "near_rule": "token Jaccard >= .70 (placeholders as tokens) against lessons' six held templates of the slot, the fourth writer's held templates (gluesol-held-en.json) and the third writer's held-use templates (gluetrain-held-en.json)",
+ "slots": {
+  "r_fact": [
+   {
+    "axis": "frame-qa",
+    "text": "Is {who} {trait}? Yes."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Is it true that {who} is {trait}? It is."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Does the word {trait} fit {who}? It does."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "Nobody denies that {who} is {trait}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "No one doubts that {who} is {trait}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "It would be wrong to say that {who} is not {trait}."
+   }
+  ],
+  "r_not": [
+   {
+    "axis": "frame-qa",
+    "text": "Is {who} {trait}? No."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "Nobody would say that {who} is {trait}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "There is nothing {trait} about {who}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{trait} is not the word for {who}."
+   }
+  ],
+  "r_if": [
+   {
+    "axis": "frame-qa",
+    "text": "Is every {trait} person {trait2}? Yes."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Are those who are {trait} also {trait2}? Yes, all of them."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Can someone be {trait} and not {trait2}? No."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Does being {trait} mean being {trait2}? It does."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "Nobody is {trait} without being {trait2}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "No one who is {trait} fails to be {trait2}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "You cannot be {trait} and not be {trait2}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "There are no {trait} people who are not {trait2}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "It never happens that someone {trait} is not {trait2}."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "With {trait} comes {trait2}."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "{trait} always means {trait2}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{trait2} is true of anyone {trait}."
+   }
+  ],
+  "r_ifnot": [
+   {
+    "axis": "frame-qa",
+    "text": "Is any {trait} person {trait2}? No, none."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Are those who are {trait} also {trait2}? None of them."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Can someone be {trait} and {trait2}? No."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Does being {trait} allow being {trait2}? It does not."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "Being {trait} excludes being {trait2}."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "Where there is {trait}, there is no {trait2}."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "{trait} and {trait2} never go together in one person."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{trait2} is false of anyone {trait}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "Not {trait2}: that goes for everyone {trait}."
+   }
+  ],
+  "r_and": [
+   {
+    "axis": "frame-qa",
+    "text": "Is everyone {trait} and {trait2} also {trait3}? Yes."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Can a person be {trait} and {trait2} but not {trait3}? No."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "What follows from being {trait} and {trait2}? Being {trait3}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "Nobody is {trait} and {trait2} without being {trait3}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "You cannot be {trait} and {trait2} and not be {trait3}."
+   },
+   {
+    "axis": "frame-neg",
+    "text": "There are no people both {trait} and {trait2} who are not {trait3}."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "{trait} plus {trait2} always means {trait3}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{trait3} is true of anyone both {trait} and {trait2}."
+   }
+  ],
+  "ch_base": [
+   {
+    "axis": "frame-qa",
+    "text": "In how many of 10 cases is {x} {on}? In {k}."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Out of 10 cases, how many find {x} {on}? {k}."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Is {x} {on}? In {k} cases out of 10, yes."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{on} is the state of {x} in {k} of 10 cases."
+   }
+  ],
+  "ch_rule": [
+   {
+    "axis": "frame-qa",
+    "text": "Suppose {y} is {state}. What share of 10 cases then has {x} {on}? {k}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{x} turns out {on} {k} times in 10 where {y} is {state}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{on} is the state of {x} in {k} of 10 cases, provided {y} is {state}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{x} is {on} {k} times out of 10 under {y} {state}."
+   },
+   {
+    "axis": "frame-nominal",
+    "text": "{y} {state} goes along with {x} {on} {k} times in 10."
+   },
+   {
+    "axis": "frame-order",
+    "text": "Take 10 cases where {y} is {state}: {x} is {on} in {k}."
+   }
+  ],
+  "c_give": [
+   {
+    "axis": "frame-order",
+    "text": "From {who}, {other} received {n} of them."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{other} was handed {n} of them by {who}."
+   },
+   {
+    "axis": "frame-order",
+    "text": "{n} of them left {who} and ended up with {other}."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "Who got {n} of them from {who}? {other}."
+   },
+   {
+    "axis": "frame-qa",
+    "text": "How many did {other} get from {who}? {n} of them."
+   }
+  ]
+ },
+ "dropped_near_held": [
+  {
+   "slot": "r_fact",
+   "text": "{trait} is the word for {who}.",
+   "near": "The word for {who} is {trait}.",
+   "set": "third-writer-held",
+   "jaccard": 1.0
+  },
+  {
+   "slot": "r_fact",
+   "text": "As for {who}: {trait}.",
+   "near": "As for {who}: {trait}.",
+   "set": "third-writer-held",
+   "jaccard": 1.0
+  },
+  {
+   "slot": "r_not",
+   "text": "Is it true that {who} is {trait}? It is not.",
+   "near": "It is not {trait} that {who} is.",
+   "set": "lessons-held",
+   "jaccard": 0.86
+  },
+  {
+   "slot": "r_not",
+   "text": "Does the word {trait} fit {who}? It does not.",
+   "near": "The word {trait} does not fit {who}.",
+   "set": "third-writer-held",
+   "jaccard": 0.88
+  },
+  {
+   "slot": "r_not",
+   "text": "It would be wrong to say that {who} is {trait}.",
+   "near": "It would be false to say that {who} is {trait}.",
+   "set": "third-writer-held",
+   "jaccard": 0.82
+  },
+  {
+   "slot": "r_not",
+   "text": "As for {who}: not {trait}.",
+   "near": "As for {who}: not {trait}.",
+   "set": "third-writer-held",
+   "jaccard": 1.0
+  },
+  {
+   "slot": "r_if",
+   "text": "Being {trait} is enough to be {trait2}.",
+   "near": "Being {trait} is enough to be {trait2}.",
+   "set": "third-writer-held",
+   "jaccard": 1.0
+  },
+  {
+   "slot": "r_if",
+   "text": "To be {trait2}, it is enough to be {trait}.",
+   "near": "Being {trait} is enough to be {trait2}.",
+   "set": "third-writer-held",
+   "jaccard": 0.75
+  },
+  {
+   "slot": "r_and",
+   "text": "Being {trait} together with being {trait2} is enough to be {trait3}.",
+   "near": "Being {trait} and {trait2} is enough to be {trait3}.",
+   "set": "third-writer-held",
+   "jaccard": 0.73
+  },
+  {
+   "slot": "r_and",
+   "text": "To be {trait3}, it is enough to be {trait} and {trait2}.",
+   "near": "Being {trait} and {trait2} is enough to be {trait3}.",
+   "set": "third-writer-held",
+   "jaccard": 0.8
+  },
+  {
+   "slot": "ch_base",
+   "text": "{on}: that is {x} in {k} of 10 cases.",
+   "near": "It is {on} that {x} is in {k} of 10 cases.",
+   "set": "lessons-held",
+   "jaccard": 0.9
+  },
+  {
+   "slot": "ch_rule",
+   "text": "With {y} {state}, in how many of 10 cases is {x} {on}? In {k}.",
+   "near": "How often is {x} {on} given {y} {state}? In {k} of 10 cases.",
+   "set": "lessons-held",
+   "jaccard": 0.73
+  },
+  {
+   "slot": "ch_rule",
+   "text": "Is {x} {on} when {y} is {state}? In {k} cases out of 10, yes.",
+   "near": "It is {on} that {x} is in {k} of 10 cases when {y} is {state}.",
+   "set": "lessons-held",
+   "jaccard": 0.73
+  },
+  {
+   "slot": "ch_rule",
+   "text": "{y} being {state} leaves {x} {on} in {k} of 10 cases.",
+   "near": "In the event of {y} being {state}, {x} sits {on} in {k} of 10 cases.",
+   "set": "third-writer-held",
+   "jaccard": 0.71
+  },
+  {
+   "slot": "ch_rule",
+   "text": "{y} {state} goes with {x} {on} in {k} cases of 10.",
+   "near": "Of 10 cases with {y} {state}, {k} find {x} {on}.",
+   "set": "lessons-held",
+   "jaccard": 0.75
+  }
+ ]
+}
