@@ -1,0 +1,86 @@
+{
+  "left_sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+  "problems_by_subject": {
+    "ahead": {
+      "exact_prompts": 255,
+      "exact_question_surface": 255,
+      "problems": 255
+    },
+    "counts": {
+      "exact_prompts": 255,
+      "exact_question_surface": 255,
+      "problems": 255
+    },
+    "logic": {
+      "exact_prompts": 258,
+      "exact_question_surface": 258,
+      "problems": 258
+    }
+  },
+  "right_sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+  "statements_by_slot": {
+    "c_find": {
+      "exact_prefix": 814,
+      "exact_surface": 814,
+      "statements": 814
+    },
+    "c_give": {
+      "exact_prefix": 566,
+      "exact_surface": 566,
+      "statements": 566
+    },
+    "c_lose": {
+      "exact_prefix": 496,
+      "exact_surface": 496,
+      "statements": 496
+    },
+    "c_start": {
+      "exact_prefix": 510,
+      "exact_surface": 510,
+      "statements": 510
+    },
+    "ch_base": {
+      "exact_prefix": 255,
+      "exact_surface": 255,
+      "statements": 255
+    },
+    "ch_rule": {
+      "exact_prefix": 1458,
+      "exact_surface": 1458,
+      "statements": 1458
+    },
+    "r_and": {
+      "exact_prefix": 226,
+      "exact_surface": 226,
+      "statements": 226
+    },
+    "r_fact": {
+      "exact_prefix": 742,
+      "exact_surface": 742,
+      "statements": 742
+    },
+    "r_if": {
+      "exact_prefix": 984,
+      "exact_surface": 984,
+      "statements": 984
+    },
+    "r_ifnot": {
+      "exact_prefix": 372,
+      "exact_surface": 372,
+      "statements": 372
+    },
+    "r_not": {
+      "exact_prefix": 258,
+      "exact_surface": 258,
+      "statements": 258
+    }
+  },
+  "structure": {
+    "exact_prompts": 768,
+    "exact_question_surface": 768,
+    "exact_statement_prefix": 6681,
+    "exact_statement_surface": 6681,
+    "problems": 768,
+    "statements": 6681
+  }
+}
