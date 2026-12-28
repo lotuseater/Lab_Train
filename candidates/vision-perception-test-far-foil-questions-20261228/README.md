@@ -6,8 +6,8 @@ three labels: the object in view at the span's first second S and gone at its la
 and a foil, a label of the same video in view in none of the span's frames. At T two named labels are absent and at S
 two are present, so neither end alone answers it; only S and T together do. far_where as before (its twin asked at T).
 
-- train.jsonl: 1511 rows (far_where 1228 from 104 videos, far_gone_foil 283 from 48), sha256 bbdc4e689a93d58ef1019480a8249009eb42dce94746de7bf767dba049e2f549
-- valid.jsonl: 438 rows (far_where 372 from 31 videos, far_gone_foil 66 from 11), sha256 c6ccca81a854429856811498d699d715b42ce8e8bd358f29f68e39bb8ed801e1
+- train.jsonl: 1511 rows (far_where 1228 from 104 videos, far_gone_foil 283 from 48), sha256 66738608c65f71663289149addbbd137a6c34a8d094708686dbd8406220235e1
+- valid.jsonl: 438 rows (far_where 372 from 31 videos, far_gone_foil 66 from 11), sha256 15bae4a5fe532df41a07d70ca8fc896c455ac854b46a764945d67a4ae8853e66
 - far_gone_foil answer positions balanced (valid 23/22/21). A screen, thin on videos.
 
 ## How it was made
