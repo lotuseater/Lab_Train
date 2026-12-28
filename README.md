@@ -5,6 +5,12 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Inventory transfers and event attribution · 28 December 2026
+
+[Transfer-count audit and control](reasoning-transfer-count-20261228/README.md): 85 historical 9B
+integer questions, 2,304 bilingual worked train rows and 1,536 public held rows. Paired direction and
+item edits separate final count accuracy from getting each transfer contribution right.
+
 ## Graph binding for signed conjunctions · 28 December 2026
 
 [Graph-binding cross](reasoning-graph-binding-20261228/README.md): 7,680 bilingual worked train rows and

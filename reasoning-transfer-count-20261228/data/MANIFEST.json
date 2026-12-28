@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "held": {
+      "bag_ceiling_rows": 384,
+      "direction_blind_ceiling_typed": 192,
+      "groups": 48,
+      "item_blind_ceiling_typed": 192,
+      "rows": 1536,
+      "typed_ledger_checks": 384
+    },
+    "train": {
+      "bag_ceiling_rows": 576,
+      "direction_blind_ceiling_typed": 576,
+      "groups": 144,
+      "item_blind_ceiling_typed": 576,
+      "rows": 2304,
+      "typed_ledger_checks": 1152
+    }
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 1536,
+      "sha256_gzip": "aefaa10b1e65f7a97fe9caeed82a07619e1c0e303db2dde75799d59213488629",
+      "sha256_uncompressed": "cc5df06f6c0b88921fc77063d60695281d1408345e238cce475ec621e057c92f"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1536,
+      "sha256_gzip": "69af49a4ed0ae2349b6c11f4f24cb0657e8b52c0ff7c4e23e9ab3ef94f764c8e",
+      "sha256_uncompressed": "49ebfc3584a7a3345a45f6e61c17fc4b944cba2af325dbc32e15e507f5ba4522"
+    },
+    "train.jsonl.gz": {
+      "rows": 2304,
+      "sha256_gzip": "c9831b9471cfff6b35ded20c65569032cf76f3e5678452488d120991f3d4a9a0",
+      "sha256_uncompressed": "d9dd7c3bb8ac0571ce4dbb8a8573e844221c4a42b15edbc8bf15a9998a522210"
+    }
+  },
+  "groups_per_domain": {
+    "held": 16,
+    "train": 48
+  },
+  "licence": "CC0-1.0",
+  "provenance": "Original civilian stock inventories and bilingual templates.",
+  "schema": "lab_train.transfer_count_control.v1",
+  "seed": 2026122805,
+  "source_sha256": {
+    "build.py": "7943f49beddd270797fe15b3fa31b13f00ec22f22e168a26212d408494f8b0ce"
+  }
+}
