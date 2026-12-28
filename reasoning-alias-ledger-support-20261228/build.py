@@ -103,14 +103,14 @@ def render(split, lang, family, links, entries, alias, wanted):
     )
     if en:
         query = (
-            f"For {alias}, what is the amount of payment 1?"
-            if wanted == (1,)
+            f"For {alias}, what is the amount of payment {wanted[0]}?"
+            if len(wanted) == 1
             else f"For {alias}, what is the total of payments 1 and 2?"
         )
     else:
         query = (
-            f"Яка сума виплати 1 для {alias}?"
-            if wanted == (1,)
+            f"Яка сума виплати {wanted[0]} для {alias}?"
+            if len(wanted) == 1
             else f"Яка загальна сума виплат 1 та 2 для {alias}?"
         )
     return "\n".join([title, codes, *linkage, *payment, rule, query])
@@ -171,8 +171,8 @@ def parse(prompt, split, lang):
         matches = db.execute(
             """SELECT id, amount FROM payments WHERE active='Y'
                AND owner IN (SELECT owner FROM links WHERE alias=? AND active='Y')
-               AND slot BETWEEN 1 AND ? ORDER BY id""",
-            (alias, max(requested)),
+               AND ((slot=1 AND ?) OR (slot=2 AND ?)) ORDER BY id""",
+            (alias, 1 in requested, 2 in requested),
         ).fetchall()
     if len(matches) != len(requested):
         return "no_amount", None, []

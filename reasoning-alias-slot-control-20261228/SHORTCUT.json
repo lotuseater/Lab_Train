@@ -1,0 +1,135 @@
+{
+  "amount": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 96,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 216,
+        "pairs": 360
+      }
+    },
+    "complete": 1008,
+    "complete_worlds": 0,
+    "rows": 1152
+  },
+  "link": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 96,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 288,
+        "pairs": 360
+      }
+    },
+    "complete": 960,
+    "complete_worlds": 0,
+    "rows": 1152
+  },
+  "link+amount": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 192,
+        "pairs": 360
+      }
+    },
+    "complete": 864,
+    "complete_worlds": 0,
+    "rows": 1152
+  },
+  "slot": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 72,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 72,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 0,
+        "pairs": 360
+      }
+    },
+    "complete": 792,
+    "complete_worlds": 0,
+    "rows": 1152
+  },
+  "slot+amount": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 48,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 0,
+        "pairs": 360
+      }
+    },
+    "complete": 720,
+    "complete_worlds": 0,
+    "rows": 1152
+  },
+  "slot+link": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 48,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 0,
+        "pairs": 360
+      }
+    },
+    "complete": 672,
+    "complete_worlds": 0,
+    "rows": 1152
+  },
+  "slot+link+amount": {
+    "changed_pairs": {
+      "amount/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "link/changed": {
+        "both_complete": 0,
+        "pairs": 144
+      },
+      "slot/changed": {
+        "both_complete": 0,
+        "pairs": 360
+      }
+    },
+    "complete": 624,
+    "complete_worlds": 0,
+    "rows": 1152
+  }
+}
