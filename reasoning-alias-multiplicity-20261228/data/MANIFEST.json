@@ -1,0 +1,17 @@
+{
+  "fanout_counts": {
+    "0": 192,
+    "16": 192,
+    "4": 192,
+    "64": 192
+  },
+  "files": {
+    "input.jsonl.gz": "b0f9efaf130f5a942a9e4621ab3bc23883b06b3d6d6acdfc092ad9f08bf08dd0",
+    "key.jsonl.gz": "69bde6429c48f0ad9b5f01e8032a6ba5a5dba87561416cb13dfed49928fda977"
+  },
+  "license": "CC0-1.0",
+  "rows": 768,
+  "source": "Matched variants of #259 held personal-sum contexts",
+  "source_manifest_sha256": "ee342de1433ff415a6ddb8bef9b06d98ba9a4e43dffd4dbd2ad834cc2ef2ac5d",
+  "worlds": 24
+}
