@@ -1,3 +1,7 @@
+> This README sits beside the bundle, not in it: `a13-eval-contract` reads the bundle directory as an exact tree
+> (manifest.json, rows.tsv, memory.tsv, images.tsv, images/), and any other file is refused (the first H100 run,
+> a13-joined-dev-2b-h100-r2-1228, failed with "unexpected or missing bundle files" while this file was inside).
+
 # A13 joined: public dev input bundle (eval only)
 
 Input-only bundle of the A13 joined contract (docs/A13-ARTIFACT-CONTRACT.md in the Lab repo): 96 rows, 8 groups, each a
