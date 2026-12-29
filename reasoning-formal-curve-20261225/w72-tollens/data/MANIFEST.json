@@ -1,0 +1,80 @@
+{
+  "contradictory_dropped": {
+    "held": 506,
+    "train": 8280
+  },
+  "control_by_original_depth": {
+    "1": 65,
+    "2": 17,
+    "3": 11,
+    "4": 3,
+    "5": 1
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 480,
+      "sha256": "d6ea38ede44dfa41c8807909b3c2031f705dbc247a786571a9c48542b6d14bd9"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2"
+    },
+    "path-control-input.jsonl.gz": {
+      "rows": 97,
+      "sha256": "4e365581769321f69b2622716c45607faf5e6d3f4fe9c4ef8056efefc6fda814"
+    },
+    "path-control-key.jsonl.gz": {
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "train.jsonl.gz": {
+      "rows": 11742,
+      "sha256": "4a41635a5fe7d6ee322ea6baf9ff50075a972f3226c7ff2e20ce9a4ed5d5c48f"
+    }
+  },
+  "held_pairs_by_depth": {
+    "1": 166,
+    "2": 41,
+    "3": 24,
+    "4": 7,
+    "5": 2
+  },
+  "license": "CC0-1.0",
+  "native_reference": "b31b18b70a8b64d2686bd25dfb6a3724d009ffc1",
+  "rejected_affirmed_twins": {
+    "held": {
+      "inconsistent": 87
+    },
+    "train": {
+      "inconsistent": 2237
+    }
+  },
+  "source_pins": {
+    "WORDINGS.json": "c3bee91414787afa7f6e7d22a91986bbf4a50e825215a26c7e4eb021af11281f",
+    "held_all": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+    "train": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd"
+  },
+  "train_pairs_by_depth": {
+    "1": 4675,
+    "2": 802,
+    "3": 305,
+    "4": 73,
+    "5": 16
+  },
+  "upstream_negative_candidates": {
+    "held_all": {
+      "1": 253,
+      "2": 41,
+      "3": 24,
+      "4": 7,
+      "5": 2
+    },
+    "train": {
+      "1": 6912,
+      "2": 802,
+      "3": 305,
+      "4": 73,
+      "5": 16
+    }
+  }
+}
