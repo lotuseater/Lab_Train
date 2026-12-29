@@ -1,0 +1,40 @@
+{
+ "name": "imagine-order-rows-layouts-worded-20261229",
+ "license": "made by the Lab's generator; free to copy",
+ "builder": {
+  "program": "export_imagine_order_rows (probabilistic-learning-lab tools/lab-nn/tests)",
+  "args": "--ask layouts --layouts words --train-n 1200 --valid-n 120 --seed 0 --side 336 --margin 0.12",
+  "realisations": 12,
+  "layouts_a_row": 3
+ },
+ "same_rows_scenes_and_answers_as": "candidates/imagine-order-rows-layouts-20261229",
+ "files": {
+  "train.jsonl": {
+   "sha256": "b661a97ed89297967017dd739e42b86005702b4204550aaa97ded4f2396838ac",
+   "rows": 3600,
+   "problems": 1200,
+   "answers": {
+    "yes": 1528,
+    "no": 1560,
+    "unknown": 512
+   },
+   "prompt_characters_mean": 486,
+   "prompt_characters_mean_unworded": 143,
+   "rows_with_a_tie_in_a_list": 1074
+  },
+  "valid.jsonl": {
+   "sha256": "a96832040105f173bbd8bd0e5bb02d03f9b40f2055aeb76016cc191aa6321556",
+   "rows": 720,
+   "problems": 240,
+   "answers": {
+    "yes": 315,
+    "no": 307,
+    "unknown": 98
+   },
+   "prompt_characters_mean": 500,
+   "prompt_characters_mean_unworded": 143,
+   "rows_with_a_tie_in_a_list": 294
+  }
+ },
+ "writer": "agent:gluetrain"
+}
