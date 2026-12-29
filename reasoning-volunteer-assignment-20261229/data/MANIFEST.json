@@ -1,0 +1,22 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 384,
+      "sha256": "6f60d4e43c31134d789c83be0a0253bf18b5873a4a6a3157c7fdb79ff1eeb94f"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 384,
+      "sha256": "dc95fd39cb23037b488a86654006ac2fae6ac2b9e2970174347db42f5670b3f9"
+    }
+  },
+  "license": "CC0-1.0",
+  "rows_by_stratum": {
+    "candidates": 128,
+    "count_only": 128,
+    "feasibility": 128
+  },
+  "seed": 8738300,
+  "source": "Original bilingual school workshop text",
+  "split": "held_only",
+  "worlds": 96
+}
