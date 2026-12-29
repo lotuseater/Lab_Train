@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Comparing rates under a common mix · 29 December 2026
+
+[Paired weighted-rate evaluation](reasoning-weighted-rates-20261229/README.md)
+tests overall and equally weighted comparisons in 96 bilingual worlds.
+
 ## Ordinary-language handoffs · 29 December 2026
 
 [Matched handoff development panel](ordinary-language-source-handoff-20261229/README.md)
