@@ -6,11 +6,14 @@ import gzip
 import hashlib
 import json
 from pathlib import Path
+from shutil import copyfile
 import random
 import re
 
 HERE = Path(__file__).resolve().parent
 W72 = HERE.parent / "w72"
+DEV_SOURCE = HERE.parent / "catalog-dev-source.jsonl.gz"
+DEV_PIN = "627dcbc86c7ed30190d3fa9daf58e9d3da89165112becb5dae2e5de247ab5600"
 PINS = {
     "train": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
     "held_all": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
@@ -179,7 +182,7 @@ def control(base, texts, metadata, witness, who, asked, slot_table):
 
 
 def build_split(split, bank):
-    part = "taught" if split == "train" else "held"
+    part = "held" if split == "held_all" else "taught"
     table = {
         slot: {r["index"]: r["text"] for r in item[part]}
         for slot, item in bank["templates"].items()
@@ -188,7 +191,8 @@ def build_split(split, bank):
     pairs, controls = [], []
     depth, candidate_depth, rejected_twins = Counter(), Counter(), Counter()
     excluded = 0
-    for row in read(W72 / f"{split}.jsonl.gz"):
+    source = DEV_SOURCE if split == "dev" else W72 / f"{split}.jsonl.gz"
+    for row in read(source):
         if row["subject"] != "logic":
             continue
         person = row["question"][1]["who"]
@@ -226,7 +230,7 @@ def build_split(split, bank):
                 new_text = [*texts, sentence(chosen["text"], attrs)]
                 item = materialize(world, pair, mode, records, new_text, q, q_text, wording, answer, witness)
                 both.append(item)
-                if split != "train" and mode == "denied":
+                if split == "held_all" and mode == "denied":
                     changed = control(negative, new_text, metadata, witness, person, asked, table["r_if"])
                     if changed is not None:
                         switched, changed_text, indices = changed
@@ -237,7 +241,7 @@ def build_split(split, bank):
                         controls.append(example)
             pairs.extend(both)
             depth[len(witness)] += 1
-    if dict(candidate_depth) != EXPECTED[split]:
+    if split in EXPECTED and dict(candidate_depth) != EXPECTED[split]:
         raise ValueError(f"upstream #5051 census mismatch at {split}: {candidate_depth}")
     return pairs, controls, depth, excluded, rejected_twins
 
@@ -271,6 +275,53 @@ def build(out):
                     upstream_negative_candidates=EXPECTED,
                     rejected_affirmed_twins=dict(train=train_twins, held=held_twins), files=files)
     (out / "MANIFEST.json").write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n")
+
+
+CATALOG_FILES = {
+    "train.jsonl.gz": "train.jsonl.gz",
+    "held_tollens.jsonl.gz": "held-key.jsonl.gz",
+    "held_tollens_path.jsonl.gz": "path-control-key.jsonl.gz",
+}
+
+
+def build_catalog(out):
+    """Add catalog files beside the frozen train payload."""
+    source = HERE / "data"
+    frozen = json.loads((source / "MANIFEST.json").read_text())["files"]
+    out.mkdir(exist_ok=True, parents=True)
+    files = {}
+    for dest, original in CATALOG_FILES.items():
+        if sha(source / original) != frozen[original]["sha256"]:
+            raise ValueError(f"changed frozen payload: {original}")
+        if out / dest != source / original:
+            copyfile(source / original, out / dest)
+        files[dest] = dict(frozen[original], source=original)
+    if sha(DEV_SOURCE) != DEV_PIN or sha(W72 / "WORDINGS.json") != PINS["WORDINGS.json"]:
+        raise ValueError("changed dev source or wordings")
+    bank = json.loads((W72 / "WORDINGS.json").read_text())
+    dev, _, _, _, _ = build_split("dev", bank)
+
+    def signature(row):
+        return tuple(sorted(json.dumps(x, sort_keys=True) for x in row["statements"])), json.dumps(
+            row["question"], sort_keys=True)
+
+    others = [row for name in CATALOG_FILES.values() for row in read(source / name)]
+    worlds = {r["world_id"] for r in others}
+    ids = {r["id"] for r in others}
+    signatures = {signature(r) for r in others}
+    rejected = {r["group_id"] for r in dev
+                if r["id"] in ids or r["world_id"] in worlds or signature(r) in signatures}
+    dev = [r for r in dev if r["group_id"] not in rejected]
+    stratum = Counter(str(r["depth"]) for r in dev)
+    stats = dict(rows_by_depth=stratum, excluded_overlapping_pairs=len(rejected),
+                 worlds=len({r["world_id"] for r in dev}))
+    random.Random(10123).shuffle(dev)
+    if not dev or len({r["id"] for r in dev}) != len(dev):
+        raise ValueError("empty or duplicate dev payload")
+    files["dev.jsonl.gz"] = write(out / "dev.jsonl.gz", dev)
+    manifest = dict(license="CC0-1.0", files=files, dev_source=DEV_SOURCE.name,
+                    dev_source_sha256=DEV_PIN, dev=stats)
+    (out / "CATALOG.json").write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n")
 
 
 def score(keys, predictions):
@@ -307,9 +358,13 @@ if __name__ == "__main__":
     s.add_argument("--key", type=Path, required=True)
     s.add_argument("--path-key", type=Path)
     s.add_argument("--predictions", type=Path, required=True)
+    catalog = sub.add_parser("catalog")
+    catalog.add_argument("--out", type=Path, default=HERE / "data")
     args = cli.parse_args()
     if args.command == "build":
         build(args.out)
+    elif args.command == "catalog":
+        build_catalog(args.out.resolve())
     else:
         keys = list(read(args.key))
         if args.path_key:

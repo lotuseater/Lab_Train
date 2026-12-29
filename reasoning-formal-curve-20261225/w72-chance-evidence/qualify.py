@@ -22,20 +22,21 @@ def quoted(text):
     return json.dumps(text, ensure_ascii=False).replace(r"\n", "\t")
 
 
-def audit(data, tok, template):
+def audit(data, tok, template, dev=False):
     if sha(tok) != TOKENIZER_SHA or sha(template) != CHAT_SHA:
         raise ValueError("unexpected tokenizer or chat template")
     tokenizer = Tokenizer.from_file(str(tok))
     chat = Environment(undefined=StrictUndefined).from_string(template.read_text())
     census = {}
-    for split, filename in (("train", "train.jsonl.gz"), ("held", "held-key.jsonl.gz")):
+    splits = (("dev", "dev.jsonl.gz"),) if dev else (("train", "train.jsonl.gz"), ("held", "held-key.jsonl.gz"))
+    for split, filename in splits:
         items = list(read(data / filename))
         for start in range(0, len(items), 128):
             rows = items[start:start + 128]
             rendered = []
             for row in rows:
                 messages = [dict(role="user", content=row["prompt"])]
-                if split == "train":
+                if split in {"train", "dev"}:
                     messages += [dict(role="assistant", content=row["answer"], tool_calls=[])]
                 rendered.append(chat.render(messages=messages, enable_thinking=False, tools=None,
                                             add_generation_prompt=split == "held"))
@@ -56,5 +57,6 @@ if __name__ == "__main__":
     cli.add_argument("--data", default=HERE / "data", type=Path)
     cli.add_argument("--tokenizer", required=True, type=Path)
     cli.add_argument("--template", required=True, type=Path)
+    cli.add_argument("--dev", action="store_true")
     args = cli.parse_args()
-    audit(args.data, args.tokenizer, args.template)
+    audit(args.data, args.tokenizer, args.template, args.dev)

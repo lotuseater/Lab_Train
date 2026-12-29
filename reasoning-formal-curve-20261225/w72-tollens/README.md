@@ -56,3 +56,22 @@ Pipe `qualify.py --tokenizer ... --template ...` into the checker.
 [The held person-binding companion](binding/README.md) uses conjunctive
 rules and independently swaps the supporting and denying fact owners
 across 100 matched quartets.
+
+## Catalog layout
+
+`data/` contains `train.jsonl.gz`, `dev.jsonl.gz`,
+`held_tollens.jsonl.gz` and `held_tollens_path.jsonl.gz`.
+The held files are byte copies of the original answer keys. The dev file
+has 1,302 train-format rows in 651 complete denial/affirmation pairs
+from 246 newly drawn worlds. Depths 1–5 are represented, with 1,050
+rows at depth 1 and 2 at depth 5. The generator checks source-world,
+row and formal-record separation from the released files.
+
+Use `python -B build.py catalog --out /tmp/w72-tollens-catalog` to
+reproduce the catalog layout. The shared pinned input is
+`../catalog-dev-source.jsonl.gz`. Its generator takes the Lab
+`tools/lab-jobs/kinds/glue-net/code` directory at
+`8407f0997ff0b9c029e73f95423d93cc3bd92cae` via `--code`.
+`qualify.py --dev` emits the native dev fixtures and checks chat length.
+[Catalog SHA-256 pins](data/CATALOG.json) ·
+[Dev qualification](data/CATALOG-QUALIFICATION.json)

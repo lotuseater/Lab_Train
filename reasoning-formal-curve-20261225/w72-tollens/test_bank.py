@@ -5,10 +5,31 @@ import re
 import tempfile
 import unittest
 
-from build import HERE, build, models, read, score
+from build import CATALOG_FILES, HERE, build_catalog, build, models, read, score
 
 
 class TollensTest(unittest.TestCase):
+    def test_catalog_payloads(self):
+        data = HERE / "data"
+        with tempfile.TemporaryDirectory() as temporary:
+            out = Path(temporary)
+            build_catalog(out)
+            for path in out.iterdir():
+                self.assertEqual(path.read_bytes(), (data / path.name).read_bytes(), path.name)
+            for alias, original in CATALOG_FILES.items():
+                self.assertEqual((out / alias).read_bytes(), (data / original).read_bytes())
+        dev = list(read(data / "dev.jsonl.gz"))
+        frozen = [r for name in CATALOG_FILES.values() for r in read(data / name)]
+        self.assertFalse({r["id"] for r in dev} & {r["id"] for r in frozen})
+        groups = defaultdict(list)
+        for row in dev:
+            groups[row["group_id"]].append(row)
+        self.assertEqual(len(dev), 1302)
+        self.assertFalse({r["world_id"] for r in dev} & {r["world_id"] for r in frozen})
+        self.assertEqual({r["depth"] for r in dev}, {1, 2, 3, 4, 5})
+        self.assertTrue(all(len(g) == 2 and {r["answer"] for r in g} == {"false", "unknown"}
+                            for g in groups.values()))
+
     def test_independent_cnf(self):
         rng = random.Random(5051)
         literals = [(a, b) for a in "ABC" for b in (False, True)]

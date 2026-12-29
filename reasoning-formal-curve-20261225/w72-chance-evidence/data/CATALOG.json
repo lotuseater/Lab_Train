@@ -1,0 +1,36 @@
+{
+  "dev": {
+    "distinct_sources": 765,
+    "rows_by_family_depth": {
+      "backward/1": 392,
+      "backward/2": 392,
+      "backward/3": 392,
+      "causal/1": 60,
+      "causal/2": 60,
+      "causal/3": 60,
+      "independent-roots/1": 80,
+      "independent-roots/2": 80,
+      "independent-roots/3": 80
+    },
+    "worlds": 588
+  },
+  "dev_source": "catalog-dev-source.jsonl.gz",
+  "dev_source_sha256": "627dcbc86c7ed30190d3fa9daf58e9d3da89165112becb5dae2e5de247ab5600",
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 1596,
+      "sha256": "0204ae7ea7e5d220006fe4dbb654dfdfe1d7a698da508c8c9bcd65652242d0b3"
+    },
+    "held_evidence.jsonl.gz": {
+      "rows": 684,
+      "sha256": "7f129d9efc824401cc6eefe21bef6ab51c49e1cb0f36a68fc5d91623bfd44818",
+      "source": "held-key.jsonl.gz"
+    },
+    "train.jsonl.gz": {
+      "rows": 14172,
+      "sha256": "dc787058e29d802d99e9a3d8e8a0125eef272ee694afaaf53cb4657dfa255170",
+      "source": "train.jsonl.gz"
+    }
+  },
+  "license": "CC0-1.0"
+}

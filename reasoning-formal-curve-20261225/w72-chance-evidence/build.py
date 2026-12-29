@@ -9,11 +9,14 @@ import hashlib
 from itertools import product
 import json
 from pathlib import Path
+from shutil import copyfile
 import random
 import re
 
 HERE = Path(__file__).resolve().parent
 W72 = HERE.parent / "w72"
+DEV_SOURCE = HERE.parent / "catalog-dev-source.jsonl.gz"
+DEV_PIN = "627dcbc86c7ed30190d3fa9daf58e9d3da89165112becb5dae2e5de247ab5600"
 PINS = {
     "train": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
     "held_all": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
@@ -56,8 +59,8 @@ def sha(path):
 
 
 def chains(split):
-    path = W72 / f"{split}.jsonl.gz"
-    if sha(path) != PINS[split]:
+    path = DEV_SOURCE if split == "dev" else W72 / f"{split}.jsonl.gz"
+    if sha(path) != (DEV_PIN if split == "dev" else PINS[split]):
         raise ValueError(f"changed source {path}")
     output = []
     for row in read(path):
@@ -299,6 +302,51 @@ def build(out):
     (out / "MANIFEST.json").write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n")
 
 
+CATALOG_FILES = {
+    "train.jsonl.gz": "train.jsonl.gz",
+    "held_evidence.jsonl.gz": "held-key.jsonl.gz",
+}
+
+
+def build_catalog(out):
+    """Add catalog files beside the frozen train payload."""
+    source = HERE / "data"
+    frozen = json.loads((source / "MANIFEST.json").read_text())["files"]
+    out.mkdir(exist_ok=True, parents=True)
+    files = {}
+    for dest, original in CATALOG_FILES.items():
+        if sha(source / original) != frozen[original]["sha256"]:
+            raise ValueError(f"changed frozen payload: {original}")
+        if out / dest != source / original:
+            copyfile(source / original, out / dest)
+        files[dest] = dict(frozen[original], source=original)
+    observations = HERE / "OBSERVATIONS.json"
+    manifest = json.loads((source / "MANIFEST.json").read_text())
+    if sha(observations) != manifest["observation_sha256"]:
+        raise ValueError("changed observation wordings")
+    forms = json.loads(observations.read_text())["taught"]
+    protected = {chain.signature for split in PINS for chain in chains(split)}
+    sources = distinct(chains("dev"), protected)
+    dev = list(candidates(sources, "taught", 30, forms))
+    for row in dev:
+        if row["family"] == "independent-roots":
+            row["group_id"] = row["group_id"].replace("taught/", "dev/", 1)
+    others = [row for name in CATALOG_FILES.values() for row in read(source / name)]
+    protected_worlds = {world for row in others for world in row["source_worlds"]}
+    worlds = {world for row in dev for world in row["source_worlds"]}
+    if worlds & protected_worlds or {r["id"] for r in dev} & {r["id"] for r in others}:
+        raise ValueError("dev source or row overlaps frozen train or held")
+    stats = dict(rows_by_family_depth=Counter(f"{r['family']}/{r['depth']}" for r in dev),
+                 worlds=len(worlds), distinct_sources=len(sources))
+    random.Random(10124).shuffle(dev)
+    if not dev or len({r["id"] for r in dev}) != len(dev):
+        raise ValueError("empty or duplicate dev payload")
+    files["dev.jsonl.gz"] = write(out / "dev.jsonl.gz", dev)
+    manifest = dict(license="CC0-1.0", files=files, dev_source=DEV_SOURCE.name,
+                    dev_source_sha256=DEV_PIN, dev=stats)
+    (out / "CATALOG.json").write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n")
+
+
 def score(keys, predictions):
     index = {r["id"]: r for r in keys}
     supplied = {}
@@ -331,8 +379,12 @@ if __name__ == "__main__":
     score_p = sub.add_parser("score")
     score_p.add_argument("--key", type=Path, required=True)
     score_p.add_argument("--predictions", type=Path, required=True)
+    catalog = sub.add_parser("catalog")
+    catalog.add_argument("--out", type=Path, default=HERE / "data")
     args = parser.parse_args()
     if args.command == "build":
         build(args.out)
+    elif args.command == "catalog":
+        build_catalog(args.out.resolve())
     else:
         print(json.dumps(score(read(args.key), read(args.predictions)), sort_keys=True, indent=2))
