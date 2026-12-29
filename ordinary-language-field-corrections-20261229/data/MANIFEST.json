@@ -1,0 +1,24 @@
+{
+  "files": {
+    "input.jsonl": "c0a9e02bd89573d67c96c7645ebe719a31dbda50a5730b8e0a6ab74977f295eb",
+    "key.jsonl": "73bc61b951e917ff0f5c7aa6d6df871b6ccc09f5f759dcd19669b8cb2dc05a32"
+  },
+  "license": "CC0-1.0",
+  "rows": 48,
+  "shortcuts": {
+    "always_first": 24,
+    "always_last": 24,
+    "apply_both": 16,
+    "ignore_corrections": 0,
+    "rows": 48
+  },
+  "source": "Original matched Ukrainian and English corrections",
+  "source_sha256": "cd6f070e0c56ac9e9cc9baab0bfd8b6a6eb808a3f84e15b8b91879e584c24b3f",
+  "split": "public_development_eval_only",
+  "worlds": 12,
+  "worlds_by_mode": {
+    "cross": 4,
+    "place": 4,
+    "time": 4
+  }
+}
