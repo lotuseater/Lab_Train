@@ -1,0 +1,52 @@
+{
+ "name": "imagine-order-rows-declared-20261229",
+ "license": "made by the Lab's generator; free to copy",
+ "builder": {
+  "program": "export_imagine_order_rows (probabilistic-learning-lab tools/lab-nn/tests)",
+  "args": "--header geometry --train-n 1200 --valid-n 120 --seed 0 --side 336 --margin 0.12",
+  "realisations": 12,
+  "layouts_a_row": 3
+ },
+ "same_rows_scenes_and_answers_as": "candidates/imagine-order-rows-20261228",
+ "prompt_lines_added": [
+  "Geometry: LETTERS | 1 1 | PREMISE; PREMISE ...   (one premise a stated relation, clearance 0.05)",
+  "Geometry query: left|above A B   (the question's relation and pair)"
+ ],
+ "files": {
+  "train.jsonl": {
+   "sha256": "c9ce772b3d603996b690a4d316415830813346b5d5c15ba3aa007001b962ec31",
+   "rows": 3600,
+   "problems": 1200,
+   "answers": {
+    "yes": 1167,
+    "no": 1202,
+    "unknown": 1231
+   },
+   "premises": 37104,
+   "queries": {
+    "left": 3009,
+    "above": 591
+   },
+   "prompt_characters_mean": 504,
+   "prompt_characters_mean_undeclared": 286
+  },
+  "valid.jsonl": {
+   "sha256": "ef2296a8cdcbda79f973993a09065fae20572bf5273736358022dfd785a242fd",
+   "rows": 720,
+   "problems": 240,
+   "answers": {
+    "yes": 236,
+    "no": 255,
+    "unknown": 229
+   },
+   "premises": 8952,
+   "queries": {
+    "left": 597,
+    "above": 123
+   },
+   "prompt_characters_mean": 571,
+   "prompt_characters_mean_undeclared": 319
+  }
+ },
+ "writer": "agent:gluetrain"
+}

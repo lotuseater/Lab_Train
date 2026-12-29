@@ -52,6 +52,9 @@ and 720 validation rows in the scene-row form, for the joined trainer's first ro
 [the layouts-only rows](candidates/imagine-order-rows-layouts-worded-20261229/README.md) with the three layouts also
 written in the prompt (`scene_set order-worded`, `order-layouts-worded`): the reference for a reader's memory, the
 same layouts carried by words.
+[The order rows with the statements declared as typed premises](candidates/imagine-order-rows-declared-20261229/README.md)
+(`scene_set order-declared`): two first prompt lines name the letters, every stated relation and the asked one in
+the form the Lab's geometry programs read, for a system that writes its own layouts and is taught by the statements.
 
 ## Conditional second draws · 28 December 2026
 
