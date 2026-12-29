@@ -1,0 +1,47 @@
+{
+  "native": "engine and B2 pointer layout agree: 10256/10256, inconsistent affirmative example returns unknown to this engine",
+  "native_lab": "b31b18b70a8b64d2686bd25dfb6a3724d009ffc1",
+  "context": {
+    "contexts": {
+      "longer/ahead": {
+        "fits_1024": 85,
+        "fits_512": 85,
+        "max_with_budget": 399,
+        "rows": 85
+      },
+      "longer/counts": {
+        "fits_1024": 85,
+        "fits_512": 85,
+        "max_with_budget": 377,
+        "rows": 85
+      },
+      "longer/logic": {
+        "fits_1024": 86,
+        "fits_512": 86,
+        "max_with_budget": 338,
+        "rows": 86
+      },
+      "train-long/ahead": {
+        "fits_1024": 3333,
+        "fits_512": 3333,
+        "max_with_budget": 269,
+        "rows": 3333
+      },
+      "train-long/counts": {
+        "fits_1024": 3333,
+        "fits_512": 3333,
+        "max_with_budget": 249,
+        "rows": 3333
+      },
+      "train-long/logic": {
+        "fits_1024": 3334,
+        "fits_512": 3334,
+        "max_with_budget": 231,
+        "rows": 3334
+      }
+    },
+    "held_reserve": 64,
+    "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  }
+}
