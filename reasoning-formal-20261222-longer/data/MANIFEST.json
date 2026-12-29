@@ -1,0 +1,79 @@
+{
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 256,
+      "sha256": "7d949fc982c376bce21f93ec66932ab0099cb958bcd2a779a9b59c3954dde1c5"
+    },
+    "long.jsonl.gz": {
+      "rows": 256,
+      "sha256": "bb402a73638c30b86cdb0ea3278a9c67376c89521ec8e83a4865395a7a586846"
+    },
+    "longer-input.jsonl.gz": {
+      "rows": 256,
+      "sha256": "f56cd72b0e2543c8c24e2e5c96e6ba1887433fef4c3b63c670f9405268442366"
+    },
+    "longer.jsonl.gz": {
+      "rows": 256,
+      "sha256": "ffddc853fa9a6dc1d6c66df14932f6184739680c2cc30d3821ad4846332f8c7f"
+    },
+    "shown.jsonl.gz": {
+      "rows": 8,
+      "sha256": "fce7e893f7debad65ae32de6ba432d1ecfb4c7909a2e99d0e77c6a38e1360466"
+    },
+    "train-long.jsonl.gz": {
+      "rows": 10000,
+      "sha256": "a6c1110682e18cb69439ae6c5b751e559ddcc03708ae275891f66a9e138310b2"
+    },
+    "train.jsonl.gz": {
+      "rows": 20000,
+      "sha256": "9d9e81eda7659abd3cb5a642f02f7b6d65584059e85ba834d62ce78307d24bdc"
+    },
+    "words.jsonl.gz": {
+      "rows": 256,
+      "sha256": "41b247eb84e7effebfce1989230b0027671fc0426c2b2e66ceccbe4324911c6d"
+    }
+  },
+  "longer_lengths": {
+    "ahead/13": 43,
+    "ahead/15": 42,
+    "counts/17": 15,
+    "counts/18": 14,
+    "counts/19": 14,
+    "counts/20": 14,
+    "counts/21": 14,
+    "counts/22": 14,
+    "logic/18": 13,
+    "logic/19": 21,
+    "logic/20": 16,
+    "logic/21": 17,
+    "logic/22": 19
+  },
+  "source_files": {
+    "formal.py": "4eb14ea5ea40e47d70c6a166218eb4fe80610790400bbd617e16877458ee1f05",
+    "lessons.py": "7e4e246f5dd97fadd993732ab522047507a5c879862d9eb84f9f6f610df58a8a",
+    "wordings.json": "36c2894a1be08578cb4b40ec6fb2ecbe2a6d0bfdb77d21eac3ee1e4601387f59"
+  },
+  "source_lab_commit": "94799761795fc743c3abcc218bd1202d60152782",
+  "source_manifest_sha256": "ce426dbad758f09493cab33ee16ce31aa101b75ca1819dbcdcb53d5ec3156924",
+  "train_long_by_subject": {
+    "ahead": 3333,
+    "counts": 3333,
+    "logic": 3334
+  },
+  "train_long_lengths": {
+    "ahead/11": 1693,
+    "ahead/9": 1640,
+    "counts/12": 677,
+    "counts/13": 683,
+    "counts/14": 677,
+    "counts/15": 649,
+    "counts/16": 647,
+    "logic/11": 202,
+    "logic/12": 557,
+    "logic/13": 800,
+    "logic/14": 786,
+    "logic/15": 573,
+    "logic/16": 305,
+    "logic/17": 111
+  }
+}
