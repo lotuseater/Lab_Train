@@ -1,0 +1,53 @@
+{
+  "name": "static-metric-scene-rows-20261229",
+  "license": "made by the Lab generator; free to copy",
+  "builder": {
+    "repository": "lotuseater/probabilistic-learning-lab",
+    "commit": "da9f308fc085fd83421acf07ca4fc297b371ffb6",
+    "path": "results/vision-native-hook-1228/export_metric_scene_rows.cpp",
+    "compiler": "GCC 14 C++23",
+    "json": "nlohmann 3.12.0",
+    "train_seed": 918401,
+    "valid_seed": 918402
+  },
+  "split": {
+    "unit": "pair_id",
+    "exact_layout_overlap": 0,
+    "train_probe": [
+      25,
+      50
+    ],
+    "valid_probe": [
+      75,
+      50
+    ]
+  },
+  "files": {
+    "scene-train.jsonl": {
+      "sha256": "",
+      "rows": 576,
+      "pairs": 288
+    },
+    "scene-valid.jsonl": {
+      "sha256": "",
+      "rows": 144,
+      "pairs": 72
+    },
+    "words-train.jsonl": {
+      "sha256": "",
+      "rows": 576,
+      "pairs": 288
+    },
+    "words-valid.jsonl": {
+      "sha256": "",
+      "rows": 144,
+      "pairs": 72
+    }
+  },
+  "validation": [
+    "SceneRows native read of every row",
+    "paired scenes and opposite metric answers with identical question and order signature",
+    "exact match between words and scene files except coordinate prefix in question",
+    "byte-identical repeated export"
+  ]
+}
