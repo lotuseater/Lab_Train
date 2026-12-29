@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Dated arithmetic with revised quantities · 29 December 2026
+
+[Bilingual dated-arithmetic bank](reasoning-dated-arithmetic-20261229/README.md)
+tests cutoff binding, exact support and two to four operations in 720 disjoint worlds.
+
 ## Proof by cases · 29 December 2026
 
 [Paired proof-by-cases evaluation](reasoning-proof-by-cases-20261229/README.md)
