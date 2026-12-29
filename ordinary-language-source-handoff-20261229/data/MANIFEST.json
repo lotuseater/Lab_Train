@@ -1,0 +1,17 @@
+{
+  "files": {
+    "input.jsonl": "b99b756341d142cea56502ee3de02fe4d443815051cafa22c7a1671e4e3ea2a8",
+    "key.jsonl": "e1569e9aa61084198f018a62bcf49102576bded1ca3ce9ca4b6c0f0aa78c1c40"
+  },
+  "license": "CC0-1.0",
+  "rows": 48,
+  "source": "Original authored ordinary EN/UK handoffs",
+  "source_sha256": "8b4b42a645aeeb33bd35e92ee075478fbdb1da167d802891cd33e4b4c8bf892a",
+  "split": "public_development_eval_only",
+  "worlds": 12,
+  "worlds_by_mode": {
+    "inference": 4,
+    "report": 4,
+    "unchecked": 4
+  }
+}

@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Ordinary-language handoffs · 29 December 2026
+
+[Matched handoff development panel](ordinary-language-source-handoff-20261229/README.md)
+uses 48 Ukrainian and English prompts to test evidence attribution in complete answers.
+
 ## Volunteer assignment · 29 December 2026
 
 [Held volunteer assignment diagnostic](reasoning-volunteer-assignment-20261229/README.md)
