@@ -1,0 +1,472 @@
+{
+  "files": {
+    "rule-merge-contrasts.jsonl.gz": {
+      "rows": 12767,
+      "sha256": "90ba23661cebb53d4cc4197664bec5b5184445b48a369e17d14ad1f41365b89f"
+    },
+    "rule-merge-ledger.jsonl.gz": {
+      "rows": 32362,
+      "sha256": "194c45b0433d7abc04e4c0750bfa1864dd652e8f433de22541b6ff816bb991e9"
+    }
+  },
+  "followup": {
+    "w72_held_depth_ge_4": {
+      "certified": 95,
+      "mean_mandatory_over_stated": 1.0,
+      "rows": 118
+    },
+    "w72_train_unknown_bins": {
+      "1": {
+        "certified": 886,
+        "label_counts": {
+          "false": 427,
+          "true": 459,
+          "unknown": 1022
+        },
+        "label_shares": {
+          "false": 0.22379454926624737,
+          "true": 0.24056603773584906,
+          "unknown": 0.5356394129979035
+        },
+        "mean_mandatory": 1.0,
+        "mean_mandatory_over_stated": 1.0,
+        "rows": 1908
+      },
+      "5": {
+        "certified": 896,
+        "label_counts": {
+          "false": 450,
+          "true": 446,
+          "unknown": 84
+        },
+        "label_shares": {
+          "false": 0.45918367346938777,
+          "true": 0.45510204081632655,
+          "unknown": 0.08571428571428572
+        },
+        "mean_mandatory": 5.0,
+        "mean_mandatory_over_stated": 1.0,
+        "rows": 980
+      }
+    }
+  },
+  "parent_receipt_sha256": "a1d144958f179c95d3b72b2b8c2e9d78528650492435598ac02a1234d4bb3294",
+  "sources": {
+    "deep/confirmation": {
+      "4": {
+        "mandatory_branch_merges": 34,
+        "mandatory_conjunctions": 302,
+        "mandatory_rules": 502,
+        "rows_requiring_merge_class": 56,
+        "rows_with_mandatory_branch_merge": 32,
+        "settled": 200
+      },
+      "5": {
+        "mandatory_branch_merges": 48,
+        "mandatory_conjunctions": 361,
+        "mandatory_rules": 561,
+        "rows_requiring_merge_class": 72,
+        "rows_with_mandatory_branch_merge": 40,
+        "settled": 200
+      },
+      "all": {
+        "mandatory_branch_merges": 82,
+        "mandatory_conjunctions": 663,
+        "mandatory_rules": 1063,
+        "rows_requiring_merge_class": 128,
+        "rows_with_mandatory_branch_merge": 72,
+        "settled": 400
+      }
+    },
+    "deep/pilot": {
+      "4": {
+        "mandatory_branch_merges": 3,
+        "mandatory_conjunctions": 35,
+        "mandatory_rules": 59,
+        "rows_requiring_merge_class": 5,
+        "rows_with_mandatory_branch_merge": 3,
+        "settled": 24
+      },
+      "5": {
+        "mandatory_branch_merges": 4,
+        "mandatory_conjunctions": 41,
+        "mandatory_rules": 65,
+        "rows_requiring_merge_class": 6,
+        "rows_with_mandatory_branch_merge": 4,
+        "settled": 24
+      },
+      "all": {
+        "mandatory_branch_merges": 7,
+        "mandatory_conjunctions": 76,
+        "mandatory_rules": 124,
+        "rows_requiring_merge_class": 11,
+        "rows_with_mandatory_branch_merge": 7,
+        "settled": 48
+      }
+    },
+    "feature-twins/train": {
+      "1": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 48,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 48
+      },
+      "2": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 8,
+        "mandatory_rules": 96,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 48
+      },
+      "3": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 29,
+        "mandatory_rules": 144,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 48
+      },
+      "4": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 41,
+        "mandatory_rules": 192,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 48
+      },
+      "5": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 58,
+        "mandatory_rules": 240,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 48
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 136,
+        "mandatory_rules": 720,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 240
+      }
+    },
+    "screened/logic-depth-1": {
+      "1": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 4675,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 4675
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 4675,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 4675
+      }
+    },
+    "screened/logic-depth-2": {
+      "2": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 1604,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 802
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 1604,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 802
+      }
+    },
+    "screened/logic-depth-3": {
+      "3": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 915,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 305
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 915,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 305
+      }
+    },
+    "screened/logic-depth-4": {
+      "4": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 292,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 73
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 292,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 73
+      }
+    },
+    "screened/logic-depth-5": {
+      "5": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 80,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 16
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 80,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 16
+      }
+    },
+    "tollens/held": {
+      "1": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 166,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 166
+      },
+      "2": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 82,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 41
+      },
+      "3": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 72,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 24
+      },
+      "4": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 28,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 7
+      },
+      "5": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 10,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 2
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 358,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 240
+      }
+    },
+    "tollens/train": {
+      "1": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 4675,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 4675
+      },
+      "2": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 1604,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 802
+      },
+      "3": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 915,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 305
+      },
+      "4": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 292,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 73
+      },
+      "5": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 80,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 16
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 7566,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 5871
+      }
+    },
+    "w72/held_all": {
+      "1": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 33,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 33
+      },
+      "2": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 8,
+        "mandatory_rules": 52,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 26
+      },
+      "3": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 14,
+        "mandatory_rules": 78,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 26
+      },
+      "4": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 18,
+        "mandatory_rules": 72,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 18
+      },
+      "5": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 21,
+        "mandatory_rules": 70,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 14
+      },
+      "6": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 32,
+        "mandatory_rules": 144,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 24
+      },
+      "7": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 43,
+        "mandatory_rules": 154,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 22
+      },
+      "8": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 35,
+        "mandatory_rules": 136,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 17
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 171,
+        "mandatory_rules": 739,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 180
+      }
+    },
+    "w72/train": {
+      "1": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 0,
+        "mandatory_rules": 886,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 886
+      },
+      "2": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 291,
+        "mandatory_rules": 1866,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 933
+      },
+      "3": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 485,
+        "mandatory_rules": 2607,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 869
+      },
+      "4": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 741,
+        "mandatory_rules": 3324,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 831
+      },
+      "5": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 1097,
+        "mandatory_rules": 4480,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 896
+      },
+      "all": {
+        "mandatory_branch_merges": 0,
+        "mandatory_conjunctions": 2614,
+        "mandatory_rules": 13163,
+        "rows_requiring_merge_class": 0,
+        "rows_with_mandatory_branch_merge": 0,
+        "settled": 4415
+      }
+    }
+  }
+}
