@@ -1,0 +1,17 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 288,
+      "sha256": "4ac4b87403683eacbd00d6b27b167a3d85c7cb91893b4a6cc2214a598818ea14"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 288,
+      "sha256": "5b190e378473180c7e66e5efe126ede0fcb6d9339dc51d1a86098fa488d5631f"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 9329,
+  "source": "Original bilingual finite-object scenarios",
+  "split": "held_only",
+  "worlds": 72
+}
