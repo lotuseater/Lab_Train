@@ -1,0 +1,25 @@
+{
+  "atomic_edges": 2304,
+  "byte_identical_rebuild": true,
+  "counts": {
+    "dev-atomic-key.jsonl.gz": 576,
+    "dev-chain-key.jsonl.gz": 3456,
+    "held-atomic-key.jsonl.gz": 576,
+    "held-chain-key.jsonl.gz": 3456,
+    "train-atomic.jsonl.gz": 4608,
+    "train-chain.jsonl.gz": 6916
+  },
+  "cross_split_chain_overlap": 0,
+  "dev_edges_seen_atomic_only": 288,
+  "eval_input_omits_answers": true,
+  "files_checked": 10,
+  "held_edges_seen_atomic_only": 288,
+  "held_transition_position_balanced": true,
+  "label_oracle": "independent text parser and sequential permutation lookup",
+  "matched_operation_sequence": true,
+  "ordinary_edges_seen_in_actual_train_chains": 1728,
+  "paired_semantic_groups_per_split": 864,
+  "unique_chain_semantics": 6914,
+  "unique_prompts": 19588,
+  "verified_annotated_rows": 19588
+}
