@@ -3,7 +3,7 @@
   "source_board": 9834,
   "language": "en",
   "status": "candidate_templates_not_native_bank",
-  "query_instruction": "Evaluate the stated proposition as true, false or unknown; do not treat absence of proof as falsity.",
+  "query_instruction": "Evaluate the truth value of the entire stated proposition under three-valued open-world semantics (true, false, unknown). In particular, false/not true applied to unknown remains unknown.",
   "families": [
     {
       "id": "direct-negative",
@@ -14,7 +14,11 @@
         "Is {who} not {trait}?",
         "Judge the statement that {who} is not {trait}.",
         "Does the claim '{who} is not {trait}' hold?",
-        "Classify the proposition that {who} is not {trait}."
+        "Classify the proposition that {who} is not {trait}.",
+        "Determine the truth value of '{who} is not {trait}'.",
+        "Classify the assertion that {who} does not have the property of being {trait}.",
+        "Evaluate the claim that {who} lacks the property of being {trait}.",
+        "What is the truth status of the statement that {who} is not {trait}?"
       ]
     },
     {
@@ -26,7 +30,11 @@
         "Is the statement that {who} is {trait} false?",
         "Is it false that {who} is {trait}?",
         "Does the negation of '{who} is {trait}' hold?",
-        "Judge the falsity of the claim that {who} is {trait}."
+        "Judge the falsity of the claim that {who} is {trait}.",
+        "Evaluate the proposition that it is false that {who} is {trait}.",
+        "Classify the assertion that '{who} is {trait}' is false.",
+        "What is the truth value of the denial that {who} is {trait}?",
+        "Determine whether the negation of the proposition that {who} is {trait} is true, false or unknown."
       ]
     },
     {
@@ -38,7 +46,11 @@
         "Is it false that {who} is not {trait}?",
         "Is it not the case that {who} is not {trait}?",
         "Judge the negation of '{who} is not {trait}'.",
-        "Does denying the statement '{who} is not {trait}' give a true claim?"
+        "Does denying the statement '{who} is not {trait}' give a true claim?",
+        "Evaluate the claim that it is not true that {who} is not {trait}.",
+        "Classify the proposition that the denial of '{who} is {trait}' is false.",
+        "What is the truth status of the assertion that '{who} is not {trait}' is false?",
+        "Determine the truth value of the negation of the denial that {who} is {trait}."
       ]
     },
     {
@@ -50,7 +62,11 @@
         "Is {who} not {trait}? No.",
         "Is it false that {who} is {trait}? No.",
         "Is it false that {who} is not {trait}? Yes.",
-        "Does the claim that {who} is not {trait} hold? No."
+        "Does the claim that {who} is not {trait} hold? No.",
+        "Does {who} lack the property of being {trait}? No.",
+        "Is the denial of '{who} is {trait}' correct? No.",
+        "Is the statement that {who} is not {trait} false? Yes.",
+        "Would it be correct to deny that {who} is {trait}? No."
       ]
     },
     {
@@ -62,7 +78,11 @@
         "Every person who is {trait} is never not {trait2}.",
         "For each {trait} person, it is false that they are not {trait2}.",
         "Anyone who is {trait} cannot be not {trait2}.",
-        "For every person, being {trait} rules out not being {trait2}."
+        "For every person, being {trait} rules out not being {trait2}.",
+        "For every individual who is {trait}, the statement that they are not {trait2} is false.",
+        "For anyone who is {trait}, not being {trait2} is ruled out.",
+        "Whenever a person is {trait}, the denial that they are {trait2} is false.",
+        "Every {trait} individual must satisfy the negation of not being {trait2}."
       ]
     },
     {
@@ -74,7 +94,11 @@
         "Nobody who is {trait} is not {trait2}.",
         "No person is both {trait} and not {trait2}.",
         "Not a single {trait} person is also not {trait2}.",
-        "There does not exist anyone who is {trait} and not {trait2}."
+        "There does not exist anyone who is {trait} and not {trait2}.",
+        "There is nobody who is {trait} but is not {trait2}.",
+        "No individual satisfies being {trait} together with not being {trait2}.",
+        "Not one person who is {trait} lacks the property of being {trait2}.",
+        "There exists no individual for whom being {trait} holds and being {trait2} is false."
       ]
     },
     {
@@ -86,7 +110,11 @@
         "There are no exceptions to the rule that being {trait} entails being {trait2}.",
         "Without exception, a person who is {trait} cannot fail to be {trait2}.",
         "Being {trait} never occurs without being {trait2}.",
-        "No exception permits someone who is {trait} to lack the property of being {trait2}."
+        "No exception permits someone who is {trait} to lack the property of being {trait2}.",
+        "Without exception, being {trait} requires being {trait2}.",
+        "The rule from being {trait} to being {trait2} admits no exceptions.",
+        "There are no exceptions among {trait} individuals to being {trait2}.",
+        "No exception to being {trait2} is allowed for a person who is {trait}."
       ]
     },
     {
@@ -98,7 +126,11 @@
         "A counterexample consisting of a {trait} person who is not {trait2} cannot exist.",
         "It is impossible for a person to be {trait} yet not {trait2}.",
         "The combination of being {trait} and not being {trait2} is ruled out.",
-        "A person being both {trait} and not {trait2} would violate the rule."
+        "A person being both {trait} and not {trait2} would violate the rule.",
+        "The rules forbid a person from being {trait} while not being {trait2}.",
+        "A person who is {trait} but not {trait2} would contradict the rule.",
+        "Being {trait} together with not being {trait2} is an impossible combination.",
+        "The rule excludes the joint occurrence of being {trait} and not being {trait2}."
       ]
     }
   ]
