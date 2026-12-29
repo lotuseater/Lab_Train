@@ -1,0 +1,50 @@
+{
+  "catalog_digests": "train=8160f43d21ca9f440f6acdf4bf005af59561ad2f80912a58db5263381674ab98,dev=fdada437815df41be4387ac4d8f38dd78d8704873b893bba30f9919474305c93",
+  "files": {
+    "dev.jsonl.gz": {
+      "families": {
+        "denial-complete/r_if-path": 80,
+        "denial-irrelevant/r_if-path": 80,
+        "denial-path/r_if-path": 80,
+        "denial-sign/r_if-path": 80,
+        "forward-complete/r_if-path": 80,
+        "forward-irrelevant/r_if-path": 80,
+        "forward-missing/r_if-path": 80,
+        "forward-path/r_if-path": 80
+      },
+      "labels": {
+        "false": 160,
+        "true": 160,
+        "unknown": 320
+      },
+      "plain_sha256": "8d505135456e6b39ebe3df569689c2678844f692e91835904a00dcb02538b05b",
+      "rows": 640,
+      "sha256": "fdada437815df41be4387ac4d8f38dd78d8704873b893bba30f9919474305c93",
+      "worlds": 80
+    },
+    "train.jsonl.gz": {
+      "families": {
+        "denial-complete/r_if-path": 320,
+        "denial-irrelevant/r_if-path": 320,
+        "denial-path/r_if-path": 320,
+        "denial-sign/r_if-path": 320,
+        "forward-complete/r_if-path": 320,
+        "forward-irrelevant/r_if-path": 320,
+        "forward-missing/r_if-path": 320,
+        "forward-path/r_if-path": 320
+      },
+      "labels": {
+        "false": 640,
+        "true": 640,
+        "unknown": 1280
+      },
+      "plain_sha256": "48bed183196236dd8b4213a7d8d6d5e836b957c3b3e3e6e7ba0a69cbf64085ba",
+      "rows": 2560,
+      "sha256": "8160f43d21ca9f440f6acdf4bf005af59561ad2f80912a58db5263381674ab98",
+      "worlds": 320
+    }
+  },
+  "purpose": "training supplement; dev for QA; original w72-tollens held_tollens_path remains unchanged",
+  "seed": 123003,
+  "source": "new independent worlds, no source bank rewritten"
+}
