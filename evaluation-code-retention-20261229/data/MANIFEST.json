@@ -1,0 +1,25 @@
+{
+  "answer_span": "UTF-8 bytes of text, zero-based and end-exclusive",
+  "checks": {
+    "cpp": 12200,
+    "python": 12200
+  },
+  "files": {
+    "held.jsonl.gz": "9da287222eb61b7da21942e61842c8c0348816a95b64cf8464ced3733bd56371"
+  },
+  "groups": 20,
+  "license": "CC0-1.0",
+  "provenance": "Original task specifications and executable reference code",
+  "rows": 400,
+  "split": "held",
+  "topic_language_format": {
+    "cpp/en/completion": 50,
+    "cpp/en/instruction": 50,
+    "cpp/uk/completion": 50,
+    "cpp/uk/instruction": 50,
+    "python/en/completion": 50,
+    "python/en/instruction": 50,
+    "python/uk/completion": 50,
+    "python/uk/instruction": 50
+  }
+}

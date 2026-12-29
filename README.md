@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Held C++ and Python answer retention · 29 December 2026
+
+[Code retention panel](evaluation-code-retention-20261229/README.md) provides
+400 original held functions grouped into 20 families with exact answer spans.
+
 ## Shortage risk and severity · 29 December 2026
 
 [Paired shortage evaluation](reasoning-shortfall-risk-20261229/README.md)
