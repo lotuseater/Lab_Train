@@ -59,3 +59,6 @@ W72_IDENTITY_TOKENIZER=/path/to/pinned/tokenizer.json \
 python -B reasoning-formal-curve-20261225/w72-identity-twins/context.py \
   --tokenizer /path/to/pinned/tokenizer.json --template /path/to/pinned/chat-template.jinja
 ```
+
+[Stage B2 export](b2/README.md) folds roster context into the first mention
+and supplies native sentence offsets and focal pointer targets for all arms.

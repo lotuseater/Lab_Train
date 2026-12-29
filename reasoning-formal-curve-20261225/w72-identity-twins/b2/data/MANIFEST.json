@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "distinct_person": 513,
+    "qualified_role": 513,
+    "same_name_alias": 513,
+    "unresolved_role": 513
+  },
+  "files": {
+    "b2-held-resolved.jsonl.gz": {
+      "rows": 1539,
+      "sha256": "e762d2415dc4deb420eef948f44836cca6362ed03173bfb1e2531f0faa87f91e"
+    },
+    "b2-held-unresolved.jsonl.gz": {
+      "rows": 513,
+      "sha256": "dc587dc6bc773e6c3d67da6d1c77c574761a1c160675e78190241210a5ce7ba4"
+    },
+    "held-input.jsonl.gz": {
+      "rows": 2052,
+      "sha256": "829b7790ddb777c3d40d612eede9edeae81649321e0e1fcd40d420b3310d2d2a"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 2052,
+      "sha256": "b9f0ca9021452738418e35c57794342a336d0ee03fa6a8c3c807d5e7c7017366"
+    }
+  },
+  "language": "en",
+  "license": "CC0-1.0",
+  "provenance": {
+    "alias-held-control.jsonl.gz": "27b3fa7c7bf1c6fc91f8dcc89694c5dcf17b604b70e30b8452a3797563a46c20",
+    "held-input.jsonl.gz": "78690c0ebe7e9edf99c46c6b779094d7597cacfa76d2144d7de2dabf213419e9",
+    "held-key.jsonl.gz": "ea548aed2655a7e2dd7af9d24e782012eb41cbf187cbd90629c751c9f4bdaed8"
+  },
+  "split": "held_only",
+  "worlds": 513
+}
