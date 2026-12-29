@@ -108,3 +108,8 @@ Second version, 28 December, after an independent read (the values agent read al
 Made by the Lab's C++ builder, which first rebuilt `w24g-o4` byte for byte:
 
 `build_formal_wordings_bank --bank reasoning-formal-20261222/data --wordings wordings.json --extra reasoning-formal-curve-20261225/w24g-f/extra-en.json --other reasoning-formal-curve-20261225/gluesol-held-en.json --out w24g-f --taught 24 --held 6 --seed 0 --digits 1000 --held-all 1 --review REVIEW.md`
+
+## w72m matched minimal-pair intervention
+
+[w72m](w72m/README.md) applies the realized w12m minimal-pair dose to the same
+w72 training statement positions, with the fourth-writer split kept fixed.
