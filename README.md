@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Partial allocation and attainable bounds · 29 December 2026
+
+[Paired allocation-bounds evaluation](reasoning-allocation-bounds-20261229/README.md)
+tests exact bounds, threshold judgments and witnesses in 72 bilingual worlds.
+
 ## Comparing rates under a common mix · 29 December 2026
 
 [Paired weighted-rate evaluation](reasoning-weighted-rates-20261229/README.md)
