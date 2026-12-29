@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Conditional probability under a stopping rule · 29 December 2026
+
+[Paired stopping-rule evaluation](reasoning-stopping-rules-20261229/README.md)
+tests first-match probabilities with and without conditioning in 108 bilingual worlds.
+
 ## Recovering integer batch sizes · 29 December 2026
 
 [Inverse mixture candidate](reasoning-inverse-mixtures-20261229/README.md)
