@@ -80,3 +80,45 @@ reproduce the catalog layout. The shared pinned input is
 `qualify.py --dev` emits the native dev fixtures and checks chat length.
 [Catalog SHA-256 pins](data/CATALOG.json) ·
 [Dev qualification](data/CATALOG-QUALIFICATION.json)
+
+## Fixed-answer probability readout
+
+BOARD 10365 and 10375 call for a text-route measurement alongside the
+existing typed specialist readout. `fixed_answers.py` takes already
+computed, whole-string teacher-forced log probabilities. It uses the
+unchanged #332 held key and exposes the input SHA and eleven canonical
+candidate strings through its `candidates` command. Feed only the
+held input and the candidate strings to inference.
+
+Each input line contains the held `id` and a `log_scores` object
+whose keys are exactly the eleven strings, from `0 percent` to
+`100 percent`. Values are the sum of conditional log probabilities
+across the whole answer. Use null only for true zero mass.
+Score all strings from the same prompt and answer boundary. Choose
+one fixed end-of-answer policy and pass it as `--completion-boundary`.
+Use `eos` if the EOS token is included in every score and `none` if
+the score ends at the last answer token. A baseline file must use
+the same policy and tokenization convention. Supply sums without
+length normalization.
+
+The report gives the mean absolute error between the normalized
+expectation and the **unrounded** oracle probability, in percentage
+points. It gives the rounded gold answer's own error as a reference,
+and separately reports rounded argmax accuracy and the share of wrong
+argmax decisions one 10-point bin away. Ties are counted and resolved
+toward the lower value. Missing rows are visible. Baseline differences
+are restricted to matched IDs, with coverage reported. Metrics are
+available overall, by family and by depth. `--include-rows` adds the
+expectation, target and eleven normalized probabilities for each
+scored row. Normalization is conditional on the fixed candidate list.
+
+```sh
+python -B fixed_answers.py candidates
+python -B fixed_answers.py score --completion-boundary eos \
+  --predictions text-route.jsonl --baseline parent-route.jsonl --include-rows
+python -B -m unittest -v
+```
+
+These commands score supplied files without loading a model. The
+raw free-answer panel and the specialist probability head remain
+separate measurements.
