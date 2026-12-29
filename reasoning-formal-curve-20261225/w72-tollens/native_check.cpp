@@ -17,7 +17,7 @@ int main(int argc, char** argv) {
         std::istringstream in(line);
         std::string id, formal, expected, prompt;
         std::size_t question_end, count;
-        if (!(in >> id >> std::quoted(formal) >> expected >> std::quoted(prompt)
+        if (!(in >> id >> std::quoted(formal) >> std::quoted(expected) >> std::quoted(prompt)
                  >> question_end >> count)) return 2;
         std::ranges::replace(prompt, '\t', '\n');
         std::vector<std::size_t> ends(count);

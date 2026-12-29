@@ -1,0 +1,107 @@
+{
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+    },
+    "digits.jsonl.gz": {
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+    },
+    "held_all.jsonl.gz": {
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+    },
+    "long.jsonl.gz": {
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    "long2-input.jsonl.gz": {
+      "rows": 378,
+      "sha256": "d629341ac3b4cb4868a457e01f1516959997093d53c9232c238572d0b8229fdf"
+    },
+    "long2-uk-input.jsonl.gz": {
+      "rows": 378,
+      "sha256": "8f20811594c004bd1e56b57d1126a6611bf70e1c6ec022ed036ab32745fb7b42"
+    },
+    "long2-uk-key.jsonl.gz": {
+      "rows": 378,
+      "sha256": "addce41d3de2cc5ea1980bab129b19e7be60e6af5684ce9717ac4fcb52d10717"
+    },
+    "long2.jsonl.gz": {
+      "rows": 378,
+      "sha256": "dc4070e233ee0525e789b88ee5f3955d7f770df3fdb2a69da92fc2b2dea74e36"
+    },
+    "other.jsonl.gz": {
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+    },
+    "shown.jsonl.gz": {
+      "rows": 8,
+      "sha256": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6"
+    },
+    "train-long.jsonl.gz": {
+      "rows": 5000,
+      "sha256": "6dca9036405ba13a9fa70bad1f61d318ad5289c4e5d8afbaf4391579582cd205"
+    },
+    "train.jsonl.gz": {
+      "rows": 20000,
+      "sha256": "8cfb2e9c00a7224557d59e5e9d1039853d32f717a35c964d26dad618a5c94200"
+    },
+    "words.jsonl.gz": {
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+    }
+  },
+  "fresh_statements": {
+    "ahead/11": 833,
+    "ahead/9": 834,
+    "counts/11": 278,
+    "counts/12": 278,
+    "counts/13": 278,
+    "counts/14": 278,
+    "counts/15": 277,
+    "counts/16": 277,
+    "logic/15": 556,
+    "logic/16": 556,
+    "logic/17": 555
+  },
+  "license": "CC0-1.0",
+  "long2_statements": {
+    "ahead/13": 126,
+    "counts/18": 18,
+    "counts/19": 18,
+    "counts/20": 18,
+    "counts/21": 18,
+    "counts/22": 18,
+    "counts/23": 18,
+    "counts/24": 18,
+    "logic/18": 26,
+    "logic/19": 25,
+    "logic/20": 25,
+    "logic/21": 25,
+    "logic/22": 25
+  },
+  "long2_worlds": 378,
+  "original_subject_rows": {
+    "ahead": 6667,
+    "counts": 6666,
+    "logic": 6667
+  },
+  "replacement_rows": {
+    "ahead": 1667,
+    "counts": 1666,
+    "logic": 1667
+  },
+  "source_pins": {
+    "dev": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+    "digits": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+    "held_all": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+    "long": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+    "other": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+    "shown": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6",
+    "train": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
+    "words": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+  },
+  "writer": "OpenAI GPT-6 Codex"
+}
