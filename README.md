@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Conditional probability under incomplete overlap records · 29 December 2026
+
+[Paired overlap identification](reasoning-overlap-identification-20261229/README.md)
+tests exact conditional probability bounds and finite-table independence in 72 bilingual worlds.
+
 ## Linking people to assignments · 29 December 2026
 
 [Paired assignment-handoff development panel](ordinary-language-assignment-handoff-20261229/README.md)
