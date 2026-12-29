@@ -1,0 +1,22 @@
+{
+  "directions": {
+    "0": 192,
+    "1": 192,
+    "2": 192
+  },
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 576,
+      "sha256": "5f4e47c13414d3a22a11d6fcfe8d813f272be340a0add403a291001ef36db734"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 576,
+      "sha256": "41b33fb3966adb7afa419fb85857aa49e868d935bcc9408973e6886b549b7ae0"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 10126,
+  "source": "Original binary shared-effect scenarios",
+  "split": "held",
+  "worlds": 72
+}
