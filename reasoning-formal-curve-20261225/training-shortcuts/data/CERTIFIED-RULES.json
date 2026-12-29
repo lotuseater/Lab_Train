@@ -1,0 +1,1868 @@
+{
+  "files": {
+    "balanced-contrast-groups.jsonl.gz": {
+      "rows": 12767,
+      "sha256": "ff2b472cb03c0f10cf0548b02535b93e9ea76708bfcfa04fa3318cde3008801c"
+    },
+    "mandatory-rule-ledger.jsonl.gz": {
+      "rows": 32362,
+      "sha256": "26343a9d7e2bd3cb4456555bca1aeccd0210b64008d74105252c88d84ca297ab"
+    }
+  },
+  "held_path_pairs_by_mandatory_rules": {
+    "1": 65,
+    "2": 17,
+    "3": 11,
+    "4": 3,
+    "5": 1
+  },
+  "input_pins": {
+    "deep": {
+      "confirmation": [
+        "cd1112a09cea8278129099311f32febf9e099cedab9e788df144e6a096ac7f86",
+        "71d5fd7d32fc7454d81b2fdcee9425f8a9b0359fb42381684ce6f3e104a9a622"
+      ],
+      "pilot": [
+        "3881cfa66900467114c5f008b2dedb2c3f20ac8149055cc21c86814aa25f9b09",
+        "400bb19aff0b9a5537bc07e7edfa96c620eef5003611bdfe12fecf3fd030bbb0"
+      ]
+    },
+    "feature_twins": "6978e8749a2699caaea8318b0df8258336d620bfde61ad9a886de8230468ac2c",
+    "screened_manifest": "7076f6fe6d1a5f513b039cf5491a65efb3fdde4ccb4d379426aa9e8839854873",
+    "tollens_held": {
+      "held-key.jsonl.gz": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+      "path-control-key.jsonl.gz": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "train": "4a41635a5fe7d6ee322ea6baf9ff50075a972f3226c7ff2e20ce9a4ed5d5c48f",
+    "w72": {
+      "held_all": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+      "train": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd"
+    }
+  },
+  "sources": {
+    "deep/confirmation": {
+      "aligned": {
+        "certified": 400,
+        "exact_agreement": 800,
+        "rows": 800
+      },
+      "certified_bins": {
+        "2": {
+          "label_counts": {
+            "false": 129,
+            "true": 124,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5098814229249012,
+            "true": 0.4901185770750988,
+            "unknown": 0.0
+          },
+          "rows": 253
+        },
+        "3": {
+          "label_counts": {
+            "false": 35,
+            "true": 28,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5555555555555556,
+            "true": 0.4444444444444444,
+            "unknown": 0.0
+          },
+          "rows": 63
+        },
+        "4": {
+          "label_counts": {
+            "false": 28,
+            "true": 33,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.45901639344262296,
+            "true": 0.5409836065573771,
+            "unknown": 0.0
+          },
+          "rows": 61
+        },
+        "5": {
+          "label_counts": {
+            "false": 5,
+            "true": 10,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.3333333333333333,
+            "true": 0.6666666666666666,
+            "unknown": 0.0
+          },
+          "rows": 15
+        },
+        "6": {
+          "label_counts": {
+            "false": 2,
+            "true": 5,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.2857142857142857,
+            "true": 0.7142857142857143,
+            "unknown": 0.0
+          },
+          "rows": 7
+        },
+        "7": {
+          "label_counts": {
+            "false": 1,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 1
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 400
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 400
+        }
+      },
+      "paired_bins": {
+        "2/false-vs-unknown": {
+          "false": 129,
+          "pairs": 129,
+          "unique_worlds": 129,
+          "unknown": 129
+        },
+        "2/true-vs-unknown": {
+          "pairs": 124,
+          "true": 124,
+          "unique_worlds": 124,
+          "unknown": 124
+        },
+        "3/false-vs-unknown": {
+          "false": 35,
+          "pairs": 35,
+          "unique_worlds": 35,
+          "unknown": 35
+        },
+        "3/true-vs-unknown": {
+          "pairs": 28,
+          "true": 28,
+          "unique_worlds": 28,
+          "unknown": 28
+        },
+        "4/false-vs-unknown": {
+          "false": 28,
+          "pairs": 28,
+          "unique_worlds": 28,
+          "unknown": 28
+        },
+        "4/true-vs-unknown": {
+          "pairs": 33,
+          "true": 33,
+          "unique_worlds": 33,
+          "unknown": 33
+        },
+        "5/false-vs-unknown": {
+          "false": 5,
+          "pairs": 5,
+          "unique_worlds": 5,
+          "unknown": 5
+        },
+        "5/true-vs-unknown": {
+          "pairs": 10,
+          "true": 10,
+          "unique_worlds": 10,
+          "unknown": 10
+        },
+        "6/false-vs-unknown": {
+          "false": 2,
+          "pairs": 2,
+          "unique_worlds": 2,
+          "unknown": 2
+        },
+        "6/true-vs-unknown": {
+          "pairs": 5,
+          "true": 5,
+          "unique_worlds": 5,
+          "unknown": 5
+        },
+        "7/false-vs-unknown": {
+          "false": 1,
+          "pairs": 1,
+          "unique_worlds": 1,
+          "unknown": 1
+        }
+      },
+      "stated_depth": {
+        "4": {
+          "certified": 200,
+          "label_counts": {
+            "false": 100,
+            "true": 100,
+            "unknown": 200
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.51,
+          "mean_mandatory_over_stated": 0.6275,
+          "rows": 400
+        },
+        "5": {
+          "certified": 200,
+          "label_counts": {
+            "false": 100,
+            "true": 100,
+            "unknown": 200
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.805,
+          "mean_mandatory_over_stated": 0.561,
+          "rows": 400
+        }
+      }
+    },
+    "deep/pilot": {
+      "aligned": {
+        "certified": 48,
+        "exact_agreement": 96,
+        "rows": 96
+      },
+      "certified_bins": {
+        "2": {
+          "label_counts": {
+            "false": 19,
+            "true": 12,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.6129032258064516,
+            "true": 0.3870967741935484,
+            "unknown": 0.0
+          },
+          "rows": 31
+        },
+        "3": {
+          "label_counts": {
+            "false": 3,
+            "true": 5,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.375,
+            "true": 0.625,
+            "unknown": 0.0
+          },
+          "rows": 8
+        },
+        "4": {
+          "label_counts": {
+            "false": 2,
+            "true": 5,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.2857142857142857,
+            "true": 0.7142857142857143,
+            "unknown": 0.0
+          },
+          "rows": 7
+        },
+        "5": {
+          "label_counts": {
+            "false": 0,
+            "true": 2,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 1.0,
+            "unknown": 0.0
+          },
+          "rows": 2
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 48
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 48
+        }
+      },
+      "paired_bins": {
+        "2/false-vs-unknown": {
+          "false": 19,
+          "pairs": 19,
+          "unique_worlds": 19,
+          "unknown": 19
+        },
+        "2/true-vs-unknown": {
+          "pairs": 12,
+          "true": 12,
+          "unique_worlds": 12,
+          "unknown": 12
+        },
+        "3/false-vs-unknown": {
+          "false": 3,
+          "pairs": 3,
+          "unique_worlds": 3,
+          "unknown": 3
+        },
+        "3/true-vs-unknown": {
+          "pairs": 5,
+          "true": 5,
+          "unique_worlds": 5,
+          "unknown": 5
+        },
+        "4/false-vs-unknown": {
+          "false": 2,
+          "pairs": 2,
+          "unique_worlds": 2,
+          "unknown": 2
+        },
+        "4/true-vs-unknown": {
+          "pairs": 5,
+          "true": 5,
+          "unique_worlds": 5,
+          "unknown": 5
+        },
+        "5/true-vs-unknown": {
+          "pairs": 2,
+          "true": 2,
+          "unique_worlds": 2,
+          "unknown": 2
+        }
+      },
+      "stated_depth": {
+        "4": {
+          "certified": 24,
+          "label_counts": {
+            "false": 12,
+            "true": 12,
+            "unknown": 24
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.4583333333333335,
+          "mean_mandatory_over_stated": 0.6145833333333334,
+          "rows": 48
+        },
+        "5": {
+          "certified": 24,
+          "label_counts": {
+            "false": 12,
+            "true": 12,
+            "unknown": 24
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.7083333333333335,
+          "mean_mandatory_over_stated": 0.5416666666666666,
+          "rows": 48
+        }
+      }
+    },
+    "feature-twins/train": {
+      "aligned": {
+        "certified": 240,
+        "exact_agreement": 480,
+        "rows": 480
+      },
+      "certified_bins": {
+        "1": {
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.5,
+            "unknown": 0.0
+          },
+          "rows": 48
+        },
+        "2": {
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.5,
+            "unknown": 0.0
+          },
+          "rows": 48
+        },
+        "3": {
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.5,
+            "unknown": 0.0
+          },
+          "rows": 48
+        },
+        "4": {
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.5,
+            "unknown": 0.0
+          },
+          "rows": 48
+        },
+        "5": {
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.5,
+            "unknown": 0.0
+          },
+          "rows": 48
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 240
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 240
+        }
+      },
+      "paired_bins": {
+        "1/false-vs-unknown": {
+          "false": 24,
+          "pairs": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "1/true-vs-unknown": {
+          "pairs": 24,
+          "true": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "2/false-vs-unknown": {
+          "false": 24,
+          "pairs": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "2/true-vs-unknown": {
+          "pairs": 24,
+          "true": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "3/false-vs-unknown": {
+          "false": 24,
+          "pairs": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "3/true-vs-unknown": {
+          "pairs": 24,
+          "true": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "4/false-vs-unknown": {
+          "false": 24,
+          "pairs": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "4/true-vs-unknown": {
+          "pairs": 24,
+          "true": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "5/false-vs-unknown": {
+          "false": 24,
+          "pairs": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "5/true-vs-unknown": {
+          "pairs": 24,
+          "true": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        }
+      },
+      "stated_depth": {
+        "1": {
+          "certified": 48,
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 48
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 1.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 96
+        },
+        "2": {
+          "certified": 48,
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 48
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 96
+        },
+        "3": {
+          "certified": 48,
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 48
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 3.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 96
+        },
+        "4": {
+          "certified": 48,
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 48
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 4.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 96
+        },
+        "5": {
+          "certified": 48,
+          "label_counts": {
+            "false": 24,
+            "true": 24,
+            "unknown": 48
+          },
+          "label_shares": {
+            "false": 0.25,
+            "true": 0.25,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 5.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 96
+        }
+      }
+    },
+    "screened/logic-depth-1": {
+      "aligned": {
+        "certified": 4675,
+        "exact_agreement": 9350,
+        "rows": 9350
+      },
+      "certified_bins": {
+        "1": {
+          "label_counts": {
+            "false": 4675,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 4675
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 4675
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 4675
+        }
+      },
+      "paired_bins": {
+        "1/false-vs-unknown": {
+          "false": 4675,
+          "pairs": 4675,
+          "unique_worlds": 2252,
+          "unknown": 4675
+        }
+      },
+      "stated_depth": {
+        "1": {
+          "certified": 4675,
+          "label_counts": {
+            "false": 4675,
+            "true": 0,
+            "unknown": 4675
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 1.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 9350
+        }
+      }
+    },
+    "screened/logic-depth-2": {
+      "aligned": {
+        "certified": 802,
+        "exact_agreement": 1604,
+        "rows": 1604
+      },
+      "certified_bins": {
+        "2": {
+          "label_counts": {
+            "false": 802,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 802
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 802
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 802
+        }
+      },
+      "paired_bins": {
+        "2/false-vs-unknown": {
+          "false": 802,
+          "pairs": 802,
+          "unique_worlds": 799,
+          "unknown": 802
+        }
+      },
+      "stated_depth": {
+        "2": {
+          "certified": 802,
+          "label_counts": {
+            "false": 802,
+            "true": 0,
+            "unknown": 802
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 1604
+        }
+      }
+    },
+    "screened/logic-depth-3": {
+      "aligned": {
+        "certified": 305,
+        "exact_agreement": 610,
+        "rows": 610
+      },
+      "certified_bins": {
+        "3": {
+          "label_counts": {
+            "false": 305,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 305
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 305
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 305
+        }
+      },
+      "paired_bins": {
+        "3/false-vs-unknown": {
+          "false": 305,
+          "pairs": 305,
+          "unique_worlds": 305,
+          "unknown": 305
+        }
+      },
+      "stated_depth": {
+        "3": {
+          "certified": 305,
+          "label_counts": {
+            "false": 305,
+            "true": 0,
+            "unknown": 305
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 3.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 610
+        }
+      }
+    },
+    "screened/logic-depth-4": {
+      "aligned": {
+        "certified": 73,
+        "exact_agreement": 146,
+        "rows": 146
+      },
+      "certified_bins": {
+        "4": {
+          "label_counts": {
+            "false": 73,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 73
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 73
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 73
+        }
+      },
+      "paired_bins": {
+        "4/false-vs-unknown": {
+          "false": 73,
+          "pairs": 73,
+          "unique_worlds": 73,
+          "unknown": 73
+        }
+      },
+      "stated_depth": {
+        "4": {
+          "certified": 73,
+          "label_counts": {
+            "false": 73,
+            "true": 0,
+            "unknown": 73
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 4.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 146
+        }
+      }
+    },
+    "screened/logic-depth-5": {
+      "aligned": {
+        "certified": 16,
+        "exact_agreement": 32,
+        "rows": 32
+      },
+      "certified_bins": {
+        "5": {
+          "label_counts": {
+            "false": 16,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 16
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 16
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 16
+        }
+      },
+      "paired_bins": {
+        "5/false-vs-unknown": {
+          "false": 16,
+          "pairs": 16,
+          "unique_worlds": 16,
+          "unknown": 16
+        }
+      },
+      "stated_depth": {
+        "5": {
+          "certified": 16,
+          "label_counts": {
+            "false": 16,
+            "true": 0,
+            "unknown": 16
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 5.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 32
+        }
+      }
+    },
+    "tollens/held": {
+      "aligned": {
+        "certified": 240,
+        "exact_agreement": 480,
+        "rows": 480
+      },
+      "certified_bins": {
+        "1": {
+          "label_counts": {
+            "false": 166,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 166
+        },
+        "2": {
+          "label_counts": {
+            "false": 41,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 41
+        },
+        "3": {
+          "label_counts": {
+            "false": 24,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 24
+        },
+        "4": {
+          "label_counts": {
+            "false": 7,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 7
+        },
+        "5": {
+          "label_counts": {
+            "false": 2,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 2
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 240
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 240
+        }
+      },
+      "paired_bins": {
+        "1/false-vs-unknown": {
+          "false": 166,
+          "pairs": 166,
+          "unique_worlds": 78,
+          "unknown": 166
+        },
+        "2/false-vs-unknown": {
+          "false": 41,
+          "pairs": 41,
+          "unique_worlds": 40,
+          "unknown": 41
+        },
+        "3/false-vs-unknown": {
+          "false": 24,
+          "pairs": 24,
+          "unique_worlds": 24,
+          "unknown": 24
+        },
+        "4/false-vs-unknown": {
+          "false": 7,
+          "pairs": 7,
+          "unique_worlds": 7,
+          "unknown": 7
+        },
+        "5/false-vs-unknown": {
+          "false": 2,
+          "pairs": 2,
+          "unique_worlds": 2,
+          "unknown": 2
+        }
+      },
+      "stated_depth": {
+        "1": {
+          "certified": 166,
+          "label_counts": {
+            "false": 166,
+            "true": 0,
+            "unknown": 166
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 1.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 332
+        },
+        "2": {
+          "certified": 41,
+          "label_counts": {
+            "false": 41,
+            "true": 0,
+            "unknown": 41
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 82
+        },
+        "3": {
+          "certified": 24,
+          "label_counts": {
+            "false": 24,
+            "true": 0,
+            "unknown": 24
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 3.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 48
+        },
+        "4": {
+          "certified": 7,
+          "label_counts": {
+            "false": 7,
+            "true": 0,
+            "unknown": 7
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 4.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 14
+        },
+        "5": {
+          "certified": 2,
+          "label_counts": {
+            "false": 2,
+            "true": 0,
+            "unknown": 2
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 5.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 4
+        }
+      }
+    },
+    "tollens/path-control": {
+      "aligned": {
+        "certified": 0,
+        "exact_agreement": 97,
+        "rows": 97
+      },
+      "certified_bins": {
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 97
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 97
+        }
+      },
+      "paired_bins": {},
+      "stated_depth": {
+        "1": {
+          "certified": 0,
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 65
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "mean_mandatory": null,
+          "mean_mandatory_over_stated": null,
+          "rows": 65
+        },
+        "2": {
+          "certified": 0,
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 17
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "mean_mandatory": null,
+          "mean_mandatory_over_stated": null,
+          "rows": 17
+        },
+        "3": {
+          "certified": 0,
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 11
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "mean_mandatory": null,
+          "mean_mandatory_over_stated": null,
+          "rows": 11
+        },
+        "4": {
+          "certified": 0,
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 3
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "mean_mandatory": null,
+          "mean_mandatory_over_stated": null,
+          "rows": 3
+        },
+        "5": {
+          "certified": 0,
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "mean_mandatory": null,
+          "mean_mandatory_over_stated": null,
+          "rows": 1
+        }
+      }
+    },
+    "tollens/train": {
+      "aligned": {
+        "certified": 5871,
+        "exact_agreement": 11742,
+        "rows": 11742
+      },
+      "certified_bins": {
+        "1": {
+          "label_counts": {
+            "false": 4675,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 4675
+        },
+        "2": {
+          "label_counts": {
+            "false": 802,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 802
+        },
+        "3": {
+          "label_counts": {
+            "false": 305,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 305
+        },
+        "4": {
+          "label_counts": {
+            "false": 73,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 73
+        },
+        "5": {
+          "label_counts": {
+            "false": 16,
+            "true": 0,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 1.0,
+            "true": 0.0,
+            "unknown": 0.0
+          },
+          "rows": 16
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 5871
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 5871
+        }
+      },
+      "paired_bins": {
+        "1/false-vs-unknown": {
+          "false": 4675,
+          "pairs": 4675,
+          "unique_worlds": 2252,
+          "unknown": 4675
+        },
+        "2/false-vs-unknown": {
+          "false": 802,
+          "pairs": 802,
+          "unique_worlds": 799,
+          "unknown": 802
+        },
+        "3/false-vs-unknown": {
+          "false": 305,
+          "pairs": 305,
+          "unique_worlds": 305,
+          "unknown": 305
+        },
+        "4/false-vs-unknown": {
+          "false": 73,
+          "pairs": 73,
+          "unique_worlds": 73,
+          "unknown": 73
+        },
+        "5/false-vs-unknown": {
+          "false": 16,
+          "pairs": 16,
+          "unique_worlds": 16,
+          "unknown": 16
+        }
+      },
+      "stated_depth": {
+        "1": {
+          "certified": 4675,
+          "label_counts": {
+            "false": 4675,
+            "true": 0,
+            "unknown": 4675
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 1.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 9350
+        },
+        "2": {
+          "certified": 802,
+          "label_counts": {
+            "false": 802,
+            "true": 0,
+            "unknown": 802
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 2.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 1604
+        },
+        "3": {
+          "certified": 305,
+          "label_counts": {
+            "false": 305,
+            "true": 0,
+            "unknown": 305
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 3.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 610
+        },
+        "4": {
+          "certified": 73,
+          "label_counts": {
+            "false": 73,
+            "true": 0,
+            "unknown": 73
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 4.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 146
+        },
+        "5": {
+          "certified": 16,
+          "label_counts": {
+            "false": 16,
+            "true": 0,
+            "unknown": 16
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.0,
+            "unknown": 0.5
+          },
+          "mean_mandatory": 5.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 32
+        }
+      }
+    },
+    "w72/held_all": {
+      "aligned": {
+        "certified": 180,
+        "exact_agreement": 258,
+        "rows": 258
+      },
+      "certified_bins": {
+        "1": {
+          "label_counts": {
+            "false": 16,
+            "true": 17,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.48484848484848486,
+            "true": 0.5151515151515151,
+            "unknown": 0.0
+          },
+          "rows": 33
+        },
+        "2": {
+          "label_counts": {
+            "false": 11,
+            "true": 15,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.4230769230769231,
+            "true": 0.5769230769230769,
+            "unknown": 0.0
+          },
+          "rows": 26
+        },
+        "3": {
+          "label_counts": {
+            "false": 12,
+            "true": 14,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.46153846153846156,
+            "true": 0.5384615384615384,
+            "unknown": 0.0
+          },
+          "rows": 26
+        },
+        "4": {
+          "label_counts": {
+            "false": 12,
+            "true": 6,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.6666666666666666,
+            "true": 0.3333333333333333,
+            "unknown": 0.0
+          },
+          "rows": 18
+        },
+        "5": {
+          "label_counts": {
+            "false": 6,
+            "true": 8,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.42857142857142855,
+            "true": 0.5714285714285714,
+            "unknown": 0.0
+          },
+          "rows": 14
+        },
+        "6": {
+          "label_counts": {
+            "false": 12,
+            "true": 12,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5,
+            "true": 0.5,
+            "unknown": 0.0
+          },
+          "rows": 24
+        },
+        "7": {
+          "label_counts": {
+            "false": 10,
+            "true": 12,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.45454545454545453,
+            "true": 0.5454545454545454,
+            "unknown": 0.0
+          },
+          "rows": 22
+        },
+        "8": {
+          "label_counts": {
+            "false": 8,
+            "true": 9,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.47058823529411764,
+            "true": 0.5294117647058824,
+            "unknown": 0.0
+          },
+          "rows": 17
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 78
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 78
+        }
+      },
+      "paired_bins": {},
+      "stated_depth": {
+        "1": {
+          "certified": 33,
+          "label_counts": {
+            "false": 16,
+            "true": 17,
+            "unknown": 27
+          },
+          "label_shares": {
+            "false": 0.26666666666666666,
+            "true": 0.2833333333333333,
+            "unknown": 0.45
+          },
+          "mean_mandatory": 1.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 60
+        },
+        "2": {
+          "certified": 26,
+          "label_counts": {
+            "false": 11,
+            "true": 15,
+            "unknown": 15
+          },
+          "label_shares": {
+            "false": 0.2682926829268293,
+            "true": 0.36585365853658536,
+            "unknown": 0.36585365853658536
+          },
+          "mean_mandatory": 2.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 41
+        },
+        "3": {
+          "certified": 26,
+          "label_counts": {
+            "false": 12,
+            "true": 14,
+            "unknown": 13
+          },
+          "label_shares": {
+            "false": 0.3076923076923077,
+            "true": 0.358974358974359,
+            "unknown": 0.3333333333333333
+          },
+          "mean_mandatory": 3.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 39
+        },
+        "4": {
+          "certified": 18,
+          "label_counts": {
+            "false": 12,
+            "true": 6,
+            "unknown": 11
+          },
+          "label_shares": {
+            "false": 0.41379310344827586,
+            "true": 0.20689655172413793,
+            "unknown": 0.3793103448275862
+          },
+          "mean_mandatory": 4.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 29
+        },
+        "5": {
+          "certified": 14,
+          "label_counts": {
+            "false": 6,
+            "true": 8,
+            "unknown": 8
+          },
+          "label_shares": {
+            "false": 0.2727272727272727,
+            "true": 0.36363636363636365,
+            "unknown": 0.36363636363636365
+          },
+          "mean_mandatory": 5.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 22
+        },
+        "6": {
+          "certified": 24,
+          "label_counts": {
+            "false": 12,
+            "true": 12,
+            "unknown": 1
+          },
+          "label_shares": {
+            "false": 0.48,
+            "true": 0.48,
+            "unknown": 0.04
+          },
+          "mean_mandatory": 6.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 25
+        },
+        "7": {
+          "certified": 22,
+          "label_counts": {
+            "false": 10,
+            "true": 12,
+            "unknown": 3
+          },
+          "label_shares": {
+            "false": 0.4,
+            "true": 0.48,
+            "unknown": 0.12
+          },
+          "mean_mandatory": 7.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 25
+        },
+        "8": {
+          "certified": 17,
+          "label_counts": {
+            "false": 8,
+            "true": 9,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.47058823529411764,
+            "true": 0.5294117647058824,
+            "unknown": 0.0
+          },
+          "mean_mandatory": 8.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 17
+        }
+      }
+    },
+    "w72/train": {
+      "aligned": {
+        "certified": 4415,
+        "exact_agreement": 6667,
+        "rows": 6667
+      },
+      "certified_bins": {
+        "1": {
+          "label_counts": {
+            "false": 427,
+            "true": 459,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.481941309255079,
+            "true": 0.518058690744921,
+            "unknown": 0.0
+          },
+          "rows": 886
+        },
+        "2": {
+          "label_counts": {
+            "false": 474,
+            "true": 459,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5080385852090032,
+            "true": 0.4919614147909968,
+            "unknown": 0.0
+          },
+          "rows": 933
+        },
+        "3": {
+          "label_counts": {
+            "false": 454,
+            "true": 415,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.522439585730725,
+            "true": 0.47756041426927504,
+            "unknown": 0.0
+          },
+          "rows": 869
+        },
+        "4": {
+          "label_counts": {
+            "false": 432,
+            "true": 399,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.51985559566787,
+            "true": 0.48014440433212996,
+            "unknown": 0.0
+          },
+          "rows": 831
+        },
+        "5": {
+          "label_counts": {
+            "false": 450,
+            "true": 446,
+            "unknown": 0
+          },
+          "label_shares": {
+            "false": 0.5022321428571429,
+            "true": 0.49776785714285715,
+            "unknown": 0.0
+          },
+          "rows": 896
+        },
+        "unknown": {
+          "label_counts": {
+            "false": 0,
+            "true": 0,
+            "unknown": 2252
+          },
+          "label_shares": {
+            "false": 0.0,
+            "true": 0.0,
+            "unknown": 1.0
+          },
+          "rows": 2252
+        }
+      },
+      "paired_bins": {},
+      "stated_depth": {
+        "1": {
+          "certified": 886,
+          "label_counts": {
+            "false": 427,
+            "true": 459,
+            "unknown": 1022
+          },
+          "label_shares": {
+            "false": 0.22379454926624737,
+            "true": 0.24056603773584906,
+            "unknown": 0.5356394129979035
+          },
+          "mean_mandatory": 1.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 1908
+        },
+        "2": {
+          "certified": 933,
+          "label_counts": {
+            "false": 474,
+            "true": 459,
+            "unknown": 556
+          },
+          "label_shares": {
+            "false": 0.3183344526527871,
+            "true": 0.3082605775688381,
+            "unknown": 0.37340496977837473
+          },
+          "mean_mandatory": 2.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 1489
+        },
+        "3": {
+          "certified": 869,
+          "label_counts": {
+            "false": 454,
+            "true": 415,
+            "unknown": 392
+          },
+          "label_shares": {
+            "false": 0.3600317208564631,
+            "true": 0.32910388580491673,
+            "unknown": 0.31086439333862015
+          },
+          "mean_mandatory": 3.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 1261
+        },
+        "4": {
+          "certified": 831,
+          "label_counts": {
+            "false": 432,
+            "true": 399,
+            "unknown": 198
+          },
+          "label_shares": {
+            "false": 0.4198250728862974,
+            "true": 0.3877551020408163,
+            "unknown": 0.1924198250728863
+          },
+          "mean_mandatory": 4.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 1029
+        },
+        "5": {
+          "certified": 896,
+          "label_counts": {
+            "false": 450,
+            "true": 446,
+            "unknown": 84
+          },
+          "label_shares": {
+            "false": 0.45918367346938777,
+            "true": 0.45510204081632655,
+            "unknown": 0.08571428571428572
+          },
+          "mean_mandatory": 5.0,
+          "mean_mandatory_over_stated": 1.0,
+          "rows": 980
+        }
+      }
+    }
+  }
+}
