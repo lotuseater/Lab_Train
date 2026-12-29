@@ -68,3 +68,6 @@ python -B "$folder/panel.py" score --key "$folder/data/held-key.jsonl.gz" \
 
 Predictions provide `id` and one full raw `answer`. Use
 `audit.py --help` to reproduce the lexical and context checks.
+
+[Held restoration extension](restoration/README.md) adds 48 independent
+worlds crossing restoration, distractor load and query position.

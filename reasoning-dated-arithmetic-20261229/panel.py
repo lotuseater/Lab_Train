@@ -206,7 +206,7 @@ TRAIN_LINE = re.compile(
     r"^(\w+) \[(\w+)\]: (\S+) ([RNXDB]) = (\d+|-) \((\w+|-)\); "
     r"(?:logged|опр\.) (\d+); (?:valid|чин\.) \[(\d+),(\d+)\)\.$")
 HELD_LINE = re.compile(r"^(\d+) \| (\w+) \| (\w+) \| \[(\d+),(\d+)\) \| "
-                       r"([RNXDB]): (\d+|-) \| (\S+) \| (\w+|-)\.$")
+                       r"([A-Z]\d*): (\d+|-) \| (\S+) \| (\w+|-)\.$")
 
 
 def visible_sql(prompt, split, lang, db):
@@ -232,7 +232,7 @@ def visible_sql(prompt, split, lang, db):
           select * from events where observed<=? and valid_from<=?
         ), current as (
           select *, row_number() over(partition by field order by observed desc) as rn
-          from eligible where op in ('put','replace','withdraw')
+          from eligible where op in ('put','replace','withdraw') and field in ('R','N','X','D','B')
         )
         select field, case when op='withdraw' or valid_end<=? then 0 else val end, id, op, valid_end
         from current where rn=1

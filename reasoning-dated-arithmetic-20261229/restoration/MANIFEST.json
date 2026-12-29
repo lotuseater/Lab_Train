@@ -1,0 +1,49 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 6912,
+      "sha256": "b251f3159b2dc6bb6fa3cd23d32468cb6585e3f2a385253abf883bb28877129d"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 6912,
+      "sha256": "57c413cdb9cbdffbca1bd22211c40a3f2f2d5cc5d6d21fa86e12b03ee81928ea"
+    }
+  },
+  "license": "CC0-1.0",
+  "provenance": "Fresh bilingual civil settings and journal histories",
+  "shortcuts": {
+    "all": {
+      "latest_answer": 3456,
+      "latest_support": 3456,
+      "never_restore_answer": 6048,
+      "resurrect_answer": 4320,
+      "rows": 6912
+    },
+    "restored": {
+      "latest_answer": 1728,
+      "latest_support": 1728,
+      "never_restore_answer": 2592,
+      "resurrect_answer": 2592,
+      "rows": 3456
+    },
+    "withdrawn": {
+      "latest_answer": 1728,
+      "latest_support": 1728,
+      "never_restore_answer": 3456,
+      "resurrect_answer": 1728,
+      "rows": 3456
+    }
+  },
+  "split": "held",
+  "total_rows": 6912,
+  "worlds": {
+    "independent": 24,
+    "reprint": 24,
+    "restored": 24,
+    "steps_2": 16,
+    "steps_3": 16,
+    "steps_4": 16,
+    "withdrawn": 24,
+    "worlds": 48
+  }
+}
