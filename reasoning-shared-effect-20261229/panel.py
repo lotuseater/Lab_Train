@@ -141,6 +141,20 @@ def build(out):
     (out / "MANIFEST.json").write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
 
 
+def shortcut_outputs(row):
+    prior_a, prior_b = row["priors"]
+    rates = row["table"] if row["effect"] else [UNITS - p for p in row["table"]]
+    off = (UNITS - prior_a) * rates[0] + prior_a * rates[2]
+    on = (UNITS - prior_a) * rates[1] + prior_a * rates[3]
+    marginal = Fraction(prior_b * on, prior_b * on + (UNITS - prior_b) * off)
+    outputs = {}
+    for name, probability in (("ignore_effect", Fraction(prior_b, UNITS)),
+                              ("ignore_cause_observation", marginal)):
+        value = f"{probability.numerator}/{probability.denominator}"
+        outputs[name] = (value, value, LABELS[row["language"]][2])
+    return outputs
+
+
 def score(keys, predictions):
     by_id = {r["id"]: r for r in keys}
     answers = {}
@@ -150,20 +164,40 @@ def score(keys, predictions):
             raise ValueError(f"invalid prediction: {ident}")
         answers[ident] = raw.strip().casefold().splitlines()
     fields, pairs, worlds = defaultdict(Counter), defaultdict(list), defaultdict(list)
+    shortcuts = defaultdict(lambda: defaultdict(Counter))
     for ident, row in by_id.items():
         labels = LABELS[row["language"]]
         expected_direction = labels[row["direction"]]
         lines = answers.get(ident, [])
         first, second, verdict = lines if len(lines) == 3 else ("", "", "")
+        verdict = verdict.removesuffix(".")
         flags = (first == row["probabilities"][0], second == row["probabilities"][1],
-                 verdict.removesuffix(".") == expected_direction)
+                 verdict == expected_direction)
         for cell in ("all", row["language"], row["family"], f"effect/{row['effect']}",
                      f"direction/{row['direction']}"):
             fields[cell].update(rows=1, first=flags[0], second=flags[1], direction=flags[2],
                                 full=all(flags), missing=ident not in answers)
+        # A shortcut can coincide with the gold answer. Count erroneous
+        # matches separately and keep all submitted replies in the denominator.
+        for name, (floor_first, floor_second, floor_verdict) in shortcut_outputs(row).items():
+            both = first == floor_first and second == floor_second
+            full_match = both and verdict == floor_verdict
+            for cell in ("all", LABELS["en"][row["direction"]]):
+                shortcuts[cell][name].update(
+                    rows=1, submitted=ident in answers, three_lines=len(lines) == 3,
+                    fraction_pair_matches=both, full_matches=full_match,
+                    incorrect_full_matches=full_match and not all(flags),
+                )
         pairs[row["world_id"], row["language"], row["effect"]].append(all(flags))
         worlds[row["world_id"]].append(all(flags))
-    return dict(fields=fields, pairs=dict(total=len(pairs), complete=sum(len(p) == 2 and all(p) for p in pairs.values())),
+    matches = {
+        cell: {name: dict(counts, full_match_share=(
+            counts["full_matches"] / counts["submitted"] if counts["submitted"] else None))
+            for name, counts in by_name.items()}
+        for cell, by_name in shortcuts.items()
+    }
+    return dict(fields=fields, shortcut_matches=matches,
+                pairs=dict(total=len(pairs), complete=sum(len(p) == 2 and all(p) for p in pairs.values())),
                 worlds=dict(total=len(worlds), complete=sum(len(w) == 8 and all(w) for w in worlds.values())))
 
 
@@ -175,8 +209,16 @@ if __name__ == "__main__":
     scorer = sub.add_parser("score")
     scorer.add_argument("--predictions", type=Path, required=True)
     scorer.add_argument("--key", type=Path, default=HERE / "data/held-key.jsonl.gz")
+    scorer.add_argument("--arm", help="Name of the evaluated arm")
+    scorer.add_argument("--evidential-training", choices=("seen", "unseen", "unknown"), default="unknown")
+    scorer.add_argument("--training-receipt", help="Pinned receipt or manifest supporting the exposure label")
     args = parser.parse_args()
     if args.command == "build":
         build(args.out)
     else:
-        print(json.dumps(score(read(args.key), read(args.predictions)), sort_keys=True, indent=2))
+        if args.evidential_training != "unknown" and not (args.arm and args.training_receipt):
+            parser.error("known evidential training exposure requires --arm and --training-receipt")
+        report = score(read(args.key), read(args.predictions))
+        report["arm"] = dict(name=args.arm, evidential_training=args.evidential_training,
+                             training_receipt=args.training_receipt)
+        print(json.dumps(report, sort_keys=True, indent=2))

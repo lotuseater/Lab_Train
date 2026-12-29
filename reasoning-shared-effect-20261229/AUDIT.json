@@ -9,6 +9,32 @@
   "reply_reserve": 64,
   "shortcuts": {
     "ignore_cause_observation": {
+      "by_gold_direction": {
+        "higher": {
+          "direction": 0,
+          "first": 0,
+          "full": 0,
+          "missing": 0,
+          "rows": 192,
+          "second": 0
+        },
+        "lower": {
+          "direction": 0,
+          "first": 0,
+          "full": 0,
+          "missing": 0,
+          "rows": 192,
+          "second": 0
+        },
+        "same": {
+          "direction": 192,
+          "first": 192,
+          "full": 192,
+          "missing": 0,
+          "rows": 192,
+          "second": 192
+        }
+      },
       "complete_pairs": 96,
       "complete_worlds": 0,
       "direction": 192,
@@ -19,6 +45,32 @@
       "second": 192
     },
     "ignore_effect": {
+      "by_gold_direction": {
+        "higher": {
+          "direction": 0,
+          "first": 0,
+          "full": 0,
+          "missing": 0,
+          "rows": 192,
+          "second": 0
+        },
+        "lower": {
+          "direction": 0,
+          "first": 0,
+          "full": 0,
+          "missing": 0,
+          "rows": 192,
+          "second": 0
+        },
+        "same": {
+          "direction": 192,
+          "first": 0,
+          "full": 0,
+          "missing": 0,
+          "rows": 192,
+          "second": 0
+        }
+      },
       "complete_pairs": 0,
       "complete_worlds": 0,
       "direction": 192,

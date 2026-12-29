@@ -2,7 +2,6 @@
 
 import argparse
 from collections import Counter, defaultdict
-from fractions import Fraction
 import gzip
 import hashlib
 import json
@@ -14,7 +13,7 @@ import unicodedata
 from jinja2 import Environment, StrictUndefined
 from tokenizers import Tokenizer
 
-from panel import HERE, LABELS, read, score
+from panel import HERE, LABELS, read, score, shortcut_outputs
 
 SOURCE_REV = "123d0c682d04c59856c7ea0a768a36bc21f40a06"
 SOURCES = (
@@ -72,21 +71,15 @@ def run(token_path, chat_path):
         per_language[row["language"]].append(length)
     shortcuts = defaultdict(list)
     for row in keys:
-        pa, pb = row["priors"]
-        rates = row["table"] if row["effect"] else [20 - x for x in row["table"]]
-        off = (20 - pa) * rates[0] + pa * rates[2]
-        on = (20 - pa) * rates[1] + pa * rates[3]
-        marginal = Fraction(pb * on, pb * on + (20 - pb) * off)
-        prior = Fraction(pb, 20)
-        lang = row["language"]
-        for name, probability in (("ignore_effect", prior), ("ignore_cause_observation", marginal)):
-            text = f"{probability.numerator}/{probability.denominator}"
-            shortcuts[name].append(dict(id=row["id"], answer=f"{text}\n{text}\n{LABELS[lang][2]}"))
+        for name, output in shortcut_outputs(row).items():
+            shortcuts[name].append(dict(id=row["id"], answer="\n".join(output)))
     results = {}
     for name, predictions in shortcuts.items():
         data = score(keys, predictions)
         results[name] = dict(data["fields"]["all"], complete_pairs=data["pairs"]["complete"],
-                             complete_worlds=data["worlds"]["complete"])
+                             complete_worlds=data["worlds"]["complete"],
+                             by_gold_direction={name: data["fields"][f"direction/{index}"]
+                                                for index, name in enumerate(LABELS["en"])})
     return dict(source_revision=SOURCE_REV, sources=sources, lexical_window=WINDOW,
                 template_sha256=hashlib.sha256(chat_path.read_bytes()).hexdigest(),
                 tokenizer_sha256=hashlib.sha256(token_path.read_bytes()).hexdigest(),
