@@ -1,0 +1,39 @@
+{
+  "chat_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "contexts": {
+    "equal_chat_token_length_quartets": 513,
+    "fit_at_512": 2052,
+    "maximum_with_reserve": 367,
+    "rows": 2052
+  },
+  "labels": {
+    "counts/distinct_person": {
+      "integer": 255
+    },
+    "counts/qualified_role": {
+      "integer": 255
+    },
+    "counts/same_name_alias": {
+      "integer": 255
+    },
+    "counts/unresolved_role": {
+      "unknown": 255
+    },
+    "logic/distinct_person": {
+      "unknown": 258
+    },
+    "logic/qualified_role": {
+      "false": 65,
+      "true": 65,
+      "unknown": 128
+    },
+    "logic/same_name_alias": {
+      "false": 129,
+      "true": 129
+    },
+    "logic/unresolved_role": {
+      "unknown": 258
+    }
+  },
+  "reserve": 64
+}

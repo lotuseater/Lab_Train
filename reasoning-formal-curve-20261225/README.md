@@ -118,3 +118,8 @@ w72 training statement positions, with the fourth-writer split kept fixed.
 
 [w72-alias](w72-alias/README.md) adds local second names and role descriptions
 with an exact canonical control and a matched held contrast.
+
+## Shared name and role controls in w72 held worlds
+
+[w72-identity-twins](w72-identity-twins/README.md) uses all 513 alias-held
+source worlds to test distinct person binding and genuinely ambiguous roles.
