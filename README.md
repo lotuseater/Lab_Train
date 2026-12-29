@@ -21,7 +21,8 @@ tests exact counts, candidate sets and feasibility certificates in 96 bilingual 
 and 720 validation rows in the scene-row form, for the joined trainer's first rows on imagined entries
 (`scene_set order`). Made by the Lab's generator; the layouts are exact constructions, not a system's own.
 [The same rows with the layouts picked for spread](candidates/imagine-order-rows-spread-20261228/README.md)
-(`scene_set order-spread`).
+(`scene_set order-spread`). [The same layouts asked with no statement](candidates/imagine-order-rows-layouts-20261229/README.md)
+(`scene_set order-layouts`): the answer is what the three layouts show, a control that the layouts are read.
 
 ## Conditional second draws · 28 December 2026
 
