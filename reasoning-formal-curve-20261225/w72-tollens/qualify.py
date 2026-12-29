@@ -1,7 +1,7 @@
 """Emit native pointer fixtures and record complete chat lengths."""
 
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import sys
@@ -21,15 +21,19 @@ def quoted(text):
     return json.dumps(text, ensure_ascii=False).replace(r"\n", "\t")
 
 
-def audit(data, tok, template):
+def audit(data, tok, template, binding=False):
     if sha(tok) != TOKENIZER_SHA or sha(template) != CHAT_SHA:
         raise ValueError("unexpected tokenizer or chat template")
     tokenizer = Tokenizer.from_file(str(tok))
     chat = Environment(undefined=StrictUndefined).from_string(template.read_text())
     counts, held_sizes = {}, {}
     matched_context = Counter()
-    for split, filename in (("train", "train.jsonl.gz"), ("held", "held-key.jsonl.gz"),
-                            ("path_control", "path-control-key.jsonl.gz")):
+    quartet_lengths = defaultdict(list)
+    splits = (("binding", "oracle-records.jsonl.gz"),) if binding else (
+        ("train", "train.jsonl.gz"), ("held", "held-key.jsonl.gz"),
+        ("path_control", "path-control-key.jsonl.gz"),
+    )
+    for split, filename in splits:
         rows = list(read(data / filename))
         c = counts.setdefault(split, Counter())
         for offset in range(0, len(rows), 128):
@@ -53,14 +57,20 @@ def audit(data, tok, template):
                     held_sizes[row["id"]] = size
                 elif split == "path_control":
                     matched_context.update(pairs=1, equal_context=size == held_sizes[row["matched_denial_id"]])
+                if binding:
+                    quartet_lengths[row["world_id"]].append(size)
                 byte_ends = [0]
                 for char in row["prompt"]:
                     byte_ends.append(byte_ends[-1] + len(char.encode()))
                 offsets = [byte_ends[end] for _, end in a.offsets]
                 print(row["id"], quoted(row["formal"]), row["answer"], quoted(row["prompt"]),
                       row["question_end"], len(row["statement_ends"]), *row["statement_ends"], *offsets)
+    if binding:
+        matched_context = dict(quartets=len(quartet_lengths), equal_context=sum(
+            len(lengths) == 4 and len(set(lengths)) == 1 for lengths in quartet_lengths.values()))
     print(json.dumps(dict(native_lab=LAB_REV, contexts=counts, held_reserve=64,
-                          path_control_context=matched_context, tokenizer_sha256=TOKENIZER_SHA,
+                          tokenizer_sha256=TOKENIZER_SHA,
+                          **{"quartet_context" if binding else "path_control_context": matched_context},
                           template_sha256=CHAT_SHA), sort_keys=True, indent=2), file=sys.stderr)
 
 
@@ -69,5 +79,6 @@ if __name__ == "__main__":
     cli.add_argument("--data", default=HERE / "data", type=Path)
     cli.add_argument("--tokenizer", required=True, type=Path)
     cli.add_argument("--template", required=True, type=Path)
+    cli.add_argument("--binding", action="store_true")
     args = cli.parse_args()
-    audit(args.data, args.tokenizer, args.template)
+    audit(args.data, args.tokenizer, args.template, args.binding)

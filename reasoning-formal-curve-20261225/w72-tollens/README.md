@@ -52,3 +52,7 @@ python -B "$dir/build.py" score --key "$dir/data/held-key.jsonl.gz" \
 To repeat the native qualification, compile `native_check.cpp` with
 C++23 and the pinned Lab `formal_engine.cpp` and include directory.
 Pipe `qualify.py --tokenizer ... --template ...` into the checker.
+
+[The held person-binding companion](binding/README.md) uses conjunctive
+rules and independently swaps the supporting and denying fact owners
+across 100 matched quartets.
