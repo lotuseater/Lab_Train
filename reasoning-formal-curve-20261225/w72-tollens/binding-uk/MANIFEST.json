@@ -1,0 +1,52 @@
+{
+  "class_counts": {
+    "false": 100,
+    "unknown": 300
+  },
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 400,
+      "sha256": "7c1d3140f451b4466aa936116b3c20cd166190942eac44ea10bd668cba59762f"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 400,
+      "sha256": "31757e19b12a346eab35b6eb20337099b9810cad1764b61a54e93a4d3ba689f0"
+    },
+    "oracle-records.jsonl.gz": {
+      "rows": 400,
+      "sha256": "cb95441bf71e70e2527e4caaa5dc1b670e7da1747feb824d7708a95bce29576d"
+    }
+  },
+  "language": "uk",
+  "license": "CC0-1.0",
+  "parent_english_files": {
+    "held-input.jsonl.gz": {
+      "rows": 400,
+      "sha256": "a1bb4125df362c4380c5f63890a80b63e271a76774d3dce59b37a667205d933f"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 400,
+      "sha256": "8dd37a4eaa07c0d3d445fed486af1c1eb2831f2dc9732e11d743d17245e77eac"
+    },
+    "oracle-records.jsonl.gz": {
+      "rows": 400,
+      "sha256": "205a1f94cc6c60212a3b6ad10edb7045cc540b548fae423199452106a6dfbb86"
+    }
+  },
+  "parent_pins": {
+    "held-key.jsonl.gz": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+    "path-control-key.jsonl.gz": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+    "train.jsonl.gz": "4a41635a5fe7d6ee322ea6baf9ff50075a972f3226c7ff2e20ce9a4ed5d5c48f"
+  },
+  "rows": 400,
+  "source": "Original Ukrainian renderings of #336 held worlds",
+  "split": "held",
+  "worlds": 100
+}

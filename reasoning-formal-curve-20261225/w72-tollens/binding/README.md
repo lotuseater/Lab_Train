@@ -47,3 +47,5 @@ python -B "$dir/binding.py" score --key "$dir/binding/held-key.jsonl.gz" \
 
 For native verification, use the parent folder's checker and pipe in
 `qualify.py --binding --data "$dir/binding" --tokenizer ... --template ...`.
+
+[Ukrainian companion with paired English IDs](../binding-uk/README.md)
