@@ -34,13 +34,46 @@ markers and corrections are all part of the normal answer span.
 A matched experiment must preserve the same row order and exposure
 across its arms and keep these answer tokens in the loss.
 
-Use the frozen #330 held twins to score support, steps and complete
-cutoff quartets on raw generated responses. A separate marker count
-can measure how often the model writes a correction marker. The
-original #330 train and held files stay byte-identical and no rows
-were taken from held. This design tests retries against an
-equal-length correct-check control. It does not establish model gains.
-No replay registration, training or GPU work was started.
+## Held readout
+
+BOARD 10019 reports a two-seed toy result in which stale-value retries
+hurt whole-answer accuracy. BOARD 10020 keeps all five matched arms,
+treats stale-value retries as a hypothesized negative control, and
+prioritizes `order-p20` versus `p00` when only one pair can run. The toy
+result precedes the #330 comparison.
+
+Run the same command for every arm on the untouched #330 held inputs.
+Predictions are JSONL (plain or gzip), with the exact held `id` and the
+raw generated string under `answer`. The command checks the frozen
+key's SHA-256 before reading it.
+
+```sh
+folder=reasoning-dated-arithmetic-20261229/retry
+python -B "$folder/read_held.py" --predictions /path/to/raw.jsonl
+```
+
+Use `official_raw` for exact equations, support, answer and complete
+cutoff quartets. It calls the original #330 scorer directly. The
+secondary `after_recognized_trace` reports the same scores on the final
+body after removing only the recognizable leading trial blocks. It
+measures final-body correctness even when the preceding trace contains
+an unresolved error.
+
+The diagnostic groups cover language, mode, variant and depth measured
+in arithmetic steps. Copied operands, inactive defaults, operators and
+computed results have separate numerators and denominators. Report
+`rows_with_unresolved_stale` along with the missing-row count and
+parsed-equation count. This flags superseded values explicitly written
+for their field, obsolete numbers in their final operand positions,
+and support IDs for superseded differing values. An explicit stale
+trial is retracted only when its retry gives the current value and
+cites a current supporting notice for that field. A truncated body
+that starts with recognizable equations can still contribute to these
+diagnostics. Arbitrary prose and isolated numbers fall outside this
+structured readout.
+
+The original #330 files and all five training-arm files are unchanged.
+This is a CPU readout with no replay registration, model or GPU work.
 [Manifest](data/MANIFEST.json) · [Native reader qualification](QUALIFICATION.json)
 
 ```sh
