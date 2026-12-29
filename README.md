@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Shortage risk and severity · 29 December 2026
+
+[Paired shortage evaluation](reasoning-shortfall-risk-20261229/README.md)
+separates stockout probability from average missing units in 72 bilingual worlds.
+
 ## Conditional probability under a stopping rule · 29 December 2026
 
 [Paired stopping-rule evaluation](reasoning-stopping-rules-20261229/README.md)
