@@ -150,3 +150,9 @@ paired rewordings of training worlds.
 [The observation bank](w72-chance-evidence/README.md) adds backward
 queries, forward observation controls and independent two-root controls
 using the retired taught and held observation wordings.
+
+## w72 modus tollens
+
+[The tollens bank](w72-tollens/README.md) adds denied and affirmed
+consequent twins, with a separate held control that breaks the inference
+path while keeping the denial and question.
