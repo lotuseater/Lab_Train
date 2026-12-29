@@ -1,0 +1,66 @@
+{
+  "catalog_digests": "train=58da646a9c145c066508abff00fc3b7f05b97752ee688b94b342236e8f4c0bdb,dev=1ced10d6bb5ef6755ade977d9e0fa4a6441c969cc202550e65422a4f65708d69",
+  "files": {
+    "dev.jsonl.gz": {
+      "families": {
+        "denial-complete/mixed-fact": 36,
+        "denial-complete/r_and-fact": 36,
+        "denial-irrelevant/mixed-fact": 36,
+        "denial-irrelevant/r_and-fact": 36,
+        "denial-missing/mixed-fact": 36,
+        "denial-missing/r_and-fact": 36,
+        "denial-path/mixed-fact": 36,
+        "denial-path/r_and-fact": 36,
+        "forward-complete/mixed-fact": 36,
+        "forward-complete/r_and-fact": 36,
+        "forward-irrelevant/mixed-fact": 36,
+        "forward-irrelevant/r_and-fact": 36,
+        "forward-missing/mixed-fact": 36,
+        "forward-missing/r_and-fact": 36,
+        "forward-path/mixed-fact": 36,
+        "forward-path/r_and-fact": 36
+      },
+      "labels": {
+        "false": 144,
+        "true": 144,
+        "unknown": 288
+      },
+      "plain_sha256": "55aa823c8017c864e8fffdb16f27f192ade504244e456d79fadecb352aefd0b5",
+      "rows": 576,
+      "sha256": "1ced10d6bb5ef6755ade977d9e0fa4a6441c969cc202550e65422a4f65708d69",
+      "worlds": 72
+    },
+    "train.jsonl.gz": {
+      "families": {
+        "denial-complete/mixed-fact": 144,
+        "denial-complete/r_and-fact": 144,
+        "denial-irrelevant/mixed-fact": 144,
+        "denial-irrelevant/r_and-fact": 144,
+        "denial-missing/mixed-fact": 144,
+        "denial-missing/r_and-fact": 144,
+        "denial-path/mixed-fact": 144,
+        "denial-path/r_and-fact": 144,
+        "forward-complete/mixed-fact": 144,
+        "forward-complete/r_and-fact": 144,
+        "forward-irrelevant/mixed-fact": 144,
+        "forward-irrelevant/r_and-fact": 144,
+        "forward-missing/mixed-fact": 144,
+        "forward-missing/r_and-fact": 144,
+        "forward-path/mixed-fact": 144,
+        "forward-path/r_and-fact": 144
+      },
+      "labels": {
+        "false": 576,
+        "true": 576,
+        "unknown": 1152
+      },
+      "plain_sha256": "5c40f597ba4bf063062edac6b9601a446778ce0a38d146b01ecec7197d091c26",
+      "rows": 2304,
+      "sha256": "58da646a9c145c066508abff00fc3b7f05b97752ee688b94b342236e8f4c0bdb",
+      "worlds": 288
+    }
+  },
+  "purpose": "training supplement; dev for QA; original Lab_Train #361/#362 held remains unchanged",
+  "seed": 123002,
+  "source": "new independent worlds, no source bank rewritten"
+}
