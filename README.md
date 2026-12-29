@@ -25,6 +25,11 @@ tests exact integer feasibility under two reporting rules in 80 bilingual worlds
 [Paired correction development panel](ordinary-language-field-corrections-20261229/README.md)
 tests time, place and standing instructions in 48 Ukrainian and English prompts.
 
+## Optional C++23 and Python replay · 29 December 2026
+
+[Code replay candidate](code-replay-candidate-20261229/README.md) provides
+4,000 bilingual function-body records with executable references.
+
 ## Held C++ and Python answer retention · 29 December 2026
 
 [Code retention panel](evaluation-code-retention-20261229/README.md) provides
