@@ -1,0 +1,170 @@
+{
+ "build": "w72-names/build.py",
+ "catalog_digests": "train=08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd,dev=bf44268680952383aad1aa2981186bd6baa1148cebd59ba4571a816301f04a9e,words=5e0a8640fb66199effa988b66dad6ad34d2b4e7646f94bac13efb02867e2db8b,long=f4edf7934019e0429dfe3d88dfc78533c8cace31f3ad2d94e0b596f8c5d1a728,digits=f5567e15e5b74bab7f9008d1fc3e240775515a9eb80abcc727ba58f44df62397,held_all=4e4f1d817ab87d59451939f260ae4a44ef3bc1f5e27258a79d5ba9d717150fcc,other=95c261f5f962148de5dddfba273488ab063018a933c2e8808e8d34f20186446c",
+ "files": {
+  "WORDINGS.json": {
+   "copied": true,
+   "sha256": "c3bee91414787afa7f6e7d22a91986bbf4a50e825215a26c7e4eb021af11281f",
+   "source": "reasoning-formal-curve-20261225/w72/WORDINGS.json"
+  },
+  "dev.jsonl.gz": {
+   "rows": 256,
+   "rows_with_a_person": 171,
+   "sha256": "8885103685ba557684eff7771062db69b548b698b225f0916e9837321e43030e",
+   "source": "reasoning-formal-curve-20261225/w72/dev.jsonl.gz",
+   "source_sha256": "4769c96ffce0eb8a017ceae925b7f4848dea55f71b13a9e4577e2a9195e6230c",
+   "subjects": {
+    "ahead": 85,
+    "counts": 85,
+    "logic": 86
+   }
+  },
+  "digits.jsonl.gz": {
+   "rows": 85,
+   "rows_with_a_person": 85,
+   "sha256": "c6fb66a2881741feaec27db8cf5e3534d2450c07e88d3f28ceeef9da8bc0be5e",
+   "source": "reasoning-formal-curve-20261225/w72/digits.jsonl.gz",
+   "source_sha256": "87f3cf1ce2c5962db3dc81b707ae1ed20f10d51ebcb24a464e55a876b9f36557",
+   "subjects": {
+    "counts": 85
+   }
+  },
+  "held_all.jsonl.gz": {
+   "rows": 768,
+   "rows_with_a_person": 513,
+   "sha256": "48c78b5576159adb2c84a7bba6259b8e46da553fc0e0e0eb2d73a26d5ddb427f",
+   "source": "reasoning-formal-curve-20261225/w72/held_all.jsonl.gz",
+   "source_sha256": "5e5ae2427b53eed945c0863cf014e504d09424dfaed58b6f6bc725cabd3385b4",
+   "subjects": {
+    "ahead": 255,
+    "counts": 255,
+    "logic": 258
+   }
+  },
+  "long.jsonl.gz": {
+   "rows": 256,
+   "rows_with_a_person": 171,
+   "sha256": "c1c65ce365c0e714b28ea61f5f28a0be1bb5faef8931b36e3bb341325dd67f43",
+   "source": "reasoning-formal-curve-20261225/w72/long.jsonl.gz",
+   "source_sha256": "ac7bae8e611d863ff9b770be3ec927660212a61f29fde50890730133edd0431a",
+   "subjects": {
+    "ahead": 85,
+    "counts": 85,
+    "logic": 86
+   }
+  },
+  "other.jsonl.gz": {
+   "rows": 768,
+   "rows_with_a_person": 513,
+   "sha256": "d56577af4b1136204f400d09b511f81962ffb4d2f8a772b120f032b8f07c3b74",
+   "source": "reasoning-formal-curve-20261225/w72/other.jsonl.gz",
+   "source_sha256": "c6a2fca8fa2d3d44e3fb0a94a4649b096515af265105d8288b13180d66ed33f9",
+   "subjects": {
+    "ahead": 255,
+    "counts": 255,
+    "logic": 258
+   }
+  },
+  "shown.jsonl.gz": {
+   "copied": true,
+   "sha256": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6",
+   "source": "reasoning-formal-curve-20261225/w72/shown.jsonl.gz"
+  },
+  "train.jsonl.gz": {
+   "copied": true,
+   "sha256": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
+   "source": "reasoning-formal-curve-20261225/w72/train.jsonl.gz"
+  },
+  "words.jsonl.gz": {
+   "rows": 256,
+   "rows_with_a_person": 171,
+   "sha256": "5e1765d0c5de526084ca6ced9f4afe4d5168bbcf421359a98237f186c010c291",
+   "source": "reasoning-formal-curve-20261225/w72/words.jsonl.gz",
+   "source_sha256": "cb50d7ea534eec302cba85c69fd1905366741edf2fe817800409fe054df16e0d",
+   "subjects": {
+    "ahead": 85,
+    "counts": 85,
+    "logic": 86
+   }
+  }
+ },
+ "mapping": {
+  "Aina": "Dorota",
+  "Aisha": "Wilma",
+  "Alina": "Thandi",
+  "Amara": "Teodor",
+  "Andrei": "Nalani",
+  "Anna": "Bjorn",
+  "Anton": "Seren",
+  "Beatriz": "Liesel",
+  "Berta": "Sirpa",
+  "Bruno": "Borek",
+  "Clara": "Timo",
+  "Daria": "Bodil",
+  "Dario": "Meret",
+  "Dmitri": "Oona",
+  "Elena": "Dusan",
+  "Elif": "Zoran",
+  "Emil": "Hedda",
+  "Felix": "Radu",
+  "Greta": "Malik",
+  "Hakan": "Priya",
+  "Hanna": "Ulla",
+  "Henrik": "Halim",
+  "Ines": "Milos",
+  "Ingrid": "Uriel",
+  "Ivana": "Cosmin",
+  "Jarek": "Kaveh",
+  "Jonas": "Freya",
+  "Katya": "Nils",
+  "Kofi": "Dagny",
+  "Lada": "Rhea",
+  "Lena": "Chiara",
+  "Leon": "Ilse",
+  "Levan": "Ismo",
+  "Lina": "Hilde",
+  "Lukas": "Odile",
+  "Maja": "Lior",
+  "Marco": "Orla",
+  "Marta": "Zeno",
+  "Mateo": "Gaspar",
+  "Miguel": "Ugo",
+  "Mira": "Kenji",
+  "Miro": "Valko",
+  "Nadia": "Tove",
+  "Nel": "Idris",
+  "Nikola": "Imke",
+  "Nora": "Annik",
+  "Olga": "Wanda",
+  "Oren": "Cyril",
+  "Oskar": "Lajos",
+  "Pavel": "Yosef",
+  "Petra": "Jaana",
+  "Piet": "Ilan",
+  "Ravi": "Pia",
+  "Rina": "Paulo",
+  "Rosa": "Kasimir",
+  "Ruben": "Farid",
+  "Samir": "Goran",
+  "Selma": "Jutta",
+  "Sofia": "Gilda",
+  "Sven": "Fenna",
+  "Taras": "Agnes",
+  "Tilda": "Esko",
+  "Tomas": "Xenia",
+  "Vera": "Sabri",
+  "Viktor": "Jovan",
+  "Yana": "Rasmus",
+  "Yara": "Vesna",
+  "Yusuf": "Sanne",
+  "Zofia": "Otto"
+ },
+ "seed": 1229,
+ "train_files": [
+  "reasoning-formal-20261222/data/train.jsonl.gz",
+  "reasoning-formal-curve-20261225/w72/train.jsonl.gz",
+  "reasoning-formal-curve-20261225/w72-longmix/data/train.jsonl.gz",
+  "reasoning-formal-curve-20261225/w72-longmix/data/train-long.jsonl.gz"
+ ],
+ "train_person_names": 69
+}
