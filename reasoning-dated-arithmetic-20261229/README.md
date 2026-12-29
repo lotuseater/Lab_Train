@@ -74,3 +74,5 @@ worlds crossing restoration, distractor load and query position.
 
 [Matched retry candidates](retry/README.md) provide five opt-in training
 arms for stale-value and out-of-order recovery at equal token budgets.
+
+[Before/after cutoff pairs and matched as-of readout](CUTOFF-PAIRS.md)
