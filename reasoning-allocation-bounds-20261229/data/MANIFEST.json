@@ -1,0 +1,17 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 288,
+      "sha256": "8bed662d73ae4080578ff72e4dc14a83df03e6a291a25bb6bcbe92e27168d868"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 288,
+      "sha256": "ce879fcff508e9593ef8771938f3dc8e0185810e5b1526769b7b8fa9449f34bc"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 9078,
+  "source": "Original bilingual allocation scenarios",
+  "split": "held_only",
+  "worlds": 72
+}
