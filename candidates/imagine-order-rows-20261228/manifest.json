@@ -1,0 +1,27 @@
+{
+ "name": "imagine-order-rows-20261228",
+ "license": "made by the Lab's generator; free to copy",
+ "builder": {
+  "program": "export_imagine_order_rows (probabilistic-learning-lab tools/lab-nn/tests)",
+  "args": "--train-n 1200 --valid-n 120 --seed 0 --side 336 --margin 0.12",
+  "realisations": 12,
+  "layouts_a_row": 3
+ },
+ "files": {
+  "train.jsonl": {
+   "sha256": "3302be3f9e8da9694538319e40c2af5e3694a9a19756dbc3c7637dc1d3270ecf",
+   "rows": 3600,
+   "problems": 1200,
+   "classes": {"decided": 2369, "unknown": 1231},
+   "shapes": {"path": 3600}
+  },
+  "valid.jsonl": {
+   "sha256": "0364dec1eb0a6cc121f0dfce23fbd2e4ec54a66cf7940efe7a50362d366ac30a",
+   "rows": 720,
+   "problems": 240,
+   "classes": {"decided": 491, "unknown": 229},
+   "shapes": {"path": 360, "diamond": 360}
+  }
+ },
+ "writer": "agent:gluetrain"
+}
