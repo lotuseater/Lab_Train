@@ -5,7 +5,7 @@ import re
 import tempfile
 import unittest
 
-from panel import HERE, LABELS, build, direction, read, score
+from panel import HERE, LABELS, build, direction, read, score, shortcut_outputs
 
 
 class SharedEffectTest(unittest.TestCase):
@@ -58,3 +58,25 @@ class SharedEffectTest(unittest.TestCase):
         gold[0]["answer"] += "\nContradictory extra text"
         self.assertEqual(score(self.keys, gold)["fields"]["all"]["full"], 575)
         self.assertEqual(direction(Fraction(1, 3), Fraction(1, 2)), 0)
+
+    def test_shortcut_matches_by_gold_direction(self):
+        for floor, correct in (("ignore_effect", 0), ("ignore_cause_observation", 192)):
+            predictions = [dict(id=r["id"], answer="\n".join(shortcut_outputs(r)[floor])) for r in self.keys]
+            metrics = score(self.keys, predictions)
+            self.assertEqual(metrics["fields"]["all"]["full"], correct)
+            for name in LABELS["en"]:
+                counts = metrics["shortcut_matches"][name][floor]
+                self.assertEqual(counts["full_match_share"], 1)
+                self.assertEqual(counts["incorrect_full_matches"], 0 if name == "same" and correct else 192)
+
+    def test_shortcut_match_denominator(self):
+        higher = next(r for r in self.keys if r["direction"] == 0)
+        lower = next(r for r in self.keys if r["direction"] == 1)
+        floor = "ignore_effect"
+        text = "\n".join(shortcut_outputs(higher)[floor])
+        metrics = score([higher, lower], [{"id": higher["id"], "answer": text + "\nExtra text"}])
+        report = metrics["shortcut_matches"]
+        self.assertEqual(report["all"][floor]["submitted"], 1)
+        self.assertEqual(report["higher"][floor]["full_match_share"], 0)
+        self.assertEqual(report["higher"][floor]["three_lines"], 0)
+        self.assertIsNone(report["lower"][floor]["full_match_share"])

@@ -46,3 +46,21 @@ python -B audit.py --tokenizer /path/to/tokenizer.json --template /path/to/chat-
 ```
 
 [Manifest and exact held pins](data/MANIFEST.json)
+
+## Shortcut matches and training exposure
+
+For BOARD 10178, `shortcut_matches` gives counts by gold direction.
+The fraction-pair count compares the two fractions. A full match also
+requires the localized comparison word. The full-match share uses all
+submitted replies, including malformed ones. Missing replies are
+excluded from this denominator, and a cell without replies has a null
+share. The separate incorrect-match count excludes correct replies
+that happen to match the shortcut. Conditioning only on the effect
+gives the gold answer on all 192 same-direction rows.
+
+Use `--arm NAME --evidential-training seen --training-receipt RECEIPT`
+for an arm with documented exposure to evidential items. Use `unseen`
+with a receipt documenting its absence. The default `unknown` covers
+arms without confirmed exposure information. The report carries the
+supplied provenance. Comparisons require actual replies and matched
+training receipts.
