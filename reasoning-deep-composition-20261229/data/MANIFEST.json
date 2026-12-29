@@ -1,0 +1,81 @@
+{
+  "confirmation_worlds_per_depth": 200,
+  "files": {
+    "confirmation": {
+      "input": {
+        "rows": 1600,
+        "sha256": "d9524ed159b496299a1e34888336cdfefc98a36627c898019bb617c061733b91"
+      },
+      "key": {
+        "rows": 1600,
+        "sha256": "71d5fd7d32fc7454d81b2fdcee9425f8a9b0359fb42381684ce6f3e104a9a622"
+      },
+      "native": {
+        "rows": 800,
+        "sha256": "cd1112a09cea8278129099311f32febf9e099cedab9e788df144e6a096ac7f86"
+      }
+    },
+    "pilot": {
+      "input": {
+        "rows": 192,
+        "sha256": "f7c54c2d16c0d2690ffbfacb94b94715d9c824fb0fe0e9e90968c3b497920dda"
+      },
+      "key": {
+        "rows": 192,
+        "sha256": "400bb19aff0b9a5537bc07e7edfa96c620eef5003611bdfe12fecf3fd030bbb0"
+      },
+      "native": {
+        "rows": 96,
+        "sha256": "3881cfa66900467114c5f008b2dedb2c3f20ac8149055cc21c86814aa25f9b09"
+      }
+    }
+  },
+  "license": "CC0-1.0",
+  "pilot_worlds_per_depth": 24,
+  "seed": 10332,
+  "source": "Original paired proof worlds",
+  "train_scan": {
+    "reasoning-formal-curve-20261225/training-shortcuts/data/feature-twins-train.jsonl.gz": {
+      "logic_rows": 480,
+      "sha256": "6978e8749a2699caaea8318b0df8258336d620bfde61ad9a886de8230468ac2c"
+    },
+    "reasoning-formal-curve-20261225/training-shortcuts/data/logic-depth-1.jsonl.gz": {
+      "logic_rows": 9350,
+      "sha256": "045b3753068ce6b518f39f8614d3face3ff1971f3501292ea6c575d192fda6b6"
+    },
+    "reasoning-formal-curve-20261225/training-shortcuts/data/logic-depth-2.jsonl.gz": {
+      "logic_rows": 1604,
+      "sha256": "8b87db7b987b7c0ea997681373d989200dc784a7985d49fbc41c173344574280"
+    },
+    "reasoning-formal-curve-20261225/training-shortcuts/data/logic-depth-3.jsonl.gz": {
+      "logic_rows": 610,
+      "sha256": "2be43a151f61f4161b57516b3e5eb68e3f1271a4d668455ae75e4810012df898"
+    },
+    "reasoning-formal-curve-20261225/training-shortcuts/data/logic-depth-4.jsonl.gz": {
+      "logic_rows": 146,
+      "sha256": "5356dcfce7805c94f9e15c7af83828fe277fa5bfe4f67af2d5a9fdd1339cf475"
+    },
+    "reasoning-formal-curve-20261225/training-shortcuts/data/logic-depth-5.jsonl.gz": {
+      "logic_rows": 32,
+      "sha256": "af7c5a0c0d600c8972de8c119fc84c9e79e8409f7a3338451472eb3d103849f4"
+    },
+    "reasoning-formal-curve-20261225/w72-tollens/data/train.jsonl.gz": {
+      "logic_rows": 11742,
+      "sha256": "4a41635a5fe7d6ee322ea6baf9ff50075a972f3226c7ff2e20ce9a4ed5d5c48f"
+    },
+    "reasoning-formal-curve-20261225/w72/train.jsonl.gz": {
+      "logic_rows": 6667,
+      "sha256": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd"
+    },
+    "reasoning-logic-v2-20261222/data/train.jsonl.gz": {
+      "logic_rows": 20000,
+      "sha256": "7a96651fea17cbbbde552701538519f910e95cacb2a76490b5a4f38f43c1321a"
+    },
+    "reasoning-logic-v3-20261223/data/train.jsonl.gz": {
+      "logic_rows": 20000,
+      "sha256": "fdb592de5f2e76e882b92188032cdc84b258a65f220760dc0b9d18172c910732"
+    }
+  },
+  "train_scan_revision": "c4ce02682f4f2dfc1b72dc5e3fdfcfe860b925ef",
+  "unique_signless_topologies": 448
+}
