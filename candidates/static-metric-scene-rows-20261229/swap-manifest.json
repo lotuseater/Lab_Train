@@ -1,0 +1,11 @@
+{
+  "original_file_sha256": "ff090a25a6323a852bbf83db65051f9d68b3c04cd6ffa6334519507fada85a8d",
+  "pairs": 72,
+  "rows": 144,
+  "stage_c_rows_sha256": "e7cfc590691b2610970a34beee4c1de66b6ec42f4575d30d9cc1a12b7ae4f0ad",
+  "swapped_file_sha256": "77dedd5663bf0c68511c8ccba6624b42f0a159448434a1197c37af6b26f0208d",
+  "purpose": "held oracle scene swap; gold remains tied to the original scene",
+  "original_source_commit": "6e02dd37a9019677cc2dac8901ecf400bda897b3",
+  "builder_commit": "9024f19dc8b8e30d279d6bf5d343a435a70911d9",
+  "builder": "results/vision-native-hook-1228/swap_metric_pairs.py"
+}
