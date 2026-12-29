@@ -113,3 +113,8 @@ Made by the Lab's C++ builder, which first rebuilt `w24g-o4` byte for byte:
 
 [w72m](w72m/README.md) applies the realized w12m minimal-pair dose to the same
 w72 training statement positions, with the fourth-writer split kept fixed.
+
+## Explicit person co-reference in w72
+
+[w72-alias](w72-alias/README.md) adds local second names and role descriptions
+with an exact canonical control and a matched held contrast.

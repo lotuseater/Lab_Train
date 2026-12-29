@@ -1,0 +1,16 @@
+{
+  "counted": "raw prompt + newline + answer, no template or special tokens",
+  "statistics": {
+    "train": {
+      "over_512": 0,
+      "prompt_answer_max": 198,
+      "rows": 20000
+    },
+    "train-control": {
+      "over_512": 0,
+      "prompt_answer_max": 198,
+      "rows": 20000
+    }
+  },
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
