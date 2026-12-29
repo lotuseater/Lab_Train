@@ -1,0 +1,130 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 320,
+      "sha256": "68b0ef3d6457025f9ce16630ed42fe06e8152545a38083a3d2e2a3e91d490073"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 320,
+      "sha256": "d5584fce7a23a529f60c1f4bc0dd4bc3a82304815f1fb3087c32bda4e8c7701d"
+    }
+  },
+  "license": "CC0-1.0",
+  "provenance": "Original Ukrainian and English reporting tasks",
+  "shortcuts": {
+    "all": {
+      "always_floor": 192,
+      "always_nearest": 192,
+      "nearest_ties_even": 288,
+      "rounded_point_estimate": 132,
+      "rows": 320
+    },
+    "changed": {
+      "always_floor": 32,
+      "always_nearest": 32,
+      "nearest_ties_even": 64,
+      "rounded_point_estimate": 10,
+      "rows": 64
+    },
+    "en/changed": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 5,
+      "rows": 32
+    },
+    "en/exact_half": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 16,
+      "rounded_point_estimate": 1,
+      "rows": 32
+    },
+    "en/floor_only": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 12,
+      "rows": 32
+    },
+    "en/nearest_only": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 16,
+      "rows": 32
+    },
+    "en/stable": {
+      "always_floor": 32,
+      "always_nearest": 32,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 32,
+      "rows": 32
+    },
+    "exact_half": {
+      "always_floor": 32,
+      "always_nearest": 32,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 2,
+      "rows": 64
+    },
+    "floor_only": {
+      "always_floor": 32,
+      "always_nearest": 32,
+      "nearest_ties_even": 64,
+      "rounded_point_estimate": 24,
+      "rows": 64
+    },
+    "nearest_only": {
+      "always_floor": 32,
+      "always_nearest": 32,
+      "nearest_ties_even": 64,
+      "rounded_point_estimate": 32,
+      "rows": 64
+    },
+    "stable": {
+      "always_floor": 64,
+      "always_nearest": 64,
+      "nearest_ties_even": 64,
+      "rounded_point_estimate": 64,
+      "rows": 64
+    },
+    "uk/changed": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 5,
+      "rows": 32
+    },
+    "uk/exact_half": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 16,
+      "rounded_point_estimate": 1,
+      "rows": 32
+    },
+    "uk/floor_only": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 12,
+      "rows": 32
+    },
+    "uk/nearest_only": {
+      "always_floor": 16,
+      "always_nearest": 16,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 16,
+      "rows": 32
+    },
+    "uk/stable": {
+      "always_floor": 32,
+      "always_nearest": 32,
+      "nearest_ties_even": 32,
+      "rounded_point_estimate": 32,
+      "rows": 32
+    }
+  },
+  "split": "held",
+  "worlds": 80
+}

@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Counts behind rounded percentages · 29 December 2026
+
+[Paired rounded-rate evaluation](reasoning-rounded-rate-20261229/README.md)
+tests exact integer feasibility under two reporting rules in 80 bilingual worlds.
+
 ## Handoffs after a partial correction · 29 December 2026
 
 [Paired correction development panel](ordinary-language-field-corrections-20261229/README.md)
