@@ -1,0 +1,7368 @@
+{
+ "bank": "reasoning-formal-20261222/data",
+ "cue_definition": "\\b(not|no|none|never|nobody|neither|nor|without)\\b|n't\\b",
+ "cue_definition_source": "Lab #4494: results/literature/note-220-cue/polarity_cue.py",
+ "digits": 1000,
+ "extra": {
+  "file": "reasoning-formal-curve-20261225/w72/extra-en.json",
+  "minimal_pair_writer": "reasoning-agent",
+  "minimal_pairs": "wordings-minimal-pairs-en.json",
+  "selection": "exact per-position w12m draw",
+  "w12m_nominal_share": 0.75,
+  "writer": "merged: model:gemini-4-neon + agent:gluetrain + reasoning-agent"
+ },
+ "files": {
+  "dev.jsonl.gz": {
+   "rows": 256,
+   "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+  },
+  "digits.jsonl.gz": {
+   "rows": 85,
+   "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+  },
+  "held_all.jsonl.gz": {
+   "rows": 768,
+   "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+  },
+  "long.jsonl.gz": {
+   "rows": 256,
+   "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+  },
+  "other.jsonl.gz": {
+   "rows": 768,
+   "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+  },
+  "shown.jsonl.gz": {
+   "rows": 8,
+   "sha256": "f160d69e2bf616588f5ed5621ff365374c0658877ab974ade8252133ab62b25f"
+  },
+  "train.jsonl.gz": {
+   "rows": 20000,
+   "sha256": "0dca7f83804e296db043ba01af61bd7f581ae35cedb0382ec277af9b301722ec"
+  },
+  "words.jsonl.gz": {
+   "rows": 256,
+   "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+  }
+ },
+ "held": 6,
+ "held_template_check": {
+  "collisions": 0,
+  "comparisons": 1578,
+  "jaccard_threshold": 0.7,
+  "maximum": 0.6363636363636364
+ },
+ "language": "en",
+ "license": "CC0-1.0",
+ "other": {
+  "excluded": {},
+  "file": "reasoning-formal-curve-20261225/gluesol-held-en.json",
+  "writer": "agent:gluesol"
+ },
+ "polarity_flags": {
+  "agent:gluesol": [],
+  "deepseek-v4.1-flash": [
+   [
+    "r_fact",
+    27
+   ],
+   [
+    "r_not",
+    23
+   ],
+   [
+    "r_not",
+    26
+   ],
+   [
+    "r_not",
+    58
+   ],
+   [
+    "r_if",
+    27
+   ],
+   [
+    "r_ifnot",
+    26
+   ],
+   [
+    "r_and",
+    17
+   ],
+   [
+    "r_and",
+    27
+   ]
+  ]
+ },
+ "rows": {
+  "dev": 256,
+  "digits": 85,
+  "held_all": 768,
+  "long": 256,
+  "other": 768,
+  "shown": 8,
+  "train": 20000,
+  "words": 256
+ },
+ "seed": 0,
+ "shown_dose": {
+  "counts": {
+   "logic_statements": 27,
+   "note220/w12m/negative_cue": 4,
+   "note220/w12m/negative_no_cue": 4,
+   "note220/w12m/positive_cue": 2,
+   "note220/w12m/positive_no_cue": 16,
+   "note220/w72/negative_cue": 7,
+   "note220/w72/negative_no_cue": 1,
+   "note220/w72/positive_no_cue": 18,
+   "note220/w72m/negative_cue": 3,
+   "note220/w72m/negative_no_cue": 5,
+   "note220/w72m/positive_cue": 2,
+   "note220/w72m/positive_no_cue": 16,
+   "note220_logic_statements": 26,
+   "rows": 8,
+   "rows_changed": 5,
+   "statements": 61,
+   "w12m/negative_cue": 4,
+   "w12m/negative_no_cue": 4,
+   "w12m/positive_cue": 2,
+   "w12m/positive_no_cue": 17,
+   "w72/negative_cue": 7,
+   "w72/negative_no_cue": 1,
+   "w72/positive_no_cue": 19,
+   "w72m/negative_cue": 3,
+   "w72m/negative_no_cue": 5,
+   "w72m/positive_cue": 2,
+   "w72m/positive_no_cue": 17
+  },
+  "eligible": {
+   "ch_base": 3,
+   "r_fact": 7,
+   "r_if": 11,
+   "r_ifnot": 5,
+   "r_not": 3
+  },
+  "transferred": {
+   "ch_base": 2,
+   "r_fact": 5,
+   "r_if": 8,
+   "r_ifnot": 3,
+   "r_not": 3
+  }
+ },
+ "source_sha256": {
+  "gluesol-held-en.json": "698eb782a72aabffc19bc022dfe5f160b80761a969c787db49a4b5eca8ddfbc5",
+  "w12m/WORDINGS.json": "4a83d6a79c1e6f1e0820192f947e9fd8003b0561bb983822453dd0560e78fdce",
+  "w12m/shown.jsonl.gz": "9fff5b6cb6300ef47eb5f037610d5f4943957de5fe9dc089bf4f92bf9061b7fd",
+  "w12m/train.jsonl.gz": "9b1ca939bf9a64e300da8fa107ef7dcd9abfafaa394ad26312f0868483c4a94b",
+  "w72/WORDINGS.json": "c3bee91414787afa7f6e7d22a91986bbf4a50e825215a26c7e4eb021af11281f",
+  "w72/dev.jsonl.gz": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+  "w72/digits.jsonl.gz": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+  "w72/held_all.jsonl.gz": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+  "w72/long.jsonl.gz": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+  "w72/other.jsonl.gz": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+  "w72/shown.jsonl.gz": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6",
+  "w72/train.jsonl.gz": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
+  "w72/words.jsonl.gz": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280",
+  "wordings-minimal-pairs-en.json": "5fcfd6d58cd92a166be9bff3678333eb45cb735b2def73aa14b4e4ca08163ff2"
+ },
+ "taught": 24,
+ "templates": {
+  "c_find": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} more that {who} comes across."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "More arrive for {who}: {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many more does {who} find? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} more, and {who} finds them."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} gains {n} more."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Into the hands of {who} come {n} more."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 16,
+     "text": "{who} gets {n} more from somewhere."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "It is {n} more that turn up for {who}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "After that, {who} finds {n} more somewhere."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "{who} comes across {n} more."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "For {who}, the count rises by {n} more."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "After a while, {who} finds {n} more."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} finds another {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Then {who} gets hold of {n} more."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Next, {who} comes upon {n} more."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Next, {who} happens on {n} more."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{who} finds {n} more of them."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Then {who} finds {n} extra."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Next, {who} is given {n} more."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Then {who} gets {n} more."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "After that, {who} finds {n} more lying about."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Then {who} picks {n} more up."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "{n} more find their way to {who}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} finds {n} more."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Lucky for {who}: {n} more arrive."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "Next, {who} picks up {n} more."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Which number comes to {who} from nowhere? {n} more."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Then {who} stumbles on {n} more."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{who} ends up with {n} more."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Next, {who} obtains {n} more."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "{n} more come into {who}'s hands."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "Another {n} join what {who} has."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "{who} finds {n} more after that."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "{n} additional ones go to {who}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 34,
+     "text": "A further {n} end up with {who}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 35,
+     "text": "{n} more fall into {who}'s possession."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "Then {who} finds {n} more."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "Afterward, {who} picks up another {n}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "Later, {who} receives {n} additional ones."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 39,
+     "text": "Subsequently, {who} acquires {n} more of them."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 40,
+     "text": "{who} gathers {n} extra ones."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 41,
+     "text": "{who} obtains another {n} of them."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 42,
+     "text": "{n} more are found by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 43,
+     "text": "{who} is given another {n} of them."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 44,
+     "text": "Another {n} are picked up by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 45,
+     "text": "{n} more get added to what {who} holds."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 46,
+     "text": "There is a gain of {n} more for {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 47,
+     "text": "{who} is handed {n} additional ones."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 48,
+     "text": "Turn back to {who}. Another {n} are gained."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 49,
+     "text": "Something changes for {who}. The total goes up by {n}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 50,
+     "text": "Watch what happens next to {who}. An extra {n} of them are collected."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 51,
+     "text": "As things move along, {who} manages to pick up {n} more."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 52,
+     "text": "In the next step, we see that {who} gets an additional {n} of them."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 53,
+     "text": "Looking at {who} again, we notice that the stock increases by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "{who} picks up {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "Then {who} comes by {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "{who} gains {n} more of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "{who} gets {n} extra."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "After that, {who} collects {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "{who} takes in {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "{who} adds {n} to the pile."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "Luck brings {who} {n} more of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "{who} discovers {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "The count of {who} goes up by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "{who} now has {n} more than before."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "Another {n}: found by {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "{who} stumbles on {n} more of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "Later {who} obtains {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "{who} is lucky and finds {n} more of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "For {who}, the find is {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "{who} spots {n} more and keeps the find."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "{who} ends up with an extra {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "{who} gathers an additional {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "Add {n} to what {who} has."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "{who} acquires {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "Soon {who} is up by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "The pile of {who} gets {n} bigger."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 77,
+     "text": "{who} turns up {n} more of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 78,
+     "text": "What {who} has grows by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 79,
+     "text": "{who} happens upon a further {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 80,
+     "text": "By chance {who} lands {n} more."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 81,
+     "text": "{who} increases the pile by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 82,
+     "text": "Plus {n} for {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 83,
+     "text": "{who} ends up finding {n} more."
+    }
+   ]
+  },
+  "c_give": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} of them that {who} hands to {other}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "To {other} go {n} of them, from {who}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many of them does {who} hand to {other}? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} of them, and they pass from {who} to {other}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {other} gets {n} of them from {who}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Out of the hands of {who}, {n} of them reach {other}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} gives {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "{who} gives {other} {n} of the ones they have."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Across to {other} pass {n} of them, handed on by {who}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "Next, {who} gives {n} of them away to {other}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Then {who} hands {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "The gift of {who} to {other} is {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "After that, {who} hands {n} of them across to {other}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Then {who} gives {n} of them to {other} as a gift."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "{who} passes {n} of them over to {other}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "{who} hands over {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "As expected, {who} gives {other} {n} of them right there."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "{who} gives {other} {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Next, {who} gives {n} of them to {other} and keeps the rest."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "After that, {who} gives {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "Which of them go to {other}? {n}, from {who}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Sure enough, {who} hands over {n} of them to {other} on the spot."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Next, {who} hands {n} of them over to {other}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "In fact, {who} gives {n} of them to {other} without a word."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "It is {other} who receives {n} of them from {who}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Next, {who} offers {n} of them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Then {who} gives {n} of them to {other} to keep."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Counting out {n} of them, {who} gives them to {other}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "In short, {who} gives {other} {n} of the ones they have."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Above all, {who} passes {n} of them over to {other} at once."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "To {other}, {who} passes {n} of them."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "{other} receives {n} of them from {who}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "{other} gets {n} of them straight from {who}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 33,
+     "text": "{who} donates {n} of them to {other}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 34,
+     "text": "{who} transfers a total of {n} of them to {other}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "{who} passes {n} of them along to {other}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "{who} delivers {n} of the ones on hand to {other}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "{who} turns {n} of them over to {other}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "{who} sends {n} of them across to {other}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 39,
+     "text": "{n} of them are given to {other} by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 40,
+     "text": "{other} is handed {n} of them by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "A batch of {n} of them is passed to {other} by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 42,
+     "text": "{other} is supplied with {n} of them by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 43,
+     "text": "There is a transfer of {n} of them from {who} to {other}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 44,
+     "text": "{who} parts with {n} of them. They all go to {other}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 45,
+     "text": "Take {n} of them from what {who} holds. Those now belong to {other}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 46,
+     "text": "In the next move, {who} takes {n} of them and hands them over to {other}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 47,
+     "text": "When {who} sets aside {n} of them, they go directly into the hands of {other}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 48,
+     "text": "As things proceed, we see {who} passing {n} of them directly to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 49,
+     "text": "{who} lets {other} have {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 50,
+     "text": "{who} passes {n} of them on to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 51,
+     "text": "{who} makes {other} a gift of {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 52,
+     "text": "From the pile of {who}, {other} is given {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "{who} sends {n} of them over to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "{other} is passed {n} of them by {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "{who} offers {n} of them to {other}, who accepts."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "{who} transfers {n} of them to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "{other} is the new owner of {n} of the ones {who} had."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "{other} takes {n} of them that {who} gives away."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "{who} gives away {n} of them, and {other} is the one who benefits."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "What {who} does next is give {other} {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "{who} presents {other} with {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "Given by {who} to {other}: {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "{other} now holds {n} of them that came from {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "{who} signs {n} of them over to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "As a gift, {other} receives {n} of them from {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "{who} grants {n} of them to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "{who} slips {other} {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "It is {other} who ends up with {n} of them from {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "{who} is generous and gives {n} of them to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "{who} moves {n} of them into the hands of {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "{other} gains {n} of them at the expense of {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "{who} leaves {n} of them with {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "{who} hands {n} of them across to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "A transfer of {n} of them runs from {who} to {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "{who} gives up {n} of them in favour of {other}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "{who} lets {n} of them pass out of hand and into the keeping of {other}."
+    }
+   ]
+  },
+  "c_lose": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} of them that {who} no longer has."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Gone are {n} of them, lost by {who}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many of them does {who} lose? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} of them that {who} loses for good."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {n} of them slip away from {who}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Out of the count of {who} go {n} of them."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 3,
+     "text": "{who} drops and loses {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "{who} breaks {n} of them by accident."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Then {n} of them go missing from {who}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "Next, {who} sells {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{who} loses hold of {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "{who} throws away {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "The count of {who} falls by {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} has {n} of them taken away."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "It is {n} of them that are gone from the count of {who}."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "After that, {who} uses up {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{who} uses {n} of them up."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Spoiled beyond use are {n} of them, at the hands of {who}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "Which of them no longer belong to {who}? {n}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "In fact, {who} loses {n} of them on the spot."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "{n} of them leave the hands of {who} for good."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Then {n} of them are lost by {who}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "Sold off by {who} are {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "{n} of them are lost, and {who} is poorer for it."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Then {who} eats {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "After a while, {who} loses {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Then {who} loses {n} of them for good."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Next, {who} disposes of {n} of them."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "After that, {who} loses {n} of them somewhere."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{who} loses {n} of them."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "Out of {who}'s hands go {n} of them."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "{n} of them are gone from what {who} holds."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "Away from {who} go {n} of them."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "A total of {n} of them vanish from {who}'s stock."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 34,
+     "text": "{n} fewer remain with {who} after that."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "{who} gives up {n} from the lot."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "{who} happens to misplace {n} of them."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "{who} uses up a total of {n} of them."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 38,
+     "text": "A group of {n} of them gets lost by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 39,
+     "text": "{who} is left with {n} fewer of them."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 40,
+     "text": "There is a loss of {n} of them for {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "{n} from {who}'s share are discarded."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 42,
+     "text": "Look at {who} next. A batch of {n} of them is lost."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 43,
+     "text": "Check {who}'s share now. The count drops by {n}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 44,
+     "text": "As things go on, {who} ends up dropping {n} of them."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 45,
+     "text": "In the following step, we see that {who} throws away {n} of them."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 46,
+     "text": "Returning to {who}, we find that the count goes down by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 47,
+     "text": "{who} drops {n} of them for good."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 48,
+     "text": "Then {who} finds {n} of them missing."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 49,
+     "text": "{who} misplaces {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 50,
+     "text": "{who} is down by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 51,
+     "text": "After that, {who} lets {n} of them slip away."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 52,
+     "text": "{who} watches {n} of them vanish."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "{who} throws {n} of them away."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "Bad luck costs {who} {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "The count of {who} goes down by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "{who} now has {n} fewer than before."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "{who} wastes {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "Later {who} is short by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "For {who}, the loss is {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "{who} sees {n} of them roll away for good."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "Subtract {n} from what {who} has."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "{who} uses up {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "Soon {who} has lost {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "The pile of {who} gets {n} smaller."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "After that, {who} has {n} fewer of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "A hole in the bag costs {who} {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "{who} forgets {n} of them somewhere."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "{who} gets rid of {n} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "{who} ends up with {n} less."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "What {who} has shrinks by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "{who} lets {n} of them get away."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "By mischance {who} is {n} poorer."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "{who} reduces the pile by {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "Minus {n} for {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "{who} can no longer find {n} of them."
+    }
+   ]
+  },
+  "c_start": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {n} {items} that {who} has at the start."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "With {n} {items} in hand, {who} begins."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How many {items} does {who} begin with? {n}."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are {n} {items} in the possession of {who} at the start."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} starts with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "The opening tally for {who}: {n} {items}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 21,
+     "text": "{n} {items} sit with {who} when the story opens."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{who} counts {n} {items} at the beginning."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Initially, {who} owns {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Before anything happens, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "The starting point has {who} with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "As it begins, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "{who} starts out with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "{who} begins the scene with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "It is with {n} {items} that {who} is credited at the start."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "First of all, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "When the story starts, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "{who} begins with {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "We begin with {who} having {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "{who} is holding {n} {items} at the start."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "All in all, the story opens with {who} holding {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "To begin with, {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "{who} owns {n} {items} when the story opens."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "The story opens with {who} holding {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "At the start {who} has {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "At the beginning, {who} keeps {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "{who} has {n} {items} to start with."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "At the start, the count for {who} stands at {n} {items}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "{who} has {n} {items} when we begin."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "At first, {who} has {n} {items}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "{who} has {n} {items} to begin with."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "{n} {items} belong to {who} at the start."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "{n} {items} are what {who} holds initially."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "In {who}'s possession at the outset are {n} {items}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 34,
+     "text": "The initial count of {items} for {who} is {n}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "Initially, {who} holds {n} {items}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "At the start, {who} owns {n} {items}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "To begin with, {who} possesses {n} {items}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "In the beginning, {who} carries {n} {items}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 39,
+     "text": "At the outset, {who} keeps {n} {items}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 40,
+     "text": "Before anything happens, {who} starts with {n} {items}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "At the start, {n} {items} are held by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 42,
+     "text": "There are {n} {items} in {who}'s possession at the beginning."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 43,
+     "text": "{n} {items} are initially owned by {who}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 44,
+     "text": "It begins with {who} having {n} {items}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 45,
+     "text": "{who} is found to have {n} {items} at the outset."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 46,
+     "text": "A count of {n} {items} is recorded for {who} at the start."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 47,
+     "text": "Let us start with {who}. At the beginning, the count is {n} {items}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 48,
+     "text": "Look at {who} at the outset. There are {n} {items} on hand."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 49,
+     "text": "We begin our count with {who}. Right at the start, {n} {items} are there."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 50,
+     "text": "When everything begins, {who} is the one who already has {n} {items}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 51,
+     "text": "Before any change takes place, we can see that {who} holds {n} {items}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 52,
+     "text": "As the story opens, the starting collection that {who} holds consists of {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "{who} kicks off with {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "To begin with, {who} holds {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "{n} {items} belong to {who} at the beginning."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "In the beginning there are {n} {items} with {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "The count for {who} begins at {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "The starting count of {items} for {who} is {n}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "Initially there are {n} {items} that {who} owns."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "{who} has {n} {items} in hand before the rest."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "Before any change, {who} is holding {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "We open with {who} holding {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "{who} comes in with {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "There are {n} {items} in the hands of {who} at first."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "First, note that {who} has {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "{who} sets out with {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "The story opens: {who} has {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "At the outset {who} carries {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "{n} is the number of {items} that {who} starts with."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "{who} has a starting stock of {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "On day one {who} has {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "{who} arrives holding {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "Count {n} {items} for {who} at the start."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "Originally, {who} possesses {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "The pile of {who} at the start: {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "The first thing to know: {who} has {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 77,
+     "text": "{items}: {who} has {n} of them at the start."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 78,
+     "text": "As things begin, {n} {items} are with {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 79,
+     "text": "Let {who} start with {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 80,
+     "text": "{who} enters the scene with {n} {items}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 81,
+     "text": "At time zero {who} has exactly {n} {items}."
+    }
+   ]
+  },
+  "ch_base": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {on} that {x} is in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "{on} describes {x} across {k} cases in each set of 10."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How often does {x} turn up {on}? In {k} cases of 10."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are 10 cases, and in {k} of them {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {x} is {on} in {k} cases of 10."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Counting 10 cases gives {x} {on} in {k} of them."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 2,
+     "text": "{k} times out of 10, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "We count {k} of 10 cases with {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "{k} in 10 cases find {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "{k} of the 10 cases have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "In {k} of 10 cases the answer for {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "The cases with {x} {on} number {k} in 10."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Run 10 cases and {k} of them show {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "Across {k} of 10 cases, {x} stays {on}."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{x} is {on} in {k} cases out of 10."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "In {k} of 10 cases the state of {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "{x} is {on} on {k} of 10 occasions."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "In {k} cases out of 10, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "On {k} out of 10 occasions, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "{x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "For {k} of the 10 cases, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "{k} of 10 cases present {x} as {on}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Count {k} of 10 cases where {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Of 10 cases, {k} leave {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "{x} comes out {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "We see {x} {on} in {k} of the 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Out of 10 cases, {k} have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "The tally is {x} {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "In {k} of 10 cases, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "{k} of every 10 cases show {x} {on}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "{x} being {on} happens in {k} of 10 cases."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "The chance that {x} is {on} equals {k} of 10."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "Being {on} occurs for {x} in {k} of 10 cases."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "For {x}, being {on} appears in {k} of 10 cases."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 34,
+     "text": "{k} in 10 trials show {x} {on}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "In {k} of 10 runs, {x} turns out to be {on}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "A share of {k} in 10 instances finds {x} {on}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "Across {k} of 10 observations, {x} is {on}."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "In {k} of 10 outcomes, {x} ends up {on}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 39,
+     "text": "In {k} of 10 cases, {x} is observed to be {on}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 40,
+     "text": "In {k} of the 10 cases, {x} is confirmed as being {on}."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "It is recorded that {k} of 10 cases show {x} as {on}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 42,
+     "text": "Take 10 typical cases. In {k} of them, {x} is {on}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 43,
+     "text": "Look at {x} across 10 cases. Being {on} occurs in {k} of them."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 44,
+     "text": "Picture a set of 10 cases. Among them, {k} have {x} {on}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 45,
+     "text": "If you examine 10 cases in all, you will see that {x} is {on} in {k} of them."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 46,
+     "text": "Of the 10 cases that can arise, there are {k} in which {x} is {on}."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 47,
+     "text": "{k} out of ten cases have {x} {on}."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 48,
+     "text": "{k} of every ten cases have {x} {on}."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 49,
+     "text": "Every ten cases include {k} where {x} is {on}."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 50,
+     "text": "{k} in every 10 cases show {x} as {on}."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 51,
+     "text": "Out of ten cases in total, {k} have {x} {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 52,
+     "text": "{x} turns out {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "The chance of {x} being {on} is {k} in 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "We find {x} {on} in {k} cases of every 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "{k} in 10: that is how often {x} is {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "Expect {x} to be {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "For {x}, the state {on} comes up in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "{x} is {on} with a chance of {k} out of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "On its own, {x} is {on} in {k} out of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "By itself, {x} ends up {on} in {k} cases out of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "The probability that {x} is {on} stands at {k} in 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "Count 10 cases: {x} is {on} in {k} of them."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "As a base rate, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "{x} being {on} happens in {k} out of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "To start with, {x} is {on} in {k} cases of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "With nothing else known, {x} is {on} in {k} of the 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "The number of cases in 10 where {x} is {on} is {k}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "{on} is the state of {x} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "The share of cases with {x} {on} is {k} of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "{x} shows up {on} in {k} cases of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "Generally, {x} shows {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "Look at 10 cases and {x} will be {on} in {k}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "{x} has a chance of {k} in 10 of being {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "For 10 cases, the number with {x} {on} is {k}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "{x} sits {on} in {k} of every 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "In the long run {x} is {on} in {k} cases per 10."
+    },
+    {
+     "axis": "",
+     "extra": true,
+     "index": 77,
+     "source": "reasoning-agent",
+     "text": "Ten cases make a set, and {k} of them have {x} {on}."
+    },
+    {
+     "axis": "",
+     "extra": true,
+     "index": 78,
+     "source": "reasoning-agent",
+     "text": "Take 10 cases: {k} of them show {x} {on}."
+    },
+    {
+     "axis": "",
+     "extra": true,
+     "index": 79,
+     "source": "reasoning-agent",
+     "text": "Across 10 tries, {x} comes out {on} {k} times."
+    },
+    {
+     "axis": "",
+     "extra": true,
+     "index": 80,
+     "source": "reasoning-agent",
+     "text": "Of every 10 cases, {k} find {x} {on}."
+    },
+    {
+     "axis": "",
+     "extra": true,
+     "index": 81,
+     "source": "reasoning-agent",
+     "text": "Ten cases are counted, and {x} is {on} in {k}."
+    },
+    {
+     "axis": "",
+     "extra": true,
+     "index": 82,
+     "source": "reasoning-agent",
+     "text": "Each 10 cases hold {k} with {x} {on}."
+    }
+   ]
+  },
+  "ch_rule": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {on} that {x} is in {k} of 10 cases when {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "{on} is what {x} shows {k} times in 10 with {y} {state}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "How often is {x} {on} given {y} {state}? In {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There are 10 cases with {y} {state}, and {k} of them have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {y} {state} brings {x} {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Of 10 cases with {y} {state}, {k} find {x} {on}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Whenever {y} is {state}, {x} is {on} {k} times in 10."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "If {y} is {state}, {k} of 10 cases leave {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "With {y} {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "If {y} {state}, {x} is {on} in {k} cases out of 10."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "When {y} is {state}, {k} of 10 cases have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "With {y} {state} fixed, {x} shows {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "{x} is {on} in {k} of 10 cases in which {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "For every 10 cases with {y} {state}, {k} have {x} {on}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Should {y} be {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "By all accounts, whenever {y} is {state}, {x} is {on} {k} times in 10."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "If {y} is {state}, then {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "The account runs that should {y} be {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "When {y} is {state}, {x} is {on} on {k} of 10 occasions."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "When {y} is {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "With {y} in the {state} state, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "In {k} of the 10 cases where {y} is {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "To be exact, with {y} {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "{x} is {on} in {k} of 10 cases when {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "In {k} of 10 cases with {y} {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "All in all, if {y} is {state}, then {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "{k} of 10 cases give {x} {on} whenever {y} is {state}."
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "On {k} of 10 occasions with {y} {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "As it happens, on {k} of 10 occasions with {y} {state}, {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "When {y} is {state}, {x} is {on} {k} times in every 10."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "{x} is {on} in {k} of 10 cases whenever {y} is {state}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "In {k} of 10 cases where {y} is {state}, {x} is {on}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "The chance that {x} is {on}, given {y} being {state}, is {k} in 10."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 33,
+     "text": "When {y} is {state}, {x} turns out to be {on} in {k} of 10 trials."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 34,
+     "text": "Given that {y} is {state}, {x} is {on} in {k} of 10 instances."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "Whenever {y} is {state}, {x} ends up {on} in {k} of 10 runs."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "If {y} is {state}, {x} proves to be {on} in {k} of 10 observations."
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "Assuming {y} is {state}, {x} is {on} at a rate of {k} in 10."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 38,
+     "text": "When {y} is found {state}, {x} is observed to be {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 39,
+     "text": "With {y} recorded as {state}, {x} is seen to be {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 40,
+     "text": "Suppose {y} is {state}. Then {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 41,
+     "text": "Take 10 cases in which {y} is {state}. In {k} of them, {x} is {on}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 42,
+     "text": "Start from the condition that {y} is {state}. Under that condition, {k} of 10 cases have {x} {on}."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 43,
+     "text": "If we look only at 10 cases where {y} is {state}, we find that {x} is {on} in {k} of those cases."
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 44,
+     "text": "Whenever the situation has {y} {state}, you can count on {x} being {on} in {k} out of 10 cases."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 45,
+     "text": "With {y} {state}, {x} shows {on} in {k} out of ten cases."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 46,
+     "text": "With {y} {state}, {x} is {on} in {k} of every ten cases."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 47,
+     "text": "When {y} is {state}, every ten cases contain {k} where {x} is {on}."
+    },
+    {
+     "axis": "numbers",
+     "extra": true,
+     "index": 48,
+     "text": "With {y} {state}, out of ten cases in total, {k} have {x} {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 49,
+     "text": "If we know {y} to be {state}, then {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 50,
+     "text": "Given {y} {state}, the chance of {x} being {on} is {k} in 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 51,
+     "text": "Among the cases where {y} is {state}, {x} is {on} in {k} of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 52,
+     "text": "Once {y} is {state}, expect {x} to be {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "Suppose {y} is {state}; then {x} turns out {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "Out of 10 cases with {y} {state}, {x} is {on} in {k}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "The chance that {x} is {on} is {k} in 10 in the cases where {y} is {state}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "In case {y} is {state}, {x} is {on} with a chance of {k} out of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "Every time {y} is {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "{y} being {state} goes with {x} being {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "Under the condition that {y} is {state}, {x} ends up {on} in {k} cases out of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "Take the cases with {y} {state}: in {k} of 10 of them {x} is {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "For {x}, the state {on} comes up in {k} of 10 cases if {y} is {state}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "As long as {y} is {state}, {x} is {on} in {k} cases of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "{k} in 10: that is how often {x} is {on} while {y} is {state}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "Knowing that {y} is {state}, count {x} as {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "Should {y} be {state}, {x} will be {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "After {y} proves {state}, {x} is {on} in {k} out of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "Conditional on {y} being {state}, {x} is {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "Assuming {y} is {state}, the probability that {x} is {on} stands at {k} in 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "Counting only cases with {y} {state}, the number in 10 where {x} is {on} is {k}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "Restricted to {y} {state}, {x} shows {on} in {k} of 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "Look only at cases with {y} {state}: {x} will be {on} in {k} of 10."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "{x} has a chance of {k} in 10 of being {on} when {y} is found {state}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "For 10 cases in which {y} is {state}, the number with {x} {on} is {k}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "On seeing {y} {state}, put {x} at {on} in {k} of every 10 cases."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "In the event of {y} being {state}, {x} sits {on} in {k} of 10 cases."
+    }
+   ]
+  },
+  "q_chance": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "The chance that {x} is {on} is what, in tens of percent?"
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Which chance belongs to {x} being {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Name the likelihood of {x} {on}, in steps of ten percent."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "As you weigh it up, how likely is {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Once everything is weighed, what are the chances of {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Tell me, to the nearest ten percent, the likelihood of {x} being {on}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 12,
+     "text": "What are the odds that {x} is {on}, in tens of percent?"
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "To the nearest ten percent, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "Give the chance of {x} being {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "What is the chance that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "How likely is {x} {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "To the nearest ten percent, how likely is {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "Say the chance of {x} {on} to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "How likely is {x} to be {on}? Round to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "Give the likelihood that {x} is {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "Estimate, to the nearest ten percent, the chance that {x} is {on}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "What is the likelihood of {x} {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Estimate the chance that {x} is {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "How probable is it that {x} is {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "To the nearest ten percent, what chance is there of {x} {on}?"
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "What is the likelihood, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "How likely is it that {x} is {on}? Answer to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "By the close, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "What chance is there that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "How likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Say how likely {x} is to be {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Tell me the chance of {x} being {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "How likely is it, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "What would you say the chance is that {x} is {on}?"
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "In tens of percent, how likely is {x} to be {on}?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "That {x} is {on} — how likely is it, to the nearest ten percent?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "For {x} to be {on}, what is the likelihood, to the nearest ten percent?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "For {x}, how likely is being {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "How likely is {x} to be {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 34,
+     "text": "With {x} being {on} as the outcome, how likely is it, to the nearest ten percent?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "What is the probability, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "What is the chance, to the nearest ten percent, that {x} turns out to be {on}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "What percentage chance, to the nearest ten percent, is there that {x} is {on}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "What is the likelihood, rounded to the closest ten percent, that {x} proves to be {on}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 39,
+     "text": "What chance, rounded to the nearest 10 percent, is there that {x} is {on}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 40,
+     "text": "What share of cases, to the nearest ten percent, have {x} {on}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "What chance is found, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 42,
+     "text": "To the nearest ten percent, what probability is assigned to {x} being {on}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 43,
+     "text": "What chance is estimated, to the nearest ten percent, for {x} to be {on}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 44,
+     "text": "How probable is it found to be, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 45,
+     "text": "To the nearest ten percent, what likelihood is given for {x} being {on}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 46,
+     "text": "How likely is {x} to be found {on}, rounded to the nearest ten percent?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 47,
+     "text": "Consider whether {x} is {on}. To the nearest ten percent, how likely is that?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 48,
+     "text": "Look at {x}. What is the chance, to the nearest ten percent, that being {on} happens?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 49,
+     "text": "We want the probability that {x} is {on}. What is it, rounded to the nearest ten percent?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 50,
+     "text": "Think about the outcome where {x} is {on}. How probable is it to the nearest ten percent?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 51,
+     "text": "If you round your answer to the nearest ten percent, what is the chance that {x} is {on}?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 52,
+     "text": "Taking everything into account and rounding to the nearest ten percent, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "What is the chance, to the nearest ten percent, that {x} is {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "Give the chance that {x} is {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "To the nearest ten percent, what is the probability of {x} being {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "How probable is it that {x} is {on}? Answer to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "Rounded to the nearest ten percent, how likely is {x} {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "State, to the nearest ten percent, the probability that {x} is {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "All told, what percent chance, to the nearest ten, is there that {x} is {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "With what probability, to the nearest ten percent, is {x} {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "Work out the chance of {x} being {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "In percent, to the nearest ten, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "So how often is {x} {on} overall? Answer as a percent, to the nearest ten."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "The probability that {x} is {on}, to the nearest ten percent, is what?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "What percent of cases, to the nearest ten, have {x} {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "Overall, how likely is {x} to end up {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "To the nearest ten percent, estimate the chance of {x} turning out {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "Taking everything into account, how likely is it that {x} is {on}, to the nearest ten percent?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "What should we expect for {x} being {on}, as a chance to the nearest ten percent?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "Compute the probability of {x} being {on}; round to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "How big is the chance that {x} is {on}? Round to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "Now, to the nearest ten percent, how likely is it that {x} is {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "Find the likelihood that {x} is {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "What is the overall chance of {x} being {on}? Use the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "Report how likely {x} is to be {on}, to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "As a percent rounded to the nearest ten, what is the chance that {x} is {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 77,
+     "text": "Is {x} likely to be {on}? Give the chance to the nearest ten percent."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 78,
+     "text": "Name the probability, to the nearest ten percent, that {x} is {on}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 79,
+     "text": "Of all cases, what share, to the nearest ten percent, has {x} {on}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 80,
+     "text": "{x} being {on}: how likely, to the nearest ten percent?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 81,
+     "text": "Put a number on it, to the nearest ten percent: how likely is {x} {on}?"
+    }
+   ]
+  },
+  "q_count": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "The {items} of {who} now number how many?"
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Which number of {items} is {who} left with?"
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Name the count of {items} that {who} now has."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "As the story closes, how many {items} has {who} got?"
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "How many {items}, once everything is done, does {who} hold?"
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Tell me the final count of {items} for {who}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 12,
+     "text": "How many {items} remain with {who}?"
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "How many {items} does {who} have after all that?"
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "Please say how many {items} {who} has at the end."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "What is the total of {items} that {who} has now?"
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "How many {items} are in the hands of {who} now?"
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "By the close, how many {items} does {who} have now?"
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "How many {items} does {who} have now?"
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Do you know how many {items} {who} has now?"
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "How many {items} does {who} count at the end?"
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "What count of {items} does {who} reach at the end?"
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "Count them: how many {items} does {who} have now?"
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "How many {items} is {who} holding now?"
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Now, how many {items} does {who} have?"
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "What number of {items} does {who} have at the end?"
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "Tell me how many {items} {who} has now."
+    },
+    {
+     "axis": "",
+     "index": 1,
+     "text": "How many {items} has {who} got at the end?"
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "Tell me again, tell me how many {items} {who} has now."
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "At the end, how many {items} does {who} have?"
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "How many {items} does {who} own by the end?"
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "At the very end, how many {items} has {who} got at the end?"
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "How many {items} does {who} end up with?"
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "How many {items} are left with {who}?"
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Say how many {items} {who} has now."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "How many {items} does {who} have at the end of it?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "For {who}, how many {items} are there now?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "{who} now has how many {items}?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "At this point, what is {who}'s count of {items}?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "As for {who}, how many {items} remain now?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 34,
+     "text": "With {who} right now, how many {items} are on hand?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "What number of {items} does {who} own at present?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "What total of {items} does {who} possess currently?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "How many {items} does {who} keep at this point?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "What count of {items} does {who} carry in the end?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 39,
+     "text": "How many {items} belong to {who} currently?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 40,
+     "text": "What tally of {items} does {who} hold right now?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "How many {items} are held by {who} now?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 42,
+     "text": "How many {items} are currently owned by {who}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 43,
+     "text": "What count of {items} is left in {who}'s possession now?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 44,
+     "text": "How many {items} are kept by {who} at this point?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 45,
+     "text": "What number of {items} is now found with {who}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 46,
+     "text": "How many {items} are recorded as belonging to {who} now?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 47,
+     "text": "Look at {who} right now. How many {items} are there?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 48,
+     "text": "Check {who}'s current collection. How many {items} does it hold?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 49,
+     "text": "Think about all the {items} that {who} has now. What is the total count?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 50,
+     "text": "After everything that has happened, how many {items} does {who} have now?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 51,
+     "text": "If you count up the {items} in {who}'s hands right now, what number do you get?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 52,
+     "text": "Turn to {who} at the end of all this, and tell me: how many {items} are there?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "How many {items} are with {who} now?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "What number of {items} does {who} have in the end?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "{who} has how many {items} by now?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "In the end, how many {items} belong to {who}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "How many {items} is {who} left with?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "Tell me the number of {items} {who} has now."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "What is the final count of {items} for {who}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "After all this, how many {items} does {who} hold?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "At the end, {who} owns how many {items}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "Give the number of {items} that {who} has at the end."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "How many {items} stay with {who} at the end?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "So how many {items} does {who} end up with?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "Work out how many {items} {who} has now."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "With how many {items} does {who} finish?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "What is the number of {items} in the hands of {who} now?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "Now count: how many {items} has {who} got?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "State how many {items} {who} has at this point."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "Finally, how many {items} does {who} possess?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "How large is the pile of {items} that {who} has now?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "Report the count of {items} that {who} holds now."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "When all is done, how many {items} does {who} have?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "For {who}, how many {items} are there at the end?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "{who} finishes with how many {items}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "What does the count of {items} for {who} come to?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 77,
+     "text": "Name the number of {items} now held by {who}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 78,
+     "text": "How many {items} would {who} count now?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 79,
+     "text": "And the {items} of {who}: how many at the end?"
+    }
+   ]
+  },
+  "q_logic": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "Settle the matter as true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "For {who} and {trait}, the label is true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Kindly settle it: is {who} {trait}, true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is a claim that {who} is {trait}; is it true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever the case, say true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "Tell me the verdict, true, false or unknown, on {who} being {trait}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "index": 1,
+     "text": "Answer true, false or unknown: is {who} {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 18,
+     "text": "At the very end, answer true, false or unknown: is {who} {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 16,
+     "text": "For the claim that {who} is {trait}, say true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 20,
+     "text": "For the last time, for {who} being {trait}, answer true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 6,
+     "text": "Tell me true, false or unknown for this: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 0,
+     "text": "Is it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 14,
+     "text": "Say true, false or unknown: is it so that {who} is {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 15,
+     "text": "Tell me if {who} is {trait}: true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 13,
+     "text": "Is the fact of {who} being {trait} true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 19,
+     "text": "Tell me again, is {who} {trait}? Say true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 11,
+     "text": "Which is it for {who} being {trait}: true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 2,
+     "text": "Is {who} {trait}? Say true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 9,
+     "text": "Give true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 3,
+     "text": "For {who} being {trait}, answer true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 7,
+     "text": "Answer with true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 8,
+     "text": "Is it true that {who} is {trait}? Answer true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 23,
+     "text": "Right at the end, tell me true, false or unknown for this: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 12,
+     "text": "Say true, false or unknown about this: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 10,
+     "text": "Is {who} {trait}? The answer is true, false or unknown."
+    },
+    {
+     "axis": "",
+     "index": 4,
+     "text": "Say whether it is true, false or unknown that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 17,
+     "text": "By the close, is it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "",
+     "index": 5,
+     "text": "Is the claim that {who} is {trait} true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 22,
+     "text": "When all is done, is the claim that {who} is {trait} true, false or unknown?"
+    },
+    {
+     "axis": "",
+     "index": 21,
+     "text": "As the story ends, say whether it is true, false or unknown that {who} is {trait}."
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 30,
+     "text": "That {who} is {trait}: is this true, false, or unknown?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 31,
+     "text": "For {who}, is being {trait} true, false, or unknown?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 32,
+     "text": "Is being {trait} true, false, or unknown in the case of {who}?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 33,
+     "text": "As for being {trait}, is it true, false, or unknown that this applies to {who}?"
+    },
+    {
+     "axis": "order",
+     "extra": true,
+     "index": 34,
+     "text": "Would you say that {who} is {trait} is true, false, or unknown?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 35,
+     "text": "Should we mark it true, false, or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 36,
+     "text": "Does the status come out true, false, or unknown for whether {who} qualifies as {trait}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 37,
+     "text": "Which answer — true, false, or unknown — holds for whether {who} counts as {trait}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 38,
+     "text": "Can we call it true, false, or unknown that {who} proves to be {trait}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 39,
+     "text": "Pick true, false, or unknown: does {who} turn out to be {trait}?"
+    },
+    {
+     "axis": "synonym",
+     "extra": true,
+     "index": 40,
+     "text": "Which of true, false, or unknown fits the claim that {who} is {trait}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 41,
+     "text": "Is the claim that {who} is {trait} judged to be true, false, or unknown?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 42,
+     "text": "Is it established as true, false, or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 43,
+     "text": "Should the statement that {who} is {trait} be rated true, false, or unknown?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 44,
+     "text": "Is {who} found to be {trait}: true, false, or unknown?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 45,
+     "text": "Should {who} being {trait} be taken as true, false, or unknown?"
+    },
+    {
+     "axis": "passive",
+     "extra": true,
+     "index": 46,
+     "text": "Is the proposition that {who} is {trait} considered true, false, or unknown?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 47,
+     "text": "Consider the statement that {who} is {trait}. Is it true, false, or unknown?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 48,
+     "text": "Look at {who} and the quality of being {trait}. Should we answer true, false, or unknown?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 49,
+     "text": "We want to check whether {who} is {trait}. Which of true, false, or unknown is right?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 50,
+     "text": "Think about {who}. When asked whether this person is {trait}, is the answer true, false, or unknown?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 51,
+     "text": "Looking at everything given about {who}, would the claim of being {trait} be true, false, or unknown?"
+    },
+    {
+     "axis": "split",
+     "extra": true,
+     "index": 52,
+     "text": "Take the question of whether {who} is {trait}, and tell me: does it stand as true, false, or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 53,
+     "text": "Can we say that {who} is {trait}? Answer true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 54,
+     "text": "What follows about {who} being {trait}: true, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 55,
+     "text": "Judge the claim that {who} is {trait} as true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 56,
+     "text": "Given all this, is {who} {trait}? Reply true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 57,
+     "text": "Does it follow that {who} is {trait}? Say true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 58,
+     "text": "Tell me whether {who} is {trait}: true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 59,
+     "text": "Is the statement that {who} is {trait} true, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 60,
+     "text": "Rate this as true, false or unknown: {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 61,
+     "text": "About {who}: is being {trait} true, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 62,
+     "text": "Would it be true, false or unknown to call {who} {trait}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 63,
+     "text": "So, {who} is {trait}; is that true, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 64,
+     "text": "Decide: true, false or unknown, that {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 65,
+     "text": "From the facts above, is it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 66,
+     "text": "Which is it, true, false or unknown, that {who} is {trait}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 67,
+     "text": "Mark the sentence \"{who} is {trait}\" as true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 68,
+     "text": "Now the question: is it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 69,
+     "text": "Do the rules make it true, false or unknown that {who} is {trait}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 70,
+     "text": "Is {who} {trait}? Choose among true, false and unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 71,
+     "text": "Should we hold that {who} is {trait}? Give true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 72,
+     "text": "Report true, false or unknown for the claim that {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 73,
+     "text": "In the end, is {who} {trait}? True, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 74,
+     "text": "How does the claim \"{who} is {trait}\" stand: true, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 75,
+     "text": "True, false or unknown, please: is {who} {trait}?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 76,
+     "text": "Is it known that {who} is {trait}? Answer true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 77,
+     "text": "Of {who} being {trait}, what can be said: true, false or unknown?"
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 78,
+     "text": "Check the claim that {who} is {trait} and return true, false or unknown."
+    },
+    {
+     "axis": "mixed",
+     "extra": true,
+     "index": 79,
+     "text": "{who} and {trait}: does the first have the second? True, false or unknown."
+    }
+   ]
+  },
+  "r_and": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {trait3} that comes with {trait} and {trait2} together."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of anyone both {trait} and {trait2}, this holds: {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Is a person who is {trait} and {trait2} also {trait3}? Always."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no one {trait} and {trait2} who is not {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {trait} with {trait2} brings {trait3}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "{trait3} is what you get when {trait} and {trait2} meet."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 21,
+     "text": "As it happens, all who are {trait} and {trait2} are {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 11,
+     "text": "Whoever is {trait} and {trait2} is also {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 3,
+     "text": "All who are {trait} and {trait2} are {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 13,
+     "text": "If someone is {trait} and {trait2}, then that one is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "index": 17,
+     "text": "No one who is {trait} and {trait2} fails to be {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 0,
+     "text": "Everyone who is both {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 20,
+     "text": "All in all, if somebody is {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 23,
+     "text": "The account runs that anyone {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 2,
+     "text": "If somebody is {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 14,
+     "text": "It holds that everyone {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 4,
+     "text": "Whoever is {trait} and {trait2} is {trait3} too."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 18,
+     "text": "By all accounts, everyone who is both {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 16,
+     "text": "If you are {trait} and {trait2}, you are {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 5,
+     "text": "Anyone {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 10,
+     "text": "Whenever someone is {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 8,
+     "text": "Those who are {trait} and {trait2} are also {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 19,
+     "text": "To be exact, anyone who is {trait} and {trait2} is also {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 6,
+     "text": "Being {trait} and {trait2} means being {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 1,
+     "text": "Anyone who is {trait} and {trait2} is also {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 12,
+     "text": "Everyone who is {trait} and {trait2} is {trait3} as well."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 22,
+     "text": "We learn that whoever is {trait} and {trait2} is {trait3} too."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 9,
+     "text": "If a person is {trait} and {trait2}, that person is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 7,
+     "text": "Every person who is {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 15,
+     "text": "Anyone who happens to be {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 30,
+     "text": "Someone is {trait3} if they are both {trait} and {trait2}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 31,
+     "text": "Being {trait3} follows whenever a person is {trait} and {trait2}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 32,
+     "text": "A person is {trait3} provided they are {trait} as well as {trait2}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 33,
+     "text": "Whoever is {trait2} and {trait} is {trait3} too."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 34,
+     "text": "Being {trait3} holds for everyone who is {trait} and {trait2}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 35,
+     "text": "You are {trait3} whenever you are {trait2} and {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 36,
+     "text": "Anyone who is both {trait} and {trait2} qualifies as {trait3}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 37,
+     "text": "Being {trait} as well as {trait2} guarantees being {trait3}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 38,
+     "text": "Every person who counts as {trait} and {trait2} proves to be {trait3}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 39,
+     "text": "If someone is {trait} along with being {trait2}, that person is {trait3}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 40,
+     "text": "All individuals who combine being {trait} with being {trait2} must be {trait3}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 41,
+     "text": "Whoever is simultaneously {trait} and {trait2} counts as {trait3}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 42,
+     "text": "It is known that anyone who is {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 43,
+     "text": "People who are {trait} and {trait2} are counted as being {trait3}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 44,
+     "text": "It holds as a rule that whoever is both {trait} and {trait2} is {trait3}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 45,
+     "text": "Everyone found to be {trait} and {trait2} is recognized as being {trait3}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 46,
+     "text": "It is established that being {trait} and {trait2} entails being {trait3}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 47,
+     "text": "All those judged to be {trait} and {trait2} are taken to be {trait3}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 48,
+     "text": "Suppose a person is {trait} and {trait2}. Then that person is {trait3}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 49,
+     "text": "Take someone who is {trait}. If that same person is also {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 50,
+     "text": "Consider everyone who is both {trait} and {trait2}. Each of them is {trait3}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 51,
+     "text": "Whenever we meet an individual who is {trait} and {trait2}, we know that this individual is {trait3}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 52,
+     "text": "If you pick any person who happens to be {trait} and {trait2}, you will see that the person is {trait3}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 53,
+     "text": "There is a rule for people who are {trait} and {trait2}: without exception, every such person is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 54,
+     "text": "Being {trait} and {trait2} together brings being {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 55,
+     "text": "All people who are {trait} and also {trait2} are {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 56,
+     "text": "If a person is {trait} and {trait2}, then that person is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 57,
+     "text": "Whoever combines {trait} with {trait2} is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 58,
+     "text": "{trait} plus {trait2} implies {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 59,
+     "text": "Each person who is {trait} as well as {trait2} is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 60,
+     "text": "From being {trait} and {trait2} it follows that one is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 61,
+     "text": "The people who are both {trait} and {trait2} are all {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 62,
+     "text": "{trait3} is a mark of everyone who is {trait} and {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 63,
+     "text": "A rule: {trait} with {trait2} means {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 64,
+     "text": "Whenever a person is {trait} and {trait2} at once, {trait3} applies to them too."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 65,
+     "text": "Anybody {trait} and {trait2} is bound to be {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 66,
+     "text": "It holds for all: {trait} and {trait2}, therefore {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 67,
+     "text": "Take any person who is {trait} and {trait2}; that person is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 68,
+     "text": "{trait} and {trait2} together guarantee {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 69,
+     "text": "Being {trait} and {trait2} is enough to be {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 70,
+     "text": "Someone {trait} who is also {trait2} is {trait3} as well."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 71,
+     "text": "When {trait} meets {trait2} in one person, that person is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 72,
+     "text": "Any {trait} person who is {trait2} too is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 73,
+     "text": "To be {trait} and {trait2} is to be {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 74,
+     "text": "Once someone is both {trait} and {trait2}, they are {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 75,
+     "text": "People with the two traits {trait} and {trait2} are {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 76,
+     "text": "If {trait} and {trait2} hold for a person, so does {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 77,
+     "text": "The pair {trait}, {trait2} leads to {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 78,
+     "text": "In every case, anyone {trait} and {trait2} proves {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 79,
+     "text": "{trait3} is what all people who are {trait} and {trait2} are."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 80,
+     "text": "Given that somebody is {trait} and {trait2}, conclude that they are {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 81,
+     "text": "Should a person be {trait} and {trait2}, that person is {trait3}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 82,
+     "text": "{trait3} follows wherever {trait} and {trait2} are found together."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 83,
+     "text": "For {trait3} it suffices to be {trait} and {trait2}."
+    }
+   ]
+  },
+  "r_fact": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {trait} that {who} happens to be."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of {who}, this much is certain: {trait}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Would you say {who} is {trait}? Yes."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no doubt about {who}: {trait}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "The one sure thing about {who} is {trait}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 3,
+     "text": "One is told that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 10,
+     "text": "We are told that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 18,
+     "text": "We hold it as true that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 15,
+     "text": "You may take it that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 11,
+     "text": "It turns out that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 14,
+     "text": "{who} is known to be {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 4,
+     "text": "{who} is {trait}, as it happens."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 22,
+     "text": "Beyond doubt, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 23,
+     "text": "All agree that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 1,
+     "text": "We know that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 9,
+     "text": "Here is a fact: {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 21,
+     "text": "The list has it that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 16,
+     "text": "As a matter of fact, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 5,
+     "text": "The record says {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 7,
+     "text": "It is noted that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 6,
+     "text": "As we know, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 17,
+     "text": "{who} can be described as {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 13,
+     "text": "The facts state that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 19,
+     "text": "Bear in mind that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 12,
+     "text": "According to what we have, {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 20,
+     "text": "{trait}, then, is what {who} is."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 2,
+     "text": "It is a fact that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 8,
+     "text": "{who} happens to be {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 0,
+     "text": "{who} is {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 30,
+     "text": "Being {trait} describes {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 31,
+     "text": "Among those who are {trait} stands {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 32,
+     "text": "That {who} is {trait}, everyone acknowledges."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 33,
+     "text": "The quality of being {trait} belongs to {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 34,
+     "text": "To be {trait} holds true of {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 35,
+     "text": "In the group of those who are {trait}, we find {who}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 36,
+     "text": "Everyone recognizes that {who} is {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 37,
+     "text": "We know with certainty that {who} is {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 38,
+     "text": "{who} clearly qualifies as {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 39,
+     "text": "Facts show that {who} counts as {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 40,
+     "text": "{who} genuinely turns out to be {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 41,
+     "text": "Without doubt, {who} proves to be {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 42,
+     "text": "It is established that {who} is {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 43,
+     "text": "It is confirmed by all that {who} is {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 44,
+     "text": "{who} is recognized as being {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 45,
+     "text": "It holds as a fact that {who} is {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 46,
+     "text": "{who} is counted among those who are {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 47,
+     "text": "Consider {who}. This person is {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 48,
+     "text": "Let us look at {who}. Being {trait} is a fact here."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 49,
+     "text": "There is a clear fact concerning {who}. The individual in question is {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 50,
+     "text": "When we examine what is known about {who}, we see that the person is {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 51,
+     "text": "As for {who}, everyone who checks finds that the person is {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 52,
+     "text": "Turning to {who}, we have a settled truth, namely that being {trait} applies."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 53,
+     "text": "{who} counts as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 54,
+     "text": "Among the {trait} people we find {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 55,
+     "text": "One {trait} person here is {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 56,
+     "text": "{who} belongs with those who are {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 57,
+     "text": "Everybody knows {who} to be {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 58,
+     "text": "The word for {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 59,
+     "text": "{who}, as it happens, is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 60,
+     "text": "Call {who} {trait}; it is accurate."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 61,
+     "text": "{trait} is what {who} is."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 62,
+     "text": "{who} is {trait}, plain and simple."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 63,
+     "text": "People describe {who} as {trait}, and rightly."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 64,
+     "text": "We can take it that {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 65,
+     "text": "On the list of {trait} people stands {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 66,
+     "text": "{who} is {trait}, that much is settled."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 67,
+     "text": "Being {trait} is true of {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 68,
+     "text": "The record shows {who} as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 69,
+     "text": "As for {who}: {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 70,
+     "text": "{who} turns out to be {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 71,
+     "text": "It has been established that {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 72,
+     "text": "{trait} describes {who} well."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 73,
+     "text": "Note that {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 74,
+     "text": "A plain fact about {who}: {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 75,
+     "text": "{who} is one of the {trait} ones."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 76,
+     "text": "Everyone would call {who} {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 77,
+     "text": "By every account, {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 78,
+     "text": "Put {who} down as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 79,
+     "text": "{who} qualifies as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 80,
+     "text": "In {who} we have someone {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 81,
+     "text": "What {who} is, is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 82,
+     "text": "{trait}: that is {who}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 83,
+     "source": "reasoning-agent",
+     "text": "It would be wrong to deny that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 84,
+     "source": "reasoning-agent",
+     "text": "No one could say {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 85,
+     "source": "reasoning-agent",
+     "text": "{trait} is the right word for {who}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 86,
+     "source": "reasoning-agent",
+     "text": "Asked whether {who} is {trait}, we answer yes."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 87,
+     "source": "reasoning-agent",
+     "text": "Nobody doubts that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 88,
+     "source": "reasoning-agent",
+     "text": "{who} never fails to be {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 89,
+     "source": "reasoning-agent",
+     "text": "To call {who} {trait} would be true."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 90,
+     "source": "reasoning-agent",
+     "text": "{who} turns out to be {trait} after all."
+    }
+   ]
+  },
+  "r_if": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is {trait2} that comes with {trait}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of anyone {trait}, this holds: {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Is someone {trait} ever {trait2}? Always."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no {trait} person without {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {trait} brings {trait2} with it."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "{trait2} is what you get with every {trait} person."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 4,
+     "text": "Whoever is {trait} is {trait2} too."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 2,
+     "text": "If somebody is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 23,
+     "text": "We learn that whoever is {trait} is {trait2} too."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 0,
+     "text": "Everyone who is {trait} is also {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 3,
+     "text": "All who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 12,
+     "text": "Whoever is {trait} is also {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 22,
+     "text": "As it happens, all who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 13,
+     "text": "All {trait} people are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 7,
+     "text": "Every {trait} person is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 16,
+     "text": "It holds that everyone {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 5,
+     "text": "Anyone {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 19,
+     "text": "By all accounts, everyone who is {trait} is also {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 15,
+     "text": "You will find that anyone {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 14,
+     "text": "If someone is {trait}, then that one is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 8,
+     "text": "Those who are {trait} are also {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 1,
+     "text": "Anyone who is {trait} is {trait2} as well."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 6,
+     "text": "Being {trait} means being {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 18,
+     "text": "If you are {trait}, you are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 9,
+     "text": "If a person is {trait}, that person is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 17,
+     "text": "Anyone who happens to be {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 21,
+     "text": "All in all, if somebody is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 10,
+     "text": "Any person who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 11,
+     "text": "Whenever someone is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "index": 20,
+     "text": "To be exact, anyone who is {trait} is {trait2} as well."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 30,
+     "text": "Someone is {trait2} if they are {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 31,
+     "text": "Being {trait2} always follows from being {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 32,
+     "text": "A person is {trait2} whenever that person is {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 33,
+     "text": "You are {trait2} provided that you are {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 34,
+     "text": "Being {trait2} holds for everyone who is {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 35,
+     "text": "To be {trait2} applies to every individual who is {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 36,
+     "text": "Every individual who is {trait} also qualifies as {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 37,
+     "text": "Being {trait} guarantees being {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 38,
+     "text": "All people who count as {trait} prove to be {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 39,
+     "text": "Anyone who turns out to be {trait} must be {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 40,
+     "text": "Whoever qualifies as {trait} is likewise sure to be {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 41,
+     "text": "It is known that anyone who is {trait} is {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 42,
+     "text": "Everyone who is {trait} is counted as being {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 43,
+     "text": "It holds as a rule that whoever is {trait} is {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 44,
+     "text": "Those who are {trait} are recognized as being {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 45,
+     "text": "It is established that being {trait} entails being {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 46,
+     "text": "Anyone found to be {trait} is also judged to be {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 47,
+     "text": "Suppose someone is {trait}. Then that person is {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 48,
+     "text": "Take any person who is {trait}. Being {trait2} holds for that person as well."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 49,
+     "text": "Consider everyone who happens to be {trait}. Each of them is {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 50,
+     "text": "Whenever we meet an individual who is {trait}, we know at once that this individual is {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 51,
+     "text": "If you pick any person from the group that is {trait}, you will find that the person is {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 52,
+     "text": "There is a rule about anyone who is {trait}: without exception, that person is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 53,
+     "text": "Being {trait} brings being {trait2} with it."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 54,
+     "text": "All the {trait} people are {trait2} as well."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 55,
+     "text": "{trait} people are, without exception, {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 56,
+     "text": "If a person is {trait}, then that person is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 57,
+     "text": "To be {trait} is to be {trait2} too."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 58,
+     "text": "Once someone is {trait}, they are {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 59,
+     "text": "{trait} implies {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 60,
+     "text": "Each person who is {trait} is {trait2} also."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 61,
+     "text": "From being {trait} it follows that one is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 62,
+     "text": "Pick anyone {trait}: that same person is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 63,
+     "text": "The {trait} are all {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 64,
+     "text": "{trait2} is a mark of everyone {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 65,
+     "text": "Wherever someone is {trait}, that someone is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 66,
+     "text": "A rule: {trait} means {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 67,
+     "text": "Whenever a person is {trait}, {trait2} applies to them too."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 68,
+     "text": "Anybody {trait} is bound to be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 69,
+     "text": "Among the {trait} people, all are {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 70,
+     "text": "It holds for all: {trait}, therefore {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 71,
+     "text": "People who are {trait} turn out {trait2} every time."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 72,
+     "text": "Take any {trait} person; that person is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 73,
+     "text": "{trait} guarantees {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 74,
+     "text": "Being {trait} is enough to be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 75,
+     "text": "The set of {trait} people lies inside the set of {trait2} people."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 76,
+     "text": "One who is {trait} is thereby {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 77,
+     "text": "In every case, any {trait} person proves {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 78,
+     "text": "{trait2} is what all {trait} people are."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 79,
+     "text": "Given that somebody is {trait}, conclude that they are {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 80,
+     "text": "Should a person be {trait}, that person is {trait2} as well."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 81,
+     "text": "{trait2} follows wherever {trait} is found."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 82,
+     "text": "For {trait2} it suffices to be {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 83,
+     "source": "reasoning-agent",
+     "text": "No one who is {trait} fails to be {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 84,
+     "source": "reasoning-agent",
+     "text": "Not a single {trait} person lacks being {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 85,
+     "source": "reasoning-agent",
+     "text": "{trait2} is never missing in someone {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 86,
+     "source": "reasoning-agent",
+     "text": "Asked whether a {trait} person is {trait2}, we answer yes."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_cue",
+     "extra": true,
+     "index": 87,
+     "source": "reasoning-agent",
+     "text": "You never meet someone {trait} who is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 88,
+     "source": "reasoning-agent",
+     "text": "{trait2} follows wherever someone is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 89,
+     "source": "reasoning-agent",
+     "text": "{trait2} is present in all who are {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 90,
+     "source": "reasoning-agent",
+     "text": "{trait2} is true of everyone who is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "positive_no_cue",
+     "extra": true,
+     "index": 91,
+     "source": "reasoning-agent",
+     "text": "Being {trait} makes a person {trait2}."
+    }
+   ]
+  },
+  "r_ifnot": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is never {trait2} that comes with {trait}."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of anyone {trait}, this holds: not {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Is someone {trait} ever {trait2}? Never."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no {trait} person who is {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {trait} rules out {trait2}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "{trait2} is what you never get with those who are {trait}."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 22,
+     "text": "As it happens, none who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 7,
+     "text": "No {trait} person is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 19,
+     "text": "By all accounts, nobody who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 1,
+     "text": "No one who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 9,
+     "text": "If a person is {trait}, that person is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 0,
+     "text": "Nobody who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 21,
+     "text": "All in all, if somebody is {trait}, they are not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 14,
+     "text": "If someone is {trait}, then that one is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 11,
+     "text": "Any person who is {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 3,
+     "text": "None who are {trait} are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 20,
+     "text": "To be exact, no one who is {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 13,
+     "text": "No {trait} people are {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 15,
+     "text": "You will find that anyone {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 17,
+     "text": "Anyone who happens to be {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 2,
+     "text": "If somebody is {trait}, they are not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 12,
+     "text": "Whenever someone is {trait}, they are not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 18,
+     "text": "If you are {trait}, you are not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 16,
+     "text": "It holds that nobody {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 6,
+     "text": "Being {trait} means not being {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 4,
+     "text": "Whoever is {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 5,
+     "text": "Anyone {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 23,
+     "text": "We learn that whoever is {trait} is not {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 10,
+     "text": "No one {trait} is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 8,
+     "text": "Those who are {trait} are not {trait2}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 30,
+     "text": "You are not {trait2} if you are {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 31,
+     "text": "Being {trait2} does not hold for anyone who is {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 32,
+     "text": "Someone is not {trait2} whenever they are {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 33,
+     "text": "To be {trait2} does not apply to whoever is {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 34,
+     "text": "A person does not count as {trait2} if that person is {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 35,
+     "text": "Whoever is {trait} does not qualify as {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 36,
+     "text": "Anyone who counts as {trait} is not {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 37,
+     "text": "If someone is {trait}, that person is not {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 38,
+     "text": "Those who prove to be {trait} do not turn out to be {trait2}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 39,
+     "text": "Any person who is {trait} stays outside the group of those who are {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 40,
+     "text": "It is established that whoever is {trait} is not {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 41,
+     "text": "Anyone who is {trait} is excluded from being {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 42,
+     "text": "It holds as a rule that a person who is {trait} is not {trait2}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 43,
+     "text": "Those who are {trait} are not counted as being {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 44,
+     "text": "Suppose someone is {trait}. Then that person is not {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 45,
+     "text": "Take any individual who is {trait}. Being {trait2} does not apply there."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 46,
+     "text": "Consider all people who are {trait}. None of them is {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 47,
+     "text": "Whenever we find a person who is {trait}, we know right away that this person is not {trait2}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 48,
+     "text": "There is a clear rule for everyone who is {trait}, namely that they are not {trait2}."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 49,
+     "text": "Whoever is {trait} fails to be {trait2}."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 50,
+     "text": "Being {trait} rules out being {trait2}."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 51,
+     "text": "Anyone who is {trait} cannot be {trait2}."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 52,
+     "text": "Whoever is {trait} is by no means {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 53,
+     "text": "Being {trait} leaves no room for being {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 54,
+     "text": "None of the {trait} people are {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 55,
+     "text": "{trait} people are never {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 56,
+     "text": "If a person is {trait}, then that person is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 57,
+     "text": "To be {trait} is to not be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 58,
+     "text": "Once someone is {trait}, they cannot be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 59,
+     "text": "{trait2} is excluded for anyone {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 60,
+     "text": "Each person who is {trait} is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 61,
+     "text": "From being {trait} it follows that one is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 62,
+     "text": "Pick anyone {trait}: that same person is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 63,
+     "text": "The {trait} are never {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 64,
+     "text": "There is not one {trait} person who is {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 65,
+     "text": "Wherever someone is {trait}, that someone is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 66,
+     "text": "A rule: {trait} means not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 67,
+     "text": "Whenever a person is {trait}, {trait2} does not apply to them."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 68,
+     "text": "Anybody {trait} fails to be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 69,
+     "text": "Among the {trait} people, none are {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 70,
+     "text": "It holds for all: {trait}, therefore not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 71,
+     "text": "People who are {trait} never turn out {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 72,
+     "text": "Take any {trait} person; that person is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 73,
+     "text": "{trait} and {trait2} never go together."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 74,
+     "text": "Being {trait} is enough to not be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 75,
+     "text": "The set of {trait} people lies outside the set of {trait2} people."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 76,
+     "text": "One who is {trait} is thereby not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 77,
+     "text": "In every case, any {trait} person proves not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 78,
+     "text": "{trait2} is what no {trait} person is."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 79,
+     "text": "Nobody can be {trait} and still be {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 80,
+     "text": "Given that somebody is {trait}, conclude that they are not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 81,
+     "text": "Should a person be {trait}, that person is not {trait2}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 82,
+     "text": "{trait2} is never found where {trait} is."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 83,
+     "source": "reasoning-agent",
+     "text": "Everyone who is {trait} is free of being {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 84,
+     "source": "reasoning-agent",
+     "text": "Anyone {trait} stays clear of being {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 85,
+     "source": "reasoning-agent",
+     "text": "{trait2} is absent in all who are {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 86,
+     "source": "reasoning-agent",
+     "text": "Asked whether a {trait} person is {trait2}, we answer no."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 87,
+     "source": "reasoning-agent",
+     "text": "{trait2} fails for everyone who is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 88,
+     "source": "reasoning-agent",
+     "text": "Being {trait} keeps a person from being {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 89,
+     "source": "reasoning-agent",
+     "text": "No one who is {trait} manages to be {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 90,
+     "source": "reasoning-agent",
+     "text": "Not a single {trait} person ends up {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 91,
+     "source": "reasoning-agent",
+     "text": "{trait2} is never found in someone {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 92,
+     "source": "reasoning-agent",
+     "text": "You never meet someone {trait} who is {trait2}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 93,
+     "source": "reasoning-agent",
+     "text": "{trait2} vanishes wherever someone is {trait}."
+    }
+   ]
+  },
+  "r_not": {
+   "held": [
+    {
+     "axis": "",
+     "index": 24,
+     "text": "It is not {trait} that {who} is."
+    },
+    {
+     "axis": "",
+     "index": 25,
+     "text": "Of {who}, this much is certain: not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 26,
+     "text": "Would you say {who} is {trait}? No."
+    },
+    {
+     "axis": "",
+     "index": 27,
+     "text": "There is no doubt about {who}: not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 28,
+     "text": "Whatever else happens, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "index": 29,
+     "text": "The one sure thing about {who} is that {trait} does not apply."
+    }
+   ],
+   "taught": [
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 15,
+     "text": "We hold it as true that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 0,
+     "text": "{who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 18,
+     "text": "The list has it that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 19,
+     "text": "According to the facts, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "index": 23,
+     "text": "{who} is far from {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 14,
+     "text": "As a matter of fact, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 16,
+     "text": "Bear in mind that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 4,
+     "text": "The record says {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 22,
+     "text": "All agree that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 3,
+     "text": "{who} is not {trait} at all."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 5,
+     "text": "As we know, {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 12,
+     "text": "{who} is known not to be {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 13,
+     "text": "You may take it that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 10,
+     "text": "It turns out that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 2,
+     "text": "It is a fact that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 11,
+     "text": "The facts state that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 6,
+     "text": "It is noted that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 7,
+     "text": "{who} happens not to be {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 9,
+     "text": "We are told that {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 20,
+     "text": "It is not the case that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 8,
+     "text": "Here is a fact: {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 17,
+     "text": "Not {trait}, not at all, is {who}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 21,
+     "text": "Settled beyond doubt: {who} is not {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "index": 1,
+     "text": "We know that {who} is not {trait}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 30,
+     "text": "Being {trait} does not describe {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 31,
+     "text": "That {who} is not {trait} is a settled fact."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 32,
+     "text": "Among those who are {trait}, you will not find {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 33,
+     "text": "The quality of being {trait} does not belong to {who}."
+    },
+    {
+     "axis": "order",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 34,
+     "text": "Being {trait} is not a trait of {who}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 35,
+     "text": "Everyone knows that {who} does not count as {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 36,
+     "text": "We are certain that {who} does not qualify as {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 37,
+     "text": "Facts confirm that {who} is not {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 38,
+     "text": "The truth is that {who} does not prove to be {trait}."
+    },
+    {
+     "axis": "synonym",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 39,
+     "text": "All agree that {who} does not turn out to be {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 40,
+     "text": "{who} is excluded from those who are {trait}."
+    },
+    {
+     "axis": "passive",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 41,
+     "text": "{who} is not counted as being {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 42,
+     "text": "Consider {who}. That person is not {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 43,
+     "text": "Look at {who} first. Being {trait} does not apply here."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 44,
+     "text": "Take the case of {who}. We know for sure that this individual is not {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 45,
+     "text": "When we check what holds for {who}, we find that the person is not {trait}."
+    },
+    {
+     "axis": "split",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 46,
+     "text": "As for {who}, all the facts agree that being {trait} is not the case."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 47,
+     "text": "{who} is by no means {trait}."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 48,
+     "text": "{who} fails to be {trait}."
+    },
+    {
+     "axis": "negation",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 49,
+     "text": "{who} is in no way {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 50,
+     "text": "{who} does not count as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 51,
+     "text": "Nobody would call {who} {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 52,
+     "text": "There is no sense in which {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 53,
+     "text": "It would be false to say that {who} is {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 54,
+     "text": "{who} isn't {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 55,
+     "text": "Among the {trait} people we do not find {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 56,
+     "text": "{who} is not {trait}, plain and simple."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 57,
+     "text": "The word {trait} does not fit {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 58,
+     "text": "{trait} is an incorrect description of {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 59,
+     "text": "We can take it that {who} is not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 60,
+     "text": "Being {trait} is not true of {who}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 61,
+     "text": "{who} cannot be called {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 62,
+     "text": "The record shows {who} as not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 63,
+     "text": "{who} stays outside the {trait} group."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 64,
+     "text": "As for {who}: not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 65,
+     "text": "{trait} is what {who} is not."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 66,
+     "text": "{who} turns out not to be {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 67,
+     "text": "It has been established that {who} is not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 68,
+     "text": "A plain fact about {who}: not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 69,
+     "text": "{who} is not one of the {trait} ones."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 70,
+     "text": "No, {who} is not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 71,
+     "text": "That {who} is {trait} is false."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 72,
+     "text": "People describe {who} as not {trait}, and rightly."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 73,
+     "text": "By every account, {who} is not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 74,
+     "text": "Do not put {who} down as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 75,
+     "text": "{who} does not qualify as {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 76,
+     "text": "In {who} we have someone who is not {trait}."
+    },
+    {
+     "axis": "mixed",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 77,
+     "text": "{who} is excluded from the {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 78,
+     "source": "reasoning-agent",
+     "text": "{who} is free of being {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 79,
+     "source": "reasoning-agent",
+     "text": "To call {who} {trait} would be false."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 80,
+     "source": "reasoning-agent",
+     "text": "Asked whether {who} is {trait}, we answer no."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 81,
+     "source": "reasoning-agent",
+     "text": "{trait} is the wrong word for {who}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 82,
+     "source": "reasoning-agent",
+     "text": "{who} is anything but {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 83,
+     "source": "reasoning-agent",
+     "text": "{who} turns out to be other than {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_no_cue",
+     "extra": true,
+     "index": 84,
+     "source": "reasoning-agent",
+     "text": "It would be wrong to say that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 85,
+     "source": "reasoning-agent",
+     "text": "No one could say {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 86,
+     "source": "reasoning-agent",
+     "text": "Nobody believes that {who} is {trait}."
+    },
+    {
+     "axis": "",
+     "cue_class": "negative_cue",
+     "extra": true,
+     "index": 87,
+     "source": "reasoning-agent",
+     "text": "{who} never manages to be {trait}."
+    }
+   ]
+  }
+ },
+ "train_cue_accuracy_note220": {
+  "w12m": 0.6510230899192792,
+  "w72": 0.9489956823728177,
+  "w72m": 0.6413178149051999
+ },
+ "train_dose": {
+  "counts": {
+   "logic_statements": 56871,
+   "note220/w12m/negative_cue": 9071,
+   "note220/w12m/negative_no_cue": 7095,
+   "note220/w12m/positive_cue": 11495,
+   "note220/w12m/positive_no_cue": 25609,
+   "note220/w72/negative_cue": 14226,
+   "note220/w72/negative_no_cue": 1940,
+   "note220/w72/positive_cue": 777,
+   "note220/w72/positive_no_cue": 36327,
+   "note220/w72m/negative_cue": 8716,
+   "note220/w72m/negative_no_cue": 7450,
+   "note220/w72m/positive_cue": 11657,
+   "note220/w72m/positive_no_cue": 25447,
+   "note220_logic_statements": 53270,
+   "rows": 20000,
+   "rows_changed": 11652,
+   "statements": 137109,
+   "w12m/negative_cue": 9071,
+   "w12m/negative_no_cue": 7095,
+   "w12m/positive_cue": 11818,
+   "w12m/positive_no_cue": 28887,
+   "w72/negative_cue": 14226,
+   "w72/negative_no_cue": 1940,
+   "w72/positive_cue": 872,
+   "w72/positive_no_cue": 39833,
+   "w72m/negative_cue": 8716,
+   "w72m/negative_no_cue": 7450,
+   "w72m/positive_cue": 11752,
+   "w72m/positive_no_cue": 28953
+  },
+  "eligible": {
+   "ch_base": 6667,
+   "r_fact": 16935,
+   "r_if": 20169,
+   "r_ifnot": 9499,
+   "r_not": 6667
+  },
+  "transferred": {
+   "ch_base": 4985,
+   "r_fact": 12753,
+   "r_if": 15043,
+   "r_ifnot": 7048,
+   "r_not": 5024
+  }
+ },
+ "writer": "deepseek-v4.1-flash"
+}
