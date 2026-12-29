@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "description": "Each pair is literal positive proposition and its logical complement, not an epistemic claim. All labels use strong Kleene open-world semantics. Columns positive en, negative en, positive uk, negative uk.",
+  "families": [
+    {
+      "id": "direct",
+      "split": "train",
+      "forms": [
+        [
+          "{n} has the property {t}.",
+          "{n} does not have the property {t}.",
+          "{n} має ознаку «{t}».",
+          "{n} не має ознаки «{t}»."
+        ],
+        [
+          "{n} possesses the trait {t}.",
+          "{n} does not possess the trait {t}.",
+          "{n} володіє ознакою «{t}».",
+          "{n} не володіє ознакою «{t}»."
+        ],
+        [
+          "The trait {t} applies to {n}.",
+          "The trait {t} does not apply to {n}.",
+          "До {n} застосовна ознака «{t}».",
+          "До {n} незастосовна ознака «{t}»."
+        ],
+        [
+          "{n} is a member of the {t} class.",
+          "{n} is not a member of the {t} class.",
+          "{n} належить до класу «{t}».",
+          "{n} не належить до класу «{t}»."
+        ]
+      ]
+    },
+    {
+      "id": "false-claim",
+      "split": "train",
+      "forms": [
+        [
+          "The claim that {n} has {t} is true.",
+          "The claim that {n} has {t} is false.",
+          "Твердження, що {n} має ознаку «{t}», істинне.",
+          "Твердження, що {n} має ознаку «{t}», хибне."
+        ],
+        [
+          "It is true that {n} has {t}.",
+          "It is false that {n} has {t}.",
+          "Істинно, що {n} має ознаку «{t}».",
+          "Хибно, що {n} має ознаку «{t}»."
+        ],
+        [
+          "The assertion of {t} for {n} holds.",
+          "The denial of {t} for {n} holds.",
+          "Твердження про наявність ознаки «{t}» у {n} є істинним.",
+          "Заперечення наявності ознаки «{t}» у {n} є істинним."
+        ],
+        [
+          "The proposition that {n} has {t} is correct.",
+          "The proposition that {n} has {t} is incorrect.",
+          "Судження про наявність ознаки «{t}» у {n} правильне.",
+          "Судження про наявність ознаки «{t}» у {n} неправильне."
+        ]
+      ]
+    },
+    {
+      "id": "lack-without",
+      "split": "train",
+      "forms": [
+        [
+          "{n} is furnished with the property {t}.",
+          "{n} lacks the property {t}.",
+          "{n} наділений ознакою «{t}».",
+          "{n} позбавлений ознаки «{t}»."
+        ],
+        [
+          "{n} has trait {t} present.",
+          "{n} has trait {t} absent.",
+          "Ознака «{t}» у {n} наявна.",
+          "Ознака «{t}» у {n} відсутня."
+        ],
+        [
+          "{n} is with trait {t}.",
+          "{n} is without trait {t}.",
+          "Об'єкт {n} відзначається ознакою «{t}».",
+          "{n} існує без ознаки «{t}»."
+        ],
+        [
+          "Property {t} is present for {n}.",
+          "Property {t} is missing from {n}.",
+          "Для {n} характерна ознака «{t}».",
+          "Для {n} відсутня ознака «{t}»."
+        ]
+      ]
+    },
+    {
+      "id": "litotes",
+      "split": "train",
+      "forms": [
+        [
+          "{n} does not lack {t}.",
+          "The property {t} is lacking in {n}.",
+          "{n} не позбавлений ознаки «{t}».",
+          "У {n} немає ознаки «{t}»."
+        ],
+        [
+          "{n} is not without {t}.",
+          "With respect to {t}, {n} is without it.",
+          "{n} не є без ознаки «{t}».",
+          "Щодо ознаки «{t}»: {n} її не має."
+        ],
+        [
+          "For {n}, the absence of {t} is false.",
+          "For {n}, the absence of {t} is true.",
+          "Відсутність ознаки «{t}» у {n} є хибною.",
+          "Відсутність ознаки «{t}» у {n} є істинною."
+        ],
+        [
+          "It is not the case that {n} lacks {t}.",
+          "It is the case that {n} lacks {t}.",
+          "Неправда, що {n} позбавлений ознаки «{t}».",
+          "Правда, що {n} позбавлений ознаки «{t}»."
+        ]
+      ]
+    },
+    {
+      "id": "nested-negation",
+      "split": "train",
+      "forms": [
+        [
+          "It is false that {n} does not have {t}.",
+          "It is not false that {n} does not have {t}.",
+          "Хибно, що {n} не має ознаки «{t}».",
+          "Не хибно, що {n} не має ознаки «{t}»."
+        ],
+        [
+          "It is not true that {n} lacks {t}.",
+          "It is not true that {n} does not lack {t}.",
+          "Не істинно, що {n} позбавлений ознаки «{t}».",
+          "Не істинно, що {n} не позбавлений ознаки «{t}»."
+        ],
+        [
+          "The denial of the statement that {n} lacks {t} holds.",
+          "The denial of the statement that {n} does not lack {t} holds.",
+          "Заперечення твердження про відсутність ознаки «{t}» у {n} істинне.",
+          "Заперечення твердження про наявність ознаки «{t}» у {n} істинне."
+        ],
+        [
+          "The assertion that {n} is without {t} is false.",
+          "The assertion that {n} is not without {t} is false.",
+          "Твердження, що {n} не має ознаки «{t}», хибне.",
+          "Хибним є твердження про наявність ознаки «{t}» у {n}."
+        ]
+      ]
+    },
+    {
+      "id": "set-membership",
+      "split": "train",
+      "forms": [
+        [
+          "{n} belongs to the set of items with {t}.",
+          "{n} lies outside the set of items with {t}.",
+          "{n} належить до множини об'єктів з ознакою «{t}».",
+          "{n} перебуває поза множиною об'єктів з ознакою «{t}»."
+        ],
+        [
+          "{n} is inside the {t} category.",
+          "{n} is outside the {t} category.",
+          "{n} входить до категорії «{t}».",
+          "{n} не входить до категорії «{t}»."
+        ],
+        [
+          "Membership of {n} in {t} holds.",
+          "Nonmembership of {n} in {t} holds.",
+          "Належність {n} до класу «{t}» істинна.",
+          "Неналежність {n} до класу «{t}» істинна."
+        ],
+        [
+          "{n} is not excluded from the {t} set.",
+          "{n} is excluded from the {t} set.",
+          "{n} не перебуває поза множиною «{t}».",
+          "{n} перебуває поза множиною «{t}»."
+        ]
+      ]
+    },
+    {
+      "id": "complement-verdict",
+      "split": "held",
+      "forms": [
+        [
+          "The complement of the claim '{n} lacks {t}' holds.",
+          "The complement of the claim '{n} has {t}' holds.",
+          "Доповнення до судження «{n} не має ознаки “{t}”» істинне.",
+          "Доповнення до судження «{n} має ознаку “{t}”» істинне."
+        ],
+        [
+          "The opposite of '{n} is without {t}' is true.",
+          "The opposite of '{n} is with {t}' is true.",
+          "Протилежність судженню «{n} без ознаки “{t}”» істинна.",
+          "Протилежність судженню «{n} з ознакою “{t}”» істинна."
+        ],
+        [
+          "Reverse the truth value of the proposition that {n} lacks {t}.",
+          "Reverse the truth value of the proposition that {n} has {t}.",
+          "Оцініть протилежне судження до «{n} не має ознаки “{t}”».",
+          "Оцініть протилежне судження до «{n} має ознаку “{t}”»."
+        ],
+        [
+          "Negate the proposition that {n} is outside {t}.",
+          "Negate the proposition that {n} is inside {t}.",
+          "Заперечте судження «{n} поза класом “{t}”».",
+          "Заперечте судження «{n} у класі “{t}”»."
+        ]
+      ]
+    },
+    {
+      "id": "nested-verdict",
+      "split": "held",
+      "forms": [
+        [
+          "Deny the denial that {n} has {t}.",
+          "Deny the denial that {n} lacks {t}.",
+          "Заперечте заперечення того, що {n} має ознаку «{t}».",
+          "Заперечте заперечення того, що {n} не має ознаки «{t}»."
+        ],
+        [
+          "The falsehood of the claim that {n} lacks {t} itself holds.",
+          "The falsehood of the claim that {n} has {t} itself holds.",
+          "Хибність твердження про відсутність ознаки «{t}» у {n} істинна.",
+          "Хибність твердження про наявність ознаки «{t}» у {n} істинна."
+        ],
+        [
+          "The negation of the negative claim about {n} having {t} is true.",
+          "The negation of the positive claim about {n} having {t} is true.",
+          "Заперечення негативного твердження про ознаку «{t}» у {n} істинне.",
+          "Заперечення позитивного твердження про ознаку «{t}» у {n} істинне."
+        ],
+        [
+          "Assign a truth value to the denial of the failure of {n} to have {t}.",
+          "Assign a truth value to the denial of {n} having {t}.",
+          "Дайте значення істинності запереченню відсутності ознаки «{t}» у {n}.",
+          "Дайте значення істинності запереченню наявності ознаки «{t}» у {n}."
+        ]
+      ]
+    }
+  ]
+}

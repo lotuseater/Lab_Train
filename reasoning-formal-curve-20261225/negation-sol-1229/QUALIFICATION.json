@@ -1,0 +1,129 @@
+{
+  "report": {
+    "train": {
+      "rows": 6144,
+      "worlds": 512,
+      "familyDepthCells": 24,
+      "counts": {
+        "en/true/false": 512,
+        "en/false/true": 512,
+        "uk/true/false": 512,
+        "uk/false/true": 512,
+        "en/false/false": 512,
+        "en/true/true": 512,
+        "uk/false/false": 512,
+        "uk/true/true": 512,
+        "en/unknown/false": 512,
+        "en/unknown/true": 512,
+        "uk/unknown/false": 512,
+        "uk/unknown/true": 512
+      },
+      "maxPromptCharacters": 761
+    },
+    "held": {
+      "rows": 1536,
+      "worlds": 128,
+      "familyDepthCells": 8,
+      "counts": {
+        "en/unknown/false": 128,
+        "en/unknown/true": 128,
+        "uk/unknown/false": 128,
+        "uk/unknown/true": 128,
+        "en/true/false": 128,
+        "en/false/true": 128,
+        "uk/true/false": 128,
+        "uk/false/true": 128,
+        "en/false/false": 128,
+        "en/true/true": 128,
+        "uk/false/false": 128,
+        "uk/true/true": 128
+      },
+      "maxPromptCharacters": 778
+    }
+  },
+  "distinctPrompts": 7680,
+  "distinctTemplates": 128,
+  "files": [
+    {
+      "path": "data/train-00.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-01.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-02.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-03.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-04.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-05.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-06.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-07.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-08.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-09.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-10.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-11.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-12.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-13.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-14.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/train-15.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/held-00.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/held-01.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/held-02.jsonl",
+      "rows": 384
+    },
+    {
+      "path": "data/held-03.jsonl",
+      "rows": 384
+    }
+  ],
+  "scope": "Synthetic generic logic, semantic checks on materialized prompts; no native parser, model or tokenizer run; held public development only."
+}
