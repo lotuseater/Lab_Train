@@ -172,3 +172,43 @@ python -B -m unittest -v
 [Correlations](data/FEATURE-AUDIT.json) ·
 [Twin manifest](data/FEATURE-TWINS.json) ·
 [Native qualification](data/FEATURE-QUALIFICATION.json)
+
+## Mandatory rules and label balance
+
+For BOARD 10446, remove each rule in turn and ask the exact CNF oracle
+whether the opposite value is now possible. Necessary rule indices are
+zero-based in original statement order. A settled row justified by
+facts alone can have zero mandatory rules. An unknown row has no
+settled-proof certificate, so its count is null. The number of
+individually necessary rules is distinct from parallel inference
+rounds and the minimum number of rules in a sufficient proof.
+
+| Source and stated depth | Settled rows | Mean mandatory rules | Mean mandatory / stated |
+| --- | ---: | ---: | ---: |
+| #347 screened logic, 4 | 73 | 4.00 | 100% |
+| #347 screened logic, 5 | 16 | 5.00 | 100% |
+| #351 confirmation, 4 | 200 | 2.51 | 62.75% |
+| #351 confirmation, 5 | 200 | 2.805 | 56.10% |
+
+Declared depth can differ from mandatory count even when the minimum
+number of inference rounds is correct. #351 has alternative routes of
+the same depth. Only one formal copy of each bilingual #351 row enters
+the audit. Gold agrees with the exact oracle on all 32,362 audited rows.
+
+The raw receipt shows gold-label shares by stated depth and by
+mandatory-rule count, with an explicit uncertified bin. In original
+w72 training, unknown falls from 53.6% at structural depth 1 to 8.6% at
+depth 5. In the balanced contrast file, the settled member's
+`mandatory_rules` defines the pair's stratum. Each group has one settled
+and one unknown row; true–unknown and false–unknown are separate
+comparisons. The unknown member remains uncertified. The file includes
+the 97 pinned matched-denial path controls. Keep train and held sources
+apart and count independent worlds before aggregating groups. The
+frozen splits and labels are unchanged.
+
+```sh
+python -B certify_rules.py --out /tmp/w72-certified-rules
+python -B -m unittest test_certify_rules -v
+```
+
+[Audit and ledger digests](data/CERTIFIED-RULES.json)
