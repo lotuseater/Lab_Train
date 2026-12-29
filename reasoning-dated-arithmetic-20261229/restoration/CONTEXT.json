@@ -1,0 +1,44 @@
+{
+  "cells": {
+    "en/0": {
+      "fits_1024": 1152,
+      "fits_1536": 1152,
+      "max_with_reserve": 643,
+      "rows": 1152
+    },
+    "en/12": {
+      "fits_1024": 1152,
+      "fits_1536": 1152,
+      "max_with_reserve": 965,
+      "rows": 1152
+    },
+    "en/4": {
+      "fits_1024": 1152,
+      "fits_1536": 1152,
+      "max_with_reserve": 748,
+      "rows": 1152
+    },
+    "uk/0": {
+      "fits_1024": 1152,
+      "fits_1536": 1152,
+      "max_with_reserve": 824,
+      "rows": 1152
+    },
+    "uk/12": {
+      "fits_1024": 0,
+      "fits_1536": 1152,
+      "max_with_reserve": 1170,
+      "rows": 1152
+    },
+    "uk/4": {
+      "fits_1024": 1152,
+      "fits_1536": 1152,
+      "max_with_reserve": 937,
+      "rows": 1152
+    }
+  },
+  "chat_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "input_sha256": "b251f3159b2dc6bb6fa3cd23d32468cb6585e3f2a385253abf883bb28877129d",
+  "response_reserve": 128,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
