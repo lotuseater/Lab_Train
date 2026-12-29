@@ -1,0 +1,163 @@
+{
+  "license": "CC0-1.0",
+  "source_board": [
+    10887,
+    10899,
+    10903,
+    10905
+  ],
+  "report": {
+    "train": {
+      "rows": 3648,
+      "worlds": 456,
+      "exactOracle": 3648,
+      "linkPairsSameLexicalMultiset": 336,
+      "cells": {
+        "r_not-rule": 384,
+        "r_not-link": 384,
+        "r_not-fact": 384,
+        "r_ifnot-rule": 384,
+        "r_ifnot-link": 384,
+        "r_ifnot-fact": 384,
+        "r_and-rule": 384,
+        "r_and-link": 384,
+        "mixed-rule": 192,
+        "mixed-link": 192,
+        "mixed-fact": 192
+      },
+      "maxPromptChars": 700
+    },
+    "held": {
+      "rows": 1536,
+      "worlds": 192,
+      "exactOracle": 1536,
+      "linkPairsSameLexicalMultiset": 128,
+      "cells": {
+        "r_not-rule": 128,
+        "r_not-link": 128,
+        "r_not-fact": 128,
+        "r_ifnot-rule": 128,
+        "r_ifnot-link": 128,
+        "r_ifnot-fact": 128,
+        "r_and-rule": 128,
+        "r_and-link": 128,
+        "r_and-fact": 128,
+        "mixed-rule": 128,
+        "mixed-link": 128,
+        "mixed-fact": 128
+      },
+      "maxPromptChars": 730
+    }
+  },
+  "files": [
+    {
+      "path": "data/train-00.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-01.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-02.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-03.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-04.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-05.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-06.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-07.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-08.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-09.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-10.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-11.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-12.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-13.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-14.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-15.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-16.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-17.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/train-18.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-00.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-01.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-02.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-03.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-04.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-05.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-06.jsonl",
+      "rows": 192
+    },
+    {
+      "path": "data/held-07.jsonl",
+      "rows": 192
+    }
+  ],
+  "qualification": "exhaustive Boolean oracle, paired invariants, UTF-8 layout and literal field coverage; actual native compiled engine/tokenizer not run"
+}
