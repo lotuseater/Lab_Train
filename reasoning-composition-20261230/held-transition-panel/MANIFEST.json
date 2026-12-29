@@ -1,0 +1,57 @@
+{
+  "files": {
+    "dev-atomic-input.jsonl.gz": {
+      "groups": 288,
+      "rows": 576,
+      "sha256": "d4bfbcd7ff316d50fa6af241e0ff725dc61fcdaf581ca8e24f6e86796803c236"
+    },
+    "dev-atomic-key.jsonl.gz": {
+      "groups": 288,
+      "rows": 576,
+      "sha256": "20d83eff1d6ce02dde84ce066b9c49d62f7bc9b1d06c73afc65b6cf852601565"
+    },
+    "dev-chain-input.jsonl.gz": {
+      "groups": 864,
+      "rows": 3456,
+      "sha256": "f8bc7a829a57f41b9a806739f8e9bf26c46477d4386b9680464f92ce8bbd263b"
+    },
+    "dev-chain-key.jsonl.gz": {
+      "groups": 864,
+      "rows": 3456,
+      "sha256": "86459253e8c936669844f4629c5dd3f75d643e1c4db944a088deac6260d77593"
+    },
+    "held-atomic-input.jsonl.gz": {
+      "groups": 288,
+      "rows": 576,
+      "sha256": "ecdcfe9a168998d9aedf597ba899f33bc4eb53387daffd1caad791a9ab6042cd"
+    },
+    "held-atomic-key.jsonl.gz": {
+      "groups": 288,
+      "rows": 576,
+      "sha256": "39cd941a2a3778b00eab66ff87354d51e210df8504a715c6992615551a51bb0e"
+    },
+    "held-chain-input.jsonl.gz": {
+      "groups": 864,
+      "rows": 3456,
+      "sha256": "b023a078a32ad4249184c6b22cbacc13a02bca9d8a2c3c743e5308b9e82393c3"
+    },
+    "held-chain-key.jsonl.gz": {
+      "groups": 864,
+      "rows": 3456,
+      "sha256": "f424199edf1a08b5348cf1d7d8dc700afe8e9de4646ed4fd1ccadc25888a226c"
+    },
+    "train-atomic.jsonl.gz": {
+      "groups": 2304,
+      "rows": 4608,
+      "sha256": "5966972906ae3af530149a6c7fc41d3205f79e80157043b6e603c59f03288b77"
+    },
+    "train-chain.jsonl.gz": {
+      "groups": 3458,
+      "rows": 6916,
+      "sha256": "edf0908e8a7f20611449aa4433542e1acef30cebdce181a9c87b0569be1e38cc"
+    }
+  },
+  "purpose": "atomic facts taught for all edges; dev/held edges withheld from chain training only",
+  "seed": 123004,
+  "table_sha256": "c8ff856a85e6b124d3c7f220c8709c89d16ceb2aa794c9a11c941476618240dc"
+}
