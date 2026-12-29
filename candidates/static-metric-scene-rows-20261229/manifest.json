@@ -24,22 +24,22 @@
   },
   "files": {
     "scene-train.jsonl": {
-      "sha256": "",
+      "sha256": "7d814c7e76f36e97bf1ec6a9484d7f8f23b586e4d97d4dd2027baf75ec482db8",
       "rows": 576,
       "pairs": 288
     },
     "scene-valid.jsonl": {
-      "sha256": "",
+      "sha256": "ff090a25a6323a852bbf83db65051f9d68b3c04cd6ffa6334519507fada85a8d",
       "rows": 144,
       "pairs": 72
     },
     "words-train.jsonl": {
-      "sha256": "",
+      "sha256": "bcff2f7a17b218b6785dbcb6067a07608339410e55e0135b6499752e52fecc78",
       "rows": 576,
       "pairs": 288
     },
     "words-valid.jsonl": {
-      "sha256": "",
+      "sha256": "098644c5e981bf710452074b057bd5f13e9cde99af1f827c0390e8b28b83405d",
       "rows": 144,
       "pairs": 72
     }
