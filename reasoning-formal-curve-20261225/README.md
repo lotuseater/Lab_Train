@@ -144,3 +144,9 @@ about register is unverified. [Historical measurements](https://github.com/lotus
 [The successor](w72-successor/README.md) supplies new logic, count and
 chance construction families, a broader held-transfer split, and
 paired rewordings of training worlds.
+
+## w72 chances from evidence
+
+[The observation bank](w72-chance-evidence/README.md) adds backward
+queries, forward observation controls and independent two-root controls
+using the retired taught and held observation wordings.
