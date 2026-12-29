@@ -58,7 +58,24 @@ def prepare(inputs, keys, runs, salt):
     return tuple(sorted(rows, key=lambda r: r["id"]) for rows in (cards, mapping))
 
 
-def aggregate(keys, mapping, grades):
+def aggregate(
+    keys, mapping, grades, criterion_names=("verified", "unverified", "instruction")
+):
+    reserved = {
+        "rows",
+        "complete",
+        "critical",
+        "missing",
+        "default",
+        "exception",
+        "unchanged",
+    }
+    if (
+        len(criterion_names) != 3
+        or len(set(criterion_names)) != 3
+        or reserved.intersection(criterion_names)
+    ):
+        raise ValueError("provide three distinct, nonreserved criterion names")
     references = table(mapping)
     adjudicated = table(grades)
     if adjudicated.keys() - references.keys():
@@ -89,10 +106,8 @@ def aggregate(keys, mapping, grades):
                 subset, [row for row in grades_for_run if row["id"] in ids]
             )
             for counts in report["rows"].values():
-                for old, new in (
-                    ("default", "verified"),
-                    ("exception", "unverified"),
-                    ("unchanged", "instruction"),
+                for old, new in zip(
+                    ("default", "exception", "unchanged"), criterion_names, strict=True
                 ):
                     counts[new] = counts.pop(old)
             mode_reports[mode] = {
@@ -121,6 +136,9 @@ if __name__ == "__main__":
     score = sub.add_parser("score")
     for name in ("key", "mapping", "grades"):
         score.add_argument("--" + name, type=Path, required=True)
+    score.add_argument(
+        "--criterion-names", nargs=3, default=("verified", "unverified", "instruction")
+    )
     args = cli.parse_args()
     if args.action == "prepare":
         if args.cards.resolve() == args.mapping.resolve() or len(dict(args.run)) != len(
@@ -138,7 +156,12 @@ if __name__ == "__main__":
     else:
         print(
             json.dumps(
-                aggregate(read(args.key), read(args.mapping), read(args.grades)),
+                aggregate(
+                    read(args.key),
+                    read(args.mapping),
+                    read(args.grades),
+                    args.criterion_names,
+                ),
                 indent=2,
                 sort_keys=True,
             )
