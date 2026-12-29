@@ -1,0 +1,108 @@
+{
+  "source_commit": "34f49470fb8733b28a5852f5d3a4fa08423067a4",
+  "inputs": {
+    "tollens-dev.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/dev.jsonl.gz",
+      "git": "99338563e6d9064a3777c403c2294619bc320903",
+      "sha256": "9c7840547d25b33594d52fe59ec010a90cca1d742ec9363dc0744fa88b7c9ebb"
+    },
+    "held_tollens.jsonl.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/held_tollens.jsonl.gz",
+      "git": "355b8bab23e884ca7b283a342ad5909a1c1ac5fb",
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2"
+    },
+    "held_tollens_path.jsonl.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/held_tollens_path.jsonl.gz",
+      "git": "a91c87dc37de602e2c07ff8bf13c819c6b9f2d94",
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "crossed.jsonl.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-crossed-denial-formal/data/held.jsonl.gz",
+      "git": "9026c8afd09a561efce0e24774cdefec2a770d92",
+      "sha256": "8dd8f4d0b9873c45de5d4b89fe50659ae02c84dc7ac1d9117aa9a9f4fdb4b2f1"
+    },
+    "conj-train.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-conjunct-gap-supplement/train.jsonl.gz",
+      "git": "b9cb04b1204f2b50a88abc927c24b5c5d5216756",
+      "sha256": "58da646a9c145c066508abff00fc3b7f05b97752ee688b94b342236e8f4c0bdb"
+    },
+    "supdev.jsonl.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-conjunct-gap-supplement/dev.jsonl.gz",
+      "git": "e601aa8ac7a02a4bff25e8d7906f65fcac3389cc",
+      "sha256": "1ced10d6bb5ef6755ade977d9e0fa4a6441c969cc202550e65422a4f65708d69"
+    },
+    "path-train.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-path-break-supplement/train.jsonl.gz",
+      "git": "8fea19a0e4313da97cd2a935cc43ef18f4d19d3f",
+      "sha256": "8160f43d21ca9f440f6acdf4bf005af59561ad2f80912a58db5263381674ab98"
+    },
+    "pathdev.jsonl.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-path-break-supplement/dev.jsonl.gz",
+      "git": "44656f96f3e16e625c0ee876be90bd70589c341a",
+      "sha256": "fdada437815df41be4387ac4d8f38dd78d8704873b893bba30f9919474305c93"
+    },
+    "tollens-train.gz": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/train.jsonl.gz",
+      "git": "4abdc2ad967604f25733de13172a912b570154d7",
+      "sha256": "4a41635a5fe7d6ee322ea6baf9ff50075a972f3226c7ff2e20ce9a4ed5d5c48f"
+    }
+  },
+  "files": {
+    "train": {
+      "git": "afd18fa096043a7498ddc490f3a027ef888e6c77",
+      "sha256": "302fce9a7f44215ce5710e73fe9434937f053c47305ba3817ede50629afa93bc",
+      "rows": 16606
+    },
+    "dev": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/dev.jsonl.gz",
+      "git": "99338563e6d9064a3777c403c2294619bc320903",
+      "sha256": "9c7840547d25b33594d52fe59ec010a90cca1d742ec9363dc0744fa88b7c9ebb",
+      "rows": 1302
+    },
+    "held_tollens": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/held_tollens.jsonl.gz",
+      "git": "355b8bab23e884ca7b283a342ad5909a1c1ac5fb",
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+      "rows": 480
+    },
+    "held_tollens_path": {
+      "path": "reasoning-formal-curve-20261225/w72-tollens/data/held_tollens_path.jsonl.gz",
+      "git": "a91c87dc37de602e2c07ff8bf13c819c6b9f2d94",
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+      "rows": 97
+    },
+    "crossed": {
+      "path": "reasoning-formal-curve-20261225/w72-crossed-denial-formal/data/held.jsonl.gz",
+      "git": "9026c8afd09a561efce0e24774cdefec2a770d92",
+      "sha256": "8dd8f4d0b9873c45de5d4b89fe50659ae02c84dc7ac1d9117aa9a9f4fdb4b2f1",
+      "rows": 768
+    },
+    "supdev": {
+      "path": "reasoning-formal-curve-20261225/w72-conjunct-gap-supplement/dev.jsonl.gz",
+      "git": "e601aa8ac7a02a4bff25e8d7906f65fcac3389cc",
+      "sha256": "1ced10d6bb5ef6755ade977d9e0fa4a6441c969cc202550e65422a4f65708d69",
+      "rows": 576
+    },
+    "pathdev": {
+      "path": "reasoning-formal-curve-20261225/w72-path-break-supplement/dev.jsonl.gz",
+      "git": "44656f96f3e16e625c0ee876be90bd70589c341a",
+      "sha256": "fdada437815df41be4387ac4d8f38dd78d8704873b893bba30f9919474305c93",
+      "rows": 640
+    }
+  },
+  "train_order": [
+    "tollens-train.gz",
+    "conj-train.gz",
+    "path-train.gz"
+  ],
+  "qualification": {
+    "all_labels_horn_replay": 20469,
+    "train_unique_ids": 16606,
+    "train_unique_normalized_prompts": 16606,
+    "train_worlds": 2860,
+    "train_eval_world_id_prompt_overlap": 0,
+    "all_scoring_splits_exact_source_blobs": true,
+    "train_gzip_members": 3,
+    "stage_a_reader": "gzip -dc (existing source)"
+  }
+}
