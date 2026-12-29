@@ -1,0 +1,31 @@
+{
+  "equal_token_length_quartets": 513,
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 2052,
+      "sha256": "78690c0ebe7e9edf99c46c6b779094d7597cacfa76d2144d7de2dabf213419e9"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 2052,
+      "sha256": "ea548aed2655a7e2dd7af9d24e782012eb41cbf187cbd90629c751c9f4bdaed8"
+    }
+  },
+  "license": "CC0-1.0",
+  "max_raw_prompt_tokens": 291,
+  "mention_entity_schema": {
+    "scope": "focal probe subject only; both roster entities retained",
+    "span": "UTF-8 bytes, zero-based, end-exclusive",
+    "unresolved": "entity_id null, candidate_ids gives finite possibilities"
+  },
+  "seed": 9304,
+  "source": "CC0-1.0 w72-alias held controls with original English roster and binding probes",
+  "source_path": "w72-alias/alias-held-control.jsonl.gz",
+  "source_sha256": "27b3fa7c7bf1c6fc91f8dcc89694c5dcf17b604b70e30b8452a3797563a46c20",
+  "split": "held_only",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "worlds": 513,
+  "worlds_by_subject": {
+    "counts": 255,
+    "logic": 258
+  }
+}
