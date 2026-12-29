@@ -1,0 +1,28 @@
+{
+ "name": "imagine-order-rows-layouts-20261229",
+ "license": "made by the Lab's generator; free to copy",
+ "builder": {
+  "program": "export_imagine_order_rows (probabilistic-learning-lab tools/lab-nn/tests)",
+  "args": "--ask layouts --train-n 1200 --valid-n 120 --seed 0 --side 336 --margin 0.12",
+  "realisations": 12,
+  "layouts_a_row": 3
+ },
+ "same_layouts_and_questions_as": "candidates/imagine-order-rows-20261228",
+ "files": {
+  "train.jsonl": {
+   "sha256": "812a509d8fd662df50a2555501a15156f38beeac871ffa96c9de3b6995e55efd",
+   "rows": 3600,
+   "problems": 1200,
+   "answers": {"yes": 1528, "no": 1560, "unknown": 512},
+   "entailed": {"decided": 2369, "unknown": 1231}
+  },
+  "valid.jsonl": {
+   "sha256": "bc44926a974b7b1a492f6aeb5c69b45183e50c3998b6c56456de5162d3df0fb3",
+   "rows": 720,
+   "problems": 240,
+   "answers": {"yes": 315, "no": 307, "unknown": 98},
+   "entailed": {"decided": 491, "unknown": 229}
+  }
+ },
+ "writer": "agent:gluetrain"
+}
