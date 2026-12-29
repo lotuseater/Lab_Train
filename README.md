@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Search coverage and negative evidence · 29 December 2026
+
+[Paired search-coverage prose diagnostic](ordinary-language-search-coverage-20261229/README.md)
+uses 48 Ukrainian and English prompts to distinguish absence, incomplete search and confirmed presence.
+
 ## Conditional probability under incomplete overlap records · 29 December 2026
 
 [Paired overlap identification](reasoning-overlap-identification-20261229/README.md)

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "input.jsonl": "348cba54d1b55f4ae5af6e5a722fc1cbb841345d9c36e2f761a925f1f60de874",
+    "key.jsonl": "919bda024192ca4524805ac56536c017f1c256a0db16838ceeafbfc6e7021a86"
+  },
+  "license": "CC0-1.0",
+  "rows": 48,
+  "source": "Original Ukrainian and English search handoffs",
+  "source_sha256": "7c192c71cdea312370db6e78354462f33bc51d9c5c80aaab417e04bb5692695e",
+  "split": "public_development_eval_only",
+  "worlds": 12,
+  "worlds_by_mode": {
+    "double_gap": 4,
+    "present": 4,
+    "single_gap": 4
+  }
+}
