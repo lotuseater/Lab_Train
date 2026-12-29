@@ -1,0 +1,925 @@
+{
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+    },
+    "digits.jsonl.gz": {
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+    },
+    "held_all.jsonl.gz": {
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+    },
+    "held_transfer.jsonl.gz": {
+      "rows": 768,
+      "sha256": "dd5c96bd90f2a757b8a932049b55e137fb23921187a4c606b0cb4b76adf8faa0"
+    },
+    "long.jsonl.gz": {
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    "other.jsonl.gz": {
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+    },
+    "shown.jsonl.gz": {
+      "rows": 8,
+      "sha256": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6"
+    },
+    "train.jsonl.gz": {
+      "rows": 20000,
+      "sha256": "6418c2aeb785bc28ba5bae5d44f2c889b16d64c233bed396edc8c46ebc450aaa"
+    },
+    "train_pairs.jsonl.gz": {
+      "rows": 480,
+      "sha256": "3c9e5a48188442a45c118c03dcd551a4e31884950b904145b1725a60d9ea1133"
+    },
+    "words.jsonl.gz": {
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+    }
+  },
+  "forms": {
+    "held/ch_base": [
+      {
+        "axis": "chance-mass",
+        "family": "chance-mass",
+        "index": 1000,
+        "source": "agent:codex-data",
+        "text": "Of one unit of probability mass, {k}/10 belongs to outcomes where {x} is {on}."
+      },
+      {
+        "axis": "chance-mass",
+        "family": "chance-mass",
+        "index": 1001,
+        "source": "agent:codex-data",
+        "text": "The event that {x} is {on} receives {k} of the probability mass out of 10 equal shares."
+      },
+      {
+        "axis": "chance-mass",
+        "family": "chance-mass",
+        "index": 1002,
+        "source": "agent:codex-data",
+        "text": "Divide the probability space into 10 equal-weight shares. A quantity of {k} of those shares has {x} as {on}."
+      },
+      {
+        "axis": "chance-mass",
+        "family": "chance-mass",
+        "index": 1003,
+        "source": "agent:codex-data",
+        "text": "The event that {x} is {on} has weight {k} out of 10 equal shares."
+      }
+    ],
+    "held/ch_rule": [
+      {
+        "axis": "chance-restricted-mass",
+        "family": "chance-restricted-mass",
+        "index": 1012,
+        "source": "agent:codex-data",
+        "text": "Within the probability space restricted to {y} being {state}, the event that {x} is {on} has weight {k} out of 10 equal shares."
+      },
+      {
+        "axis": "chance-restricted-mass",
+        "family": "chance-restricted-mass",
+        "index": 1013,
+        "source": "agent:codex-data",
+        "text": "Of the restricted mass for {y} being {state}, {k}/10 is assigned to {x} being {on}."
+      },
+      {
+        "axis": "chance-restricted-mass",
+        "family": "chance-restricted-mass",
+        "index": 1014,
+        "source": "agent:codex-data",
+        "text": "First restrict to {y} being {state} and normalize that mass to 1. The share for {x} being {on} is {k}/10."
+      },
+      {
+        "axis": "chance-restricted-mass",
+        "family": "chance-restricted-mass",
+        "index": 1015,
+        "source": "agent:codex-data",
+        "text": "Relative to the mass of outcomes with {y} being {state}, the mass with both that condition and {x} being {on} is {k}/10."
+      }
+    ],
+    "held/r_fact": [
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1032,
+        "source": "agent:codex-data",
+        "text": "Assume {who} is not {trait}. That assumption contradicts the facts."
+      },
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1033,
+        "source": "agent:codex-data",
+        "text": "Supposing that {who} is not {trait} would yield a contradiction."
+      },
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1034,
+        "source": "agent:codex-data",
+        "text": "If {who} were not {trait}, the stated facts would be inconsistent."
+      },
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1035,
+        "source": "agent:codex-data",
+        "text": "The hypothetical case where {who} is not {trait} contradicts what is established."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1036,
+        "source": "agent:codex-data",
+        "text": "{who} is outside the complement of the set of {trait} people."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1037,
+        "source": "agent:codex-data",
+        "text": "The complement of the {trait} group excludes {who}."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1038,
+        "source": "agent:codex-data",
+        "text": "{who} is absent from the complement of the {trait} category."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1039,
+        "source": "agent:codex-data",
+        "text": "{who} is not a member of the complement of the {trait} group."
+      }
+    ],
+    "held/r_if": [
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1032,
+        "source": "agent:codex-data",
+        "text": "Imagine someone who is {trait} and not {trait2}. That assumption contradicts the rule."
+      },
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1033,
+        "source": "agent:codex-data",
+        "text": "A hypothetical case of {trait} together with not {trait2} would violate the rule."
+      },
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1034,
+        "source": "agent:codex-data",
+        "text": "Supposing the same person were {trait} and not {trait2} would lead to a contradiction."
+      },
+      {
+        "axis": "hypothetical-contradiction",
+        "family": "hypothetical-contradiction",
+        "index": 1035,
+        "source": "agent:codex-data",
+        "text": "Take any individual who is {trait}. Assuming they are not {trait2} leads to a contradiction."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1036,
+        "source": "agent:codex-data",
+        "text": "The set of {trait} people excludes everyone in the complement of the {trait2} group."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1037,
+        "source": "agent:codex-data",
+        "text": "The complement of the {trait2} group has an empty intersection with the {trait} group."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1038,
+        "source": "agent:codex-data",
+        "text": "The intersection of the {trait} group and the complement of the {trait2} group is empty."
+      },
+      {
+        "axis": "set-complement-exclusion",
+        "family": "set-complement-exclusion",
+        "index": 1039,
+        "source": "agent:codex-data",
+        "text": "The complement of the {trait2} group shares no members with the {trait} group."
+      }
+    ],
+    "train/c_give": [
+      {
+        "axis": "giver-fronted",
+        "family": "giver-fronted",
+        "index": 1000,
+        "source": "agent:codex-data",
+        "text": "From {who}'s stock, transfer {n} to {other}."
+      },
+      {
+        "axis": "giver-fronted",
+        "family": "giver-fronted",
+        "index": 1001,
+        "source": "agent:codex-data",
+        "text": "Out of the supply belonging to {who}, a quantity of {n} passes to {other}."
+      },
+      {
+        "axis": "giver-fronted",
+        "family": "giver-fronted",
+        "index": 1002,
+        "source": "agent:codex-data",
+        "text": "From the collection held by {who}, move {n} over to {other}."
+      },
+      {
+        "axis": "giver-fronted",
+        "family": "giver-fronted",
+        "index": 1003,
+        "source": "agent:codex-data",
+        "text": "Out of {who}'s allocation, hand {n} to {other}."
+      },
+      {
+        "axis": "giver-fronted",
+        "family": "giver-fronted",
+        "index": 1004,
+        "source": "agent:codex-data",
+        "text": "From the pile in {who}'s keeping, give {n} to {other}."
+      },
+      {
+        "axis": "giver-fronted",
+        "family": "giver-fronted",
+        "index": 1005,
+        "source": "agent:codex-data",
+        "text": "From the stock assigned to {who}, {other} receives {n}."
+      }
+    ],
+    "train/ch_rule": [
+      {
+        "axis": "chance-state-first",
+        "family": "chance-state-first",
+        "index": 1000,
+        "source": "agent:codex-data",
+        "text": "The state {state} for {y} sets the chance of {x} being {on} at {k} in 10."
+      },
+      {
+        "axis": "chance-state-first",
+        "family": "chance-state-first",
+        "index": 1001,
+        "source": "agent:codex-data",
+        "text": "When the state is {state} for {y}, the chance of {x} being {on} is {k} in 10."
+      },
+      {
+        "axis": "chance-state-first",
+        "family": "chance-state-first",
+        "index": 1002,
+        "source": "agent:codex-data",
+        "text": "Use {state} as the state of {y}. In that case {x} is {on} with probability {k}/10."
+      },
+      {
+        "axis": "chance-state-first",
+        "family": "chance-state-first",
+        "index": 1003,
+        "source": "agent:codex-data",
+        "text": "For state {state} of {y}, assign {k}/10 to the event that {x} is {on}."
+      },
+      {
+        "axis": "chance-condition-last",
+        "family": "chance-condition-last",
+        "index": 1004,
+        "source": "agent:codex-data",
+        "text": "The probability for {x} to be {on} is {k}/10, conditional on {y} being {state}."
+      },
+      {
+        "axis": "chance-condition-last",
+        "family": "chance-condition-last",
+        "index": 1005,
+        "source": "agent:codex-data",
+        "text": "The figure for {x} being {on} is {k} in 10, specifically under the condition that {y} is {state}."
+      },
+      {
+        "axis": "chance-condition-last",
+        "family": "chance-condition-last",
+        "index": 1006,
+        "source": "agent:codex-data",
+        "text": "At a probability of {k} in 10, {x} is {on} in the cases restricted to {y} being {state}."
+      },
+      {
+        "axis": "chance-condition-last",
+        "family": "chance-condition-last",
+        "index": 1007,
+        "source": "agent:codex-data",
+        "text": "Assign {x} being {on} a probability of {k}/10 when considering only cases where {y} is {state}."
+      },
+      {
+        "axis": "chance-declared-row",
+        "family": "chance-declared-row",
+        "index": 1008,
+        "source": "agent:codex-data",
+        "text": "The conditional table has a row for {y} being {state}. Its figure for {x} being {on} is {k}/10."
+      },
+      {
+        "axis": "chance-declared-row",
+        "family": "chance-declared-row",
+        "index": 1009,
+        "source": "agent:codex-data",
+        "text": "In the conditional table, use {y} being {state} to select the row. In it, {x} being {on} has probability {k}/10."
+      },
+      {
+        "axis": "chance-declared-row",
+        "family": "chance-declared-row",
+        "index": 1010,
+        "source": "agent:codex-data",
+        "text": "The declared row reads: condition {y} is {state}, outcome {x} is {on}, probability {k}/10."
+      },
+      {
+        "axis": "chance-declared-row",
+        "family": "chance-declared-row",
+        "index": 1011,
+        "source": "agent:codex-data",
+        "text": "Read the specified conditional row as probability {k}/10 for {x} being {on} after restricting to {y} being {state}."
+      }
+    ],
+    "train/r_fact": [
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1000,
+        "source": "agent:codex-data",
+        "text": "No correct description says that {who} is not {trait}."
+      },
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1001,
+        "source": "agent:codex-data",
+        "text": "Not one true account says that {who} is not {trait}."
+      },
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1002,
+        "source": "agent:codex-data",
+        "text": "None of the accurate statements about {who} say that {who} is not {trait}."
+      },
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1003,
+        "source": "agent:codex-data",
+        "text": "Every true account agrees that {who} is never not {trait}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1004,
+        "source": "agent:codex-data",
+        "text": "There is no truth to the claim that {who} is not {trait}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1005,
+        "source": "agent:codex-data",
+        "text": "There exists no accurate account in which {who} is not {trait}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1006,
+        "source": "agent:codex-data",
+        "text": "There is no correct way to state that {who} is not {trait}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1007,
+        "source": "agent:codex-data",
+        "text": "No true assessment exists that describes {who} as not {trait}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1008,
+        "source": "agent:codex-data",
+        "text": "One cannot accurately describe {who} without acknowledging that {who} is {trait}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1009,
+        "source": "agent:codex-data",
+        "text": "A description of {who} cannot be accurate without recognizing that {who} is {trait}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1010,
+        "source": "agent:codex-data",
+        "text": "There is no complete, accurate account of {who} without the fact that {who} is {trait}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1011,
+        "source": "agent:codex-data",
+        "text": "No accurate profile of {who} can leave out the fact that {who} is {trait}."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1012,
+        "source": "agent:codex-data",
+        "text": "{who} never fails to qualify as {trait}."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1013,
+        "source": "agent:codex-data",
+        "text": "The description {trait} applies to {who} without fail."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1014,
+        "source": "agent:codex-data",
+        "text": "{who} does not fail to meet the description {trait}."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1015,
+        "source": "agent:codex-data",
+        "text": "You will never find that {who} fails to qualify as {trait}."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1016,
+        "source": "agent:codex-data",
+        "text": "Is {who} not {trait}? No."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1017,
+        "source": "agent:codex-data",
+        "text": "Would it be true to say that {who} is not {trait}? No."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1018,
+        "source": "agent:codex-data",
+        "text": "Does the claim that {who} is not {trait} hold? No."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1019,
+        "source": "agent:codex-data",
+        "text": "Is the statement that {who} is not {trait} correct? No."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1020,
+        "source": "agent:codex-data",
+        "text": "The facts about {who} rule out {who} not being {trait}."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1021,
+        "source": "agent:codex-data",
+        "text": "It cannot be true that {who} is not {trait}."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1022,
+        "source": "agent:codex-data",
+        "text": "The established facts are incompatible with {who} not being {trait}."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1023,
+        "source": "agent:codex-data",
+        "text": "It is impossible that {who} is not {trait}."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1024,
+        "source": "agent:codex-data",
+        "text": "The description {trait} applies to {who}, without qualification."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1025,
+        "source": "agent:codex-data",
+        "text": "No exception applies: {who} is {trait}."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1026,
+        "source": "agent:codex-data",
+        "text": "{who} belongs to the {trait} group with no qualification."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1027,
+        "source": "agent:codex-data",
+        "text": "The rule has no exception here: {who} is {trait}."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1028,
+        "source": "agent:codex-data",
+        "text": "It is false that {who} is not {trait}."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1029,
+        "source": "agent:codex-data",
+        "text": "It would be incorrect to claim that {who} is not {trait}."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1030,
+        "source": "agent:codex-data",
+        "text": "The claim that {who} is not {trait} is untrue."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1031,
+        "source": "agent:codex-data",
+        "text": "The statement that {who} is not {trait} has a truth value of false."
+      }
+    ],
+    "train/r_if": [
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1000,
+        "source": "agent:codex-data",
+        "text": "No one who is {trait} is not {trait2}."
+      },
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1001,
+        "source": "agent:codex-data",
+        "text": "Every {trait} individual is someone who is never not {trait2}."
+      },
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1002,
+        "source": "agent:codex-data",
+        "text": "Among those who are {trait}, none are not {trait2}."
+      },
+      {
+        "axis": "quantified-negative",
+        "family": "quantified-negative",
+        "index": 1003,
+        "source": "agent:codex-data",
+        "text": "Of all the people who are {trait}, not one is not {trait2}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1004,
+        "source": "agent:codex-data",
+        "text": "There is nobody who is {trait} and is not {trait2}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1005,
+        "source": "agent:codex-data",
+        "text": "You cannot find anyone who is both {trait} and not {trait2}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1006,
+        "source": "agent:codex-data",
+        "text": "No individual exists who meets {trait} but does not meet {trait2}."
+      },
+      {
+        "axis": "existential-negative",
+        "family": "existential-negative",
+        "index": 1007,
+        "source": "agent:codex-data",
+        "text": "It is not possible for there to be someone who is {trait} who is not also {trait2}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1008,
+        "source": "agent:codex-data",
+        "text": "Being {trait} is never possible without also being {trait2}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1009,
+        "source": "agent:codex-data",
+        "text": "You cannot be {trait} without being {trait2} as well."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1010,
+        "source": "agent:codex-data",
+        "text": "Nobody qualifies as {trait} without meeting the description {trait2}."
+      },
+      {
+        "axis": "gerund-absence",
+        "family": "gerund-absence",
+        "index": 1011,
+        "source": "agent:codex-data",
+        "text": "It is not possible to count as {trait} without qualifying as {trait2}."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1012,
+        "source": "agent:codex-data",
+        "text": "Someone who is {trait} never fails to be {trait2}."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1013,
+        "source": "agent:codex-data",
+        "text": "Nobody who is {trait} fails to qualify as {trait2}."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1014,
+        "source": "agent:codex-data",
+        "text": "Every {trait} individual meets the description {trait2} without fail."
+      },
+      {
+        "axis": "failure-litotes",
+        "family": "failure-litotes",
+        "index": 1015,
+        "source": "agent:codex-data",
+        "text": "If someone is {trait}, they do not fail to qualify as {trait2}."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1016,
+        "source": "agent:codex-data",
+        "text": "Is anyone {trait} who is not {trait2}? No."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1017,
+        "source": "agent:codex-data",
+        "text": "Could a person be {trait} and not be {trait2}? No."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1018,
+        "source": "agent:codex-data",
+        "text": "Does being {trait} ever leave someone not {trait2}? No."
+      },
+      {
+        "axis": "negative-question",
+        "family": "negative-question",
+        "index": 1019,
+        "source": "agent:codex-data",
+        "text": "Is there a case where someone is {trait} but not {trait2}? No."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1020,
+        "source": "agent:codex-data",
+        "text": "Being {trait} cannot coexist with not being {trait2}."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1021,
+        "source": "agent:codex-data",
+        "text": "The property {trait} rules out not being {trait2}."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1022,
+        "source": "agent:codex-data",
+        "text": "A person being {trait} is incompatible with that person not being {trait2}."
+      },
+      {
+        "axis": "incompatible-negation",
+        "family": "incompatible-negation",
+        "index": 1023,
+        "source": "agent:codex-data",
+        "text": "Where someone is {trait}, that someone not being {trait2} is impossible."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1024,
+        "source": "agent:codex-data",
+        "text": "Anyone who is {trait} is {trait2}, without exception."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1025,
+        "source": "agent:codex-data",
+        "text": "There are no exceptions to {trait2} among people who are {trait}."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1026,
+        "source": "agent:codex-data",
+        "text": "The rule from {trait} to {trait2} admits no exceptions."
+      },
+      {
+        "axis": "negative-exception",
+        "family": "negative-exception",
+        "index": 1027,
+        "source": "agent:codex-data",
+        "text": "Not even one exception to the {trait2} requirement occurs among {trait} people."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1028,
+        "source": "agent:codex-data",
+        "text": "It would not be correct to say any {trait} person is not {trait2}."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1029,
+        "source": "agent:codex-data",
+        "text": "It is false that a person can be {trait} and not be {trait2}."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1030,
+        "source": "agent:codex-data",
+        "text": "The assertion that someone can be {trait} but not {trait2} is false."
+      },
+      {
+        "axis": "negated-validity",
+        "family": "negated-validity",
+        "index": 1031,
+        "source": "agent:codex-data",
+        "text": "Never accept as true the claim that a {trait} individual is not {trait2}."
+      }
+    ]
+  },
+  "held_family_counts": {
+    "chance-mass": 39,
+    "chance-restricted-mass": 131,
+    "fourth-writer/c_find/direct": 814,
+    "fourth-writer/c_give/direct": 523,
+    "fourth-writer/c_give/fronted-phrase": 43,
+    "fourth-writer/c_lose/direct": 496,
+    "fourth-writer/c_start/direct": 454,
+    "fourth-writer/c_start/record": 37,
+    "fourth-writer/c_start/set": 19,
+    "fourth-writer/ch_base/direct": 28,
+    "fourth-writer/ch_base/fronted-phrase": 19,
+    "fourth-writer/ch_base/probability": 141,
+    "fourth-writer/ch_base/record": 19,
+    "fourth-writer/ch_base/set": 9,
+    "fourth-writer/ch_rule/antecedent-first": 87,
+    "fourth-writer/ch_rule/direct": 97,
+    "fourth-writer/ch_rule/probability": 709,
+    "fourth-writer/ch_rule/record": 434,
+    "fourth-writer/r_and/antecedent-first": 6,
+    "fourth-writer/r_and/direct": 142,
+    "fourth-writer/r_and/set": 78,
+    "fourth-writer/r_fact/direct": 467,
+    "fourth-writer/r_fact/record": 99,
+    "fourth-writer/r_fact/set": 99,
+    "fourth-writer/r_if/direct": 610,
+    "fourth-writer/r_if/set": 279,
+    "fourth-writer/r_ifnot/antecedent-first": 39,
+    "fourth-writer/r_ifnot/direct": 188,
+    "fourth-writer/r_ifnot/set": 145,
+    "fourth-writer/r_not/direct": 173,
+    "fourth-writer/r_not/record": 26,
+    "fourth-writer/r_not/set": 59,
+    "hypothetical-contradiction": 88,
+    "set-complement-exclusion": 84
+  },
+  "held_statement_templates": {
+    "ahead": 66,
+    "counts": 119,
+    "logic": 166
+  },
+  "license": "CC0-1.0",
+  "max_new_train_to_held_jaccard": 0.6190476190476191,
+  "original_cues": {
+    "logic": 56871,
+    "negative_two_plus": 184,
+    "two_plus": 238
+  },
+  "paired_worlds": 480,
+  "source_other_wordings": "698eb782a72aabffc19bc022dfe5f160b80761a969c787db49a4b5eca8ddfbc5",
+  "source_pins": {
+    "dev": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+    "digits": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+    "held_all": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+    "long": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+    "other": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+    "shown": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6",
+    "train": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
+    "words": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+  },
+  "source_wordings": "c3bee91414787afa7f6e7d22a91986bbf4a50e825215a26c7e4eb021af11281f",
+  "train_cues": {
+    "logic": 56871,
+    "negative_two_plus": 184,
+    "two_plus": 7109
+  },
+  "train_family_counts": {
+    "chance-condition-last": 3517,
+    "chance-declared-row": 3516,
+    "chance-state-first": 3520,
+    "existential-negative": 1144,
+    "failure-litotes": 1143,
+    "gerund-absence": 1126,
+    "giver-fronted": 3829,
+    "incompatible-negation": 1158,
+    "negated-validity": 1123,
+    "negative-exception": 1164,
+    "negative-question": 1140,
+    "quantified-negative": 1148,
+    "w72/c_find/direct": 13938,
+    "w72/c_find/probability": 177,
+    "w72/c_find/question": 172,
+    "w72/c_give/antecedent-first": 140,
+    "w72/c_give/direct": 5484,
+    "w72/c_give/fronted-phrase": 86,
+    "w72/c_give/question": 65,
+    "w72/c_lose/direct": 9184,
+    "w72/c_lose/fronted-phrase": 137,
+    "w72/c_lose/question": 155,
+    "w72/c_lose/set": 130,
+    "w72/c_start/antecedent-first": 346,
+    "w72/c_start/direct": 12986,
+    "w72/ch_base/antecedent-first": 92,
+    "w72/ch_base/direct": 5540,
+    "w72/ch_base/fronted-phrase": 463,
+    "w72/ch_base/probability": 460,
+    "w72/ch_base/set": 112,
+    "w72/ch_rule/antecedent-first": 4371,
+    "w72/ch_rule/direct": 8752,
+    "w72/ch_rule/fronted-phrase": 1870,
+    "w72/ch_rule/probability": 1196,
+    "w72/r_and/antecedent-first": 611,
+    "w72/r_and/direct": 2953,
+    "w72/r_and/fronted-phrase": 37,
+    "w72/r_fact/antecedent-first": 143,
+    "w72/r_fact/direct": 12061,
+    "w72/r_fact/record": 342,
+    "w72/r_fact/set": 176,
+    "w72/r_if/antecedent-first": 1771,
+    "w72/r_if/direct": 12822,
+    "w72/r_if/fronted-phrase": 196,
+    "w72/r_if/set": 447,
+    "w72/r_ifnot/antecedent-first": 1250,
+    "w72/r_ifnot/direct": 7879,
+    "w72/r_ifnot/fronted-phrase": 134,
+    "w72/r_ifnot/set": 236,
+    "w72/r_not/antecedent-first": 87,
+    "w72/r_not/direct": 6306,
+    "w72/r_not/record": 185,
+    "w72/r_not/set": 89
+  }
+}

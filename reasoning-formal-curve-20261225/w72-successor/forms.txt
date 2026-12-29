@@ -1,0 +1,132 @@
+[train quantified-negative r_if]
+No one who is {trait} is not {trait2}.
+Every {trait} individual is someone who is never not {trait2}.
+Among those who are {trait}, none are not {trait2}.
+Of all the people who are {trait}, not one is not {trait2}.
+[train quantified-negative r_fact]
+No correct description says that {who} is not {trait}.
+Not one true account says that {who} is not {trait}.
+None of the accurate statements about {who} say that {who} is not {trait}.
+Every true account agrees that {who} is never not {trait}.
+[train existential-negative r_if]
+There is nobody who is {trait} and is not {trait2}.
+You cannot find anyone who is both {trait} and not {trait2}.
+No individual exists who meets {trait} but does not meet {trait2}.
+It is not possible for there to be someone who is {trait} who is not also {trait2}.
+[train existential-negative r_fact]
+There is no truth to the claim that {who} is not {trait}.
+There exists no accurate account in which {who} is not {trait}.
+There is no correct way to state that {who} is not {trait}.
+No true assessment exists that describes {who} as not {trait}.
+[train gerund-absence r_if]
+Being {trait} is never possible without also being {trait2}.
+You cannot be {trait} without being {trait2} as well.
+Nobody qualifies as {trait} without meeting the description {trait2}.
+It is not possible to count as {trait} without qualifying as {trait2}.
+[train gerund-absence r_fact]
+One cannot accurately describe {who} without acknowledging that {who} is {trait}.
+A description of {who} cannot be accurate without recognizing that {who} is {trait}.
+There is no complete, accurate account of {who} without the fact that {who} is {trait}.
+No accurate profile of {who} can leave out the fact that {who} is {trait}.
+[train failure-litotes r_if]
+Someone who is {trait} never fails to be {trait2}.
+Nobody who is {trait} fails to qualify as {trait2}.
+Every {trait} individual meets the description {trait2} without fail.
+If someone is {trait}, they do not fail to qualify as {trait2}.
+[train failure-litotes r_fact]
+{who} never fails to qualify as {trait}.
+The description {trait} applies to {who} without fail.
+{who} does not fail to meet the description {trait}.
+You will never find that {who} fails to qualify as {trait}.
+[train negative-question r_if]
+Is anyone {trait} who is not {trait2}? No.
+Could a person be {trait} and not be {trait2}? No.
+Does being {trait} ever leave someone not {trait2}? No.
+Is there a case where someone is {trait} but not {trait2}? No.
+[train negative-question r_fact]
+Is {who} not {trait}? No.
+Would it be true to say that {who} is not {trait}? No.
+Does the claim that {who} is not {trait} hold? No.
+Is the statement that {who} is not {trait} correct? No.
+[train incompatible-negation r_if]
+Being {trait} cannot coexist with not being {trait2}.
+The property {trait} rules out not being {trait2}.
+A person being {trait} is incompatible with that person not being {trait2}.
+Where someone is {trait}, that someone not being {trait2} is impossible.
+[train incompatible-negation r_fact]
+The facts about {who} rule out {who} not being {trait}.
+It cannot be true that {who} is not {trait}.
+The established facts are incompatible with {who} not being {trait}.
+It is impossible that {who} is not {trait}.
+[train negative-exception r_if]
+Anyone who is {trait} is {trait2}, without exception.
+There are no exceptions to {trait2} among people who are {trait}.
+The rule from {trait} to {trait2} admits no exceptions.
+Not even one exception to the {trait2} requirement occurs among {trait} people.
+[train negative-exception r_fact]
+The description {trait} applies to {who}, without qualification.
+No exception applies: {who} is {trait}.
+{who} belongs to the {trait} group with no qualification.
+The rule has no exception here: {who} is {trait}.
+[train negated-validity r_if]
+It would not be correct to say any {trait} person is not {trait2}.
+It is false that a person can be {trait} and not be {trait2}.
+The assertion that someone can be {trait} but not {trait2} is false.
+Never accept as true the claim that a {trait} individual is not {trait2}.
+[train negated-validity r_fact]
+It is false that {who} is not {trait}.
+It would be incorrect to claim that {who} is not {trait}.
+The claim that {who} is not {trait} is untrue.
+The statement that {who} is not {trait} has a truth value of false.
+[held hypothetical-contradiction r_if]
+Imagine someone who is {trait} and not {trait2}. That assumption contradicts the rule.
+A hypothetical case of {trait} together with not {trait2} would violate the rule.
+Supposing the same person were {trait} and not {trait2} would lead to a contradiction.
+Take any individual who is {trait}. Assuming they are not {trait2} leads to a contradiction.
+[held hypothetical-contradiction r_fact]
+Assume {who} is not {trait}. That assumption contradicts the facts.
+Supposing that {who} is not {trait} would yield a contradiction.
+If {who} were not {trait}, the stated facts would be inconsistent.
+The hypothetical case where {who} is not {trait} contradicts what is established.
+[held set-complement-exclusion r_if]
+The set of {trait} people excludes everyone in the complement of the {trait2} group.
+The complement of the {trait2} group has an empty intersection with the {trait} group.
+The intersection of the {trait} group and the complement of the {trait2} group is empty.
+The complement of the {trait2} group shares no members with the {trait} group.
+[held set-complement-exclusion r_fact]
+{who} is outside the complement of the set of {trait} people.
+The complement of the {trait} group excludes {who}.
+{who} is absent from the complement of the {trait} category.
+{who} is not a member of the complement of the {trait} group.
+[train giver-fronted c_give]
+From {who}'s stock, transfer {n} to {other}.
+Out of the supply belonging to {who}, a quantity of {n} passes to {other}.
+From the collection held by {who}, move {n} over to {other}.
+Out of {who}'s allocation, hand {n} to {other}.
+From the pile in {who}'s keeping, give {n} to {other}.
+From the stock assigned to {who}, {other} receives {n}.
+[train chance-state-first ch_rule]
+The state {state} for {y} sets the chance of {x} being {on} at {k} in 10.
+When the state is {state} for {y}, the chance of {x} being {on} is {k} in 10.
+Use {state} as the state of {y}. In that case {x} is {on} with probability {k}/10.
+For state {state} of {y}, assign {k}/10 to the event that {x} is {on}.
+[train chance-condition-last ch_rule]
+The probability for {x} to be {on} is {k}/10, conditional on {y} being {state}.
+The figure for {x} being {on} is {k} in 10, specifically under the condition that {y} is {state}.
+At a probability of {k} in 10, {x} is {on} in the cases restricted to {y} being {state}.
+Assign {x} being {on} a probability of {k}/10 when considering only cases where {y} is {state}.
+[train chance-declared-row ch_rule]
+The conditional table has a row for {y} being {state}. Its figure for {x} being {on} is {k}/10.
+In the conditional table, use {y} being {state} to select the row. In it, {x} being {on} has probability {k}/10.
+The declared row reads: condition {y} is {state}, outcome {x} is {on}, probability {k}/10.
+Read the specified conditional row as probability {k}/10 for {x} being {on} after restricting to {y} being {state}.
+[held chance-mass ch_base]
+Of one unit of probability mass, {k}/10 belongs to outcomes where {x} is {on}.
+The event that {x} is {on} receives {k} of the probability mass out of 10 equal shares.
+Divide the probability space into 10 equal-weight shares. A quantity of {k} of those shares has {x} as {on}.
+The event that {x} is {on} has weight {k} out of 10 equal shares.
+[held chance-restricted-mass ch_rule]
+Within the probability space restricted to {y} being {state}, the event that {x} is {on} has weight {k} out of 10 equal shares.
+Of the restricted mass for {y} being {state}, {k}/10 is assigned to {x} being {on}.
+First restrict to {y} being {state} and normalize that mass to 1. The share for {x} being {on} is {k}/10.
+Relative to the mass of outcomes with {y} being {state}, the mass with both that condition and {x} being {on} is {k}/10.

@@ -1,0 +1,21 @@
+{
+  "contexts": {
+    "held_transfer": {
+      "fits_512": 768,
+      "max_raw_tokens": 323,
+      "rows": 768
+    },
+    "train": {
+      "fits_512": 20000,
+      "max_raw_tokens": 208,
+      "rows": 20000
+    },
+    "train_pairs": {
+      "fits_512": 480,
+      "max_raw_tokens": 197,
+      "rows": 480
+    }
+  },
+  "native_lab": "299fae2137dfb2a2caef19edbae0106c996fa9d4",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
