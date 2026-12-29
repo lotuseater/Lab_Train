@@ -10,7 +10,7 @@
  "same_questions_as": "candidates/imagine-order-rows-20261228",
  "files": {
   "train.jsonl": {
-   "sha256": "0903a057c5358a42a47253347d93dd91198b27fdb9c040bc05ed0f7b89a56ddd",
+   "sha256": "9c2cedb69ad593a43afe8fc350c8f76eb0d525c54a3187ee7daebfe75434463c",
    "rows": 3600,
    "problems": 1200,
    "classes": {"decided": 2369, "unknown": 1231},
@@ -18,7 +18,7 @@
    "unknown_open_among_twelve": 909
   },
   "valid.jsonl": {
-   "sha256": "03befda872ecd792c0e21b637cf554885b6cb46d10f9abdbb308ca4501a2a085",
+   "sha256": "98d44546ef8c3c6cd417bbdddd426e82de0299498a409ab761ba484bdb8244e3",
    "rows": 720,
    "problems": 240,
    "classes": {"decided": 491, "unknown": 229},

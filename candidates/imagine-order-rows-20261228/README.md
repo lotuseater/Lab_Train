@@ -25,7 +25,9 @@ layouts of the letters on a page, each of which fits every stated relation.
   word, not in a letter), and `scene`: three lists, one a layout, each the letters with `label`, centre `x`, `y`
   in [0, 1] and a nominal size `w`, `h`. Also `class` (`decided` or `unknown`), `shape`, `depth`, `distance` (the
   shortest chain of statements that decides the question, 0 if none), `chain` (the depth for a problem's first
-  question, 0 for the others) and `question_index`.
+  question, 0 for the others), `question_index`, and two counts of what the layouts show: `orders_shown` (in how
+  many orders the asked pair stands among the row's three layouts, 1 or 2) and `orders_among_twelve` (the same among
+  all twelve layouts made for the problem).
 - `kind` is `order-SHAPE-LAYOUT-eNN-CLASS`: path or diamond, line or grid, the number of letters, the class. Another
   row of the same kind from another problem therefore has the same letters, and its layouts are the matched control.
 
@@ -33,8 +35,8 @@ layouts of the letters on a page, each of which fits every stated relation.
 
 | File | Rows | Problems | Decided | Unknown | SHA-256 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| `train.jsonl` | 3,600 | 1,200 | 2,369 | 1,231 | `3302be3f9e8da9694538319e40c2af5e3694a9a19756dbc3c7637dc1d3270ecf` |
-| `valid.jsonl` | 720 | 240 | 491 | 229 | `0364dec1eb0a6cc121f0dfce23fbd2e4ec54a66cf7940efe7a50362d366ac30a` |
+| `train.jsonl` | 3,600 | 1,200 | 2,369 | 1,231 | `1ff4d6d6621459d0f9e6108a2c556c40573161c443378e46abfff94c6c97b785` |
+| `valid.jsonl` | 720 | 240 | 491 | 229 | `b363d970bb5f0bf4d944fdf988e44751222e01b232cc5628cca17856fa055042` |
 
 `train.jsonl`: path orders of depth 1 to 4. `valid.jsonl`: 120 path orders of other draws (`order-dev-…`), then 120
 diamond orders of depth 2 to 4 (`order-unseen-…`), a shape `train.jsonl` never holds.
@@ -48,6 +50,14 @@ diamond orders of depth 2 to 4 (`order-unseen-…`), a shape `train.jsonl` never
   read by class.
 - The layouts are made from the generator's own relations, not from a system's reading of the text: they are the
   exact (gold) construction, the bound for a system that would lay the problem out itself.
+
+## Three groups of rows
+
+Layouts that show a pair in both orders witness that the statements leave it open; three layouts that agree do not
+show that the statements decide it. So `valid.jsonl` has three groups, told apart by `class` and `orders_shown`:
+decided (491; always 1), unknown and shown (101: the layouts witness the ambiguity) and unknown and hidden (128: the
+three layouts agree on a pair the statements leave open; 57 of them stand both ways elsewhere among the twelve, 71
+nowhere). In `train.jsonl`: 2,369 decided, 514 shown, 717 hidden. Read a result in these three groups.
 
 ## A second pack with other layouts
 
