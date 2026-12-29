@@ -74,9 +74,13 @@ def enumerate_rendering(text, language):
         cells[a, b] = n
     header = "Спостереження" if language == "uk" else "Observed"
     effect = int(re.fullmatch(rf"{header}: E=([01])\.", tail[4])[1])
+    return ticket_counts(int(first), int(second), cells, effect)
+
+
+def ticket_counts(first, second, cells, effect):
     counts = [[0, 0], [0, 0]]
     for x, y, z in product(range(UNITS), repeat=3):
-        a, b = int(x < int(first)), int(y < int(second))
+        a, b = int(x < first), int(y < second)
         if (z < cells[a, b]) == effect:
             counts[a][b] += 1
     return tuple(Fraction(on, off + on) for off, on in counts)
@@ -103,35 +107,40 @@ def write(path, rows):
     return dict(rows=len(rows), sha256=hashlib.sha256(path.read_bytes()).hexdigest())
 
 
-def build(out):
-    rng = random.Random(10126)
-    seen, inputs, keys = set(), [], []
+def sample_worlds(rng, size, seen, identity=signature):
     families = {"zero-present": (True, False), "zero-absent": (False, True), "nonzero-both": (False, False)}
     for family, zero in families.items():
-        for index in range(24):
+        for index in range(size):
             while True:
                 pa, pb = (rng.randrange(3, 18) for _ in range(2))
                 rates = tuple(rng.randrange(1, 20) for _ in range(4))
                 if rates[0] == rates[1] or rates[2] == rates[3]:
                     continue
                 actual = tuple(direction(*posterior(pb, rates, e)) == 2 for e in (1, 0))
-                key = signature(pa, pb, rates)
+                key = identity(pa, pb, rates)
                 if actual == zero and key not in seen:
                     seen.add(key)
                     break
-            world = f"shared-effect/{family}/{index:02d}"
-            for swapped, effect, lang in product((False, True), (0, 1), LABELS):
-                table = rates[2:] + rates[:2] if swapped else rates
-                probabilities = posterior(pb, table, effect)
-                text = prompt(lang, index % len(SETTINGS), pa, pb, table, effect)
-                if enumerate_rendering(text, lang) != probabilities:
-                    raise ValueError(f"independent ticket count differs for {world}")
-                ident = f"{world}/{int(swapped)}/{effect}/{lang}"
-                inputs.append(dict(id=ident, prompt=text))
-                keys.append(dict(id=ident, world_id=world, language=lang, family=family,
-                                 effect=effect, row_swap=swapped, priors=[pa, pb], table=table,
-                                 probabilities=[f"{p.numerator}/{p.denominator}" for p in probabilities],
-                                 direction=direction(*probabilities)))
+            yield family, index, pa, pb, rates
+
+
+def build(out):
+    rng = random.Random(10126)
+    seen, inputs, keys = set(), [], []
+    for family, index, pa, pb, rates in sample_worlds(rng, 24, seen):
+        world = f"shared-effect/{family}/{index:02d}"
+        for swapped, effect, lang in product((False, True), (0, 1), LABELS):
+            table = rates[2:] + rates[:2] if swapped else rates
+            probabilities = posterior(pb, table, effect)
+            text = prompt(lang, index % len(SETTINGS), pa, pb, table, effect)
+            if enumerate_rendering(text, lang) != probabilities:
+                raise ValueError(f"independent ticket count differs for {world}")
+            ident = f"{world}/{int(swapped)}/{effect}/{lang}"
+            inputs.append(dict(id=ident, prompt=text))
+            keys.append(dict(id=ident, world_id=world, language=lang, family=family,
+                             effect=effect, row_swap=swapped, priors=[pa, pb], table=table,
+                             probabilities=[f"{p.numerator}/{p.denominator}" for p in probabilities],
+                             direction=direction(*probabilities)))
     rng.shuffle(inputs)
     out.mkdir(exist_ok=True, parents=True)
     files = {"held-input.jsonl.gz": write(out / "held-input.jsonl.gz", inputs),

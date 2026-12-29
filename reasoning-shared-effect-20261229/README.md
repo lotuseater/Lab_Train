@@ -64,3 +64,5 @@ with a receipt documenting its absence. The default `unknown` covers
 arms without confirmed exposure information. The report carries the
 supplied provenance. Comparisons require actual replies and matched
 training receipts.
+
+[Held table–prose transfer on fresh worlds](transfer/README.md)

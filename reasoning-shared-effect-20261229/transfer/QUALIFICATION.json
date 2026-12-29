@@ -1,0 +1,122 @@
+{
+  "length_matched_swaps": 288,
+  "max_context": {
+    "en/prose": 282,
+    "en/table": 258,
+    "uk/prose": 412,
+    "uk/table": 347
+  },
+  "overlap": {
+    "mixed-topic-27b/candidates/ce-pilot-20261228/selection.jsonl.gz": {
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 18913,
+      "sha256": "497508139b6b8c066c675064468a36a4fc12e02fe5bc5f2a22ad181fc5b93492"
+    },
+    "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 96507,
+      "sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+      "text_rows": 96507,
+      "window_hits": 0
+    },
+    "reasoning-conditional-diagnostic-20261228/data/dev-input.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 384,
+      "sha256": "ffbd260a0794157977f2aa2d57120840d6f1467fd0853676c610b9969a27745b",
+      "text_rows": 384,
+      "window_hits": 0
+    },
+    "reasoning-conditional-joint-20261228/data/held-input.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 576,
+      "sha256": "10a8b0239bebf70ca81573176dc4756700c00d28688edb9a3363ad3763d906ae",
+      "text_rows": 576,
+      "window_hits": 0
+    },
+    "reasoning-conditional-joint-20261228/data/train.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 1152,
+      "sha256": "5e7c82a02d0f65f85a91153fa3faab61e7b8e6f8e41163d34fb54e62d72f60be",
+      "text_rows": 1152,
+      "window_hits": 0
+    },
+    "reasoning-conditional-surface-order-20261228/data/held-input.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 2304,
+      "sha256": "a6a3f18984924d02f6ab6a121407ff1903756c01a9f8428a274602feaa3a235d",
+      "text_rows": 2304,
+      "window_hits": 0
+    },
+    "reasoning-formal-curve-20261225/w72-chance-evidence/data/held-input.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 684,
+      "sha256": "e3131669914898737f6d4b4ba6245d869f9dceaf14a38b7c20e15abc4262669c",
+      "text_rows": 684,
+      "window_hits": 0
+    },
+    "reasoning-formal-curve-20261225/w72-chance-evidence/data/train.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 14172,
+      "sha256": "dc787058e29d802d99e9a3d8e8a0125eef272ee694afaaf53cb4657dfa255170",
+      "text_rows": 14172,
+      "window_hits": 0
+    },
+    "reasoning-probability-coverage-20261228/data/held-input.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 1152,
+      "sha256": "b311000c835e8bd0145ab64bf4651c5afec54fc02a8bcda66a034f766098a9e3",
+      "text_rows": 1152,
+      "window_hits": 0
+    },
+    "reasoning-probability-coverage-20261228/data/train.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "123d0c682d04c59856c7ea0a768a36bc21f40a06",
+      "rows": 1536,
+      "sha256": "788d819a5f8cc6d78f844aae4ac7b5f30281894b908e172cc473530ca0e04d59",
+      "text_rows": 1536,
+      "window_hits": 0
+    },
+    "reasoning-shared-effect-20261229/data/held-input.jsonl.gz": {
+      "exact": 0,
+      "groups": 0,
+      "ids": 0,
+      "revision": "0aa675b6de27cd003f9a2b5d81d15fe63bd0e826",
+      "rows": 576,
+      "sha256": "5f4e47c13414d3a22a11d6fcfe8d813f272be340a0add403a291001ef36db734",
+      "text_rows": 576,
+      "window_hits": 0
+    }
+  },
+  "paired_swaps": 288,
+  "reserve": 64,
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
