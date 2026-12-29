@@ -19,8 +19,8 @@ layouts, so every decided row still shows its answer in each of its three (491 o
 
 | File | Rows | Problems | Decided | Unknown | SHA-256 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| `train.jsonl` | 3,600 | 1,200 | 2,369 | 1,231 | `0903a057c5358a42a47253347d93dd91198b27fdb9c040bc05ed0f7b89a56ddd` |
-| `valid.jsonl` | 720 | 240 | 491 | 229 | `03befda872ecd792c0e21b637cf554885b6cb46d10f9abdbb308ca4501a2a085` |
+| `train.jsonl` | 3,600 | 1,200 | 2,369 | 1,231 | `9c2cedb69ad593a43afe8fc350c8f76eb0d525c54a3187ee7daebfe75434463c` |
+| `valid.jsonl` | 720 | 240 | 491 | 229 | `98d44546ef8c3c6cd417bbdddd426e82de0299498a409ab761ba484bdb8244e3` |
 
 ## What the choice changes
 
@@ -36,6 +36,10 @@ on the unrounded places:
 numbers 515 and 101.) So this pack shows about 62% of the validation's unknown questions as open against 44%, and
 71 of the 229 are not shown open by any of the twelve layouts: under either choice "unknown" cannot be read from the
 layouts alone.
+
+Each row carries the counts itself (`orders_shown`, `orders_among_twelve`; see the other pack's README). Against the
+other pack, of the 229 unknown validation questions 93 are shown in both packs, 49 only here, 8 only there, 79 in
+neither.
 
 ## How it was made
 
