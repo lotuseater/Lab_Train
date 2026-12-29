@@ -33,6 +33,10 @@ and 720 validation rows in the scene-row form, for the joined trainer's first ro
 [The same rows with the layouts picked for spread](candidates/imagine-order-rows-spread-20261228/README.md)
 (`scene_set order-spread`). [The same layouts asked with no statement](candidates/imagine-order-rows-layouts-20261229/README.md)
 (`scene_set order-layouts`): the answer is what the three layouts show, a control that the layouts are read.
+[The order rows](candidates/imagine-order-rows-worded-20261229/README.md) and
+[the layouts-only rows](candidates/imagine-order-rows-layouts-worded-20261229/README.md) with the three layouts also
+written in the prompt (`scene_set order-worded`, `order-layouts-worded`): the reference for a reader's memory, the
+same layouts carried by words.
 
 ## Conditional second draws · 28 December 2026
 
