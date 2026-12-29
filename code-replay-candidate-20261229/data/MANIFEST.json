@@ -1,0 +1,43 @@
+{
+  "count": {
+    "cpp/en/completion": 500,
+    "cpp/en/instruction": 500,
+    "cpp/uk/completion": 500,
+    "cpp/uk/instruction": 500,
+    "python/en/completion": 500,
+    "python/en/instruction": 500,
+    "python/uk/completion": 500,
+    "python/uk/instruction": 500
+  },
+  "executed_fixtures": {
+    "cpp": 60000,
+    "python": 60000
+  },
+  "families": [
+    "attestation_quorum",
+    "bounded_cache_hits",
+    "bracket_depth_windows",
+    "circular_alignment",
+    "grid_block_parity",
+    "grid_diagonal_marker",
+    "grid_empty_rectangle",
+    "grid_frame_exposure",
+    "grid_toroidal_disagreements",
+    "interval_cooldown_schedule",
+    "interval_crossing_count",
+    "interval_gaps",
+    "interval_peak_room_use",
+    "interval_shadowed_slots",
+    "letter_bridge",
+    "mirrored_letter_pairs",
+    "package_cohort_intersection",
+    "pipe_field_lengths",
+    "publication_due_total",
+    "workshop_budget_denials"
+  ],
+  "license": "CC0-1.0",
+  "rows": 4000,
+  "sha256": "a8c872b10e30449ba70bef8778a8d89660365196dfc8d62a897600bf481347ed",
+  "source": "Original civilian function-level references",
+  "split": "candidate_train_only"
+}
