@@ -1,0 +1,26 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 384,
+      "sha256": "a058ec73dab7807125acdc734ade776965c27c387737bb9090bb49482945c89b"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 384,
+      "sha256": "12c83a7c5392f0ffdb6bfa072220fe47a2cc64f547f09c562e23a71281129350"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 901529,
+  "source": "Original bilingual civilian scenarios and generated rate tables",
+  "split": "held_only",
+  "worlds": 96,
+  "worlds_by_equal_winner": {
+    "=": 24,
+    "A": 36,
+    "B": 36
+  },
+  "worlds_by_pooled_behavior": {
+    "flip": 72,
+    "stable": 24
+  }
+}
