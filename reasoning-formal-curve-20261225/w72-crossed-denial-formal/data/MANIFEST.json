@@ -1,0 +1,25 @@
+{
+ "catalog_digests": "train=0c0e301ada3767a88ec1fd0051cc2d44020f35ce9b6e9e93449a4c4ea08cad37,dev=fbac9c048569245903b06fb9e760f3956b37f879203c7f7565330c8dfad854fd,held=8dd8f4d0b9873c45de5d4b89fe50659ae02c84dc7ac1d9117aa9a9f4fdb4b2f1",
+ "files": {
+  "dev.jsonl.gz": {
+   "rows": 228,
+   "sha256": "fbac9c048569245903b06fb9e760f3956b37f879203c7f7565330c8dfad854fd",
+   "with_witness": 114,
+   "worlds": 57
+  },
+  "held.jsonl.gz": {
+   "rows": 768,
+   "sha256": "8dd8f4d0b9873c45de5d4b89fe50659ae02c84dc7ac1d9117aa9a9f4fdb4b2f1",
+   "with_witness": 384,
+   "worlds": 192
+  },
+  "train.jsonl.gz": {
+   "rows": 1596,
+   "sha256": "0c0e301ada3767a88ec1fd0051cc2d44020f35ce9b6e9e93449a4c4ea08cad37",
+   "with_witness": 798,
+   "worlds": 399
+  }
+ },
+ "seed": 1229,
+ "source": "reasoning-formal-curve-20261225/w72-crossed-denial-absence (Lab_Train #361)"
+}
