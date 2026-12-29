@@ -123,3 +123,24 @@ with an exact canonical control and a matched held contrast.
 
 [w72-identity-twins](w72-identity-twins/README.md) uses all 513 alias-held
 source worlds to test distinct person binding and genuinely ambiguous roles.
+
+## Historical held wording caveat
+
+The w72 `held_all` rule “There is no {trait} person without {trait2}.”
+is present verbatim as r_if template 27 in the inventory. The renderer
+substitutes the two adjectives as supplied, which produces “without
+wiry” for an adjective like “wiry”. Its formal record is the positive
+implication. Ordinary English would read “without being wiry”. The
+stranded adjective originates in the source template and the generator
+renders it faithfully. Report it as its own wording stratum. Likewise,
+r_if template 26, “Is someone {trait} ever {trait2}? Always.”, is a
+deliberately formatted question plus answer in the source inventory and
+encodes the same positive implication. Its opening “ever” can invite an
+existential reading before the answer. The original author's intent
+about register is unverified. [Historical measurements](https://github.com/lotuseater/probabilistic-learning-lab/pull/4983)
+
+## w72 wording successor
+
+[The successor](w72-successor/README.md) supplies new logic, count and
+chance construction families, a broader held-transfer split, and
+paired rewordings of training worlds.
