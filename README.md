@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Linking people to assignments · 29 December 2026
+
+[Paired assignment-handoff development panel](ordinary-language-assignment-handoff-20261229/README.md)
+tests the assigned action, its restriction and a shared instruction in 48 bilingual prompts.
+
 ## Partial allocation and attainable bounds · 29 December 2026
 
 [Paired allocation-bounds evaluation](reasoning-allocation-bounds-20261229/README.md)

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "input.jsonl": "36d9b6b38b50f5ee82e03085cc8368a6fb8964724e1f54130966ad1ec8d768bb",
+    "key.jsonl": "b75de56955a0b62a4b551ed7fd26e85846c7ff7276dd562f946fec9301a517c6"
+  },
+  "license": "CC0-1.0",
+  "rows": 48,
+  "source": "Original parallel Ukrainian and English assignment notes",
+  "source_sha256": "3897fa77e52065b17905e2f6c5dc0e622374fe34e29260bd4d6e5442db096632",
+  "split": "public_development_eval_only",
+  "worlds": 12,
+  "worlds_by_mode": {
+    "edit": 4,
+    "move": 4,
+    "send": 4
+  }
+}
