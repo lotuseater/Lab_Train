@@ -21,7 +21,7 @@ def quoted(text):
     return json.dumps(text, ensure_ascii=False).replace(r"\n", "\t")
 
 
-def audit(data, tok, template, binding=False):
+def audit(data, tok, template, binding=False, dev=False):
     if sha(tok) != TOKENIZER_SHA or sha(template) != CHAT_SHA:
         raise ValueError("unexpected tokenizer or chat template")
     tokenizer = Tokenizer.from_file(str(tok))
@@ -33,6 +33,8 @@ def audit(data, tok, template, binding=False):
         ("train", "train.jsonl.gz"), ("held", "held-key.jsonl.gz"),
         ("path_control", "path-control-key.jsonl.gz"),
     )
+    if dev:
+        splits = (("dev", "dev.jsonl.gz"),)
     for split, filename in splits:
         rows = list(read(data / filename))
         c = counts.setdefault(split, Counter())
@@ -41,14 +43,14 @@ def audit(data, tok, template, binding=False):
             rendered = []
             for row in group:
                 messages = [dict(role="user", content=row["prompt"])]
-                if split == "train":
+                if split in {"train", "dev"}:
                     messages.append(dict(role="assistant", content=row["answer"], tool_calls=[]))
                 rendered.append(chat.render(messages=messages, enable_thinking=False, tools=None,
-                                            add_generation_prompt=split != "train"))
+                                            add_generation_prompt=split not in {"train", "dev"}))
             raw = tokenizer.encode_batch([r["prompt"] for r in group], add_special_tokens=False)
             wrapped = tokenizer.encode_batch(rendered, add_special_tokens=False)
             for row, a, b in zip(group, raw, wrapped, strict=True):
-                size = len(b.ids) + (64 if split != "train" else 0)
+                size = len(b.ids) + (64 if split not in {"train", "dev"} else 0)
                 c.update(rows=1, fits_512=size <= 512)
                 c["max_with_budget"] = max(c["max_with_budget"], size)
                 if size > 512:
@@ -79,6 +81,8 @@ if __name__ == "__main__":
     cli.add_argument("--data", default=HERE / "data", type=Path)
     cli.add_argument("--tokenizer", required=True, type=Path)
     cli.add_argument("--template", required=True, type=Path)
-    cli.add_argument("--binding", action="store_true")
+    modes = cli.add_mutually_exclusive_group()
+    modes.add_argument("--binding", action="store_true")
+    modes.add_argument("--dev", action="store_true")
     args = cli.parse_args()
-    audit(args.data, args.tokenizer, args.template, args.binding)
+    audit(args.data, args.tokenizer, args.template, args.binding, args.dev)

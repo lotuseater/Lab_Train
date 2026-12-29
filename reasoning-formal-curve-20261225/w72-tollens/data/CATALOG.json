@@ -1,0 +1,37 @@
+{
+  "dev": {
+    "excluded_overlapping_pairs": 0,
+    "rows_by_depth": {
+      "1": 1050,
+      "2": 182,
+      "3": 58,
+      "4": 10,
+      "5": 2
+    },
+    "worlds": 246
+  },
+  "dev_source": "catalog-dev-source.jsonl.gz",
+  "dev_source_sha256": "627dcbc86c7ed30190d3fa9daf58e9d3da89165112becb5dae2e5de247ab5600",
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 1302,
+      "sha256": "9c7840547d25b33594d52fe59ec010a90cca1d742ec9363dc0744fa88b7c9ebb"
+    },
+    "held_tollens.jsonl.gz": {
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+      "source": "held-key.jsonl.gz"
+    },
+    "held_tollens_path.jsonl.gz": {
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+      "source": "path-control-key.jsonl.gz"
+    },
+    "train.jsonl.gz": {
+      "rows": 11742,
+      "sha256": "4a41635a5fe7d6ee322ea6baf9ff50075a972f3226c7ff2e20ce9a4ed5d5c48f",
+      "source": "train.jsonl.gz"
+    }
+  },
+  "license": "CC0-1.0"
+}

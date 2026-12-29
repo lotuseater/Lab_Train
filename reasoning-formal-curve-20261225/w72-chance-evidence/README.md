@@ -61,3 +61,22 @@ For the native check, compile `native_check.cpp` with C++23 and
 `tools/lab-nn/include` from the revision in the qualification. Pipe
 the output of `qualify.py --tokenizer ... --template ...` into the
 resulting checker. No model or GPU execution.
+
+## Catalog layout
+
+`data/` contains `train.jsonl.gz`, `dev.jsonl.gz` and
+`held_evidence.jsonl.gz`. The held file is a byte copy of the original
+answer key. The dev file has 1,596 train-format rows from 588 newly
+drawn source worlds. It contains 1,176 backward, 180 causal and 240
+independent-root rows, with equal counts at depths 1–3 within each
+family. Chain signatures from w72 train and held are excluded before
+making complete dev groups.
+
+Use `python -B build.py catalog --out /tmp/w72-evidence-catalog` to
+reproduce the catalog layout. The shared pinned input is
+`../catalog-dev-source.jsonl.gz`. Its generator takes the Lab
+`tools/lab-jobs/kinds/glue-net/code` directory at
+`8407f0997ff0b9c029e73f95423d93cc3bd92cae` via `--code`.
+`qualify.py --dev` emits the native dev fixtures and checks chat length.
+[Catalog SHA-256 pins](data/CATALOG.json) ·
+[Dev qualification](data/CATALOG-QUALIFICATION.json)
