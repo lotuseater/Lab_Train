@@ -1,0 +1,105 @@
+{
+  "writer": "GPT-6.2 Sol",
+  "source_board": 9834,
+  "language": "en",
+  "status": "candidate_templates_not_native_bank",
+  "query_instruction": "Evaluate the stated proposition as true, false or unknown; do not treat absence of proof as falsity.",
+  "families": [
+    {
+      "id": "direct-negative",
+      "slot": "q_logic",
+      "query_negated": true,
+      "split": "train",
+      "templates": [
+        "Is {who} not {trait}?",
+        "Judge the statement that {who} is not {trait}.",
+        "Does the claim '{who} is not {trait}' hold?",
+        "Classify the proposition that {who} is not {trait}."
+      ]
+    },
+    {
+      "id": "false-claim",
+      "slot": "q_logic",
+      "query_negated": true,
+      "split": "train",
+      "templates": [
+        "Is the statement that {who} is {trait} false?",
+        "Is it false that {who} is {trait}?",
+        "Does the negation of '{who} is {trait}' hold?",
+        "Judge the falsity of the claim that {who} is {trait}."
+      ]
+    },
+    {
+      "id": "double-negative",
+      "slot": "q_logic",
+      "query_negated": false,
+      "split": "train",
+      "templates": [
+        "Is it false that {who} is not {trait}?",
+        "Is it not the case that {who} is not {trait}?",
+        "Judge the negation of '{who} is not {trait}'.",
+        "Does denying the statement '{who} is not {trait}' give a true claim?"
+      ]
+    },
+    {
+      "id": "question-answer",
+      "slot": "r_fact",
+      "query_negated": false,
+      "split": "train",
+      "templates": [
+        "Is {who} not {trait}? No.",
+        "Is it false that {who} is {trait}? No.",
+        "Is it false that {who} is not {trait}? Yes.",
+        "Does the claim that {who} is not {trait} hold? No."
+      ]
+    },
+    {
+      "id": "universal-negative",
+      "slot": "r_if",
+      "query_negated": false,
+      "split": "train",
+      "templates": [
+        "Every person who is {trait} is never not {trait2}.",
+        "For each {trait} person, it is false that they are not {trait2}.",
+        "Anyone who is {trait} cannot be not {trait2}.",
+        "For every person, being {trait} rules out not being {trait2}."
+      ]
+    },
+    {
+      "id": "negated-existential",
+      "slot": "r_if",
+      "query_negated": false,
+      "split": "train",
+      "templates": [
+        "Nobody who is {trait} is not {trait2}.",
+        "No person is both {trait} and not {trait2}.",
+        "Not a single {trait} person is also not {trait2}.",
+        "There does not exist anyone who is {trait} and not {trait2}."
+      ]
+    },
+    {
+      "id": "absence-exception",
+      "slot": "r_if",
+      "query_negated": false,
+      "split": "held",
+      "templates": [
+        "There are no exceptions to the rule that being {trait} entails being {trait2}.",
+        "Without exception, a person who is {trait} cannot fail to be {trait2}.",
+        "Being {trait} never occurs without being {trait2}.",
+        "No exception permits someone who is {trait} to lack the property of being {trait2}."
+      ]
+    },
+    {
+      "id": "counterexample-denial",
+      "slot": "r_if",
+      "query_negated": false,
+      "split": "held",
+      "templates": [
+        "A counterexample consisting of a {trait} person who is not {trait2} cannot exist.",
+        "It is impossible for a person to be {trait} yet not {trait2}.",
+        "The combination of being {trait} and not being {trait2} is ruled out.",
+        "A person being both {trait} and not {trait2} would violate the rule."
+      ]
+    }
+  ]
+}
