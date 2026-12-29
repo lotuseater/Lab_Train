@@ -1,0 +1,37 @@
+{
+  "writer": "deepseek-v4.1-flash",
+  "taught": [
+    "We observe that {x} is {state}.",
+    "It is observed that {x} is {state}.",
+    "{x} is seen to be {state}.",
+    "Someone sees {x} as {state}.",
+    "The observation is this: {x} is {state}.",
+    "We notice {x} being {state}.",
+    "A look shows {x} {state}.",
+    "We find {x} {state}.",
+    "The record shows {x} {state}.",
+    "It turns out that {x} is {state}.",
+    "Our eyes tell us that {x} is {state}.",
+    "As observed, {x} is {state}.",
+    "Here is what we see: {x} is {state}.",
+    "We watch {x} and it is {state}.",
+    "The check reveals that {x} is {state}.",
+    "We look and see {x} {state}.",
+    "The report says {x} is {state}.",
+    "We have seen {x} {state}.",
+    "This is observed: {x} is {state}.",
+    "One observes {x} to be {state}.",
+    "Looking at it, we see {x} {state}.",
+    "It is {state} that we find {x} to be.",
+    "To be exact, someone sees {x} as {state}.",
+    "All in all, the observation is this: {x} is {state}."
+  ],
+  "held": [
+    "It is {state} that {x} is seen to be.",
+    "{state} is how {x} shows up in the observation.",
+    "Is {x} {state}? Yes, we see it so.",
+    "There is a sighting, and it gives {x} as {state}.",
+    "Whatever else happens, {x} is seen {state}.",
+    "To the eye, {x} is plainly {state}."
+  ]
+}

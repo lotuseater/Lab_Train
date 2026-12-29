@@ -1,0 +1,44 @@
+{
+  "chat_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "contexts": {
+    "held/backward": {
+      "fits_512": 264,
+      "fits_768": 264,
+      "max_with_budget": 260,
+      "rows": 264
+    },
+    "held/causal": {
+      "fits_512": 180,
+      "fits_768": 180,
+      "max_with_budget": 256,
+      "rows": 180
+    },
+    "held/independent-roots": {
+      "fits_512": 240,
+      "fits_768": 240,
+      "max_with_budget": 408,
+      "rows": 240
+    },
+    "train/backward": {
+      "fits_512": 9972,
+      "fits_768": 9972,
+      "max_with_budget": 217,
+      "rows": 9972
+    },
+    "train/causal": {
+      "fits_512": 1800,
+      "fits_768": 1800,
+      "max_with_budget": 207,
+      "rows": 1800
+    },
+    "train/independent-roots": {
+      "fits_512": 2400,
+      "fits_768": 2400,
+      "max_with_budget": 371,
+      "rows": 2400
+    }
+  },
+  "held_reserve": 64,
+  "native_lab": "89c50110972c163b9ab4e28c0fdc8f192437fabc",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
