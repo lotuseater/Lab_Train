@@ -4,7 +4,9 @@
 #include <iostream>
 #include <sstream>
 
-int main() {
+int main(int argc, char** argv) {
+    const bool engine_only = argc == 2 && std::string_view(argv[1]) == "--engine-only";
+    if (argc != 1 && !engine_only) return 2;
     using namespace labnn::reasoning;
     const auto contradiction = parse_formal(
         "r_fact(Ada, careful); r_ifnot(careful, lively); "
@@ -32,13 +34,16 @@ int main() {
         if (!answer || *answer != expected) return fail(answer ? *answer : answer.error());
         auto layout = layout_prompt(prompt, ends, question_end);
         if (!layout) return fail(layout.error());
-        const auto target = glue_target(*parsed, *layout);
-        if (!target) return fail(target.error());
+        if (!engine_only) {
+            const auto target = glue_target(*parsed, *layout);
+            if (!target) return fail(target.error());
+        }
         const auto mapped = token_layout(*layout, tokens);
         if (!mapped) return fail(mapped.error());
         ++n;
     }
-    std::cout << "engine and B2 pointer layout agree: " << n << '/' << n
+    std::cout << (engine_only ? "engine and token boundaries agree: " : "engine and B2 pointer layout agree: ")
+              << n << '/' << n
               << ", inconsistent affirmative example returns unknown to this engine\n";
     return n ? 0 : 1;
 }
