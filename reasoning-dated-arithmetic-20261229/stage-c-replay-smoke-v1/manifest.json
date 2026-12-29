@@ -1,0 +1,18 @@
+{
+  "schema": "dated-memory-replay-pack.v1",
+  "source": "data/train.jsonl.gz",
+  "source_sha256": "9a095c5c80606749b960d5202a919ed8f7cd22f5d46c06ff97ed76926c2511b7",
+  "group_ids": [
+    "dated-arith/train/0369",
+    "dated-arith/train/0028",
+    "dated-arith/train/0228",
+    "dated-arith/train/0229"
+  ],
+  "rows": 96,
+  "full_sha256": "d2bf8a98efe2552b855c2424e7c1d1350a0c0c0a156914da144ff0e51a5d028d",
+  "pruned_sha256": "90c785a0e96d507da2d8afd5e1d8e13dd4a6552ad08e3adc1c3a63aa400f4df1",
+  "absent_sha256": "f39a33bdcd25eef2d179baf5460cee13fc9ea80899b035511f6aaa78c1123812",
+  "changed_after_future_removal": 24,
+  "min_visible_versions": 3,
+  "max_visible_versions": 5
+}
