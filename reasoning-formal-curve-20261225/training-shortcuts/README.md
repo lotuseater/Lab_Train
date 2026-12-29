@@ -212,3 +212,44 @@ python -B -m unittest test_certify_rules -v
 ```
 
 [Audit and ledger digests](data/CERTIFIED-RULES.json)
+
+## Branch merges and w72 follow-up
+
+For BOARD 10497, w72 train structural depth 1 has 1,908 rows (1,022
+unknown) and depth 5 has 980 (84 unknown). Both meet the 100-row
+minimum. On w72 held structural depths 4–8, 118 rows include 95 settled
+queries. All 95 have exactly as many mandatory rules as their stated
+structural depth. The mean ratio is 1.00, above CD1's 0.60 threshold.
+
+For BOARD 10524, the merge ledger marks a conjunction as a branch
+merge when neither premise is a directly stated fact for the asked
+person and each can be derived by forward chaining without using the
+other premise or the tested conjunction. Shared earlier ancestors are
+allowed. The ledger separately labels fact-premise conjunctions,
+serial dependencies and premises without a forward derivation. It
+joins the original rule certificate by source and ID.
+
+There can be multiple valid routes through different merges. A row
+with no individually mandatory branch merge can still require the
+class of marked merges. The class-removal test removes all marked
+merges together and asks whether the exact gold still follows.
+
+| #351 confirmation depth | Settled worlds | A specific merge is mandatory | Some marked merge is required |
+| --- | ---: | ---: | ---: |
+| 4 | 200 | 32 | 56 |
+| 5 | 200 | 40 | 72 |
+
+Unknown rows have null certificate counts; the contrast file carries
+their settled partner's counts for paired grouping. The English
+certificate is the one formal record used for each #351 bilingual case.
+The scorer reports literal-label accuracy and false unknowns separately
+by gold label and certified bin. It does not estimate an effect of
+training order.
+
+```sh
+python -B merge_readout.py build --out /tmp/w72-merge-readout
+python -B merge_readout.py score --source w72/held_all --predictions raw-replies.jsonl
+python -B -m unittest test_merge_readout -v
+```
+
+[Merge report and ledger digests](data/MERGE-READOUT.json)
