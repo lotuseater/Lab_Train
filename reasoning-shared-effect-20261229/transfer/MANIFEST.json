@@ -1,0 +1,21 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 576,
+      "sha256": "9c4c587f9b16a7d5905c3a5d7d49698cbbcedf0fab6301e81547c88ad578af6a"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 576,
+      "sha256": "66df403795636f11dbb03d2731c581756090f7b17760d1048d63381d658bbae3"
+    }
+  },
+  "license": "CC0-1.0",
+  "parent_pins": {
+    "held-input.jsonl.gz": "5f4e47c13414d3a22a11d6fcfe8d813f272be340a0add403a291001ef36db734",
+    "held-key.jsonl.gz": "41b33fb3966adb7afa419fb85857aa49e868d935bcc9408973e6886b549b7ae0"
+  },
+  "seed": 10201,
+  "source": "Original bilingual accounts and fresh numerical worlds",
+  "split": "held",
+  "worlds": 36
+}
