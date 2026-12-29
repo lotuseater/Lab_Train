@@ -1,0 +1,75 @@
+{
+  "answer_cap": 512,
+  "context_cap": 1024,
+  "equal_token_eligible_worlds": {
+    "expiry": 60,
+    "prospective": 60,
+    "retro": 55,
+    "withdraw": 60
+  },
+  "files": {
+    "order-p20.jsonl.gz": {
+      "rows": 1600,
+      "sha256": "62e89eca19c6bf295efe78fec65813a82a737982e848853392d88694fe5f9516"
+    },
+    "order-p50.jsonl.gz": {
+      "rows": 1600,
+      "sha256": "2baf58e8c3a92a46c7cb704ac5e8889f5644e7c091008e526528b05c5031300a"
+    },
+    "p00.jsonl.gz": {
+      "rows": 1600,
+      "sha256": "b7d8b12df08203f041908e59026f7c14a5c04d7a9c4d30945d709c1d7844f328"
+    },
+    "stale-p20.jsonl.gz": {
+      "rows": 1600,
+      "sha256": "ebdfe1faec3e5329118da1253086a6812df66bc7037913bace6b8c07b0fc10f0"
+    },
+    "stale-p50.jsonl.gz": {
+      "rows": 1600,
+      "sha256": "83499e8485b53e588f8e64086bbef533aa7667146f0f8e6777e40400a7d6b084"
+    }
+  },
+  "held_pins": {
+    "held-input.jsonl.gz": "375dcf80a8c07e9537ee8a4b86ca0992835355959c63a7b738b9f53cf1264c98",
+    "held-key.jsonl.gz": "bfedf3c9bedcc9a8c6538606f2694e687ad79d5b64c867eb9b55e7b72fd9f3a7"
+  },
+  "license": "CC0-1.0",
+  "matched_worlds": 200,
+  "source_revised_worlds": 240,
+  "source_train_sha256": "9a095c5c80606749b960d5202a919ed8f7cd22f5d46c06ff97ed76926c2511b7",
+  "split": "candidate_train_only",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "totals": {
+    "order-p20": {
+      "answer_tokens": 187382,
+      "prompt_tokens": 867560,
+      "retry_rows": 320,
+      "rows": 1600
+    },
+    "order-p50": {
+      "answer_tokens": 187382,
+      "prompt_tokens": 867560,
+      "retry_rows": 800,
+      "rows": 1600
+    },
+    "p00": {
+      "answer_tokens": 187382,
+      "prompt_tokens": 867560,
+      "retry_rows": 0,
+      "rows": 1600
+    },
+    "stale-p20": {
+      "answer_tokens": 187382,
+      "prompt_tokens": 867560,
+      "retry_rows": 320,
+      "rows": 1600
+    },
+    "stale-p50": {
+      "answer_tokens": 187382,
+      "prompt_tokens": 867560,
+      "retry_rows": 800,
+      "rows": 1600
+    }
+  },
+  "worlds_per_mode": 50
+}

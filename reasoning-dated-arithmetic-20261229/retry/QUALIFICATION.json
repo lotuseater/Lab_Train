@@ -1,0 +1,38 @@
+{
+  "native_lab": "e550d602632a677f446e54606a1509606b3a7c18",
+  "reader": "text-rows-3",
+  "context": 1024,
+  "answer_cap": 512,
+  "arms": {
+    "p00": {
+      "answer_tokens": 187382,
+      "max_tokens": 885,
+      "prompt_tokens": 867560,
+      "rows": 1600
+    },
+    "stale-p20": {
+      "answer_tokens": 187382,
+      "max_tokens": 885,
+      "prompt_tokens": 867560,
+      "rows": 1600
+    },
+    "stale-p50": {
+      "answer_tokens": 187382,
+      "max_tokens": 885,
+      "prompt_tokens": 867560,
+      "rows": 1600
+    },
+    "order-p20": {
+      "answer_tokens": 187382,
+      "max_tokens": 885,
+      "prompt_tokens": 867560,
+      "rows": 1600
+    },
+    "order-p50": {
+      "answer_tokens": 187382,
+      "max_tokens": 885,
+      "prompt_tokens": 867560,
+      "rows": 1600
+    }
+  }
+}
