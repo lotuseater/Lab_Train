@@ -1,0 +1,44 @@
+{
+  "logic": {
+    "native": "engine and B2 pointer layout agree: 11742/11742, inconsistent affirmative example returns unknown to this engine",
+    "context": {
+      "contexts": {
+        "held": {},
+        "path_control": {},
+        "train": {
+          "fits_512": 11742,
+          "max_with_budget": 227,
+          "rows": 11742
+        }
+      },
+      "held_reserve": 64,
+      "native_lab": "b31b18b70a8b64d2686bd25dfb6a3724d009ffc1",
+      "path_control_context": {},
+      "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    }
+  },
+  "chance": {
+    "native": "engine_agrees 4068/4068, shared-effect two-parent record refused",
+    "context": {
+      "chat_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "contexts": {
+        "train/backward": {
+          "fits_512": 3324,
+          "fits_768": 3324,
+          "max_with_budget": 202,
+          "rows": 3324
+        },
+        "train/causal": {
+          "fits_512": 744,
+          "fits_768": 744,
+          "max_with_budget": 196,
+          "rows": 744
+        }
+      },
+      "held_reserve": 64,
+      "native_lab": "89c50110972c163b9ab4e28c0fdc8f192437fabc",
+      "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    }
+  }
+}
