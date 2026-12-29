@@ -66,3 +66,31 @@ checker. The English oracle files contain formal records and must stay
 outside the model context.
 
 [Manifest and source pins](data/MANIFEST.json) · [Qualification](data/QUALIFICATION.json)
+
+## Merge-stratified comparison
+
+For BOARD 10626, run the existing #351 answers through the dedicated
+merge readout. It joins the pinned #355 intact English certificate
+to its complete bilingual world. Both variants in both languages
+stay together, and the pilot and confirmation reserve stay separate.
+
+| Split and depth | A specific merge is required | One of several merges is required | Merge requirement not certified |
+| --- | ---: | ---: | ---: |
+| Pilot 4 | 3 | 2 | 19 |
+| Pilot 5 | 4 | 2 | 18 |
+| Confirmation 4 | 32 | 24 | 144 |
+| Confirmation 5 | 40 | 32 | 128 |
+
+The last column can still contain optional merges. It is the complement
+of the exact class-removal certificate. The readout reports row counts
+and accuracy by gold label, complete pairs per language and depth,
+equal-depth averages, complete bilingual worlds, and matched
+candidate-vs-baseline world outcomes in each merge stratum. Missing
+replies remain visible. Read the small pilot strata with their
+denominators. This is a diagnostic, with no new runs or changes
+to the registered primary score.
+
+```sh
+python -B merge_score.py --split pilot --predictions candidate.jsonl --baseline baseline.jsonl
+python -B -m unittest test_merge_score -v
+```
