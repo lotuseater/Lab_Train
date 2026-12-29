@@ -1,0 +1,17 @@
+{
+  "schema": "dated-memory-only-panel.v1",
+  "input": "restoration/held-input.jsonl.gz",
+  "input_sha256": "b251f3159b2dc6bb6fa3cd23d32468cb6585e3f2a385253abf883bb28877129d",
+  "group_ids": [
+    "revival-held/040/4/after",
+    "revival-held/006/12/after"
+  ],
+  "rows": 48,
+  "max_new_tokens": 128,
+  "changed_after_future_removal": 24,
+  "min_visible_versions": 7,
+  "max_visible_versions": 16,
+  "panel_sha256": "a05a0bc90bd1107d670e601ad5557184fa061e21cdd53afe88a1e4d79eba96c4",
+  "histories_sha256": "26e858fea38a4e7189e9791b37b1f1b437346be6d5c2877e4c93a5f0a3d1177f",
+  "pruned_sha256": "c410d85316066ada6f78af5e4736f7fbf8c93d8d046cf389d087343e90a9502d"
+}
