@@ -1,0 +1,1774 @@
+{
+  "cells": {
+    "tollens/held-path": {
+      "1": {
+        "label_counts": {
+          "unknown": 65
+        },
+        "rows": 65
+      },
+      "2": {
+        "label_counts": {
+          "unknown": 17
+        },
+        "rows": 17
+      },
+      "3": {
+        "label_counts": {
+          "unknown": 11
+        },
+        "rows": 11
+      },
+      "4": {
+        "label_counts": {
+          "unknown": 3
+        },
+        "rows": 3
+      },
+      "5": {
+        "label_counts": {
+          "unknown": 1
+        },
+        "rows": 1
+      }
+    },
+    "tollens/held-sign": {
+      "1": {
+        "label_counts": {
+          "false": 166,
+          "unknown": 166
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 332,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 332,
+              "r": -0.07333193596586722
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.07333193596586722
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 332,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 332,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 332,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 332,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 332,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 332,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 332
+      },
+      "2": {
+        "label_counts": {
+          "false": 41,
+          "unknown": 41
+        },
+        "rows": 82
+      },
+      "3": {
+        "label_counts": {
+          "false": 24,
+          "unknown": 24
+        },
+        "rows": 48
+      },
+      "4": {
+        "label_counts": {
+          "false": 7,
+          "unknown": 7
+        },
+        "rows": 14
+      },
+      "5": {
+        "label_counts": {
+          "false": 2,
+          "unknown": 2
+        },
+        "rows": 4
+      }
+    },
+    "tollens/screened-train": {
+      "1": {
+        "label_counts": {
+          "false": 4675,
+          "unknown": 4675
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 9350
+      },
+      "2": {
+        "label_counts": {
+          "false": 802,
+          "unknown": 802
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 1604
+      },
+      "3": {
+        "label_counts": {
+          "false": 305,
+          "unknown": 305
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 610
+      },
+      "4": {
+        "label_counts": {
+          "false": 73,
+          "unknown": 73
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 146
+      },
+      "5": {
+        "label_counts": {
+          "false": 16,
+          "unknown": 16
+        },
+        "rows": 32
+      }
+    },
+    "tollens/train": {
+      "1": {
+        "label_counts": {
+          "false": 4675,
+          "unknown": 4675
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 9350,
+              "r": -0.06928938387849605
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.06928938387849605
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 9350,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 9350,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 9350
+      },
+      "2": {
+        "label_counts": {
+          "false": 802,
+          "unknown": 802
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 1604,
+              "r": -0.15893409379022702
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.15893409379022702
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 1604,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 1604,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 1604
+      },
+      "3": {
+        "label_counts": {
+          "false": 305,
+          "unknown": 305
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 610,
+              "r": -0.1706646590548782
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.1706646590548782
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 610,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 610,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 610
+      },
+      "4": {
+        "label_counts": {
+          "false": 73,
+          "unknown": 73
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 146,
+              "r": -0.24214165827872405
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.24214165827872405
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 146,
+              "r": 0.0
+            },
+            "unknown": {
+              "n": 146,
+              "r": 0.0
+            }
+          }
+        },
+        "rows": 146
+      },
+      "5": {
+        "label_counts": {
+          "false": 16,
+          "unknown": 16
+        },
+        "rows": 32
+      }
+    },
+    "w72/held_all": {
+      "1": {
+        "label_counts": {
+          "false": 16,
+          "true": 17,
+          "unknown": 27
+        },
+        "rows": 60
+      },
+      "2": {
+        "label_counts": {
+          "false": 11,
+          "true": 15,
+          "unknown": 15
+        },
+        "rows": 41
+      },
+      "3": {
+        "label_counts": {
+          "false": 12,
+          "true": 14,
+          "unknown": 13
+        },
+        "rows": 39
+      },
+      "4": {
+        "label_counts": {
+          "false": 12,
+          "true": 6,
+          "unknown": 11
+        },
+        "rows": 29
+      },
+      "5": {
+        "label_counts": {
+          "false": 6,
+          "true": 8,
+          "unknown": 8
+        },
+        "rows": 22
+      },
+      "6": {
+        "label_counts": {
+          "false": 12,
+          "true": 12,
+          "unknown": 1
+        },
+        "rows": 25
+      },
+      "7": {
+        "label_counts": {
+          "false": 10,
+          "true": 12,
+          "unknown": 3
+        },
+        "rows": 25
+      },
+      "8": {
+        "label_counts": {
+          "false": 8,
+          "true": 9
+        },
+        "rows": 17
+      }
+    },
+    "w72/train": {
+      "1": {
+        "label_counts": {
+          "false": 427,
+          "true": 459,
+          "unknown": 1022
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 1908,
+              "r": -0.2024280372103573
+            },
+            "true": {
+              "n": 1908,
+              "r": -0.21218095798314177
+            },
+            "unknown": {
+              "n": 1908,
+              "r": 0.35101499453511237
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 1908,
+              "r": -0.05918380105502002
+            },
+            "true": {
+              "n": 1908,
+              "r": -0.06203525844539137
+            },
+            "unknown": {
+              "n": 1908,
+              "r": 0.10262610797488925
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 1908,
+              "r": null
+            },
+            "true": {
+              "n": 1908,
+              "r": null
+            },
+            "unknown": {
+              "n": 1908,
+              "r": null
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 1908,
+              "r": null
+            },
+            "true": {
+              "n": 1908,
+              "r": null
+            },
+            "unknown": {
+              "n": 1908,
+              "r": null
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 1908,
+              "r": -0.30123030628739733
+            },
+            "true": {
+              "n": 1908,
+              "r": -0.31574349009369806
+            },
+            "unknown": {
+              "n": 1908,
+              "r": 0.5223404611951202
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 1908,
+              "r": -0.26938734334332887
+            },
+            "true": {
+              "n": 1908,
+              "r": -0.28236634295734064
+            },
+            "unknown": {
+              "n": 1908,
+              "r": 0.46712401184438734
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 1908,
+              "r": -0.2924032945002409
+            },
+            "true": {
+              "n": 1908,
+              "r": -0.30649119558480514
+            },
+            "unknown": {
+              "n": 1908,
+              "r": 0.5070342144077232
+            }
+          }
+        },
+        "rows": 1908
+      },
+      "2": {
+        "label_counts": {
+          "false": 474,
+          "true": 459,
+          "unknown": 556
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 1489,
+              "r": -0.03336658851308577
+            },
+            "true": {
+              "n": 1489,
+              "r": 0.022023065015399863
+            },
+            "unknown": {
+              "n": 1489,
+              "r": 0.011108890405743128
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 1489,
+              "r": 0.29317857090677957
+            },
+            "true": {
+              "n": 1489,
+              "r": 0.28639392684230974
+            },
+            "unknown": {
+              "n": 1489,
+              "r": -0.5557500365337658
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 1489,
+              "r": null
+            },
+            "true": {
+              "n": 1489,
+              "r": null
+            },
+            "unknown": {
+              "n": 1489,
+              "r": null
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 1489,
+              "r": null
+            },
+            "true": {
+              "n": 1489,
+              "r": null
+            },
+            "unknown": {
+              "n": 1489,
+              "r": null
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 1489,
+              "r": -0.324596208468445
+            },
+            "true": {
+              "n": 1489,
+              "r": -0.3170845075541409
+            },
+            "unknown": {
+              "n": 1489,
+              "r": 0.6153053893301745
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 1489,
+              "r": -0.27751706067368553
+            },
+            "true": {
+              "n": 1489,
+              "r": -0.305907025951556
+            },
+            "unknown": {
+              "n": 1489,
+              "r": 0.5592956778276782
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 1489,
+              "r": -0.2618509078904662
+            },
+            "true": {
+              "n": 1489,
+              "r": -0.23054260218568648
+            },
+            "unknown": {
+              "n": 1489,
+              "r": 0.47226148692787895
+            }
+          }
+        },
+        "rows": 1489
+      },
+      "3": {
+        "label_counts": {
+          "false": 454,
+          "true": 415,
+          "unknown": 392
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 1261,
+              "r": 0.015733972494093997
+            },
+            "true": {
+              "n": 1261,
+              "r": -0.05141472892006756
+            },
+            "unknown": {
+              "n": 1261,
+              "r": 0.035879427666302456
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 1261,
+              "r": 0.4589264347140176
+            },
+            "true": {
+              "n": 1261,
+              "r": 0.4285394245205389
+            },
+            "unknown": {
+              "n": 1261,
+              "r": -0.9110008243215101
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 1261,
+              "r": null
+            },
+            "true": {
+              "n": 1261,
+              "r": null
+            },
+            "unknown": {
+              "n": 1261,
+              "r": null
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 1261,
+              "r": null
+            },
+            "true": {
+              "n": 1261,
+              "r": null
+            },
+            "unknown": {
+              "n": 1261,
+              "r": null
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 1261,
+              "r": -0.33199763985009567
+            },
+            "true": {
+              "n": 1261,
+              "r": -0.31001499752829875
+            },
+            "unknown": {
+              "n": 1261,
+              "r": 0.6590383571273388
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 1261,
+              "r": -0.20211944913579608
+            },
+            "true": {
+              "n": 1261,
+              "r": -0.14087095301532837
+            },
+            "unknown": {
+              "n": 1261,
+              "r": 0.3526275421763031
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 1261,
+              "r": -0.19273392778133977
+            },
+            "true": {
+              "n": 1261,
+              "r": -0.22502056525888672
+            },
+            "unknown": {
+              "n": 1261,
+              "r": 0.4283236272945055
+            }
+          }
+        },
+        "rows": 1261
+      },
+      "4": {
+        "label_counts": {
+          "false": 432,
+          "true": 399,
+          "unknown": 198
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 1029,
+              "r": 0.027627346919768325
+            },
+            "true": {
+              "n": 1029,
+              "r": 0.031906125295281015
+            },
+            "unknown": {
+              "n": 1029,
+              "r": -0.0740252076150157
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 1029,
+              "r": 0.4102963048392741
+            },
+            "true": {
+              "n": 1029,
+              "r": 0.38384781339037966
+            },
+            "unknown": {
+              "n": 1029,
+              "r": -0.9881225594342323
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 1029,
+              "r": null
+            },
+            "true": {
+              "n": 1029,
+              "r": null
+            },
+            "unknown": {
+              "n": 1029,
+              "r": null
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 1029,
+              "r": null
+            },
+            "true": {
+              "n": 1029,
+              "r": null
+            },
+            "unknown": {
+              "n": 1029,
+              "r": null
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 1029,
+              "r": -0.26013646373777083
+            },
+            "true": {
+              "n": 1029,
+              "r": -0.24336756536953114
+            },
+            "unknown": {
+              "n": 1029,
+              "r": 0.6264904297674085
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 1029,
+              "r": -0.09457619369423483
+            },
+            "true": {
+              "n": 1029,
+              "r": -0.08600720385588197
+            },
+            "unknown": {
+              "n": 1029,
+              "r": 0.22471326842095293
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 1029,
+              "r": -0.0625943386306801
+            },
+            "true": {
+              "n": 1029,
+              "r": -0.052906172698882384
+            },
+            "unknown": {
+              "n": 1029,
+              "r": 0.14375940087724104
+            }
+          }
+        },
+        "rows": 1029
+      },
+      "5": {
+        "label_counts": {
+          "false": 450,
+          "true": 446,
+          "unknown": 84
+        },
+        "pearson_one_vs_rest": {
+          "asked_person_mentions": {
+            "false": {
+              "n": 980,
+              "r": 0.025912109718494617
+            },
+            "true": {
+              "n": 980,
+              "r": 0.03874144073445934
+            },
+            "unknown": {
+              "n": 980,
+              "r": -0.11504281729174803
+            }
+          },
+          "forward_closure_depth": {
+            "false": {
+              "n": 980,
+              "r": 0.2821330476987295
+            },
+            "true": {
+              "n": 980,
+              "r": 0.27982237544155186
+            },
+            "unknown": {
+              "n": 980,
+              "r": -1.0
+            }
+          },
+          "query_concluding_rules": {
+            "false": {
+              "n": 980,
+              "r": null
+            },
+            "true": {
+              "n": 980,
+              "r": null
+            },
+            "unknown": {
+              "n": 980,
+              "r": null
+            }
+          },
+          "query_trait_mentions": {
+            "false": {
+              "n": 980,
+              "r": null
+            },
+            "true": {
+              "n": 980,
+              "r": null
+            },
+            "unknown": {
+              "n": 980,
+              "r": null
+            }
+          },
+          "rules": {
+            "false": {
+              "n": 980,
+              "r": null
+            },
+            "true": {
+              "n": 980,
+              "r": null
+            },
+            "unknown": {
+              "n": 980,
+              "r": null
+            }
+          },
+          "rules_per_fact": {
+            "false": {
+              "n": 980,
+              "r": -0.024019681462468283
+            },
+            "true": {
+              "n": 980,
+              "r": -0.0407562334943056
+            },
+            "unknown": {
+              "n": 980,
+              "r": 0.11525811413762238
+            }
+          },
+          "statements": {
+            "false": {
+              "n": 980,
+              "r": 0.025912109718494617
+            },
+            "true": {
+              "n": 980,
+              "r": 0.03874144073445934
+            },
+            "unknown": {
+              "n": 980,
+              "r": -0.11504281729174803
+            }
+          }
+        },
+        "rows": 980
+      }
+    }
+  },
+  "min_rows": 100,
+  "threshold": 0.2,
+  "threshold_hits": [
+    {
+      "depth": 1,
+      "feature": "statements",
+      "label": "false",
+      "n": 1908,
+      "r": -0.2924032945002409,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "statements",
+      "label": "true",
+      "n": 1908,
+      "r": -0.30649119558480514,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "statements",
+      "label": "unknown",
+      "n": 1908,
+      "r": 0.5070342144077232,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "rules",
+      "label": "false",
+      "n": 1908,
+      "r": -0.30123030628739733,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "rules",
+      "label": "true",
+      "n": 1908,
+      "r": -0.31574349009369806,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "rules",
+      "label": "unknown",
+      "n": 1908,
+      "r": 0.5223404611951202,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "asked_person_mentions",
+      "label": "false",
+      "n": 1908,
+      "r": -0.2024280372103573,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "asked_person_mentions",
+      "label": "true",
+      "n": 1908,
+      "r": -0.21218095798314177,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "asked_person_mentions",
+      "label": "unknown",
+      "n": 1908,
+      "r": 0.35101499453511237,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "rules_per_fact",
+      "label": "false",
+      "n": 1908,
+      "r": -0.26938734334332887,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "rules_per_fact",
+      "label": "true",
+      "n": 1908,
+      "r": -0.28236634295734064,
+      "source": "w72/train"
+    },
+    {
+      "depth": 1,
+      "feature": "rules_per_fact",
+      "label": "unknown",
+      "n": 1908,
+      "r": 0.46712401184438734,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "statements",
+      "label": "false",
+      "n": 1489,
+      "r": -0.2618509078904662,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "statements",
+      "label": "true",
+      "n": 1489,
+      "r": -0.23054260218568648,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "statements",
+      "label": "unknown",
+      "n": 1489,
+      "r": 0.47226148692787895,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "rules",
+      "label": "false",
+      "n": 1489,
+      "r": -0.324596208468445,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "rules",
+      "label": "true",
+      "n": 1489,
+      "r": -0.3170845075541409,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "rules",
+      "label": "unknown",
+      "n": 1489,
+      "r": 0.6153053893301745,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "rules_per_fact",
+      "label": "false",
+      "n": 1489,
+      "r": -0.27751706067368553,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "rules_per_fact",
+      "label": "true",
+      "n": 1489,
+      "r": -0.305907025951556,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "rules_per_fact",
+      "label": "unknown",
+      "n": 1489,
+      "r": 0.5592956778276782,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "forward_closure_depth",
+      "label": "false",
+      "n": 1489,
+      "r": 0.29317857090677957,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "forward_closure_depth",
+      "label": "true",
+      "n": 1489,
+      "r": 0.28639392684230974,
+      "source": "w72/train"
+    },
+    {
+      "depth": 2,
+      "feature": "forward_closure_depth",
+      "label": "unknown",
+      "n": 1489,
+      "r": -0.5557500365337658,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "statements",
+      "label": "true",
+      "n": 1261,
+      "r": -0.22502056525888672,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "statements",
+      "label": "unknown",
+      "n": 1261,
+      "r": 0.4283236272945055,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "rules",
+      "label": "false",
+      "n": 1261,
+      "r": -0.33199763985009567,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "rules",
+      "label": "true",
+      "n": 1261,
+      "r": -0.31001499752829875,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "rules",
+      "label": "unknown",
+      "n": 1261,
+      "r": 0.6590383571273388,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "rules_per_fact",
+      "label": "false",
+      "n": 1261,
+      "r": -0.20211944913579608,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "rules_per_fact",
+      "label": "unknown",
+      "n": 1261,
+      "r": 0.3526275421763031,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "forward_closure_depth",
+      "label": "false",
+      "n": 1261,
+      "r": 0.4589264347140176,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "forward_closure_depth",
+      "label": "true",
+      "n": 1261,
+      "r": 0.4285394245205389,
+      "source": "w72/train"
+    },
+    {
+      "depth": 3,
+      "feature": "forward_closure_depth",
+      "label": "unknown",
+      "n": 1261,
+      "r": -0.9110008243215101,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "rules",
+      "label": "false",
+      "n": 1029,
+      "r": -0.26013646373777083,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "rules",
+      "label": "true",
+      "n": 1029,
+      "r": -0.24336756536953114,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "rules",
+      "label": "unknown",
+      "n": 1029,
+      "r": 0.6264904297674085,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "rules_per_fact",
+      "label": "unknown",
+      "n": 1029,
+      "r": 0.22471326842095293,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "forward_closure_depth",
+      "label": "false",
+      "n": 1029,
+      "r": 0.4102963048392741,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "forward_closure_depth",
+      "label": "true",
+      "n": 1029,
+      "r": 0.38384781339037966,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "forward_closure_depth",
+      "label": "unknown",
+      "n": 1029,
+      "r": -0.9881225594342323,
+      "source": "w72/train"
+    },
+    {
+      "depth": 5,
+      "feature": "forward_closure_depth",
+      "label": "false",
+      "n": 980,
+      "r": 0.2821330476987295,
+      "source": "w72/train"
+    },
+    {
+      "depth": 5,
+      "feature": "forward_closure_depth",
+      "label": "true",
+      "n": 980,
+      "r": 0.27982237544155186,
+      "source": "w72/train"
+    },
+    {
+      "depth": 5,
+      "feature": "forward_closure_depth",
+      "label": "unknown",
+      "n": 980,
+      "r": -1.0,
+      "source": "w72/train"
+    },
+    {
+      "depth": 4,
+      "feature": "forward_closure_depth",
+      "label": "false",
+      "n": 146,
+      "r": -0.24214165827872405,
+      "source": "tollens/train"
+    },
+    {
+      "depth": 4,
+      "feature": "forward_closure_depth",
+      "label": "unknown",
+      "n": 146,
+      "r": 0.24214165827872405,
+      "source": "tollens/train"
+    }
+  ]
+}

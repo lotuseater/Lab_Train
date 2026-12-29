@@ -1,0 +1,75 @@
+{
+  "feature_audit": {
+    "1": {
+      "label_counts": {
+        "false": 24,
+        "true": 24,
+        "unknown": 48
+      },
+      "rows": 96
+    },
+    "2": {
+      "label_counts": {
+        "false": 24,
+        "true": 24,
+        "unknown": 48
+      },
+      "rows": 96
+    },
+    "3": {
+      "label_counts": {
+        "false": 24,
+        "true": 24,
+        "unknown": 48
+      },
+      "rows": 96
+    },
+    "4": {
+      "label_counts": {
+        "false": 24,
+        "true": 24,
+        "unknown": 48
+      },
+      "rows": 96
+    },
+    "5": {
+      "label_counts": {
+        "false": 24,
+        "true": 24,
+        "unknown": 48
+      },
+      "rows": 96
+    }
+  },
+  "files": {
+    "feature-twins-train.jsonl.gz": {
+      "rows": 480,
+      "sha256": "6978e8749a2699caaea8318b0df8258336d620bfde61ad9a886de8230468ac2c"
+    }
+  },
+  "license": "CC0-1.0",
+  "padded_pairs": 192,
+  "pairs_by_cell": {
+    "depth-1/false": 24,
+    "depth-1/true": 24,
+    "depth-2/false": 24,
+    "depth-2/true": 24,
+    "depth-3/false": 24,
+    "depth-3/true": 24,
+    "depth-4/false": 24,
+    "depth-4/true": 24,
+    "depth-5/false": 24,
+    "depth-5/true": 24
+  },
+  "pooled_settled_vs_unknown_pearson": {
+    "asked_person_mentions": 0.0,
+    "forward_closure_depth": 0.0,
+    "query_concluding_rules": 0.0,
+    "query_trait_mentions": 0.0,
+    "rules": 0.0,
+    "rules_per_fact": 0.0,
+    "statements": 0.0
+  },
+  "seed": 10307,
+  "split": "train-only"
+}

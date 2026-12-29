@@ -1,0 +1,19 @@
+{
+  "native": "engine and B2 pointer layout agree: 480/480, inconsistent affirmative example returns unknown to this engine",
+  "context": {
+    "contexts": {
+      "held": {},
+      "path_control": {},
+      "train": {
+        "fits_512": 480,
+        "max_with_budget": 225,
+        "rows": 480
+      }
+    },
+    "held_reserve": 64,
+    "native_lab": "b31b18b70a8b64d2686bd25dfb6a3724d009ffc1",
+    "path_control_context": {},
+    "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  }
+}

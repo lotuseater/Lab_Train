@@ -123,3 +123,52 @@ The checker rejects truncated prompt or answer spans.
 
 [World and held-shortcut support](data/SUPPORT.json) ·
 [Exact Stage C answer-token counts](data/CE-SUPPORT.json)
+
+## Logic feature correlations and one-edit twins
+
+For BOARD 10307, the feature audit reports one-vs-rest Pearson r for
+each gold label in depth cells with at least 100 rows. On w72 records
+without a recorded depth, the cell is the longest simple backwards
+query path in the rule graph, including either premise of a
+conjunction. This structural depth is defined even for unknown
+queries. The tollens cells use recorded witness depth. Forward closure
+is the number of synchronous rounds that add facts for the asked
+person, with positive premises and signed conclusions. It does not
+include contraposition. Constant features or labels have null
+correlations. Small depth cells show counts.
+
+The audit counts the asked person's name in the statement text and
+adds a separate count for occurrences of the queried trait. A rule
+concludes the queried trait, since person names do not appear as
+rule conclusions in this grammar. Rules per fact includes both
+affirmed and denied fact statements.
+
+On original w72 training logic, the largest of the requested count
+correlations is rules versus unknown at structural depth 3
+(r=0.659, n=1,261). The largest closure result is unknown at depth 5
+(r=−1.000, n=980). The largest #335 train hit is forward closure versus
+unknown at depth 4 (r=0.242, n=146). The #347 paired training cells with
+enough rows have no threshold hit among these features. This is a
+descriptive audit on pinned data.
+
+The follow-up export contains 480 train-only rows from 192 original
+w72 training worlds at depths 2–5 and 48 fresh single-step worlds. At each structural depth 1–5, 24 true and 24 false
+queries have a twin changed to genuine unknown by editing one
+antecedent field to a trait already in the world. Only that sentence is re-rendered. At depths 2–5, a shared
+irrelevant chain in both members keeps forward-closure depth equal.
+The fresh single-step worlds use a shared auxiliary rule.
+Every measured count is exactly equal within the pair. Across the
+pooled set, each nonconstant feature has r=0 for settled versus
+unknown. Constant features remain undefined. The two settled classes
+can differ from each other; the export does not measure training
+effects. All 480 native engine and B2 pointer checks pass.
+
+```sh
+python -B feature_audit.py --out /tmp/w72-feature-audit.json
+python -B feature_twins.py --out /tmp/w72-feature-twins
+python -B -m unittest -v
+```
+
+[Correlations](data/FEATURE-AUDIT.json) ·
+[Twin manifest](data/FEATURE-TWINS.json) ·
+[Native qualification](data/FEATURE-QUALIFICATION.json)
