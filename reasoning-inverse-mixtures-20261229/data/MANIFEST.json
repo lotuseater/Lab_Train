@@ -1,0 +1,23 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 288,
+      "sha256": "acc0eb096a6c2fcf2516c7f1d2cbe13986f52683af6ba3e52d146456252cd63e"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 288,
+      "sha256": "4aeb110a8423a478744eb35c63728071d301b98cd9d8015eeb626f926b56ec56"
+    },
+    "train.jsonl.gz": {
+      "rows": 576,
+      "sha256": "953cd1c153bed3e2abd36fedf2b3f2b51841cc7ef75093ab1f6138ad2a3b5371"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 9392,
+  "source": "Original bilingual finite batch stories",
+  "worlds": {
+    "held": 72,
+    "train": 144
+  }
+}

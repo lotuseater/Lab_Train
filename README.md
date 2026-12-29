@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Recovering integer batch sizes · 29 December 2026
+
+[Inverse mixture candidate](reasoning-inverse-mixtures-20261229/README.md)
+provides 576 training rows and 288 separate Ukrainian and English held rows.
+
 ## Search coverage and negative evidence · 29 December 2026
 
 [Paired search-coverage prose diagnostic](ordinary-language-search-coverage-20261229/README.md)
