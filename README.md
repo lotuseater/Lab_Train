@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Handoffs after a partial correction · 29 December 2026
+
+[Paired correction development panel](ordinary-language-field-corrections-20261229/README.md)
+tests time, place and standing instructions in 48 Ukrainian and English prompts.
+
 ## Held C++ and Python answer retention · 29 December 2026
 
 [Code retention panel](evaluation-code-retention-20261229/README.md) provides

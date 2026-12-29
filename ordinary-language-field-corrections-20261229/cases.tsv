@@ -1,0 +1,25 @@
+id	mode	lang	setting	old_time	old_place	new_time	other_time	new_place	other_place	fixed
+binding	time	en	You are handing over the book repair session at the neighbourhood library.	09:10	front workroom	09:40	10:20	upstairs studio	reading room	Bring the tray of wooden clips.
+binding	time	uk	Ви передаєте колезі підготовку до ремонту книжок у районній бібліотеці.	09:10	передня майстерня	09:40	10:20	верхня студія	читальна зала	Принесіть лоток із дерев’яними затискачами.
+choir	time	en	You are leaving a note for the organiser of a choir warm-up.	18:00	small rehearsal room	18:35	17:40	main auditorium	foyer	Leave the spare scores on the piano.
+choir	time	uk	Ви залишаєте записку організаторці розспівки хору.	18:00	мала репетиційна кімната	18:35	17:40	головна зала	фоє	Залиште запасні ноти на піаніно.
+mend	time	en	You are updating the opening plan for a bicycle repair workshop.	11:20	courtyard shelter	11:50	11:00	back storage room	garden gate	Put the pump next to the repair stand.
+mend	time	uk	Ви оновлюєте план відкриття майстерні з ремонту велосипедів.	11:20	навіс у дворі	11:50	11:00	задня комора	садова хвіртка	Поставте насос біля ремонтної стійки.
+puzzles	time	en	You are writing to the volunteer who will start the puzzle exchange.	15:10	covered veranda	15:30	14:50	hall by the window	common room	Keep the children's box on the bottom shelf.
+puzzles	time	uk	Ви пишете волонтеру, який відкриє обмін головоломками.	15:10	крита веранда	15:30	14:50	зала біля вікна	спільна кімната	Залиште дитячу коробку на нижній полиці.
+clay	place	en	You are updating the plan for a clay modelling demonstration.	13:25	east studio	13:55	14:10	west studio	glazing room	Cover the unused clay with a damp cloth.
+clay	place	uk	Ви оновлюєте план показу ліплення з глини.	13:25	східна студія	13:55	14:10	західна студія	кімната глазурування	Накрийте невикористану глину вологою тканиною.
+herbs	place	en	You are leaving the final note for a garden club's herb swap.	10:30	big greenhouse	10:00	11:10	potting shed	upper terrace	Keep the empty seed trays for next week.
+herbs	place	uk	Ви залишаєте остаточну записку для обміну травами в садовому клубі.	10:30	велика теплиця	10:00	11:10	сарай для пересаджування	верхня тераса	Збережіть порожні лотки для насіння до наступного тижня.
+photos	place	en	You are confirming where a volunteer should open a photo display.	16:10	entrance gallery	15:50	16:40	side corridor	west alcove	Keep the framed portrait upright.
+photos	place	uk	Ви уточнюєте, де волонтер має відкрити фотовиставку.	16:10	вхідна галерея	15:50	16:40	бічний коридор	західна ніша	Тримайте портрет у рамці вертикально.
+quilts	place	en	You are preparing a handoff for a quilt sorting session.	14:45	rear classroom	14:10	15:20	front classroom	assembly hall	Return the cloth tape measures to the tin.
+quilts	place	uk	Ви готуєте передачу зміни для сортування клаптикових ковдр.	14:45	задня класна кімната	14:10	15:20	передня класна кімната	актовий зал	Поверніть тканинні сантиметрові стрічки в бляшанку.
+bread	cross	en	You are writing the final instructions for a community bread pickup.	12:15	courtyard table	12:50	13:20	main counter	side hatch	Keep the wheat-free loaves on a separate tray.
+bread	cross	uk	Ви готуєте остаточні вказівки для видачі хліба в громаді.	12:15	стіл у дворі	12:50	13:20	головна стійка	бічне віконце	Тримайте хліб без пшениці на окремій таці.
+museum	cross	en	You are passing on the plan for a museum volunteer's opening briefing.	08:55	basement classroom	09:25	08:30	coffee lounge	ticket lobby	Hand out the large-print floor plans.
+museum	cross	uk	Ви передаєте план вступного інструктажу для волонтерів музею.	08:55	навчальна кімната в підвалі	09:25	08:30	кімната для кави	вестибюль біля кас	Роздайте плани поверхів із великими написами.
+radio	cross	en	You are confirming the arrangements for a community radio rehearsal.	19:05	recording booth	19:45	18:50	edit suite	green room	Turn off the desk lamp after the rehearsal.
+radio	cross	uk	Ви підтверджуєте домовленості щодо репетиції громадського радіо.	19:05	кабіна звукозапису	19:45	18:50	монтажна кімната	кімната відпочинку	Після репетиції вимкніть настільну лампу.
+weave	cross	en	You are sending the opening details for a handweaving lesson.	10:05	downstairs workshop	10:45	09:50	mezzanine room	sample gallery	Leave the spare shuttles in their pouch.
+weave	cross	uk	Ви надсилаєте відомості про початок уроку ручного ткацтва.	10:05	майстерня внизу	10:45	09:50	кімната на антресолях	галерея зразків	Залиште запасні човники в чохлі.
