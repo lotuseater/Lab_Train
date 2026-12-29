@@ -1,0 +1,581 @@
+{
+  "census": {
+    "chance/held": {
+      "all": {
+        "groups": 252,
+        "rows": 684,
+        "rows_per_group": {
+          "2": 222,
+          "8": 30
+        },
+        "unique_source_worlds": 132
+      },
+      "by_depth": {
+        "backward/depth-1": {
+          "groups": 44,
+          "rows": 88,
+          "rows_per_group": {
+            "2": 44
+          },
+          "unique_source_worlds": 44
+        },
+        "backward/depth-2": {
+          "groups": 44,
+          "rows": 88,
+          "rows_per_group": {
+            "2": 44
+          },
+          "unique_source_worlds": 44
+        },
+        "backward/depth-3": {
+          "groups": 44,
+          "rows": 88,
+          "rows_per_group": {
+            "2": 44
+          },
+          "unique_source_worlds": 44
+        },
+        "causal/depth-1": {
+          "groups": 30,
+          "rows": 60,
+          "rows_per_group": {
+            "2": 30
+          },
+          "unique_source_worlds": 30
+        },
+        "causal/depth-2": {
+          "groups": 30,
+          "rows": 60,
+          "rows_per_group": {
+            "2": 30
+          },
+          "unique_source_worlds": 30
+        },
+        "causal/depth-3": {
+          "groups": 30,
+          "rows": 60,
+          "rows_per_group": {
+            "2": 30
+          },
+          "unique_source_worlds": 30
+        },
+        "independent-roots/depth-1": {
+          "groups": 10,
+          "rows": 80,
+          "rows_per_group": {
+            "8": 10
+          },
+          "unique_source_worlds": 20
+        },
+        "independent-roots/depth-2": {
+          "groups": 10,
+          "rows": 80,
+          "rows_per_group": {
+            "8": 10
+          },
+          "unique_source_worlds": 20
+        },
+        "independent-roots/depth-3": {
+          "groups": 10,
+          "rows": 80,
+          "rows_per_group": {
+            "8": 10
+          },
+          "unique_source_worlds": 20
+        }
+      }
+    },
+    "chance/original": {
+      "all": {
+        "groups": 6186,
+        "rows": 14172,
+        "rows_per_group": {
+          "2": 5886,
+          "8": 300
+        },
+        "unique_source_worlds": 4986
+      },
+      "by_depth": {
+        "backward/depth-1": {
+          "groups": 1662,
+          "rows": 3324,
+          "rows_per_group": {
+            "2": 1662
+          },
+          "unique_source_worlds": 1662
+        },
+        "backward/depth-2": {
+          "groups": 1662,
+          "rows": 3324,
+          "rows_per_group": {
+            "2": 1662
+          },
+          "unique_source_worlds": 1662
+        },
+        "backward/depth-3": {
+          "groups": 1662,
+          "rows": 3324,
+          "rows_per_group": {
+            "2": 1662
+          },
+          "unique_source_worlds": 1662
+        },
+        "causal/depth-1": {
+          "groups": 300,
+          "rows": 600,
+          "rows_per_group": {
+            "2": 300
+          },
+          "unique_source_worlds": 300
+        },
+        "causal/depth-2": {
+          "groups": 300,
+          "rows": 600,
+          "rows_per_group": {
+            "2": 300
+          },
+          "unique_source_worlds": 300
+        },
+        "causal/depth-3": {
+          "groups": 300,
+          "rows": 600,
+          "rows_per_group": {
+            "2": 300
+          },
+          "unique_source_worlds": 300
+        },
+        "independent-roots/depth-1": {
+          "groups": 100,
+          "rows": 800,
+          "rows_per_group": {
+            "8": 100
+          },
+          "unique_source_worlds": 200
+        },
+        "independent-roots/depth-2": {
+          "groups": 100,
+          "rows": 800,
+          "rows_per_group": {
+            "8": 100
+          },
+          "unique_source_worlds": 200
+        },
+        "independent-roots/depth-3": {
+          "groups": 100,
+          "rows": 800,
+          "rows_per_group": {
+            "8": 100
+          },
+          "unique_source_worlds": 200
+        }
+      }
+    },
+    "chance/screened": {
+      "all": {
+        "groups": 2034,
+        "rows": 4068,
+        "rows_per_group": {
+          "2": 2034
+        },
+        "unique_source_worlds": 1757
+      },
+      "by_depth": {
+        "backward/depth-1": {
+          "groups": 1227,
+          "rows": 2454,
+          "rows_per_group": {
+            "2": 1227
+          },
+          "unique_source_worlds": 1227
+        },
+        "backward/depth-2": {
+          "groups": 388,
+          "rows": 776,
+          "rows_per_group": {
+            "2": 388
+          },
+          "unique_source_worlds": 388
+        },
+        "backward/depth-3": {
+          "groups": 47,
+          "rows": 94,
+          "rows_per_group": {
+            "2": 47
+          },
+          "unique_source_worlds": 47
+        },
+        "causal/depth-1": {
+          "groups": 271,
+          "rows": 542,
+          "rows_per_group": {
+            "2": 271
+          },
+          "unique_source_worlds": 271
+        },
+        "causal/depth-2": {
+          "groups": 87,
+          "rows": 174,
+          "rows_per_group": {
+            "2": 87
+          },
+          "unique_source_worlds": 87
+        },
+        "causal/depth-3": {
+          "groups": 14,
+          "rows": 28,
+          "rows_per_group": {
+            "2": 14
+          },
+          "unique_source_worlds": 14
+        }
+      }
+    },
+    "logic/held": {
+      "all": {
+        "groups": 240,
+        "rows": 577,
+        "rows_per_group": {
+          "2": 143,
+          "3": 97
+        },
+        "unique_source_worlds": 78
+      },
+      "by_depth": {
+        "logic/depth-1": {
+          "groups": 166,
+          "rows": 397,
+          "rows_per_group": {
+            "2": 101,
+            "3": 65
+          },
+          "unique_source_worlds": 78
+        },
+        "logic/depth-2": {
+          "groups": 41,
+          "rows": 99,
+          "rows_per_group": {
+            "2": 24,
+            "3": 17
+          },
+          "unique_source_worlds": 40
+        },
+        "logic/depth-3": {
+          "groups": 24,
+          "rows": 59,
+          "rows_per_group": {
+            "2": 13,
+            "3": 11
+          },
+          "unique_source_worlds": 24
+        },
+        "logic/depth-4": {
+          "groups": 7,
+          "rows": 17,
+          "rows_per_group": {
+            "2": 4,
+            "3": 3
+          },
+          "unique_source_worlds": 7
+        },
+        "logic/depth-5": {
+          "groups": 2,
+          "rows": 5,
+          "rows_per_group": {
+            "2": 1,
+            "3": 1
+          },
+          "unique_source_worlds": 2
+        }
+      }
+    },
+    "logic/original": {
+      "all": {
+        "groups": 5871,
+        "rows": 11742,
+        "rows_per_group": {
+          "2": 5871
+        },
+        "unique_source_worlds": 2252
+      },
+      "by_depth": {
+        "logic/depth-1": {
+          "groups": 4675,
+          "rows": 9350,
+          "rows_per_group": {
+            "2": 4675
+          },
+          "unique_source_worlds": 2252
+        },
+        "logic/depth-2": {
+          "groups": 802,
+          "rows": 1604,
+          "rows_per_group": {
+            "2": 802
+          },
+          "unique_source_worlds": 799
+        },
+        "logic/depth-3": {
+          "groups": 305,
+          "rows": 610,
+          "rows_per_group": {
+            "2": 305
+          },
+          "unique_source_worlds": 305
+        },
+        "logic/depth-4": {
+          "groups": 73,
+          "rows": 146,
+          "rows_per_group": {
+            "2": 73
+          },
+          "unique_source_worlds": 73
+        },
+        "logic/depth-5": {
+          "groups": 16,
+          "rows": 32,
+          "rows_per_group": {
+            "2": 16
+          },
+          "unique_source_worlds": 16
+        }
+      }
+    },
+    "logic/screened": {
+      "all": {
+        "groups": 5871,
+        "rows": 11742,
+        "rows_per_group": {
+          "2": 5871
+        },
+        "unique_source_worlds": 2252
+      },
+      "by_depth": {
+        "logic/depth-1": {
+          "groups": 4675,
+          "rows": 9350,
+          "rows_per_group": {
+            "2": 4675
+          },
+          "unique_source_worlds": 2252
+        },
+        "logic/depth-2": {
+          "groups": 802,
+          "rows": 1604,
+          "rows_per_group": {
+            "2": 802
+          },
+          "unique_source_worlds": 799
+        },
+        "logic/depth-3": {
+          "groups": 305,
+          "rows": 610,
+          "rows_per_group": {
+            "2": 305
+          },
+          "unique_source_worlds": 305
+        },
+        "logic/depth-4": {
+          "groups": 73,
+          "rows": 146,
+          "rows_per_group": {
+            "2": 73
+          },
+          "unique_source_worlds": 73
+        },
+        "logic/depth-5": {
+          "groups": 16,
+          "rows": 32,
+          "rows_per_group": {
+            "2": 16
+          },
+          "unique_source_worlds": 16
+        }
+      }
+    }
+  },
+  "held_shortcuts": {
+    "chance": {
+      "backward/depth-1": {
+        "fewer_rule_match": 8,
+        "no_screened_match": 80,
+        "relevant_branch_only": 0,
+        "rows": 88
+      },
+      "backward/depth-2": {
+        "fewer_rule_match": 37,
+        "no_screened_match": 47,
+        "relevant_branch_only": 0,
+        "rows": 88
+      },
+      "backward/depth-3": {
+        "fewer_rule_match": 73,
+        "no_screened_match": 14,
+        "relevant_branch_only": 0,
+        "rows": 88
+      },
+      "causal/depth-1": {
+        "fewer_rule_match": 0,
+        "no_screened_match": 58,
+        "relevant_branch_only": 0,
+        "rows": 60
+      },
+      "causal/depth-2": {
+        "fewer_rule_match": 7,
+        "no_screened_match": 35,
+        "relevant_branch_only": 0,
+        "rows": 60
+      },
+      "causal/depth-3": {
+        "fewer_rule_match": 29,
+        "no_screened_match": 21,
+        "relevant_branch_only": 0,
+        "rows": 60
+      },
+      "independent-roots/depth-1": {
+        "fewer_rule_match": 6,
+        "no_screened_match": 74,
+        "relevant_branch_only": 80,
+        "rows": 80
+      },
+      "independent-roots/depth-2": {
+        "fewer_rule_match": 32,
+        "no_screened_match": 42,
+        "relevant_branch_only": 80,
+        "rows": 80
+      },
+      "independent-roots/depth-3": {
+        "fewer_rule_match": 68,
+        "no_screened_match": 10,
+        "relevant_branch_only": 80,
+        "rows": 80
+      }
+    },
+    "chance_clean": {
+      "backward/depth-1": {
+        "groups": 36,
+        "rows": 72,
+        "rows_per_group": {
+          "2": 36
+        },
+        "unique_source_worlds": 36
+      },
+      "backward/depth-2": {
+        "groups": 15,
+        "rows": 30,
+        "rows_per_group": {
+          "2": 15
+        },
+        "unique_source_worlds": 15
+      },
+      "backward/depth-3": {
+        "groups": 2,
+        "rows": 4,
+        "rows_per_group": {
+          "2": 2
+        },
+        "unique_source_worlds": 2
+      },
+      "causal/depth-1": {
+        "groups": 28,
+        "rows": 56,
+        "rows_per_group": {
+          "2": 28
+        },
+        "unique_source_worlds": 28
+      },
+      "causal/depth-2": {
+        "groups": 9,
+        "rows": 18,
+        "rows_per_group": {
+          "2": 9
+        },
+        "unique_source_worlds": 9
+      },
+      "causal/depth-3": {
+        "groups": 6,
+        "rows": 12,
+        "rows_per_group": {
+          "2": 6
+        },
+        "unique_source_worlds": 6
+      }
+    },
+    "logic": {
+      "depth-1/affirmed": {
+        "any_one_rule": 166,
+        "last_sign": 166,
+        "rows": 166
+      },
+      "depth-1/denied": {
+        "any_one_rule": 166,
+        "last_sign": 166,
+        "rows": 166
+      },
+      "depth-1/path-broken": {
+        "any_one_rule": 65,
+        "last_sign": 0,
+        "rows": 65
+      },
+      "depth-2/affirmed": {
+        "any_one_rule": 41,
+        "last_sign": 41,
+        "rows": 41
+      },
+      "depth-2/denied": {
+        "any_one_rule": 0,
+        "last_sign": 41,
+        "rows": 41
+      },
+      "depth-2/path-broken": {
+        "any_one_rule": 17,
+        "last_sign": 0,
+        "rows": 17
+      },
+      "depth-3/affirmed": {
+        "any_one_rule": 24,
+        "last_sign": 24,
+        "rows": 24
+      },
+      "depth-3/denied": {
+        "any_one_rule": 0,
+        "last_sign": 24,
+        "rows": 24
+      },
+      "depth-3/path-broken": {
+        "any_one_rule": 11,
+        "last_sign": 0,
+        "rows": 11
+      },
+      "depth-4/affirmed": {
+        "any_one_rule": 7,
+        "last_sign": 7,
+        "rows": 7
+      },
+      "depth-4/denied": {
+        "any_one_rule": 0,
+        "last_sign": 7,
+        "rows": 7
+      },
+      "depth-4/path-broken": {
+        "any_one_rule": 3,
+        "last_sign": 0,
+        "rows": 3
+      },
+      "depth-5/affirmed": {
+        "any_one_rule": 2,
+        "last_sign": 2,
+        "rows": 2
+      },
+      "depth-5/denied": {
+        "any_one_rule": 0,
+        "last_sign": 2,
+        "rows": 2
+      },
+      "depth-5/path-broken": {
+        "any_one_rule": 1,
+        "last_sign": 0,
+        "rows": 1
+      }
+    }
+  }
+}

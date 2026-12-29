@@ -1,0 +1,182 @@
+{
+  "reader_sha256": "2e9004207377c19e2e94a0fdec6e6c010bcc25a50cd54c36f8307cde9bb0dd0f",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "context": 512,
+  "answer_cap": 256,
+  "counts": {
+    "chance/original": {
+      "answer_tokens": 56621,
+      "max_tokens": 358,
+      "prompt_tokens": 2124708,
+      "rows": 14172
+    },
+    "chance/original/backward/depth-1": {
+      "answer_tokens": 13241,
+      "max_tokens": 110,
+      "prompt_tokens": 294082,
+      "rows": 3324
+    },
+    "chance/original/backward/depth-2": {
+      "answer_tokens": 13294,
+      "max_tokens": 157,
+      "prompt_tokens": 433432,
+      "rows": 3324
+    },
+    "chance/original/backward/depth-3": {
+      "answer_tokens": 13296,
+      "max_tokens": 204,
+      "prompt_tokens": 572670,
+      "rows": 3324
+    },
+    "chance/original/causal/depth-1": {
+      "answer_tokens": 2400,
+      "max_tokens": 106,
+      "prompt_tokens": 53280,
+      "rows": 600
+    },
+    "chance/original/causal/depth-2": {
+      "answer_tokens": 2400,
+      "max_tokens": 155,
+      "prompt_tokens": 78052,
+      "rows": 600
+    },
+    "chance/original/causal/depth-3": {
+      "answer_tokens": 2400,
+      "max_tokens": 194,
+      "prompt_tokens": 103084,
+      "rows": 600
+    },
+    "chance/original/independent-roots/depth-1": {
+      "answer_tokens": 3196,
+      "max_tokens": 182,
+      "prompt_tokens": 130036,
+      "rows": 800
+    },
+    "chance/original/independent-roots/depth-2": {
+      "answer_tokens": 3194,
+      "max_tokens": 275,
+      "prompt_tokens": 196548,
+      "rows": 800
+    },
+    "chance/original/independent-roots/depth-3": {
+      "answer_tokens": 3200,
+      "max_tokens": 358,
+      "prompt_tokens": 263524,
+      "rows": 800
+    },
+    "chance/screened": {
+      "answer_tokens": 16254,
+      "max_tokens": 189,
+      "prompt_tokens": 409874,
+      "rows": 4068
+    },
+    "chance/screened/backward/depth-1": {
+      "answer_tokens": 9798,
+      "max_tokens": 110,
+      "prompt_tokens": 217080,
+      "rows": 2454
+    },
+    "chance/screened/backward/depth-2": {
+      "answer_tokens": 3104,
+      "max_tokens": 153,
+      "prompt_tokens": 101148,
+      "rows": 776
+    },
+    "chance/screened/backward/depth-3": {
+      "answer_tokens": 376,
+      "max_tokens": 189,
+      "prompt_tokens": 16078,
+      "rows": 94
+    },
+    "chance/screened/causal/depth-1": {
+      "answer_tokens": 2168,
+      "max_tokens": 106,
+      "prompt_tokens": 48096,
+      "rows": 542
+    },
+    "chance/screened/causal/depth-2": {
+      "answer_tokens": 696,
+      "max_tokens": 155,
+      "prompt_tokens": 22750,
+      "rows": 174
+    },
+    "chance/screened/causal/depth-3": {
+      "answer_tokens": 112,
+      "max_tokens": 183,
+      "prompt_tokens": 4722,
+      "rows": 28
+    },
+    "logic/original": {
+      "answer_tokens": 23484,
+      "max_tokens": 188,
+      "prompt_tokens": 1374638,
+      "rows": 11742
+    },
+    "logic/original/logic/depth-1": {
+      "answer_tokens": 18700,
+      "max_tokens": 188,
+      "prompt_tokens": 1079726,
+      "rows": 9350
+    },
+    "logic/original/logic/depth-2": {
+      "answer_tokens": 3208,
+      "max_tokens": 173,
+      "prompt_tokens": 195801,
+      "rows": 1604
+    },
+    "logic/original/logic/depth-3": {
+      "answer_tokens": 1220,
+      "max_tokens": 173,
+      "prompt_tokens": 76361,
+      "rows": 610
+    },
+    "logic/original/logic/depth-4": {
+      "answer_tokens": 292,
+      "max_tokens": 174,
+      "prompt_tokens": 18714,
+      "rows": 146
+    },
+    "logic/original/logic/depth-5": {
+      "answer_tokens": 64,
+      "max_tokens": 140,
+      "prompt_tokens": 4036,
+      "rows": 32
+    },
+    "logic/screened": {
+      "answer_tokens": 23484,
+      "max_tokens": 214,
+      "prompt_tokens": 1493662,
+      "rows": 11742
+    },
+    "logic/screened/logic/depth-1": {
+      "answer_tokens": 18700,
+      "max_tokens": 214,
+      "prompt_tokens": 1174467,
+      "rows": 9350
+    },
+    "logic/screened/logic/depth-2": {
+      "answer_tokens": 3208,
+      "max_tokens": 191,
+      "prompt_tokens": 211915,
+      "rows": 1604
+    },
+    "logic/screened/logic/depth-3": {
+      "answer_tokens": 1220,
+      "max_tokens": 207,
+      "prompt_tokens": 82544,
+      "rows": 610
+    },
+    "logic/screened/logic/depth-4": {
+      "answer_tokens": 292,
+      "max_tokens": 171,
+      "prompt_tokens": 20398,
+      "rows": 146
+    },
+    "logic/screened/logic/depth-5": {
+      "answer_tokens": 64,
+      "max_tokens": 152,
+      "prompt_tokens": 4338,
+      "rows": 32
+    }
+  }
+}

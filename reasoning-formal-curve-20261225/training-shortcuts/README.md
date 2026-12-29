@@ -71,3 +71,55 @@ python -B -m unittest -v
 
 [Audit, provenance and shard digests](data/AUDIT.json) ·
 [Native qualification](data/QUALIFICATION.json)
+
+## Source-world support, depth scoring and CE tokens
+
+Follow-up to BOARD 10276 and 10285. The support receipt counts rows,
+complete groups and unique source worlds per depth across original,
+screened and held data. A world may supply more than one logic query,
+so groups can outnumber worlds. The logic depth-5 training shard has
+16 worlds and 64 Stage C answer tokens per complete pass. The backward
+depth-3 training shard has 47 worlds and 376 answer tokens. More draws
+from the same groups increase token exposure and leave those world
+counts unchanged.
+
+The frozen tollens held bank has 7 worlds at depth 4 and 2 at depth 5.
+Of those, 3 and 1 respectively have path-broken twins; the last-sign
+shortcut fails every path-broken item. The chance held screen passes
+36, 15 and 2 complete backward worlds and 28, 9 and 6 complete causal
+worlds at depths 1–3. The separate screened score uses those complete
+pairs. Treat the depth-5 logic and screened depth-3 backward cells as
+small diagnostics. Report within-depth counts before interpreting an
+equal-depth average.
+
+```sh
+python -B support.py inventory --ce-fixtures /tmp/w72-shortcut-ce.jsonl
+python -B support.py score --bank w72-tollens --predictions held-replies.jsonl
+python -B support.py score --bank w72-chance-evidence --predictions held-replies.jsonl
+```
+
+Depth scoring preserves the existing raw-reply parsers and reports
+exact rows and complete groups for each depth plus an unweighted
+mean over represented depths within each family. Tollens reports sign
+and path pairs separately. Include incomplete groups in the score;
+resample by source world for any uncertainty analysis.
+
+The native receipt uses the Stage C text reader with the pinned
+Qwen tokenizer, context 512 and answer cap 256. It counts the
+supervised answer span including the separator newline, once per
+stored row. It is a one-pass count of the native labels. For a
+trained arm, also report the actual cumulative labels from replay
+receipts, the stopping point and the number of distinct worlds drawn.
+B2 formal targets have a different layout and no B2 CE count is
+claimed here. The equal-row proposal remains an experiment design;
+these are inventories and a scorer, and no arm was registered.
+
+To reproduce the token receipt, compile `native_ce.cpp` with the
+pinned `formal_stage_c_text.h`, native tokenizer callbacks,
+`LABNN_VISION_TOKENIZER`, the Lab tokenizer headers and nlohmann JSON.
+Link zlib and PCRE2-8 and run the checker with the Qwen tokenizer
+directory and the fixtures emitted by `support.py inventory`.
+The checker rejects truncated prompt or answer spans.
+
+[World and held-shortcut support](data/SUPPORT.json) ·
+[Exact Stage C answer-token counts](data/CE-SUPPORT.json)
