@@ -1,0 +1,162 @@
+{
+  "schema": "dated-memory-held48-v1",
+  "input_sha256": "b251f3159b2dc6bb6fa3cd23d32468cb6585e3f2a385253abf883bb28877129d",
+  "worlds": [
+    "010",
+    "023",
+    "042",
+    "031",
+    "000",
+    "044",
+    "045",
+    "015",
+    "026",
+    "040",
+    "029",
+    "034",
+    "035",
+    "018",
+    "037",
+    "025",
+    "038",
+    "009",
+    "036",
+    "005",
+    "007",
+    "024",
+    "032",
+    "014",
+    "028",
+    "030",
+    "027",
+    "001",
+    "043",
+    "033",
+    "016",
+    "041",
+    "003",
+    "011",
+    "019",
+    "017",
+    "004",
+    "002",
+    "013",
+    "046",
+    "012",
+    "006",
+    "020",
+    "021",
+    "008",
+    "022",
+    "039",
+    "047"
+  ],
+  "load": 4,
+  "position": "after",
+  "rows": 1152,
+  "cap": 128,
+  "shards": [
+    {
+      "shard": "shard-01",
+      "worlds": [
+        "010",
+        "023",
+        "042",
+        "031",
+        "000",
+        "044",
+        "045",
+        "015"
+      ],
+      "rows": 192,
+      "prompts_sha256": "cd80d1dff640a2b8ce6d36a8033b13a6f52669e21c83bb6499397f01fda1c5db",
+      "history_sha256": "8d31fa509342f585b8bd16213bc926ba8af084469e4454d2fdf644a232c5e4fe",
+      "pruned_sha256": "876f6acdcf812684b1a480ca34581c93aa27671369c406d1269bf0e6d8fe17d0"
+    },
+    {
+      "shard": "shard-02",
+      "worlds": [
+        "026",
+        "040",
+        "029",
+        "034",
+        "035",
+        "018",
+        "037",
+        "025"
+      ],
+      "rows": 192,
+      "prompts_sha256": "06e2a47e9bcabb5701137f97a65e7ff67b505e2b6496d2f639091c9d6b998022",
+      "history_sha256": "1d833a9d71f9f2df4b7bdda4a6c667389efc5e4768475142e684aecd5887f8d4",
+      "pruned_sha256": "197e07f523342256f0826adca415ab1947c1dfca817b1565581140379ded6e7d"
+    },
+    {
+      "shard": "shard-03",
+      "worlds": [
+        "038",
+        "009",
+        "036",
+        "005",
+        "007",
+        "024",
+        "032",
+        "014"
+      ],
+      "rows": 192,
+      "prompts_sha256": "4fec52ad5cf1e8b08aab306e65893a054b14255aed59855c3006d9ad7df22aa8",
+      "history_sha256": "20439467c5ceca292057abf445e8ae4f9dc85876a382203dbc0af1f062d98298",
+      "pruned_sha256": "6816d81256e5201a0e72693be9a929a9fee415802303ef32280a51862220cd7b"
+    },
+    {
+      "shard": "shard-04",
+      "worlds": [
+        "028",
+        "030",
+        "027",
+        "001",
+        "043",
+        "033",
+        "016",
+        "041"
+      ],
+      "rows": 192,
+      "prompts_sha256": "c665c5f086bc5bc5ea513ba37a055de6620865530bfe162be099a979c2fa344f",
+      "history_sha256": "26b2153742c9672e405284dae0915b9fd2e081357eb6d0f11478f7df27af3cda",
+      "pruned_sha256": "1dc210a42634f2d7ce06e8618541e49b326a145cbcb1aedc90e6ee5ae0c2e42e"
+    },
+    {
+      "shard": "shard-05",
+      "worlds": [
+        "003",
+        "011",
+        "019",
+        "017",
+        "004",
+        "002",
+        "013",
+        "046"
+      ],
+      "rows": 192,
+      "prompts_sha256": "c1e25355e926ced77cbbef40bced0abfd616bec9fe2f2a727658dcc47808be9c",
+      "history_sha256": "cfac3a944419ef409d286613a3136dbf47fdbae7a67bafdfb84e79ab7904766f",
+      "pruned_sha256": "17933b34045cfcf5aac6cae34490c43655db14992c126d599fcfb3f011e61ec9"
+    },
+    {
+      "shard": "shard-06",
+      "worlds": [
+        "012",
+        "006",
+        "020",
+        "021",
+        "008",
+        "022",
+        "039",
+        "047"
+      ],
+      "rows": 192,
+      "prompts_sha256": "4d67ebf8ca4226afd5066fc6bab18f7c0b137f6227b09289e2d2a77ec370cac6",
+      "history_sha256": "ce276c96d1e2288a3df1833256c067896c8a3773efca8d581dfad6f307d0c71f",
+      "pruned_sha256": "5cebb75450057548f8e8a4265d018ec2719296510493c0b6d5f6846c7e1fb34c"
+    }
+  ]
+}
