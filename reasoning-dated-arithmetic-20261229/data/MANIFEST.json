@@ -1,0 +1,282 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 5760,
+      "sha256": "375dcf80a8c07e9537ee8a4b86ca0992835355959c63a7b738b9f53cf1264c98"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 5760,
+      "sha256": "bfedf3c9bedcc9a8c6538606f2694e687ad79d5b64c867eb9b55e7b72fd9f3a7"
+    },
+    "train.jsonl.gz": {
+      "rows": 11520,
+      "sha256": "9a095c5c80606749b960d5202a919ed8f7cd22f5d46c06ff97ed76926c2511b7"
+    }
+  },
+  "held": {
+    "equal_rate_extra": 120,
+    "expiry": 30,
+    "independent": 120,
+    "new_first": 120,
+    "new_last": 120,
+    "prospective": 30,
+    "repeat": 120,
+    "retro": 30,
+    "revised_fields_0": 120,
+    "revised_fields_1": 40,
+    "revised_fields_2": 50,
+    "revised_fields_3": 30,
+    "stable": 120,
+    "steps_2": 80,
+    "steps_3": 80,
+    "steps_4": 80,
+    "unequal_rate_extra": 120,
+    "withdraw": 30,
+    "worlds": 240
+  },
+  "license": "CC0-1.0",
+  "shortcuts": {
+    "held": {
+      "all": {
+        "count_copies_answer": 5760,
+        "count_copies_joint": 3510,
+        "count_copies_support": 3510,
+        "ignore_valid_answer": 5100,
+        "ignore_valid_joint": 5100,
+        "ignore_valid_support": 5280,
+        "latest_answer": 4510,
+        "latest_joint": 4500,
+        "latest_support": 4500,
+        "rows": 5760
+      },
+      "expiry": {
+        "count_copies_answer": 720,
+        "count_copies_joint": 540,
+        "count_copies_support": 540,
+        "ignore_valid_answer": 300,
+        "ignore_valid_joint": 300,
+        "ignore_valid_support": 480,
+        "latest_answer": 480,
+        "latest_joint": 480,
+        "latest_support": 480,
+        "rows": 720
+      },
+      "prospective": {
+        "count_copies_answer": 720,
+        "count_copies_joint": 450,
+        "count_copies_support": 450,
+        "ignore_valid_answer": 540,
+        "ignore_valid_joint": 540,
+        "ignore_valid_support": 540,
+        "latest_answer": 420,
+        "latest_joint": 420,
+        "latest_support": 420,
+        "rows": 720
+      },
+      "retro": {
+        "count_copies_answer": 720,
+        "count_copies_joint": 540,
+        "count_copies_support": 540,
+        "ignore_valid_answer": 660,
+        "ignore_valid_joint": 660,
+        "ignore_valid_support": 660,
+        "latest_answer": 362,
+        "latest_joint": 360,
+        "latest_support": 360,
+        "rows": 720
+      },
+      "stable": {
+        "count_copies_answer": 2880,
+        "count_copies_joint": 1440,
+        "count_copies_support": 1440,
+        "ignore_valid_answer": 2880,
+        "ignore_valid_joint": 2880,
+        "ignore_valid_support": 2880,
+        "latest_answer": 2880,
+        "latest_joint": 2880,
+        "latest_support": 2880,
+        "rows": 2880
+      },
+      "steps_2": {
+        "count_copies_answer": 1920,
+        "count_copies_joint": 1170,
+        "count_copies_support": 1170,
+        "ignore_valid_answer": 1740,
+        "ignore_valid_joint": 1740,
+        "ignore_valid_support": 1800,
+        "latest_answer": 1568,
+        "latest_joint": 1560,
+        "latest_support": 1560,
+        "rows": 1920
+      },
+      "steps_3": {
+        "count_copies_answer": 1920,
+        "count_copies_joint": 1170,
+        "count_copies_support": 1170,
+        "ignore_valid_answer": 1620,
+        "ignore_valid_joint": 1620,
+        "ignore_valid_support": 1680,
+        "latest_answer": 1502,
+        "latest_joint": 1500,
+        "latest_support": 1500,
+        "rows": 1920
+      },
+      "steps_4": {
+        "count_copies_answer": 1920,
+        "count_copies_joint": 1170,
+        "count_copies_support": 1170,
+        "ignore_valid_answer": 1740,
+        "ignore_valid_joint": 1740,
+        "ignore_valid_support": 1800,
+        "latest_answer": 1440,
+        "latest_joint": 1440,
+        "latest_support": 1440,
+        "rows": 1920
+      },
+      "withdraw": {
+        "count_copies_answer": 720,
+        "count_copies_joint": 540,
+        "count_copies_support": 540,
+        "ignore_valid_answer": 720,
+        "ignore_valid_joint": 720,
+        "ignore_valid_support": 720,
+        "latest_answer": 368,
+        "latest_joint": 360,
+        "latest_support": 360,
+        "rows": 720
+      }
+    },
+    "train": {
+      "all": {
+        "count_copies_answer": 11520,
+        "count_copies_joint": 7020,
+        "count_copies_support": 7020,
+        "ignore_valid_answer": 10140,
+        "ignore_valid_joint": 10140,
+        "ignore_valid_support": 10500,
+        "latest_answer": 9004,
+        "latest_joint": 9000,
+        "latest_support": 9000,
+        "rows": 11520
+      },
+      "expiry": {
+        "count_copies_answer": 1440,
+        "count_copies_joint": 1080,
+        "count_copies_support": 1080,
+        "ignore_valid_answer": 600,
+        "ignore_valid_joint": 600,
+        "ignore_valid_support": 960,
+        "latest_answer": 960,
+        "latest_joint": 960,
+        "latest_support": 960,
+        "rows": 1440
+      },
+      "prospective": {
+        "count_copies_answer": 1440,
+        "count_copies_joint": 900,
+        "count_copies_support": 900,
+        "ignore_valid_answer": 1080,
+        "ignore_valid_joint": 1080,
+        "ignore_valid_support": 1080,
+        "latest_answer": 840,
+        "latest_joint": 840,
+        "latest_support": 840,
+        "rows": 1440
+      },
+      "retro": {
+        "count_copies_answer": 1440,
+        "count_copies_joint": 1080,
+        "count_copies_support": 1080,
+        "ignore_valid_answer": 1320,
+        "ignore_valid_joint": 1320,
+        "ignore_valid_support": 1320,
+        "latest_answer": 720,
+        "latest_joint": 720,
+        "latest_support": 720,
+        "rows": 1440
+      },
+      "stable": {
+        "count_copies_answer": 5760,
+        "count_copies_joint": 2880,
+        "count_copies_support": 2880,
+        "ignore_valid_answer": 5760,
+        "ignore_valid_joint": 5760,
+        "ignore_valid_support": 5760,
+        "latest_answer": 5760,
+        "latest_joint": 5760,
+        "latest_support": 5760,
+        "rows": 5760
+      },
+      "steps_2": {
+        "count_copies_answer": 3840,
+        "count_copies_joint": 2340,
+        "count_copies_support": 2340,
+        "ignore_valid_answer": 3480,
+        "ignore_valid_joint": 3480,
+        "ignore_valid_support": 3600,
+        "latest_answer": 3064,
+        "latest_joint": 3060,
+        "latest_support": 3060,
+        "rows": 3840
+      },
+      "steps_3": {
+        "count_copies_answer": 3840,
+        "count_copies_joint": 2340,
+        "count_copies_support": 2340,
+        "ignore_valid_answer": 3300,
+        "ignore_valid_joint": 3300,
+        "ignore_valid_support": 3420,
+        "latest_answer": 2940,
+        "latest_joint": 2940,
+        "latest_support": 2940,
+        "rows": 3840
+      },
+      "steps_4": {
+        "count_copies_answer": 3840,
+        "count_copies_joint": 2340,
+        "count_copies_support": 2340,
+        "ignore_valid_answer": 3360,
+        "ignore_valid_joint": 3360,
+        "ignore_valid_support": 3480,
+        "latest_answer": 3000,
+        "latest_joint": 3000,
+        "latest_support": 3000,
+        "rows": 3840
+      },
+      "withdraw": {
+        "count_copies_answer": 1440,
+        "count_copies_joint": 1080,
+        "count_copies_support": 1080,
+        "ignore_valid_answer": 1380,
+        "ignore_valid_joint": 1380,
+        "ignore_valid_support": 1380,
+        "latest_answer": 724,
+        "latest_joint": 720,
+        "latest_support": 720,
+        "rows": 1440
+      }
+    }
+  },
+  "source": "Original bilingual civilian dated arithmetic",
+  "train": {
+    "equal_rate_extra": 240,
+    "expiry": 60,
+    "independent": 240,
+    "new_first": 240,
+    "new_last": 240,
+    "prospective": 60,
+    "repeat": 240,
+    "retro": 60,
+    "revised_fields_0": 240,
+    "revised_fields_1": 80,
+    "revised_fields_2": 100,
+    "revised_fields_3": 60,
+    "stable": 240,
+    "steps_2": 160,
+    "steps_3": 160,
+    "steps_4": 160,
+    "unequal_rate_extra": 240,
+    "withdraw": 60,
+    "worlds": 480
+  }
+}
