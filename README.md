@@ -5,6 +5,11 @@ The initial collection is the NewHope/Qwen3.8-27B multitopic education work. Thi
 not the authority to launch a training job. Preserve immutable input identities; use the private Lab and MinIO for
 model checkpoints, execution receipts, and private/blind evaluation material.
 
+## Volunteer assignment · 29 December 2026
+
+[Held volunteer assignment diagnostic](reasoning-volunteer-assignment-20261229/README.md)
+tests exact counts, candidate sets and feasibility certificates in 96 bilingual worlds.
+
 ## Imagined layouts of order problems · 28 December 2026
 
 [Order problems with three layouts that fit them](candidates/imagine-order-rows-20261228/README.md): 3,600 train
