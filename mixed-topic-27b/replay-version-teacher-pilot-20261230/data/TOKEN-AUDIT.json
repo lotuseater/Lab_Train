@@ -1,0 +1,247 @@
+{
+  "files": {
+    "control.jsonl": {
+      "by_topic_language": {
+        "analysis/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 36,
+          "max_sequence_tokens": 83,
+          "omitted": 0,
+          "prompt_tokens": 16058,
+          "rows": 401,
+          "supervised_tokens": 9061
+        },
+        "analysis/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 58,
+          "max_sequence_tokens": 138,
+          "omitted": 0,
+          "prompt_tokens": 3108,
+          "rows": 47,
+          "supervised_tokens": 1346
+        },
+        "concise/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 24,
+          "max_sequence_tokens": 75,
+          "omitted": 0,
+          "prompt_tokens": 1274,
+          "rows": 27,
+          "supervised_tokens": 310
+        },
+        "concise/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 32,
+          "max_sequence_tokens": 123,
+          "omitted": 0,
+          "prompt_tokens": 1182,
+          "rows": 18,
+          "supervised_tokens": 230
+        },
+        "english-evidence/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 28,
+          "max_sequence_tokens": 119,
+          "omitted": 0,
+          "prompt_tokens": 32200,
+          "rows": 797,
+          "supervised_tokens": 15266
+        },
+        "planning/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 28,
+          "max_sequence_tokens": 86,
+          "omitted": 0,
+          "prompt_tokens": 19649,
+          "rows": 412,
+          "supervised_tokens": 7218
+        },
+        "planning/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 33,
+          "max_sequence_tokens": 111,
+          "omitted": 0,
+          "prompt_tokens": 2476,
+          "rows": 36,
+          "supervised_tokens": 683
+        },
+        "recall/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 6,
+          "max_sequence_tokens": 96,
+          "omitted": 0,
+          "prompt_tokens": 21583,
+          "rows": 411,
+          "supervised_tokens": 1568
+        },
+        "recall/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 7,
+          "max_sequence_tokens": 129,
+          "omitted": 0,
+          "prompt_tokens": 3437,
+          "rows": 40,
+          "supervised_tokens": 164
+        },
+        "ukrainian/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 164,
+          "max_sequence_tokens": 383,
+          "omitted": 0,
+          "prompt_tokens": 246474,
+          "rows": 1907,
+          "supervised_tokens": 47630
+        }
+      },
+      "totals": {
+        "incomplete": 0,
+        "max_answer_tokens": 164,
+        "max_sequence_tokens": 383,
+        "omitted": 0,
+        "prompt_tokens": 347441,
+        "rows": 4096,
+        "supervised_tokens": 83476
+      }
+    },
+    "held.jsonl": {
+      "by_topic_language": {
+        "exact_geometry_version_teacher/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 14,
+          "max_sequence_tokens": 282,
+          "omitted": 0,
+          "prompt_tokens": 189264,
+          "rows": 720,
+          "supervised_tokens": 7688
+        }
+      },
+      "totals": {
+        "incomplete": 0,
+        "max_answer_tokens": 14,
+        "max_sequence_tokens": 282,
+        "omitted": 0,
+        "prompt_tokens": 189264,
+        "rows": 720,
+        "supervised_tokens": 7688
+      }
+    },
+    "teacher.jsonl": {
+      "by_topic_language": {
+        "analysis/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 36,
+          "max_sequence_tokens": 83,
+          "omitted": 0,
+          "prompt_tokens": 13919,
+          "rows": 347,
+          "supervised_tokens": 7943
+        },
+        "analysis/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 58,
+          "max_sequence_tokens": 138,
+          "omitted": 0,
+          "prompt_tokens": 3108,
+          "rows": 47,
+          "supervised_tokens": 1346
+        },
+        "concise/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 24,
+          "max_sequence_tokens": 75,
+          "omitted": 0,
+          "prompt_tokens": 1085,
+          "rows": 23,
+          "supervised_tokens": 262
+        },
+        "concise/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 32,
+          "max_sequence_tokens": 123,
+          "omitted": 0,
+          "prompt_tokens": 1182,
+          "rows": 18,
+          "supervised_tokens": 230
+        },
+        "english-evidence/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 28,
+          "max_sequence_tokens": 119,
+          "omitted": 0,
+          "prompt_tokens": 28470,
+          "rows": 707,
+          "supervised_tokens": 13517
+        },
+        "exact_geometry_version_teacher/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 14,
+          "max_sequence_tokens": 262,
+          "omitted": 0,
+          "prompt_tokens": 61571,
+          "rows": 256,
+          "supervised_tokens": 2654
+        },
+        "planning/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 28,
+          "max_sequence_tokens": 86,
+          "omitted": 0,
+          "prompt_tokens": 17054,
+          "rows": 359,
+          "supervised_tokens": 6277
+        },
+        "planning/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 33,
+          "max_sequence_tokens": 111,
+          "omitted": 0,
+          "prompt_tokens": 2476,
+          "rows": 36,
+          "supervised_tokens": 683
+        },
+        "recall/en": {
+          "incomplete": 0,
+          "max_answer_tokens": 6,
+          "max_sequence_tokens": 96,
+          "omitted": 0,
+          "prompt_tokens": 18441,
+          "rows": 356,
+          "supervised_tokens": 1355
+        },
+        "recall/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 7,
+          "max_sequence_tokens": 129,
+          "omitted": 0,
+          "prompt_tokens": 3437,
+          "rows": 40,
+          "supervised_tokens": 164
+        },
+        "ukrainian/uk": {
+          "incomplete": 0,
+          "max_answer_tokens": 164,
+          "max_sequence_tokens": 383,
+          "omitted": 0,
+          "prompt_tokens": 246474,
+          "rows": 1907,
+          "supervised_tokens": 47630
+        }
+      },
+      "totals": {
+        "incomplete": 0,
+        "max_answer_tokens": 164,
+        "max_sequence_tokens": 383,
+        "omitted": 0,
+        "prompt_tokens": 397217,
+        "rows": 4096,
+        "supervised_tokens": 82061
+      }
+    }
+  },
+  "response_cap": 192,
+  "sequence_cap": 384,
+  "stage_c_revision": "ec66680978f7d4aa6b0cb2d82bf41f2b64c51336",
+  "text_reader": "text-rows-3",
+  "tokenizer": "Qwen3.5-9B",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
