@@ -17,8 +17,8 @@ similarity. MANIFEST.json contains source, fixture, gzip and near hashes.
 
 In a fixed-size eligible mix of 89,508 rows and 74,113 groups, also apply
 data/cap-2pct.jsonl as a replay exclusion. It omits 194 singleton language
-groups for dose only. That leaves 1,790 rows (1.9999%) in 1,214 groups
-(1.6381%). Keep the base stream for the other slots. Do not simply append
+groups for dose only. That leaves 1,790 rows (1.9998%) in 1,214 groups
+(1.6380%). Keep the base stream for the other slots. Do not simply append
 all 1,984 to 89,508 if raw rows are the unit. For different denominators
 regenerate the overlay using the final eligible totals and an explicit
 rotation seed. A grouped sampler must cap the actual draws as well.
