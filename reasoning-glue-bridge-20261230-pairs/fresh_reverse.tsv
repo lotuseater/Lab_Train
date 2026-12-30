@@ -1,0 +1,256 @@
+Cleo	2	0	9	7	quiet describes Milo , says Cleo . shy describes Jack , says Nora .
+Nora	9	7	2	0	quiet describes Milo , says Cleo . shy describes Jack , says Nora .
+Boyd	2	0	9	7	eager describes Axel , says Boyd . kind describes Iris , says Pete .
+Pete	9	7	2	0	eager describes Axel , says Boyd . kind describes Iris , says Pete .
+Boyd	4	2	10	8	Boyd says kind describes Finn . Gary says eager describes Cleo .
+Gary	10	8	4	2	Boyd says kind describes Finn . Gary says eager describes Cleo .
+Milo	2	0	9	7	quiet describes Pete , says Milo . smart describes Nora , says Kyle .
+Kyle	9	7	2	0	quiet describes Pete , says Milo . smart describes Nora , says Kyle .
+Gary	4	2	10	8	Gary says kind describes Axel . Hope says happy describes Boyd .
+Hope	10	8	4	2	Gary says kind describes Axel . Hope says happy describes Boyd .
+Nora	2	0	9	7	smart describes Iris , says Nora . kind describes Axel , says Gary .
+Gary	9	7	2	0	smart describes Iris , says Nora . kind describes Axel , says Gary .
+Gary	2	0	9	7	calm describes Jack , says Gary . proud describes Boyd , says Milo .
+Milo	9	7	2	0	calm describes Jack , says Gary . proud describes Boyd , says Milo .
+Jack	2	0	9	7	brave describes Finn , says Jack . sad describes Ezra , says Lila .
+Lila	9	7	2	0	brave describes Finn , says Jack . sad describes Ezra , says Lila .
+Gary	2	0	9	7	sad describes Dora , says Gary . brave describes Nora , says Orla .
+Orla	9	7	2	0	sad describes Dora , says Gary . brave describes Nora , says Orla .
+Dora	4	2	10	8	Dora says sad describes Ezra . Boyd says calm describes Jack .
+Boyd	10	8	4	2	Dora says sad describes Ezra . Boyd says calm describes Jack .
+Lila	2	0	9	7	shy describes Iris , says Lila . calm describes Dora , says Pete .
+Pete	9	7	2	0	shy describes Iris , says Lila . calm describes Dora , says Pete .
+Kyle	2	0	9	7	proud describes Iris , says Kyle . kind describes Cleo , says Nora .
+Nora	9	7	2	0	proud describes Iris , says Kyle . kind describes Cleo , says Nora .
+Axel	4	2	10	8	Axel says sad describes Pete . Gary says brave describes Cleo .
+Gary	10	8	4	2	Axel says sad describes Pete . Gary says brave describes Cleo .
+Finn	2	0	9	7	brave describes Jack , says Finn . sad describes Kyle , says Iris .
+Iris	9	7	2	0	brave describes Jack , says Finn . sad describes Kyle , says Iris .
+Pete	4	2	10	8	Pete says proud describes Kyle . Orla says eager describes Axel .
+Orla	10	8	4	2	Pete says proud describes Kyle . Orla says eager describes Axel .
+Finn	2	0	9	7	kind describes Boyd , says Finn . smart describes Gary , says Dora .
+Dora	9	7	2	0	kind describes Boyd , says Finn . smart describes Gary , says Dora .
+Iris	2	0	9	7	kind describes Kyle , says Iris . bold describes Lila , says Axel .
+Axel	9	7	2	0	kind describes Kyle , says Iris . bold describes Lila , says Axel .
+Gary	4	2	10	8	Gary says sad describes Axel . Iris says bold describes Milo .
+Iris	10	8	4	2	Gary says sad describes Axel . Iris says bold describes Milo .
+Iris	4	2	10	8	Iris says brave describes Hope . Pete says happy describes Ezra .
+Pete	10	8	4	2	Iris says brave describes Hope . Pete says happy describes Ezra .
+Lila	4	2	10	8	Lila says brave describes Jack . Ezra says eager describes Iris .
+Ezra	10	8	4	2	Lila says brave describes Jack . Ezra says eager describes Iris .
+Pete	2	0	9	7	calm describes Finn , says Pete . quiet describes Lila , says Hope .
+Hope	9	7	2	0	calm describes Finn , says Pete . quiet describes Lila , says Hope .
+Kyle	4	2	10	8	Kyle says tired describes Orla . Hope says proud describes Pete .
+Hope	10	8	4	2	Kyle says tired describes Orla . Hope says proud describes Pete .
+Lila	2	0	9	7	kind describes Kyle , says Lila . eager describes Jack , says Orla .
+Orla	9	7	2	0	kind describes Kyle , says Lila . eager describes Jack , says Orla .
+Pete	2	0	9	7	brave describes Hope , says Pete . proud describes Orla , says Jack .
+Jack	9	7	2	0	brave describes Hope , says Pete . proud describes Orla , says Jack .
+Jack	4	2	10	8	Jack says sad describes Lila . Finn says happy describes Gary .
+Finn	10	8	4	2	Jack says sad describes Lila . Finn says happy describes Gary .
+Finn	4	2	10	8	Finn says brave describes Nora . Axel says happy describes Orla .
+Axel	10	8	4	2	Finn says brave describes Nora . Axel says happy describes Orla .
+Finn	4	2	10	8	Finn says calm describes Dora . Iris says smart describes Nora .
+Iris	10	8	4	2	Finn says calm describes Dora . Iris says smart describes Nora .
+Hope	2	0	9	7	bold describes Axel , says Hope . kind describes Iris , says Gary .
+Gary	9	7	2	0	bold describes Axel , says Hope . kind describes Iris , says Gary .
+Boyd	4	2	10	8	Boyd says quiet describes Kyle . Lila says bold describes Nora .
+Lila	10	8	4	2	Boyd says quiet describes Kyle . Lila says bold describes Nora .
+Orla	2	0	9	7	kind describes Gary , says Orla . calm describes Jack , says Axel .
+Axel	9	7	2	0	kind describes Gary , says Orla . calm describes Jack , says Axel .
+Boyd	4	2	10	8	Boyd says brave describes Cleo . Ezra says proud describes Finn .
+Ezra	10	8	4	2	Boyd says brave describes Cleo . Ezra says proud describes Finn .
+Axel	2	0	9	7	proud describes Hope , says Axel . brave describes Ezra , says Iris .
+Iris	9	7	2	0	proud describes Hope , says Axel . brave describes Ezra , says Iris .
+Nora	4	2	10	8	Nora says bold describes Iris . Finn says shy describes Pete .
+Finn	10	8	4	2	Nora says bold describes Iris . Finn says shy describes Pete .
+Orla	2	0	9	7	quiet describes Iris , says Orla . bold describes Lila , says Nora .
+Nora	9	7	2	0	quiet describes Iris , says Orla . bold describes Lila , says Nora .
+Nora	4	2	10	8	Nora says smart describes Ezra . Kyle says happy describes Pete .
+Kyle	10	8	4	2	Nora says smart describes Ezra . Kyle says happy describes Pete .
+Iris	2	0	9	7	happy describes Finn , says Iris . bold describes Ezra , says Orla .
+Orla	9	7	2	0	happy describes Finn , says Iris . bold describes Ezra , says Orla .
+Iris	2	0	9	7	kind describes Jack , says Iris . tired describes Kyle , says Boyd .
+Boyd	9	7	2	0	kind describes Jack , says Iris . tired describes Kyle , says Boyd .
+Axel	2	0	9	7	calm describes Kyle , says Axel . proud describes Jack , says Dora .
+Dora	9	7	2	0	calm describes Kyle , says Axel . proud describes Jack , says Dora .
+Jack	4	2	10	8	Jack says smart describes Kyle . Orla says kind describes Hope .
+Orla	10	8	4	2	Jack says smart describes Kyle . Orla says kind describes Hope .
+Pete	4	2	10	8	Pete says calm describes Ezra . Axel says sad describes Gary .
+Axel	10	8	4	2	Pete says calm describes Ezra . Axel says sad describes Gary .
+Cleo	4	2	10	8	Cleo says tired describes Gary . Pete says kind describes Dora .
+Pete	10	8	4	2	Cleo says tired describes Gary . Pete says kind describes Dora .
+Milo	2	0	9	7	proud describes Ezra , says Milo . brave describes Finn , says Jack .
+Jack	9	7	2	0	proud describes Ezra , says Milo . brave describes Finn , says Jack .
+Finn	4	2	10	8	Finn says happy describes Milo . Hope says bold describes Nora .
+Hope	10	8	4	2	Finn says happy describes Milo . Hope says bold describes Nora .
+Milo	2	0	9	7	eager describes Dora , says Milo . proud describes Cleo , says Finn .
+Finn	9	7	2	0	eager describes Dora , says Milo . proud describes Cleo , says Finn .
+Iris	4	2	10	8	Iris says smart describes Ezra . Cleo says calm describes Nora .
+Cleo	10	8	4	2	Iris says smart describes Ezra . Cleo says calm describes Nora .
+Dora	4	2	10	8	Dora says sad describes Boyd . Orla says proud describes Axel .
+Orla	10	8	4	2	Dora says sad describes Boyd . Orla says proud describes Axel .
+Boyd	2	0	9	7	brave describes Gary , says Boyd . happy describes Kyle , says Finn .
+Finn	9	7	2	0	brave describes Gary , says Boyd . happy describes Kyle , says Finn .
+Cleo	4	2	10	8	Cleo says smart describes Orla . Boyd says quiet describes Jack .
+Boyd	10	8	4	2	Cleo says smart describes Orla . Boyd says quiet describes Jack .
+Iris	2	0	9	7	eager describes Cleo , says Iris . proud describes Jack , says Finn .
+Finn	9	7	2	0	eager describes Cleo , says Iris . proud describes Jack , says Finn .
+Gary	2	0	9	7	brave describes Milo , says Gary . bold describes Finn , says Hope .
+Hope	9	7	2	0	brave describes Milo , says Gary . bold describes Finn , says Hope .
+Jack	2	0	9	7	smart describes Ezra , says Jack . sad describes Cleo , says Gary .
+Gary	9	7	2	0	smart describes Ezra , says Jack . sad describes Cleo , says Gary .
+Finn	4	2	10	8	Finn says happy describes Orla . Axel says eager describes Ezra .
+Axel	10	8	4	2	Finn says happy describes Orla . Axel says eager describes Ezra .
+Axel	2	0	9	7	proud describes Nora , says Axel . brave describes Hope , says Lila .
+Lila	9	7	2	0	proud describes Nora , says Axel . brave describes Hope , says Lila .
+Axel	4	2	10	8	Axel says tired describes Nora . Milo says kind describes Cleo .
+Milo	10	8	4	2	Axel says tired describes Nora . Milo says kind describes Cleo .
+Ezra	4	2	10	8	Ezra says kind describes Lila . Axel says tired describes Finn .
+Axel	10	8	4	2	Ezra says kind describes Lila . Axel says tired describes Finn .
+Finn	4	2	10	8	Finn says tired describes Ezra . Lila says proud describes Gary .
+Lila	10	8	4	2	Finn says tired describes Ezra . Lila says proud describes Gary .
+Dora	2	0	9	7	calm describes Axel , says Dora . brave describes Cleo , says Jack .
+Jack	9	7	2	0	calm describes Axel , says Dora . brave describes Cleo , says Jack .
+Axel	4	2	10	8	Axel says bold describes Hope . Kyle says happy describes Gary .
+Kyle	10	8	4	2	Axel says bold describes Hope . Kyle says happy describes Gary .
+Gary	4	2	10	8	Gary says tired describes Ezra . Pete says shy describes Dora .
+Pete	10	8	4	2	Gary says tired describes Ezra . Pete says shy describes Dora .
+Orla	4	2	10	8	Orla says shy describes Iris . Pete says kind describes Boyd .
+Pete	10	8	4	2	Orla says shy describes Iris . Pete says kind describes Boyd .
+Gary	4	2	10	8	Gary says proud describes Boyd . Kyle says kind describes Iris .
+Kyle	10	8	4	2	Gary says proud describes Boyd . Kyle says kind describes Iris .
+Jack	2	0	9	7	tired describes Hope , says Jack . calm describes Axel , says Milo .
+Milo	9	7	2	0	tired describes Hope , says Jack . calm describes Axel , says Milo .
+Dora	2	0	9	7	bold describes Axel , says Dora . eager describes Iris , says Orla .
+Orla	9	7	2	0	bold describes Axel , says Dora . eager describes Iris , says Orla .
+Pete	4	2	10	8	Pete says brave describes Ezra . Jack says calm describes Axel .
+Jack	10	8	4	2	Pete says brave describes Ezra . Jack says calm describes Axel .
+Axel	2	0	9	7	sad describes Boyd , says Axel . brave describes Iris , says Dora .
+Dora	9	7	2	0	sad describes Boyd , says Axel . brave describes Iris , says Dora .
+Finn	4	2	10	8	Finn says quiet describes Jack . Pete says kind describes Boyd .
+Pete	10	8	4	2	Finn says quiet describes Jack . Pete says kind describes Boyd .
+Finn	4	2	10	8	Finn says shy describes Gary . Boyd says tired describes Cleo .
+Boyd	10	8	4	2	Finn says shy describes Gary . Boyd says tired describes Cleo .
+Gary	4	2	10	8	Gary says tired describes Milo . Jack says quiet describes Finn .
+Jack	10	8	4	2	Gary says tired describes Milo . Jack says quiet describes Finn .
+Jack	2	0	9	7	tired describes Pete , says Jack . proud describes Cleo , says Ezra .
+Ezra	9	7	2	0	tired describes Pete , says Jack . proud describes Cleo , says Ezra .
+Lila	4	2	10	8	Lila says happy describes Iris . Gary says shy describes Axel .
+Gary	10	8	4	2	Lila says happy describes Iris . Gary says shy describes Axel .
+Gary	4	2	10	8	Gary says happy describes Milo . Kyle says brave describes Axel .
+Kyle	10	8	4	2	Gary says happy describes Milo . Kyle says brave describes Axel .
+Milo	2	0	9	7	calm describes Gary , says Milo . proud describes Ezra , says Iris .
+Iris	9	7	2	0	calm describes Gary , says Milo . proud describes Ezra , says Iris .
+Pete	2	0	9	7	calm describes Milo , says Pete . brave describes Cleo , says Jack .
+Jack	9	7	2	0	calm describes Milo , says Pete . brave describes Cleo , says Jack .
+Ezra	4	2	10	8	Ezra says quiet describes Cleo . Axel says tired describes Iris .
+Axel	10	8	4	2	Ezra says quiet describes Cleo . Axel says tired describes Iris .
+Ezra	4	2	10	8	Ezra says smart describes Gary . Cleo says calm describes Dora .
+Cleo	10	8	4	2	Ezra says smart describes Gary . Cleo says calm describes Dora .
+Kyle	4	2	10	8	Kyle says tired describes Cleo . Dora says smart describes Milo .
+Dora	10	8	4	2	Kyle says tired describes Cleo . Dora says smart describes Milo .
+Iris	4	2	10	8	Iris says tired describes Nora . Gary says kind describes Jack .
+Gary	10	8	4	2	Iris says tired describes Nora . Gary says kind describes Jack .
+Jack	4	2	10	8	Jack says eager describes Pete . Lila says bold describes Iris .
+Lila	10	8	4	2	Jack says eager describes Pete . Lila says bold describes Iris .
+Pete	4	2	10	8	Pete says quiet describes Ezra . Cleo says smart describes Dora .
+Cleo	10	8	4	2	Pete says quiet describes Ezra . Cleo says smart describes Dora .
+Finn	2	0	9	7	proud describes Cleo , says Finn . shy describes Hope , says Boyd .
+Boyd	9	7	2	0	proud describes Cleo , says Finn . shy describes Hope , says Boyd .
+Boyd	2	0	9	7	kind describes Iris , says Boyd . tired describes Ezra , says Kyle .
+Kyle	9	7	2	0	kind describes Iris , says Boyd . tired describes Ezra , says Kyle .
+Gary	2	0	9	7	kind describes Finn , says Gary . proud describes Boyd , says Pete .
+Pete	9	7	2	0	kind describes Finn , says Gary . proud describes Boyd , says Pete .
+Cleo	4	2	10	8	Cleo says tired describes Hope . Milo says proud describes Iris .
+Milo	10	8	4	2	Cleo says tired describes Hope . Milo says proud describes Iris .
+Cleo	4	2	10	8	Cleo says shy describes Ezra . Kyle says tired describes Milo .
+Kyle	10	8	4	2	Cleo says shy describes Ezra . Kyle says tired describes Milo .
+Jack	4	2	10	8	Jack says quiet describes Gary . Dora says proud describes Iris .
+Dora	10	8	4	2	Jack says quiet describes Gary . Dora says proud describes Iris .
+Nora	2	0	9	7	brave describes Jack , says Nora . shy describes Axel , says Hope .
+Hope	9	7	2	0	brave describes Jack , says Nora . shy describes Axel , says Hope .
+Orla	4	2	10	8	Orla says proud describes Nora . Axel says happy describes Boyd .
+Axel	10	8	4	2	Orla says proud describes Nora . Axel says happy describes Boyd .
+Axel	2	0	9	7	kind describes Nora , says Axel . proud describes Jack , says Hope .
+Hope	9	7	2	0	kind describes Nora , says Axel . proud describes Jack , says Hope .
+Milo	2	0	9	7	calm describes Axel , says Milo . bold describes Cleo , says Nora .
+Nora	9	7	2	0	calm describes Axel , says Milo . bold describes Cleo , says Nora .
+Boyd	4	2	10	8	Boyd says happy describes Axel . Dora says shy describes Iris .
+Dora	10	8	4	2	Boyd says happy describes Axel . Dora says shy describes Iris .
+Kyle	2	0	9	7	eager describes Boyd , says Kyle . brave describes Finn , says Jack .
+Jack	9	7	2	0	eager describes Boyd , says Kyle . brave describes Finn , says Jack .
+Gary	2	0	9	7	eager describes Kyle , says Gary . shy describes Hope , says Ezra .
+Ezra	9	7	2	0	eager describes Kyle , says Gary . shy describes Hope , says Ezra .
+Milo	4	2	10	8	Milo says quiet describes Nora . Pete says calm describes Iris .
+Pete	10	8	4	2	Milo says quiet describes Nora . Pete says calm describes Iris .
+Orla	2	0	9	7	kind describes Pete , says Orla . eager describes Nora , says Lila .
+Lila	9	7	2	0	kind describes Pete , says Orla . eager describes Nora , says Lila .
+Dora	4	2	10	8	Dora says kind describes Jack . Lila says brave describes Axel .
+Lila	10	8	4	2	Dora says kind describes Jack . Lila says brave describes Axel .
+Dora	2	0	9	7	brave describes Boyd , says Dora . shy describes Kyle , says Jack .
+Jack	9	7	2	0	brave describes Boyd , says Dora . shy describes Kyle , says Jack .
+Jack	2	0	9	7	shy describes Cleo , says Jack . brave describes Hope , says Boyd .
+Boyd	9	7	2	0	shy describes Cleo , says Jack . brave describes Hope , says Boyd .
+Axel	2	0	9	7	eager describes Cleo , says Axel . tired describes Milo , says Pete .
+Pete	9	7	2	0	eager describes Cleo , says Axel . tired describes Milo , says Pete .
+Kyle	2	0	9	7	eager describes Hope , says Kyle . sad describes Dora , says Milo .
+Milo	9	7	2	0	eager describes Hope , says Kyle . sad describes Dora , says Milo .
+Jack	4	2	10	8	Jack says eager describes Boyd . Pete says kind describes Axel .
+Pete	10	8	4	2	Jack says eager describes Boyd . Pete says kind describes Axel .
+Boyd	4	2	10	8	Boyd says happy describes Hope . Kyle says eager describes Lila .
+Kyle	10	8	4	2	Boyd says happy describes Hope . Kyle says eager describes Lila .
+Nora	4	2	10	8	Nora says calm describes Boyd . Pete says tired describes Milo .
+Pete	10	8	4	2	Nora says calm describes Boyd . Pete says tired describes Milo .
+Kyle	2	0	9	7	brave describes Gary , says Kyle . tired describes Ezra , says Dora .
+Dora	9	7	2	0	brave describes Gary , says Kyle . tired describes Ezra , says Dora .
+Hope	4	2	10	8	Hope says brave describes Dora . Kyle says happy describes Cleo .
+Kyle	10	8	4	2	Hope says brave describes Dora . Kyle says happy describes Cleo .
+Kyle	4	2	10	8	Kyle says smart describes Cleo . Finn says proud describes Dora .
+Finn	10	8	4	2	Kyle says smart describes Cleo . Finn says proud describes Dora .
+Axel	4	2	10	8	Axel says brave describes Jack . Cleo says shy describes Milo .
+Cleo	10	8	4	2	Axel says brave describes Jack . Cleo says shy describes Milo .
+Orla	2	0	9	7	smart describes Jack , says Orla . kind describes Dora , says Axel .
+Axel	9	7	2	0	smart describes Jack , says Orla . kind describes Dora , says Axel .
+Hope	2	0	9	7	kind describes Jack , says Hope . bold describes Milo , says Dora .
+Dora	9	7	2	0	kind describes Jack , says Hope . bold describes Milo , says Dora .
+Iris	2	0	9	7	proud describes Gary , says Iris . bold describes Boyd , says Cleo .
+Cleo	9	7	2	0	proud describes Gary , says Iris . bold describes Boyd , says Cleo .
+Lila	4	2	10	8	Lila says eager describes Milo . Cleo says bold describes Dora .
+Cleo	10	8	4	2	Lila says eager describes Milo . Cleo says bold describes Dora .
+Jack	4	2	10	8	Jack says shy describes Milo . Gary says quiet describes Lila .
+Gary	10	8	4	2	Jack says shy describes Milo . Gary says quiet describes Lila .
+Ezra	4	2	10	8	Ezra says bold describes Iris . Kyle says sad describes Orla .
+Kyle	10	8	4	2	Ezra says bold describes Iris . Kyle says sad describes Orla .
+Dora	2	0	9	7	quiet describes Iris , says Dora . happy describes Finn , says Boyd .
+Boyd	9	7	2	0	quiet describes Iris , says Dora . happy describes Finn , says Boyd .
+Iris	4	2	10	8	Iris says happy describes Milo . Ezra says tired describes Cleo .
+Ezra	10	8	4	2	Iris says happy describes Milo . Ezra says tired describes Cleo .
+Pete	4	2	10	8	Pete says shy describes Finn . Hope says calm describes Lila .
+Hope	10	8	4	2	Pete says shy describes Finn . Hope says calm describes Lila .
+Finn	4	2	10	8	Finn says kind describes Axel . Orla says tired describes Milo .
+Orla	10	8	4	2	Finn says kind describes Axel . Orla says tired describes Milo .
+Dora	4	2	10	8	Dora says quiet describes Gary . Jack says smart describes Lila .
+Jack	10	8	4	2	Dora says quiet describes Gary . Jack says smart describes Lila .
+Lila	4	2	10	8	Lila says calm describes Boyd . Gary says tired describes Hope .
+Gary	10	8	4	2	Lila says calm describes Boyd . Gary says tired describes Hope .
+Finn	2	0	9	7	proud describes Nora , says Finn . eager describes Hope , says Pete .
+Pete	9	7	2	0	proud describes Nora , says Finn . eager describes Hope , says Pete .
+Jack	2	0	9	7	shy describes Iris , says Jack . calm describes Orla , says Gary .
+Gary	9	7	2	0	shy describes Iris , says Jack . calm describes Orla , says Gary .
+Orla	4	2	10	8	Orla says brave describes Lila . Finn says proud describes Gary .
+Finn	10	8	4	2	Orla says brave describes Lila . Finn says proud describes Gary .
+Kyle	2	0	9	7	shy describes Lila , says Kyle . smart describes Iris , says Pete .
+Pete	9	7	2	0	shy describes Lila , says Kyle . smart describes Iris , says Pete .
+Cleo	2	0	9	7	eager describes Lila , says Cleo . calm describes Pete , says Ezra .
+Ezra	9	7	2	0	eager describes Lila , says Cleo . calm describes Pete , says Ezra .
+Pete	2	0	9	7	quiet describes Iris , says Pete . bold describes Finn , says Boyd .
+Boyd	9	7	2	0	quiet describes Iris , says Pete . bold describes Finn , says Boyd .
+Pete	2	0	9	7	kind describes Milo , says Pete . shy describes Kyle , says Dora .
+Dora	9	7	2	0	kind describes Milo , says Pete . shy describes Kyle , says Dora .
+Boyd	4	2	10	8	Boyd says shy describes Gary . Cleo says smart describes Finn .
+Cleo	10	8	4	2	Boyd says shy describes Gary . Cleo says smart describes Finn .
+Axel	2	0	9	7	tired describes Pete , says Axel . eager describes Gary , says Lila .
+Lila	9	7	2	0	tired describes Pete , says Axel . eager describes Gary , says Lila .
+Gary	2	0	9	7	smart describes Nora , says Gary . quiet describes Axel , says Dora .
+Dora	9	7	2	0	smart describes Nora , says Gary . quiet describes Axel , says Dora .
