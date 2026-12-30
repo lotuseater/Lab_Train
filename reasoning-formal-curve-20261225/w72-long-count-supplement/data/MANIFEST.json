@@ -1,0 +1,120 @@
+{
+  "answer_bins": [
+    [
+      0,
+      9
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      20,
+      29
+    ],
+    [
+      30,
+      39
+    ],
+    [
+      40,
+      49
+    ],
+    [
+      50,
+      60
+    ]
+  ],
+  "files": {
+    "dev-input.jsonl.gz": {
+      "rows": 768,
+      "sha256": "e4ca90bffd853973a1bb78fd3db3c22eb797ca5c0af0d6b3616fb16be37b9413"
+    },
+    "dev-key.jsonl.gz": {
+      "rows": 768,
+      "sha256": "1a02061621706191ccc4294e4685b432e14f40b0b27e14dededdbd23c6c20135"
+    },
+    "dev.jsonl.gz": {
+      "rows": 768,
+      "sha256": "a407e332572e70aace7c7e4b8f0f9e775bc0f51eb81320a925f1e1d767d32fbb"
+    },
+    "held-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "8ac2b4f42580d38f98a70cfd8982e3bd7672e7d97101a9511dc1943721b94b19"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "daef3a67740832b3ef9a8c1379ceca681a6ea14574412f7298094d521ee3cda6"
+    },
+    "held.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4"
+    },
+    "train.jsonl.gz": {
+      "rows": 4608,
+      "sha256": "cf22fadd7a006ffc420f6fe3559a7a2619241e4492bd99790dd4095dea900b4f"
+    }
+  },
+  "length_definition": "total count statements, excluding question; two initialization statements, all subsequent updates touch target",
+  "license": "CC0-1.0",
+  "old_control_structures": 468,
+  "source": "Lab_Train 088be261d808ccb86682f03433b67b9b850501e1 w72-longmix; BOARD 11092",
+  "source_controls": {
+    "dev.jsonl.gz": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+    "digits.jsonl.gz": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+    "held_all.jsonl.gz": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+    "long.jsonl.gz": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+    "long2.jsonl.gz": "dc4070e233ee0525e789b88ee5f3955d7f770df3fdb2a69da92fc2b2dea74e36",
+    "other.jsonl.gz": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+    "shown.jsonl.gz": "9b99309285696d45271a3c24d75c2b3cb3f4d5a639294b030b198c119ecb7ad6",
+    "words.jsonl.gz": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+  },
+  "statistics": {
+    "dev": {
+      "by_length": {
+        "17": 96,
+        "18": 96,
+        "19": 96,
+        "20": 96,
+        "21": 96,
+        "22": 96,
+        "23": 96,
+        "24": 96
+      },
+      "max": 60,
+      "min": 0
+    },
+    "held": {
+      "by_length": {
+        "25": 144,
+        "26": 144,
+        "27": 144,
+        "28": 144,
+        "29": 144,
+        "30": 144,
+        "31": 144,
+        "32": 144
+      },
+      "max": 60,
+      "min": 0
+    },
+    "train": {
+      "by_length": {
+        "17": 384,
+        "18": 384,
+        "19": 384,
+        "20": 384,
+        "21": 384,
+        "22": 384,
+        "23": 384,
+        "24": 384,
+        "25": 384,
+        "26": 384,
+        "27": 384,
+        "28": 384
+      },
+      "max": 60,
+      "min": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "control_structure_overlap": 0,
+  "counts": {
+    "dev": {
+      "lengths": {
+        "17": 96,
+        "18": 96,
+        "19": 96,
+        "20": 96,
+        "21": 96,
+        "22": 96,
+        "23": 96,
+        "24": 96
+      },
+      "prefix8_correct": 0,
+      "range": [
+        0,
+        60
+      ],
+      "rows": 768
+    },
+    "held": {
+      "lengths": {
+        "25": 144,
+        "26": 144,
+        "27": 144,
+        "28": 144,
+        "29": 144,
+        "30": 144,
+        "31": 144,
+        "32": 144
+      },
+      "prefix8_correct": 0,
+      "range": [
+        0,
+        60
+      ],
+      "rows": 1152
+    },
+    "train": {
+      "lengths": {
+        "17": 384,
+        "18": 384,
+        "19": 384,
+        "20": 384,
+        "21": 384,
+        "22": 384,
+        "23": 384,
+        "24": 384,
+        "25": 384,
+        "26": 384,
+        "27": 384,
+        "28": 384
+      },
+      "prefix8_correct": 0,
+      "range": [
+        0,
+        60
+      ],
+      "rows": 4608
+    }
+  },
+  "cross_split_overlap": 0,
+  "independent_formal_and_english_checks": 6528,
+  "old_control_rows": 978,
+  "old_structures": 468
+}
