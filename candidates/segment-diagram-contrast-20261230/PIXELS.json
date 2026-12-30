@@ -1,0 +1,16 @@
+{
+  "held": {
+    "changed_pairs": 16,
+    "equal_pairs": 8,
+    "pngs": 24,
+    "rows": 48,
+    "worlds": 12
+  },
+  "train": {
+    "changed_pairs": 32,
+    "equal_pairs": 16,
+    "pngs": 48,
+    "rows": 96,
+    "worlds": 24
+  }
+}
