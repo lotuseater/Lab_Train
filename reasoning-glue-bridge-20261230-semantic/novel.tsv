@@ -1,0 +1,256 @@
+trader	10	12	19	17	Zoe is the driver . Roy is the merchant . Monica looks eager , says Roy . brave describes Peter , says Zoe .
+motorist	19	17	10	12	Zoe is the driver . Roy is the merchant . Monica looks eager , says Roy . brave describes Peter , says Zoe .
+chef	14	12	18	16	Roy is the cook . Gil is the actor . Roy says shy describes Emilia ; kind describes Nathan , says Gil .
+thespian	18	16	14	12	Roy is the cook . Gil is the actor . Roy says shy describes Emilia ; kind describes Nathan , says Gil .
+chef	12	10	21	19	Roy is the actor . Gil is the cook . happy describes Jacob , says Gil and Roy says smart describes Beatrice .
+thespian	21	19	12	10	Roy is the actor . Gil is the cook . happy describes Jacob , says Gil and Roy says smart describes Beatrice .
+thespian	12	14	18	20	Zoe is the actor . Ava is the driver . Zoe says Beatrice looks quiet . Ava says Emilia looks brave .
+motorist	18	20	12	14	Zoe is the actor . Ava is the driver . Zoe says Beatrice looks quiet . Ava says Emilia looks brave .
+trader	14	12	18	20	Mia is the driver . Ava is the merchant . Ava says smart describes Monica ; Mia says Katherine looks shy .
+motorist	18	20	14	12	Mia is the driver . Ava is the merchant . Ava says smart describes Monica ; Mia says Katherine looks shy .
+thespian	12	14	18	16	Ava is the merchant . Jan is the actor . Jan says Frances looks tired ; sad describes Dominic , says Ava .
+trader	18	16	12	14	Ava is the merchant . Jan is the actor . Jan says Frances looks tired ; sad describes Dominic , says Ava .
+motorist	12	14	18	20	Zoe is the driver . Jan is the cook . Zoe says Emilia looks tired . Jan says Jacob looks happy .
+chef	18	20	12	14	Zoe is the driver . Jan is the cook . Zoe says Emilia looks tired . Jan says Jacob looks happy .
+trader	14	12	18	16	Mia is the actor . Jan is the merchant . Jan says quiet describes Jacob . brave describes Peter , says Mia .
+thespian	18	16	14	12	Mia is the actor . Jan is the merchant . Jan says quiet describes Jacob . brave describes Peter , says Mia .
+chef	12	10	17	19	Ava is the merchant . Mia is the cook . brave describes Nathan , says Mia and Emilia looks bold , says Ava .
+trader	17	19	12	10	Ava is the merchant . Mia is the cook . brave describes Nathan , says Mia and Emilia looks bold , says Ava .
+thespian	12	10	19	21	Ava is the actor . Zoe is the merchant . shy describes Beatrice , says Ava and Zoe says Olivia looks tired .
+trader	19	21	12	10	Ava is the actor . Zoe is the merchant . shy describes Beatrice , says Ava and Zoe says Olivia looks tired .
+motorist	12	14	18	16	Roy is the cook . Gil is the driver . Gil says Isabella looks shy ; bold describes Frances , says Roy .
+chef	18	16	12	14	Roy is the cook . Gil is the driver . Gil says Isabella looks shy ; bold describes Frances , says Roy .
+motorist	14	12	18	16	Gil is the cook . Roy is the driver . Roy says brave describes Peter . shy describes Lucia , says Gil .
+chef	18	16	14	12	Gil is the cook . Roy is the driver . Roy says brave describes Peter . shy describes Lucia , says Gil .
+trader	14	12	16	18	Ava is the merchant . Zoe is the actor . Ava says smart describes Jacob ; Monica looks happy , says Zoe .
+thespian	16	18	14	12	Ava is the merchant . Zoe is the actor . Ava says smart describes Jacob ; Monica looks happy , says Zoe .
+motorist	12	10	19	21	Zoe is the actor . Mia is the driver . quiet describes Nathan , says Mia and Zoe says Emilia looks sad .
+thespian	19	21	12	10	Zoe is the actor . Mia is the driver . quiet describes Nathan , says Mia and Zoe says Emilia looks sad .
+motorist	12	10	21	19	Ava is the merchant . Roy is the driver . happy describes Cassandra , says Roy ; Ava says bold describes Nathan .
+trader	21	19	12	10	Ava is the merchant . Roy is the driver . happy describes Cassandra , says Roy ; Ava says bold describes Nathan .
+trader	10	12	21	19	Roy is the merchant . Ava is the cook . Gabriel looks proud , says Roy . Ava says happy describes Emilia .
+chef	21	19	10	12	Roy is the merchant . Ava is the cook . Gabriel looks proud , says Roy . Ava says happy describes Emilia .
+thespian	14	12	18	20	Jan is the merchant . Zoe is the actor . Zoe says calm describes Cassandra . Jan says Olivia looks tired .
+trader	18	20	14	12	Jan is the merchant . Zoe is the actor . Zoe says calm describes Cassandra . Jan says Olivia looks tired .
+trader	14	12	18	20	Roy is the merchant . Mia is the driver . Roy says tired describes Gabriel and Mia says Jacob looks proud .
+motorist	18	20	14	12	Roy is the merchant . Mia is the driver . Roy says tired describes Gabriel and Mia says Jacob looks proud .
+thespian	14	12	16	18	Jan is the actor . Roy is the merchant . Jan says happy describes Isabella . Monica looks bold , says Roy .
+trader	16	18	14	12	Jan is the actor . Roy is the merchant . Jan says happy describes Isabella . Monica looks bold , says Roy .
+trader	10	12	17	19	Gil is the cook . Mia is the merchant . Olivia looks happy , says Mia . Gabriel looks tired , says Gil .
+chef	17	19	10	12	Gil is the cook . Mia is the merchant . Olivia looks happy , says Mia . Gabriel looks tired , says Gil .
+thespian	14	12	20	18	Zoe is the merchant . Gil is the actor . Gil says brave describes Cassandra and Zoe says tired describes Nathan .
+trader	20	18	14	12	Zoe is the merchant . Gil is the actor . Gil says brave describes Cassandra and Zoe says tired describes Nathan .
+trader	14	12	16	18	Ava is the merchant . Roy is the cook . Ava says bold describes Nathan and Gabriel looks shy , says Roy .
+chef	16	18	14	12	Ava is the merchant . Roy is the cook . Ava says bold describes Nathan and Gabriel looks shy , says Roy .
+motorist	12	10	19	17	Ava is the driver . Jan is the actor . smart describes Katherine , says Ava ; tired describes Helena , says Jan .
+thespian	19	17	12	10	Ava is the driver . Jan is the actor . smart describes Katherine , says Ava ; tired describes Helena , says Jan .
+thespian	12	14	16	18	Zoe is the actor . Roy is the merchant . Zoe says Dominic looks calm . Beatrice looks tired , says Roy .
+trader	16	18	12	14	Zoe is the actor . Roy is the merchant . Zoe says Dominic looks calm . Beatrice looks tired , says Roy .
+thespian	12	14	18	20	Mia is the actor . Gil is the driver . Mia says Lucia looks proud . Gil says Dominic looks smart .
+motorist	18	20	12	14	Mia is the actor . Gil is the driver . Mia says Lucia looks proud . Gil says Dominic looks smart .
+chef	14	12	18	20	Roy is the actor . Mia is the cook . Mia says eager describes Peter . Roy says Isabella looks smart .
+thespian	18	20	14	12	Roy is the actor . Mia is the cook . Mia says eager describes Peter . Roy says Isabella looks smart .
+chef	14	12	18	20	Mia is the cook . Gil is the driver . Mia says shy describes Nathan and Gil says Lucia looks sad .
+motorist	18	20	14	12	Mia is the cook . Gil is the driver . Mia says shy describes Nathan and Gil says Lucia looks sad .
+motorist	10	12	17	19	Mia is the driver . Jan is the cook . Dominic looks proud , says Mia . Frances looks tired , says Jan .
+chef	17	19	10	12	Mia is the driver . Jan is the cook . Dominic looks proud , says Mia . Frances looks tired , says Jan .
+thespian	12	10	17	19	Mia is the actor . Zoe is the cook . tired describes Alexander , says Mia and Katherine looks calm , says Zoe .
+chef	17	19	12	10	Mia is the actor . Zoe is the cook . tired describes Alexander , says Mia and Katherine looks calm , says Zoe .
+chef	12	14	18	16	Roy is the driver . Ava is the cook . Ava says Lucia looks happy . bold describes Nathan , says Roy .
+motorist	18	16	12	14	Roy is the driver . Ava is the cook . Ava says Lucia looks happy . bold describes Nathan , says Roy .
+thespian	12	10	19	21	Roy is the actor . Jan is the driver . quiet describes Dominic , says Roy ; Jan says Cassandra looks sad .
+motorist	19	21	12	10	Roy is the actor . Jan is the driver . quiet describes Dominic , says Roy ; Jan says Cassandra looks sad .
+chef	12	14	20	18	Gil is the driver . Zoe is the cook . Zoe says Nathan looks proud . Gil says happy describes Dominic .
+motorist	20	18	12	14	Gil is the driver . Zoe is the cook . Zoe says Nathan looks proud . Gil says happy describes Dominic .
+thespian	14	12	18	16	Zoe is the actor . Ava is the merchant . Zoe says tired describes Nathan . proud describes Monica , says Ava .
+trader	18	16	14	12	Zoe is the actor . Ava is the merchant . Zoe says tired describes Nathan . proud describes Monica , says Ava .
+trader	10	12	19	21	Roy is the merchant . Ava is the actor . Frances looks smart , says Roy and Ava says Alexander looks calm .
+thespian	19	21	10	12	Roy is the merchant . Ava is the actor . Frances looks smart , says Roy and Ava says Alexander looks calm .
+chef	14	12	18	16	Ava is the driver . Zoe is the cook . Zoe says tired describes Gabriel . quiet describes Monica , says Ava .
+motorist	18	16	14	12	Ava is the driver . Zoe is the cook . Zoe says tired describes Gabriel . quiet describes Monica , says Ava .
+trader	14	12	20	18	Gil is the merchant . Mia is the actor . Gil says happy describes Nathan . Mia says sad describes Jacob .
+thespian	20	18	14	12	Gil is the merchant . Mia is the actor . Gil says happy describes Nathan . Mia says sad describes Jacob .
+motorist	12	10	19	17	Ava is the driver . Jan is the merchant . sad describes Peter , says Ava . shy describes Dominic , says Jan .
+trader	19	17	12	10	Ava is the driver . Jan is the merchant . sad describes Peter , says Ava . shy describes Dominic , says Jan .
+thespian	10	12	21	19	Zoe is the actor . Mia is the merchant . Jacob looks happy , says Zoe and Mia says tired describes Isabella .
+trader	21	19	10	12	Zoe is the actor . Mia is the merchant . Jacob looks happy , says Zoe and Mia says tired describes Isabella .
+chef	12	14	18	20	Zoe is the cook . Roy is the actor . Zoe says Cassandra looks eager and Roy says Gabriel looks bold .
+thespian	18	20	12	14	Zoe is the cook . Roy is the actor . Zoe says Cassandra looks eager and Roy says Gabriel looks bold .
+chef	10	12	19	21	Gil is the cook . Mia is the actor . Emilia looks bold , says Gil . Mia says Beatrice looks proud .
+thespian	19	21	10	12	Gil is the cook . Mia is the actor . Emilia looks bold , says Gil . Mia says Beatrice looks proud .
+thespian	10	12	19	21	Gil is the driver . Roy is the actor . Cassandra looks tired , says Roy and Gil says Helena looks smart .
+motorist	19	21	10	12	Gil is the driver . Roy is the actor . Cassandra looks tired , says Roy and Gil says Helena looks smart .
+chef	10	12	19	17	Ava is the merchant . Mia is the cook . Frances looks bold , says Mia and calm describes Isabella , says Ava .
+trader	19	17	10	12	Ava is the merchant . Mia is the cook . Frances looks bold , says Mia and calm describes Isabella , says Ava .
+trader	10	12	17	19	Jan is the merchant . Zoe is the cook . Emilia looks tired , says Jan . Jacob looks smart , says Zoe .
+chef	17	19	10	12	Jan is the merchant . Zoe is the cook . Emilia looks tired , says Jan . Jacob looks smart , says Zoe .
+thespian	12	14	16	18	Gil is the cook . Jan is the actor . Jan says Olivia looks proud and Monica looks bold , says Gil .
+chef	16	18	12	14	Gil is the cook . Jan is the actor . Jan says Olivia looks proud and Monica looks bold , says Gil .
+chef	14	12	16	18	Mia is the actor . Gil is the cook . Gil says happy describes Cassandra ; Beatrice looks sad , says Mia .
+thespian	16	18	14	12	Mia is the actor . Gil is the cook . Gil says happy describes Cassandra ; Beatrice looks sad , says Mia .
+thespian	10	12	19	21	Jan is the driver . Ava is the actor . Lucia looks quiet , says Ava . Jan says Isabella looks eager .
+motorist	19	21	10	12	Jan is the driver . Ava is the actor . Lucia looks quiet , says Ava . Jan says Isabella looks eager .
+thespian	12	14	18	20	Mia is the actor . Gil is the cook . Mia says Frances looks tired ; Gil says Cassandra looks happy .
+chef	18	20	12	14	Mia is the actor . Gil is the cook . Mia says Frances looks tired ; Gil says Cassandra looks happy .
+motorist	12	14	18	20	Jan is the actor . Ava is the driver . Ava says Alexander looks bold ; Jan says Katherine looks shy .
+thespian	18	20	12	14	Jan is the actor . Ava is the driver . Ava says Alexander looks bold ; Jan says Katherine looks shy .
+motorist	14	12	16	18	Mia is the driver . Zoe is the actor . Mia says happy describes Isabella ; Beatrice looks bold , says Zoe .
+thespian	16	18	14	12	Mia is the driver . Zoe is the actor . Mia says happy describes Isabella ; Beatrice looks bold , says Zoe .
+trader	10	12	19	17	Roy is the merchant . Jan is the cook . Emilia looks kind , says Roy and calm describes Olivia , says Jan .
+chef	19	17	10	12	Roy is the merchant . Jan is the cook . Emilia looks kind , says Roy and calm describes Olivia , says Jan .
+trader	10	12	19	17	Roy is the actor . Ava is the merchant . Katherine looks happy , says Ava and brave describes Helena , says Roy .
+thespian	19	17	10	12	Roy is the actor . Ava is the merchant . Katherine looks happy , says Ava and brave describes Helena , says Roy .
+chef	12	14	18	20	Jan is the actor . Zoe is the cook . Zoe says Isabella looks proud . Jan says Lucia looks sad .
+thespian	18	20	12	14	Jan is the actor . Zoe is the cook . Zoe says Isabella looks proud . Jan says Lucia looks sad .
+motorist	12	14	20	18	Zoe is the cook . Jan is the driver . Jan says Alexander looks happy ; Zoe says eager describes Isabella .
+chef	20	18	12	14	Zoe is the cook . Jan is the driver . Jan says Alexander looks happy ; Zoe says eager describes Isabella .
+motorist	12	10	19	17	Gil is the driver . Ava is the cook . kind describes Gabriel , says Gil . proud describes Alexander , says Ava .
+chef	19	17	12	10	Gil is the driver . Ava is the cook . kind describes Gabriel , says Gil . proud describes Alexander , says Ava .
+chef	12	10	21	19	Jan is the actor . Ava is the cook . sad describes Peter , says Ava ; Jan says smart describes Frances .
+thespian	21	19	12	10	Jan is the actor . Ava is the cook . sad describes Peter , says Ava ; Jan says smart describes Frances .
+chef	10	12	19	21	Roy is the cook . Mia is the merchant . Jacob looks sad , says Roy . Mia says Alexander looks eager .
+trader	19	21	10	12	Roy is the cook . Mia is the merchant . Jacob looks sad , says Roy . Mia says Alexander looks eager .
+thespian	12	14	16	18	Gil is the actor . Roy is the merchant . Gil says Gabriel looks quiet and Jacob looks smart , says Roy .
+trader	16	18	12	14	Gil is the actor . Roy is the merchant . Gil says Gabriel looks quiet and Jacob looks smart , says Roy .
+chef	10	12	21	19	Jan is the driver . Gil is the cook . Beatrice looks tired , says Gil and Jan says calm describes Frances .
+motorist	21	19	10	12	Jan is the driver . Gil is the cook . Beatrice looks tired , says Gil and Jan says calm describes Frances .
+thespian	10	12	17	19	Roy is the actor . Zoe is the cook . Frances looks happy , says Roy . Isabella looks proud , says Zoe .
+chef	17	19	10	12	Roy is the actor . Zoe is the cook . Frances looks happy , says Roy . Isabella looks proud , says Zoe .
+motorist	12	14	18	20	Roy is the driver . Gil is the merchant . Roy says Nathan looks proud and Gil says Katherine looks sad .
+trader	18	20	12	14	Roy is the driver . Gil is the merchant . Roy says Nathan looks proud and Gil says Katherine looks sad .
+thespian	12	14	20	18	Gil is the actor . Mia is the cook . Gil says Dominic looks kind ; Mia says calm describes Alexander .
+chef	20	18	12	14	Gil is the actor . Mia is the cook . Gil says Dominic looks kind ; Mia says calm describes Alexander .
+thespian	10	12	19	21	Roy is the cook . Gil is the actor . Helena looks calm , says Gil and Roy says Gabriel looks happy .
+chef	19	21	10	12	Roy is the cook . Gil is the actor . Helena looks calm , says Gil and Roy says Gabriel looks happy .
+motorist	14	12	18	20	Gil is the driver . Zoe is the merchant . Gil says smart describes Katherine . Zoe says Jacob looks sad .
+trader	18	20	14	12	Gil is the driver . Zoe is the merchant . Gil says smart describes Katherine . Zoe says Jacob looks sad .
+chef	14	12	18	16	Gil is the actor . Zoe is the cook . Zoe says bold describes Peter ; happy describes Emilia , says Gil .
+thespian	18	16	14	12	Gil is the actor . Zoe is the cook . Zoe says bold describes Peter ; happy describes Emilia , says Gil .
+trader	12	14	16	18	Ava is the merchant . Gil is the actor . Ava says Monica looks happy and Helena looks proud , says Gil .
+thespian	16	18	12	14	Ava is the merchant . Gil is the actor . Ava says Monica looks happy and Helena looks proud , says Gil .
+chef	12	14	18	20	Zoe is the driver . Ava is the cook . Ava says Beatrice looks calm ; Zoe says Olivia looks tired .
+motorist	18	20	12	14	Zoe is the driver . Ava is the cook . Ava says Beatrice looks calm ; Zoe says Olivia looks tired .
+chef	12	14	20	18	Ava is the merchant . Zoe is the cook . Zoe says Lucia looks brave . Ava says kind describes Gabriel .
+trader	20	18	12	14	Ava is the merchant . Zoe is the cook . Zoe says Lucia looks brave . Ava says kind describes Gabriel .
+thespian	10	12	17	19	Jan is the driver . Zoe is the actor . Emilia looks happy , says Zoe and Gabriel looks eager , says Jan .
+motorist	17	19	10	12	Jan is the driver . Zoe is the actor . Emilia looks happy , says Zoe and Gabriel looks eager , says Jan .
+chef	12	14	16	18	Jan is the cook . Mia is the driver . Jan says Cassandra looks calm and Monica looks proud , says Mia .
+motorist	16	18	12	14	Jan is the cook . Mia is the driver . Jan says Cassandra looks calm and Monica looks proud , says Mia .
+motorist	10	12	19	21	Jan is the driver . Roy is the merchant . Alexander looks sad , says Jan ; Roy says Jacob looks calm .
+trader	19	21	10	12	Jan is the driver . Roy is the merchant . Alexander looks sad , says Jan ; Roy says Jacob looks calm .
+thespian	12	10	21	19	Zoe is the actor . Gil is the driver . tired describes Jacob , says Zoe . Gil says happy describes Beatrice .
+motorist	21	19	12	10	Zoe is the actor . Gil is the driver . tired describes Jacob , says Zoe . Gil says happy describes Beatrice .
+motorist	10	12	19	17	Mia is the actor . Ava is the driver . Lucia looks calm , says Ava . eager describes Gabriel , says Mia .
+thespian	19	17	10	12	Mia is the actor . Ava is the driver . Lucia looks calm , says Ava . eager describes Gabriel , says Mia .
+trader	12	14	18	16	Jan is the merchant . Gil is the actor . Jan says Nathan looks calm . tired describes Peter , says Gil .
+thespian	18	16	12	14	Jan is the merchant . Gil is the actor . Jan says Nathan looks calm . tired describes Peter , says Gil .
+motorist	12	10	19	21	Roy is the cook . Zoe is the driver . tired describes Cassandra , says Zoe . Roy says Katherine looks eager .
+chef	19	21	12	10	Roy is the cook . Zoe is the driver . tired describes Cassandra , says Zoe . Roy says Katherine looks eager .
+motorist	14	12	16	18	Zoe is the driver . Mia is the merchant . Zoe says sad describes Helena and Peter looks proud , says Mia .
+trader	16	18	14	12	Zoe is the driver . Mia is the merchant . Zoe says sad describes Helena and Peter looks proud , says Mia .
+thespian	12	10	19	21	Jan is the cook . Ava is the actor . sad describes Helena , says Ava and Jan says Gabriel looks quiet .
+chef	19	21	12	10	Jan is the cook . Ava is the actor . sad describes Helena , says Ava and Jan says Gabriel looks quiet .
+motorist	12	10	17	19	Mia is the driver . Roy is the actor . bold describes Jacob , says Mia ; Olivia looks shy , says Roy .
+thespian	17	19	12	10	Mia is the driver . Roy is the actor . bold describes Jacob , says Mia ; Olivia looks shy , says Roy .
+chef	14	12	18	20	Roy is the cook . Ava is the driver . Roy says calm describes Cassandra and Ava says Alexander looks happy .
+motorist	18	20	14	12	Roy is the cook . Ava is the driver . Roy says calm describes Cassandra and Ava says Alexander looks happy .
+trader	12	10	19	17	Gil is the merchant . Ava is the cook . bold describes Katherine , says Gil . shy describes Olivia , says Ava .
+chef	19	17	12	10	Gil is the merchant . Ava is the cook . bold describes Katherine , says Gil . shy describes Olivia , says Ava .
+trader	10	12	17	19	Mia is the driver . Ava is the merchant . Frances looks happy , says Ava and Cassandra looks smart , says Mia .
+motorist	17	19	10	12	Mia is the driver . Ava is the merchant . Frances looks happy , says Ava and Cassandra looks smart , says Mia .
+trader	12	10	21	19	Gil is the merchant . Zoe is the cook . brave describes Helena , says Gil ; Zoe says calm describes Dominic .
+chef	21	19	12	10	Gil is the merchant . Zoe is the cook . brave describes Helena , says Gil ; Zoe says calm describes Dominic .
+thespian	10	12	17	19	Mia is the actor . Roy is the driver . Helena looks eager , says Mia . Dominic looks tired , says Roy .
+motorist	17	19	10	12	Mia is the actor . Roy is the driver . Helena looks eager , says Mia . Dominic looks tired , says Roy .
+thespian	12	14	16	18	Jan is the driver . Mia is the actor . Mia says Isabella looks quiet . Lucia looks smart , says Jan .
+motorist	16	18	12	14	Jan is the driver . Mia is the actor . Mia says Isabella looks quiet . Lucia looks smart , says Jan .
+chef	10	12	17	19	Roy is the driver . Mia is the cook . Frances looks sad , says Mia ; Olivia looks proud , says Roy .
+motorist	17	19	10	12	Roy is the driver . Mia is the cook . Frances looks sad , says Mia ; Olivia looks proud , says Roy .
+trader	10	12	19	21	Zoe is the merchant . Mia is the driver . Helena looks bold , says Zoe . Mia says Dominic looks proud .
+motorist	19	21	10	12	Zoe is the merchant . Mia is the driver . Helena looks bold , says Zoe . Mia says Dominic looks proud .
+chef	12	10	21	19	Jan is the cook . Mia is the actor . quiet describes Lucia , says Jan . Mia says tired describes Peter .
+thespian	21	19	12	10	Jan is the cook . Mia is the actor . quiet describes Lucia , says Jan . Mia says tired describes Peter .
+motorist	12	14	20	18	Ava is the merchant . Jan is the driver . Jan says Dominic looks happy ; Ava says kind describes Lucia .
+trader	20	18	12	14	Ava is the merchant . Jan is the driver . Jan says Dominic looks happy ; Ava says kind describes Lucia .
+chef	12	14	18	16	Roy is the driver . Gil is the cook . Gil says Isabella looks brave ; smart describes Olivia , says Roy .
+motorist	18	16	12	14	Roy is the driver . Gil is the cook . Gil says Isabella looks brave ; smart describes Olivia , says Roy .
+thespian	12	14	20	18	Ava is the cook . Roy is the actor . Roy says Lucia looks bold . Ava says brave describes Dominic .
+chef	20	18	12	14	Ava is the cook . Roy is the actor . Roy says Lucia looks bold . Ava says brave describes Dominic .
+chef	12	14	20	18	Gil is the merchant . Ava is the cook . Ava says Lucia looks eager . Gil says calm describes Nathan .
+trader	20	18	12	14	Gil is the merchant . Ava is the cook . Ava says Lucia looks eager . Gil says calm describes Nathan .
+trader	10	12	19	21	Gil is the actor . Zoe is the merchant . Gabriel looks eager , says Zoe . Gil says Emilia looks brave .
+thespian	19	21	10	12	Gil is the actor . Zoe is the merchant . Gabriel looks eager , says Zoe . Gil says Emilia looks brave .
+chef	10	12	21	19	Zoe is the cook . Ava is the driver . Cassandra looks smart , says Zoe . Ava says quiet describes Peter .
+motorist	21	19	10	12	Zoe is the cook . Ava is the driver . Cassandra looks smart , says Zoe . Ava says quiet describes Peter .
+thespian	10	12	21	19	Ava is the merchant . Mia is the actor . Monica looks shy , says Mia and Ava says calm describes Peter .
+trader	21	19	10	12	Ava is the merchant . Mia is the actor . Monica looks shy , says Mia and Ava says calm describes Peter .
+chef	12	10	19	17	Jan is the actor . Zoe is the cook . eager describes Emilia , says Zoe ; happy describes Beatrice , says Jan .
+thespian	19	17	12	10	Jan is the actor . Zoe is the cook . eager describes Emilia , says Zoe ; happy describes Beatrice , says Jan .
+chef	12	10	21	19	Jan is the merchant . Gil is the cook . proud describes Cassandra , says Gil . Jan says quiet describes Helena .
+trader	21	19	12	10	Jan is the merchant . Gil is the cook . proud describes Cassandra , says Gil . Jan says quiet describes Helena .
+trader	14	12	18	16	Roy is the driver . Zoe is the merchant . Zoe says happy describes Monica . proud describes Beatrice , says Roy .
+motorist	18	16	14	12	Roy is the driver . Zoe is the merchant . Zoe says happy describes Monica . proud describes Beatrice , says Roy .
+thespian	14	12	18	16	Zoe is the driver . Ava is the actor . Ava says quiet describes Emilia . eager describes Alexander , says Zoe .
+motorist	18	16	14	12	Zoe is the driver . Ava is the actor . Ava says quiet describes Emilia . eager describes Alexander , says Zoe .
+chef	10	12	19	21	Mia is the cook . Ava is the merchant . Lucia looks calm , says Mia and Ava says Cassandra looks bold .
+trader	19	21	10	12	Mia is the cook . Ava is the merchant . Lucia looks calm , says Mia and Ava says Cassandra looks bold .
+thespian	12	14	16	18	Jan is the actor . Mia is the merchant . Jan says Katherine looks eager and Beatrice looks kind , says Mia .
+trader	16	18	12	14	Jan is the actor . Mia is the merchant . Jan says Katherine looks eager and Beatrice looks kind , says Mia .
+thespian	12	14	16	18	Jan is the merchant . Zoe is the actor . Zoe says Alexander looks tired ; Helena looks kind , says Jan .
+trader	16	18	12	14	Jan is the merchant . Zoe is the actor . Zoe says Alexander looks tired ; Helena looks kind , says Jan .
+thespian	10	12	17	19	Mia is the driver . Ava is the actor . Beatrice looks eager , says Ava . Nathan looks shy , says Mia .
+motorist	17	19	10	12	Mia is the driver . Ava is the actor . Beatrice looks eager , says Ava . Nathan looks shy , says Mia .
+motorist	12	10	19	17	Gil is the merchant . Jan is the driver . brave describes Monica , says Jan . proud describes Nathan , says Gil .
+trader	19	17	12	10	Gil is the merchant . Jan is the driver . brave describes Monica , says Jan . proud describes Nathan , says Gil .
+trader	10	12	19	17	Ava is the actor . Zoe is the merchant . Olivia looks smart , says Zoe and sad describes Katherine , says Ava .
+thespian	19	17	10	12	Ava is the actor . Zoe is the merchant . Olivia looks smart , says Zoe and sad describes Katherine , says Ava .
+trader	12	10	19	21	Ava is the driver . Roy is the merchant . sad describes Alexander , says Roy . Ava says Dominic looks proud .
+motorist	19	21	12	10	Ava is the driver . Roy is the merchant . sad describes Alexander , says Roy . Ava says Dominic looks proud .
+chef	14	12	16	18	Gil is the driver . Mia is the cook . Mia says kind describes Olivia . Helena looks quiet , says Gil .
+motorist	16	18	14	12	Gil is the driver . Mia is the cook . Mia says kind describes Olivia . Helena looks quiet , says Gil .
+motorist	12	14	16	18	Ava is the cook . Zoe is the driver . Zoe says Beatrice looks happy ; Nathan looks tired , says Ava .
+chef	16	18	12	14	Ava is the cook . Zoe is the driver . Zoe says Beatrice looks happy ; Nathan looks tired , says Ava .
+motorist	12	14	18	20	Mia is the driver . Ava is the actor . Mia says Dominic looks eager and Ava says Nathan looks bold .
+thespian	18	20	12	14	Mia is the driver . Ava is the actor . Mia says Dominic looks eager and Ava says Nathan looks bold .
+thespian	12	14	18	20	Jan is the cook . Mia is the actor . Mia says Beatrice looks brave . Jan says Katherine looks tired .
+chef	18	20	12	14	Jan is the cook . Mia is the actor . Mia says Beatrice looks brave . Jan says Katherine looks tired .
+chef	14	12	20	18	Ava is the cook . Roy is the driver . Ava says brave describes Helena ; Roy says kind describes Dominic .
+motorist	20	18	14	12	Ava is the cook . Roy is the driver . Ava says brave describes Helena ; Roy says kind describes Dominic .
+trader	10	12	17	19	Roy is the actor . Mia is the merchant . Cassandra looks kind , says Mia ; Gabriel looks proud , says Roy .
+thespian	17	19	10	12	Roy is the actor . Mia is the merchant . Cassandra looks kind , says Mia ; Gabriel looks proud , says Roy .
+chef	10	12	19	21	Ava is the driver . Mia is the cook . Nathan looks kind , says Mia . Ava says Katherine looks sad .
+motorist	19	21	10	12	Ava is the driver . Mia is the cook . Nathan looks kind , says Mia . Ava says Katherine looks sad .
+trader	14	12	16	18	Gil is the merchant . Mia is the actor . Gil says calm describes Peter and Frances looks sad , says Mia .
+thespian	16	18	14	12	Gil is the merchant . Mia is the actor . Gil says calm describes Peter and Frances looks sad , says Mia .
+thespian	12	14	18	20	Jan is the merchant . Zoe is the actor . Zoe says Peter looks brave and Jan says Helena looks kind .
+trader	18	20	12	14	Jan is the merchant . Zoe is the actor . Zoe says Peter looks brave and Jan says Helena looks kind .
+trader	12	14	20	18	Jan is the driver . Ava is the merchant . Ava says Katherine looks proud . Jan says brave describes Gabriel .
+motorist	20	18	12	14	Jan is the driver . Ava is the merchant . Ava says Katherine looks proud . Jan says brave describes Gabriel .
+chef	12	14	16	18	Mia is the driver . Gil is the cook . Gil says Cassandra looks brave . Helena looks eager , says Mia .
+motorist	16	18	12	14	Mia is the driver . Gil is the cook . Gil says Cassandra looks brave . Helena looks eager , says Mia .
+motorist	10	12	19	21	Ava is the driver . Roy is the actor . Nathan looks shy , says Ava ; Roy says Peter looks happy .
+thespian	19	21	10	12	Ava is the driver . Roy is the actor . Nathan looks shy , says Ava ; Roy says Peter looks happy .
+trader	12	10	21	19	Gil is the cook . Ava is the merchant . kind describes Frances , says Ava ; Gil says sad describes Emilia .
+chef	21	19	12	10	Gil is the cook . Ava is the merchant . kind describes Frances , says Ava ; Gil says sad describes Emilia .
+motorist	14	12	18	16	Ava is the driver . Zoe is the actor . Ava says shy describes Cassandra . calm describes Isabella , says Zoe .
+thespian	18	16	14	12	Ava is the driver . Zoe is the actor . Ava says shy describes Cassandra . calm describes Isabella , says Zoe .
+chef	14	12	18	20	Roy is the actor . Gil is the cook . Gil says tired describes Cassandra ; Roy says Nathan looks calm .
+thespian	18	20	14	12	Roy is the actor . Gil is the cook . Gil says tired describes Cassandra ; Roy says Nathan looks calm .
+chef	14	12	18	20	Roy is the cook . Zoe is the driver . Roy says quiet describes Katherine . Zoe says Peter looks calm .
+motorist	18	20	14	12	Roy is the cook . Zoe is the driver . Roy says quiet describes Katherine . Zoe says Peter looks calm .
+motorist	12	10	21	19	Ava is the merchant . Jan is the driver . kind describes Gabriel , says Jan ; Ava says brave describes Lucia .
+trader	21	19	12	10	Ava is the merchant . Jan is the driver . kind describes Gabriel , says Jan ; Ava says brave describes Lucia .
+motorist	12	10	19	17	Mia is the driver . Ava is the merchant . bold describes Alexander , says Mia ; smart describes Olivia , says Ava .
+trader	19	17	12	10	Mia is the driver . Ava is the merchant . bold describes Alexander , says Mia ; smart describes Olivia , says Ava .
+chef	10	12	17	19	Gil is the cook . Ava is the merchant . Isabella looks proud , says Gil . Dominic looks bold , says Ava .
+trader	17	19	10	12	Gil is the cook . Ava is the merchant . Isabella looks proud , says Gil . Dominic looks bold , says Ava .
+thespian	12	14	16	18	Mia is the actor . Roy is the merchant . Mia says Beatrice looks eager ; Jacob looks tired , says Roy .
+trader	16	18	12	14	Mia is the actor . Roy is the merchant . Mia says Beatrice looks eager ; Jacob looks tired , says Roy .
+thespian	12	10	19	21	Zoe is the actor . Mia is the merchant . shy describes Nathan , says Zoe and Mia says Katherine looks proud .
+trader	19	21	12	10	Zoe is the actor . Mia is the merchant . shy describes Nathan , says Zoe and Mia says Katherine looks proud .
+chef	12	10	21	19	Mia is the cook . Ava is the driver . proud describes Peter , says Mia . Ava says happy describes Monica .
+motorist	21	19	12	10	Mia is the cook . Ava is the driver . proud describes Peter , says Mia . Ava says happy describes Monica .
+motorist	10	12	19	21	Ava is the driver . Mia is the merchant . Emilia looks eager , says Ava . Mia says Jacob looks happy .
+trader	19	21	10	12	Ava is the driver . Mia is the merchant . Emilia looks eager , says Ava . Mia says Jacob looks happy .
+thespian	12	10	19	17	Mia is the actor . Zoe is the cook . calm describes Peter , says Mia and kind describes Isabella , says Zoe .
+chef	19	17	12	10	Mia is the actor . Zoe is the cook . calm describes Peter , says Mia and kind describes Isabella , says Zoe .
