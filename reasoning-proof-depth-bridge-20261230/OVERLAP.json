@@ -1,0 +1,30 @@
+{
+  "scope": "Exact normalized prompt only; not paraphrase equivalence",
+  "sources": {
+    "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz": {
+      "rows": 96507,
+      "sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+      "normalized_full_prompt_matches": 0
+    },
+    "mixed-topic-27b/replay-21topic-logic-quarter-20261230/data/train.jsonl.gz": {
+      "rows": 96507,
+      "sha256": "984faa7d311352caca3c9cd2182d4439bc423d0d01cb0f86fd142f3c00c6b995",
+      "normalized_full_prompt_matches": 0
+    },
+    "reasoning-formal-curve-20261225/w72-longmix/data/train.jsonl.gz": {
+      "rows": 20000,
+      "sha256": "8cfb2e9c00a7224557d59e5e9d1039853d32f717a35c964d26dad618a5c94200",
+      "normalized_full_prompt_matches": 0
+    },
+    "reasoning-formal-curve-20261225/w72-longmix/data/long2.jsonl.gz": {
+      "rows": 378,
+      "sha256": "dc4070e233ee0525e789b88ee5f3955d7f770df3fdb2a69da92fc2b2dea74e36",
+      "normalized_full_prompt_matches": 0
+    },
+    "reasoning-conjunction-20261228/data/train.jsonl.gz": {
+      "rows": 5832,
+      "sha256": "f894289876ce4581ad81d6ca54e962c033fb63404c92b5fb58e7bc76f56a3592",
+      "normalized_full_prompt_matches": 0
+    }
+  }
+}

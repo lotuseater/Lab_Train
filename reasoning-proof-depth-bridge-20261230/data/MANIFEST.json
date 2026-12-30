@@ -1,0 +1,17 @@
+{
+  "license": "CC0-1.0",
+  "files": {
+    "train.jsonl.gz": {
+      "rows": 1792,
+      "sha256": "457996a44c857b7081665e2959f67ffe437e2e015ac6dd07ed13a02b1b111ef3"
+    },
+    "held-input.jsonl.gz": {
+      "rows": 512,
+      "sha256": "85fc480eb766bbc2b2e9a1ec3ba4f1743b7aeda78bfd2e61b0ecc4fb9183f1e4"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 512,
+      "sha256": "f2578e1ff51b26e1b1569238f712aaae17c99603b8f6b7c518fbe66b4d304253"
+    }
+  }
+}

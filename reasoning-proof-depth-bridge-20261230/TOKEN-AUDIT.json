@@ -1,0 +1,23 @@
+{
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "train": {
+    "cap": 1024,
+    "rows": 1792,
+    "max_sequence_tokens": 844,
+    "kept_answer_tokens": 3584,
+    "by_language": {
+      "en": 667,
+      "uk": 844
+    }
+  },
+  "held": {
+    "cap": 1536,
+    "rows": 512,
+    "max_sequence_tokens": 1081,
+    "kept_answer_tokens": 1024,
+    "by_language": {
+      "en": 798,
+      "uk": 1081
+    }
+  }
+}
