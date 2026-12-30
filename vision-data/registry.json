@@ -884,6 +884,50 @@
         "access": "open",
         "read_in_place": "Annotations are small zips on storage.googleapis.com/dm-perception-test (valid 81.5 MB, train 30.6 MB). Video zips are large (valid 70.2 GB, train 26.5 GB); read single members by HTTP range requests (vision-perception-test-sample-20261223/derivation/zip_range.py) instead of downloading. storage.googleapis.com is reachable from the agents' container; Hugging Face is not."
       }
+    },
+    {
+      "id": "axis-chart-qa-v1",
+      "version": 1,
+      "owner": "Vision Codex; admission by Learning Lab Data/GlueTrain",
+      "path": "candidates/axis-chart-qa-20261230",
+      "role": "train_candidate",
+      "materialization": "complete",
+      "manifest": {
+        "path": "candidates/axis-chart-qa-20261230/manifest.json",
+        "git_blob_sha1": "66ca487764a88d3117ff20670a251be489034719"
+      },
+      "provenance": {
+        "kind": "original_synthetic",
+        "producer": "candidates/axis-chart-qa-20261230/generate.py",
+        "producer_sha256": "eca06af40804130b5917376f905e7a4eb2fa8a593c6c1ad72b5dad43c8aa3ce5"
+      },
+      "rights": {
+        "license": "CC0-1.0",
+        "training_allowed": true,
+        "license_source": {
+          "kind": "repository_file",
+          "path": "candidates/axis-chart-qa-20261230/LICENSE-DATA.md",
+          "git_blob_sha1": "be5c9fba74ca5ad1289c5e666ccf97ddc89b2b18",
+          "version": 1,
+          "manifest_git_blob_sha1": "66ca487764a88d3117ff20670a251be489034719",
+          "payloads_sha256": [
+            "ed5fb2711cdf984f29ac4cfe068c09d23320e662d7ead665632957145ddb7cbe"
+          ]
+        }
+      },
+      "split": {
+        "unit": "group_id",
+        "scene_disjoint": true,
+        "rule": "Train only train/*; keep every axis, mark, label and language twin together."
+      },
+      "payloads": [
+        {
+          "path": "candidates/axis-chart-qa-20261230/axis-chart-qa-v1.zip",
+          "sha256": "ed5fb2711cdf984f29ac4cfe068c09d23320e662d7ead665632957145ddb7cbe"
+        }
+      ],
+      "public_not_blind": true,
+      "readiness": "candidate"
     }
   ]
 }
