@@ -1,0 +1,31 @@
+{
+  "license": "CC0-1.0",
+  "archive": "outdoor-scenes-v1.zip",
+  "archive_bytes": 447591,
+  "splits": {
+    "train": {
+      "families": 24,
+      "images": 48,
+      "rows": 288,
+      "reading_pairs": 48,
+      "min_swapped_pixels": 5582,
+      "tasks": {
+        "read_left": 96,
+        "draw_scene": 96,
+        "swap_objects": 96
+      }
+    },
+    "held": {
+      "families": 12,
+      "images": 24,
+      "rows": 144,
+      "reading_pairs": 24,
+      "min_swapped_pixels": 5582,
+      "tasks": {
+        "read_left": 48,
+        "draw_scene": 48,
+        "swap_objects": 48
+      }
+    }
+  }
+}

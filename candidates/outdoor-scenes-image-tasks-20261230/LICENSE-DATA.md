@@ -1,0 +1,1 @@
+Original illustrations, annotations and code in this directory are dedicated under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). The linked photographs retain their original terms.
