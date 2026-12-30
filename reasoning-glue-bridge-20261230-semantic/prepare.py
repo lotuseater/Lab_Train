@@ -54,8 +54,13 @@ def build(seed, size, panel):
             k=1-i if mode=="swap" else i
             yield "\t".join(map(str,[query[i],*labels[k],*labels[1-k]," ".join(doc)]))
 
-if __name__=="__main__":
+def datasets():
     for panel in panels:
-        rows=list(build(7510 if panel=="train" else 7511,1536 if panel=="train" else 128,panel))
+        yield panel, list(build(7510 if panel=="train" else 7511,1536 if panel=="train" else 128,panel))
+        if panel!="train":
+            yield "confirm_"+panel,list(build(7570,128,panel))
+
+if __name__=="__main__":
+    for panel,rows in datasets():
         assert len(rows)==len(set(rows))
         Path(__file__).with_name(panel+".tsv").write_text("\n".join(rows)+"\n")

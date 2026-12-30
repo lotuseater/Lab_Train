@@ -27,6 +27,11 @@ examples. Several are near-synonyms, not universal equivalents.
   Each target must change. Bare removes the report separator.
 
 Run python3 prepare.py and python3 check.py here. The independent
-readback uses the task's lexical conventions to validate all 5376
+readback uses the task's lexical conventions to validate all 7680
 questions and checks the intervention. The lexical list is for data
 construction and evaluation only. Do not pass it to the learner.
+
+After the first experiment, confirm_ panels were added with the same
+templates and vocabulary splits but new documents from seed 7570.
+They are held for a second evaluation. The checker excludes any shared
+document between confirmation and the original files.
