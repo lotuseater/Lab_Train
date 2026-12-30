@@ -1,0 +1,34 @@
+{
+  "license": "CC0-1.0",
+  "archive": "legend-bars-v1.zip",
+  "archive_sha256": "3cf4ce634daa3ddebf46c6c6e44cafc08b854d7e979de2f333b5b03b44f77448",
+  "archive_bytes": 364030,
+  "rows_sha256": {
+    "train/rows.jsonl": "66d17ca489f99d5b5af01ba9d164ba3bd976221096c3ef4cbdd4f6bf06a6b368",
+    "held/rows.jsonl": "daea3a4f1c184ffe037ce65a976cc4383cd1778ff63c013c2b068659ff3a4ad8"
+  },
+  "splits": {
+    "train": {
+      "rows": 384,
+      "images": 120,
+      "families": 24,
+      "pairs": {
+        "mark": 48,
+        "legend": 48,
+        "invariant": 48,
+        "ambiguous": 48
+      }
+    },
+    "held": {
+      "rows": 192,
+      "images": 60,
+      "families": 12,
+      "pairs": {
+        "mark": 24,
+        "legend": 24,
+        "invariant": 24,
+        "ambiguous": 24
+      }
+    }
+  }
+}
