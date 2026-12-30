@@ -104,6 +104,14 @@ def compress(payload):
     return stream.getvalue()
 
 
+def mix(base, extra):
+    if not base.endswith(b"\n") or not extra.endswith(b"\n"):
+        raise ValueError("source must have complete JSONL lines")
+    mixed = (base + extra).splitlines(keepends=True)
+    random.Random(12457).shuffle(mixed)
+    return compress(b"".join(mixed))
+
+
 def write(out):
     out.mkdir(parents=True, exist_ok=True)
     manifest = {"base_train_sha256": PIN, "license": "CC0-1.0", "train_only": True, "files": {}}
@@ -128,11 +136,8 @@ if __name__ == "__main__":
         if hashlib.sha256(payload).hexdigest() != PIN:
             cli.error("base train digest mismatch")
         base = gzip.decompress(payload)
-        assert base.endswith(b"\n")
         for arm in ("plain", "crossed"):
             extra = gzip.decompress((args.out / f"{arm}-train.jsonl.gz").read_bytes())
-            mixed = (base + extra).splitlines(keepends=True)
-            random.Random(12457).shuffle(mixed)
-            result = compress(b"".join(mixed))
+            result = mix(base, extra)
             (args.out / f"{arm}-mix.jsonl.gz").write_bytes(result)
-            print(arm, len(mixed), hashlib.sha256(result).hexdigest())
+            print(arm, (base + extra).count(b"\n"), hashlib.sha256(result).hexdigest())

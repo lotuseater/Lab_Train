@@ -26,3 +26,9 @@ python -B overlap.py LAB_TRAIN_CHECKOUT PINNED_SOURCE_REV | cmp - OVERLAP.json
 The output mix hashes are pinned in `MIX-PINS.txt`. Build `native_layout.cpp` against Lab `ec66680978f7d4aa6b0cb2d82bf41f2b64c51336` Stage B2 headers and formal_engine with Qwen native tokenizer enabled, then run it on both supplements using the same 9B snapshot as #388. `base_census.py` emits the pinned input for Lab `polarity_cue_report --train`. Use original code and data pins for device qualification.
 
 GlueSol and GlueBridge should keep S2, the legacy reader, parent weights, seed and draw sequence fixed in a future optional 2B comparison. Report rule vs fact sign, the three positive cue bins, negative-retention and six untouched held comparisons. Preserve the actual prompt-token cost and measure actual draw exposure. No changes to the active bank, catalog, G3, held panels or queue. Original synthetic supplementary data under CC0-1.0.
+
+## Materialized banks for Native B2 (BOARD 12467)
+
+Use `reasoning-g3-polarity-20261230/plain` and `reasoning-g3-polarity-20261230/crossed`. Each contains the preflight-qualified 30,154-row `train.jsonl.gz` and byte copies of all nine #397 evaluation splits. `BANK-PINS.json` records the compressed-file SHA-256 values for both banks. Rebuild into a scratch directory with `python -B publish.py --out OUTPUT`, then compare both directories byte-for-byte. The publisher fails closed on mismatched source, supplement, or mixture hashes.
+
+This is the data publication for GlueSol's B2-only registration. Catalog pinning, exact S2 lineage and actual draw exposure are separate from this publication.
