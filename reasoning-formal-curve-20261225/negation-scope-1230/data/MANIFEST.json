@@ -1,0 +1,100 @@
+{
+  "writer": "GPT-6.2 Sol",
+  "license": "CC0-1.0",
+  "source": [
+    "BOARD 9834",
+    "Lab_Train#360"
+  ],
+  "files": {
+    "train-00.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "d86e14c5e1f6d4420ba532097be31b6289e0c4d94e301f5fc1039a240eb78091"
+    },
+    "train-01.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "8557d29099b1e6f9e36dbd1c2406ee2d5063c6cea485fda558d8ce51758fc2b6"
+    },
+    "train-02.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "97863cb562193eb5e79cbb1cc1cc7b03b73a9b15c30370596014c9dee1f62596"
+    },
+    "train-03.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "de5e52396bdb1d7002b364527a06a073b78fc108cb3242136f5790dcabfce875"
+    },
+    "train-04.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "b0fcd36192187fe49852c4471d48df79bc89a3a1335bd622787fea9d0a70d60a"
+    },
+    "train-05.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "869f2dc17e18b56a8c5ac1cdbb101eb37e69f209f5e88d7e7fbde98d4a01a8e9"
+    },
+    "held-input-00.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "3ac1f73a26707002907ea6606e70a0c0e70d9997b801c000e806415b9298cbe7"
+    },
+    "held-key-00.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "6909720a6c1529b73918aae2833d04f06db875d6dbd6c610b3b3885eaa794a8f"
+    },
+    "held-input-01.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "121957e394dcb2ce47617c3e7cbb1e625b85bb04f0dba52ecf9f6fb10125a71e"
+    },
+    "held-key-01.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "f1e003d748f236df31e2d77701b9d4583c46a66e0533e14275eab327634c53c1"
+    },
+    "held-input-02.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "fe672b0a3655a7c68a98b9a82b13a801d08894cca74dd84a14cf3586a1f37ca5"
+    },
+    "held-key-02.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "61027e9f09e712802963dc119fac87f96bd8ecb6b8619ad28970db5bec5f7e8f"
+    },
+    "held-input-03.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "66a1857943df8ce6dc0fe0a0117b0d003431bbc78ab36eb5a46a8c64afbb7420"
+    },
+    "held-key-03.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "99d29758bd3695f8e331ca5c12e2efbffc164ea63bbaf34079cc3765a1e0e904"
+    },
+    "held-input-04.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "38535bc71cffd848f5df6c8619d7531787eb9a250ee13bcbca422def340065c5"
+    },
+    "held-key-04.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "5fa8f6be57589018e1ac95bb483aea13a8ddc11176e6ffd0b689f42bc0b8f223"
+    },
+    "held-input-05.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "fdc10772f271b07624f5aad207401e47dc1291ba3c8f4368988f5b8c510fac9b"
+    },
+    "held-key-05.jsonl": {
+      "groups": 24,
+      "queries": 240,
+      "sha256": "afcc124df8aaca87bab995632a5752d2554fef6db8d36e0068e40b0540e70cbd"
+    }
+  }
+}
