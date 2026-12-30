@@ -1,0 +1,256 @@
+barber	12	14	10	21	25	23	the barber uses they . the writer uses he . green team Monica looks brave , say they ; he says Dominic in pink looks bold .
+writer	21	25	23	12	14	10	the barber uses they . the writer uses he . green team Monica looks brave , say they ; he says Dominic in pink looks bold .
+doctor	10	14	12	23	19	21	the doctor uses they . the writer uses she . Isabella in blue looks smart , say they ; sad describes green team Nathan , says she .
+writer	23	19	21	10	14	12	the doctor uses they . the writer uses she . Isabella in blue looks smart , say they ; sad describes green team Nathan , says she .
+doctor	12	14	10	21	23	19	the doctor uses she . the barber uses they . blue team Helena looks calm , says she ; red team Emilia looks smart , say they .
+barber	21	23	19	12	14	10	the doctor uses she . the barber uses they . blue team Helena looks calm , says she ; red team Emilia looks smart , say they .
+singer	12	10	14	23	25	21	the singer uses she . the writer uses he . bold describes Peter in blue , says she ; he says brown team Cassandra looks sad .
+writer	23	25	21	12	10	14	the singer uses she . the writer uses he . bold describes Peter in blue , says she ; he says brown team Cassandra looks sad .
+writer	12	10	14	23	19	21	the singer uses she . the writer uses he . bold describes Frances in brown , says he and eager describes yellow team Emilia , says she .
+singer	23	19	21	12	10	14	the singer uses she . the writer uses he . bold describes Frances in brown , says he and eager describes yellow team Emilia , says she .
+janitor	16	12	14	24	20	22	the janitor uses they . the barber uses he . they say happy describes brown team Katherine ; he says shy describes red team Nathan .
+barber	24	20	22	16	12	14	the janitor uses they . the barber uses he . they say happy describes brown team Katherine ; he says shy describes red team Nathan .
+writer	10	14	12	25	21	23	the farmer uses they . the writer uses he . Olivia in red looks bold , says he ; they say quiet describes white team Frances .
+farmer	25	21	23	10	14	12	the farmer uses they . the writer uses he . Olivia in red looks bold , says he ; they say quiet describes white team Frances .
+janitor	14	16	12	18	22	20	the teacher uses he . the janitor uses they . they say blue team Frances looks eager . Helena in white looks bold , says he .
+teacher	18	22	20	14	16	12	the teacher uses he . the janitor uses they . they say blue team Frances looks eager . Helena in white looks bold , says he .
+teacher	12	14	10	23	19	21	the teacher uses she . the doctor uses they . pink team Alexander looks kind , says she . quiet describes blue team Peter , say they .
+doctor	23	19	21	12	14	10	the teacher uses she . the doctor uses they . pink team Alexander looks kind , says she . quiet describes blue team Peter , say they .
+janitor	14	12	16	22	20	24	the lawyer uses he . the janitor uses they . they say shy describes Jacob in red ; he says proud describes Helena in white .
+lawyer	22	20	24	14	12	16	the lawyer uses he . the janitor uses they . they say shy describes Jacob in red ; he says proud describes Helena in white .
+barber	14	10	12	23	21	25	the barber uses she . the singer uses they . quiet describes blue team Nathan , says she ; they say bold describes Cassandra in green .
+singer	23	21	25	14	10	12	the barber uses she . the singer uses they . quiet describes blue team Nathan , says she ; they say bold describes Cassandra in green .
+teacher	12	10	14	25	21	23	the teacher uses he . the lawyer uses she . brave describes Dominic in white , says he and she says kind describes red team Katherine .
+lawyer	25	21	23	12	10	14	the teacher uses he . the lawyer uses she . brave describes Dominic in white , says he and she says kind describes red team Katherine .
+farmer	14	10	12	19	23	21	the writer uses they . the farmer uses she . proud describes yellow team Nathan , says she ; Olivia in red looks bold , say they .
+writer	19	23	21	14	10	12	the writer uses they . the farmer uses she . proud describes yellow team Nathan , says she ; Olivia in red looks bold , say they .
+doctor	12	14	10	23	19	21	the doctor uses they . the writer uses she . red team Olivia looks shy , say they . calm describes purple team Nathan , says she .
+writer	23	19	21	12	14	10	the doctor uses they . the writer uses she . red team Olivia looks shy , say they . calm describes purple team Nathan , says she .
+teacher	14	10	12	23	21	25	the barber uses they . the teacher uses she . kind describes brown team Monica , says she and they say quiet describes Peter in red .
+barber	23	21	25	14	10	12	the barber uses they . the teacher uses she . kind describes brown team Monica , says she and they say quiet describes Peter in red .
+janitor	12	10	14	23	21	25	the singer uses she . the janitor uses they . calm describes Emilia in yellow , say they . she says quiet describes Nathan in purple .
+singer	23	21	25	12	10	14	the singer uses she . the janitor uses they . calm describes Emilia in yellow , say they . she says quiet describes Nathan in purple .
+farmer	12	16	14	20	22	18	the barber uses they . the farmer uses she . she says Gabriel in blue looks happy and white team Helena looks proud , say they .
+barber	20	22	18	12	16	14	the barber uses they . the farmer uses she . she says Gabriel in blue looks happy and white team Helena looks proud , say they .
+singer	12	16	14	20	18	22	the farmer uses she . the singer uses they . they say Nathan in green looks tired ; quiet describes Lucia in pink , says she .
+farmer	20	18	22	12	16	14	the farmer uses she . the singer uses they . they say Nathan in green looks tired ; quiet describes Lucia in pink , says she .
+teacher	12	10	14	19	23	21	the singer uses he . the teacher uses she . brave describes Lucia in red , says she ; Peter in purple looks smart , says he .
+singer	19	23	21	12	10	14	the singer uses he . the teacher uses she . brave describes Lucia in red , says she ; Peter in purple looks smart , says he .
+doctor	14	16	12	22	18	20	the doctor uses she . the writer uses they . she says yellow team Peter looks eager ; tired describes red team Lucia , say they .
+writer	22	18	20	14	16	12	the doctor uses she . the writer uses they . she says yellow team Peter looks eager ; tired describes red team Lucia , say they .
+farmer	12	14	10	21	23	19	the farmer uses she . the writer uses he . blue team Jacob looks kind , says she ; white team Helena looks bold , says he .
+writer	21	23	19	12	14	10	the farmer uses she . the writer uses he . blue team Jacob looks kind , says she ; white team Helena looks bold , says he .
+janitor	12	14	10	23	19	21	the doctor uses they . the janitor uses he . green team Frances looks sad , says he . bold describes blue team Olivia , say they .
+doctor	23	19	21	12	14	10	the doctor uses they . the janitor uses he . green team Frances looks sad , says he . bold describes blue team Olivia , say they .
+teacher	10	14	12	23	25	21	the teacher uses she . the doctor uses he . Cassandra in pink looks brave , says she ; he says green team Dominic looks happy .
+doctor	23	25	21	10	14	12	the teacher uses she . the doctor uses he . Cassandra in pink looks brave , says she ; he says green team Dominic looks happy .
+lawyer	12	16	14	20	22	18	the teacher uses they . the lawyer uses she . she says Katherine in pink looks proud and white team Alexander looks bold , say they .
+teacher	20	22	18	12	16	14	the teacher uses they . the lawyer uses she . she says Katherine in pink looks proud and white team Alexander looks bold , say they .
+writer	12	10	14	19	23	21	the writer uses they . the janitor uses he . smart describes Helena in yellow , say they ; Gabriel in brown looks happy , says he .
+janitor	19	23	21	12	10	14	the writer uses they . the janitor uses he . smart describes Helena in yellow , say they ; Gabriel in brown looks happy , says he .
+singer	16	12	14	20	22	18	the barber uses he . the singer uses they . they say sad describes green team Katherine . red team Monica looks kind , says he .
+barber	20	22	18	16	12	14	the barber uses he . the singer uses they . they say sad describes green team Katherine . red team Monica looks kind , says he .
+farmer	12	16	14	24	20	22	the farmer uses they . the lawyer uses he . they say Olivia in blue looks brave . he says tired describes yellow team Lucia .
+lawyer	24	20	22	12	16	14	the farmer uses they . the lawyer uses he . they say Olivia in blue looks brave . he says tired describes yellow team Lucia .
+doctor	10	14	12	19	23	21	the doctor uses they . the singer uses he . Lucia in blue looks tired , say they . Dominic in brown looks calm , says he .
+singer	19	23	21	10	14	12	the doctor uses they . the singer uses he . Lucia in blue looks tired , say they . Dominic in brown looks calm , says he .
+doctor	12	16	14	22	18	20	the janitor uses she . the doctor uses he . he says Frances in red looks calm and proud describes pink team Dominic , says she .
+janitor	22	18	20	12	16	14	the janitor uses she . the doctor uses he . he says Frances in red looks calm and proud describes pink team Dominic , says she .
+singer	14	10	12	23	21	25	the lawyer uses they . the singer uses he . proud describes green team Jacob , says he ; they say brave describes Nathan in brown .
+lawyer	23	21	25	14	10	12	the lawyer uses they . the singer uses he . proud describes green team Jacob , says he ; they say brave describes Nathan in brown .
+barber	14	16	12	20	18	22	the lawyer uses he . the barber uses she . she says red team Katherine looks quiet . sad describes Cassandra in blue , says he .
+lawyer	20	18	22	14	16	12	the lawyer uses he . the barber uses she . she says red team Katherine looks quiet . sad describes Cassandra in blue , says he .
+janitor	16	12	14	22	18	20	the janitor uses he . the teacher uses they . he says calm describes purple team Emilia ; eager describes brown team Helena , say they .
+teacher	22	18	20	16	12	14	the janitor uses he . the teacher uses they . he says calm describes purple team Emilia ; eager describes brown team Helena , say they .
+barber	14	16	12	22	20	24	the barber uses she . the writer uses they . she says yellow team Cassandra looks tired and they say eager describes Gabriel in green .
+writer	22	20	24	14	16	12	the barber uses she . the writer uses they . she says yellow team Cassandra looks tired and they say eager describes Gabriel in green .
+barber	14	10	12	25	21	23	the barber uses she . the janitor uses he . calm describes brown team Helena , says she and he says proud describes blue team Olivia .
+janitor	25	21	23	14	10	12	the barber uses she . the janitor uses he . calm describes brown team Helena , says she and he says proud describes blue team Olivia .
+writer	12	10	14	21	23	19	the writer uses they . the farmer uses he . proud describes Helena in purple , say they and blue team Nathan looks brave , says he .
+farmer	21	23	19	12	10	14	the writer uses they . the farmer uses he . proud describes Helena in purple , say they and blue team Nathan looks brave , says he .
+writer	16	12	14	20	24	22	the writer uses he . the barber uses they . he says proud describes white team Frances ; they say Katherine in green looks smart .
+barber	20	24	22	16	12	14	the writer uses he . the barber uses they . he says proud describes white team Frances ; they say Katherine in green looks smart .
+teacher	12	16	14	20	22	18	the writer uses they . the teacher uses she . she says Nathan in white looks bold . blue team Gabriel looks kind , say they .
+writer	20	22	18	12	16	14	the writer uses they . the teacher uses she . she says Nathan in white looks bold . blue team Gabriel looks kind , say they .
+farmer	10	14	12	23	19	21	the farmer uses she . the doctor uses they . Frances in green looks sad , says she . kind describes red team Gabriel , say they .
+doctor	23	19	21	10	14	12	the farmer uses she . the doctor uses they . Frances in green looks sad , says she . kind describes red team Gabriel , say they .
+janitor	14	10	12	25	21	23	the barber uses she . the janitor uses they . quiet describes red team Cassandra , say they . she says happy describes blue team Peter .
+barber	25	21	23	14	10	12	the barber uses she . the janitor uses they . quiet describes red team Cassandra , say they . she says happy describes blue team Peter .
+teacher	14	16	12	20	24	22	the teacher uses they . the lawyer uses she . they say purple team Olivia looks bold ; she says Isabella in white looks eager .
+lawyer	20	24	22	14	16	12	the teacher uses they . the lawyer uses she . they say purple team Olivia looks bold ; she says Isabella in white looks eager .
+farmer	12	14	10	19	23	21	the singer uses she . the farmer uses he . green team Gabriel looks quiet , says he . Olivia in brown looks happy , says she .
+singer	19	23	21	12	14	10	the singer uses she . the farmer uses he . green team Gabriel looks quiet , says he . Olivia in brown looks happy , says she .
+farmer	14	16	12	20	22	18	the farmer uses she . the janitor uses he . she says pink team Alexander looks kind and white team Frances looks happy , says he .
+janitor	20	22	18	14	16	12	the farmer uses she . the janitor uses he . she says pink team Alexander looks kind and white team Frances looks happy , says he .
+barber	10	14	12	19	23	21	the barber uses he . the doctor uses they . Nathan in blue looks sad , says he . Cassandra in white looks kind , say they .
+doctor	19	23	21	10	14	12	the barber uses he . the doctor uses they . Nathan in blue looks sad , says he . Cassandra in white looks kind , say they .
+lawyer	14	12	16	22	20	24	the lawyer uses they . the farmer uses he . they say tired describes Isabella in red and he says smart describes Frances in brown .
+farmer	22	20	24	14	12	16	the lawyer uses they . the farmer uses he . they say tired describes Isabella in red and he says smart describes Frances in brown .
+farmer	14	10	12	23	25	21	the farmer uses he . the teacher uses they . eager describes blue team Dominic , says he ; they say yellow team Monica looks shy .
+teacher	23	25	21	14	10	12	the farmer uses he . the teacher uses they . eager describes blue team Dominic , says he ; they say yellow team Monica looks shy .
+farmer	10	14	12	23	25	21	the janitor uses they . the farmer uses he . Cassandra in green looks kind , says he and they say white team Gabriel looks calm .
+janitor	23	25	21	10	14	12	the janitor uses they . the farmer uses he . Cassandra in green looks kind , says he and they say white team Gabriel looks calm .
+lawyer	14	12	16	22	24	20	the teacher uses he . the lawyer uses they . they say smart describes Alexander in brown . he says green team Dominic looks quiet .
+teacher	22	24	20	14	12	16	the teacher uses he . the lawyer uses they . they say smart describes Alexander in brown . he says green team Dominic looks quiet .
+janitor	14	10	12	19	23	21	the farmer uses he . the janitor uses she . eager describes white team Gabriel , says she . Frances in red looks proud , says he .
+farmer	19	23	21	14	10	12	the farmer uses he . the janitor uses she . eager describes white team Gabriel , says she . Frances in red looks proud , says he .
+barber	12	10	14	19	23	21	the doctor uses he . the barber uses she . eager describes Lucia in pink , says she and Helena in brown looks smart , says he .
+doctor	19	23	21	12	10	14	the doctor uses he . the barber uses she . eager describes Lucia in pink , says she and Helena in brown looks smart , says he .
+janitor	10	14	12	21	25	23	the janitor uses they . the writer uses she . Katherine in purple looks happy , say they and she says Olivia in blue looks smart .
+writer	21	25	23	10	14	12	the janitor uses they . the writer uses she . Katherine in purple looks happy , say they and she says Olivia in blue looks smart .
+doctor	12	14	10	23	19	21	the doctor uses they . the janitor uses he . pink team Peter looks kind , say they ; smart describes red team Monica , says he .
+janitor	23	19	21	12	14	10	the doctor uses they . the janitor uses he . pink team Peter looks kind , say they ; smart describes red team Monica , says he .
+singer	16	12	14	22	24	20	the singer uses she . the barber uses they . she says calm describes blue team Emilia . they say pink team Peter looks eager .
+barber	22	24	20	16	12	14	the singer uses she . the barber uses they . she says calm describes blue team Emilia . they say pink team Peter looks eager .
+lawyer	12	14	10	21	23	19	the lawyer uses he . the teacher uses they . white team Lucia looks kind , says he . yellow team Isabella looks proud , say they .
+teacher	21	23	19	12	14	10	the lawyer uses he . the teacher uses they . white team Lucia looks kind , says he . yellow team Isabella looks proud , say they .
+writer	12	10	14	23	21	25	the writer uses he . the barber uses she . quiet describes Katherine in purple , says he and she says proud describes Isabella in brown .
+barber	23	21	25	12	10	14	the writer uses he . the barber uses she . quiet describes Katherine in purple , says he and she says proud describes Isabella in brown .
+singer	14	16	12	20	24	22	the farmer uses she . the singer uses he . he says brown team Beatrice looks bold . she says Nathan in purple looks eager .
+farmer	20	24	22	14	16	12	the farmer uses she . the singer uses he . he says brown team Beatrice looks bold . she says Nathan in purple looks eager .
+janitor	14	10	12	21	19	23	the janitor uses he . the singer uses she . bold describes purple team Helena , says he . happy describes Lucia in pink , says she .
+singer	21	19	23	14	10	12	the janitor uses he . the singer uses she . bold describes purple team Helena , says he . happy describes Lucia in pink , says she .
+writer	12	14	10	23	19	21	the janitor uses she . the writer uses he . blue team Katherine looks calm , says he . happy describes green team Emilia , says she .
+janitor	23	19	21	12	14	10	the janitor uses she . the writer uses he . blue team Katherine looks calm , says he . happy describes green team Emilia , says she .
+doctor	12	16	14	20	18	22	the doctor uses she . the farmer uses he . she says Jacob in purple looks sad ; smart describes Peter in pink , says he .
+farmer	20	18	22	12	16	14	the doctor uses she . the farmer uses he . she says Jacob in purple looks sad ; smart describes Peter in pink , says he .
+writer	14	10	12	21	23	19	the janitor uses he . the writer uses they . happy describes brown team Isabella , say they ; purple team Lucia looks brave , says he .
+janitor	21	23	19	14	10	12	the janitor uses he . the writer uses they . happy describes brown team Isabella , say they ; purple team Lucia looks brave , says he .
+doctor	14	10	12	25	21	23	the lawyer uses she . the doctor uses they . sad describes purple team Beatrice , say they and she says kind describes red team Gabriel .
+lawyer	25	21	23	14	10	12	the lawyer uses she . the doctor uses they . sad describes purple team Beatrice , say they and she says kind describes red team Gabriel .
+farmer	10	14	12	19	23	21	the singer uses she . the farmer uses he . Alexander in brown looks proud , says he ; Frances in blue looks eager , says she .
+singer	19	23	21	10	14	12	the singer uses she . the farmer uses he . Alexander in brown looks proud , says he ; Frances in blue looks eager , says she .
+farmer	10	14	12	23	19	21	the farmer uses they . the doctor uses he . Gabriel in red looks quiet , say they ; calm describes pink team Alexander , says he .
+doctor	23	19	21	10	14	12	the farmer uses they . the doctor uses he . Gabriel in red looks quiet , say they ; calm describes pink team Alexander , says he .
+singer	10	14	12	19	23	21	the farmer uses they . the singer uses he . Gabriel in brown looks smart , says he ; Lucia in yellow looks brave , say they .
+farmer	19	23	21	10	14	12	the farmer uses they . the singer uses he . Gabriel in brown looks smart , says he ; Lucia in yellow looks brave , say they .
+farmer	12	10	14	23	21	25	the singer uses he . the farmer uses they . tired describes Peter in white , say they ; he says shy describes Alexander in yellow .
+singer	23	21	25	12	10	14	the singer uses he . the farmer uses they . tired describes Peter in white , say they ; he says shy describes Alexander in yellow .
+doctor	12	14	10	19	23	21	the janitor uses she . the doctor uses he . yellow team Lucia looks brave , says he ; Alexander in red looks bold , says she .
+janitor	19	23	21	12	14	10	the janitor uses she . the doctor uses he . yellow team Lucia looks brave , says he ; Alexander in red looks bold , says she .
+farmer	12	16	14	20	22	18	the singer uses he . the farmer uses they . they say Katherine in brown looks shy and green team Lucia looks tired , says he .
+singer	20	22	18	12	16	14	the singer uses he . the farmer uses they . they say Katherine in brown looks shy and green team Lucia looks tired , says he .
+doctor	12	14	10	21	23	19	the teacher uses he . the doctor uses they . white team Isabella looks bold , say they ; pink team Dominic looks proud , says he .
+teacher	21	23	19	12	14	10	the teacher uses he . the doctor uses they . white team Isabella looks bold , say they ; pink team Dominic looks proud , says he .
+janitor	14	16	12	22	18	20	the barber uses he . the janitor uses she . she says purple team Frances looks proud and brave describes white team Lucia , says he .
+barber	22	18	20	14	16	12	the barber uses he . the janitor uses she . she says purple team Frances looks proud and brave describes white team Lucia , says he .
+janitor	14	10	12	21	23	19	the lawyer uses she . the janitor uses they . bold describes pink team Cassandra , say they ; red team Olivia looks calm , says she .
+lawyer	21	23	19	14	10	12	the lawyer uses she . the janitor uses they . bold describes pink team Cassandra , say they ; red team Olivia looks calm , says she .
+doctor	12	10	14	21	25	23	the doctor uses they . the teacher uses he . calm describes Helena in red , say they and he says Monica in pink looks kind .
+teacher	21	25	23	12	10	14	the doctor uses they . the teacher uses he . calm describes Helena in red , say they and he says Monica in pink looks kind .
+writer	10	14	12	25	21	23	the farmer uses they . the writer uses she . Beatrice in pink looks calm , says she . they say brave describes green team Helena .
+farmer	25	21	23	10	14	12	the farmer uses they . the writer uses she . Beatrice in pink looks calm , says she . they say brave describes green team Helena .
+barber	14	10	12	23	21	25	the farmer uses she . the barber uses he . shy describes white team Monica , says he ; she says sad describes Beatrice in yellow .
+farmer	23	21	25	14	10	12	the farmer uses she . the barber uses he . shy describes white team Monica , says he ; she says sad describes Beatrice in yellow .
+writer	12	10	14	21	19	23	the lawyer uses they . the writer uses she . shy describes Cassandra in blue , says she and smart describes Katherine in brown , say they .
+lawyer	21	19	23	12	10	14	the lawyer uses they . the writer uses she . shy describes Cassandra in blue , says she and smart describes Katherine in brown , say they .
+barber	12	14	10	19	23	21	the barber uses he . the writer uses they . blue team Lucia looks calm , says he ; Katherine in green looks quiet , say they .
+writer	19	23	21	12	14	10	the barber uses he . the writer uses they . blue team Lucia looks calm , says he ; Katherine in green looks quiet , say they .
+writer	14	12	16	18	22	20	the farmer uses they . the writer uses he . he says smart describes Katherine in yellow . Alexander in brown looks shy , say they .
+farmer	18	22	20	14	12	16	the farmer uses they . the writer uses he . he says smart describes Katherine in yellow . Alexander in brown looks shy , say they .
+teacher	14	16	12	22	24	20	the doctor uses he . the teacher uses they . they say yellow team Peter looks shy and he says green team Gabriel looks happy .
+doctor	22	24	20	14	16	12	the doctor uses he . the teacher uses they . they say yellow team Peter looks shy and he says green team Gabriel looks happy .
+lawyer	14	12	16	22	18	20	the lawyer uses she . the janitor uses he . she says brave describes Katherine in green and tired describes brown team Monica , says he .
+janitor	22	18	20	14	12	16	the lawyer uses she . the janitor uses he . she says brave describes Katherine in green and tired describes brown team Monica , says he .
+janitor	14	10	12	23	19	21	the teacher uses he . the janitor uses they . proud describes yellow team Nathan , say they and tired describes white team Emilia , says he .
+teacher	23	19	21	14	10	12	the teacher uses he . the janitor uses they . proud describes yellow team Nathan , say they and tired describes white team Emilia , says he .
+janitor	10	14	12	21	25	23	the janitor uses he . the teacher uses she . Peter in white looks quiet , says he ; she says Dominic in blue looks bold .
+teacher	21	25	23	10	14	12	the janitor uses he . the teacher uses she . Peter in white looks quiet , says he ; she says Dominic in blue looks bold .
+writer	14	16	12	22	18	20	the writer uses he . the barber uses she . he says brown team Peter looks shy . tired describes yellow team Jacob , says she .
+barber	22	18	20	14	16	12	the writer uses he . the barber uses she . he says brown team Peter looks shy . tired describes yellow team Jacob , says she .
+barber	10	14	12	23	19	21	the doctor uses she . the barber uses they . Monica in green looks tired , say they ; brave describes blue team Nathan , says she .
+doctor	23	19	21	10	14	12	the doctor uses she . the barber uses they . Monica in green looks tired , say they ; brave describes blue team Nathan , says she .
+teacher	12	10	14	23	25	21	the teacher uses he . the writer uses they . kind describes Peter in red , says he and they say white team Cassandra looks smart .
+writer	23	25	21	12	10	14	the teacher uses he . the writer uses they . kind describes Peter in red , says he and they say white team Cassandra looks smart .
+lawyer	12	16	14	18	22	20	the lawyer uses she . the doctor uses he . she says Jacob in brown looks quiet . Gabriel in blue looks proud , says he .
+doctor	18	22	20	12	16	14	the lawyer uses she . the doctor uses he . she says Jacob in brown looks quiet . Gabriel in blue looks proud , says he .
+janitor	14	16	12	20	18	22	the janitor uses she . the writer uses they . she says purple team Monica looks proud . calm describes Emilia in brown , say they .
+writer	20	18	22	14	16	12	the janitor uses she . the writer uses they . she says purple team Monica looks proud . calm describes Emilia in brown , say they .
+writer	12	10	14	21	19	23	the barber uses he . the writer uses she . eager describes Peter in pink , says she ; kind describes Katherine in white , says he .
+barber	21	19	23	12	10	14	the barber uses he . the writer uses she . eager describes Peter in pink , says she ; kind describes Katherine in white , says he .
+writer	16	12	14	22	20	24	the doctor uses he . the writer uses she . she says happy describes purple team Monica ; he says tired describes Jacob in red .
+doctor	22	20	24	16	12	14	the doctor uses he . the writer uses she . she says happy describes purple team Monica ; he says tired describes Jacob in red .
+singer	14	16	12	22	24	20	the singer uses she . the barber uses they . she says red team Monica looks calm and they say green team Katherine looks bold .
+barber	22	24	20	14	16	12	the singer uses she . the barber uses they . she says red team Monica looks calm and they say green team Katherine looks bold .
+farmer	14	10	12	23	25	21	the farmer uses he . the doctor uses they . calm describes green team Peter , says he and they say yellow team Frances looks brave .
+doctor	23	25	21	14	10	12	the farmer uses he . the doctor uses they . calm describes green team Peter , says he and they say yellow team Frances looks brave .
+writer	14	12	16	18	22	20	the writer uses he . the farmer uses they . he says brave describes Beatrice in green ; Gabriel in brown looks calm , say they .
+farmer	18	22	20	14	12	16	the writer uses he . the farmer uses they . he says brave describes Beatrice in green ; Gabriel in brown looks calm , say they .
+janitor	12	14	10	23	19	21	the janitor uses he . the barber uses they . blue team Lucia looks eager , says he . calm describes white team Nathan , say they .
+barber	23	19	21	12	14	10	the janitor uses he . the barber uses they . blue team Lucia looks eager , says he . calm describes white team Nathan , say they .
+singer	12	10	14	21	23	19	the singer uses she . the janitor uses he . quiet describes Lucia in pink , says she . purple team Dominic looks sad , says he .
+janitor	21	23	19	12	10	14	the singer uses she . the janitor uses he . quiet describes Lucia in pink , says she . purple team Dominic looks sad , says he .
+barber	12	16	14	20	18	22	the barber uses she . the doctor uses they . she says Cassandra in red looks tired ; proud describes Beatrice in yellow , say they .
+doctor	20	18	22	12	16	14	the barber uses she . the doctor uses they . she says Cassandra in red looks tired ; proud describes Beatrice in yellow , say they .
+teacher	14	16	12	20	22	18	the teacher uses he . the singer uses she . he says white team Frances looks bold . green team Nathan looks kind , says she .
+singer	20	22	18	14	16	12	the teacher uses he . the singer uses she . he says white team Frances looks bold . green team Nathan looks kind , says she .
+teacher	16	12	14	20	24	22	the teacher uses they . the singer uses she . they say quiet describes blue team Peter . she says Cassandra in yellow looks tired .
+singer	20	24	22	16	12	14	the teacher uses they . the singer uses she . they say quiet describes blue team Peter . she says Cassandra in yellow looks tired .
+singer	14	16	12	22	18	20	the singer uses he . the lawyer uses she . he says green team Nathan looks tired and shy describes yellow team Olivia , says she .
+lawyer	22	18	20	14	16	12	the singer uses he . the lawyer uses she . he says green team Nathan looks tired and shy describes yellow team Olivia , says she .
+doctor	14	10	12	23	21	25	the barber uses he . the doctor uses they . bold describes pink team Helena , say they ; he says tired describes Frances in white .
+barber	23	21	25	14	10	12	the barber uses he . the doctor uses they . bold describes pink team Helena , say they ; he says tired describes Frances in white .
+singer	16	12	14	20	18	22	the lawyer uses he . the singer uses they . they say quiet describes white team Monica . calm describes Lucia in red , says he .
+lawyer	20	18	22	16	12	14	the lawyer uses he . the singer uses they . they say quiet describes white team Monica . calm describes Lucia in red , says he .
+barber	12	16	14	22	20	24	the barber uses he . the janitor uses she . he says Jacob in purple looks kind ; she says quiet describes Olivia in yellow .
+janitor	22	20	24	12	16	14	the barber uses he . the janitor uses she . he says Jacob in purple looks kind ; she says quiet describes Olivia in yellow .
+lawyer	14	10	12	21	23	19	the lawyer uses they . the teacher uses she . shy describes brown team Gabriel , say they . white team Isabella looks calm , says she .
+teacher	21	23	19	14	10	12	the lawyer uses they . the teacher uses she . shy describes brown team Gabriel , say they . white team Isabella looks calm , says she .
+singer	12	10	14	23	19	21	the singer uses they . the farmer uses she . proud describes Alexander in white , say they and quiet describes green team Cassandra , says she .
+farmer	23	19	21	12	10	14	the singer uses they . the farmer uses she . proud describes Alexander in white , say they and quiet describes green team Cassandra , says she .
+singer	12	16	14	22	18	20	the singer uses he . the writer uses she . he says Frances in brown looks brave ; quiet describes pink team Gabriel , says she .
+writer	22	18	20	12	16	14	the singer uses he . the writer uses she . he says Frances in brown looks brave ; quiet describes pink team Gabriel , says she .
+doctor	12	10	14	21	25	23	the writer uses they . the doctor uses she . tired describes Monica in yellow , says she . they say Frances in green looks happy .
+writer	21	25	23	12	10	14	the writer uses they . the doctor uses she . tired describes Monica in yellow , says she . they say Frances in green looks happy .
+writer	14	10	12	23	19	21	the writer uses he . the farmer uses they . quiet describes brown team Jacob , says he . smart describes pink team Isabella , say they .
+farmer	23	19	21	14	10	12	the writer uses he . the farmer uses they . quiet describes brown team Jacob , says he . smart describes pink team Isabella , say they .
+janitor	14	10	12	23	21	25	the teacher uses she . the janitor uses they . quiet describes blue team Jacob , say they . she says eager describes Beatrice in red .
+teacher	23	21	25	14	10	12	the teacher uses she . the janitor uses they . quiet describes blue team Jacob , say they . she says eager describes Beatrice in red .
+writer	16	12	14	20	22	18	the barber uses she . the writer uses he . he says proud describes brown team Isabella . yellow team Jacob looks shy , says she .
+barber	20	22	18	16	12	14	the barber uses she . the writer uses he . he says proud describes brown team Isabella . yellow team Jacob looks shy , says she .
+singer	10	14	12	21	19	23	the barber uses they . the singer uses she . Frances in red looks calm , says she and happy describes Nathan in white , say they .
+barber	21	19	23	10	14	12	the barber uses they . the singer uses she . Frances in red looks calm , says she and happy describes Nathan in white , say they .
+lawyer	16	12	14	24	20	22	the janitor uses they . the lawyer uses she . she says tired describes brown team Nathan ; they say quiet describes blue team Lucia .
+janitor	24	20	22	16	12	14	the janitor uses they . the lawyer uses she . she says tired describes brown team Nathan ; they say quiet describes blue team Lucia .
+janitor	14	10	12	21	19	23	the doctor uses she . the janitor uses they . brave describes red team Dominic , say they and eager describes Olivia in yellow , says she .
+doctor	21	19	23	14	10	12	the doctor uses she . the janitor uses they . brave describes red team Dominic , say they and eager describes Olivia in yellow , says she .
+doctor	10	14	12	25	21	23	the farmer uses they . the doctor uses she . Lucia in purple looks kind , says she and they say eager describes white team Peter .
+farmer	25	21	23	10	14	12	the farmer uses they . the doctor uses she . Lucia in purple looks kind , says she and they say eager describes white team Peter .
+barber	10	14	12	23	19	21	the janitor uses she . the barber uses he . Monica in yellow looks tired , says he . eager describes blue team Lucia , says she .
+janitor	23	19	21	10	14	12	the janitor uses she . the barber uses he . Monica in yellow looks tired , says he . eager describes blue team Lucia , says she .
+janitor	14	16	12	22	24	20	the janitor uses he . the doctor uses she . he says white team Emilia looks shy and she says green team Lucia looks sad .
+doctor	22	24	20	14	16	12	the janitor uses he . the doctor uses she . he says white team Emilia looks shy and she says green team Lucia looks sad .
+janitor	12	16	14	24	20	22	the lawyer uses they . the janitor uses she . she says Frances in blue looks sad ; they say bold describes brown team Katherine .
+lawyer	24	20	22	12	16	14	the lawyer uses they . the janitor uses she . she says Frances in blue looks sad ; they say bold describes brown team Katherine .
+janitor	16	12	14	20	18	22	the doctor uses they . the janitor uses he . he says bold describes pink team Isabella and shy describes Monica in white , say they .
+doctor	20	18	22	16	12	14	the doctor uses they . the janitor uses he . he says bold describes pink team Isabella and shy describes Monica in white , say they .
+teacher	14	10	12	23	19	21	the writer uses they . the teacher uses she . quiet describes white team Gabriel , says she and smart describes brown team Helena , say they .
+writer	23	19	21	14	10	12	the writer uses they . the teacher uses she . quiet describes white team Gabriel , says she and smart describes brown team Helena , say they .
+teacher	14	16	12	22	24	20	the teacher uses he . the janitor uses she . he says white team Olivia looks brave and she says yellow team Emilia looks eager .
+janitor	22	24	20	14	16	12	the teacher uses he . the janitor uses she . he says white team Olivia looks brave and she says yellow team Emilia looks eager .
+lawyer	10	14	12	21	19	23	the lawyer uses they . the writer uses he . Dominic in red looks shy , say they ; proud describes Olivia in pink , says he .
+writer	21	19	23	10	14	12	the lawyer uses they . the writer uses he . Dominic in red looks shy , say they ; proud describes Olivia in pink , says he .
+farmer	14	16	12	22	24	20	the farmer uses they . the writer uses he . they say yellow team Lucia looks calm ; he says purple team Nathan looks brave .
+writer	22	24	20	14	16	12	the farmer uses they . the writer uses he . they say yellow team Lucia looks calm ; he says purple team Nathan looks brave .
+farmer	12	16	14	22	18	20	the farmer uses they . the teacher uses he . they say Helena in yellow looks quiet . brave describes blue team Jacob , says he .
+teacher	22	18	20	12	16	14	the farmer uses they . the teacher uses he . they say Helena in yellow looks quiet . brave describes blue team Jacob , says he .
+teacher	14	12	16	22	24	20	the janitor uses she . the teacher uses they . they say smart describes Peter in yellow ; she says green team Lucia looks brave .
+janitor	22	24	20	14	12	16	the janitor uses she . the teacher uses they . they say smart describes Peter in yellow ; she says green team Lucia looks brave .
+teacher	10	14	12	23	25	21	the writer uses he . the teacher uses she . Isabella in yellow looks quiet , says she . he says brown team Jacob looks smart .
+writer	23	25	21	10	14	12	the writer uses he . the teacher uses she . Isabella in yellow looks quiet , says she . he says brown team Jacob looks smart .
+barber	12	16	14	20	18	22	the barber uses they . the lawyer uses he . they say Olivia in green looks calm and quiet describes Emilia in brown , says he .
+lawyer	20	18	22	12	16	14	the barber uses they . the lawyer uses he . they say Olivia in green looks calm and quiet describes Emilia in brown , says he .
+doctor	14	10	12	23	19	21	the janitor uses she . the doctor uses they . smart describes blue team Gabriel , say they ; bold describes green team Katherine , says she .
+janitor	23	19	21	14	10	12	the janitor uses she . the doctor uses they . smart describes blue team Gabriel , say they ; bold describes green team Katherine , says she .
+teacher	16	12	14	22	20	24	the lawyer uses they . the teacher uses he . he says shy describes green team Frances and they say tired describes Jacob in brown .
+lawyer	22	20	24	16	12	14	the lawyer uses they . the teacher uses he . he says shy describes green team Frances and they say tired describes Jacob in brown .
+janitor	14	10	12	19	23	21	the janitor uses they . the barber uses he . quiet describes white team Katherine , say they ; Nathan in blue looks happy , says he .
+barber	19	23	21	14	10	12	the janitor uses they . the barber uses he . quiet describes white team Katherine , say they ; Nathan in blue looks happy , says he .
+teacher	14	10	12	21	19	23	the farmer uses they . the teacher uses he . bold describes brown team Gabriel , says he ; calm describes Frances in white , say they .
+farmer	21	19	23	14	10	12	the farmer uses they . the teacher uses he . bold describes brown team Gabriel , says he ; calm describes Frances in white , say they .
+janitor	16	12	14	24	20	22	the teacher uses she . the janitor uses they . they say kind describes white team Isabella . she says eager describes yellow team Alexander .
+teacher	24	20	22	16	12	14	the teacher uses she . the janitor uses they . they say kind describes white team Isabella . she says eager describes yellow team Alexander .
+lawyer	14	12	16	24	20	22	the lawyer uses she . the barber uses he . she says sad describes Peter in white and he says proud describes green team Frances .
+barber	24	20	22	14	12	16	the lawyer uses she . the barber uses he . she says sad describes Peter in white and he says proud describes green team Frances .
+writer	12	10	14	23	21	25	the teacher uses she . the writer uses they . brave describes Emilia in green , say they . she says quiet describes Cassandra in brown .
+teacher	23	21	25	12	10	14	the teacher uses she . the writer uses they . brave describes Emilia in green , say they . she says quiet describes Cassandra in brown .
