@@ -1,0 +1,20 @@
+{
+  "held": {
+    "pairs_by_task": {
+      "lookup": 24,
+      "total": 24
+    },
+    "verified_pngs": 24,
+    "verified_rows": 96,
+    "worlds": 12
+  },
+  "train": {
+    "pairs_by_task": {
+      "lookup": 64,
+      "total": 64
+    },
+    "verified_pngs": 64,
+    "verified_rows": 256,
+    "worlds": 32
+  }
+}
