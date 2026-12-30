@@ -38,3 +38,18 @@ python -B reasoning-causal-state-prefix-20261230/score_rim_twins.py OUTPUT_PREFI
 ```
 
 This scorer also takes `.foil.tsv`. It verifies the donor is the reciprocal edit/base row at the same world, language, domain and sentence; checks the intervention class against the held gold and edit/reset indices; and rejects missing or duplicate auxiliary scores. Reported counts include directed donor following, reciprocal both-directions following, recipient damage, and sham and identical-prefix checks. The clean-pair denominator requires both original unswapped rows to be correct. Unpaired caps are reported separately. These are matched **prefix** intervention counts, with both language and size strata independent. Use the normal trajectory scorer above for strict correctness across every prefix of a world.
+
+### RiM question-readout base/edit pairs
+
+Use this with the existing `--prefix-pack` held runs from #5724. Supply the original pack and the same `--tests` cap used by the run.
+
+```sh
+python -B reasoning-causal-state-prefix-20261230/score_rim_questions.py RESULT.json --pack state --tests 32 --steps-long
+python -B reasoning-causal-state-prefix-20261230/score_rim_questions.py rim.rows.tsv --pack counts --tests 32
+```
+
+The scorer verifies the pack checksums and reproduces native row numbering from writer order, query order and the per-split cap. It requires complete arm coverage with matching row numbers and split names. Use the original output and checkout, since legacy score TSVs carry no question IDs to validate rows reordered inside a split. Keep the two packs separate.
+
+Pairs share the same base world, language, exact question text and question position. Each arm is correct on a pair only if both the base and edit have native `result_exact=1`. Reports separate changed and equal gold answers, language, and domain and condition. They include loop minus direct and a percentile bootstrap interval that resamples base worlds, retaining all questions, variants and languages of each sampled world. The interval is omitted for a single world. With the registered cap of 32, state has 192 pairs from 48 worlds (90 changed, 102 equal) and counts has 32 changed pairs from 8 worlds. An odd cap can leave unpaired rows, which are counted explicitly.
+
+This is the supplemental paired read from BOARD 11407. BOARD 11333 still governs the original row-level promotion decision. The legacy native flags give no answer terminator or generated-token evidence. Use the separate matched-prefix scorer for `--prefix-state` intervention outputs.
