@@ -1,0 +1,161 @@
+{
+  "files": {
+    "reasoning-formal-refresh-20261230/data/dev.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 361,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+    },
+    "reasoning-formal-refresh-20261230/data/digits.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 0,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+    },
+    "reasoning-formal-refresh-20261230/data/held_all.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 1356,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+    },
+    "reasoning-formal-refresh-20261230/data/held_longcount.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 0,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 1152,
+      "sha256": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4"
+    },
+    "reasoning-formal-refresh-20261230/data/held_tollens.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 2862,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2"
+    },
+    "reasoning-formal-refresh-20261230/data/held_tollens_path.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 652,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "reasoning-formal-refresh-20261230/data/long.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 628,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    "reasoning-formal-refresh-20261230/data/other.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 1356,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+    },
+    "reasoning-formal-refresh-20261230/data/train.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 52104,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 29290,
+      "sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b"
+    },
+    "reasoning-formal-refresh-20261230/data/words.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 367,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+    },
+    "reasoning-g3-polarity-20261230/data/crossed-train.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 864,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 864,
+      "sha256": "c033346b2e5089da5c808e6865d6b33910e9cc040587a57f097627a7f0c27a1b"
+    },
+    "reasoning-g3-polarity-20261230/data/plain-train.jsonl.gz": {
+      "comparable_chain_shapes": 0,
+      "compared_rule_phrases": 864,
+      "matches": {
+        "formal": 0,
+        "phrase": 0,
+        "prompt": 0,
+        "shape": 0,
+        "world": 0
+      },
+      "rows": 864,
+      "sha256": "2c7a35b77cd2dcedc6c0780aed3ea324eb1ce7e490e8cba9507514529850773e"
+    }
+  },
+  "source_revision": "9594da623559f57a08d08dd4c2da8a482db148f1"
+}

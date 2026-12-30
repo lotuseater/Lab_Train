@@ -1,0 +1,24 @@
+{
+  "eval_only": true,
+  "files": {
+    "held_en-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "68143f800cc44d5767a45458b7f5049b98ff04f50eff7386241f7476e1bb8753"
+    },
+    "held_en.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "01ba027e399e835c1b1cb45ec31e0d6a8ed33ed80e1b63526388fb94a6c8dd1f"
+    },
+    "held_uk-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "4ad18961368d2ce2e8ccb4cfe4d01283d30f51db0d5c04248f9ccfbb3c513904"
+    },
+    "held_uk.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "3e149fcf663160c2cf703306f2f54ff05b7718b07fafae8facc33d7b2ffd084b"
+    }
+  },
+  "license": "CC0-1.0",
+  "source": "New synthetic authored renderer and worlds, seed 124961",
+  "worlds": 192
+}
