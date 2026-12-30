@@ -1,0 +1,256 @@
+farmer	14	12	16	18	Zoe is the attorney . Roy is the grower . Roy says bold describes Monica and Peter looks eager , says Zoe .
+lawyer	16	18	14	12	Zoe is the attorney . Roy is the grower . Roy says bold describes Monica and Peter looks eager , says Zoe .
+singer	12	10	21	19	Roy is the vocalist . Zoe is the educator . shy describes Lucia , says Roy ; Zoe says bold describes Olivia .
+teacher	21	19	12	10	Roy is the vocalist . Zoe is the educator . shy describes Lucia , says Roy ; Zoe says bold describes Olivia .
+teacher	12	10	19	21	Roy is the educator . Ava is the author . kind describes Beatrice , says Roy and Ava says Jacob looks eager .
+writer	19	21	12	10	Roy is the educator . Ava is the author . kind describes Beatrice , says Roy and Ava says Jacob looks eager .
+doctor	14	12	20	18	Ava is the attorney . Jan is the physician . Jan says eager describes Olivia ; Ava says brave describes Nathan .
+lawyer	20	18	14	12	Ava is the attorney . Jan is the physician . Jan says eager describes Olivia ; Ava says brave describes Nathan .
+writer	10	12	17	19	Zoe is the author . Jan is the caretaker . Olivia looks quiet , says Zoe ; Peter looks calm , says Jan .
+janitor	17	19	10	12	Zoe is the author . Jan is the caretaker . Olivia looks quiet , says Zoe ; Peter looks calm , says Jan .
+janitor	14	12	18	20	Mia is the grower . Zoe is the caretaker . Zoe says shy describes Dominic ; Mia says Beatrice looks bold .
+farmer	18	20	14	12	Mia is the grower . Zoe is the caretaker . Zoe says shy describes Dominic ; Mia says Beatrice looks bold .
+singer	10	12	19	21	Ava is the physician . Jan is the vocalist . Frances looks quiet , says Jan ; Ava says Dominic looks shy .
+doctor	19	21	10	12	Ava is the physician . Jan is the vocalist . Frances looks quiet , says Jan ; Ava says Dominic looks shy .
+barber	12	14	20	18	Roy is the hairdresser . Gil is the attorney . Roy says Katherine looks kind ; Gil says sad describes Lucia .
+lawyer	20	18	12	14	Roy is the hairdresser . Gil is the attorney . Roy says Katherine looks kind ; Gil says sad describes Lucia .
+barber	14	12	16	18	Roy is the hairdresser . Ava is the physician . Roy says tired describes Beatrice and Peter looks kind , says Ava .
+doctor	16	18	14	12	Roy is the hairdresser . Ava is the physician . Roy says tired describes Beatrice and Peter looks kind , says Ava .
+teacher	14	12	18	20	Roy is the hairdresser . Gil is the educator . Gil says shy describes Nathan and Roy says Helena looks calm .
+barber	18	20	14	12	Roy is the hairdresser . Gil is the educator . Gil says shy describes Nathan and Roy says Helena looks calm .
+janitor	14	12	18	16	Ava is the caretaker . Zoe is the educator . Ava says shy describes Emilia . tired describes Katherine , says Zoe .
+teacher	18	16	14	12	Ava is the caretaker . Zoe is the educator . Ava says shy describes Emilia . tired describes Katherine , says Zoe .
+teacher	10	12	19	17	Gil is the educator . Roy is the attorney . Monica looks shy , says Gil ; bold describes Lucia , says Roy .
+lawyer	19	17	10	12	Gil is the educator . Roy is the attorney . Monica looks shy , says Gil ; bold describes Lucia , says Roy .
+farmer	12	14	18	16	Mia is the vocalist . Zoe is the grower . Zoe says Emilia looks shy ; bold describes Nathan , says Mia .
+singer	18	16	12	14	Mia is the vocalist . Zoe is the grower . Zoe says Emilia looks shy ; bold describes Nathan , says Mia .
+doctor	12	10	19	17	Roy is the physician . Gil is the author . smart describes Peter , says Roy and tired describes Lucia , says Gil .
+writer	19	17	12	10	Roy is the physician . Gil is the author . smart describes Peter , says Roy and tired describes Lucia , says Gil .
+lawyer	12	14	18	20	Zoe is the attorney . Ava is the hairdresser . Zoe says Emilia looks shy and Ava says Katherine looks proud .
+barber	18	20	12	14	Zoe is the attorney . Ava is the hairdresser . Zoe says Emilia looks shy and Ava says Katherine looks proud .
+doctor	14	12	20	18	Mia is the physician . Ava is the author . Mia says shy describes Olivia ; Ava says kind describes Beatrice .
+writer	20	18	14	12	Mia is the physician . Ava is the author . Mia says shy describes Olivia ; Ava says kind describes Beatrice .
+teacher	12	10	17	19	Ava is the educator . Mia is the author . brave describes Monica , says Ava ; Emilia looks shy , says Mia .
+writer	17	19	12	10	Ava is the educator . Mia is the author . brave describes Monica , says Ava ; Emilia looks shy , says Mia .
+farmer	10	12	21	19	Zoe is the grower . Mia is the attorney . Lucia looks eager , says Zoe ; Mia says brave describes Peter .
+lawyer	21	19	10	12	Zoe is the grower . Mia is the attorney . Lucia looks eager , says Zoe ; Mia says brave describes Peter .
+doctor	14	12	18	20	Ava is the physician . Jan is the attorney . Ava says calm describes Beatrice ; Jan says Monica looks tired .
+lawyer	18	20	14	12	Ava is the physician . Jan is the attorney . Ava says calm describes Beatrice ; Jan says Monica looks tired .
+lawyer	12	14	18	20	Jan is the attorney . Zoe is the physician . Jan says Monica looks calm . Zoe says Cassandra looks shy .
+doctor	18	20	12	14	Jan is the attorney . Zoe is the physician . Jan says Monica looks calm . Zoe says Cassandra looks shy .
+doctor	14	12	18	20	Mia is the physician . Jan is the grower . Mia says tired describes Gabriel and Jan says Alexander looks proud .
+farmer	18	20	14	12	Mia is the physician . Jan is the grower . Mia says tired describes Gabriel and Jan says Alexander looks proud .
+teacher	12	14	20	18	Roy is the caretaker . Jan is the educator . Jan says Isabella looks proud and Roy says smart describes Monica .
+janitor	20	18	12	14	Roy is the caretaker . Jan is the educator . Jan says Isabella looks proud and Roy says smart describes Monica .
+barber	12	10	19	17	Jan is the physician . Gil is the hairdresser . tired describes Frances , says Gil and kind describes Isabella , says Jan .
+doctor	19	17	12	10	Jan is the physician . Gil is the hairdresser . tired describes Frances , says Gil and kind describes Isabella , says Jan .
+writer	10	12	17	19	Ava is the author . Jan is the physician . Dominic looks bold , says Ava and Cassandra looks happy , says Jan .
+doctor	17	19	10	12	Ava is the author . Jan is the physician . Dominic looks bold , says Ava and Cassandra looks happy , says Jan .
+janitor	12	14	18	16	Mia is the caretaker . Zoe is the vocalist . Mia says Lucia looks brave ; sad describes Isabella , says Zoe .
+singer	18	16	12	14	Mia is the caretaker . Zoe is the vocalist . Mia says Lucia looks brave ; sad describes Isabella , says Zoe .
+janitor	12	10	19	17	Gil is the vocalist . Zoe is the caretaker . kind describes Frances , says Zoe and sad describes Lucia , says Gil .
+singer	19	17	12	10	Gil is the vocalist . Zoe is the caretaker . kind describes Frances , says Zoe and sad describes Lucia , says Gil .
+writer	12	10	21	19	Zoe is the author . Ava is the physician . tired describes Alexander , says Zoe . Ava says brave describes Monica .
+doctor	21	19	12	10	Zoe is the author . Ava is the physician . tired describes Alexander , says Zoe . Ava says brave describes Monica .
+lawyer	10	12	19	21	Jan is the grower . Gil is the attorney . Frances looks calm , says Gil ; Jan says Peter looks brave .
+farmer	19	21	10	12	Jan is the grower . Gil is the attorney . Frances looks calm , says Gil ; Jan says Peter looks brave .
+farmer	12	14	18	20	Gil is the author . Mia is the grower . Mia says Lucia looks tired ; Gil says Dominic looks smart .
+writer	18	20	12	14	Gil is the author . Mia is the grower . Mia says Lucia looks tired ; Gil says Dominic looks smart .
+doctor	12	10	17	19	Gil is the physician . Roy is the vocalist . quiet describes Helena , says Gil and Monica looks brave , says Roy .
+singer	17	19	12	10	Gil is the physician . Roy is the vocalist . quiet describes Helena , says Gil and Monica looks brave , says Roy .
+lawyer	10	12	21	19	Roy is the attorney . Zoe is the author . Emilia looks tired , says Roy ; Zoe says kind describes Peter .
+writer	21	19	10	12	Roy is the attorney . Zoe is the author . Emilia looks tired , says Roy ; Zoe says kind describes Peter .
+writer	14	12	18	16	Mia is the educator . Jan is the author . Jan says smart describes Olivia and kind describes Jacob , says Mia .
+teacher	18	16	14	12	Mia is the educator . Jan is the author . Jan says smart describes Olivia and kind describes Jacob , says Mia .
+farmer	12	14	18	20	Roy is the author . Ava is the grower . Ava says Alexander looks eager and Roy says Frances looks shy .
+writer	18	20	12	14	Roy is the author . Ava is the grower . Ava says Alexander looks eager and Roy says Frances looks shy .
+doctor	12	10	19	17	Zoe is the caretaker . Roy is the physician . sad describes Lucia , says Roy and bold describes Olivia , says Zoe .
+janitor	19	17	12	10	Zoe is the caretaker . Roy is the physician . sad describes Lucia , says Roy and bold describes Olivia , says Zoe .
+lawyer	12	14	18	16	Gil is the educator . Jan is the attorney . Jan says Gabriel looks happy . bold describes Monica , says Gil .
+teacher	18	16	12	14	Gil is the educator . Jan is the attorney . Jan says Gabriel looks happy . bold describes Monica , says Gil .
+writer	12	10	19	21	Roy is the author . Jan is the educator . calm describes Dominic , says Roy ; Jan says Cassandra looks quiet .
+teacher	19	21	12	10	Roy is the author . Jan is the educator . calm describes Dominic , says Roy ; Jan says Cassandra looks quiet .
+writer	12	10	19	21	Gil is the vocalist . Zoe is the author . kind describes Nathan , says Zoe ; Gil says Dominic looks proud .
+singer	19	21	12	10	Gil is the vocalist . Zoe is the author . kind describes Nathan , says Zoe ; Gil says Dominic looks proud .
+teacher	12	14	20	18	Mia is the educator . Jan is the grower . Mia says Dominic looks eager and Jan says smart describes Olivia .
+farmer	20	18	12	14	Mia is the educator . Jan is the grower . Mia says Dominic looks eager and Jan says smart describes Olivia .
+lawyer	12	14	16	18	Ava is the author . Roy is the attorney . Roy says Nathan looks shy . Monica looks sad , says Ava .
+writer	16	18	12	14	Ava is the author . Roy is the attorney . Roy says Nathan looks shy . Monica looks sad , says Ava .
+farmer	14	12	18	16	Roy is the grower . Mia is the hairdresser . Roy says quiet describes Alexander . shy describes Frances , says Mia .
+barber	18	16	14	12	Roy is the grower . Mia is the hairdresser . Roy says quiet describes Alexander . shy describes Frances , says Mia .
+farmer	12	14	18	16	Jan is the grower . Roy is the author . Jan says Monica looks sad ; bold describes Lucia , says Roy .
+writer	18	16	12	14	Jan is the grower . Roy is the author . Jan says Monica looks sad ; bold describes Lucia , says Roy .
+lawyer	14	12	20	18	Ava is the author . Jan is the attorney . Jan says quiet describes Frances ; Ava says shy describes Helena .
+writer	20	18	14	12	Ava is the author . Jan is the attorney . Jan says quiet describes Frances ; Ava says shy describes Helena .
+farmer	14	12	16	18	Gil is the educator . Mia is the grower . Mia says smart describes Isabella ; Lucia looks happy , says Gil .
+teacher	16	18	14	12	Gil is the educator . Mia is the grower . Mia says smart describes Isabella ; Lucia looks happy , says Gil .
+writer	12	14	18	16	Jan is the vocalist . Roy is the author . Roy says Monica looks proud ; kind describes Nathan , says Jan .
+singer	18	16	12	14	Jan is the vocalist . Roy is the author . Roy says Monica looks proud ; kind describes Nathan , says Jan .
+teacher	12	14	18	20	Gil is the educator . Ava is the caretaker . Gil says Emilia looks happy . Ava says Jacob looks smart .
+janitor	18	20	12	14	Gil is the educator . Ava is the caretaker . Gil says Emilia looks happy . Ava says Jacob looks smart .
+doctor	12	14	18	20	Gil is the vocalist . Mia is the physician . Mia says Olivia looks smart and Gil says Cassandra looks brave .
+singer	18	20	12	14	Gil is the vocalist . Mia is the physician . Mia says Olivia looks smart and Gil says Cassandra looks brave .
+lawyer	12	10	21	19	Jan is the educator . Mia is the attorney . brave describes Frances , says Mia ; Jan says smart describes Cassandra .
+teacher	21	19	12	10	Jan is the educator . Mia is the attorney . brave describes Frances , says Mia ; Jan says smart describes Cassandra .
+lawyer	14	12	18	20	Gil is the vocalist . Ava is the attorney . Ava says sad describes Gabriel . Gil says Katherine looks calm .
+singer	18	20	14	12	Gil is the vocalist . Ava is the attorney . Ava says sad describes Gabriel . Gil says Katherine looks calm .
+singer	14	12	20	18	Ava is the vocalist . Mia is the grower . Ava says smart describes Alexander and Mia says tired describes Katherine .
+farmer	20	18	14	12	Ava is the vocalist . Mia is the grower . Ava says smart describes Alexander and Mia says tired describes Katherine .
+doctor	14	12	18	16	Mia is the physician . Jan is the caretaker . Mia says happy describes Emilia and tired describes Olivia , says Jan .
+janitor	18	16	14	12	Mia is the physician . Jan is the caretaker . Mia says happy describes Emilia and tired describes Olivia , says Jan .
+teacher	14	12	18	20	Zoe is the educator . Ava is the caretaker . Zoe says bold describes Monica . Ava says Frances looks calm .
+janitor	18	20	14	12	Zoe is the educator . Ava is the caretaker . Zoe says bold describes Monica . Ava says Frances looks calm .
+singer	10	12	19	17	Ava is the hairdresser . Roy is the vocalist . Alexander looks smart , says Roy and eager describes Olivia , says Ava .
+barber	19	17	10	12	Ava is the hairdresser . Roy is the vocalist . Alexander looks smart , says Roy and eager describes Olivia , says Ava .
+lawyer	14	12	18	20	Gil is the attorney . Jan is the author . Gil says eager describes Cassandra . Jan says Lucia looks kind .
+writer	18	20	14	12	Gil is the attorney . Jan is the author . Gil says eager describes Cassandra . Jan says Lucia looks kind .
+writer	12	14	18	20	Jan is the hairdresser . Zoe is the author . Zoe says Cassandra looks kind . Jan says Isabella looks brave .
+barber	18	20	12	14	Jan is the hairdresser . Zoe is the author . Zoe says Cassandra looks kind . Jan says Isabella looks brave .
+farmer	14	12	18	20	Jan is the caretaker . Ava is the grower . Ava says proud describes Alexander ; Jan says Katherine looks bold .
+janitor	18	20	14	12	Jan is the caretaker . Ava is the grower . Ava says proud describes Alexander ; Jan says Katherine looks bold .
+writer	14	12	16	18	Ava is the author . Mia is the physician . Ava says shy describes Dominic . Isabella looks bold , says Mia .
+doctor	16	18	14	12	Ava is the author . Mia is the physician . Ava says shy describes Dominic . Isabella looks bold , says Mia .
+singer	12	14	18	20	Roy is the grower . Zoe is the vocalist . Zoe says Helena looks eager ; Roy says Peter looks kind .
+farmer	18	20	12	14	Roy is the grower . Zoe is the vocalist . Zoe says Helena looks eager ; Roy says Peter looks kind .
+janitor	12	10	19	21	Ava is the caretaker . Jan is the attorney . quiet describes Dominic , says Ava and Jan says Emilia looks happy .
+lawyer	19	21	12	10	Ava is the caretaker . Jan is the attorney . quiet describes Dominic , says Ava and Jan says Emilia looks happy .
+farmer	10	12	19	17	Jan is the educator . Mia is the grower . Helena looks shy , says Mia ; bold describes Lucia , says Jan .
+teacher	19	17	10	12	Jan is the educator . Mia is the grower . Helena looks shy , says Mia ; bold describes Lucia , says Jan .
+doctor	10	12	21	19	Zoe is the caretaker . Mia is the physician . Olivia looks sad , says Mia and Zoe says smart describes Alexander .
+janitor	21	19	10	12	Zoe is the caretaker . Mia is the physician . Olivia looks sad , says Mia and Zoe says smart describes Alexander .
+singer	12	14	20	18	Gil is the vocalist . Jan is the author . Gil says Peter looks bold and Jan says quiet describes Monica .
+writer	20	18	12	14	Gil is the vocalist . Jan is the author . Gil says Peter looks bold and Jan says quiet describes Monica .
+farmer	12	10	19	17	Mia is the physician . Jan is the grower . proud describes Olivia , says Jan and happy describes Gabriel , says Mia .
+doctor	19	17	12	10	Mia is the physician . Jan is the grower . proud describes Olivia , says Jan and happy describes Gabriel , says Mia .
+singer	12	10	19	21	Zoe is the educator . Gil is the vocalist . tired describes Frances , says Gil . Zoe says Gabriel looks happy .
+teacher	19	21	12	10	Zoe is the educator . Gil is the vocalist . tired describes Frances , says Gil . Zoe says Gabriel looks happy .
+lawyer	12	14	16	18	Zoe is the caretaker . Gil is the attorney . Gil says Cassandra looks calm . Monica looks smart , says Zoe .
+janitor	16	18	12	14	Zoe is the caretaker . Gil is the attorney . Gil says Cassandra looks calm . Monica looks smart , says Zoe .
+singer	12	10	19	21	Zoe is the educator . Gil is the vocalist . brave describes Frances , says Gil ; Zoe says Dominic looks smart .
+teacher	19	21	12	10	Zoe is the educator . Gil is the vocalist . brave describes Frances , says Gil ; Zoe says Dominic looks smart .
+barber	12	14	18	16	Gil is the vocalist . Zoe is the hairdresser . Zoe says Gabriel looks proud . sad describes Beatrice , says Gil .
+singer	18	16	12	14	Gil is the vocalist . Zoe is the hairdresser . Zoe says Gabriel looks proud . sad describes Beatrice , says Gil .
+farmer	12	10	19	17	Jan is the grower . Mia is the author . quiet describes Frances , says Jan ; brave describes Helena , says Mia .
+writer	19	17	12	10	Jan is the grower . Mia is the author . quiet describes Frances , says Jan ; brave describes Helena , says Mia .
+lawyer	14	12	16	18	Mia is the attorney . Zoe is the caretaker . Mia says sad describes Gabriel and Lucia looks smart , says Zoe .
+janitor	16	18	14	12	Mia is the attorney . Zoe is the caretaker . Mia says sad describes Gabriel and Lucia looks smart , says Zoe .
+singer	12	10	19	17	Ava is the vocalist . Mia is the grower . happy describes Alexander , says Ava ; kind describes Katherine , says Mia .
+farmer	19	17	12	10	Ava is the vocalist . Mia is the grower . happy describes Alexander , says Ava ; kind describes Katherine , says Mia .
+singer	10	12	17	19	Mia is the vocalist . Roy is the physician . Jacob looks sad , says Mia and Beatrice looks calm , says Roy .
+doctor	17	19	10	12	Mia is the vocalist . Roy is the physician . Jacob looks sad , says Mia and Beatrice looks calm , says Roy .
+singer	12	14	20	18	Zoe is the physician . Jan is the vocalist . Jan says Cassandra looks calm . Zoe says smart describes Alexander .
+doctor	20	18	12	14	Zoe is the physician . Jan is the vocalist . Jan says Cassandra looks calm . Zoe says smart describes Alexander .
+janitor	12	10	21	19	Mia is the caretaker . Jan is the hairdresser . eager describes Monica , says Mia and Jan says kind describes Isabella .
+barber	21	19	12	10	Mia is the caretaker . Jan is the hairdresser . eager describes Monica , says Mia and Jan says kind describes Isabella .
+teacher	14	12	18	20	Jan is the vocalist . Zoe is the educator . Zoe says kind describes Frances and Jan says Peter looks smart .
+singer	18	20	14	12	Jan is the vocalist . Zoe is the educator . Zoe says kind describes Frances and Jan says Peter looks smart .
+writer	10	12	21	19	Ava is the caretaker . Jan is the author . Isabella looks calm , says Jan ; Ava says eager describes Nathan .
+janitor	21	19	10	12	Ava is the caretaker . Jan is the author . Isabella looks calm , says Jan ; Ava says eager describes Nathan .
+doctor	10	12	17	19	Roy is the physician . Mia is the grower . Frances looks brave , says Roy ; Katherine looks sad , says Mia .
+farmer	17	19	10	12	Roy is the physician . Mia is the grower . Frances looks brave , says Roy ; Katherine looks sad , says Mia .
+lawyer	14	12	18	20	Roy is the vocalist . Jan is the attorney . Jan says kind describes Lucia . Roy says Frances looks shy .
+singer	18	20	14	12	Roy is the vocalist . Jan is the attorney . Jan says kind describes Lucia . Roy says Frances looks shy .
+barber	10	12	17	19	Mia is the caretaker . Jan is the hairdresser . Nathan looks happy , says Jan and Katherine looks eager , says Mia .
+janitor	17	19	10	12	Mia is the caretaker . Jan is the hairdresser . Nathan looks happy , says Jan and Katherine looks eager , says Mia .
+lawyer	12	14	16	18	Jan is the attorney . Mia is the physician . Jan says Cassandra looks calm and Monica looks proud , says Mia .
+doctor	16	18	12	14	Jan is the attorney . Mia is the physician . Jan says Cassandra looks calm and Monica looks proud , says Mia .
+doctor	14	12	16	18	Jan is the physician . Roy is the caretaker . Jan says happy describes Alexander . Jacob looks shy , says Roy .
+janitor	16	18	14	12	Jan is the physician . Roy is the caretaker . Jan says happy describes Alexander . Jacob looks shy , says Roy .
+barber	12	10	21	19	Zoe is the hairdresser . Gil is the author . happy describes Jacob , says Zoe . Gil says tired describes Beatrice .
+writer	21	19	12	10	Zoe is the hairdresser . Gil is the author . happy describes Jacob , says Zoe . Gil says tired describes Beatrice .
+farmer	14	12	16	18	Mia is the vocalist . Ava is the grower . Ava says sad describes Lucia ; Gabriel looks calm , says Mia .
+singer	16	18	14	12	Mia is the vocalist . Ava is the grower . Ava says sad describes Lucia ; Gabriel looks calm , says Mia .
+singer	12	14	20	18	Zoe is the vocalist . Jan is the grower . Zoe says Jacob looks happy . Jan says sad describes Katherine .
+farmer	20	18	12	14	Zoe is the vocalist . Jan is the grower . Zoe says Jacob looks happy . Jan says sad describes Katherine .
+lawyer	14	12	18	16	Roy is the attorney . Jan is the vocalist . Roy says bold describes Frances and tired describes Beatrice , says Jan .
+singer	18	16	14	12	Roy is the attorney . Jan is the vocalist . Roy says bold describes Frances and tired describes Beatrice , says Jan .
+singer	12	10	17	19	Jan is the vocalist . Mia is the hairdresser . tired describes Olivia , says Jan . Cassandra looks kind , says Mia .
+barber	17	19	12	10	Jan is the vocalist . Mia is the hairdresser . tired describes Olivia , says Jan . Cassandra looks kind , says Mia .
+doctor	12	10	21	19	Roy is the attorney . Ava is the physician . smart describes Katherine , says Ava and Roy says shy describes Monica .
+lawyer	21	19	12	10	Roy is the attorney . Ava is the physician . smart describes Katherine , says Ava and Roy says shy describes Monica .
+doctor	10	12	21	19	Jan is the vocalist . Roy is the physician . Cassandra looks calm , says Roy and Jan says quiet describes Gabriel .
+singer	21	19	10	12	Jan is the vocalist . Roy is the physician . Cassandra looks calm , says Roy and Jan says quiet describes Gabriel .
+janitor	12	14	18	16	Jan is the educator . Mia is the caretaker . Mia says Monica looks calm . quiet describes Nathan , says Jan .
+teacher	18	16	12	14	Jan is the educator . Mia is the caretaker . Mia says Monica looks calm . quiet describes Nathan , says Jan .
+lawyer	12	10	21	19	Mia is the attorney . Zoe is the caretaker . smart describes Emilia , says Mia and Zoe says bold describes Frances .
+janitor	21	19	12	10	Mia is the attorney . Zoe is the caretaker . smart describes Emilia , says Mia and Zoe says bold describes Frances .
+janitor	14	12	16	18	Jan is the caretaker . Gil is the vocalist . Jan says brave describes Lucia and Monica looks shy , says Gil .
+singer	16	18	14	12	Jan is the caretaker . Gil is the vocalist . Jan says brave describes Lucia and Monica looks shy , says Gil .
+singer	10	12	17	19	Ava is the grower . Zoe is the vocalist . Monica looks eager , says Zoe . Isabella looks shy , says Ava .
+farmer	17	19	10	12	Ava is the grower . Zoe is the vocalist . Monica looks eager , says Zoe . Isabella looks shy , says Ava .
+doctor	12	14	18	20	Roy is the hairdresser . Ava is the physician . Ava says Olivia looks smart . Roy says Dominic looks sad .
+barber	18	20	12	14	Roy is the hairdresser . Ava is the physician . Ava says Olivia looks smart . Roy says Dominic looks sad .
+writer	14	12	18	16	Jan is the author . Roy is the educator . Jan says sad describes Katherine ; kind describes Monica , says Roy .
+teacher	18	16	14	12	Jan is the author . Roy is the educator . Jan says sad describes Katherine ; kind describes Monica , says Roy .
+barber	12	14	16	18	Roy is the grower . Jan is the hairdresser . Jan says Dominic looks quiet . Helena looks smart , says Roy .
+farmer	16	18	12	14	Roy is the grower . Jan is the hairdresser . Jan says Dominic looks quiet . Helena looks smart , says Roy .
+teacher	10	12	17	19	Roy is the hairdresser . Mia is the educator . Frances looks sad , says Mia ; Olivia looks proud , says Roy .
+barber	17	19	10	12	Roy is the hairdresser . Mia is the educator . Frances looks sad , says Mia ; Olivia looks proud , says Roy .
+farmer	12	14	18	20	Zoe is the grower . Mia is the physician . Zoe says Helena looks tired and Mia says Dominic looks happy .
+doctor	18	20	12	14	Zoe is the grower . Mia is the physician . Zoe says Helena looks tired and Mia says Dominic looks happy .
+farmer	14	12	20	18	Gil is the grower . Zoe is the caretaker . Gil says proud describes Emilia . Zoe says quiet describes Beatrice .
+janitor	20	18	14	12	Gil is the grower . Zoe is the caretaker . Gil says proud describes Emilia . Zoe says quiet describes Beatrice .
+barber	12	14	18	16	Gil is the educator . Jan is the hairdresser . Jan says Frances looks calm and kind describes Nathan , says Gil .
+teacher	18	16	12	14	Gil is the educator . Jan is the hairdresser . Jan says Frances looks calm and kind describes Nathan , says Gil .
+singer	14	12	18	20	Ava is the author . Gil is the vocalist . Gil says brave describes Dominic and Ava says Isabella looks kind .
+writer	18	20	14	12	Ava is the author . Gil is the vocalist . Gil says brave describes Dominic and Ava says Isabella looks kind .
+writer	10	12	19	17	Ava is the vocalist . Roy is the author . Monica looks quiet , says Roy ; tired describes Gabriel , says Ava .
+singer	19	17	10	12	Ava is the vocalist . Roy is the author . Monica looks quiet , says Roy ; tired describes Gabriel , says Ava .
+singer	14	12	20	18	Ava is the author . Roy is the vocalist . Roy says calm describes Isabella and Ava says tired describes Katherine .
+writer	20	18	14	12	Ava is the author . Roy is the vocalist . Roy says calm describes Isabella and Ava says tired describes Katherine .
+barber	10	12	19	21	Zoe is the hairdresser . Mia is the educator . Isabella looks brave , says Zoe . Mia says Jacob looks proud .
+teacher	19	21	10	12	Zoe is the hairdresser . Mia is the educator . Isabella looks brave , says Zoe . Mia says Jacob looks proud .
+lawyer	12	14	16	18	Zoe is the vocalist . Ava is the attorney . Ava says Dominic looks calm . Beatrice looks tired , says Zoe .
+singer	16	18	12	14	Zoe is the vocalist . Ava is the attorney . Ava says Dominic looks calm . Beatrice looks tired , says Zoe .
+singer	14	12	16	18	Gil is the vocalist . Zoe is the caretaker . Gil says tired describes Isabella . Cassandra looks quiet , says Zoe .
+janitor	16	18	14	12	Gil is the vocalist . Zoe is the caretaker . Gil says tired describes Isabella . Cassandra looks quiet , says Zoe .
+singer	14	12	18	16	Jan is the attorney . Zoe is the vocalist . Zoe says calm describes Katherine . shy describes Gabriel , says Jan .
+lawyer	18	16	14	12	Jan is the attorney . Zoe is the vocalist . Zoe says calm describes Katherine . shy describes Gabriel , says Jan .
+teacher	12	10	19	17	Roy is the author . Jan is the educator . eager describes Dominic , says Jan ; happy describes Lucia , says Roy .
+writer	19	17	12	10	Roy is the author . Jan is the educator . eager describes Dominic , says Jan ; happy describes Lucia , says Roy .
+barber	12	10	17	19	Jan is the author . Gil is the hairdresser . brave describes Cassandra , says Gil ; Helena looks calm , says Jan .
+writer	17	19	12	10	Jan is the author . Gil is the hairdresser . brave describes Cassandra , says Gil ; Helena looks calm , says Jan .
+barber	10	12	19	17	Mia is the hairdresser . Roy is the physician . Katherine looks kind , says Mia . brave describes Nathan , says Roy .
+doctor	19	17	10	12	Mia is the hairdresser . Roy is the physician . Katherine looks kind , says Mia . brave describes Nathan , says Roy .
+singer	12	14	20	18	Gil is the caretaker . Ava is the vocalist . Ava says Monica looks calm . Gil says shy describes Nathan .
+janitor	20	18	12	14	Gil is the caretaker . Ava is the vocalist . Ava says Monica looks calm . Gil says shy describes Nathan .
+barber	12	14	20	18	Zoe is the hairdresser . Mia is the grower . Zoe says Katherine looks tired and Mia says eager describes Peter .
+farmer	20	18	12	14	Zoe is the hairdresser . Mia is the grower . Zoe says Katherine looks tired and Mia says eager describes Peter .
+writer	12	10	17	19	Roy is the author . Mia is the physician . kind describes Lucia , says Roy . Dominic looks sad , says Mia .
+doctor	17	19	12	10	Roy is the author . Mia is the physician . kind describes Lucia , says Roy . Dominic looks sad , says Mia .
+singer	10	12	17	19	Jan is the attorney . Roy is the vocalist . Nathan looks kind , says Roy . Alexander looks sad , says Jan .
+lawyer	17	19	10	12	Jan is the attorney . Roy is the vocalist . Nathan looks kind , says Roy . Alexander looks sad , says Jan .
+singer	14	12	18	20	Jan is the attorney . Zoe is the vocalist . Zoe says brave describes Peter . Jan says Katherine looks quiet .
+lawyer	18	20	14	12	Jan is the attorney . Zoe is the vocalist . Zoe says brave describes Peter . Jan says Katherine looks quiet .
+teacher	14	12	18	20	Zoe is the educator . Mia is the physician . Zoe says sad describes Katherine ; Mia says Isabella looks smart .
+doctor	18	20	14	12	Zoe is the educator . Mia is the physician . Zoe says sad describes Katherine ; Mia says Isabella looks smart .
+barber	10	12	21	19	Mia is the caretaker . Jan is the hairdresser . Katherine looks shy , says Jan ; Mia says quiet describes Olivia .
+janitor	21	19	10	12	Mia is the caretaker . Jan is the hairdresser . Katherine looks shy , says Jan ; Mia says quiet describes Olivia .
+teacher	14	12	16	18	Gil is the hairdresser . Jan is the educator . Jan says bold describes Lucia ; Gabriel looks tired , says Gil .
+barber	16	18	14	12	Gil is the hairdresser . Jan is the educator . Jan says bold describes Lucia ; Gabriel looks tired , says Gil .
+teacher	12	14	16	18	Zoe is the caretaker . Gil is the educator . Gil says Lucia looks shy . Gabriel looks smart , says Zoe .
+janitor	16	18	12	14	Zoe is the caretaker . Gil is the educator . Gil says Lucia looks shy . Gabriel looks smart , says Zoe .
+farmer	10	12	17	19	Jan is the grower . Roy is the caretaker . Dominic looks happy , says Jan . Isabella looks bold , says Roy .
+janitor	17	19	10	12	Jan is the grower . Roy is the caretaker . Dominic looks happy , says Jan . Isabella looks bold , says Roy .
+writer	14	12	16	18	Roy is the attorney . Gil is the author . Gil says tired describes Monica . Emilia looks bold , says Roy .
+lawyer	16	18	14	12	Roy is the attorney . Gil is the author . Gil says tired describes Monica . Emilia looks bold , says Roy .
+lawyer	14	12	20	18	Zoe is the attorney . Ava is the educator . Zoe says happy describes Beatrice ; Ava says bold describes Nathan .
+teacher	20	18	14	12	Zoe is the attorney . Ava is the educator . Zoe says happy describes Beatrice ; Ava says bold describes Nathan .
+barber	14	12	18	20	Roy is the grower . Gil is the hairdresser . Gil says calm describes Alexander . Roy says Lucia looks proud .
+farmer	18	20	14	12	Roy is the grower . Gil is the hairdresser . Gil says calm describes Alexander . Roy says Lucia looks proud .
+writer	14	12	20	18	Mia is the attorney . Zoe is the author . Zoe says happy describes Gabriel and Mia says proud describes Nathan .
+lawyer	20	18	14	12	Mia is the attorney . Zoe is the author . Zoe says happy describes Gabriel and Mia says proud describes Nathan .
+doctor	10	12	19	21	Mia is the physician . Zoe is the grower . Nathan looks calm , says Mia ; Zoe says Isabella looks quiet .
+farmer	19	21	10	12	Mia is the physician . Zoe is the grower . Nathan looks calm , says Mia ; Zoe says Isabella looks quiet .
+singer	10	12	17	19	Roy is the vocalist . Mia is the attorney . Beatrice looks calm , says Roy . Frances looks kind , says Mia .
+lawyer	17	19	10	12	Roy is the vocalist . Mia is the attorney . Beatrice looks calm , says Roy . Frances looks kind , says Mia .
+farmer	14	12	18	16	Jan is the grower . Mia is the caretaker . Jan says sad describes Helena ; calm describes Frances , says Mia .
+janitor	18	16	14	12	Jan is the grower . Mia is the caretaker . Jan says sad describes Helena ; calm describes Frances , says Mia .
+janitor	10	12	17	19	Roy is the caretaker . Gil is the vocalist . Monica looks proud , says Roy ; Jacob looks calm , says Gil .
+singer	17	19	10	12	Roy is the caretaker . Gil is the vocalist . Monica looks proud , says Roy ; Jacob looks calm , says Gil .
+writer	14	12	16	18	Mia is the author . Jan is the caretaker . Mia says calm describes Alexander and Jacob looks sad , says Jan .
+janitor	16	18	14	12	Mia is the author . Jan is the caretaker . Mia says calm describes Alexander and Jacob looks sad , says Jan .
+singer	14	12	18	20	Zoe is the vocalist . Jan is the grower . Zoe says happy describes Peter . Jan says Helena looks kind .
+farmer	18	20	14	12	Zoe is the vocalist . Jan is the grower . Zoe says happy describes Peter . Jan says Helena looks kind .
+teacher	10	12	21	19	Ava is the educator . Jan is the vocalist . Dominic looks bold , says Ava and Jan says calm describes Helena .
+singer	21	19	10	12	Ava is the educator . Jan is the vocalist . Dominic looks bold , says Ava and Jan says calm describes Helena .
