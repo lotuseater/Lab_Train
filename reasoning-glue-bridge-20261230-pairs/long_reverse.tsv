@@ -1,0 +1,256 @@
+Ivy	2	0	9	7	bold describes Nathaniel , says Ivy . sad describes Gabriella , says Eve .
+Eve	9	7	2	0	bold describes Nathaniel , says Ivy . sad describes Gabriella , says Eve .
+Tom	2	0	9	7	sad describes Marisol , says Tom . tired describes Christophe , says Leo .
+Leo	9	7	2	0	sad describes Marisol , says Tom . tired describes Christophe , says Leo .
+Ada	2	0	9	7	tired describes Marisol , says Ada . smart describes Leandro , says Eve .
+Eve	9	7	2	0	tired describes Marisol , says Ada . smart describes Leandro , says Eve .
+Eve	4	2	10	8	Eve says quiet describes Christophe . Max says happy describes Josephine .
+Max	10	8	4	2	Eve says quiet describes Christophe . Max says happy describes Josephine .
+Leo	2	0	9	7	smart describes Gabriella , says Leo . shy describes Isadora , says Tom .
+Tom	9	7	2	0	smart describes Gabriella , says Leo . shy describes Isadora , says Tom .
+Ivy	2	0	9	7	sad describes Gabriella , says Ivy . quiet describes Henrietta , says Tom .
+Tom	9	7	2	0	sad describes Gabriella , says Ivy . quiet describes Henrietta , says Tom .
+Ivy	2	0	9	7	happy describes Octavia , says Ivy . shy describes Gabriella , says Leo .
+Leo	9	7	2	0	happy describes Octavia , says Ivy . shy describes Gabriella , says Leo .
+Tom	4	2	10	8	Tom says brave describes Frederick . Ivy says happy describes Gabriella .
+Ivy	10	8	4	2	Tom says brave describes Frederick . Ivy says happy describes Gabriella .
+Tom	4	2	10	8	Tom says happy describes Nathaniel . Eve says eager describes Marisol .
+Eve	10	8	4	2	Tom says happy describes Nathaniel . Eve says eager describes Marisol .
+Leo	2	0	9	7	proud describes Leandro , says Leo . bold describes Nathaniel , says Max .
+Max	9	7	2	0	proud describes Leandro , says Leo . bold describes Nathaniel , says Max .
+Leo	4	2	10	8	Leo says sad describes Marisol . Max says eager describes Berenice .
+Max	10	8	4	2	Leo says sad describes Marisol . Max says eager describes Berenice .
+Eve	2	0	9	7	quiet describes Christophe , says Eve . sad describes Katarina , says Max .
+Max	9	7	2	0	quiet describes Christophe , says Eve . sad describes Katarina , says Max .
+Max	4	2	10	8	Max says shy describes Leandro . Leo says bold describes Octavia .
+Leo	10	8	4	2	Max says shy describes Leandro . Leo says bold describes Octavia .
+Max	2	0	9	7	smart describes Berenice , says Max . brave describes Josephine , says Ivy .
+Ivy	9	7	2	0	smart describes Berenice , says Max . brave describes Josephine , says Ivy .
+Eve	2	0	9	7	calm describes Christophe , says Eve . eager describes Penelope , says Max .
+Max	9	7	2	0	calm describes Christophe , says Eve . eager describes Penelope , says Max .
+Ivy	2	0	9	7	shy describes Frederick , says Ivy . tired describes Berenice , says Ada .
+Ada	9	7	2	0	shy describes Frederick , says Ivy . tired describes Berenice , says Ada .
+Max	2	0	9	7	sad describes Isadora , says Max . calm describes Leandro , says Tom .
+Tom	9	7	2	0	sad describes Isadora , says Max . calm describes Leandro , says Tom .
+Ada	2	0	9	7	shy describes Christophe , says Ada . sad describes Octavia , says Max .
+Max	9	7	2	0	shy describes Christophe , says Ada . sad describes Octavia , says Max .
+Eve	2	0	9	7	calm describes Marisol , says Eve . quiet describes Christophe , says Max .
+Max	9	7	2	0	calm describes Marisol , says Eve . quiet describes Christophe , says Max .
+Leo	4	2	10	8	Leo says shy describes Marisol . Ivy says calm describes Evangeline .
+Ivy	10	8	4	2	Leo says shy describes Marisol . Ivy says calm describes Evangeline .
+Max	2	0	9	7	kind describes Nathaniel , says Max . sad describes Isadora , says Leo .
+Leo	9	7	2	0	kind describes Nathaniel , says Max . sad describes Isadora , says Leo .
+Leo	4	2	10	8	Leo says bold describes Gabriella . Max says brave describes Nathaniel .
+Max	10	8	4	2	Leo says bold describes Gabriella . Max says brave describes Nathaniel .
+Max	4	2	10	8	Max says kind describes Octavia . Tom says eager describes Marisol .
+Tom	10	8	4	2	Max says kind describes Octavia . Tom says eager describes Marisol .
+Ada	2	0	9	7	happy describes Henrietta , says Ada . eager describes Penelope , says Ivy .
+Ivy	9	7	2	0	happy describes Henrietta , says Ada . eager describes Penelope , says Ivy .
+Ada	2	0	9	7	shy describes Isadora , says Ada . calm describes Marisol , says Tom .
+Tom	9	7	2	0	shy describes Isadora , says Ada . calm describes Marisol , says Tom .
+Eve	2	0	9	7	proud describes Penelope , says Eve . quiet describes Marisol , says Ada .
+Ada	9	7	2	0	proud describes Penelope , says Eve . quiet describes Marisol , says Ada .
+Max	4	2	10	8	Max says tired describes Penelope . Ivy says sad describes Katarina .
+Ivy	10	8	4	2	Max says tired describes Penelope . Ivy says sad describes Katarina .
+Tom	2	0	9	7	eager describes Frederick , says Tom . tired describes Evangeline , says Leo .
+Leo	9	7	2	0	eager describes Frederick , says Tom . tired describes Evangeline , says Leo .
+Max	2	0	9	7	calm describes Alessandra , says Max . bold describes Berenice , says Leo .
+Leo	9	7	2	0	calm describes Alessandra , says Max . bold describes Berenice , says Leo .
+Ivy	2	0	9	7	quiet describes Octavia , says Ivy . calm describes Isadora , says Tom .
+Tom	9	7	2	0	quiet describes Octavia , says Ivy . calm describes Isadora , says Tom .
+Ada	4	2	10	8	Ada says bold describes Evangeline . Leo says sad describes Henrietta .
+Leo	10	8	4	2	Ada says bold describes Evangeline . Leo says sad describes Henrietta .
+Ada	4	2	10	8	Ada says smart describes Henrietta . Tom says brave describes Katarina .
+Tom	10	8	4	2	Ada says smart describes Henrietta . Tom says brave describes Katarina .
+Eve	2	0	9	7	kind describes Leandro , says Eve . bold describes Penelope , says Tom .
+Tom	9	7	2	0	kind describes Leandro , says Eve . bold describes Penelope , says Tom .
+Ivy	4	2	10	8	Ivy says sad describes Octavia . Ada says smart describes Leandro .
+Ada	10	8	4	2	Ivy says sad describes Octavia . Ada says smart describes Leandro .
+Ivy	4	2	10	8	Ivy says shy describes Berenice . Eve says calm describes Katarina .
+Eve	10	8	4	2	Ivy says shy describes Berenice . Eve says calm describes Katarina .
+Ada	4	2	10	8	Ada says brave describes Henrietta . Tom says eager describes Katarina .
+Tom	10	8	4	2	Ada says brave describes Henrietta . Tom says eager describes Katarina .
+Tom	2	0	9	7	tired describes Octavia , says Tom . kind describes Frederick , says Ivy .
+Ivy	9	7	2	0	tired describes Octavia , says Tom . kind describes Frederick , says Ivy .
+Ivy	2	0	9	7	quiet describes Penelope , says Ivy . smart describes Frederick , says Max .
+Max	9	7	2	0	quiet describes Penelope , says Ivy . smart describes Frederick , says Max .
+Tom	2	0	9	7	calm describes Gabriella , says Tom . eager describes Christophe , says Ivy .
+Ivy	9	7	2	0	calm describes Gabriella , says Tom . eager describes Christophe , says Ivy .
+Leo	2	0	9	7	happy describes Christophe , says Leo . quiet describes Octavia , says Ivy .
+Ivy	9	7	2	0	happy describes Christophe , says Leo . quiet describes Octavia , says Ivy .
+Ivy	4	2	10	8	Ivy says happy describes Penelope . Ada says smart describes Nathaniel .
+Ada	10	8	4	2	Ivy says happy describes Penelope . Ada says smart describes Nathaniel .
+Tom	4	2	10	8	Tom says proud describes Leandro . Ivy says brave describes Domenica .
+Ivy	10	8	4	2	Tom says proud describes Leandro . Ivy says brave describes Domenica .
+Max	4	2	10	8	Max says brave describes Domenica . Eve says smart describes Berenice .
+Eve	10	8	4	2	Max says brave describes Domenica . Eve says smart describes Berenice .
+Leo	4	2	10	8	Leo says smart describes Gabriella . Tom says bold describes Josephine .
+Tom	10	8	4	2	Leo says smart describes Gabriella . Tom says bold describes Josephine .
+Tom	4	2	10	8	Tom says smart describes Penelope . Max says shy describes Nathaniel .
+Max	10	8	4	2	Tom says smart describes Penelope . Max says shy describes Nathaniel .
+Ivy	4	2	10	8	Ivy says happy describes Frederick . Tom says bold describes Domenica .
+Tom	10	8	4	2	Ivy says happy describes Frederick . Tom says bold describes Domenica .
+Tom	2	0	9	7	calm describes Isadora , says Tom . kind describes Evangeline , says Ada .
+Ada	9	7	2	0	calm describes Isadora , says Tom . kind describes Evangeline , says Ada .
+Leo	4	2	10	8	Leo says tired describes Josephine . Eve says calm describes Frederick .
+Eve	10	8	4	2	Leo says tired describes Josephine . Eve says calm describes Frederick .
+Max	2	0	9	7	tired describes Gabriella , says Max . calm describes Octavia , says Ivy .
+Ivy	9	7	2	0	tired describes Gabriella , says Max . calm describes Octavia , says Ivy .
+Ivy	2	0	9	7	quiet describes Josephine , says Ivy . shy describes Henrietta , says Max .
+Max	9	7	2	0	quiet describes Josephine , says Ivy . shy describes Henrietta , says Max .
+Ada	4	2	10	8	Ada says calm describes Domenica . Eve says happy describes Penelope .
+Eve	10	8	4	2	Ada says calm describes Domenica . Eve says happy describes Penelope .
+Eve	2	0	9	7	eager describes Nathaniel , says Eve . brave describes Berenice , says Ada .
+Ada	9	7	2	0	eager describes Nathaniel , says Eve . brave describes Berenice , says Ada .
+Ada	2	0	9	7	shy describes Henrietta , says Ada . tired describes Josephine , says Leo .
+Leo	9	7	2	0	shy describes Henrietta , says Ada . tired describes Josephine , says Leo .
+Max	4	2	10	8	Max says brave describes Christophe . Leo says tired describes Nathaniel .
+Leo	10	8	4	2	Max says brave describes Christophe . Leo says tired describes Nathaniel .
+Ivy	4	2	10	8	Ivy says smart describes Octavia . Tom says bold describes Christophe .
+Tom	10	8	4	2	Ivy says smart describes Octavia . Tom says bold describes Christophe .
+Ivy	4	2	10	8	Ivy says shy describes Alessandra . Leo says happy describes Leandro .
+Leo	10	8	4	2	Ivy says shy describes Alessandra . Leo says happy describes Leandro .
+Tom	2	0	9	7	kind describes Christophe , says Tom . calm describes Nathaniel , says Ivy .
+Ivy	9	7	2	0	kind describes Christophe , says Tom . calm describes Nathaniel , says Ivy .
+Ada	4	2	10	8	Ada says eager describes Marisol . Tom says bold describes Isadora .
+Tom	10	8	4	2	Ada says eager describes Marisol . Tom says bold describes Isadora .
+Ivy	2	0	9	7	calm describes Octavia , says Ivy . happy describes Penelope , says Ada .
+Ada	9	7	2	0	calm describes Octavia , says Ivy . happy describes Penelope , says Ada .
+Max	4	2	10	8	Max says bold describes Leandro . Eve says tired describes Josephine .
+Eve	10	8	4	2	Max says bold describes Leandro . Eve says tired describes Josephine .
+Eve	2	0	9	7	eager describes Domenica , says Eve . proud describes Penelope , says Ada .
+Ada	9	7	2	0	eager describes Domenica , says Eve . proud describes Penelope , says Ada .
+Tom	2	0	9	7	quiet describes Marisol , says Tom . eager describes Nathaniel , says Ada .
+Ada	9	7	2	0	quiet describes Marisol , says Tom . eager describes Nathaniel , says Ada .
+Tom	2	0	9	7	smart describes Evangeline , says Tom . sad describes Nathaniel , says Max .
+Max	9	7	2	0	smart describes Evangeline , says Tom . sad describes Nathaniel , says Max .
+Eve	4	2	10	8	Eve says smart describes Marisol . Tom says quiet describes Octavia .
+Tom	10	8	4	2	Eve says smart describes Marisol . Tom says quiet describes Octavia .
+Ivy	2	0	9	7	proud describes Domenica , says Ivy . quiet describes Nathaniel , says Max .
+Max	9	7	2	0	proud describes Domenica , says Ivy . quiet describes Nathaniel , says Max .
+Max	2	0	9	7	quiet describes Marisol , says Max . calm describes Leandro , says Tom .
+Tom	9	7	2	0	quiet describes Marisol , says Max . calm describes Leandro , says Tom .
+Ivy	2	0	9	7	calm describes Evangeline , says Ivy . quiet describes Domenica , says Leo .
+Leo	9	7	2	0	calm describes Evangeline , says Ivy . quiet describes Domenica , says Leo .
+Max	4	2	10	8	Max says bold describes Josephine . Ada says tired describes Nathaniel .
+Ada	10	8	4	2	Max says bold describes Josephine . Ada says tired describes Nathaniel .
+Ivy	2	0	9	7	sad describes Penelope , says Ivy . happy describes Domenica , says Ada .
+Ada	9	7	2	0	sad describes Penelope , says Ivy . happy describes Domenica , says Ada .
+Eve	4	2	10	8	Eve says bold describes Berenice . Tom says tired describes Evangeline .
+Tom	10	8	4	2	Eve says bold describes Berenice . Tom says tired describes Evangeline .
+Leo	4	2	10	8	Leo says kind describes Frederick . Max says eager describes Gabriella .
+Max	10	8	4	2	Leo says kind describes Frederick . Max says eager describes Gabriella .
+Ivy	4	2	10	8	Ivy says quiet describes Alessandra . Tom says calm describes Katarina .
+Tom	10	8	4	2	Ivy says quiet describes Alessandra . Tom says calm describes Katarina .
+Max	2	0	9	7	calm describes Henrietta , says Max . quiet describes Evangeline , says Tom .
+Tom	9	7	2	0	calm describes Henrietta , says Max . quiet describes Evangeline , says Tom .
+Tom	2	0	9	7	smart describes Josephine , says Tom . proud describes Marisol , says Max .
+Max	9	7	2	0	smart describes Josephine , says Tom . proud describes Marisol , says Max .
+Tom	2	0	9	7	calm describes Katarina , says Tom . happy describes Leandro , says Leo .
+Leo	9	7	2	0	calm describes Katarina , says Tom . happy describes Leandro , says Leo .
+Ivy	2	0	9	7	tired describes Katarina , says Ivy . kind describes Gabriella , says Leo .
+Leo	9	7	2	0	tired describes Katarina , says Ivy . kind describes Gabriella , says Leo .
+Ivy	4	2	10	8	Ivy says calm describes Josephine . Leo says sad describes Christophe .
+Leo	10	8	4	2	Ivy says calm describes Josephine . Leo says sad describes Christophe .
+Ada	4	2	10	8	Ada says bold describes Berenice . Leo says happy describes Isadora .
+Leo	10	8	4	2	Ada says bold describes Berenice . Leo says happy describes Isadora .
+Ivy	4	2	10	8	Ivy says quiet describes Domenica . Leo says happy describes Josephine .
+Leo	10	8	4	2	Ivy says quiet describes Domenica . Leo says happy describes Josephine .
+Ivy	2	0	9	7	smart describes Alessandra , says Ivy . brave describes Katarina , says Tom .
+Tom	9	7	2	0	smart describes Alessandra , says Ivy . brave describes Katarina , says Tom .
+Ivy	4	2	10	8	Ivy says proud describes Marisol . Ada says bold describes Domenica .
+Ada	10	8	4	2	Ivy says proud describes Marisol . Ada says bold describes Domenica .
+Tom	4	2	10	8	Tom says proud describes Berenice . Leo says shy describes Katarina .
+Leo	10	8	4	2	Tom says proud describes Berenice . Leo says shy describes Katarina .
+Leo	2	0	9	7	eager describes Leandro , says Leo . brave describes Berenice , says Tom .
+Tom	9	7	2	0	eager describes Leandro , says Leo . brave describes Berenice , says Tom .
+Eve	2	0	9	7	calm describes Isadora , says Eve . sad describes Josephine , says Leo .
+Leo	9	7	2	0	calm describes Isadora , says Eve . sad describes Josephine , says Leo .
+Max	4	2	10	8	Max says happy describes Penelope . Tom says tired describes Frederick .
+Tom	10	8	4	2	Max says happy describes Penelope . Tom says tired describes Frederick .
+Max	4	2	10	8	Max says shy describes Katarina . Ivy says proud describes Frederick .
+Ivy	10	8	4	2	Max says shy describes Katarina . Ivy says proud describes Frederick .
+Ada	4	2	10	8	Ada says quiet describes Isadora . Eve says sad describes Octavia .
+Eve	10	8	4	2	Ada says quiet describes Isadora . Eve says sad describes Octavia .
+Ivy	4	2	10	8	Ivy says kind describes Evangeline . Ada says bold describes Domenica .
+Ada	10	8	4	2	Ivy says kind describes Evangeline . Ada says bold describes Domenica .
+Eve	4	2	10	8	Eve says calm describes Nathaniel . Max says happy describes Henrietta .
+Max	10	8	4	2	Eve says calm describes Nathaniel . Max says happy describes Henrietta .
+Ivy	4	2	10	8	Ivy says kind describes Henrietta . Tom says brave describes Berenice .
+Tom	10	8	4	2	Ivy says kind describes Henrietta . Tom says brave describes Berenice .
+Leo	4	2	10	8	Leo says calm describes Gabriella . Max says quiet describes Alessandra .
+Max	10	8	4	2	Leo says calm describes Gabriella . Max says quiet describes Alessandra .
+Tom	2	0	9	7	kind describes Josephine , says Tom . smart describes Henrietta , says Ada .
+Ada	9	7	2	0	kind describes Josephine , says Tom . smart describes Henrietta , says Ada .
+Tom	4	2	10	8	Tom says brave describes Berenice . Ivy says smart describes Alessandra .
+Ivy	10	8	4	2	Tom says brave describes Berenice . Ivy says smart describes Alessandra .
+Max	4	2	10	8	Max says smart describes Katarina . Eve says calm describes Leandro .
+Eve	10	8	4	2	Max says smart describes Katarina . Eve says calm describes Leandro .
+Eve	2	0	9	7	eager describes Nathaniel , says Eve . quiet describes Gabriella , says Tom .
+Tom	9	7	2	0	eager describes Nathaniel , says Eve . quiet describes Gabriella , says Tom .
+Ada	2	0	9	7	shy describes Marisol , says Ada . happy describes Gabriella , says Leo .
+Leo	9	7	2	0	shy describes Marisol , says Ada . happy describes Gabriella , says Leo .
+Max	4	2	10	8	Max says eager describes Berenice . Tom says calm describes Josephine .
+Tom	10	8	4	2	Max says eager describes Berenice . Tom says calm describes Josephine .
+Eve	2	0	9	7	quiet describes Isadora , says Eve . brave describes Evangeline , says Tom .
+Tom	9	7	2	0	quiet describes Isadora , says Eve . brave describes Evangeline , says Tom .
+Max	4	2	10	8	Max says bold describes Frederick . Ada says smart describes Katarina .
+Ada	10	8	4	2	Max says bold describes Frederick . Ada says smart describes Katarina .
+Tom	2	0	9	7	happy describes Isadora , says Tom . proud describes Nathaniel , says Ivy .
+Ivy	9	7	2	0	happy describes Isadora , says Tom . proud describes Nathaniel , says Ivy .
+Ada	4	2	10	8	Ada says sad describes Isadora . Eve says proud describes Domenica .
+Eve	10	8	4	2	Ada says sad describes Isadora . Eve says proud describes Domenica .
+Max	2	0	9	7	tired describes Marisol , says Max . calm describes Leandro , says Eve .
+Eve	9	7	2	0	tired describes Marisol , says Max . calm describes Leandro , says Eve .
+Eve	2	0	9	7	smart describes Marisol , says Eve . happy describes Penelope , says Ada .
+Ada	9	7	2	0	smart describes Marisol , says Eve . happy describes Penelope , says Ada .
+Eve	2	0	9	7	happy describes Berenice , says Eve . tired describes Alessandra , says Ivy .
+Ivy	9	7	2	0	happy describes Berenice , says Eve . tired describes Alessandra , says Ivy .
+Eve	2	0	9	7	quiet describes Frederick , says Eve . tired describes Katarina , says Ada .
+Ada	9	7	2	0	quiet describes Frederick , says Eve . tired describes Katarina , says Ada .
+Tom	2	0	9	7	bold describes Christophe , says Tom . tired describes Gabriella , says Ada .
+Ada	9	7	2	0	bold describes Christophe , says Tom . tired describes Gabriella , says Ada .
+Leo	4	2	10	8	Leo says shy describes Gabriella . Ivy says calm describes Katarina .
+Ivy	10	8	4	2	Leo says shy describes Gabriella . Ivy says calm describes Katarina .
+Tom	4	2	10	8	Tom says sad describes Gabriella . Eve says tired describes Marisol .
+Eve	10	8	4	2	Tom says sad describes Gabriella . Eve says tired describes Marisol .
+Tom	2	0	9	7	brave describes Christophe , says Tom . shy describes Henrietta , says Ivy .
+Ivy	9	7	2	0	brave describes Christophe , says Tom . shy describes Henrietta , says Ivy .
+Leo	2	0	9	7	calm describes Evangeline , says Leo . proud describes Penelope , says Ada .
+Ada	9	7	2	0	calm describes Evangeline , says Leo . proud describes Penelope , says Ada .
+Max	4	2	10	8	Max says brave describes Josephine . Ada says eager describes Berenice .
+Ada	10	8	4	2	Max says brave describes Josephine . Ada says eager describes Berenice .
+Tom	2	0	9	7	happy describes Nathaniel , says Tom . proud describes Isadora , says Eve .
+Eve	9	7	2	0	happy describes Nathaniel , says Tom . proud describes Isadora , says Eve .
+Leo	4	2	10	8	Leo says calm describes Isadora . Ada says eager describes Evangeline .
+Ada	10	8	4	2	Leo says calm describes Isadora . Ada says eager describes Evangeline .
+Ivy	2	0	9	7	kind describes Leandro , says Ivy . proud describes Christophe , says Max .
+Max	9	7	2	0	kind describes Leandro , says Ivy . proud describes Christophe , says Max .
+Leo	2	0	9	7	shy describes Frederick , says Leo . eager describes Henrietta , says Max .
+Max	9	7	2	0	shy describes Frederick , says Leo . eager describes Henrietta , says Max .
+Tom	4	2	10	8	Tom says kind describes Henrietta . Ivy says smart describes Alessandra .
+Ivy	10	8	4	2	Tom says kind describes Henrietta . Ivy says smart describes Alessandra .
+Leo	2	0	9	7	kind describes Domenica , says Leo . happy describes Christophe , says Tom .
+Tom	9	7	2	0	kind describes Domenica , says Leo . happy describes Christophe , says Tom .
+Ivy	2	0	9	7	happy describes Gabriella , says Ivy . shy describes Octavia , says Ada .
+Ada	9	7	2	0	happy describes Gabriella , says Ivy . shy describes Octavia , says Ada .
+Eve	4	2	10	8	Eve says brave describes Evangeline . Leo says smart describes Marisol .
+Leo	10	8	4	2	Eve says brave describes Evangeline . Leo says smart describes Marisol .
+Ada	2	0	9	7	proud describes Josephine , says Ada . eager describes Penelope , says Leo .
+Leo	9	7	2	0	proud describes Josephine , says Ada . eager describes Penelope , says Leo .
+Ada	4	2	10	8	Ada says eager describes Alessandra . Leo says calm describes Octavia .
+Leo	10	8	4	2	Ada says eager describes Alessandra . Leo says calm describes Octavia .
+Ivy	4	2	10	8	Ivy says sad describes Isadora . Tom says shy describes Frederick .
+Tom	10	8	4	2	Ivy says sad describes Isadora . Tom says shy describes Frederick .
+Max	4	2	10	8	Max says brave describes Nathaniel . Leo says sad describes Josephine .
+Leo	10	8	4	2	Max says brave describes Nathaniel . Leo says sad describes Josephine .
+Eve	2	0	9	7	kind describes Penelope , says Eve . calm describes Evangeline , says Tom .
+Tom	9	7	2	0	kind describes Penelope , says Eve . calm describes Evangeline , says Tom .
+Ada	4	2	10	8	Ada says calm describes Alessandra . Ivy says quiet describes Evangeline .
+Ivy	10	8	4	2	Ada says calm describes Alessandra . Ivy says quiet describes Evangeline .
+Ivy	4	2	10	8	Ivy says smart describes Alessandra . Max says quiet describes Marisol .
+Max	10	8	4	2	Ivy says smart describes Alessandra . Max says quiet describes Marisol .
+Eve	4	2	10	8	Eve says bold describes Josephine . Max says brave describes Frederick .
+Max	10	8	4	2	Eve says bold describes Josephine . Max says brave describes Frederick .
+Leo	4	2	10	8	Leo says bold describes Isadora . Eve says calm describes Henrietta .
+Eve	10	8	4	2	Leo says bold describes Isadora . Eve says calm describes Henrietta .
