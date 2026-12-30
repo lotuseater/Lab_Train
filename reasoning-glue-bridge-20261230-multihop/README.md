@@ -16,3 +16,11 @@ Changing both restores the original answer. The eight queries across long,
 swap, relay and double form one consistency test. bare drops the separator
 between reports. short removes badges. Validation walks each reference
 chain and checks the corresponding report and color placement.
+
+Run python3 curriculum.py to also produce mix.tsv with unchanged training
+texts and 50/25/25% sampling probabilities for synonym, title and direct
+pronoun queries. Heading the query down the chain uses only the introduction.
+title_* and direct_* are evaluation-only controls on the identical held reports.
+A direct query follows the current pronoun even under swaps, so its value
+can change with the intervention. Use constant synonym or title queries
+for the full counterfactual consistency test.
