@@ -1,0 +1,8 @@
+{"id": "held-noimage-animal-en", "photo_id": null, "image": null, "attribute": "animal", "language": "en", "prompt": "Is a non-human animal plainly visible?", "answer": "unknown"}
+{"id": "held-noimage-animal-uk", "photo_id": null, "image": null, "attribute": "animal", "language": "uk", "prompt": "Чи добре видно на зображенні тварину, не людину?", "answer": "невідомо"}
+{"id": "held-noimage-structure-en", "photo_id": null, "image": null, "attribute": "structure", "language": "en", "prompt": "Is a human-made building or shelter plainly visible?", "answer": "unknown"}
+{"id": "held-noimage-structure-uk", "photo_id": null, "image": null, "attribute": "structure", "language": "uk", "prompt": "Чи добре видно на зображенні створену людиною будівлю або укриття?", "answer": "невідомо"}
+{"id": "held-noimage-water-en", "photo_id": null, "image": null, "attribute": "water", "language": "en", "prompt": "Is an open surface of water plainly visible?", "answer": "unknown"}
+{"id": "held-noimage-water-uk", "photo_id": null, "image": null, "attribute": "water", "language": "uk", "prompt": "Чи добре видно на зображенні відкриту поверхню води?", "answer": "невідомо"}
+{"id": "held-noimage-tree-en", "photo_id": null, "image": null, "attribute": "tree", "language": "en", "prompt": "Is a recognizable tree with a trunk or stem plainly visible?", "answer": "unknown"}
+{"id": "held-noimage-tree-uk", "photo_id": null, "image": null, "attribute": "tree", "language": "uk", "prompt": "Чи добре видно на зображенні впізнаване дерево зі стовбуром або стеблом?", "answer": "невідомо"}
