@@ -1,0 +1,15 @@
+Lab source exact pin: 9abd41a8ef407f1e49e3dcd5b3141ffb5487c15e
+Compiler: GCC 14.2, C++23, LibTorch 2.16.0+cpu (verified import), 13 pinned project headers plus formal_engine.cpp / logic_closure.h.
+Actual typed compiler results (forward/exact; count sum):
+dev 256/256 exact; 85/85 sum
+digits 85/85 exact; 85/85 sum
+held_all 768/768 exact; 255/255 sum
+held_longcount 1152/1152 exact; 1152/1152 sum
+held_tollens 240/480 forward; 480/480 exact
+held_tollens_path 97/97 exact
+long 256/256 exact; 85/85 sum
+other 768/768 exact; 255/255 sum
+train 27323/29290 forward; 29290/29290 exact; 11298/11298 sum
+words 256/256 exact; 85/85 sum
+TOTAL 33408/33408 exact, training rows 29290. #395 engine parse/check/grounded/solve 96/96, independent math oracle 96/96.
+No GPU, trainer, tokenization or accuracy claim. Catalog and driver integration still required; use exact logic.
