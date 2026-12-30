@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "bilingual_rows": 492,
+    "worlds": 246,
+    "worlds_per_exact_length_answer_cell": 1
+  },
+  "held": {
+    "bilingual_rows": 1476,
+    "worlds": 738,
+    "worlds_per_exact_length_answer_cell": 3
+  }
+}
