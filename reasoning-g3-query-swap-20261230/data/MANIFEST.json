@@ -1,0 +1,27 @@
+{
+  "eval_only": true,
+  "files": {
+    "held_en-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "832d519549626b9c470af7973ab465cb96fe3d9f1c1f35f1cea2bded988107b4"
+    },
+    "held_en.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "9f19461d7332c8c5d12799a03898c4e81859d9fa7978a76ab95d297d6703dd17",
+      "source_order_sha256": "62d566ef9003756a92af4710d03f44eef65023c74db011060de4a4a9066f91d6"
+    },
+    "held_uk-input.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "52e247eb346cee7306666593ad214ddd59f1b95d1db31286bc04793da68ff60c"
+    },
+    "held_uk.jsonl.gz": {
+      "rows": 1152,
+      "sha256": "53ff542625dec9083ef33fe34867d2e9ee582fa05d4484994b39453bc99f46b3",
+      "source_order_sha256": "bd63b84274e19d40259a91d6afb1c0a24df4a334ad4a78b3997f85093c9f90d0"
+    }
+  },
+  "license": "CC0-1.0",
+  "new_worlds": 0,
+  "source_commit": "aa2d9167dfffa09d68912577ec61077605273415",
+  "source_manifest_sha256": "6d368f57d0945709e17377171461ac6a44175312fa775e861a2723a58ee13e44"
+}
