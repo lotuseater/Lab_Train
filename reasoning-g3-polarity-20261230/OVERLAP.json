@@ -1,0 +1,75 @@
+{
+  "source_revision": "1c36a98f44da8249878c6d8fbba25a5c919f3571",
+  "sources": {
+    "reasoning-formal-refresh-20261230/data/dev.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/digits.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/held_all.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/held_longcount.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 1152,
+      "sha256": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/held_tollens.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/held_tollens_path.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/long.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/other.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/train.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 29290,
+      "sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b",
+      "world_key_matches": 0
+    },
+    "reasoning-formal-refresh-20261230/data/words.jsonl.gz": {
+      "formal_matches": 0,
+      "prompt_matches": 0,
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280",
+      "world_key_matches": 0
+    }
+  }
+}

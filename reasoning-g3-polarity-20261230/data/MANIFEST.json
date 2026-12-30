@@ -1,0 +1,15 @@
+{
+  "base_train_sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b",
+  "license": "CC0-1.0",
+  "train_only": true,
+  "files": {
+    "plain-train.jsonl.gz": {
+      "rows": 864,
+      "sha256": "2c7a35b77cd2dcedc6c0780aed3ea324eb1ce7e490e8cba9507514529850773e"
+    },
+    "crossed-train.jsonl.gz": {
+      "rows": 864,
+      "sha256": "c033346b2e5089da5c808e6865d6b33910e9cc040587a57f097627a7f0c27a1b"
+    }
+  }
+}
