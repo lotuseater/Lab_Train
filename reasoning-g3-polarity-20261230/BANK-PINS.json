@@ -1,0 +1,35 @@
+{
+  "banks": {
+    "crossed": {
+      "files": {
+        "dev.jsonl.gz": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+        "digits.jsonl.gz": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+        "held_all.jsonl.gz": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+        "held_longcount.jsonl.gz": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4",
+        "held_tollens.jsonl.gz": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+        "held_tollens_path.jsonl.gz": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+        "long.jsonl.gz": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+        "other.jsonl.gz": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+        "train.jsonl.gz": "a412f558468b7c339992a25a8f4c793459f9441db7aec4d042963c9f8871998c",
+        "words.jsonl.gz": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+      },
+      "train_rows": 30154
+    },
+    "plain": {
+      "files": {
+        "dev.jsonl.gz": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+        "digits.jsonl.gz": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+        "held_all.jsonl.gz": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+        "held_longcount.jsonl.gz": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4",
+        "held_tollens.jsonl.gz": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+        "held_tollens_path.jsonl.gz": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+        "long.jsonl.gz": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+        "other.jsonl.gz": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+        "train.jsonl.gz": "d6aa1aab677bc825ab59e8e5a8e20d4e590df548f249b95267e4ea498c30d40e",
+        "words.jsonl.gz": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+      },
+      "train_rows": 30154
+    }
+  },
+  "refresh_train_sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b"
+}
