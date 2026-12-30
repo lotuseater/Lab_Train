@@ -1,0 +1,48 @@
+{
+  "revision": "330bf34e0cbd2983560cb559c4606647bf5b37a4",
+  "scope": "Exact NFC, casefold, whitespace-normalized identities only",
+  "sources": {
+    "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_context_matches": 0,
+      "normalized_full_prompt_matches": 0,
+      "rows": 96507,
+      "sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24"
+    },
+    "mixed-topic-27b/replay-version-teacher-pilot-20261230/data/teacher.jsonl": {
+      "id_matches": 0,
+      "normalized_context_matches": 0,
+      "normalized_full_prompt_matches": 0,
+      "rows": 4096,
+      "sha256": "66223a9cffb891bcbca7cd9cc61af300d83a2732858066335c96410e0cb5e734"
+    },
+    "reasoning-asof-ledger-versions-20261228/data/held-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_context_matches": 0,
+      "normalized_full_prompt_matches": 0,
+      "rows": 432,
+      "sha256": "7bfe12a78da703a803a36b07dc8d3d93667125be8d9b9b6ad6cfe98802dd62f5"
+    },
+    "reasoning-asof-ledger-versions-20261228/data/train.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_context_matches": 0,
+      "normalized_full_prompt_matches": 0,
+      "rows": 864,
+      "sha256": "76a43d42a9ab5d449d024405bd1fb39e44f00dcb608d48d6224d9c0a6625b253"
+    },
+    "reasoning-causal-state-prefix-20261230/data/train-writer-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_context_matches": 0,
+      "normalized_full_prompt_matches": 0,
+      "rows": 1920,
+      "sha256": "a46ce74035a033bef6e12f6fe97f5a7f01e566227fd51433a963ee5003dd0e86"
+    },
+    "reasoning-count-causal-prefix-20261230/data/train-writer-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_context_matches": 0,
+      "normalized_full_prompt_matches": 0,
+      "rows": 1536,
+      "sha256": "eb598b09249eb2094e628464dc7171ea88478282a69cbe2b1f1aaedcaad721fd"
+    }
+  }
+}
