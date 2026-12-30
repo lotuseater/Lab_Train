@@ -1,0 +1,23 @@
+{
+  "schema": "axis-chart-qa-v1",
+  "counts": {
+    "dev": {
+      "families": 24,
+      "images": 144,
+      "rows": 576
+    },
+    "held": {
+      "families": 24,
+      "images": 144,
+      "rows": 576
+    },
+    "train": {
+      "families": 120,
+      "images": 720,
+      "rows": 2880
+    }
+  },
+  "archive_sha256": "ed5fb2711cdf984f29ac4cfe068c09d23320e662d7ead665632957145ddb7cbe",
+  "generator_sha256": "eca06af40804130b5917376f905e7a4eb2fa8a593c6c1ad72b5dad43c8aa3ce5",
+  "license": "CC0-1.0"
+}
