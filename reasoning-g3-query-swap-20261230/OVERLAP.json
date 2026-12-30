@@ -1,0 +1,35 @@
+{
+  "banks": {
+    "reasoning-formal-refresh-20261230/data/train.jsonl.gz": {
+      "matches": {
+        "formal": 0,
+        "premise": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "rows": 29290,
+      "sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b"
+    },
+    "reasoning-g3-polarity-20261230/crossed/train.jsonl.gz": {
+      "matches": {
+        "formal": 0,
+        "premise": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "rows": 30154,
+      "sha256": "a412f558468b7c339992a25a8f4c793459f9441db7aec4d042963c9f8871998c"
+    },
+    "reasoning-g3-polarity-20261230/plain/train.jsonl.gz": {
+      "matches": {
+        "formal": 0,
+        "premise": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "rows": 30154,
+      "sha256": "d6aa1aab677bc825ab59e8e5a8e20d4e590df548f249b95267e4ea498c30d40e"
+    }
+  },
+  "source_commit": "aa2d9167dfffa09d68912577ec61077605273415"
+}
