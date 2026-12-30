@@ -1,0 +1,582 @@
+{
+  "baseline": {
+    "native_512": {
+      "answer_tokens": 2577180,
+      "cap": 512,
+      "excluded": 6999,
+      "layout_skips": 0,
+      "pack_sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+      "question_ge_1m": 5,
+      "question_gt_1m": 5,
+      "rows": 96507,
+      "sequence_tokens": 18124078,
+      "statement_ge_1m": 245,
+      "statement_gt_1m": 233,
+      "text_skips": 0,
+      "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    "native_statement_groups_counterfactual": {
+      "groups_removed": 245,
+      "language_after": {
+        "en": 47215,
+        "uk": 42048
+      },
+      "language_before": {
+        "en": 47447,
+        "uk": 42061
+      },
+      "rows_removed": 245,
+      "topics": {
+        "analysis": {
+          "after": 1063,
+          "before": 1063,
+          "share_delta_pp": 0.00326
+        },
+        "concise": {
+          "after": 1712,
+          "before": 1712,
+          "share_delta_pp": 0.00525
+        },
+        "cpp": {
+          "after": 3459,
+          "before": 3647,
+          "share_delta_pp": -0.19943
+        },
+        "drone-navigation": {
+          "after": 1812,
+          "before": 1812,
+          "share_delta_pp": 0.00556
+        },
+        "english-evidence": {
+          "after": 996,
+          "before": 996,
+          "share_delta_pp": 0.00305
+        },
+        "flight-simulation": {
+          "after": 1498,
+          "before": 1498,
+          "share_delta_pp": 0.00459
+        },
+        "logic": {
+          "after": 21514,
+          "before": 21519,
+          "share_delta_pp": 0.06039
+        },
+        "machine-learning": {
+          "after": 1438,
+          "before": 1438,
+          "share_delta_pp": 0.00441
+        },
+        "mathematics": {
+          "after": 4037,
+          "before": 4037,
+          "share_delta_pp": 0.01238
+        },
+        "physics": {
+          "after": 2096,
+          "before": 2096,
+          "share_delta_pp": 0.00643
+        },
+        "planning": {
+          "after": 1102,
+          "before": 1102,
+          "share_delta_pp": 0.00338
+        },
+        "practical-pc": {
+          "after": 1614,
+          "before": 1614,
+          "share_delta_pp": 0.00495
+        },
+        "probability": {
+          "after": 10239,
+          "before": 10239,
+          "share_delta_pp": 0.0314
+        },
+        "python": {
+          "after": 1557,
+          "before": 1557,
+          "share_delta_pp": 0.00477
+        },
+        "recall": {
+          "after": 1073,
+          "before": 1073,
+          "share_delta_pp": 0.00329
+        },
+        "software-engineering": {
+          "after": 1900,
+          "before": 1939,
+          "share_delta_pp": -0.03775
+        },
+        "spatial": {
+          "after": 5838,
+          "before": 5838,
+          "share_delta_pp": 0.0179
+        },
+        "tool-use": {
+          "after": 1239,
+          "before": 1239,
+          "share_delta_pp": 0.0038
+        },
+        "ukrainian": {
+          "after": 25076,
+          "before": 25089,
+          "share_delta_pp": 0.06237
+        }
+      }
+    },
+    "native_statement_hits_by_topic": {
+      "cpp": 188,
+      "logic": 5,
+      "software-engineering": 39,
+      "ukrainian": 13
+    },
+    "native_statement_witness_counts": {
+      "1000000": 12,
+      "314643003": 1
+    },
+    "raw_any_field_groups_counterfactual": {
+      "groups_removed": 685,
+      "language_after": {
+        "en": 46775,
+        "uk": 42032
+      },
+      "language_before": {
+        "en": 47447,
+        "uk": 42061
+      },
+      "rows_removed": 701,
+      "topics": {
+        "analysis": {
+          "after": 1063,
+          "before": 1063,
+          "share_delta_pp": 0.00937
+        },
+        "concise": {
+          "after": 1712,
+          "before": 1712,
+          "share_delta_pp": 0.0151
+        },
+        "cpp": {
+          "after": 3145,
+          "before": 3647,
+          "share_delta_pp": -0.53311
+        },
+        "drone-navigation": {
+          "after": 1812,
+          "before": 1812,
+          "share_delta_pp": 0.01598
+        },
+        "english-evidence": {
+          "after": 996,
+          "before": 996,
+          "share_delta_pp": 0.00878
+        },
+        "flight-simulation": {
+          "after": 1498,
+          "before": 1498,
+          "share_delta_pp": 0.01321
+        },
+        "logic": {
+          "after": 21506,
+          "before": 21519,
+          "share_delta_pp": 0.17513
+        },
+        "machine-learning": {
+          "after": 1438,
+          "before": 1438,
+          "share_delta_pp": 0.01268
+        },
+        "mathematics": {
+          "after": 4005,
+          "before": 4037,
+          "share_delta_pp": -0.00043
+        },
+        "physics": {
+          "after": 2096,
+          "before": 2096,
+          "share_delta_pp": 0.01848
+        },
+        "planning": {
+          "after": 1102,
+          "before": 1102,
+          "share_delta_pp": 0.00972
+        },
+        "practical-pc": {
+          "after": 1614,
+          "before": 1614,
+          "share_delta_pp": 0.01423
+        },
+        "probability": {
+          "after": 10237,
+          "before": 10239,
+          "share_delta_pp": 0.08804
+        },
+        "python": {
+          "after": 1550,
+          "before": 1557,
+          "share_delta_pp": 0.00585
+        },
+        "recall": {
+          "after": 1073,
+          "before": 1073,
+          "share_delta_pp": 0.00946
+        },
+        "software-engineering": {
+          "after": 1807,
+          "before": 1939,
+          "share_delta_pp": -0.13154
+        },
+        "spatial": {
+          "after": 5838,
+          "before": 5838,
+          "share_delta_pp": 0.05148
+        },
+        "tool-use": {
+          "after": 1239,
+          "before": 1239,
+          "share_delta_pp": 0.01093
+        },
+        "ukrainian": {
+          "after": 25076,
+          "before": 25089,
+          "share_delta_pp": 0.20662
+        }
+      }
+    },
+    "raw_digit_runs_prompt_or_response": {
+      "all": {
+        "ge": 995,
+        "gt": 978
+      },
+      "eligible": {
+        "ge": 701,
+        "gt": 689
+      }
+    }
+  },
+  "group_proof": {
+    "distinct_held_numbered_anchors": 772,
+    "exact_held_evidence_matches": 0,
+    "held_evidence_with_numbered_anchors": 1248,
+    "held_prompt_matches": 0,
+    "held_world_ids_sha256": "1f04cbf57c6bca6a804383f90141d30a46a3eeed0c07d616306734fe978db8bf",
+    "held_worlds_by_bank": {
+      "lt360": 128,
+      "lt374": 72,
+      "lt375": 36,
+      "lt377": 48
+    },
+    "scope": "Exact source lineage and normalized evidence; unrelated legacy topics21 rows lack a shared semantic-world key.",
+    "topics21_prompt_rows_with_held_anchor": 0,
+    "training_world_ids_sha256": "eda4c7fc93ac07125fb4630652c1c07a928047374814a544d1a42368a0ad3c98",
+    "training_worlds_by_bank": {
+      "lt360": 512,
+      "lt374": 72,
+      "lt375": 24,
+      "lt377": 64
+    },
+    "used_teacher_ids": 11616,
+    "used_teacher_rows_by_bank": {
+      "lt360": 11850,
+      "lt374": 2787,
+      "lt375": 1840,
+      "lt377": 5900
+    },
+    "world_intersection": 0
+  },
+  "logic": {
+    "native_512": {
+      "answer_tokens": 1954455,
+      "cap": 512,
+      "excluded": 6999,
+      "layout_skips": 0,
+      "pack_sha256": "984faa7d311352caca3c9cd2182d4439bc423d0d01cb0f86fd142f3c00c6b995",
+      "question_ge_1m": 4,
+      "question_gt_1m": 4,
+      "rows": 96507,
+      "sequence_tokens": 18923095,
+      "statement_ge_1m": 192,
+      "statement_gt_1m": 181,
+      "text_skips": 0,
+      "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    "native_statement_groups_counterfactual": {
+      "groups_removed": 192,
+      "language_after": {
+        "en": 47263,
+        "uk": 42053
+      },
+      "language_before": {
+        "en": 47447,
+        "uk": 42061
+      },
+      "rows_removed": 192,
+      "topics": {
+        "analysis": {
+          "after": 863,
+          "before": 863,
+          "share_delta_pp": 0.00207
+        },
+        "concise": {
+          "after": 1712,
+          "before": 1712,
+          "share_delta_pp": 0.00411
+        },
+        "cpp": {
+          "after": 2976,
+          "before": 3122,
+          "share_delta_pp": -0.15597
+        },
+        "drone-navigation": {
+          "after": 1014,
+          "before": 1014,
+          "share_delta_pp": 0.00244
+        },
+        "english-evidence": {
+          "after": 772,
+          "before": 772,
+          "share_delta_pp": 0.00185
+        },
+        "flight-simulation": {
+          "after": 694,
+          "before": 694,
+          "share_delta_pp": 0.00167
+        },
+        "logic": {
+          "after": 17293,
+          "before": 17298,
+          "share_delta_pp": 0.03595
+        },
+        "logic-lt360": {
+          "after": 11850,
+          "before": 11850,
+          "share_delta_pp": 0.02846
+        },
+        "logic-lt374": {
+          "after": 2787,
+          "before": 2787,
+          "share_delta_pp": 0.00669
+        },
+        "logic-lt375": {
+          "after": 1840,
+          "before": 1840,
+          "share_delta_pp": 0.00442
+        },
+        "logic-lt377": {
+          "after": 5900,
+          "before": 5900,
+          "share_delta_pp": 0.01417
+        },
+        "machine-learning": {
+          "after": 506,
+          "before": 506,
+          "share_delta_pp": 0.00122
+        },
+        "mathematics": {
+          "after": 2657,
+          "before": 2657,
+          "share_delta_pp": 0.00638
+        },
+        "physics": {
+          "after": 993,
+          "before": 993,
+          "share_delta_pp": 0.00238
+        },
+        "planning": {
+          "after": 933,
+          "before": 933,
+          "share_delta_pp": 0.00224
+        },
+        "practical-pc": {
+          "after": 470,
+          "before": 470,
+          "share_delta_pp": 0.00113
+        },
+        "probability": {
+          "after": 8171,
+          "before": 8171,
+          "share_delta_pp": 0.01962
+        },
+        "python": {
+          "after": 673,
+          "before": 673,
+          "share_delta_pp": 0.00162
+        },
+        "recall": {
+          "after": 877,
+          "before": 877,
+          "share_delta_pp": 0.00211
+        },
+        "software-engineering": {
+          "after": 926,
+          "before": 959,
+          "share_delta_pp": -0.03464
+        },
+        "spatial": {
+          "after": 4581,
+          "before": 4581,
+          "share_delta_pp": 0.011
+        },
+        "tool-use": {
+          "after": 1041,
+          "before": 1041,
+          "share_delta_pp": 0.0025
+        },
+        "ukrainian": {
+          "after": 19787,
+          "before": 19795,
+          "share_delta_pp": 0.03858
+        }
+      }
+    },
+    "native_statement_hits_by_topic": {
+      "cpp": 146,
+      "logic": 5,
+      "software-engineering": 33,
+      "ukrainian": 8
+    },
+    "native_statement_witness_counts": {
+      "1000000": 11,
+      "314643003": 0
+    },
+    "raw_any_field_groups_counterfactual": {
+      "groups_removed": 536,
+      "language_after": {
+        "en": 46919,
+        "uk": 42048
+      },
+      "language_before": {
+        "en": 47447,
+        "uk": 42061
+      },
+      "rows_removed": 541,
+      "topics": {
+        "analysis": {
+          "after": 863,
+          "before": 863,
+          "share_delta_pp": 0.00586
+        },
+        "concise": {
+          "after": 1712,
+          "before": 1712,
+          "share_delta_pp": 0.01163
+        },
+        "cpp": {
+          "after": 2729,
+          "before": 3122,
+          "share_delta_pp": -0.42053
+        },
+        "drone-navigation": {
+          "after": 1014,
+          "before": 1014,
+          "share_delta_pp": 0.00689
+        },
+        "english-evidence": {
+          "after": 772,
+          "before": 772,
+          "share_delta_pp": 0.00524
+        },
+        "flight-simulation": {
+          "after": 694,
+          "before": 694,
+          "share_delta_pp": 0.00471
+        },
+        "logic": {
+          "after": 17289,
+          "before": 17298,
+          "share_delta_pp": 0.1074
+        },
+        "logic-lt360": {
+          "after": 11850,
+          "before": 11850,
+          "share_delta_pp": 0.08051
+        },
+        "logic-lt374": {
+          "after": 2787,
+          "before": 2787,
+          "share_delta_pp": 0.01893
+        },
+        "logic-lt375": {
+          "after": 1840,
+          "before": 1840,
+          "share_delta_pp": 0.0125
+        },
+        "logic-lt377": {
+          "after": 5900,
+          "before": 5900,
+          "share_delta_pp": 0.04008
+        },
+        "machine-learning": {
+          "after": 506,
+          "before": 506,
+          "share_delta_pp": 0.00344
+        },
+        "mathematics": {
+          "after": 2647,
+          "before": 2657,
+          "share_delta_pp": 0.00681
+        },
+        "physics": {
+          "after": 993,
+          "before": 993,
+          "share_delta_pp": 0.00675
+        },
+        "planning": {
+          "after": 933,
+          "before": 933,
+          "share_delta_pp": 0.00634
+        },
+        "practical-pc": {
+          "after": 470,
+          "before": 470,
+          "share_delta_pp": 0.00319
+        },
+        "probability": {
+          "after": 8170,
+          "before": 8171,
+          "share_delta_pp": 0.05439
+        },
+        "python": {
+          "after": 667,
+          "before": 673,
+          "share_delta_pp": -0.00217
+        },
+        "recall": {
+          "after": 877,
+          "before": 877,
+          "share_delta_pp": 0.00596
+        },
+        "software-engineering": {
+          "after": 845,
+          "before": 959,
+          "share_delta_pp": -0.12162
+        },
+        "spatial": {
+          "after": 4581,
+          "before": 4581,
+          "share_delta_pp": 0.03112
+        },
+        "tool-use": {
+          "after": 1041,
+          "before": 1041,
+          "share_delta_pp": 0.00707
+        },
+        "ukrainian": {
+          "after": 19787,
+          "before": 19795,
+          "share_delta_pp": 0.12549
+        }
+      }
+    },
+    "raw_digit_runs_prompt_or_response": {
+      "all": {
+        "ge": 835,
+        "gt": 819
+      },
+      "eligible": {
+        "ge": 541,
+        "gt": 530
+      }
+    }
+  }
+}
