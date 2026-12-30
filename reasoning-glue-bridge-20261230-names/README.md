@@ -40,3 +40,18 @@ The C++ formal engine parsed and grounded the 96 stored training variants
 and 40 evaluation variants and reproduced all 136 answers. This is a
 diagnostic for the specialist and input glue. It does not revise the
 approved refresh bank or alter any scheduled training.
+
+## Length extension
+
+Run `python3 length.py /tmp/length-banks`. Compare mixed (3/4/3/4),
+wide (3/4/5/6) and wide2 (3/4/6/5) from the same initial model. Each
+training bank contains 72 examples, with the same 24 logic examples in
+the same order, six occurrences per name balanced across answers.
+Only the second person's name varies in logic. The longer names have
+different letters too, so the comparison is not a pure length effect.
+All dev and words panels are unchanged. The first 16 long rows are
+unchanged. beyond.jsonl adds eight held names at each length 7 and 8,
+aligned to the same eight logic dev cases. Each name occurs in one
+held case. All names in the long split are absent as training names.
+No evaluation rows should be used for training. Snapshots wide.jsonl
+and wide2.jsonl store only the changed subject. Use --write to regenerate.
