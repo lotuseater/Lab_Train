@@ -1,0 +1,107 @@
+{
+  "writer": "GPT-6.2 Sol",
+  "license": "CC0-1.0",
+  "source": "BOARD 9834,11245,11259; Lab_Train #360/#374/#375",
+  "files": {
+    "train-00.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "eb6a95a825eb6fee2d7768d678ee720e1861a30b83f710ed2ec6f21cd8848623"
+    },
+    "train-01.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "7bb6652795d680b36e40b00c52c682077ecc5674780c9d76027937f6298346e0"
+    },
+    "train-02.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "d6c62092a8bd2e160a7042a1682774ebc18fe5b11c2df7740bc3ca7d26d07966"
+    },
+    "train-03.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "e8fba3862fc65cd427879efea18a583b8fb99953f990cf77651c20c093ef45a5"
+    },
+    "train-04.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "3f2842a7cb42800dca0e84aa2fcf0884b29a85486a775ba5f45eeb77a6401282"
+    },
+    "train-05.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "781b753e581073a1ff9e2e5ce33e6da703a202862ff592e48a76b8aadd52b994"
+    },
+    "train-06.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "b69179ae74dcdea46a81127aa45b85fe456fbe5510fd92566afc8aa7c93b765e"
+    },
+    "train-07.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "110b8c463c4cef3d2b4a2def90dbcb5cfaa9d92737ce0efbc96b5414f26aca80"
+    },
+    "held-input-00.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "d436658038686191c63ab6c3eab7032d5567dbeb19ae6639fa0912c3a6a9a1cb"
+    },
+    "held-key-00.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "8a5f3499acb6c07bf1206c67cd3dc1326ab4a6b3d9bc580c5f83840a9dbbb2b3"
+    },
+    "held-input-01.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "0994d8dbe89067ff050fdcf2d045afee0640f2c42ad96f0f6deb2d67f0c96db7"
+    },
+    "held-key-01.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "2bc679846655a566f4f2302a99a0f7f890da3ed92a56a8d04f6a6052780741df"
+    },
+    "held-input-02.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "0583046384fadeff94f9a6b29ebfa6b25ac42340c146e324d9cfc21db53d95eb"
+    },
+    "held-key-02.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "757ee3697db270945c818e34fd3ce411c305cc57d9d258044cce27776e858fce"
+    },
+    "held-input-03.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "d0f0ac3d59613fbc8be03bd066db0c1a2401ba5bf67e81cfadfaedc4f5e47c6e"
+    },
+    "held-key-03.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "2afeed94c52b0f2118e6ba386a2138f8713d79d310b4c8da593f4b0c78a931fa"
+    },
+    "held-input-04.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "8778c11b825c1708aefba83f7d627a07e86798cf5c8a4976d30be1c74caf604d"
+    },
+    "held-key-04.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "6f88dd55a3d894098265fbbb596f4d4db4995ede5c5303e8e061f5894024a323"
+    },
+    "held-input-05.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "796069778ac09a0737bb65fae23edb70d940da4c122b84432c37d5deefae258d"
+    },
+    "held-key-05.jsonl": {
+      "groups": 16,
+      "prompts": 384,
+      "sha256": "07740e6feca5e9cd63121a9df24a04db7a981a1dac91b748a747f11ac93aea4f"
+    }
+  }
+}
