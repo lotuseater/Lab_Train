@@ -1,0 +1,49 @@
+{
+  "native_train": "native/train.jsonl",
+  "native_dev": "native/dev.jsonl",
+  "stages": {
+    "A": "native_train",
+    "B2": "native_train",
+    "C": [
+      "native_train",
+      "text_train"
+    ],
+    "story": "lessons",
+    "recursive_reader": "recursive/arithmetic.jsonl"
+  },
+  "text_train": [
+    "reasoning/train.jsonl",
+    "reasoning/language.jsonl",
+    "recursive/arithmetic.jsonl",
+    "recursive/logic.jsonl",
+    "recursive/probability.jsonl"
+  ],
+  "evaluation_only": [
+    "native/dev.jsonl",
+    "dev",
+    "challenge"
+  ],
+  "sha256": {
+    "lessons/aliases": "b637b70e33242db318f0f8bebbbe2df0f01e1e225a141a55d2905dbea218d3f9",
+    "lessons/base_grammar": "b7b5a7d24daca790446c4c7d55f0d18e2b4e3e679fd3d8b5bc268ed9c38c9673",
+    "lessons/governors": "bedeb8c22b5effd56123ec89ac5eb74e9d15305dcc27b5878ee03d82b3ee96bb",
+    "lessons/grammar": "98edf9799e5ff901db6988313db71901c1a0db75a653244c6051128326658c92",
+    "lessons/mixed": "0353920e486bb035f0f8ba469bcbbeabce65f1ad995c8e8c38a5c4a1c9a5d3b5",
+    "lessons/scope": "ce6f667c0cb8e48269336040c5f8fb5e9e6bc780d5b23189ac41881a3fd8cd0b",
+    "lessons/scope_plus": "9cb38dc259dc436a028d9e7b2c02b349e0a8b3855411a770fe34ac8bef239d1b",
+    "lessons/semantics.tsv": "d3c258e10e2d1e3d0bf08f9eadb38969eba96fdf6c63d921701fa9107fdb7158",
+    "lessons/teach.tsv": "173030d5210bfbf6cc94c6f8743145936d51a5d1c2d745bd67a116bc3b12ab25",
+    "lessons/train": "d67e1b4d3bbcf20c20feead391cc29688ba6f1d2ffd445ea018e8b2face5a4bb",
+    "recursive/arithmetic.jsonl": "dda72fed14ec68a69b2b8492f2e14ded62f7cea2c96b642dc5a8ef237ff03dd2",
+    "recursive/logic.jsonl": "74dc4cbdc4a6c68f0c0391a70eabf6b854a1d9e81daa44e3af7cd043a67a94c2",
+    "recursive/probability.jsonl": "87fb5dc36174f377501d285b6d6ab0b264bc75d9734f482c76ae545fd9a54960",
+    "reasoning/language.jsonl": "9f0be0e730a972a35624cfecd42e451221f23b78d1797a0ab3cf777a11f5a4cf",
+    "reasoning/train.jsonl": "1571ce7c50156280572f8773f461439491c430d3625d104e6734403737a31de4",
+    "native/dev.jsonl": "f3a64b3ad6bdd1301c11342d767fe7bc1f561e26f5446c98337fe659e9524eb5",
+    "native/train.jsonl": "2409d8370730ff2b983c11eec992ec8e426294779391955cfe9338046c085af3",
+    "dev/inputs.jsonl": "9cb405394b5fe194a27b572c1e8618c13e4113a4d658b3b4eabd0907af225966",
+    "dev/keys.jsonl": "3ac777e79ad4be63c324ae207738a0d1088615524b232974529db54bedd9361c",
+    "challenge/inputs.jsonl": "5235de2d5c6f461f58cd588786f0d1415138326b080c775d18eb36f4391fe73d",
+    "challenge/keys.jsonl": "8e36710dac7642f5df1f988eee8de9763e72c5794a9ad1b037b3c84bb74cd8de"
+  }
+}
