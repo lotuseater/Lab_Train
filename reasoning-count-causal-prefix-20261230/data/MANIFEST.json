@@ -1,0 +1,40 @@
+{
+  "files": {
+    "held-key.jsonl.gz": {
+      "rows": 512,
+      "sha256": "800982eaa27724f4fffce3f530267ebe2192e7a7929b6225f6b18d4ee4d72f82"
+    },
+    "held-queries.jsonl.gz": {
+      "rows": 512,
+      "sha256": "f6c9496dc426eac97fcaf96a2db02271237ce6b5c41ac0e03af20ae29168823f"
+    },
+    "held-writer-input.jsonl.gz": {
+      "rows": 512,
+      "sha256": "c6bf3e8201e4217253fbc95be3287547e948c93042b5fdb45ee74d7749608534"
+    },
+    "train-key.jsonl.gz": {
+      "rows": 1536,
+      "sha256": "85070bff2d8e001965700613224e64ab48c5c8e42b9d4a9ee58730994d507d59"
+    },
+    "train-queries.jsonl.gz": {
+      "rows": 1536,
+      "sha256": "11a2fa8dfe930dfe1cbe3dcd32793e05336be6adc616b8d361cf8c0300956e8c"
+    },
+    "train-writer-input.jsonl.gz": {
+      "rows": 1536,
+      "sha256": "eb598b09249eb2094e628464dc7171ea88478282a69cbe2b1f1aaedcaad721fd"
+    }
+  },
+  "license": "CC0-1.0",
+  "source": "Original synthetic bilingual narratives, BOARD 10860 and 10865",
+  "splits": {
+    "held": {
+      "seed": 108650,
+      "worlds": 128
+    },
+    "train": {
+      "seed": 108600,
+      "worlds": 384
+    }
+  }
+}
