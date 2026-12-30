@@ -1,0 +1,256 @@
+Tom	9	11	2	0	calm describes Gary , says Ivy . Tom says Finn looks proud . shy describes Milo , says Ada .
+Ivy	2	0	9	11	calm describes Gary , says Ivy . Tom says Finn looks proud . shy describes Milo , says Ada .
+Eve	15	13	9	11	proud describes Iris , says Max . Tom says Axel looks eager . smart describes Gary , says Eve .
+Tom	9	11	15	13	proud describes Iris , says Max . Tom says Axel looks eager . smart describes Gary , says Eve .
+Ivy	2	4	8	6	Ivy says Kyle looks sad . kind describes Dora , says Tom . Eve says Axel looks tired .
+Tom	8	6	2	4	Ivy says Kyle looks sad . kind describes Dora , says Tom . Eve says Axel looks tired .
+Ada	2	0	15	13	quiet describes Pete , says Ada . Max says Gary looks smart . shy describes Milo , says Eve .
+Eve	15	13	2	0	quiet describes Pete , says Ada . Max says Gary looks smart . shy describes Milo , says Eve .
+Leo	4	2	6	8	Leo says calm describes Kyle . Cleo looks proud , says Eve . Tom says eager describes Axel .
+Eve	6	8	4	2	Leo says calm describes Kyle . Cleo looks proud , says Eve . Tom says eager describes Axel .
+Tom	2	4	15	17	Tom says Finn looks tired . bold describes Gary , says Ivy . Max says Cleo looks eager .
+Max	15	17	2	4	Tom says Finn looks tired . bold describes Gary , says Ivy . Max says Cleo looks eager .
+Max	2	0	9	11	bold describes Boyd , says Max . Tom says Kyle looks quiet . tired describes Gary , says Leo .
+Tom	9	11	2	0	bold describes Boyd , says Max . Tom says Kyle looks quiet . tired describes Gary , says Leo .
+Max	8	6	2	4	Ivy says Hope looks shy . bold describes Nora , says Max . Leo says Pete looks brave .
+Ivy	2	4	8	6	Ivy says Hope looks shy . bold describes Nora , says Max . Leo says Pete looks brave .
+Tom	4	2	6	8	Tom says tired describes Orla . Pete looks eager , says Eve . Leo says shy describes Gary .
+Eve	6	8	4	2	Tom says tired describes Orla . Pete looks eager , says Eve . Leo says shy describes Gary .
+Eve	15	13	9	11	sad describes Ezra , says Max . Leo says Jack looks smart . happy describes Gary , says Eve .
+Leo	9	11	15	13	sad describes Ezra , says Max . Leo says Jack looks smart . happy describes Gary , says Eve .
+Tom	9	11	2	0	quiet describes Jack , says Eve . Tom says Ezra looks tired . sad describes Gary , says Max .
+Eve	2	0	9	11	quiet describes Jack , says Eve . Tom says Ezra looks tired . sad describes Gary , says Max .
+Leo	8	6	15	17	Eve says Cleo looks eager . kind describes Jack , says Leo . Ada says Milo looks sad .
+Ada	15	17	8	6	Eve says Cleo looks eager . kind describes Jack , says Leo . Ada says Milo looks sad .
+Max	15	13	9	11	calm describes Axel , says Leo . Ada says Kyle looks brave . shy describes Cleo , says Max .
+Ada	9	11	15	13	calm describes Axel , says Leo . Ada says Kyle looks brave . shy describes Cleo , says Max .
+Tom	0	2	11	9	Jack looks kind , says Tom . Ada says quiet describes Finn . Cleo looks happy , says Max .
+Ada	11	9	0	2	Jack looks kind , says Tom . Ada says quiet describes Finn . Cleo looks happy , says Max .
+Ivy	0	2	11	9	Boyd looks bold , says Ivy . Eve says happy describes Gary . Axel looks brave , says Max .
+Eve	11	9	0	2	Boyd looks bold , says Ivy . Eve says happy describes Gary . Axel looks brave , says Max .
+Tom	6	8	4	2	Ada says eager describes Dora . Kyle looks happy , says Tom . Max says calm describes Boyd .
+Ada	4	2	6	8	Ada says eager describes Dora . Kyle looks happy , says Tom . Max says calm describes Boyd .
+Ivy	4	2	6	8	Ivy says quiet describes Hope . Nora looks kind , says Leo . Ada says brave describes Orla .
+Leo	6	8	4	2	Ivy says quiet describes Hope . Nora looks kind , says Leo . Ada says brave describes Orla .
+Tom	15	13	9	11	eager describes Ezra , says Leo . Ivy says Cleo looks calm . shy describes Boyd , says Tom .
+Ivy	9	11	15	13	eager describes Ezra , says Leo . Ivy says Cleo looks calm . shy describes Boyd , says Tom .
+Tom	2	0	15	13	happy describes Milo , says Tom . Ivy says Nora looks brave . kind describes Axel , says Leo .
+Leo	15	13	2	0	happy describes Milo , says Tom . Ivy says Nora looks brave . kind describes Axel , says Leo .
+Eve	15	17	2	4	Leo says Gary looks kind . tired describes Milo , says Max . Eve says Iris looks quiet .
+Leo	2	4	15	17	Leo says Gary looks kind . tired describes Milo , says Max . Eve says Iris looks quiet .
+Eve	15	13	9	11	bold describes Boyd , says Leo . Max says Dora looks calm . smart describes Pete , says Eve .
+Max	9	11	15	13	bold describes Boyd , says Leo . Max says Dora looks calm . smart describes Pete , says Eve .
+Ada	9	11	2	0	tired describes Lila , says Ivy . Ada says Hope looks calm . shy describes Ezra , says Leo .
+Ivy	2	0	9	11	tired describes Lila , says Ivy . Ada says Hope looks calm . shy describes Ezra , says Leo .
+Leo	6	8	17	15	Ada says kind describes Finn . Jack looks bold , says Leo . Tom says sad describes Nora .
+Tom	17	15	6	8	Ada says kind describes Finn . Jack looks bold , says Leo . Tom says sad describes Nora .
+Leo	13	15	11	9	Orla looks eager , says Max . Eve says smart describes Gary . Nora looks happy , says Leo .
+Eve	11	9	13	15	Orla looks eager , says Max . Eve says smart describes Gary . Nora looks happy , says Leo .
+Ada	4	2	6	8	Ada says quiet describes Axel . Gary looks bold , says Leo . Eve says sad describes Boyd .
+Leo	6	8	4	2	Ada says quiet describes Axel . Gary looks bold , says Leo . Eve says sad describes Boyd .
+Max	15	13	9	11	sad describes Milo , says Tom . Leo says Finn looks eager . kind describes Kyle , says Max .
+Leo	9	11	15	13	sad describes Milo , says Tom . Leo says Finn looks eager . kind describes Kyle , says Max .
+Eve	4	2	6	8	Eve says quiet describes Iris . Orla looks calm , says Ada . Ivy says smart describes Cleo .
+Ada	6	8	4	2	Eve says quiet describes Iris . Orla looks calm , says Ada . Ivy says smart describes Cleo .
+Max	9	11	15	13	happy describes Milo , says Eve . Max says Hope looks proud . eager describes Pete , says Tom .
+Tom	15	13	9	11	happy describes Milo , says Eve . Max says Hope looks proud . eager describes Pete , says Tom .
+Ada	11	9	13	15	Hope looks quiet , says Leo . Ada says bold describes Orla . Milo looks calm , says Eve .
+Eve	13	15	11	9	Hope looks quiet , says Leo . Ada says bold describes Orla . Milo looks calm , says Eve .
+Leo	2	4	15	17	Leo says Lila looks happy . proud describes Boyd , says Eve . Ada says Gary looks sad .
+Ada	15	17	2	4	Leo says Lila looks happy . proud describes Boyd , says Eve . Ada says Gary looks sad .
+Ivy	15	17	8	6	Tom says Axel looks eager . calm describes Dora , says Leo . Ivy says Cleo looks proud .
+Leo	8	6	15	17	Tom says Axel looks eager . calm describes Dora , says Leo . Ivy says Cleo looks proud .
+Max	2	4	8	6	Max says Jack looks shy . happy describes Boyd , says Ada . Ivy says Milo looks proud .
+Ada	8	6	2	4	Max says Jack looks shy . happy describes Boyd , says Ada . Ivy says Milo looks proud .
+Max	17	15	6	8	Ada says bold describes Ezra . Orla looks proud , says Eve . Max says smart describes Nora .
+Eve	6	8	17	15	Ada says bold describes Ezra . Orla looks proud , says Eve . Max says smart describes Nora .
+Leo	9	11	2	0	happy describes Nora , says Tom . Leo says Pete looks bold . brave describes Boyd , says Eve .
+Tom	2	0	9	11	happy describes Nora , says Tom . Leo says Pete looks bold . brave describes Boyd , says Eve .
+Ivy	0	2	11	9	Pete looks quiet , says Ivy . Leo says calm describes Lila . Ezra looks tired , says Eve .
+Leo	11	9	0	2	Pete looks quiet , says Ivy . Leo says calm describes Lila . Ezra looks tired , says Eve .
+Ivy	0	2	13	15	Axel looks brave , says Ivy . Max says proud describes Hope . Dora looks quiet , says Ada .
+Ada	13	15	0	2	Axel looks brave , says Ivy . Max says proud describes Hope . Dora looks quiet , says Ada .
+Ada	13	15	0	2	Iris looks tired , says Leo . Eve says sad describes Ezra . Nora looks bold , says Ada .
+Leo	0	2	13	15	Iris looks tired , says Leo . Eve says sad describes Ezra . Nora looks bold , says Ada .
+Ada	6	8	4	2	Eve says sad describes Nora . Axel looks happy , says Ada . Max says shy describes Jack .
+Eve	4	2	6	8	Eve says sad describes Nora . Axel looks happy , says Ada . Max says shy describes Jack .
+Ivy	6	8	17	15	Eve says eager describes Pete . Finn looks calm , says Ivy . Max says smart describes Orla .
+Max	17	15	6	8	Eve says eager describes Pete . Finn looks calm , says Ivy . Max says smart describes Orla .
+Ivy	2	0	9	11	eager describes Axel , says Ivy . Max says Kyle looks happy . proud describes Jack , says Eve .
+Max	9	11	2	0	eager describes Axel , says Ivy . Max says Kyle looks happy . proud describes Jack , says Eve .
+Ivy	2	0	15	13	calm describes Lila , says Ivy . Tom says Kyle looks kind . quiet describes Orla , says Eve .
+Eve	15	13	2	0	calm describes Lila , says Ivy . Tom says Kyle looks kind . quiet describes Orla , says Eve .
+Tom	11	9	0	2	Pete looks tired , says Ivy . Tom says brave describes Hope . Gary looks kind , says Max .
+Ivy	0	2	11	9	Pete looks tired , says Ivy . Tom says brave describes Hope . Gary looks kind , says Max .
+Leo	6	8	4	2	Tom says happy describes Pete . Iris looks quiet , says Leo . Ada says bold describes Axel .
+Tom	4	2	6	8	Tom says happy describes Pete . Iris looks quiet , says Leo . Ada says bold describes Axel .
+Eve	8	6	15	17	Leo says Iris looks shy . tired describes Gary , says Eve . Tom says Axel looks kind .
+Tom	15	17	8	6	Leo says Iris looks shy . tired describes Gary , says Eve . Tom says Axel looks kind .
+Max	0	2	13	15	Pete looks tired , says Max . Leo says smart describes Ezra . Hope looks bold , says Eve .
+Eve	13	15	0	2	Pete looks tired , says Max . Leo says smart describes Ezra . Hope looks bold , says Eve .
+Max	17	15	4	2	Ada says shy describes Dora . Ezra looks sad , says Leo . Max says eager describes Gary .
+Ada	4	2	17	15	Ada says shy describes Dora . Ezra looks sad , says Leo . Max says eager describes Gary .
+Leo	0	2	13	15	Gary looks smart , says Leo . Eve says happy describes Jack . Finn looks eager , says Ada .
+Ada	13	15	0	2	Gary looks smart , says Leo . Eve says happy describes Jack . Finn looks eager , says Ada .
+Leo	6	8	4	2	Max says shy describes Finn . Pete looks kind , says Leo . Eve says tired describes Cleo .
+Max	4	2	6	8	Max says shy describes Finn . Pete looks kind , says Leo . Eve says tired describes Cleo .
+Eve	9	11	15	13	bold describes Cleo , says Ada . Eve says Dora looks shy . quiet describes Finn , says Leo .
+Leo	15	13	9	11	bold describes Cleo , says Ada . Eve says Dora looks shy . quiet describes Finn , says Leo .
+Tom	8	6	15	17	Max says Nora looks sad . happy describes Hope , says Tom . Ivy says Ezra looks smart .
+Ivy	15	17	8	6	Max says Nora looks sad . happy describes Hope , says Tom . Ivy says Ezra looks smart .
+Ada	17	15	6	8	Leo says smart describes Ezra . Gary looks bold , says Ivy . Ada says tired describes Hope .
+Ivy	6	8	17	15	Leo says smart describes Ezra . Gary looks bold , says Ivy . Ada says tired describes Hope .
+Tom	4	2	17	15	Tom says brave describes Lila . Hope looks sad , says Eve . Max says kind describes Pete .
+Max	17	15	4	2	Tom says brave describes Lila . Hope looks sad , says Eve . Max says kind describes Pete .
+Ivy	0	2	11	9	Jack looks calm , says Ivy . Eve says smart describes Nora . Finn looks kind , says Max .
+Eve	11	9	0	2	Jack looks calm , says Ivy . Eve says smart describes Nora . Finn looks kind , says Max .
+Leo	6	8	17	15	Ada says eager describes Orla . Ezra looks sad , says Leo . Tom says brave describes Axel .
+Tom	17	15	6	8	Ada says eager describes Orla . Ezra looks sad , says Leo . Tom says brave describes Axel .
+Eve	2	0	15	13	kind describes Jack , says Eve . Leo says Dora looks shy . proud describes Kyle , says Ada .
+Ada	15	13	2	0	kind describes Jack , says Eve . Leo says Dora looks shy . proud describes Kyle , says Ada .
+Eve	15	13	9	11	brave describes Dora , says Leo . Ivy says Gary looks shy . proud describes Cleo , says Eve .
+Ivy	9	11	15	13	brave describes Dora , says Leo . Ivy says Gary looks shy . proud describes Cleo , says Eve .
+Max	6	8	17	15	Ivy says eager describes Dora . Finn looks brave , says Max . Eve says sad describes Jack .
+Eve	17	15	6	8	Ivy says eager describes Dora . Finn looks brave , says Max . Eve says sad describes Jack .
+Ada	11	9	0	2	Kyle looks sad , says Tom . Ada says kind describes Ezra . Cleo looks brave , says Ivy .
+Tom	0	2	11	9	Kyle looks sad , says Tom . Ada says kind describes Ezra . Cleo looks brave , says Ivy .
+Max	15	13	9	11	shy describes Pete , says Tom . Ivy says Dora looks calm . tired describes Jack , says Max .
+Ivy	9	11	15	13	shy describes Pete , says Tom . Ivy says Dora looks calm . tired describes Jack , says Max .
+Ada	9	11	2	0	smart describes Milo , says Eve . Ada says Hope looks tired . proud describes Jack , says Leo .
+Eve	2	0	9	11	smart describes Milo , says Eve . Ada says Hope looks tired . proud describes Jack , says Leo .
+Ivy	13	15	11	9	Lila looks calm , says Eve . Leo says shy describes Milo . Jack looks quiet , says Ivy .
+Leo	11	9	13	15	Lila looks calm , says Eve . Leo says shy describes Milo . Jack looks quiet , says Ivy .
+Ada	17	15	4	2	Leo says kind describes Nora . Gary looks bold , says Tom . Ada says eager describes Hope .
+Leo	4	2	17	15	Leo says kind describes Nora . Gary looks bold , says Tom . Ada says eager describes Hope .
+Eve	4	2	6	8	Eve says brave describes Iris . Orla looks sad , says Ivy . Tom says kind describes Lila .
+Ivy	6	8	4	2	Eve says brave describes Iris . Orla looks sad , says Ivy . Tom says kind describes Lila .
+Tom	6	8	4	2	Max says calm describes Kyle . Orla looks shy , says Tom . Leo says smart describes Lila .
+Max	4	2	6	8	Max says calm describes Kyle . Orla looks shy , says Tom . Leo says smart describes Lila .
+Ada	15	17	8	6	Eve says Ezra looks bold . brave describes Boyd , says Ivy . Ada says Cleo looks happy .
+Ivy	8	6	15	17	Eve says Ezra looks bold . brave describes Boyd , says Ivy . Ada says Cleo looks happy .
+Ada	13	15	0	2	Dora looks kind , says Ivy . Tom says calm describes Orla . Nora looks proud , says Ada .
+Ivy	0	2	13	15	Dora looks kind , says Ivy . Tom says calm describes Orla . Nora looks proud , says Ada .
+Ada	8	6	2	4	Eve says Boyd looks shy . proud describes Cleo , says Ada . Leo says Gary looks kind .
+Eve	2	4	8	6	Eve says Boyd looks shy . proud describes Cleo , says Ada . Leo says Gary looks kind .
+Max	0	2	11	9	Boyd looks smart , says Max . Tom says quiet describes Nora . Dora looks kind , says Ivy .
+Tom	11	9	0	2	Boyd looks smart , says Max . Tom says quiet describes Nora . Dora looks kind , says Ivy .
+Leo	0	2	11	9	Cleo looks smart , says Leo . Max says kind describes Kyle . Dora looks tired , says Ada .
+Max	11	9	0	2	Cleo looks smart , says Leo . Max says kind describes Kyle . Dora looks tired , says Ada .
+Max	8	6	15	17	Ivy says Cleo looks sad . happy describes Finn , says Max . Leo says Dora looks quiet .
+Leo	15	17	8	6	Ivy says Cleo looks sad . happy describes Finn , says Max . Leo says Dora looks quiet .
+Eve	2	4	8	6	Eve says Pete looks sad . brave describes Kyle , says Max . Ada says Lila looks quiet .
+Max	8	6	2	4	Eve says Pete looks sad . brave describes Kyle , says Max . Ada says Lila looks quiet .
+Ada	4	2	6	8	Ada says calm describes Cleo . Finn looks kind , says Tom . Ivy says happy describes Nora .
+Tom	6	8	4	2	Ada says calm describes Cleo . Finn looks kind , says Tom . Ivy says happy describes Nora .
+Tom	17	15	4	2	Max says brave describes Hope . Iris looks bold , says Ada . Tom says shy describes Lila .
+Max	4	2	17	15	Max says brave describes Hope . Iris looks bold , says Ada . Tom says shy describes Lila .
+Tom	9	11	2	0	bold describes Jack , says Leo . Tom says Gary looks proud . quiet describes Boyd , says Eve .
+Leo	2	0	9	11	bold describes Jack , says Leo . Tom says Gary looks proud . quiet describes Boyd , says Eve .
+Tom	0	2	13	15	Hope looks quiet , says Tom . Ivy says eager describes Boyd . Nora looks shy , says Max .
+Max	13	15	0	2	Hope looks quiet , says Tom . Ivy says eager describes Boyd . Nora looks shy , says Max .
+Eve	9	11	15	13	shy describes Gary , says Tom . Eve says Iris looks brave . quiet describes Nora , says Max .
+Max	15	13	9	11	shy describes Gary , says Tom . Eve says Iris looks brave . quiet describes Nora , says Max .
+Max	4	2	6	8	Max says smart describes Lila . Cleo looks sad , says Ada . Tom says tired describes Milo .
+Ada	6	8	4	2	Max says smart describes Lila . Cleo looks sad , says Ada . Tom says tired describes Milo .
+Ivy	9	11	2	0	eager describes Dora , says Tom . Ivy says Iris looks bold . shy describes Jack , says Eve .
+Tom	2	0	9	11	eager describes Dora , says Tom . Ivy says Iris looks bold . shy describes Jack , says Eve .
+Ivy	15	13	2	0	sad describes Ezra , says Tom . Ada says Milo looks brave . shy describes Nora , says Ivy .
+Tom	2	0	15	13	sad describes Ezra , says Tom . Ada says Milo looks brave . shy describes Nora , says Ivy .
+Ada	4	2	17	15	Ada says shy describes Nora . Dora looks eager , says Eve . Leo says bold describes Ezra .
+Leo	17	15	4	2	Ada says shy describes Nora . Dora looks eager , says Eve . Leo says bold describes Ezra .
+Ivy	9	11	15	13	brave describes Lila , says Tom . Ivy says Orla looks happy . calm describes Hope , says Eve .
+Eve	15	13	9	11	brave describes Lila , says Tom . Ivy says Orla looks happy . calm describes Hope , says Eve .
+Ivy	15	17	8	6	Eve says Ezra looks eager . smart describes Axel , says Ada . Ivy says Finn looks calm .
+Ada	8	6	15	17	Eve says Ezra looks eager . smart describes Axel , says Ada . Ivy says Finn looks calm .
+Ada	11	9	13	15	Gary looks calm , says Tom . Ada says bold describes Dora . Jack looks brave , says Max .
+Max	13	15	11	9	Gary looks calm , says Tom . Ada says bold describes Dora . Jack looks brave , says Max .
+Tom	6	8	4	2	Eve says sad describes Dora . Gary looks quiet , says Tom . Max says proud describes Axel .
+Eve	4	2	6	8	Eve says sad describes Dora . Gary looks quiet , says Tom . Max says proud describes Axel .
+Leo	2	4	15	17	Leo says Finn looks sad . brave describes Axel , says Tom . Ada says Pete looks smart .
+Ada	15	17	2	4	Leo says Finn looks sad . brave describes Axel , says Tom . Ada says Pete looks smart .
+Leo	11	9	0	2	Nora looks kind , says Tom . Leo says eager describes Finn . Pete looks bold , says Ada .
+Tom	0	2	11	9	Nora looks kind , says Tom . Leo says eager describes Finn . Pete looks bold , says Ada .
+Leo	6	8	17	15	Ada says bold describes Dora . Lila looks happy , says Leo . Max says eager describes Cleo .
+Max	17	15	6	8	Ada says bold describes Dora . Lila looks happy , says Leo . Max says eager describes Cleo .
+Tom	15	17	8	6	Eve says Dora looks calm . proud describes Cleo , says Leo . Tom says Ezra looks shy .
+Leo	8	6	15	17	Eve says Dora looks calm . proud describes Cleo , says Leo . Tom says Ezra looks shy .
+Ivy	0	2	13	15	Jack looks calm , says Ivy . Eve says kind describes Milo . Dora looks proud , says Tom .
+Tom	13	15	0	2	Jack looks calm , says Ivy . Eve says kind describes Milo . Dora looks proud , says Tom .
+Tom	15	13	9	11	proud describes Dora , says Ivy . Leo says Ezra looks smart . tired describes Finn , says Tom .
+Leo	9	11	15	13	proud describes Dora , says Ivy . Leo says Ezra looks smart . tired describes Finn , says Tom .
+Max	2	0	15	13	bold describes Hope , says Max . Eve says Nora looks sad . tired describes Cleo , says Ada .
+Ada	15	13	2	0	bold describes Hope , says Max . Eve says Nora looks sad . tired describes Cleo , says Ada .
+Ivy	2	0	15	13	quiet describes Nora , says Ivy . Ada says Lila looks tired . smart describes Boyd , says Tom .
+Tom	15	13	2	0	quiet describes Nora , says Ivy . Ada says Lila looks tired . smart describes Boyd , says Tom .
+Ivy	13	15	11	9	Nora looks tired , says Eve . Max says brave describes Gary . Pete looks eager , says Ivy .
+Max	11	9	13	15	Nora looks tired , says Eve . Max says brave describes Gary . Pete looks eager , says Ivy .
+Eve	6	8	4	2	Tom says happy describes Cleo . Axel looks proud , says Eve . Ivy says kind describes Kyle .
+Tom	4	2	6	8	Tom says happy describes Cleo . Axel looks proud , says Eve . Ivy says kind describes Kyle .
+Leo	0	2	13	15	Ezra looks tired , says Leo . Ivy says shy describes Boyd . Dora looks quiet , says Max .
+Max	13	15	0	2	Ezra looks tired , says Leo . Ivy says shy describes Boyd . Dora looks quiet , says Max .
+Ivy	15	13	9	11	sad describes Axel , says Eve . Ada says Hope looks smart . proud describes Boyd , says Ivy .
+Ada	9	11	15	13	sad describes Axel , says Eve . Ada says Hope looks smart . proud describes Boyd , says Ivy .
+Leo	13	15	11	9	Nora looks smart , says Ivy . Tom says bold describes Kyle . Cleo looks proud , says Leo .
+Tom	11	9	13	15	Nora looks smart , says Ivy . Tom says bold describes Kyle . Cleo looks proud , says Leo .
+Tom	11	9	0	2	Kyle looks happy , says Ivy . Tom says brave describes Lila . Orla looks smart , says Eve .
+Ivy	0	2	11	9	Kyle looks happy , says Ivy . Tom says brave describes Lila . Orla looks smart , says Eve .
+Ada	6	8	17	15	Leo says bold describes Cleo . Finn looks smart , says Ada . Eve says tired describes Lila .
+Eve	17	15	6	8	Leo says bold describes Cleo . Finn looks smart , says Ada . Eve says tired describes Lila .
+Tom	11	9	0	2	Kyle looks tired , says Ivy . Tom says brave describes Dora . Iris looks calm , says Eve .
+Ivy	0	2	11	9	Kyle looks tired , says Ivy . Tom says brave describes Dora . Iris looks calm , says Eve .
+Tom	15	17	2	4	Eve says Finn looks calm . happy describes Milo , says Leo . Tom says Lila looks smart .
+Eve	2	4	15	17	Eve says Finn looks calm . happy describes Milo , says Leo . Tom says Lila looks smart .
+Eve	2	0	9	11	happy describes Iris , says Eve . Ada says Axel looks proud . brave describes Orla , says Ivy .
+Ada	9	11	2	0	happy describes Iris , says Eve . Ada says Axel looks proud . brave describes Orla , says Ivy .
+Leo	17	15	6	8	Ada says proud describes Dora . Pete looks quiet , says Eve . Leo says bold describes Finn .
+Eve	6	8	17	15	Ada says proud describes Dora . Pete looks quiet , says Eve . Leo says bold describes Finn .
+Max	8	6	15	17	Leo says Axel looks proud . bold describes Lila , says Max . Eve says Ezra looks kind .
+Eve	15	17	8	6	Leo says Axel looks proud . bold describes Lila , says Max . Eve says Ezra looks kind .
+Ivy	17	15	4	2	Max says eager describes Iris . Axel looks proud , says Leo . Ivy says sad describes Kyle .
+Max	4	2	17	15	Max says eager describes Iris . Axel looks proud , says Leo . Ivy says sad describes Kyle .
+Eve	2	0	15	13	eager describes Nora , says Eve . Ivy says Hope looks bold . kind describes Cleo , says Tom .
+Tom	15	13	2	0	eager describes Nora , says Eve . Ivy says Hope looks bold . kind describes Cleo , says Tom .
+Leo	2	0	15	13	sad describes Iris , says Leo . Ada says Axel looks bold . smart describes Nora , says Tom .
+Tom	15	13	2	0	sad describes Iris , says Leo . Ada says Axel looks bold . smart describes Nora , says Tom .
+Tom	15	13	2	0	sad describes Iris , says Ada . Eve says Kyle looks proud . kind describes Jack , says Tom .
+Ada	2	0	15	13	sad describes Iris , says Ada . Eve says Kyle looks proud . kind describes Jack , says Tom .
+Max	11	9	13	15	Orla looks brave , says Eve . Max says happy describes Lila . Hope looks tired , says Leo .
+Leo	13	15	11	9	Orla looks brave , says Eve . Max says happy describes Lila . Hope looks tired , says Leo .
+Eve	15	13	2	0	smart describes Ezra , says Tom . Ada says Kyle looks sad . brave describes Lila , says Eve .
+Tom	2	0	15	13	smart describes Ezra , says Tom . Ada says Kyle looks sad . brave describes Lila , says Eve .
+Tom	15	13	2	0	sad describes Ezra , says Eve . Max says Lila looks smart . bold describes Pete , says Tom .
+Eve	2	0	15	13	sad describes Ezra , says Eve . Max says Lila looks smart . bold describes Pete , says Tom .
+Tom	15	17	8	6	Eve says Ezra looks tired . brave describes Gary , says Ada . Tom says Milo looks proud .
+Ada	8	6	15	17	Eve says Ezra looks tired . brave describes Gary , says Ada . Tom says Milo looks proud .
+Tom	0	2	13	15	Dora looks calm , says Tom . Max says sad describes Axel . Gary looks happy , says Eve .
+Eve	13	15	0	2	Dora looks calm , says Tom . Max says sad describes Axel . Gary looks happy , says Eve .
+Tom	15	13	2	0	eager describes Cleo , says Max . Ada says Jack looks smart . calm describes Ezra , says Tom .
+Max	2	0	15	13	eager describes Cleo , says Max . Ada says Jack looks smart . calm describes Ezra , says Tom .
+Leo	4	2	17	15	Leo says calm describes Jack . Gary looks bold , says Tom . Eve says kind describes Boyd .
+Eve	17	15	4	2	Leo says calm describes Jack . Gary looks bold , says Tom . Eve says kind describes Boyd .
+Tom	13	15	11	9	Cleo looks quiet , says Max . Eve says sad describes Iris . Boyd looks kind , says Tom .
+Eve	11	9	13	15	Cleo looks quiet , says Max . Eve says sad describes Iris . Boyd looks kind , says Tom .
+Eve	15	17	8	6	Tom says Axel looks brave . smart describes Jack , says Ada . Eve says Milo looks quiet .
+Ada	8	6	15	17	Tom says Axel looks brave . smart describes Jack , says Ada . Eve says Milo looks quiet .
+Leo	2	0	15	13	shy describes Kyle , says Leo . Eve says Lila looks quiet . proud describes Ezra , says Tom .
+Tom	15	13	2	0	shy describes Kyle , says Leo . Eve says Lila looks quiet . proud describes Ezra , says Tom .
+Ada	15	13	9	11	quiet describes Milo , says Ivy . Leo says Iris looks eager . proud describes Ezra , says Ada .
+Leo	9	11	15	13	quiet describes Milo , says Ivy . Leo says Iris looks eager . proud describes Ezra , says Ada .
+Eve	8	6	15	17	Tom says Cleo looks tired . eager describes Jack , says Eve . Ivy says Ezra looks brave .
+Ivy	15	17	8	6	Tom says Cleo looks tired . eager describes Jack , says Eve . Ivy says Ezra looks brave .
+Ivy	8	6	2	4	Ada says Milo looks sad . quiet describes Gary , says Ivy . Max says Cleo looks proud .
+Ada	2	4	8	6	Ada says Milo looks sad . quiet describes Gary , says Ivy . Max says Cleo looks proud .
+Ivy	13	15	0	2	Orla looks eager , says Eve . Leo says smart describes Nora . Boyd looks shy , says Ivy .
+Eve	0	2	13	15	Orla looks eager , says Eve . Leo says smart describes Nora . Boyd looks shy , says Ivy .
+Ivy	8	6	15	17	Leo says Dora looks quiet . calm describes Cleo , says Ivy . Eve says Hope looks smart .
+Eve	15	17	8	6	Leo says Dora looks quiet . calm describes Cleo , says Ivy . Eve says Hope looks smart .
+Ivy	11	9	0	2	Gary looks smart , says Tom . Ivy says proud describes Hope . Orla looks eager , says Max .
+Tom	0	2	11	9	Gary looks smart , says Tom . Ivy says proud describes Hope . Orla looks eager , says Max .
+Leo	2	4	8	6	Leo says Boyd looks brave . bold describes Finn , says Max . Tom says Kyle looks proud .
+Max	8	6	2	4	Leo says Boyd looks brave . bold describes Finn , says Max . Tom says Kyle looks proud .
+Eve	8	6	15	17	Tom says Dora looks quiet . kind describes Finn , says Eve . Ada says Boyd looks happy .
+Ada	15	17	8	6	Tom says Dora looks quiet . kind describes Finn , says Eve . Ada says Boyd looks happy .
+Eve	6	8	17	15	Leo says kind describes Nora . Axel looks shy , says Eve . Ada says sad describes Kyle .
+Ada	17	15	6	8	Leo says kind describes Nora . Axel looks shy , says Eve . Ada says sad describes Kyle .
+Eve	9	11	2	0	sad describes Ezra , says Max . Eve says Pete looks bold . calm describes Orla , says Ada .
+Max	2	0	9	11	sad describes Ezra , says Max . Eve says Pete looks bold . calm describes Orla , says Ada .

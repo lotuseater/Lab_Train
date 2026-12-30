@@ -1,0 +1,256 @@
+Tom	9	11	2	0	calm describes Glen , says Ivy . Tom says Fred looks proud . shy describes Mona , says Ada .
+Ivy	2	0	9	11	calm describes Glen , says Ivy . Tom says Fred looks proud . shy describes Mona , says Ada .
+Eve	15	13	9	11	proud describes Inez , says Max . Tom says Alan looks eager . smart describes Glen , says Eve .
+Tom	9	11	15	13	proud describes Inez , says Max . Tom says Alan looks eager . smart describes Glen , says Eve .
+Ivy	2	4	8	6	Ivy says Karl looks sad . kind describes Dave , says Tom . Eve says Alan looks tired .
+Tom	8	6	2	4	Ivy says Karl looks sad . kind describes Dave , says Tom . Eve says Alan looks tired .
+Ada	2	0	15	13	quiet describes Paul , says Ada . Max says Glen looks smart . shy describes Mona , says Eve .
+Eve	15	13	2	0	quiet describes Paul , says Ada . Max says Glen looks smart . shy describes Mona , says Eve .
+Leo	4	2	6	8	Leo says calm describes Karl . Cara looks proud , says Eve . Tom says eager describes Alan .
+Eve	6	8	4	2	Leo says calm describes Karl . Cara looks proud , says Eve . Tom says eager describes Alan .
+Tom	2	4	15	17	Tom says Fred looks tired . bold describes Glen , says Ivy . Max says Cara looks eager .
+Max	15	17	2	4	Tom says Fred looks tired . bold describes Glen , says Ivy . Max says Cara looks eager .
+Max	2	0	9	11	bold describes Beth , says Max . Tom says Karl looks quiet . tired describes Glen , says Leo .
+Tom	9	11	2	0	bold describes Beth , says Max . Tom says Karl looks quiet . tired describes Glen , says Leo .
+Max	8	6	2	4	Ivy says Hana looks shy . bold describes Neil , says Max . Leo says Paul looks brave .
+Ivy	2	4	8	6	Ivy says Hana looks shy . bold describes Neil , says Max . Leo says Paul looks brave .
+Tom	4	2	6	8	Tom says tired describes Opal . Paul looks eager , says Eve . Leo says shy describes Glen .
+Eve	6	8	4	2	Tom says tired describes Opal . Paul looks eager , says Eve . Leo says shy describes Glen .
+Eve	15	13	9	11	sad describes Erin , says Max . Leo says June looks smart . happy describes Glen , says Eve .
+Leo	9	11	15	13	sad describes Erin , says Max . Leo says June looks smart . happy describes Glen , says Eve .
+Tom	9	11	2	0	quiet describes June , says Eve . Tom says Erin looks tired . sad describes Glen , says Max .
+Eve	2	0	9	11	quiet describes June , says Eve . Tom says Erin looks tired . sad describes Glen , says Max .
+Leo	8	6	15	17	Eve says Cara looks eager . kind describes June , says Leo . Ada says Mona looks sad .
+Ada	15	17	8	6	Eve says Cara looks eager . kind describes June , says Leo . Ada says Mona looks sad .
+Max	15	13	9	11	calm describes Alan , says Leo . Ada says Karl looks brave . shy describes Cara , says Max .
+Ada	9	11	15	13	calm describes Alan , says Leo . Ada says Karl looks brave . shy describes Cara , says Max .
+Tom	0	2	11	9	June looks kind , says Tom . Ada says quiet describes Fred . Cara looks happy , says Max .
+Ada	11	9	0	2	June looks kind , says Tom . Ada says quiet describes Fred . Cara looks happy , says Max .
+Ivy	0	2	11	9	Beth looks bold , says Ivy . Eve says happy describes Glen . Alan looks brave , says Max .
+Eve	11	9	0	2	Beth looks bold , says Ivy . Eve says happy describes Glen . Alan looks brave , says Max .
+Tom	6	8	4	2	Ada says eager describes Dave . Karl looks happy , says Tom . Max says calm describes Beth .
+Ada	4	2	6	8	Ada says eager describes Dave . Karl looks happy , says Tom . Max says calm describes Beth .
+Ivy	4	2	6	8	Ivy says quiet describes Hana . Neil looks kind , says Leo . Ada says brave describes Opal .
+Leo	6	8	4	2	Ivy says quiet describes Hana . Neil looks kind , says Leo . Ada says brave describes Opal .
+Tom	15	13	9	11	eager describes Erin , says Leo . Ivy says Cara looks calm . shy describes Beth , says Tom .
+Ivy	9	11	15	13	eager describes Erin , says Leo . Ivy says Cara looks calm . shy describes Beth , says Tom .
+Tom	2	0	15	13	happy describes Mona , says Tom . Ivy says Neil looks brave . kind describes Alan , says Leo .
+Leo	15	13	2	0	happy describes Mona , says Tom . Ivy says Neil looks brave . kind describes Alan , says Leo .
+Eve	15	17	2	4	Leo says Glen looks kind . tired describes Mona , says Max . Eve says Inez looks quiet .
+Leo	2	4	15	17	Leo says Glen looks kind . tired describes Mona , says Max . Eve says Inez looks quiet .
+Eve	15	13	9	11	bold describes Beth , says Leo . Max says Dave looks calm . smart describes Paul , says Eve .
+Max	9	11	15	13	bold describes Beth , says Leo . Max says Dave looks calm . smart describes Paul , says Eve .
+Ada	9	11	2	0	tired describes Liam , says Ivy . Ada says Hana looks calm . shy describes Erin , says Leo .
+Ivy	2	0	9	11	tired describes Liam , says Ivy . Ada says Hana looks calm . shy describes Erin , says Leo .
+Leo	6	8	17	15	Ada says kind describes Fred . June looks bold , says Leo . Tom says sad describes Neil .
+Tom	17	15	6	8	Ada says kind describes Fred . June looks bold , says Leo . Tom says sad describes Neil .
+Leo	13	15	11	9	Opal looks eager , says Max . Eve says smart describes Glen . Neil looks happy , says Leo .
+Eve	11	9	13	15	Opal looks eager , says Max . Eve says smart describes Glen . Neil looks happy , says Leo .
+Ada	4	2	6	8	Ada says quiet describes Alan . Glen looks bold , says Leo . Eve says sad describes Beth .
+Leo	6	8	4	2	Ada says quiet describes Alan . Glen looks bold , says Leo . Eve says sad describes Beth .
+Max	15	13	9	11	sad describes Mona , says Tom . Leo says Fred looks eager . kind describes Karl , says Max .
+Leo	9	11	15	13	sad describes Mona , says Tom . Leo says Fred looks eager . kind describes Karl , says Max .
+Eve	4	2	6	8	Eve says quiet describes Inez . Opal looks calm , says Ada . Ivy says smart describes Cara .
+Ada	6	8	4	2	Eve says quiet describes Inez . Opal looks calm , says Ada . Ivy says smart describes Cara .
+Max	9	11	15	13	happy describes Mona , says Eve . Max says Hana looks proud . eager describes Paul , says Tom .
+Tom	15	13	9	11	happy describes Mona , says Eve . Max says Hana looks proud . eager describes Paul , says Tom .
+Ada	11	9	13	15	Hana looks quiet , says Leo . Ada says bold describes Opal . Mona looks calm , says Eve .
+Eve	13	15	11	9	Hana looks quiet , says Leo . Ada says bold describes Opal . Mona looks calm , says Eve .
+Leo	2	4	15	17	Leo says Liam looks happy . proud describes Beth , says Eve . Ada says Glen looks sad .
+Ada	15	17	2	4	Leo says Liam looks happy . proud describes Beth , says Eve . Ada says Glen looks sad .
+Ivy	15	17	8	6	Tom says Alan looks eager . calm describes Dave , says Leo . Ivy says Cara looks proud .
+Leo	8	6	15	17	Tom says Alan looks eager . calm describes Dave , says Leo . Ivy says Cara looks proud .
+Max	2	4	8	6	Max says June looks shy . happy describes Beth , says Ada . Ivy says Mona looks proud .
+Ada	8	6	2	4	Max says June looks shy . happy describes Beth , says Ada . Ivy says Mona looks proud .
+Max	17	15	6	8	Ada says bold describes Erin . Opal looks proud , says Eve . Max says smart describes Neil .
+Eve	6	8	17	15	Ada says bold describes Erin . Opal looks proud , says Eve . Max says smart describes Neil .
+Leo	9	11	2	0	happy describes Neil , says Tom . Leo says Paul looks bold . brave describes Beth , says Eve .
+Tom	2	0	9	11	happy describes Neil , says Tom . Leo says Paul looks bold . brave describes Beth , says Eve .
+Ivy	0	2	11	9	Paul looks quiet , says Ivy . Leo says calm describes Liam . Erin looks tired , says Eve .
+Leo	11	9	0	2	Paul looks quiet , says Ivy . Leo says calm describes Liam . Erin looks tired , says Eve .
+Ivy	0	2	13	15	Alan looks brave , says Ivy . Max says proud describes Hana . Dave looks quiet , says Ada .
+Ada	13	15	0	2	Alan looks brave , says Ivy . Max says proud describes Hana . Dave looks quiet , says Ada .
+Ada	13	15	0	2	Inez looks tired , says Leo . Eve says sad describes Erin . Neil looks bold , says Ada .
+Leo	0	2	13	15	Inez looks tired , says Leo . Eve says sad describes Erin . Neil looks bold , says Ada .
+Ada	6	8	4	2	Eve says sad describes Neil . Alan looks happy , says Ada . Max says shy describes June .
+Eve	4	2	6	8	Eve says sad describes Neil . Alan looks happy , says Ada . Max says shy describes June .
+Ivy	6	8	17	15	Eve says eager describes Paul . Fred looks calm , says Ivy . Max says smart describes Opal .
+Max	17	15	6	8	Eve says eager describes Paul . Fred looks calm , says Ivy . Max says smart describes Opal .
+Ivy	2	0	9	11	eager describes Alan , says Ivy . Max says Karl looks happy . proud describes June , says Eve .
+Max	9	11	2	0	eager describes Alan , says Ivy . Max says Karl looks happy . proud describes June , says Eve .
+Ivy	2	0	15	13	calm describes Liam , says Ivy . Tom says Karl looks kind . quiet describes Opal , says Eve .
+Eve	15	13	2	0	calm describes Liam , says Ivy . Tom says Karl looks kind . quiet describes Opal , says Eve .
+Tom	11	9	0	2	Paul looks tired , says Ivy . Tom says brave describes Hana . Glen looks kind , says Max .
+Ivy	0	2	11	9	Paul looks tired , says Ivy . Tom says brave describes Hana . Glen looks kind , says Max .
+Leo	6	8	4	2	Tom says happy describes Paul . Inez looks quiet , says Leo . Ada says bold describes Alan .
+Tom	4	2	6	8	Tom says happy describes Paul . Inez looks quiet , says Leo . Ada says bold describes Alan .
+Eve	8	6	15	17	Leo says Inez looks shy . tired describes Glen , says Eve . Tom says Alan looks kind .
+Tom	15	17	8	6	Leo says Inez looks shy . tired describes Glen , says Eve . Tom says Alan looks kind .
+Max	0	2	13	15	Paul looks tired , says Max . Leo says smart describes Erin . Hana looks bold , says Eve .
+Eve	13	15	0	2	Paul looks tired , says Max . Leo says smart describes Erin . Hana looks bold , says Eve .
+Max	17	15	4	2	Ada says shy describes Dave . Erin looks sad , says Leo . Max says eager describes Glen .
+Ada	4	2	17	15	Ada says shy describes Dave . Erin looks sad , says Leo . Max says eager describes Glen .
+Leo	0	2	13	15	Glen looks smart , says Leo . Eve says happy describes June . Fred looks eager , says Ada .
+Ada	13	15	0	2	Glen looks smart , says Leo . Eve says happy describes June . Fred looks eager , says Ada .
+Leo	6	8	4	2	Max says shy describes Fred . Paul looks kind , says Leo . Eve says tired describes Cara .
+Max	4	2	6	8	Max says shy describes Fred . Paul looks kind , says Leo . Eve says tired describes Cara .
+Eve	9	11	15	13	bold describes Cara , says Ada . Eve says Dave looks shy . quiet describes Fred , says Leo .
+Leo	15	13	9	11	bold describes Cara , says Ada . Eve says Dave looks shy . quiet describes Fred , says Leo .
+Tom	8	6	15	17	Max says Neil looks sad . happy describes Hana , says Tom . Ivy says Erin looks smart .
+Ivy	15	17	8	6	Max says Neil looks sad . happy describes Hana , says Tom . Ivy says Erin looks smart .
+Ada	17	15	6	8	Leo says smart describes Erin . Glen looks bold , says Ivy . Ada says tired describes Hana .
+Ivy	6	8	17	15	Leo says smart describes Erin . Glen looks bold , says Ivy . Ada says tired describes Hana .
+Tom	4	2	17	15	Tom says brave describes Liam . Hana looks sad , says Eve . Max says kind describes Paul .
+Max	17	15	4	2	Tom says brave describes Liam . Hana looks sad , says Eve . Max says kind describes Paul .
+Ivy	0	2	11	9	June looks calm , says Ivy . Eve says smart describes Neil . Fred looks kind , says Max .
+Eve	11	9	0	2	June looks calm , says Ivy . Eve says smart describes Neil . Fred looks kind , says Max .
+Leo	6	8	17	15	Ada says eager describes Opal . Erin looks sad , says Leo . Tom says brave describes Alan .
+Tom	17	15	6	8	Ada says eager describes Opal . Erin looks sad , says Leo . Tom says brave describes Alan .
+Eve	2	0	15	13	kind describes June , says Eve . Leo says Dave looks shy . proud describes Karl , says Ada .
+Ada	15	13	2	0	kind describes June , says Eve . Leo says Dave looks shy . proud describes Karl , says Ada .
+Eve	15	13	9	11	brave describes Dave , says Leo . Ivy says Glen looks shy . proud describes Cara , says Eve .
+Ivy	9	11	15	13	brave describes Dave , says Leo . Ivy says Glen looks shy . proud describes Cara , says Eve .
+Max	6	8	17	15	Ivy says eager describes Dave . Fred looks brave , says Max . Eve says sad describes June .
+Eve	17	15	6	8	Ivy says eager describes Dave . Fred looks brave , says Max . Eve says sad describes June .
+Ada	11	9	0	2	Karl looks sad , says Tom . Ada says kind describes Erin . Cara looks brave , says Ivy .
+Tom	0	2	11	9	Karl looks sad , says Tom . Ada says kind describes Erin . Cara looks brave , says Ivy .
+Max	15	13	9	11	shy describes Paul , says Tom . Ivy says Dave looks calm . tired describes June , says Max .
+Ivy	9	11	15	13	shy describes Paul , says Tom . Ivy says Dave looks calm . tired describes June , says Max .
+Ada	9	11	2	0	smart describes Mona , says Eve . Ada says Hana looks tired . proud describes June , says Leo .
+Eve	2	0	9	11	smart describes Mona , says Eve . Ada says Hana looks tired . proud describes June , says Leo .
+Ivy	13	15	11	9	Liam looks calm , says Eve . Leo says shy describes Mona . June looks quiet , says Ivy .
+Leo	11	9	13	15	Liam looks calm , says Eve . Leo says shy describes Mona . June looks quiet , says Ivy .
+Ada	17	15	4	2	Leo says kind describes Neil . Glen looks bold , says Tom . Ada says eager describes Hana .
+Leo	4	2	17	15	Leo says kind describes Neil . Glen looks bold , says Tom . Ada says eager describes Hana .
+Eve	4	2	6	8	Eve says brave describes Inez . Opal looks sad , says Ivy . Tom says kind describes Liam .
+Ivy	6	8	4	2	Eve says brave describes Inez . Opal looks sad , says Ivy . Tom says kind describes Liam .
+Tom	6	8	4	2	Max says calm describes Karl . Opal looks shy , says Tom . Leo says smart describes Liam .
+Max	4	2	6	8	Max says calm describes Karl . Opal looks shy , says Tom . Leo says smart describes Liam .
+Ada	15	17	8	6	Eve says Erin looks bold . brave describes Beth , says Ivy . Ada says Cara looks happy .
+Ivy	8	6	15	17	Eve says Erin looks bold . brave describes Beth , says Ivy . Ada says Cara looks happy .
+Ada	13	15	0	2	Dave looks kind , says Ivy . Tom says calm describes Opal . Neil looks proud , says Ada .
+Ivy	0	2	13	15	Dave looks kind , says Ivy . Tom says calm describes Opal . Neil looks proud , says Ada .
+Ada	8	6	2	4	Eve says Beth looks shy . proud describes Cara , says Ada . Leo says Glen looks kind .
+Eve	2	4	8	6	Eve says Beth looks shy . proud describes Cara , says Ada . Leo says Glen looks kind .
+Max	0	2	11	9	Beth looks smart , says Max . Tom says quiet describes Neil . Dave looks kind , says Ivy .
+Tom	11	9	0	2	Beth looks smart , says Max . Tom says quiet describes Neil . Dave looks kind , says Ivy .
+Leo	0	2	11	9	Cara looks smart , says Leo . Max says kind describes Karl . Dave looks tired , says Ada .
+Max	11	9	0	2	Cara looks smart , says Leo . Max says kind describes Karl . Dave looks tired , says Ada .
+Max	8	6	15	17	Ivy says Cara looks sad . happy describes Fred , says Max . Leo says Dave looks quiet .
+Leo	15	17	8	6	Ivy says Cara looks sad . happy describes Fred , says Max . Leo says Dave looks quiet .
+Eve	2	4	8	6	Eve says Paul looks sad . brave describes Karl , says Max . Ada says Liam looks quiet .
+Max	8	6	2	4	Eve says Paul looks sad . brave describes Karl , says Max . Ada says Liam looks quiet .
+Ada	4	2	6	8	Ada says calm describes Cara . Fred looks kind , says Tom . Ivy says happy describes Neil .
+Tom	6	8	4	2	Ada says calm describes Cara . Fred looks kind , says Tom . Ivy says happy describes Neil .
+Tom	17	15	4	2	Max says brave describes Hana . Inez looks bold , says Ada . Tom says shy describes Liam .
+Max	4	2	17	15	Max says brave describes Hana . Inez looks bold , says Ada . Tom says shy describes Liam .
+Tom	9	11	2	0	bold describes June , says Leo . Tom says Glen looks proud . quiet describes Beth , says Eve .
+Leo	2	0	9	11	bold describes June , says Leo . Tom says Glen looks proud . quiet describes Beth , says Eve .
+Tom	0	2	13	15	Hana looks quiet , says Tom . Ivy says eager describes Beth . Neil looks shy , says Max .
+Max	13	15	0	2	Hana looks quiet , says Tom . Ivy says eager describes Beth . Neil looks shy , says Max .
+Eve	9	11	15	13	shy describes Glen , says Tom . Eve says Inez looks brave . quiet describes Neil , says Max .
+Max	15	13	9	11	shy describes Glen , says Tom . Eve says Inez looks brave . quiet describes Neil , says Max .
+Max	4	2	6	8	Max says smart describes Liam . Cara looks sad , says Ada . Tom says tired describes Mona .
+Ada	6	8	4	2	Max says smart describes Liam . Cara looks sad , says Ada . Tom says tired describes Mona .
+Ivy	9	11	2	0	eager describes Dave , says Tom . Ivy says Inez looks bold . shy describes June , says Eve .
+Tom	2	0	9	11	eager describes Dave , says Tom . Ivy says Inez looks bold . shy describes June , says Eve .
+Ivy	15	13	2	0	sad describes Erin , says Tom . Ada says Mona looks brave . shy describes Neil , says Ivy .
+Tom	2	0	15	13	sad describes Erin , says Tom . Ada says Mona looks brave . shy describes Neil , says Ivy .
+Ada	4	2	17	15	Ada says shy describes Neil . Dave looks eager , says Eve . Leo says bold describes Erin .
+Leo	17	15	4	2	Ada says shy describes Neil . Dave looks eager , says Eve . Leo says bold describes Erin .
+Ivy	9	11	15	13	brave describes Liam , says Tom . Ivy says Opal looks happy . calm describes Hana , says Eve .
+Eve	15	13	9	11	brave describes Liam , says Tom . Ivy says Opal looks happy . calm describes Hana , says Eve .
+Ivy	15	17	8	6	Eve says Erin looks eager . smart describes Alan , says Ada . Ivy says Fred looks calm .
+Ada	8	6	15	17	Eve says Erin looks eager . smart describes Alan , says Ada . Ivy says Fred looks calm .
+Ada	11	9	13	15	Glen looks calm , says Tom . Ada says bold describes Dave . June looks brave , says Max .
+Max	13	15	11	9	Glen looks calm , says Tom . Ada says bold describes Dave . June looks brave , says Max .
+Tom	6	8	4	2	Eve says sad describes Dave . Glen looks quiet , says Tom . Max says proud describes Alan .
+Eve	4	2	6	8	Eve says sad describes Dave . Glen looks quiet , says Tom . Max says proud describes Alan .
+Leo	2	4	15	17	Leo says Fred looks sad . brave describes Alan , says Tom . Ada says Paul looks smart .
+Ada	15	17	2	4	Leo says Fred looks sad . brave describes Alan , says Tom . Ada says Paul looks smart .
+Leo	11	9	0	2	Neil looks kind , says Tom . Leo says eager describes Fred . Paul looks bold , says Ada .
+Tom	0	2	11	9	Neil looks kind , says Tom . Leo says eager describes Fred . Paul looks bold , says Ada .
+Leo	6	8	17	15	Ada says bold describes Dave . Liam looks happy , says Leo . Max says eager describes Cara .
+Max	17	15	6	8	Ada says bold describes Dave . Liam looks happy , says Leo . Max says eager describes Cara .
+Tom	15	17	8	6	Eve says Dave looks calm . proud describes Cara , says Leo . Tom says Erin looks shy .
+Leo	8	6	15	17	Eve says Dave looks calm . proud describes Cara , says Leo . Tom says Erin looks shy .
+Ivy	0	2	13	15	June looks calm , says Ivy . Eve says kind describes Mona . Dave looks proud , says Tom .
+Tom	13	15	0	2	June looks calm , says Ivy . Eve says kind describes Mona . Dave looks proud , says Tom .
+Tom	15	13	9	11	proud describes Dave , says Ivy . Leo says Erin looks smart . tired describes Fred , says Tom .
+Leo	9	11	15	13	proud describes Dave , says Ivy . Leo says Erin looks smart . tired describes Fred , says Tom .
+Max	2	0	15	13	bold describes Hana , says Max . Eve says Neil looks sad . tired describes Cara , says Ada .
+Ada	15	13	2	0	bold describes Hana , says Max . Eve says Neil looks sad . tired describes Cara , says Ada .
+Ivy	2	0	15	13	quiet describes Neil , says Ivy . Ada says Liam looks tired . smart describes Beth , says Tom .
+Tom	15	13	2	0	quiet describes Neil , says Ivy . Ada says Liam looks tired . smart describes Beth , says Tom .
+Ivy	13	15	11	9	Neil looks tired , says Eve . Max says brave describes Glen . Paul looks eager , says Ivy .
+Max	11	9	13	15	Neil looks tired , says Eve . Max says brave describes Glen . Paul looks eager , says Ivy .
+Eve	6	8	4	2	Tom says happy describes Cara . Alan looks proud , says Eve . Ivy says kind describes Karl .
+Tom	4	2	6	8	Tom says happy describes Cara . Alan looks proud , says Eve . Ivy says kind describes Karl .
+Leo	0	2	13	15	Erin looks tired , says Leo . Ivy says shy describes Beth . Dave looks quiet , says Max .
+Max	13	15	0	2	Erin looks tired , says Leo . Ivy says shy describes Beth . Dave looks quiet , says Max .
+Ivy	15	13	9	11	sad describes Alan , says Eve . Ada says Hana looks smart . proud describes Beth , says Ivy .
+Ada	9	11	15	13	sad describes Alan , says Eve . Ada says Hana looks smart . proud describes Beth , says Ivy .
+Leo	13	15	11	9	Neil looks smart , says Ivy . Tom says bold describes Karl . Cara looks proud , says Leo .
+Tom	11	9	13	15	Neil looks smart , says Ivy . Tom says bold describes Karl . Cara looks proud , says Leo .
+Tom	11	9	0	2	Karl looks happy , says Ivy . Tom says brave describes Liam . Opal looks smart , says Eve .
+Ivy	0	2	11	9	Karl looks happy , says Ivy . Tom says brave describes Liam . Opal looks smart , says Eve .
+Ada	6	8	17	15	Leo says bold describes Cara . Fred looks smart , says Ada . Eve says tired describes Liam .
+Eve	17	15	6	8	Leo says bold describes Cara . Fred looks smart , says Ada . Eve says tired describes Liam .
+Tom	11	9	0	2	Karl looks tired , says Ivy . Tom says brave describes Dave . Inez looks calm , says Eve .
+Ivy	0	2	11	9	Karl looks tired , says Ivy . Tom says brave describes Dave . Inez looks calm , says Eve .
+Tom	15	17	2	4	Eve says Fred looks calm . happy describes Mona , says Leo . Tom says Liam looks smart .
+Eve	2	4	15	17	Eve says Fred looks calm . happy describes Mona , says Leo . Tom says Liam looks smart .
+Eve	2	0	9	11	happy describes Inez , says Eve . Ada says Alan looks proud . brave describes Opal , says Ivy .
+Ada	9	11	2	0	happy describes Inez , says Eve . Ada says Alan looks proud . brave describes Opal , says Ivy .
+Leo	17	15	6	8	Ada says proud describes Dave . Paul looks quiet , says Eve . Leo says bold describes Fred .
+Eve	6	8	17	15	Ada says proud describes Dave . Paul looks quiet , says Eve . Leo says bold describes Fred .
+Max	8	6	15	17	Leo says Alan looks proud . bold describes Liam , says Max . Eve says Erin looks kind .
+Eve	15	17	8	6	Leo says Alan looks proud . bold describes Liam , says Max . Eve says Erin looks kind .
+Ivy	17	15	4	2	Max says eager describes Inez . Alan looks proud , says Leo . Ivy says sad describes Karl .
+Max	4	2	17	15	Max says eager describes Inez . Alan looks proud , says Leo . Ivy says sad describes Karl .
+Eve	2	0	15	13	eager describes Neil , says Eve . Ivy says Hana looks bold . kind describes Cara , says Tom .
+Tom	15	13	2	0	eager describes Neil , says Eve . Ivy says Hana looks bold . kind describes Cara , says Tom .
+Leo	2	0	15	13	sad describes Inez , says Leo . Ada says Alan looks bold . smart describes Neil , says Tom .
+Tom	15	13	2	0	sad describes Inez , says Leo . Ada says Alan looks bold . smart describes Neil , says Tom .
+Tom	15	13	2	0	sad describes Inez , says Ada . Eve says Karl looks proud . kind describes June , says Tom .
+Ada	2	0	15	13	sad describes Inez , says Ada . Eve says Karl looks proud . kind describes June , says Tom .
+Max	11	9	13	15	Opal looks brave , says Eve . Max says happy describes Liam . Hana looks tired , says Leo .
+Leo	13	15	11	9	Opal looks brave , says Eve . Max says happy describes Liam . Hana looks tired , says Leo .
+Eve	15	13	2	0	smart describes Erin , says Tom . Ada says Karl looks sad . brave describes Liam , says Eve .
+Tom	2	0	15	13	smart describes Erin , says Tom . Ada says Karl looks sad . brave describes Liam , says Eve .
+Tom	15	13	2	0	sad describes Erin , says Eve . Max says Liam looks smart . bold describes Paul , says Tom .
+Eve	2	0	15	13	sad describes Erin , says Eve . Max says Liam looks smart . bold describes Paul , says Tom .
+Tom	15	17	8	6	Eve says Erin looks tired . brave describes Glen , says Ada . Tom says Mona looks proud .
+Ada	8	6	15	17	Eve says Erin looks tired . brave describes Glen , says Ada . Tom says Mona looks proud .
+Tom	0	2	13	15	Dave looks calm , says Tom . Max says sad describes Alan . Glen looks happy , says Eve .
+Eve	13	15	0	2	Dave looks calm , says Tom . Max says sad describes Alan . Glen looks happy , says Eve .
+Tom	15	13	2	0	eager describes Cara , says Max . Ada says June looks smart . calm describes Erin , says Tom .
+Max	2	0	15	13	eager describes Cara , says Max . Ada says June looks smart . calm describes Erin , says Tom .
+Leo	4	2	17	15	Leo says calm describes June . Glen looks bold , says Tom . Eve says kind describes Beth .
+Eve	17	15	4	2	Leo says calm describes June . Glen looks bold , says Tom . Eve says kind describes Beth .
+Tom	13	15	11	9	Cara looks quiet , says Max . Eve says sad describes Inez . Beth looks kind , says Tom .
+Eve	11	9	13	15	Cara looks quiet , says Max . Eve says sad describes Inez . Beth looks kind , says Tom .
+Eve	15	17	8	6	Tom says Alan looks brave . smart describes June , says Ada . Eve says Mona looks quiet .
+Ada	8	6	15	17	Tom says Alan looks brave . smart describes June , says Ada . Eve says Mona looks quiet .
+Leo	2	0	15	13	shy describes Karl , says Leo . Eve says Liam looks quiet . proud describes Erin , says Tom .
+Tom	15	13	2	0	shy describes Karl , says Leo . Eve says Liam looks quiet . proud describes Erin , says Tom .
+Ada	15	13	9	11	quiet describes Mona , says Ivy . Leo says Inez looks eager . proud describes Erin , says Ada .
+Leo	9	11	15	13	quiet describes Mona , says Ivy . Leo says Inez looks eager . proud describes Erin , says Ada .
+Eve	8	6	15	17	Tom says Cara looks tired . eager describes June , says Eve . Ivy says Erin looks brave .
+Ivy	15	17	8	6	Tom says Cara looks tired . eager describes June , says Eve . Ivy says Erin looks brave .
+Ivy	8	6	2	4	Ada says Mona looks sad . quiet describes Glen , says Ivy . Max says Cara looks proud .
+Ada	2	4	8	6	Ada says Mona looks sad . quiet describes Glen , says Ivy . Max says Cara looks proud .
+Ivy	13	15	0	2	Opal looks eager , says Eve . Leo says smart describes Neil . Beth looks shy , says Ivy .
+Eve	0	2	13	15	Opal looks eager , says Eve . Leo says smart describes Neil . Beth looks shy , says Ivy .
+Ivy	8	6	15	17	Leo says Dave looks quiet . calm describes Cara , says Ivy . Eve says Hana looks smart .
+Eve	15	17	8	6	Leo says Dave looks quiet . calm describes Cara , says Ivy . Eve says Hana looks smart .
+Ivy	11	9	0	2	Glen looks smart , says Tom . Ivy says proud describes Hana . Opal looks eager , says Max .
+Tom	0	2	11	9	Glen looks smart , says Tom . Ivy says proud describes Hana . Opal looks eager , says Max .
+Leo	2	4	8	6	Leo says Beth looks brave . bold describes Fred , says Max . Tom says Karl looks proud .
+Max	8	6	2	4	Leo says Beth looks brave . bold describes Fred , says Max . Tom says Karl looks proud .
+Eve	8	6	15	17	Tom says Dave looks quiet . kind describes Fred , says Eve . Ada says Beth looks happy .
+Ada	15	17	8	6	Tom says Dave looks quiet . kind describes Fred , says Eve . Ada says Beth looks happy .
+Eve	6	8	17	15	Leo says kind describes Neil . Alan looks shy , says Eve . Ada says sad describes Karl .
+Ada	17	15	6	8	Leo says kind describes Neil . Alan looks shy , says Eve . Ada says sad describes Karl .
+Eve	9	11	2	0	sad describes Erin , says Max . Eve says Paul looks bold . calm describes Opal , says Ada .
+Max	2	0	9	11	sad describes Erin , says Max . Eve says Paul looks bold . calm describes Opal , says Ada .

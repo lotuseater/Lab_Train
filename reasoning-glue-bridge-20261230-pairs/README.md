@@ -29,3 +29,14 @@ Run python3 prepare.py and python3 check.py in this folder. The check
 regenerates all snapshots and independently decodes the rendered words
 for both queries. The eval-only snapshots are public research controls.
 Candidate input-glue material only, with no automatic training admission.
+
+## Follow-up after the original screen
+
+Run python3 variation.py after prepare.py and before check.py.
+varied.tsv is an alternative training set with the same worlds and
+0, 1 or 3 adverbs added before each description verb. Use it instead
+of train.tsv for the length intervention. Files starting with confirm_
+are evaluation only. They use a fresh scene seed. Their gap uses two
+new adverbs. The independent check also verifies document disjointness
+between training, screening and confirmation. Panels within a phase
+are related, and both training arms intentionally share base documents.
