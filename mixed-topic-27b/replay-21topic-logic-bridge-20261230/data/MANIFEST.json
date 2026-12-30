@@ -1,0 +1,70 @@
+{
+  "bridge_group_sizes": {
+    "1": 734,
+    "2": 432,
+    "4": 48
+  },
+  "bridge_groups": 1214,
+  "bridge_rows": 1790,
+  "eligible_by_language": {
+    "en": 49237,
+    "uk": 42061
+  },
+  "eligible_by_topic": {
+    "analysis": 863,
+    "carry": 48,
+    "comparison": 96,
+    "concise": 1712,
+    "conditional": 48,
+    "cpp": 3122,
+    "drone-navigation": 1014,
+    "english-evidence": 772,
+    "flight-simulation": 694,
+    "formula": 24,
+    "inverse": 24,
+    "language": 1190,
+    "ledger": 96,
+    "logic": 17298,
+    "logic-lt360": 11850,
+    "logic-lt374": 2787,
+    "logic-lt375": 1840,
+    "logic-lt377": 5900,
+    "machine-learning": 506,
+    "mathematics": 2657,
+    "physics": 993,
+    "planning": 933,
+    "practical-pc": 470,
+    "probability": 8171,
+    "python": 673,
+    "recall": 877,
+    "recursive-arithmetic": 80,
+    "recursive-logic": 80,
+    "recursive-probability": 80,
+    "software-engineering": 959,
+    "spatial": 4581,
+    "tool-use": 1041,
+    "truth": 24,
+    "ukrainian": 19795
+  },
+  "eligible_groups": 75327,
+  "eligible_rows": 91298,
+  "file_sha256": "c90769fb9df5341f6b6945be9f8c7e76e864b28d5a80ec990a70515cfc1b133f",
+  "fixture_sha256": {
+    "eval_check_v1.jsonl": "a4708897a05d45bcf2af07cae6db34dd66d2597f1d0d741b68facd1ccf8b0cb6",
+    "eval_check_v2.jsonl": "e29c9687c7adca26b8ec055c4bca986bb821e7effc5ccf4979e204c83670cfa0",
+    "eval_confirm_v1.jsonl": "c4ccba4f3a5b7cd4f2612b16a8b36043a82c6c22bb4be135298021d8139e6598",
+    "eval_panel_v1.jsonl": "b7e23b00be8b31585675f39e9dcc2d9005fb6463c85b46aa219fa073afd47360",
+    "general_text_lab_train.jsonl": "1b47fc43403ecbb5f1d632b3f3efbf1ded282dd1b1ce32bedb3042801a5c1291"
+  },
+  "inputs": {
+    "replay-21topic-logic-quarter-20261230/data/MANIFEST.json": "3f98ddf494dc3f1508af85be9131540984f288ac9c52ff1d37bb1260f8f6056c",
+    "replay-21topic-logic-quarter-20261230/data/replay-21topic-near-compares-v2.jsonl": "5541f19a68eee79326dd15f7f082ea9de95c1bdc2194998054954a0365f7d404",
+    "replay-21topic-logic-quarter-20261230/data/train.jsonl.gz": "984faa7d311352caca3c9cd2182d4439bc423d0d01cb0f86fd142f3c00c6b995",
+    "replay-glue-bridge-1984-20261230/data/cap-2pct.jsonl": "db447beec4992cc7203d17dc0fbdd0d77bba32f45137e75eed08a93f9322cadb",
+    "replay-glue-bridge-1984-20261230/data/replay-21topic-near-compares-v2.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "replay-glue-bridge-1984-20261230/data/train.jsonl.gz": "01a8ad9eea7535cf1bddcbb469ffcb554038670cb7702a07809e8fa1902062d5"
+  },
+  "near_sha256": "5541f19a68eee79326dd15f7f082ea9de95c1bdc2194998054954a0365f7d404",
+  "rows": 98297,
+  "source": "c8cdca1e752938a52e4bce063f2a38d35b47c400"
+}

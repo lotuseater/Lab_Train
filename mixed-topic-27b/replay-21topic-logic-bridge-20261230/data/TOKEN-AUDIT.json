@@ -1,0 +1,80 @@
+{
+  "160": {
+    "bridge": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 7168,
+      "answer_tokens_uncut": 7168,
+      "excluded": 0,
+      "kept_tokens": 83035,
+      "max_uncut_tokens": 140,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 75867,
+      "rows": 1790,
+      "skipped": 0
+    },
+    "combined": {
+      "answer_cut": 4338,
+      "answer_tokens_kept": 1624255,
+      "answer_tokens_uncut": 2115660,
+      "excluded": 6999,
+      "kept_tokens": 12086236,
+      "max_uncut_tokens": 1901,
+      "prompt_cut": 49035,
+      "prompt_tokens_uncut": 17573988,
+      "rows": 98297,
+      "skipped": 0
+    },
+    "original": {
+      "answer_cut": 4338,
+      "answer_tokens_kept": 1617087,
+      "answer_tokens_uncut": 2108492,
+      "excluded": 6999,
+      "kept_tokens": 12003201,
+      "max_uncut_tokens": 1901,
+      "prompt_cut": 49035,
+      "prompt_tokens_uncut": 17498121,
+      "rows": 96507,
+      "skipped": 0
+    }
+  },
+  "512": {
+    "bridge": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 7168,
+      "answer_tokens_uncut": 7168,
+      "excluded": 0,
+      "kept_tokens": 83035,
+      "max_uncut_tokens": 140,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 75867,
+      "rows": 1790,
+      "skipped": 0
+    },
+    "combined": {
+      "answer_cut": 1156,
+      "answer_tokens_kept": 1961623,
+      "answer_tokens_uncut": 2115660,
+      "excluded": 6999,
+      "kept_tokens": 19006130,
+      "max_uncut_tokens": 1901,
+      "prompt_cut": 4467,
+      "prompt_tokens_uncut": 17573988,
+      "rows": 98297,
+      "skipped": 0
+    },
+    "original": {
+      "answer_cut": 1156,
+      "answer_tokens_kept": 1954455,
+      "answer_tokens_uncut": 2108492,
+      "excluded": 6999,
+      "kept_tokens": 18923095,
+      "max_uncut_tokens": 1901,
+      "prompt_cut": 4467,
+      "prompt_tokens_uncut": 17498121,
+      "rows": 96507,
+      "skipped": 0
+    }
+  },
+  "pack": "c90769fb9df5341f6b6945be9f8c7e76e864b28d5a80ec990a70515cfc1b133f",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}
