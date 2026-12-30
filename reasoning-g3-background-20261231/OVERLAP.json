@@ -1,0 +1,83 @@
+{
+  "banks": {
+    "reasoning-formal-refresh-20261230/data/train.jsonl.gz": {
+      "rows": 29290,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b"
+    },
+    "reasoning-g3-polarity-20261230/crossed/train.jsonl.gz": {
+      "rows": 30154,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "a412f558468b7c339992a25a8f4c793459f9441db7aec4d042963c9f8871998c"
+    },
+    "reasoning-g3-polarity-20261230/plain/train.jsonl.gz": {
+      "rows": 30154,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "d6aa1aab677bc825ab59e8e5a8e20d4e590df548f249b95267e4ea498c30d40e"
+    },
+    "reasoning-g3-query-swap-20261230/data/held_en.jsonl.gz": {
+      "rows": 1152,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "9f19461d7332c8c5d12799a03898c4e81859d9fa7978a76ab95d297d6703dd17"
+    },
+    "reasoning-g3-query-swap-20261230/data/held_uk.jsonl.gz": {
+      "rows": 1152,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "53ff542625dec9083ef33fe34867d2e9ee582fa05d4484994b39453bc99f46b3"
+    },
+    "reasoning-g3-unseen-wording-20261230/data/held_en.jsonl.gz": {
+      "rows": 1152,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "01ba027e399e835c1b1cb45ec31e0d6a8ed33ed80e1b63526388fb94a6c8dd1f"
+    },
+    "reasoning-g3-unseen-wording-20261230/data/held_uk.jsonl.gz": {
+      "rows": 1152,
+      "rows_with_match": {
+        "any_clause": 0,
+        "formal": 0,
+        "premises": 0,
+        "prompt": 0,
+        "world": 0
+      },
+      "sha256": "3e149fcf663160c2cf703306f2f54ff05b7718b07fafae8facc33d7b2ffd084b"
+    }
+  },
+  "sealed_excluded": "#417",
+  "source_commit": "5c611e4bade1f9f2fbefe6dc5a4b1987c43f638a"
+}
