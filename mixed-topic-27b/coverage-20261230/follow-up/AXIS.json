@@ -1,0 +1,95 @@
+{
+  "pin": "ed5fb2711cdf984f29ac4cfe068c09d23320e662d7ead665632957145ddb7cbe",
+  "planned": {
+    "200": {
+      "complete_pair_families": 10,
+      "complete_pairs": 10,
+      "draws": 200,
+      "families": 97,
+      "families_all_six_tasks": 0,
+      "families_all_task_language_cells": 0,
+      "language_draws": {
+        "en": 87,
+        "uk": 113
+      },
+      "rows": 193,
+      "task_draws": {
+        "ambiguous": 29,
+        "ignore_print": 38,
+        "mark": 40,
+        "origin": 29,
+        "read_print": 28,
+        "scale": 36
+      },
+      "unique_images": 163
+    },
+    "300": {
+      "complete_pair_families": 18,
+      "complete_pairs": 18,
+      "draws": 300,
+      "families": 107,
+      "families_all_six_tasks": 0,
+      "families_all_task_language_cells": 0,
+      "language_draws": {
+        "en": 130,
+        "uk": 170
+      },
+      "rows": 288,
+      "task_draws": {
+        "ambiguous": 45,
+        "ignore_print": 51,
+        "mark": 56,
+        "origin": 53,
+        "read_print": 45,
+        "scale": 50
+      },
+      "unique_images": 225
+    },
+    "500": {
+      "complete_pair_families": 33,
+      "complete_pairs": 38,
+      "draws": 500,
+      "families": 117,
+      "families_all_six_tasks": 2,
+      "families_all_task_language_cells": 0,
+      "language_draws": {
+        "en": 239,
+        "uk": 261
+      },
+      "rows": 459,
+      "task_draws": {
+        "ambiguous": 80,
+        "ignore_print": 78,
+        "mark": 92,
+        "origin": 83,
+        "read_print": 79,
+        "scale": 88
+      },
+      "unique_images": 325
+    },
+    "2000": {
+      "complete_pair_families": 116,
+      "complete_pairs": 357,
+      "draws": 2000,
+      "families": 120,
+      "families_all_six_tasks": 77,
+      "families_all_task_language_cells": 3,
+      "language_draws": {
+        "en": 980,
+        "uk": 1020
+      },
+      "rows": 1433,
+      "task_draws": {
+        "ambiguous": 327,
+        "ignore_print": 320,
+        "mark": 367,
+        "origin": 323,
+        "read_print": 331,
+        "scale": 332
+      },
+      "unique_images": 605
+    }
+  },
+  "seed": 0,
+  "slots": 2
+}
