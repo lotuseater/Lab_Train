@@ -20,3 +20,13 @@ Score exact all-entity state per sentence and report no-op accuracy, pre-edit in
 ## Rebuild and checks
 
 Original synthetic civilian data, CC0-1.0. Run `python build.py` and `python -B verify.py` in this directory. The verifier decodes both text versions, independently composes prefix permutations or switch parity since the last reset, checks offsets and gold, verifies all edit/recovery invariants, compares canonical shapes across splits under entity renaming with no-ops removed, and rebuilds all data and the manifest byte for byte. `VERIFICATION.json` records the counts.
+
+## Score RiM output
+
+For the merged RiM adapter, pass the `experiment_rim_host --out` prefix to the scorer. It reads the emitted `.prefix.tsv` and `.rows.tsv` and checks the IDs, languages, sentence numbers and byte endpoints against both packs' pinned held files.
+
+```sh
+python -B reasoning-causal-state-prefix-20261230/score_rim.py OUTPUT_PREFIX --arm loop --arm answer
+```
+
+The default metric is RiM's gold-length greedy `free_exact`; `--teacher-forced` selects `result_exact`. A strict world requires both twins to be correct at every sentence for one language. A complete matched prefix requires both twins at that sentence. The report separates before edit, changed state, after reset and final, and gives no-op results separately. It stratifies by language, task, length, reset condition, and initial-stock band for counts. An incomplete world from a capped run does not enter the strict denominator. Use the expected and observed counts to check coverage. These are state-correctness measures. Hidden-state invariance and free responses with a learned stopping point require separate traces.
