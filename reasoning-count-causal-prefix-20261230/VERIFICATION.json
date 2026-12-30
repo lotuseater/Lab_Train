@@ -1,0 +1,25 @@
+{
+  "byte_rebuild": true,
+  "held": {
+    "contexts": 512,
+    "long/large": 32,
+    "long/small": 32,
+    "prefix_states": 8456,
+    "questions": 1024,
+    "short/large": 32,
+    "short/small": 32,
+    "worlds": 128
+  },
+  "overlap": 0,
+  "reference_shapes": 15567,
+  "train": {
+    "contexts": 1536,
+    "long/large": 96,
+    "long/small": 96,
+    "prefix_states": 25392,
+    "questions": 3072,
+    "short/large": 96,
+    "short/small": 96,
+    "worlds": 384
+  }
+}
