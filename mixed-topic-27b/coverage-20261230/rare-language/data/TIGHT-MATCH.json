@@ -1,0 +1,990 @@
+{
+  "absolute_prompt_token_delta": 125,
+  "answer_tokens_each": 518,
+  "cap": 512,
+  "exact_balanced_subset": [
+    1,
+    2,
+    4,
+    7,
+    11,
+    14,
+    23,
+    25,
+    26,
+    27,
+    30,
+    36
+  ],
+  "exact_prompt_pairs": 16,
+  "exclusions_sha256": "f3a13997e2c01a8fcd1626837d482f43b59f7d86e77ccd32d38f5d5dfc66723b",
+  "layout_sha256": "6369fe2f0dfa1260ac2cc7e522db90a6735e21fffb38a0ee552b6f0ccf87a05d",
+  "prompt_tokens": {
+    "control": 2210,
+    "treatment": 2227
+  },
+  "slots": [
+    {
+      "attempt": 0,
+      "control": {
+        "answer": 4,
+        "full_answer": 4,
+        "full_prompt": 35,
+        "group": "skills.py:skills-v2/recall/02/002/en",
+        "id": "6dfec004236f05c9b14990135bfb0f95b22fd30284f21e72b9be6bdf94da560f",
+        "lang": "en",
+        "prompt": 35,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 4,
+        "full_answer": 4,
+        "full_prompt": 37,
+        "group": "practice-1220/language/compact-status/event-0",
+        "id": "0d15adc360df38491a4489804607238a6290ccd6ae3f111b2b4cf77548baaffd",
+        "lang": "en",
+        "prompt": 37,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 5,
+      "control": {
+        "answer": 20,
+        "full_answer": 20,
+        "full_prompt": 47,
+        "group": "parent:e51498d466b8f6b91e89257f0c5770a51fb2b35ef706ecae38b33809971244b3",
+        "id": "e51498d466b8f6b91e89257f0c5770a51fb2b35ef706ecae38b33809971244b3",
+        "lang": "uk",
+        "prompt": 47,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 20,
+        "full_answer": 20,
+        "full_prompt": 47,
+        "group": "concise.py:compact-capacity",
+        "id": "b656cb8a29e5522fe63bd54884568dc4e0ffb331921fd3021481577c2ecd2694",
+        "lang": "uk",
+        "prompt": 47,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 10,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 58,
+        "group": "skills.py:skills-v2/recall/01/004/en",
+        "id": "7f1ac4a0dca1454fadea20a98cc8915761031e7339952d682f601abb102739b9",
+        "lang": "en",
+        "prompt": 58,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 58,
+        "group": "practice-1220/language/compact-bounds/limit-9",
+        "id": "00278a63356348f0ca99133a55b83446fb2dd47693d83229a3a1d7ef18af6cc2",
+        "lang": "en",
+        "prompt": 58,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 15,
+      "control": {
+        "answer": 20,
+        "full_answer": 20,
+        "full_prompt": 52,
+        "group": "parent:b330471d17a66c19614d52d38f536d556b738852d55a63ad0ec42e1599344763",
+        "id": "b330471d17a66c19614d52d38f536d556b738852d55a63ad0ec42e1599344763",
+        "lang": "uk",
+        "prompt": 52,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 20,
+        "full_answer": 20,
+        "full_prompt": 54,
+        "group": "concise.py:compact-cut",
+        "id": "964255f175c1c03ed1d555442d2b47e2107f0c14226db00b07e04fe5b1e74d83",
+        "lang": "uk",
+        "prompt": 54,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 20,
+      "control": {
+        "answer": 20,
+        "full_answer": 20,
+        "full_prompt": 39,
+        "group": "skills.py:skills-v2/english-evidence/07/067/en",
+        "id": "87a2488de177b39b65bb95b266eb63ad658f80167c1ff9032d77a0cdd7484e97",
+        "lang": "en",
+        "prompt": 39,
+        "topic": "english-evidence"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 20,
+        "full_answer": 20,
+        "full_prompt": 39,
+        "group": "concise.py:compact-uncertain",
+        "id": "fae02a6e2db2cc7ba67d22b0b3bdc5ea4e274d40517e80c6d94eaedf92419b94",
+        "lang": "en",
+        "prompt": 39,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 25,
+      "control": {
+        "answer": 29,
+        "full_answer": 29,
+        "full_prompt": 64,
+        "group": "skills.py:skills-v2/analysis/01/036/uk",
+        "id": "1e33e3005175255e4c53a1ac41426258e295941b0f9c4fce491c31c6c8a972a9",
+        "lang": "uk",
+        "prompt": 64,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 29,
+        "full_answer": 29,
+        "full_prompt": 63,
+        "group": "concise.py:compact-deadline",
+        "id": "9c9dff4f75f1478473b0adbe9d5945a510669cf0e4b3f872d629edc437361065",
+        "lang": "uk",
+        "prompt": 63,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 30,
+      "control": {
+        "answer": 16,
+        "full_answer": 16,
+        "full_prompt": 51,
+        "group": "practice-1220/applied/defect-rates/defect-rates-14",
+        "id": "90c4a62a1205f851c10612ee9bb2191a37dc2f672e5c6924d066480957e91b72",
+        "lang": "en",
+        "prompt": 51,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 16,
+        "full_answer": 16,
+        "full_prompt": 48,
+        "group": "concise.py:compact-correction",
+        "id": "41eb10fead1449cd46db8098415cfa864399f0ce5daafc153f56182163b15a1c",
+        "lang": "en",
+        "prompt": 48,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 35,
+      "control": {
+        "answer": 35,
+        "full_answer": 35,
+        "full_prompt": 66,
+        "group": "parent:e2747cf39267b214d76c5bdb68fb4413c85afface117aecf54ed42ed480a34dd",
+        "id": "e2747cf39267b214d76c5bdb68fb4413c85afface117aecf54ed42ed480a34dd",
+        "lang": "uk",
+        "prompt": 66,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 35,
+        "full_answer": 35,
+        "full_prompt": 66,
+        "group": "concise.py:compact-stock",
+        "id": "30abfc7d4f7f231587fb9f78907c83648233f15cb3e6505215902abe6ef89613",
+        "lang": "uk",
+        "prompt": 66,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 40,
+      "control": {
+        "answer": 15,
+        "full_answer": 15,
+        "full_prompt": 39,
+        "group": "skills.py:skills-v2/planning/05/008/en",
+        "id": "75549f937c1c6b1d3bc416089b4411a8bfc97eec6e7e66bc3f14c92613325a29",
+        "lang": "en",
+        "prompt": 39,
+        "topic": "planning"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 15,
+        "full_answer": 15,
+        "full_prompt": 43,
+        "group": "concise.py:compact-fields",
+        "id": "4904f4dc278984def35f7e4c69df19399eca9acc3831cf83d835828eaec8db43",
+        "lang": "en",
+        "prompt": 43,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 45,
+      "control": {
+        "answer": 28,
+        "full_answer": 28,
+        "full_prompt": 70,
+        "group": "skills.py:skills-v2/planning/05/021/uk",
+        "id": "4437b722859b894c8e8983cd643e9a15d3b9dd0d9ef083f5a6e1478b3280ef18",
+        "lang": "uk",
+        "prompt": 70,
+        "topic": "planning"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 28,
+        "full_answer": 28,
+        "full_prompt": 69,
+        "group": "concise.py:compact-fee",
+        "id": "5b7f6e2e0f71d3c35417f2d5674487192e8294a302f215a2ce47c4758de7d294",
+        "lang": "uk",
+        "prompt": 69,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 50,
+      "control": {
+        "answer": 11,
+        "full_answer": 11,
+        "full_prompt": 36,
+        "group": "skills.py:skills-v2/analysis/07/062/en",
+        "id": "e83593cc4258a1e88fce7442fd227e46082e8fbdbf9af2c341b4d1a7d19135fc",
+        "lang": "en",
+        "prompt": 36,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 11,
+        "full_answer": 11,
+        "full_prompt": 41,
+        "group": "concise.py:compact-subject",
+        "id": "6778360f7fdbd068229dd31725ee53d36dafefba9bb13e9e6205a6881bc9d5c8",
+        "lang": "en",
+        "prompt": 41,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 55,
+      "control": {
+        "answer": 22,
+        "full_answer": 22,
+        "full_prompt": 59,
+        "group": "practice-1220/language/resolve-reference/phrase-6",
+        "id": "9eca43cd2a1f60d1c95a00f01b2ac7cf63300b793a1833416aff9e7f3af08289",
+        "lang": "uk",
+        "prompt": 59,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 22,
+        "full_answer": 22,
+        "full_prompt": 59,
+        "group": "concise.py:compact-window",
+        "id": "b491af0d66423ae71d99750152e7c3dd1e55826e2c2dc4658139321720e29828",
+        "lang": "uk",
+        "prompt": 59,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 60,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 54,
+        "group": "skills.py:skills-v2/recall/01/024/en",
+        "id": "c04246458c25de80acfbd141accc5f4c24ce7d68e6195ba61ae515c2d373402e",
+        "lang": "en",
+        "prompt": 54,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 38,
+        "group": "concise.py:compact-location",
+        "id": "4c33812e76b4d9c6c86dc91b3b410c9755c931b7126f376c46c830d7179dc552",
+        "lang": "en",
+        "prompt": 38,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 65,
+      "control": {
+        "answer": 24,
+        "full_answer": 24,
+        "full_prompt": 62,
+        "group": "uk-authored:uk-short-compress-route",
+        "id": "ebe0eff0387c70d64e1fbf2f0790366390db48e262aec9630e58a73ef415ba64",
+        "lang": "uk",
+        "prompt": 62,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 24,
+        "full_answer": 24,
+        "full_prompt": 63,
+        "group": "concise.py:compact-condition",
+        "id": "5d36bd63bff3fc9d9b3cd444629d063528fc6392ca7caff10352e168a7809164",
+        "lang": "uk",
+        "prompt": 63,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 70,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 58,
+        "group": "skills.py:skills-v2/recall/01/034/en",
+        "id": "b44113994960e8135b10dc651c3d2a1d3f12678aff9436f5bc8b161e914b0770",
+        "lang": "en",
+        "prompt": 58,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 58,
+        "group": "practice-1220/language/compact-bounds/limit-3",
+        "id": "87f7539598587f8c8714d602bcaea84efd2f499feda31ee305f33200c92becef",
+        "lang": "en",
+        "prompt": 58,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 75,
+      "control": {
+        "answer": 21,
+        "full_answer": 21,
+        "full_prompt": 72,
+        "group": "practice-1220/language/name-roles/names-11",
+        "id": "2047d111569b1323f89978db20f0a96e5256f6306a370b5fe2eda7383954e46f",
+        "lang": "uk",
+        "prompt": 72,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 21,
+        "full_answer": 21,
+        "full_prompt": 77,
+        "group": "concise.py:compact-timeline",
+        "id": "4b9107884c5e18db5f485b3739848e1496efa1fa08d64ecaf7aa559e24c61e2d",
+        "lang": "uk",
+        "prompt": 77,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 80,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 60,
+        "group": "skills.py:skills-v2/analysis/04/025/en",
+        "id": "c2c729d127ea0a44988a70160a37af57ff60a691d65deb3c8faa5305d340c554",
+        "lang": "en",
+        "prompt": 60,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 56,
+        "group": "practice-1220/language/compact-bounds/limit-1",
+        "id": "db06dc1b9fb563a78abc8ddf8c07f112ea2c89355f8cf7ba2a50e1a087ad8975",
+        "lang": "en",
+        "prompt": 56,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 85,
+      "control": {
+        "answer": 10,
+        "full_answer": 10,
+        "full_prompt": 41,
+        "group": "parent:bb7eeb18b2d1ff85f69fd3f583a02b7cdcbc8acd84104eb054c1b92006db4a10",
+        "id": "bb7eeb18b2d1ff85f69fd3f583a02b7cdcbc8acd84104eb054c1b92006db4a10",
+        "lang": "uk",
+        "prompt": 41,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 10,
+        "full_answer": 10,
+        "full_prompt": 60,
+        "group": "concise.py:compact-limit",
+        "id": "b085f2af4434f96c9964068c4a33992dd02f4ee8b7e74314db2420946e2db0e5",
+        "lang": "uk",
+        "prompt": 60,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 90,
+      "control": {
+        "answer": 17,
+        "full_answer": 17,
+        "full_prompt": 40,
+        "group": "skills.py:skills-v2/planning/05/032/en",
+        "id": "c96c295d3cd65e768c67e10fade9e6a5982d992311af4ac080122a54e518585f",
+        "lang": "en",
+        "prompt": 40,
+        "topic": "planning"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 17,
+        "full_answer": 17,
+        "full_prompt": 42,
+        "group": "concise.py:compact-move",
+        "id": "d531d1bb0ee8129e9f1b158d9efd9a405b789cf9ccca1222746e24a16457decd",
+        "lang": "en",
+        "prompt": 42,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 95,
+      "control": {
+        "answer": 10,
+        "full_answer": 10,
+        "full_prompt": 41,
+        "group": "parent:ae819aa7806fab041f655659e5457e637c3ea15458ab6150ef3f9fdc0c2333da",
+        "id": "ae819aa7806fab041f655659e5457e637c3ea15458ab6150ef3f9fdc0c2333da",
+        "lang": "uk",
+        "prompt": 41,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 10,
+        "full_answer": 10,
+        "full_prompt": 60,
+        "group": "concise.py:compact-confirmed",
+        "id": "31293d892859f3235c0299c4bf201576cd0908d740ae61ec68cd6a80cd6a30bf",
+        "lang": "uk",
+        "prompt": 60,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 100,
+      "control": {
+        "answer": 2,
+        "full_answer": 2,
+        "full_prompt": 40,
+        "group": "skills.py:skills-v2/recall/06/011/en",
+        "id": "2fa0b2661d11f93f6650ea34b01b1e59aa14b2cdf297e0a3cdbd1be58dd0fc72",
+        "lang": "en",
+        "prompt": 40,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 2,
+        "full_answer": 2,
+        "full_prompt": 38,
+        "group": "practice-1220/language/compact-status/event-5",
+        "id": "be7dd7095a54010fbd560c8a7a2a1fdd54b022c6041a53b538e6d72096c6ae3f",
+        "lang": "en",
+        "prompt": 38,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 105,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 82,
+        "group": "refined-1220/ukrainian/uk-close-reading/read-gallery",
+        "id": "74a3c1f330f258a042f63dbfaf34dfba3db310eeba3a90e0de6c3199a7b11b5c",
+        "lang": "uk",
+        "prompt": 82,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 83,
+        "group": "practice-1220/language/compact-bounds/limit-4",
+        "id": "99868e5a651c0c4f39fa6c595275ee5dfadc47a74ca11a7712570efc3a939fe9",
+        "lang": "uk",
+        "prompt": 83,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 110,
+      "control": {
+        "answer": 16,
+        "full_answer": 16,
+        "full_prompt": 40,
+        "group": "skills.py:skills-v2/planning/05/018/en",
+        "id": "601198cce60b7c6418d60c16a4a8c01e6e72f3960ee7d9bd73b065da6c9499e2",
+        "lang": "en",
+        "prompt": 40,
+        "topic": "planning"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 16,
+        "full_answer": 16,
+        "full_prompt": 43,
+        "group": "concise.py:compact-request",
+        "id": "116ad55f527aec9e16bb49b26ef4c5fdfd478fb7d7c927b3f1303ab4c535f85d",
+        "lang": "en",
+        "prompt": 43,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 115,
+      "control": {
+        "answer": 4,
+        "full_answer": 4,
+        "full_prompt": 58,
+        "group": "skills.py:skills-v2/recall/02/035/uk",
+        "id": "55a4ddb432558f6c228dc891b5df83914d426428d15d957d886f3305c818048a",
+        "lang": "uk",
+        "prompt": 58,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 4,
+        "full_answer": 4,
+        "full_prompt": 58,
+        "group": "practice-1220/language/compact-status/event-11",
+        "id": "ec1dbeb4df224a1201008a69e27976654ec1119d0c3eca95a1d4b0e2dc89cca9",
+        "lang": "uk",
+        "prompt": 58,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 120,
+      "control": {
+        "answer": 13,
+        "full_answer": 13,
+        "full_prompt": 45,
+        "group": "skills.py:skills-v2/planning/02/014/en",
+        "id": "14f88b4948b3c903d8bcf4bfd7ccb18e7d680fb3eac8ad59761bc0dfa0745136",
+        "lang": "en",
+        "prompt": 45,
+        "topic": "planning"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 13,
+        "full_answer": 13,
+        "full_prompt": 42,
+        "group": "concise.py:compact-handoff",
+        "id": "b0eeb65feefd3df88089502f310690a2c1453c0135e5b95ea1db2953dd3c0384",
+        "lang": "en",
+        "prompt": 42,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 125,
+      "control": {
+        "answer": 38,
+        "full_answer": 38,
+        "full_prompt": 67,
+        "group": "parent:cf2ec716ef93205b3efbe199fc39ca26c971881c02f0efeb480ac01dea4ecf20",
+        "id": "cf2ec716ef93205b3efbe199fc39ca26c971881c02f0efeb480ac01dea4ecf20",
+        "lang": "uk",
+        "prompt": 67,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 38,
+        "full_answer": 38,
+        "full_prompt": 67,
+        "group": "concise.py:compact-exception",
+        "id": "ff789f30fb0e29cf736b7e6cfa1e57e44d00e093c8320e482b23ebc5def9d1f4",
+        "lang": "uk",
+        "prompt": 67,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 130,
+      "control": {
+        "answer": 22,
+        "full_answer": 22,
+        "full_prompt": 44,
+        "group": "skills.py:skills-v2/english-evidence/00/069/en",
+        "id": "19cc67cc89a396d072a23eabaaf741e7c9ae97274c859654505df916d7a85bcd",
+        "lang": "en",
+        "prompt": 44,
+        "topic": "english-evidence"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 22,
+        "full_answer": 22,
+        "full_prompt": 44,
+        "group": "concise.py:compact-order",
+        "id": "ffaa0ed66bfc49bb7798450b7081ea597ac3aa2117a2fd667808ebc17637aa33",
+        "lang": "en",
+        "prompt": 44,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 135,
+      "control": {
+        "answer": 12,
+        "full_answer": 12,
+        "full_prompt": 53,
+        "group": "practice-1220/language/number-agreement/noun-8",
+        "id": "833d84243b4e05e32b2d947eb59d25ba8c66a11d3da151f1344801bd9ff04838",
+        "lang": "uk",
+        "prompt": 53,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 12,
+        "full_answer": 12,
+        "full_prompt": 53,
+        "group": "concise.py:compact-range",
+        "id": "d6dc45bdf84729794c478e49fa793ca3fc522fc3e68012c12f91f57ec81a43bb",
+        "lang": "uk",
+        "prompt": 53,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 140,
+      "control": {
+        "answer": 8,
+        "full_answer": 8,
+        "full_prompt": 60,
+        "group": "skills.py:skills-v2/analysis/04/014/en",
+        "id": "534dbc23748c818a143dd0e27bd3c9e9eaed53667d15daf74d8321062872b879",
+        "lang": "en",
+        "prompt": 60,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 8,
+        "full_answer": 8,
+        "full_prompt": 46,
+        "group": "concise.py:compact-owner",
+        "id": "fa983a1e84c72a2017bb326fbf681dc91f5e24ec69c9e976cd1d56a934942554",
+        "lang": "en",
+        "prompt": 46,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 145,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 57,
+        "group": "skills.py:skills-v2/recall/02/042/uk",
+        "id": "92008e3e13fecd625431efe157a04a5d194394ea20416b73a891001eb0992d83",
+        "lang": "uk",
+        "prompt": 57,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 57,
+        "group": "practice-1220/language/compact-status/event-10",
+        "id": "5613b2c3f479a84e894931e67f3dd4f13ef55b9105a213203523cd29be57e6a2",
+        "lang": "uk",
+        "prompt": 57,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 150,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 58,
+        "group": "skills.py:skills-v2/recall/01/032/en",
+        "id": "53a21ea6c3fd3c73a4b7c38f59e7bb4a77a898c629018240ba26ea590c36a4eb",
+        "lang": "en",
+        "prompt": 58,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 58,
+        "group": "practice-1220/language/compact-bounds/limit-2",
+        "id": "0e801bcfa5ab88314f0d900fff9a46dd99a15bd98fde033936df424c0188c4c3",
+        "lang": "en",
+        "prompt": 58,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 155,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 56,
+        "group": "skills.py:skills-v2/recall/02/028/uk",
+        "id": "e4cac7a41296157c915efc9bc81b631d8f7bfc6aee8866a9597d5e5716678f29",
+        "lang": "uk",
+        "prompt": 56,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 56,
+        "group": "practice-1220/language/compact-status/event-4",
+        "id": "e723af97a0a9caa00e09f069a4b31df3cf2609770930078f61fa4e1e3004ec34",
+        "lang": "uk",
+        "prompt": 56,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 160,
+      "control": {
+        "answer": 17,
+        "full_answer": 17,
+        "full_prompt": 52,
+        "group": "practice-1220/applied/defect-rates/defect-rates-21",
+        "id": "5f2c6ca2031cd17c68cfab2efcbe17953fdffcc30655e9a04cb8208612d36499",
+        "lang": "en",
+        "prompt": 52,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 17,
+        "full_answer": 17,
+        "full_prompt": 55,
+        "group": "refined-1220/ukrainian/format-stock/formats-harbor",
+        "id": "95239a252ff84b560073c6dd25f6eb09911aaedf9d505642a101ce6d3ef491c7",
+        "lang": "en",
+        "prompt": 55,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 165,
+      "control": {
+        "answer": 7,
+        "full_answer": 7,
+        "full_prompt": 91,
+        "group": "skills.py:skills-v2/analysis/04/007/uk",
+        "id": "9d1b74de8b108bbea2527c280608866953a790af327f2bc55b69caaed5ab4c13",
+        "lang": "uk",
+        "prompt": 91,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 7,
+        "full_answer": 7,
+        "full_prompt": 85,
+        "group": "practice-1220/language/compact-bounds/limit-5",
+        "id": "8cfc87ae8122c38b66cb78789c0088f568cdd5185d6f55ea2077987e94b4fe46",
+        "lang": "uk",
+        "prompt": 85,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 170,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 60,
+        "group": "skills.py:skills-v2/analysis/04/024/en",
+        "id": "df01ce721a0012f258aa5eaa697be1ef2e61aa1e93e2f933537c3b23b3566cf7",
+        "lang": "en",
+        "prompt": 60,
+        "topic": "analysis"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 57,
+        "group": "practice-1220/language/compact-bounds/limit-11",
+        "id": "4f8ba303362bd3f9f1befbaf422900d86d4b1460d91ca12a75dc04f59b60e76b",
+        "lang": "en",
+        "prompt": 57,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 175,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 84,
+        "group": "refined-1220/ukrainian/uk-close-reading/read-archive",
+        "id": "20a8a6629f600f812b27f20e7c22beee88b7901bbf3bfc16610b567f27d31e7a",
+        "lang": "uk",
+        "prompt": 84,
+        "topic": "ukrainian"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 83,
+        "group": "practice-1220/language/compact-bounds/limit-10",
+        "id": "20df9d6c19f4d2eccce6663a4b89561df7b8526275bcd11649b76843bb66cb88",
+        "lang": "uk",
+        "prompt": 83,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 180,
+      "control": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 56,
+        "group": "skills.py:skills-v2/recall/01/025/en",
+        "id": "74c05c6dff0d55cb9364e075912a1ef6b2220709a2c89ee16fdb66dd81e7c064",
+        "lang": "en",
+        "prompt": 56,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 6,
+        "full_answer": 6,
+        "full_prompt": 56,
+        "group": "practice-1220/language/compact-bounds/limit-0",
+        "id": "e0e635bacf0f5f62ecbbb49317869439e2665af3ac48168876515a0838588689",
+        "lang": "en",
+        "prompt": 56,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 185,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 58,
+        "group": "skills.py:skills-v2/recall/02/040/uk",
+        "id": "2dfe1691eb5a7389eafc80063c57d524a0056427661e49c0f7d5c57dda9ba030",
+        "lang": "uk",
+        "prompt": 58,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 58,
+        "group": "practice-1220/language/compact-status/event-7",
+        "id": "cb4a8e5d381ce4256c17984edc2ae49c1ae9f00e0e5d41d3c325ceb9649d8be0",
+        "lang": "uk",
+        "prompt": 58,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 190,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 50,
+        "group": "skills.py:skills-v2/recall/07/044/en",
+        "id": "92fac655a58593829b20ee0701217894821c7fcc927d7bb554ba5eb2e425f78b",
+        "lang": "en",
+        "prompt": 50,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 55,
+        "group": "practice-1220/language/compact-bounds/limit-8",
+        "id": "9f2dd85582be7b3d3e9ee30ab60f824839ea7211e3e60e8514b0a3f612d54b8c",
+        "lang": "en",
+        "prompt": 55,
+        "topic": "concise"
+      }
+    },
+    {
+      "attempt": 195,
+      "control": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 55,
+        "group": "skills.py:skills-v2/recall/02/059/uk",
+        "id": "782d0062b252c0b587b7b2600ff18542afb8751023baef41be7fe14f97d54f5d",
+        "lang": "uk",
+        "prompt": 55,
+        "topic": "recall"
+      },
+      "replay_slot": 0,
+      "treatment": {
+        "answer": 5,
+        "full_answer": 5,
+        "full_prompt": 55,
+        "group": "practice-1220/language/compact-status/event-9",
+        "id": "4ccbe10bee07ee2fd7956509de04ee4524e8530fc00e7de1684a432a1b74be51",
+        "lang": "uk",
+        "prompt": 55,
+        "topic": "concise"
+      }
+    }
+  ],
+  "source": "topics21/e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}

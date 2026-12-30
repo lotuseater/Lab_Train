@@ -1,0 +1,24 @@
+{
+  "license": "CC0-1.0",
+  "new_worlds": 0,
+  "source_pr": 390,
+  "source_sha256": {
+    "train.jsonl.gz": "457996a44c857b7081665e2959f67ffe437e2e015ac6dd07ed13a02b1b111ef3",
+    "held-input.jsonl.gz": "85fc480eb766bbc2b2e9a1ec3ba4f1743b7aeda78bfd2e61b0ecc4fb9183f1e4",
+    "held-key.jsonl.gz": "f2578e1ff51b26e1b1569238f712aaae17c99603b8f6b7c518fbe66b4d304253"
+  },
+  "files": {
+    "train.jsonl.gz": {
+      "sha256": "1604bd76f51292ea0a1a7561ae1067602f542c098eeebd53f16b18a10b119e0a",
+      "rows": 1792
+    },
+    "held-input.jsonl.gz": {
+      "sha256": "f6b678581dd04e9d87fa5318ed60b4be89c6ddc3a836ca32305854cc3cbefb2f",
+      "rows": 512
+    },
+    "held-key.jsonl.gz": {
+      "sha256": "f2578e1ff51b26e1b1569238f712aaae17c99603b8f6b7c518fbe66b4d304253",
+      "rows": 512
+    }
+  }
+}
