@@ -1,0 +1,5 @@
+# w72-longcount: w72 with the long counting supplement in train
+
+Formal stage A bank for the readout and length tests of results/long-count-1230 (lab repo) at the width of the 27B+ specialist. It adds no new problems: train is w72's 20,000 rows (as lines, unchanged) followed by the 4,608 train rows of w72-long-count-supplement (Lab_Train #370, counting ledgers of 17-28 statements, answers 0-60). w72's held splits (dev, words, long, digits, held_all, other) are copied byte for byte, so every w72 reading pairs with this bank's. Three test splits from #370: lcdev (its dev, 17-24 statements), lch2528 and lch2932 (its held split cut at 28 statements: inside and past the trained lengths). Read 25+ statements with at least 32 rounds, and counts with the register readout (lab catalog count_readout register), as the width-48 study found.
+
+Rebuild: `python build.py` in this folder (gzip mtime 0; data/MANIFEST.json holds every file's sha256 and the sources'). Built by the values agent (Claude), 30 December 2026; no new text written.
