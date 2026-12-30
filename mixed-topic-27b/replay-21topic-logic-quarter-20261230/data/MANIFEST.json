@@ -1,0 +1,115 @@
+{
+  "base_sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+  "eligible_groups": 74113,
+  "eligible_rows": 89508,
+  "file_sha256": "984faa7d311352caca3c9cd2182d4439bc423d0d01cb0f86fd142f3c00c6b995",
+  "fixture_sha256": {
+    "eval_check_v1.jsonl": "a4708897a05d45bcf2af07cae6db34dd66d2597f1d0d741b68facd1ccf8b0cb6",
+    "eval_check_v2.jsonl": "e29c9687c7adca26b8ec055c4bca986bb821e7effc5ccf4979e204c83670cfa0",
+    "eval_confirm_v1.jsonl": "c4ccba4f3a5b7cd4f2612b16a8b36043a82c6c22bb4be135298021d8139e6598",
+    "eval_panel_v1.jsonl": "b7e23b00be8b31585675f39e9dcc2d9005fb6463c85b46aa219fa073afd47360",
+    "general_text_lab_train.jsonl": "1b47fc43403ecbb5f1d632b3f3efbf1ded282dd1b1ce32bedb3042801a5c1291"
+  },
+  "held_normalized_prompt_overlap": 0,
+  "license": "Base topics21 source terms retained; original logic sources as documented in their banks",
+  "near_sha256": "5541f19a68eee79326dd15f7f082ea9de95c1bdc2194998054954a0365f7d404",
+  "replaced_groups": 18528,
+  "replaced_rows": 22377,
+  "reuse_histogram": {
+    "1": 1101,
+    "2": 10269,
+    "3": 246
+  },
+  "rows": 96507,
+  "seed": "11315",
+  "source_held_rows": 6720,
+  "source_train_rows": 11616,
+  "sources": {
+    "360": {
+      "files": {
+        "held-00.jsonl": "58e5229b9c84c90ecce3312becb4a60a92990e11d0b538d34bf497c2c0e724b9",
+        "held-01.jsonl": "48427f14f1b35c22ac9b3244bcdd5320b71fad49124e103c66f6178e85a65199",
+        "held-02.jsonl": "d77f0532f8178e04c23ac65657c54813c1103ef06b59047a6fc6f736d46e5101",
+        "held-03.jsonl": "f5e4df0ae180b46f58b4d60e9e03e753b7903dfd615ff8881fb262772a630c4f",
+        "train-00.jsonl": "2a1158ee80e6b2ec2ce3929d050f15084317c25b0296ecfa9ba6cb93a25b6a70",
+        "train-01.jsonl": "9b2799d655203a8a1f6e44332df726681bed2b76f3288750b24d40a41dd25b1b",
+        "train-02.jsonl": "c76ade217f40e2075f01257174cb3b2bebe4e2335363dd713b5d344bb6ae3f92",
+        "train-03.jsonl": "ec38fa8b6ff6783fcd5b36d33ed51d5db474e668e824bb9410d9d58bd3048da6",
+        "train-04.jsonl": "0877282c434677d2d9a9b3ab6bc2bc0283385144ff2545a2523e6dd5c7b75465",
+        "train-05.jsonl": "03ba739dd09491f0fc722fdd4e5bbe2336b55991b5fc65d10389259d635a69f2",
+        "train-06.jsonl": "e981e39a352be88eb3e14c9b368d6e51aa24305399fea18dd103b616ccffcf7d",
+        "train-07.jsonl": "2ca842652af4ef77afe7d560ce0a04ac98f3755f80f4831fd67dd661162508a2",
+        "train-08.jsonl": "540abfbc53e7529291605bd539674ba75754777133e443adde9808f29462a244",
+        "train-09.jsonl": "5880cd306d48fe22efce9a33894737d6759a35159489e30f97485ce7dd3b4fc0",
+        "train-10.jsonl": "2dedf2ef3470323cdf50ea39ac053dbc8ec9491e3777aa1e5daf1e2c161a1be0",
+        "train-11.jsonl": "61227b3e2a7c96e5758debdaabbc230b07571e47b22c324cc7a333fe49283e10",
+        "train-12.jsonl": "060877f57132043c4efae8c2af6fa037626b37ea9ff87989547730fddc109ba2",
+        "train-13.jsonl": "cceb33a35414a215471c2043c9fc9b49bdf6751daa6c0c5b34a3e1219b23c767",
+        "train-14.jsonl": "ad5a49667368a3f0e744621cd96ecd70c37b5bed1605ccdc5883d3d4e4362694",
+        "train-15.jsonl": "2b78da7aec7f4c1e3f4c682c8268052c0bc4919238fa02478525e24153ee805f"
+      },
+      "revision": "e924477e744e0bc23540ec41fee0cd8098f5acc4"
+    },
+    "374": {
+      "files": {
+        "held-input-00.jsonl": "3ac1f73a26707002907ea6606e70a0c0e70d9997b801c000e806415b9298cbe7",
+        "held-input-01.jsonl": "121957e394dcb2ce47617c3e7cbb1e625b85bb04f0dba52ecf9f6fb10125a71e",
+        "held-input-02.jsonl": "fe672b0a3655a7c68a98b9a82b13a801d08894cca74dd84a14cf3586a1f37ca5",
+        "held-input-03.jsonl": "66a1857943df8ce6dc0fe0a0117b0d003431bbc78ab36eb5a46a8c64afbb7420",
+        "held-input-04.jsonl": "38535bc71cffd848f5df6c8619d7531787eb9a250ee13bcbca422def340065c5",
+        "held-input-05.jsonl": "fdc10772f271b07624f5aad207401e47dc1291ba3c8f4368988f5b8c510fac9b",
+        "train-00.jsonl": "d86e14c5e1f6d4420ba532097be31b6289e0c4d94e301f5fc1039a240eb78091",
+        "train-01.jsonl": "8557d29099b1e6f9e36dbd1c2406ee2d5063c6cea485fda558d8ce51758fc2b6",
+        "train-02.jsonl": "97863cb562193eb5e79cbb1cc1cc7b03b73a9b15c30370596014c9dee1f62596",
+        "train-03.jsonl": "de5e52396bdb1d7002b364527a06a073b78fc108cb3242136f5790dcabfce875",
+        "train-04.jsonl": "b0fcd36192187fe49852c4471d48df79bc89a3a1335bd622787fea9d0a70d60a",
+        "train-05.jsonl": "869f2dc17e18b56a8c5ac1cdbb101eb37e69f209f5e88d7e7fbde98d4a01a8e9"
+      },
+      "revision": "59c24396998f30ea4af7011f7c565d39963ee732"
+    },
+    "375": {
+      "files": {
+        "held-input-00.jsonl": "11f5cd2db233aefe00814612e3badac3400b62cf5118181f9dc0a1d81f6587d0",
+        "held-input-01.jsonl": "abbd5169e83326a7167a437b3d4f69d797dd735db54b67c6e3e945e8429c01af",
+        "held-input-02.jsonl": "9c555718fc650ec2744257323661e763247a0ce2315e37f61b9470e44dd414ba",
+        "held-input-03.jsonl": "72859f2c5f954391bc1a09294f421de1c68695ff8eb70a97640e0247062aabd7",
+        "held-input-04.jsonl": "91ac0765ca9ede1081eaa8444ea39e35c429bc25ac49779e93c70645e60d3e50",
+        "held-input-05.jsonl": "9a3de391400a18ab6a73d9a68546cd9191a5e2c8310e398297d3a0cf4423092a",
+        "train-00.jsonl": "d376a495ce85d274a41d8365579513ad26eab605c202418e95e85689c3a3292c",
+        "train-01.jsonl": "fb25a7ed078d9f17dd236093822bc29cd9b94379d715a41a79e699edeb95a940",
+        "train-02.jsonl": "e6a0e599041fd7156b7a9be0e791a72635b12ff5792170bf4cab80bd93034981",
+        "train-03.jsonl": "f78b5f1d4a1a32a5c291765456d71a841dafaaf9d3a0e83a686e4a0e1b6ab4b6"
+      },
+      "revision": "73ea529dfa527ae1b71d5d41e812aaf38b8f6aed"
+    },
+    "377": {
+      "files": {
+        "held-input-00.jsonl": "d436658038686191c63ab6c3eab7032d5567dbeb19ae6639fa0912c3a6a9a1cb",
+        "held-input-01.jsonl": "0994d8dbe89067ff050fdcf2d045afee0640f2c42ad96f0f6deb2d67f0c96db7",
+        "held-input-02.jsonl": "0583046384fadeff94f9a6b29ebfa6b25ac42340c146e324d9cfc21db53d95eb",
+        "held-input-03.jsonl": "d0f0ac3d59613fbc8be03bd066db0c1a2401ba5bf67e81cfadfaedc4f5e47c6e",
+        "held-input-04.jsonl": "8778c11b825c1708aefba83f7d627a07e86798cf5c8a4976d30be1c74caf604d",
+        "held-input-05.jsonl": "796069778ac09a0737bb65fae23edb70d940da4c122b84432c37d5deefae258d",
+        "train-00.jsonl": "eb6a95a825eb6fee2d7768d678ee720e1861a30b83f710ed2ec6f21cd8848623",
+        "train-01.jsonl": "7bb6652795d680b36e40b00c52c682077ecc5674780c9d76027937f6298346e0",
+        "train-02.jsonl": "d6c62092a8bd2e160a7042a1682774ebc18fe5b11c2df7740bc3ca7d26d07966",
+        "train-03.jsonl": "e8fba3862fc65cd427879efea18a583b8fb99953f990cf77651c20c093ef45a5",
+        "train-04.jsonl": "3f2842a7cb42800dca0e84aa2fcf0884b29a85486a775ba5f45eeb77a6401282",
+        "train-05.jsonl": "781b753e581073a1ff9e2e5ce33e6da703a202862ff592e48a76b8aadd52b994",
+        "train-06.jsonl": "b69179ae74dcdea46a81127aa45b85fe456fbe5510fd92566afc8aa7c93b765e",
+        "train-07.jsonl": "110b8c463c4cef3d2b4a2def90dbcb5cfaa9d92737ce0efbc96b5414f26aca80"
+      },
+      "revision": "2998e0375c2636ab3bef1c4309b9d428aedf38b2"
+    }
+  },
+  "teacher_by_bank_language": {
+    "logic-lt360/en": 6273,
+    "logic-lt360/uk": 5577,
+    "logic-lt374/en": 1481,
+    "logic-lt374/uk": 1306,
+    "logic-lt375/en": 975,
+    "logic-lt375/uk": 865,
+    "logic-lt377/en": 3133,
+    "logic-lt377/uk": 2767
+  }
+}
