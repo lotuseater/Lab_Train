@@ -1,0 +1,38 @@
+{
+  "files": {
+    "held-key.jsonl.gz": {
+      "rows": 768,
+      "sha256": "c4ce0111d2d47faff0531d2959de64e15b933f9045108251ff5e3fca78854ee6"
+    },
+    "held-queries.jsonl.gz": {
+      "rows": 768,
+      "sha256": "80f59cdd2d450b57f6c890262fb3347e75b1cc94082eab930c966408718e42ef"
+    },
+    "held-writer-input.jsonl.gz": {
+      "rows": 768,
+      "sha256": "44631270ba8323ae9f360fe597b8a1d2ba284850491ff7301565c372f9489262"
+    },
+    "train-key.jsonl.gz": {
+      "rows": 1920,
+      "sha256": "e5b5a22a21af3a8cf7809459e499470092f796b8ec465c2c3209a0ac6ef1f619"
+    },
+    "train-queries.jsonl.gz": {
+      "rows": 1920,
+      "sha256": "a847093f9aba1511dc18a2f6b35f560319c37c64c3e6925e5f3c8bac5f17323b"
+    },
+    "train-writer-input.jsonl.gz": {
+      "rows": 1920,
+      "sha256": "a46ce74035a033bef6e12f6fe97f5a7f01e566227fd51433a963ee5003dd0e86"
+    }
+  },
+  "license": "CC0-1.0",
+  "seeds": {
+    "held": 108651,
+    "train": 108601
+  },
+  "source": "Original civilian bilingual narratives, BOARD 10860, 10865, 11207",
+  "worlds_per_cell": {
+    "held": 16,
+    "train": 40
+  }
+}
