@@ -1,0 +1,256 @@
+Ivy	2	0	9	7	bold describes Nora , says Ivy . sad describes Gary , says Eve .
+Eve	9	7	2	0	bold describes Nora , says Ivy . sad describes Gary , says Eve .
+Tom	2	0	9	7	sad describes Milo , says Tom . tired describes Cleo , says Leo .
+Leo	9	7	2	0	sad describes Milo , says Tom . tired describes Cleo , says Leo .
+Ada	2	0	9	7	tired describes Milo , says Ada . smart describes Lila , says Eve .
+Eve	9	7	2	0	tired describes Milo , says Ada . smart describes Lila , says Eve .
+Eve	4	2	10	8	Eve says quiet describes Cleo . Max says happy describes Jack .
+Max	10	8	4	2	Eve says quiet describes Cleo . Max says happy describes Jack .
+Leo	2	0	9	7	smart describes Gary , says Leo . shy describes Iris , says Tom .
+Tom	9	7	2	0	smart describes Gary , says Leo . shy describes Iris , says Tom .
+Ivy	2	0	9	7	sad describes Gary , says Ivy . quiet describes Hope , says Tom .
+Tom	9	7	2	0	sad describes Gary , says Ivy . quiet describes Hope , says Tom .
+Ivy	2	0	9	7	happy describes Orla , says Ivy . shy describes Gary , says Leo .
+Leo	9	7	2	0	happy describes Orla , says Ivy . shy describes Gary , says Leo .
+Tom	4	2	10	8	Tom says brave describes Finn . Ivy says happy describes Gary .
+Ivy	10	8	4	2	Tom says brave describes Finn . Ivy says happy describes Gary .
+Tom	4	2	10	8	Tom says happy describes Nora . Eve says eager describes Milo .
+Eve	10	8	4	2	Tom says happy describes Nora . Eve says eager describes Milo .
+Leo	2	0	9	7	proud describes Lila , says Leo . bold describes Nora , says Max .
+Max	9	7	2	0	proud describes Lila , says Leo . bold describes Nora , says Max .
+Leo	4	2	10	8	Leo says sad describes Milo . Max says eager describes Boyd .
+Max	10	8	4	2	Leo says sad describes Milo . Max says eager describes Boyd .
+Eve	2	0	9	7	quiet describes Cleo , says Eve . sad describes Kyle , says Max .
+Max	9	7	2	0	quiet describes Cleo , says Eve . sad describes Kyle , says Max .
+Max	4	2	10	8	Max says shy describes Lila . Leo says bold describes Orla .
+Leo	10	8	4	2	Max says shy describes Lila . Leo says bold describes Orla .
+Max	2	0	9	7	smart describes Boyd , says Max . brave describes Jack , says Ivy .
+Ivy	9	7	2	0	smart describes Boyd , says Max . brave describes Jack , says Ivy .
+Eve	2	0	9	7	calm describes Cleo , says Eve . eager describes Pete , says Max .
+Max	9	7	2	0	calm describes Cleo , says Eve . eager describes Pete , says Max .
+Ivy	2	0	9	7	shy describes Finn , says Ivy . tired describes Boyd , says Ada .
+Ada	9	7	2	0	shy describes Finn , says Ivy . tired describes Boyd , says Ada .
+Max	2	0	9	7	sad describes Iris , says Max . calm describes Lila , says Tom .
+Tom	9	7	2	0	sad describes Iris , says Max . calm describes Lila , says Tom .
+Ada	2	0	9	7	shy describes Cleo , says Ada . sad describes Orla , says Max .
+Max	9	7	2	0	shy describes Cleo , says Ada . sad describes Orla , says Max .
+Eve	2	0	9	7	calm describes Milo , says Eve . quiet describes Cleo , says Max .
+Max	9	7	2	0	calm describes Milo , says Eve . quiet describes Cleo , says Max .
+Leo	4	2	10	8	Leo says shy describes Milo . Ivy says calm describes Ezra .
+Ivy	10	8	4	2	Leo says shy describes Milo . Ivy says calm describes Ezra .
+Max	2	0	9	7	kind describes Nora , says Max . sad describes Iris , says Leo .
+Leo	9	7	2	0	kind describes Nora , says Max . sad describes Iris , says Leo .
+Leo	4	2	10	8	Leo says bold describes Gary . Max says brave describes Nora .
+Max	10	8	4	2	Leo says bold describes Gary . Max says brave describes Nora .
+Max	4	2	10	8	Max says kind describes Orla . Tom says eager describes Milo .
+Tom	10	8	4	2	Max says kind describes Orla . Tom says eager describes Milo .
+Ada	2	0	9	7	happy describes Hope , says Ada . eager describes Pete , says Ivy .
+Ivy	9	7	2	0	happy describes Hope , says Ada . eager describes Pete , says Ivy .
+Ada	2	0	9	7	shy describes Iris , says Ada . calm describes Milo , says Tom .
+Tom	9	7	2	0	shy describes Iris , says Ada . calm describes Milo , says Tom .
+Eve	2	0	9	7	proud describes Pete , says Eve . quiet describes Milo , says Ada .
+Ada	9	7	2	0	proud describes Pete , says Eve . quiet describes Milo , says Ada .
+Max	4	2	10	8	Max says tired describes Pete . Ivy says sad describes Kyle .
+Ivy	10	8	4	2	Max says tired describes Pete . Ivy says sad describes Kyle .
+Tom	2	0	9	7	eager describes Finn , says Tom . tired describes Ezra , says Leo .
+Leo	9	7	2	0	eager describes Finn , says Tom . tired describes Ezra , says Leo .
+Max	2	0	9	7	calm describes Axel , says Max . bold describes Boyd , says Leo .
+Leo	9	7	2	0	calm describes Axel , says Max . bold describes Boyd , says Leo .
+Ivy	2	0	9	7	quiet describes Orla , says Ivy . calm describes Iris , says Tom .
+Tom	9	7	2	0	quiet describes Orla , says Ivy . calm describes Iris , says Tom .
+Ada	4	2	10	8	Ada says bold describes Ezra . Leo says sad describes Hope .
+Leo	10	8	4	2	Ada says bold describes Ezra . Leo says sad describes Hope .
+Ada	4	2	10	8	Ada says smart describes Hope . Tom says brave describes Kyle .
+Tom	10	8	4	2	Ada says smart describes Hope . Tom says brave describes Kyle .
+Eve	2	0	9	7	kind describes Lila , says Eve . bold describes Pete , says Tom .
+Tom	9	7	2	0	kind describes Lila , says Eve . bold describes Pete , says Tom .
+Ivy	4	2	10	8	Ivy says sad describes Orla . Ada says smart describes Lila .
+Ada	10	8	4	2	Ivy says sad describes Orla . Ada says smart describes Lila .
+Ivy	4	2	10	8	Ivy says shy describes Boyd . Eve says calm describes Kyle .
+Eve	10	8	4	2	Ivy says shy describes Boyd . Eve says calm describes Kyle .
+Ada	4	2	10	8	Ada says brave describes Hope . Tom says eager describes Kyle .
+Tom	10	8	4	2	Ada says brave describes Hope . Tom says eager describes Kyle .
+Tom	2	0	9	7	tired describes Orla , says Tom . kind describes Finn , says Ivy .
+Ivy	9	7	2	0	tired describes Orla , says Tom . kind describes Finn , says Ivy .
+Ivy	2	0	9	7	quiet describes Pete , says Ivy . smart describes Finn , says Max .
+Max	9	7	2	0	quiet describes Pete , says Ivy . smart describes Finn , says Max .
+Tom	2	0	9	7	calm describes Gary , says Tom . eager describes Cleo , says Ivy .
+Ivy	9	7	2	0	calm describes Gary , says Tom . eager describes Cleo , says Ivy .
+Leo	2	0	9	7	happy describes Cleo , says Leo . quiet describes Orla , says Ivy .
+Ivy	9	7	2	0	happy describes Cleo , says Leo . quiet describes Orla , says Ivy .
+Ivy	4	2	10	8	Ivy says happy describes Pete . Ada says smart describes Nora .
+Ada	10	8	4	2	Ivy says happy describes Pete . Ada says smart describes Nora .
+Tom	4	2	10	8	Tom says proud describes Lila . Ivy says brave describes Dora .
+Ivy	10	8	4	2	Tom says proud describes Lila . Ivy says brave describes Dora .
+Max	4	2	10	8	Max says brave describes Dora . Eve says smart describes Boyd .
+Eve	10	8	4	2	Max says brave describes Dora . Eve says smart describes Boyd .
+Leo	4	2	10	8	Leo says smart describes Gary . Tom says bold describes Jack .
+Tom	10	8	4	2	Leo says smart describes Gary . Tom says bold describes Jack .
+Tom	4	2	10	8	Tom says smart describes Pete . Max says shy describes Nora .
+Max	10	8	4	2	Tom says smart describes Pete . Max says shy describes Nora .
+Ivy	4	2	10	8	Ivy says happy describes Finn . Tom says bold describes Dora .
+Tom	10	8	4	2	Ivy says happy describes Finn . Tom says bold describes Dora .
+Tom	2	0	9	7	calm describes Iris , says Tom . kind describes Ezra , says Ada .
+Ada	9	7	2	0	calm describes Iris , says Tom . kind describes Ezra , says Ada .
+Leo	4	2	10	8	Leo says tired describes Jack . Eve says calm describes Finn .
+Eve	10	8	4	2	Leo says tired describes Jack . Eve says calm describes Finn .
+Max	2	0	9	7	tired describes Gary , says Max . calm describes Orla , says Ivy .
+Ivy	9	7	2	0	tired describes Gary , says Max . calm describes Orla , says Ivy .
+Ivy	2	0	9	7	quiet describes Jack , says Ivy . shy describes Hope , says Max .
+Max	9	7	2	0	quiet describes Jack , says Ivy . shy describes Hope , says Max .
+Ada	4	2	10	8	Ada says calm describes Dora . Eve says happy describes Pete .
+Eve	10	8	4	2	Ada says calm describes Dora . Eve says happy describes Pete .
+Eve	2	0	9	7	eager describes Nora , says Eve . brave describes Boyd , says Ada .
+Ada	9	7	2	0	eager describes Nora , says Eve . brave describes Boyd , says Ada .
+Ada	2	0	9	7	shy describes Hope , says Ada . tired describes Jack , says Leo .
+Leo	9	7	2	0	shy describes Hope , says Ada . tired describes Jack , says Leo .
+Max	4	2	10	8	Max says brave describes Cleo . Leo says tired describes Nora .
+Leo	10	8	4	2	Max says brave describes Cleo . Leo says tired describes Nora .
+Ivy	4	2	10	8	Ivy says smart describes Orla . Tom says bold describes Cleo .
+Tom	10	8	4	2	Ivy says smart describes Orla . Tom says bold describes Cleo .
+Ivy	4	2	10	8	Ivy says shy describes Axel . Leo says happy describes Lila .
+Leo	10	8	4	2	Ivy says shy describes Axel . Leo says happy describes Lila .
+Tom	2	0	9	7	kind describes Cleo , says Tom . calm describes Nora , says Ivy .
+Ivy	9	7	2	0	kind describes Cleo , says Tom . calm describes Nora , says Ivy .
+Ada	4	2	10	8	Ada says eager describes Milo . Tom says bold describes Iris .
+Tom	10	8	4	2	Ada says eager describes Milo . Tom says bold describes Iris .
+Ivy	2	0	9	7	calm describes Orla , says Ivy . happy describes Pete , says Ada .
+Ada	9	7	2	0	calm describes Orla , says Ivy . happy describes Pete , says Ada .
+Max	4	2	10	8	Max says bold describes Lila . Eve says tired describes Jack .
+Eve	10	8	4	2	Max says bold describes Lila . Eve says tired describes Jack .
+Eve	2	0	9	7	eager describes Dora , says Eve . proud describes Pete , says Ada .
+Ada	9	7	2	0	eager describes Dora , says Eve . proud describes Pete , says Ada .
+Tom	2	0	9	7	quiet describes Milo , says Tom . eager describes Nora , says Ada .
+Ada	9	7	2	0	quiet describes Milo , says Tom . eager describes Nora , says Ada .
+Tom	2	0	9	7	smart describes Ezra , says Tom . sad describes Nora , says Max .
+Max	9	7	2	0	smart describes Ezra , says Tom . sad describes Nora , says Max .
+Eve	4	2	10	8	Eve says smart describes Milo . Tom says quiet describes Orla .
+Tom	10	8	4	2	Eve says smart describes Milo . Tom says quiet describes Orla .
+Ivy	2	0	9	7	proud describes Dora , says Ivy . quiet describes Nora , says Max .
+Max	9	7	2	0	proud describes Dora , says Ivy . quiet describes Nora , says Max .
+Max	2	0	9	7	quiet describes Milo , says Max . calm describes Lila , says Tom .
+Tom	9	7	2	0	quiet describes Milo , says Max . calm describes Lila , says Tom .
+Ivy	2	0	9	7	calm describes Ezra , says Ivy . quiet describes Dora , says Leo .
+Leo	9	7	2	0	calm describes Ezra , says Ivy . quiet describes Dora , says Leo .
+Max	4	2	10	8	Max says bold describes Jack . Ada says tired describes Nora .
+Ada	10	8	4	2	Max says bold describes Jack . Ada says tired describes Nora .
+Ivy	2	0	9	7	sad describes Pete , says Ivy . happy describes Dora , says Ada .
+Ada	9	7	2	0	sad describes Pete , says Ivy . happy describes Dora , says Ada .
+Eve	4	2	10	8	Eve says bold describes Boyd . Tom says tired describes Ezra .
+Tom	10	8	4	2	Eve says bold describes Boyd . Tom says tired describes Ezra .
+Leo	4	2	10	8	Leo says kind describes Finn . Max says eager describes Gary .
+Max	10	8	4	2	Leo says kind describes Finn . Max says eager describes Gary .
+Ivy	4	2	10	8	Ivy says quiet describes Axel . Tom says calm describes Kyle .
+Tom	10	8	4	2	Ivy says quiet describes Axel . Tom says calm describes Kyle .
+Max	2	0	9	7	calm describes Hope , says Max . quiet describes Ezra , says Tom .
+Tom	9	7	2	0	calm describes Hope , says Max . quiet describes Ezra , says Tom .
+Tom	2	0	9	7	smart describes Jack , says Tom . proud describes Milo , says Max .
+Max	9	7	2	0	smart describes Jack , says Tom . proud describes Milo , says Max .
+Tom	2	0	9	7	calm describes Kyle , says Tom . happy describes Lila , says Leo .
+Leo	9	7	2	0	calm describes Kyle , says Tom . happy describes Lila , says Leo .
+Ivy	2	0	9	7	tired describes Kyle , says Ivy . kind describes Gary , says Leo .
+Leo	9	7	2	0	tired describes Kyle , says Ivy . kind describes Gary , says Leo .
+Ivy	4	2	10	8	Ivy says calm describes Jack . Leo says sad describes Cleo .
+Leo	10	8	4	2	Ivy says calm describes Jack . Leo says sad describes Cleo .
+Ada	4	2	10	8	Ada says bold describes Boyd . Leo says happy describes Iris .
+Leo	10	8	4	2	Ada says bold describes Boyd . Leo says happy describes Iris .
+Ivy	4	2	10	8	Ivy says quiet describes Dora . Leo says happy describes Jack .
+Leo	10	8	4	2	Ivy says quiet describes Dora . Leo says happy describes Jack .
+Ivy	2	0	9	7	smart describes Axel , says Ivy . brave describes Kyle , says Tom .
+Tom	9	7	2	0	smart describes Axel , says Ivy . brave describes Kyle , says Tom .
+Ivy	4	2	10	8	Ivy says proud describes Milo . Ada says bold describes Dora .
+Ada	10	8	4	2	Ivy says proud describes Milo . Ada says bold describes Dora .
+Tom	4	2	10	8	Tom says proud describes Boyd . Leo says shy describes Kyle .
+Leo	10	8	4	2	Tom says proud describes Boyd . Leo says shy describes Kyle .
+Leo	2	0	9	7	eager describes Lila , says Leo . brave describes Boyd , says Tom .
+Tom	9	7	2	0	eager describes Lila , says Leo . brave describes Boyd , says Tom .
+Eve	2	0	9	7	calm describes Iris , says Eve . sad describes Jack , says Leo .
+Leo	9	7	2	0	calm describes Iris , says Eve . sad describes Jack , says Leo .
+Max	4	2	10	8	Max says happy describes Pete . Tom says tired describes Finn .
+Tom	10	8	4	2	Max says happy describes Pete . Tom says tired describes Finn .
+Max	4	2	10	8	Max says shy describes Kyle . Ivy says proud describes Finn .
+Ivy	10	8	4	2	Max says shy describes Kyle . Ivy says proud describes Finn .
+Ada	4	2	10	8	Ada says quiet describes Iris . Eve says sad describes Orla .
+Eve	10	8	4	2	Ada says quiet describes Iris . Eve says sad describes Orla .
+Ivy	4	2	10	8	Ivy says kind describes Ezra . Ada says bold describes Dora .
+Ada	10	8	4	2	Ivy says kind describes Ezra . Ada says bold describes Dora .
+Eve	4	2	10	8	Eve says calm describes Nora . Max says happy describes Hope .
+Max	10	8	4	2	Eve says calm describes Nora . Max says happy describes Hope .
+Ivy	4	2	10	8	Ivy says kind describes Hope . Tom says brave describes Boyd .
+Tom	10	8	4	2	Ivy says kind describes Hope . Tom says brave describes Boyd .
+Leo	4	2	10	8	Leo says calm describes Gary . Max says quiet describes Axel .
+Max	10	8	4	2	Leo says calm describes Gary . Max says quiet describes Axel .
+Tom	2	0	9	7	kind describes Jack , says Tom . smart describes Hope , says Ada .
+Ada	9	7	2	0	kind describes Jack , says Tom . smart describes Hope , says Ada .
+Tom	4	2	10	8	Tom says brave describes Boyd . Ivy says smart describes Axel .
+Ivy	10	8	4	2	Tom says brave describes Boyd . Ivy says smart describes Axel .
+Max	4	2	10	8	Max says smart describes Kyle . Eve says calm describes Lila .
+Eve	10	8	4	2	Max says smart describes Kyle . Eve says calm describes Lila .
+Eve	2	0	9	7	eager describes Nora , says Eve . quiet describes Gary , says Tom .
+Tom	9	7	2	0	eager describes Nora , says Eve . quiet describes Gary , says Tom .
+Ada	2	0	9	7	shy describes Milo , says Ada . happy describes Gary , says Leo .
+Leo	9	7	2	0	shy describes Milo , says Ada . happy describes Gary , says Leo .
+Max	4	2	10	8	Max says eager describes Boyd . Tom says calm describes Jack .
+Tom	10	8	4	2	Max says eager describes Boyd . Tom says calm describes Jack .
+Eve	2	0	9	7	quiet describes Iris , says Eve . brave describes Ezra , says Tom .
+Tom	9	7	2	0	quiet describes Iris , says Eve . brave describes Ezra , says Tom .
+Max	4	2	10	8	Max says bold describes Finn . Ada says smart describes Kyle .
+Ada	10	8	4	2	Max says bold describes Finn . Ada says smart describes Kyle .
+Tom	2	0	9	7	happy describes Iris , says Tom . proud describes Nora , says Ivy .
+Ivy	9	7	2	0	happy describes Iris , says Tom . proud describes Nora , says Ivy .
+Ada	4	2	10	8	Ada says sad describes Iris . Eve says proud describes Dora .
+Eve	10	8	4	2	Ada says sad describes Iris . Eve says proud describes Dora .
+Max	2	0	9	7	tired describes Milo , says Max . calm describes Lila , says Eve .
+Eve	9	7	2	0	tired describes Milo , says Max . calm describes Lila , says Eve .
+Eve	2	0	9	7	smart describes Milo , says Eve . happy describes Pete , says Ada .
+Ada	9	7	2	0	smart describes Milo , says Eve . happy describes Pete , says Ada .
+Eve	2	0	9	7	happy describes Boyd , says Eve . tired describes Axel , says Ivy .
+Ivy	9	7	2	0	happy describes Boyd , says Eve . tired describes Axel , says Ivy .
+Eve	2	0	9	7	quiet describes Finn , says Eve . tired describes Kyle , says Ada .
+Ada	9	7	2	0	quiet describes Finn , says Eve . tired describes Kyle , says Ada .
+Tom	2	0	9	7	bold describes Cleo , says Tom . tired describes Gary , says Ada .
+Ada	9	7	2	0	bold describes Cleo , says Tom . tired describes Gary , says Ada .
+Leo	4	2	10	8	Leo says shy describes Gary . Ivy says calm describes Kyle .
+Ivy	10	8	4	2	Leo says shy describes Gary . Ivy says calm describes Kyle .
+Tom	4	2	10	8	Tom says sad describes Gary . Eve says tired describes Milo .
+Eve	10	8	4	2	Tom says sad describes Gary . Eve says tired describes Milo .
+Tom	2	0	9	7	brave describes Cleo , says Tom . shy describes Hope , says Ivy .
+Ivy	9	7	2	0	brave describes Cleo , says Tom . shy describes Hope , says Ivy .
+Leo	2	0	9	7	calm describes Ezra , says Leo . proud describes Pete , says Ada .
+Ada	9	7	2	0	calm describes Ezra , says Leo . proud describes Pete , says Ada .
+Max	4	2	10	8	Max says brave describes Jack . Ada says eager describes Boyd .
+Ada	10	8	4	2	Max says brave describes Jack . Ada says eager describes Boyd .
+Tom	2	0	9	7	happy describes Nora , says Tom . proud describes Iris , says Eve .
+Eve	9	7	2	0	happy describes Nora , says Tom . proud describes Iris , says Eve .
+Leo	4	2	10	8	Leo says calm describes Iris . Ada says eager describes Ezra .
+Ada	10	8	4	2	Leo says calm describes Iris . Ada says eager describes Ezra .
+Ivy	2	0	9	7	kind describes Lila , says Ivy . proud describes Cleo , says Max .
+Max	9	7	2	0	kind describes Lila , says Ivy . proud describes Cleo , says Max .
+Leo	2	0	9	7	shy describes Finn , says Leo . eager describes Hope , says Max .
+Max	9	7	2	0	shy describes Finn , says Leo . eager describes Hope , says Max .
+Tom	4	2	10	8	Tom says kind describes Hope . Ivy says smart describes Axel .
+Ivy	10	8	4	2	Tom says kind describes Hope . Ivy says smart describes Axel .
+Leo	2	0	9	7	kind describes Dora , says Leo . happy describes Cleo , says Tom .
+Tom	9	7	2	0	kind describes Dora , says Leo . happy describes Cleo , says Tom .
+Ivy	2	0	9	7	happy describes Gary , says Ivy . shy describes Orla , says Ada .
+Ada	9	7	2	0	happy describes Gary , says Ivy . shy describes Orla , says Ada .
+Eve	4	2	10	8	Eve says brave describes Ezra . Leo says smart describes Milo .
+Leo	10	8	4	2	Eve says brave describes Ezra . Leo says smart describes Milo .
+Ada	2	0	9	7	proud describes Jack , says Ada . eager describes Pete , says Leo .
+Leo	9	7	2	0	proud describes Jack , says Ada . eager describes Pete , says Leo .
+Ada	4	2	10	8	Ada says eager describes Axel . Leo says calm describes Orla .
+Leo	10	8	4	2	Ada says eager describes Axel . Leo says calm describes Orla .
+Ivy	4	2	10	8	Ivy says sad describes Iris . Tom says shy describes Finn .
+Tom	10	8	4	2	Ivy says sad describes Iris . Tom says shy describes Finn .
+Max	4	2	10	8	Max says brave describes Nora . Leo says sad describes Jack .
+Leo	10	8	4	2	Max says brave describes Nora . Leo says sad describes Jack .
+Eve	2	0	9	7	kind describes Pete , says Eve . calm describes Ezra , says Tom .
+Tom	9	7	2	0	kind describes Pete , says Eve . calm describes Ezra , says Tom .
+Ada	4	2	10	8	Ada says calm describes Axel . Ivy says quiet describes Ezra .
+Ivy	10	8	4	2	Ada says calm describes Axel . Ivy says quiet describes Ezra .
+Ivy	4	2	10	8	Ivy says smart describes Axel . Max says quiet describes Milo .
+Max	10	8	4	2	Ivy says smart describes Axel . Max says quiet describes Milo .
+Eve	4	2	10	8	Eve says bold describes Jack . Max says brave describes Finn .
+Max	10	8	4	2	Eve says bold describes Jack . Max says brave describes Finn .
+Leo	4	2	10	8	Leo says bold describes Iris . Eve says calm describes Hope .
+Eve	10	8	4	2	Leo says bold describes Iris . Eve says calm describes Hope .

@@ -1,0 +1,256 @@
+Tom	2	4	8	10	Tom says Christophe looks shy . Ivy says Henrietta looks eager .
+Ivy	8	10	2	4	Tom says Christophe looks shy . Ivy says Henrietta looks eager .
+Max	0	2	7	9	Isadora looks quiet , says Max . Henrietta looks brave , says Eve .
+Eve	7	9	0	2	Isadora looks quiet , says Max . Henrietta looks brave , says Eve .
+Max	2	4	8	10	Max says Domenica looks shy . Ivy says Berenice looks proud .
+Ivy	8	10	2	4	Max says Domenica looks shy . Ivy says Berenice looks proud .
+Ivy	2	4	8	10	Ivy says Isadora looks proud . Leo says Frederick looks tired .
+Leo	8	10	2	4	Ivy says Isadora looks proud . Leo says Frederick looks tired .
+Leo	2	4	8	10	Leo says Gabriella looks smart . Tom says Isadora looks tired .
+Tom	8	10	2	4	Leo says Gabriella looks smart . Tom says Isadora looks tired .
+Eve	0	2	7	9	Alessandra looks brave , says Eve . Katarina looks sad , says Ivy .
+Ivy	7	9	0	2	Alessandra looks brave , says Eve . Katarina looks sad , says Ivy .
+Ivy	2	4	8	10	Ivy says Gabriella looks kind . Max says Alessandra looks bold .
+Max	8	10	2	4	Ivy says Gabriella looks kind . Max says Alessandra looks bold .
+Max	0	2	7	9	Gabriella looks tired , says Max . Josephine looks happy , says Ada .
+Ada	7	9	0	2	Gabriella looks tired , says Max . Josephine looks happy , says Ada .
+Eve	2	4	8	10	Eve says Penelope looks tired . Ivy says Evangeline looks brave .
+Ivy	8	10	2	4	Eve says Penelope looks tired . Ivy says Evangeline looks brave .
+Eve	0	2	7	9	Frederick looks proud , says Eve . Josephine looks eager , says Tom .
+Tom	7	9	0	2	Frederick looks proud , says Eve . Josephine looks eager , says Tom .
+Ivy	2	4	8	10	Ivy says Alessandra looks kind . Leo says Marisol looks sad .
+Leo	8	10	2	4	Ivy says Alessandra looks kind . Leo says Marisol looks sad .
+Tom	0	2	7	9	Leandro looks proud , says Tom . Evangeline looks happy , says Leo .
+Leo	7	9	0	2	Leandro looks proud , says Tom . Evangeline looks happy , says Leo .
+Eve	0	2	7	9	Frederick looks happy , says Eve . Evangeline looks shy , says Ada .
+Ada	7	9	0	2	Frederick looks happy , says Eve . Evangeline looks shy , says Ada .
+Eve	2	4	8	10	Eve says Evangeline looks sad . Tom says Marisol looks quiet .
+Tom	8	10	2	4	Eve says Evangeline looks sad . Tom says Marisol looks quiet .
+Tom	0	2	7	9	Marisol looks tired , says Tom . Katarina looks shy , says Ivy .
+Ivy	7	9	0	2	Marisol looks tired , says Tom . Katarina looks shy , says Ivy .
+Ada	0	2	7	9	Isadora looks eager , says Ada . Frederick looks bold , says Tom .
+Tom	7	9	0	2	Isadora looks eager , says Ada . Frederick looks bold , says Tom .
+Tom	2	4	8	10	Tom says Josephine looks proud . Eve says Leandro looks kind .
+Eve	8	10	2	4	Tom says Josephine looks proud . Eve says Leandro looks kind .
+Ada	0	2	7	9	Katarina looks bold , says Ada . Berenice looks sad , says Ivy .
+Ivy	7	9	0	2	Katarina looks bold , says Ada . Berenice looks sad , says Ivy .
+Ada	0	2	7	9	Isadora looks brave , says Ada . Nathaniel looks kind , says Eve .
+Eve	7	9	0	2	Isadora looks brave , says Ada . Nathaniel looks kind , says Eve .
+Ivy	0	2	7	9	Frederick looks eager , says Ivy . Berenice looks shy , says Eve .
+Eve	7	9	0	2	Frederick looks eager , says Ivy . Berenice looks shy , says Eve .
+Ada	2	4	8	10	Ada says Henrietta looks calm . Ivy says Octavia looks tired .
+Ivy	8	10	2	4	Ada says Henrietta looks calm . Ivy says Octavia looks tired .
+Ada	0	2	7	9	Leandro looks quiet , says Ada . Berenice looks proud , says Ivy .
+Ivy	7	9	0	2	Leandro looks quiet , says Ada . Berenice looks proud , says Ivy .
+Eve	0	2	7	9	Katarina looks brave , says Eve . Gabriella looks kind , says Leo .
+Leo	7	9	0	2	Katarina looks brave , says Eve . Gabriella looks kind , says Leo .
+Max	0	2	7	9	Penelope looks smart , says Max . Christophe looks calm , says Eve .
+Eve	7	9	0	2	Penelope looks smart , says Max . Christophe looks calm , says Eve .
+Ivy	2	4	8	10	Ivy says Henrietta looks calm . Ada says Marisol looks sad .
+Ada	8	10	2	4	Ivy says Henrietta looks calm . Ada says Marisol looks sad .
+Ivy	0	2	7	9	Evangeline looks bold , says Ivy . Leandro looks proud , says Leo .
+Leo	7	9	0	2	Evangeline looks bold , says Ivy . Leandro looks proud , says Leo .
+Ivy	0	2	7	9	Josephine looks tired , says Ivy . Henrietta looks quiet , says Ada .
+Ada	7	9	0	2	Josephine looks tired , says Ivy . Henrietta looks quiet , says Ada .
+Ada	0	2	7	9	Frederick looks bold , says Ada . Isadora looks eager , says Leo .
+Leo	7	9	0	2	Frederick looks bold , says Ada . Isadora looks eager , says Leo .
+Eve	2	4	8	10	Eve says Alessandra looks shy . Tom says Katarina looks proud .
+Tom	8	10	2	4	Eve says Alessandra looks shy . Tom says Katarina looks proud .
+Ada	2	4	8	10	Ada says Gabriella looks tired . Eve says Berenice looks kind .
+Eve	8	10	2	4	Ada says Gabriella looks tired . Eve says Berenice looks kind .
+Eve	2	4	8	10	Eve says Isadora looks shy . Ivy says Frederick looks kind .
+Ivy	8	10	2	4	Eve says Isadora looks shy . Ivy says Frederick looks kind .
+Eve	2	4	8	10	Eve says Christophe looks brave . Ivy says Josephine looks calm .
+Ivy	8	10	2	4	Eve says Christophe looks brave . Ivy says Josephine looks calm .
+Ivy	2	4	8	10	Ivy says Josephine looks brave . Eve says Frederick looks kind .
+Eve	8	10	2	4	Ivy says Josephine looks brave . Eve says Frederick looks kind .
+Leo	2	4	8	10	Leo says Katarina looks brave . Ivy says Evangeline looks eager .
+Ivy	8	10	2	4	Leo says Katarina looks brave . Ivy says Evangeline looks eager .
+Leo	2	4	8	10	Leo says Henrietta looks sad . Ivy says Berenice looks brave .
+Ivy	8	10	2	4	Leo says Henrietta looks sad . Ivy says Berenice looks brave .
+Ada	2	4	8	10	Ada says Domenica looks sad . Tom says Evangeline looks proud .
+Tom	8	10	2	4	Ada says Domenica looks sad . Tom says Evangeline looks proud .
+Ada	2	4	8	10	Ada says Gabriella looks bold . Eve says Josephine looks kind .
+Eve	8	10	2	4	Ada says Gabriella looks bold . Eve says Josephine looks kind .
+Ada	2	4	8	10	Ada says Berenice looks happy . Leo says Leandro looks eager .
+Leo	8	10	2	4	Ada says Berenice looks happy . Leo says Leandro looks eager .
+Ada	0	2	7	9	Alessandra looks kind , says Ada . Penelope looks smart , says Eve .
+Eve	7	9	0	2	Alessandra looks kind , says Ada . Penelope looks smart , says Eve .
+Eve	2	4	8	10	Eve says Christophe looks proud . Leo says Berenice looks eager .
+Leo	8	10	2	4	Eve says Christophe looks proud . Leo says Berenice looks eager .
+Ivy	2	4	8	10	Ivy says Penelope looks bold . Ada says Isadora looks smart .
+Ada	8	10	2	4	Ivy says Penelope looks bold . Ada says Isadora looks smart .
+Max	2	4	8	10	Max says Alessandra looks tired . Ivy says Gabriella looks proud .
+Ivy	8	10	2	4	Max says Alessandra looks tired . Ivy says Gabriella looks proud .
+Eve	2	4	8	10	Eve says Gabriella looks brave . Ivy says Frederick looks happy .
+Ivy	8	10	2	4	Eve says Gabriella looks brave . Ivy says Frederick looks happy .
+Ada	2	4	8	10	Ada says Octavia looks tired . Eve says Gabriella looks eager .
+Eve	8	10	2	4	Ada says Octavia looks tired . Eve says Gabriella looks eager .
+Ada	0	2	7	9	Octavia looks calm , says Ada . Gabriella looks happy , says Ivy .
+Ivy	7	9	0	2	Octavia looks calm , says Ada . Gabriella looks happy , says Ivy .
+Ada	2	4	8	10	Ada says Octavia looks proud . Max says Henrietta looks eager .
+Max	8	10	2	4	Ada says Octavia looks proud . Max says Henrietta looks eager .
+Leo	0	2	7	9	Penelope looks proud , says Leo . Domenica looks tired , says Max .
+Max	7	9	0	2	Penelope looks proud , says Leo . Domenica looks tired , says Max .
+Leo	0	2	7	9	Gabriella looks eager , says Leo . Alessandra looks quiet , says Max .
+Max	7	9	0	2	Gabriella looks eager , says Leo . Alessandra looks quiet , says Max .
+Max	0	2	7	9	Octavia looks sad , says Max . Leandro looks happy , says Eve .
+Eve	7	9	0	2	Octavia looks sad , says Max . Leandro looks happy , says Eve .
+Ada	0	2	7	9	Berenice looks sad , says Ada . Octavia looks proud , says Ivy .
+Ivy	7	9	0	2	Berenice looks sad , says Ada . Octavia looks proud , says Ivy .
+Ada	0	2	7	9	Penelope looks quiet , says Ada . Berenice looks calm , says Max .
+Max	7	9	0	2	Penelope looks quiet , says Ada . Berenice looks calm , says Max .
+Tom	2	4	8	10	Tom says Josephine looks sad . Ivy says Henrietta looks tired .
+Ivy	8	10	2	4	Tom says Josephine looks sad . Ivy says Henrietta looks tired .
+Tom	0	2	7	9	Isadora looks eager , says Tom . Octavia looks quiet , says Ivy .
+Ivy	7	9	0	2	Isadora looks eager , says Tom . Octavia looks quiet , says Ivy .
+Leo	2	4	8	10	Leo says Nathaniel looks tired . Max says Henrietta looks shy .
+Max	8	10	2	4	Leo says Nathaniel looks tired . Max says Henrietta looks shy .
+Max	0	2	7	9	Domenica looks happy , says Max . Isadora looks calm , says Leo .
+Leo	7	9	0	2	Domenica looks happy , says Max . Isadora looks calm , says Leo .
+Ivy	0	2	7	9	Isadora looks quiet , says Ivy . Berenice looks tired , says Leo .
+Leo	7	9	0	2	Isadora looks quiet , says Ivy . Berenice looks tired , says Leo .
+Leo	0	2	7	9	Katarina looks smart , says Leo . Gabriella looks kind , says Eve .
+Eve	7	9	0	2	Katarina looks smart , says Leo . Gabriella looks kind , says Eve .
+Tom	2	4	8	10	Tom says Marisol looks shy . Leo says Domenica looks bold .
+Leo	8	10	2	4	Tom says Marisol looks shy . Leo says Domenica looks bold .
+Ivy	2	4	8	10	Ivy says Penelope looks eager . Ada says Octavia looks smart .
+Ada	8	10	2	4	Ivy says Penelope looks eager . Ada says Octavia looks smart .
+Ada	0	2	7	9	Octavia looks bold , says Ada . Isadora looks sad , says Leo .
+Leo	7	9	0	2	Octavia looks bold , says Ada . Isadora looks sad , says Leo .
+Max	2	4	8	10	Max says Josephine looks brave . Leo says Nathaniel looks tired .
+Leo	8	10	2	4	Max says Josephine looks brave . Leo says Nathaniel looks tired .
+Leo	2	4	8	10	Leo says Josephine looks shy . Ivy says Alessandra looks kind .
+Ivy	8	10	2	4	Leo says Josephine looks shy . Ivy says Alessandra looks kind .
+Leo	0	2	7	9	Frederick looks brave , says Leo . Gabriella looks eager , says Eve .
+Eve	7	9	0	2	Frederick looks brave , says Leo . Gabriella looks eager , says Eve .
+Max	2	4	8	10	Max says Leandro looks bold . Ivy says Evangeline looks brave .
+Ivy	8	10	2	4	Max says Leandro looks bold . Ivy says Evangeline looks brave .
+Tom	0	2	7	9	Henrietta looks bold , says Tom . Penelope looks kind , says Ivy .
+Ivy	7	9	0	2	Henrietta looks bold , says Tom . Penelope looks kind , says Ivy .
+Max	0	2	7	9	Henrietta looks quiet , says Max . Frederick looks tired , says Eve .
+Eve	7	9	0	2	Henrietta looks quiet , says Max . Frederick looks tired , says Eve .
+Max	0	2	7	9	Frederick looks quiet , says Max . Katarina looks sad , says Ivy .
+Ivy	7	9	0	2	Frederick looks quiet , says Max . Katarina looks sad , says Ivy .
+Ivy	2	4	8	10	Ivy says Henrietta looks brave . Tom says Marisol looks proud .
+Tom	8	10	2	4	Ivy says Henrietta looks brave . Tom says Marisol looks proud .
+Ivy	2	4	8	10	Ivy says Christophe looks happy . Tom says Henrietta looks calm .
+Tom	8	10	2	4	Ivy says Christophe looks happy . Tom says Henrietta looks calm .
+Eve	2	4	8	10	Eve says Marisol looks calm . Leo says Leandro looks eager .
+Leo	8	10	2	4	Eve says Marisol looks calm . Leo says Leandro looks eager .
+Leo	0	2	7	9	Evangeline looks happy , says Leo . Josephine looks bold , says Tom .
+Tom	7	9	0	2	Evangeline looks happy , says Leo . Josephine looks bold , says Tom .
+Max	0	2	7	9	Katarina looks tired , says Max . Octavia looks shy , says Ada .
+Ada	7	9	0	2	Katarina looks tired , says Max . Octavia looks shy , says Ada .
+Tom	0	2	7	9	Domenica looks tired , says Tom . Christophe looks sad , says Ada .
+Ada	7	9	0	2	Domenica looks tired , says Tom . Christophe looks sad , says Ada .
+Ada	0	2	7	9	Josephine looks bold , says Ada . Domenica looks smart , says Leo .
+Leo	7	9	0	2	Josephine looks bold , says Ada . Domenica looks smart , says Leo .
+Tom	2	4	8	10	Tom says Henrietta looks shy . Leo says Isadora looks tired .
+Leo	8	10	2	4	Tom says Henrietta looks shy . Leo says Isadora looks tired .
+Eve	2	4	8	10	Eve says Isadora looks tired . Max says Josephine looks happy .
+Max	8	10	2	4	Eve says Isadora looks tired . Max says Josephine looks happy .
+Ivy	0	2	7	9	Octavia looks brave , says Ivy . Josephine looks tired , says Tom .
+Tom	7	9	0	2	Octavia looks brave , says Ivy . Josephine looks tired , says Tom .
+Ada	2	4	8	10	Ada says Nathaniel looks kind . Max says Christophe looks brave .
+Max	8	10	2	4	Ada says Nathaniel looks kind . Max says Christophe looks brave .
+Eve	0	2	7	9	Nathaniel looks shy , says Eve . Katarina looks kind , says Ivy .
+Ivy	7	9	0	2	Nathaniel looks shy , says Eve . Katarina looks kind , says Ivy .
+Leo	0	2	7	9	Penelope looks sad , says Leo . Leandro looks bold , says Ivy .
+Ivy	7	9	0	2	Penelope looks sad , says Leo . Leandro looks bold , says Ivy .
+Ivy	2	4	8	10	Ivy says Marisol looks eager . Max says Nathaniel looks smart .
+Max	8	10	2	4	Ivy says Marisol looks eager . Max says Nathaniel looks smart .
+Tom	2	4	8	10	Tom says Nathaniel looks bold . Ivy says Henrietta looks kind .
+Ivy	8	10	2	4	Tom says Nathaniel looks bold . Ivy says Henrietta looks kind .
+Ivy	2	4	8	10	Ivy says Domenica looks proud . Ada says Isadora looks kind .
+Ada	8	10	2	4	Ivy says Domenica looks proud . Ada says Isadora looks kind .
+Leo	2	4	8	10	Leo says Frederick looks sad . Ada says Henrietta looks proud .
+Ada	8	10	2	4	Leo says Frederick looks sad . Ada says Henrietta looks proud .
+Tom	2	4	8	10	Tom says Isadora looks shy . Ada says Katarina looks happy .
+Ada	8	10	2	4	Tom says Isadora looks shy . Ada says Katarina looks happy .
+Eve	2	4	8	10	Eve says Isadora looks tired . Leo says Penelope looks happy .
+Leo	8	10	2	4	Eve says Isadora looks tired . Leo says Penelope looks happy .
+Eve	0	2	7	9	Frederick looks bold , says Eve . Marisol looks quiet , says Tom .
+Tom	7	9	0	2	Frederick looks bold , says Eve . Marisol looks quiet , says Tom .
+Ivy	0	2	7	9	Frederick looks happy , says Ivy . Gabriella looks calm , says Ada .
+Ada	7	9	0	2	Frederick looks happy , says Ivy . Gabriella looks calm , says Ada .
+Ada	0	2	7	9	Domenica looks kind , says Ada . Frederick looks tired , says Ivy .
+Ivy	7	9	0	2	Domenica looks kind , says Ada . Frederick looks tired , says Ivy .
+Tom	0	2	7	9	Penelope looks bold , says Tom . Octavia looks proud , says Max .
+Max	7	9	0	2	Penelope looks bold , says Tom . Octavia looks proud , says Max .
+Ada	0	2	7	9	Penelope looks calm , says Ada . Gabriella looks brave , says Tom .
+Tom	7	9	0	2	Penelope looks calm , says Ada . Gabriella looks brave , says Tom .
+Ada	2	4	8	10	Ada says Evangeline looks smart . Ivy says Josephine looks eager .
+Ivy	8	10	2	4	Ada says Evangeline looks smart . Ivy says Josephine looks eager .
+Ada	0	2	7	9	Alessandra looks calm , says Ada . Christophe looks smart , says Tom .
+Tom	7	9	0	2	Alessandra looks calm , says Ada . Christophe looks smart , says Tom .
+Tom	2	4	8	10	Tom says Berenice looks smart . Max says Katarina looks calm .
+Max	8	10	2	4	Tom says Berenice looks smart . Max says Katarina looks calm .
+Eve	2	4	8	10	Eve says Penelope looks tired . Leo says Josephine looks eager .
+Leo	8	10	2	4	Eve says Penelope looks tired . Leo says Josephine looks eager .
+Ivy	0	2	7	9	Domenica looks smart , says Ivy . Katarina looks tired , says Tom .
+Tom	7	9	0	2	Domenica looks smart , says Ivy . Katarina looks tired , says Tom .
+Eve	2	4	8	10	Eve says Berenice looks proud . Max says Nathaniel looks shy .
+Max	8	10	2	4	Eve says Berenice looks proud . Max says Nathaniel looks shy .
+Leo	0	2	7	9	Leandro looks bold , says Leo . Octavia looks quiet , says Tom .
+Tom	7	9	0	2	Leandro looks bold , says Leo . Octavia looks quiet , says Tom .
+Leo	2	4	8	10	Leo says Josephine looks shy . Eve says Evangeline looks kind .
+Eve	8	10	2	4	Leo says Josephine looks shy . Eve says Evangeline looks kind .
+Ivy	2	4	8	10	Ivy says Marisol looks shy . Leo says Frederick looks tired .
+Leo	8	10	2	4	Ivy says Marisol looks shy . Leo says Frederick looks tired .
+Ivy	2	4	8	10	Ivy says Nathaniel looks happy . Ada says Octavia looks eager .
+Ada	8	10	2	4	Ivy says Nathaniel looks happy . Ada says Octavia looks eager .
+Eve	0	2	7	9	Penelope looks kind , says Eve . Leandro looks smart , says Tom .
+Tom	7	9	0	2	Penelope looks kind , says Eve . Leandro looks smart , says Tom .
+Ada	2	4	8	10	Ada says Gabriella looks kind . Max says Frederick looks happy .
+Max	8	10	2	4	Ada says Gabriella looks kind . Max says Frederick looks happy .
+Tom	0	2	7	9	Penelope looks sad , says Tom . Leandro looks tired , says Eve .
+Eve	7	9	0	2	Penelope looks sad , says Tom . Leandro looks tired , says Eve .
+Eve	0	2	7	9	Alessandra looks quiet , says Eve . Nathaniel looks eager , says Leo .
+Leo	7	9	0	2	Alessandra looks quiet , says Eve . Nathaniel looks eager , says Leo .
+Tom	0	2	7	9	Alessandra looks eager , says Tom . Gabriella looks proud , says Eve .
+Eve	7	9	0	2	Alessandra looks eager , says Tom . Gabriella looks proud , says Eve .
+Ada	2	4	8	10	Ada says Katarina looks proud . Leo says Octavia looks eager .
+Leo	8	10	2	4	Ada says Katarina looks proud . Leo says Octavia looks eager .
+Ada	0	2	7	9	Gabriella looks smart , says Ada . Alessandra looks happy , says Ivy .
+Ivy	7	9	0	2	Gabriella looks smart , says Ada . Alessandra looks happy , says Ivy .
+Ivy	0	2	7	9	Berenice looks sad , says Ivy . Henrietta looks smart , says Tom .
+Tom	7	9	0	2	Berenice looks sad , says Ivy . Henrietta looks smart , says Tom .
+Ada	0	2	7	9	Marisol looks bold , says Ada . Penelope looks happy , says Leo .
+Leo	7	9	0	2	Marisol looks bold , says Ada . Penelope looks happy , says Leo .
+Tom	2	4	8	10	Tom says Berenice looks tired . Ada says Katarina looks eager .
+Ada	8	10	2	4	Tom says Berenice looks tired . Ada says Katarina looks eager .
+Ivy	0	2	7	9	Isadora looks brave , says Ivy . Berenice looks happy , says Ada .
+Ada	7	9	0	2	Isadora looks brave , says Ivy . Berenice looks happy , says Ada .
+Eve	0	2	7	9	Domenica looks tired , says Eve . Berenice looks kind , says Leo .
+Leo	7	9	0	2	Domenica looks tired , says Eve . Berenice looks kind , says Leo .
+Eve	0	2	7	9	Henrietta looks shy , says Eve . Penelope looks happy , says Leo .
+Leo	7	9	0	2	Henrietta looks shy , says Eve . Penelope looks happy , says Leo .
+Ada	0	2	7	9	Octavia looks tired , says Ada . Evangeline looks kind , says Ivy .
+Ivy	7	9	0	2	Octavia looks tired , says Ada . Evangeline looks kind , says Ivy .
+Tom	2	4	8	10	Tom says Domenica looks smart . Ivy says Alessandra looks shy .
+Ivy	8	10	2	4	Tom says Domenica looks smart . Ivy says Alessandra looks shy .
+Tom	0	2	7	9	Berenice looks proud , says Tom . Octavia looks happy , says Ada .
+Ada	7	9	0	2	Berenice looks proud , says Tom . Octavia looks happy , says Ada .
+Max	2	4	8	10	Max says Alessandra looks calm . Leo says Evangeline looks bold .
+Leo	8	10	2	4	Max says Alessandra looks calm . Leo says Evangeline looks bold .
+Eve	0	2	7	9	Christophe looks sad , says Eve . Evangeline looks bold , says Max .
+Max	7	9	0	2	Christophe looks sad , says Eve . Evangeline looks bold , says Max .
+Eve	2	4	8	10	Eve says Marisol looks shy . Max says Domenica looks smart .
+Max	8	10	2	4	Eve says Marisol looks shy . Max says Domenica looks smart .
+Max	2	4	8	10	Max says Isadora looks proud . Eve says Penelope looks calm .
+Eve	8	10	2	4	Max says Isadora looks proud . Eve says Penelope looks calm .
+Max	2	4	8	10	Max says Frederick looks calm . Ivy says Alessandra looks quiet .
+Ivy	8	10	2	4	Max says Frederick looks calm . Ivy says Alessandra looks quiet .
+Tom	2	4	8	10	Tom says Henrietta looks smart . Eve says Katarina looks brave .
+Eve	8	10	2	4	Tom says Henrietta looks smart . Eve says Katarina looks brave .
+Eve	2	4	8	10	Eve says Octavia looks bold . Ivy says Marisol looks brave .
+Ivy	8	10	2	4	Eve says Octavia looks bold . Ivy says Marisol looks brave .
+Leo	0	2	7	9	Domenica looks sad , says Leo . Leandro looks smart , says Tom .
+Tom	7	9	0	2	Domenica looks sad , says Leo . Leandro looks smart , says Tom .
+Max	2	4	8	10	Max says Christophe looks calm . Ada says Katarina looks smart .
+Ada	8	10	2	4	Max says Christophe looks calm . Ada says Katarina looks smart .
+Max	0	2	7	9	Christophe looks smart , says Max . Katarina looks kind , says Leo .
+Leo	7	9	0	2	Christophe looks smart , says Max . Katarina looks kind , says Leo .
+Eve	0	2	7	9	Octavia looks quiet , says Eve . Marisol looks proud , says Max .
+Max	7	9	0	2	Octavia looks quiet , says Eve . Marisol looks proud , says Max .
