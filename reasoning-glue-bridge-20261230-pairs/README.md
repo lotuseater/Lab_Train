@@ -40,3 +40,16 @@ are evaluation only. They use a fresh scene seed. Their gap uses two
 new adverbs. The independent check also verifies document disjointness
 between training, screening and confirmation. Panels within a phase
 are related, and both training arms intentionally share base documents.
+
+## Repeated source stress test
+
+Run python3 collision.py after variation.py and before check.py.
+All 12 plain, fresh and repeat files are evaluation only. This is a
+later challenge designed after the high confirmation scores with the
+query shortcut. Two descriptions, new four-letter people, four orders.
+Plain has familiar speakers. Fresh uses new speakers from the same
+four-letter pool as the people but each query still matches once.
+Repeat uses those very people as each other's speakers. Each query
+then matches twice. Outputs refer to **token positions**, so pointing
+at the right name in its capacity as a speaker does not earn credit
+for selecting the person being described.
