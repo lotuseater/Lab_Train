@@ -1,0 +1,45 @@
+{
+  "dev": {
+    "rows": 1852,
+    "train_prompt_matches": 0,
+    "train_wire_matches": 0,
+    "train_world_matches": 0,
+    "unique_source_world_keys": 844
+  },
+  "held_all": {
+    "dev_world_matches": 256,
+    "rows": 768,
+    "train_prompt_matches": 0,
+    "train_wire_matches": 0,
+    "train_world_matches": 0,
+    "unique_source_world_keys": 768
+  },
+  "held_evidence": {
+    "dev_world_matches": 63,
+    "rows": 684,
+    "train_prompt_matches": 0,
+    "train_wire_matches": 0,
+    "train_world_matches": 0,
+    "unique_source_world_keys": 132
+  },
+  "held_tollens": {
+    "dev_world_matches": 30,
+    "rows": 480,
+    "train_prompt_matches": 0,
+    "train_wire_matches": 0,
+    "train_world_matches": 0,
+    "unique_source_world_keys": 78
+  },
+  "other": {
+    "dev_world_matches": 256,
+    "rows": 768,
+    "train_prompt_matches": 0,
+    "train_wire_matches": 0,
+    "train_world_matches": 0,
+    "unique_source_world_keys": 768
+  },
+  "train": {
+    "rows": 34172,
+    "unique_source_world_keys": 20000
+  }
+}
