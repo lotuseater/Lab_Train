@@ -1,0 +1,40 @@
+{
+  "prior": "f38837c59ba2a700b9dbb12dd2a36e0be76f19e7",
+  "replay_train": [
+    "examples.jsonl",
+    "syntax.jsonl",
+    "pre.jsonl",
+    "post.jsonl"
+  ],
+  "training_controls": [
+    "flat.jsonl",
+    "nested.jsonl"
+  ],
+  "evaluation_only": [
+    "confirm-inputs.jsonl",
+    "confirm-keys.jsonl",
+    "cross-inputs.jsonl",
+    "cross-keys.jsonl",
+    "long-inputs.jsonl",
+    "long-keys.jsonl",
+    "mixed-inputs.jsonl",
+    "mixed-keys.jsonl"
+  ],
+  "replay_sha256": "c76cbd970e35690aa69777b5020f93f8ede29f7962f65174faf3c28024ea30cf",
+  "sha256": {
+    "confirm-inputs.jsonl": "3b60d77160dd46a765192d98ce248112503ddcdb3b7c4bc5e8a8d27a8acbd9fb",
+    "confirm-keys.jsonl": "72d03970c9d53464e810420d07df131eb702223789d5f93752576efc802ef118",
+    "cross-inputs.jsonl": "1d9a00480b9d395c958466961e2e9559add9f357e52d8a6c2cdb59106b893c37",
+    "cross-keys.jsonl": "7a0f444238c5707ee356ea9a27ea48e90f9591fd2b321b48cb2d63161b4b45a7",
+    "examples.jsonl": "378181dcd29471ecb5041d61326bdf027f538e7888fb53ebde3e035a7bfbe9d0",
+    "flat.jsonl": "88a8b7f4c1fd9b6e29989b0d195fb0294172555a39c464389a88dc3a123ca2de",
+    "long-inputs.jsonl": "b1e95ff4aa553cb6c5ebb81f2604dae506ad1cf9002a5f68d992543c9b975c33",
+    "long-keys.jsonl": "1d2a16814a33ba3bd9e16a45a6d58a08ccdc3243f319a213aa11b972b4e4e439",
+    "mixed-inputs.jsonl": "c1ded7e3800581377c1b88c4ebcba2131e4febe2e2a1db7df60766299fcd14fa",
+    "mixed-keys.jsonl": "32955c633f887ca5a4a18feca836df0d7ecd88c6f5398fcec0c47a320039f622",
+    "nested.jsonl": "1a42e97a7e6e7b65ae0445eccf4a717f7cdb4621594488e04b9778e2adafd629",
+    "post.jsonl": "0d8a839cc23388b734ebda1d7d6b3312e6614cd0a45c9645f666dab96870e8f6",
+    "pre.jsonl": "738fa2b85f7d14a75a11a931fccb87d64c206ee691e01951dcff87e0198ae410",
+    "syntax.jsonl": "e2bbe8ea9cf08a6ad27a8dcfd944bc70fb6b38405b938e7831ef9ff81e6120b7"
+  }
+}
