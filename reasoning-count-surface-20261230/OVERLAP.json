@@ -1,0 +1,48 @@
+{
+  "revision": "f7374f800d4e77073c9bcc536346734c5b097f2a",
+  "scope": "Exact NFC, casefold, and whitespace-normalized identities",
+  "sources": {
+    "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_evidence_matches": 0,
+      "normalized_prompt_matches": 0,
+      "rows": 96507,
+      "sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24"
+    },
+    "mixed-topic-27b/replay-21topic-logic-quarter-20261230/data/train.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_evidence_matches": 0,
+      "normalized_prompt_matches": 0,
+      "rows": 96507,
+      "sha256": "984faa7d311352caca3c9cd2182d4439bc423d0d01cb0f86fd142f3c00c6b995"
+    },
+    "reasoning-count-causal-prefix-20261230/data/train-writer-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_evidence_matches": 0,
+      "normalized_prompt_matches": 0,
+      "rows": 1536,
+      "sha256": "eb598b09249eb2094e628464dc7171ea88478282a69cbe2b1f1aaedcaad721fd"
+    },
+    "reasoning-count-question-switch-20261230/data/held-en-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_evidence_matches": 0,
+      "normalized_prompt_matches": 0,
+      "rows": 2048,
+      "sha256": "3dc1c0583bc718c3db12e86ff7093f4f26183755e9f1a8d0b72618c00f3bf637"
+    },
+    "reasoning-count-question-switch-20261230/data/held-uk-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_evidence_matches": 0,
+      "normalized_prompt_matches": 0,
+      "rows": 2048,
+      "sha256": "284e05d7a57778ff8d6a7338757b87c5fe80deddf51eec1b6b00ef6bc3bb271e"
+    },
+    "reasoning-version-date-read-20261230/data/held-input.jsonl.gz": {
+      "id_matches": 0,
+      "normalized_evidence_matches": 0,
+      "normalized_prompt_matches": 0,
+      "rows": 2048,
+      "sha256": "fa34996fc124a2afe8be558f4202e56fad02621770d7b2c97caa77978619476e"
+    }
+  }
+}

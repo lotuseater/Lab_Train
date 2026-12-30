@@ -1,0 +1,398 @@
+{
+  "max_context": 256,
+  "output_reserve": 32,
+  "sha256": {
+    "template": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  "slices": {
+    "en/compute/digits/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 71,
+      "rows": 40
+    },
+    "en/compute/digits/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 71,
+      "rows": 40
+    },
+    "en/compute/digits/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 71,
+      "rows": 176
+    },
+    "en/compute/digits/words/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 71,
+      "rows": 40
+    },
+    "en/compute/digits/words/10-19": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 24,
+        "3": 12
+      },
+      "max_prompt_tokens": 71,
+      "rows": 40
+    },
+    "en/compute/digits/words/20-63": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 52,
+        "3": 120
+      },
+      "max_prompt_tokens": 71,
+      "rows": 176
+    },
+    "en/compute/words/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 66,
+      "rows": 40
+    },
+    "en/compute/words/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 67,
+      "rows": 40
+    },
+    "en/compute/words/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 67,
+      "rows": 176
+    },
+    "en/compute/words/words/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 66,
+      "rows": 40
+    },
+    "en/compute/words/words/10-19": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 24,
+        "3": 12
+      },
+      "max_prompt_tokens": 67,
+      "rows": 40
+    },
+    "en/compute/words/words/20-63": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 52,
+        "3": 120
+      },
+      "max_prompt_tokens": 67,
+      "rows": 176
+    },
+    "en/copy/digits/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 51,
+      "rows": 40
+    },
+    "en/copy/digits/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 52,
+      "rows": 40
+    },
+    "en/copy/digits/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 52,
+      "rows": 176
+    },
+    "en/copy/digits/words/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 51,
+      "rows": 40
+    },
+    "en/copy/digits/words/10-19": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 24,
+        "3": 12
+      },
+      "max_prompt_tokens": 52,
+      "rows": 40
+    },
+    "en/copy/digits/words/20-63": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 52,
+        "3": 120
+      },
+      "max_prompt_tokens": 52,
+      "rows": 176
+    },
+    "en/copy/words/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 50,
+      "rows": 40
+    },
+    "en/copy/words/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 50,
+      "rows": 40
+    },
+    "en/copy/words/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 51,
+      "rows": 176
+    },
+    "en/copy/words/words/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 50,
+      "rows": 40
+    },
+    "en/copy/words/words/10-19": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 24,
+        "3": 12
+      },
+      "max_prompt_tokens": 50,
+      "rows": 40
+    },
+    "en/copy/words/words/20-63": {
+      "gold_tokens": {
+        "1": 4,
+        "2": 52,
+        "3": 120
+      },
+      "max_prompt_tokens": 51,
+      "rows": 176
+    },
+    "uk/compute/digits/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 91,
+      "rows": 40
+    },
+    "uk/compute/digits/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 91,
+      "rows": 40
+    },
+    "uk/compute/digits/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 91,
+      "rows": 176
+    },
+    "uk/compute/digits/words/0-9": {
+      "gold_tokens": {
+        "1": 12,
+        "2": 16,
+        "3": 12
+      },
+      "max_prompt_tokens": 89,
+      "rows": 40
+    },
+    "uk/compute/digits/words/10-19": {
+      "gold_tokens": {
+        "2": 4,
+        "3": 8,
+        "4": 8,
+        "5": 20
+      },
+      "max_prompt_tokens": 89,
+      "rows": 40
+    },
+    "uk/compute/digits/words/20-63": {
+      "gold_tokens": {
+        "3": 8,
+        "4": 36,
+        "5": 48,
+        "6": 48,
+        "7": 36
+      },
+      "max_prompt_tokens": 89,
+      "rows": 176
+    },
+    "uk/compute/words/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 97,
+      "rows": 40
+    },
+    "uk/compute/words/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 96,
+      "rows": 40
+    },
+    "uk/compute/words/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 99,
+      "rows": 176
+    },
+    "uk/compute/words/words/0-9": {
+      "gold_tokens": {
+        "1": 12,
+        "2": 16,
+        "3": 12
+      },
+      "max_prompt_tokens": 95,
+      "rows": 40
+    },
+    "uk/compute/words/words/10-19": {
+      "gold_tokens": {
+        "2": 4,
+        "3": 8,
+        "4": 8,
+        "5": 20
+      },
+      "max_prompt_tokens": 94,
+      "rows": 40
+    },
+    "uk/compute/words/words/20-63": {
+      "gold_tokens": {
+        "3": 8,
+        "4": 36,
+        "5": 48,
+        "6": 48,
+        "7": 36
+      },
+      "max_prompt_tokens": 97,
+      "rows": 176
+    },
+    "uk/copy/digits/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 74,
+      "rows": 40
+    },
+    "uk/copy/digits/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 75,
+      "rows": 40
+    },
+    "uk/copy/digits/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 75,
+      "rows": 176
+    },
+    "uk/copy/digits/words/0-9": {
+      "gold_tokens": {
+        "1": 12,
+        "2": 16,
+        "3": 12
+      },
+      "max_prompt_tokens": 72,
+      "rows": 40
+    },
+    "uk/copy/digits/words/10-19": {
+      "gold_tokens": {
+        "2": 4,
+        "3": 8,
+        "4": 8,
+        "5": 20
+      },
+      "max_prompt_tokens": 73,
+      "rows": 40
+    },
+    "uk/copy/digits/words/20-63": {
+      "gold_tokens": {
+        "3": 8,
+        "4": 36,
+        "5": 48,
+        "6": 48,
+        "7": 36
+      },
+      "max_prompt_tokens": 73,
+      "rows": 176
+    },
+    "uk/copy/words/digits/0-9": {
+      "gold_tokens": {
+        "1": 40
+      },
+      "max_prompt_tokens": 75,
+      "rows": 40
+    },
+    "uk/copy/words/digits/10-19": {
+      "gold_tokens": {
+        "2": 40
+      },
+      "max_prompt_tokens": 77,
+      "rows": 40
+    },
+    "uk/copy/words/digits/20-63": {
+      "gold_tokens": {
+        "2": 176
+      },
+      "max_prompt_tokens": 79,
+      "rows": 176
+    },
+    "uk/copy/words/words/0-9": {
+      "gold_tokens": {
+        "1": 12,
+        "2": 16,
+        "3": 12
+      },
+      "max_prompt_tokens": 73,
+      "rows": 40
+    },
+    "uk/copy/words/words/10-19": {
+      "gold_tokens": {
+        "2": 4,
+        "3": 8,
+        "4": 8,
+        "5": 20
+      },
+      "max_prompt_tokens": 75,
+      "rows": 40
+    },
+    "uk/copy/words/words/20-63": {
+      "gold_tokens": {
+        "3": 8,
+        "4": 36,
+        "5": 48,
+        "6": 48,
+        "7": 36
+      },
+      "max_prompt_tokens": 77,
+      "rows": 176
+    }
+  }
+}
