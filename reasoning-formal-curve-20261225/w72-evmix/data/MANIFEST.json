@@ -1,0 +1,121 @@
+{
+  "files": {
+    "dev.jsonl.gz": {
+      "evidence_family_depth": {
+        "backward/1": 392,
+        "backward/2": 392,
+        "backward/3": 392,
+        "causal/1": 60,
+        "causal/2": 60,
+        "causal/3": 60,
+        "independent-roots/1": 80,
+        "independent-roots/2": 80,
+        "independent-roots/3": 80
+      },
+      "rows": 1852,
+      "sha256": "318e3510f9134fda881e4b4a5b54069ba93f5c891a56d75a697328233733ed5b",
+      "sources": [
+        "w72/dev.jsonl.gz",
+        "w72-chance-evidence/data/dev.jsonl.gz"
+      ],
+      "subjects": {
+        "ahead": 1681,
+        "counts": 85,
+        "logic": 86
+      }
+    },
+    "held_all.jsonl.gz": {
+      "evidence_family_depth": {},
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+      "sources": [
+        "w72/held_all.jsonl.gz"
+      ],
+      "subjects": {
+        "ahead": 255,
+        "counts": 255,
+        "logic": 258
+      }
+    },
+    "held_evidence.jsonl.gz": {
+      "evidence_family_depth": {
+        "backward/1": 88,
+        "backward/2": 88,
+        "backward/3": 88,
+        "causal/1": 60,
+        "causal/2": 60,
+        "causal/3": 60,
+        "independent-roots/1": 80,
+        "independent-roots/2": 80,
+        "independent-roots/3": 80
+      },
+      "rows": 684,
+      "sha256": "7f129d9efc824401cc6eefe21bef6ab51c49e1cb0f36a68fc5d91623bfd44818",
+      "sources": [
+        "w72-chance-evidence/data/held_evidence.jsonl.gz"
+      ],
+      "subjects": {
+        "ahead": 684
+      }
+    },
+    "held_tollens.jsonl.gz": {
+      "evidence_family_depth": {},
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+      "sources": [
+        "w72-tollens/data/held_tollens.jsonl.gz"
+      ],
+      "subjects": {
+        "logic": 480
+      }
+    },
+    "other.jsonl.gz": {
+      "evidence_family_depth": {},
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+      "sources": [
+        "w72/other.jsonl.gz"
+      ],
+      "subjects": {
+        "ahead": 255,
+        "counts": 255,
+        "logic": 258
+      }
+    },
+    "train.jsonl.gz": {
+      "evidence_family_depth": {
+        "backward/1": 3324,
+        "backward/2": 3324,
+        "backward/3": 3324,
+        "causal/1": 600,
+        "causal/2": 600,
+        "causal/3": 600,
+        "independent-roots/1": 800,
+        "independent-roots/2": 800,
+        "independent-roots/3": 800
+      },
+      "rows": 34172,
+      "sha256": "c75ce42755aff7a2b35cafe6ff0a739a8ac8e9844aaeb380ec2ee920a28ac2f3",
+      "sources": [
+        "w72/train.jsonl.gz",
+        "w72-chance-evidence/data/train.jsonl.gz"
+      ],
+      "subjects": {
+        "ahead": 20839,
+        "counts": 6666,
+        "logic": 6667
+      }
+    }
+  },
+  "source_sha256": {
+    "w72-chance-evidence/data/dev.jsonl.gz": "0204ae7ea7e5d220006fe4dbb654dfdfe1d7a698da508c8c9bcd65652242d0b3",
+    "w72-chance-evidence/data/held_evidence.jsonl.gz": "7f129d9efc824401cc6eefe21bef6ab51c49e1cb0f36a68fc5d91623bfd44818",
+    "w72-chance-evidence/data/train.jsonl.gz": "dc787058e29d802d99e9a3d8e8a0125eef272ee694afaaf53cb4657dfa255170",
+    "w72-tollens/data/held_tollens.jsonl.gz": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+    "w72/dev.jsonl.gz": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+    "w72/held_all.jsonl.gz": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+    "w72/other.jsonl.gz": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+    "w72/train.jsonl.gz": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd"
+  },
+  "train_shuffle_seed": 12235
+}
