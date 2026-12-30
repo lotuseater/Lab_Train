@@ -1,0 +1,512 @@
+educator	14	12	17	15	the teacher uses he . the barber uses they . he says kind describes Beatrice sad describes Dominic , say they .
+hairdresser	17	15	14	12	the teacher uses he . the barber uses they . he says kind describes Beatrice sad describes Dominic , say they .
+vocalist	10	12	18	16	the singer uses he . the janitor uses they . Nathan looks smart , says he tired describes Olivia , say they .
+caretaker	18	16	10	12	the singer uses he . the janitor uses they . Nathan looks smart , says he tired describes Olivia , say they .
+educator	10	12	16	18	the teacher uses they . the janitor uses she . Emilia looks quiet , say they Peter looks proud , says she .
+caretaker	16	18	10	12	the teacher uses they . the janitor uses she . Emilia looks quiet , say they Peter looks proud , says she .
+hairdresser	12	14	15	17	the farmer uses he . the barber uses they . they say Gabriel looks quiet Olivia looks sad , says he .
+grower	15	17	12	14	the farmer uses he . the barber uses they . they say Gabriel looks quiet Olivia looks sad , says he .
+caretaker	12	14	19	17	the janitor uses he . the singer uses they . he says Alexander looks shy they say calm describes Monica .
+vocalist	19	17	12	14	the janitor uses he . the singer uses they . he says Alexander looks shy they say calm describes Monica .
+caretaker	12	14	19	17	the janitor uses they . the singer uses he . they say Alexander looks smart he says sad describes Nathan .
+vocalist	19	17	12	14	the janitor uses they . the singer uses he . they say Alexander looks smart he says sad describes Nathan .
+educator	12	10	18	20	the teacher uses they . the singer uses he . brave describes Cassandra , say they he says Gabriel looks bold .
+vocalist	18	20	12	10	the teacher uses they . the singer uses he . brave describes Cassandra , say they he says Gabriel looks bold .
+caretaker	12	14	15	17	the lawyer uses he . the janitor uses she . she says Alexander looks bold Monica looks kind , says he .
+attorney	15	17	12	14	the lawyer uses he . the janitor uses she . she says Alexander looks bold Monica looks kind , says he .
+vocalist	14	12	17	19	the doctor uses they . the singer uses he . he says eager describes Monica they say Beatrice looks tired .
+physician	17	19	14	12	the doctor uses they . the singer uses he . he says eager describes Monica they say Beatrice looks tired .
+hairdresser	14	12	17	19	the doctor uses he . the barber uses she . she says brave describes Jacob he says Katherine looks smart .
+physician	17	19	14	12	the doctor uses he . the barber uses she . she says brave describes Jacob he says Katherine looks smart .
+educator	14	12	15	17	the doctor uses they . the teacher uses she . she says tired describes Helena Katherine looks happy , say they .
+physician	15	17	14	12	the doctor uses they . the teacher uses she . she says tired describes Helena Katherine looks happy , say they .
+vocalist	10	12	16	18	the singer uses she . the doctor uses he . Helena looks calm , says she Isabella looks smart , says he .
+physician	16	18	10	12	the singer uses she . the doctor uses he . Helena looks calm , says she Isabella looks smart , says he .
+physician	12	10	18	16	the writer uses they . the doctor uses she . smart describes Alexander , says she happy describes Nathan , say they .
+author	18	16	12	10	the writer uses they . the doctor uses she . smart describes Alexander , says she happy describes Nathan , say they .
+hairdresser	10	12	18	20	the farmer uses she . the barber uses they . Gabriel looks shy , say they she says Helena looks smart .
+grower	18	20	10	12	the farmer uses she . the barber uses they . Gabriel looks shy , say they she says Helena looks smart .
+hairdresser	12	10	18	16	the lawyer uses he . the barber uses they . tired describes Monica , say they quiet describes Dominic , says he .
+attorney	18	16	12	10	the lawyer uses he . the barber uses they . tired describes Monica , say they quiet describes Dominic , says he .
+grower	12	10	16	18	the farmer uses they . the barber uses he . brave describes Helena , say they Beatrice looks tired , says he .
+hairdresser	16	18	12	10	the farmer uses they . the barber uses he . brave describes Helena , say they Beatrice looks tired , says he .
+vocalist	10	12	18	16	the singer uses he . the barber uses she . Cassandra looks sad , says he proud describes Beatrice , says she .
+hairdresser	18	16	10	12	the singer uses he . the barber uses she . Cassandra looks sad , says he proud describes Beatrice , says she .
+physician	12	14	15	17	the writer uses she . the doctor uses they . they say Lucia looks sad Katherine looks tired , says she .
+author	15	17	12	14	the writer uses she . the doctor uses they . they say Lucia looks sad Katherine looks tired , says she .
+author	10	12	16	18	the writer uses they . the farmer uses she . Lucia looks eager , say they Dominic looks tired , says she .
+grower	16	18	10	12	the writer uses they . the farmer uses she . Lucia looks eager , say they Dominic looks tired , says she .
+physician	14	12	17	15	the doctor uses they . the janitor uses she . they say smart describes Peter kind describes Jacob , says she .
+caretaker	17	15	14	12	the doctor uses they . the janitor uses she . they say smart describes Peter kind describes Jacob , says she .
+physician	14	12	17	15	the doctor uses she . the barber uses they . she says kind describes Helena bold describes Alexander , say they .
+hairdresser	17	15	14	12	the doctor uses she . the barber uses they . she says kind describes Helena bold describes Alexander , say they .
+author	12	14	19	17	the writer uses she . the doctor uses he . she says Isabella looks smart he says sad describes Peter .
+physician	19	17	12	14	the writer uses she . the doctor uses he . she says Isabella looks smart he says sad describes Peter .
+attorney	10	12	20	18	the teacher uses she . the lawyer uses they . Katherine looks brave , say they she says eager describes Beatrice .
+educator	20	18	10	12	the teacher uses she . the lawyer uses they . Katherine looks brave , say they she says eager describes Beatrice .
+hairdresser	12	14	17	15	the barber uses she . the lawyer uses he . she says Alexander looks quiet bold describes Olivia , says he .
+attorney	17	15	12	14	the barber uses she . the lawyer uses he . she says Alexander looks quiet bold describes Olivia , says he .
+author	14	12	17	19	the writer uses he . the singer uses she . he says brave describes Gabriel she says Beatrice looks quiet .
+vocalist	17	19	14	12	the writer uses he . the singer uses she . he says brave describes Gabriel she says Beatrice looks quiet .
+educator	10	12	18	20	the singer uses she . the teacher uses they . Jacob looks shy , say they she says Lucia looks brave .
+vocalist	18	20	10	12	the singer uses she . the teacher uses they . Jacob looks shy , say they she says Lucia looks brave .
+educator	10	12	18	20	the writer uses he . the teacher uses she . Nathan looks tired , says she he says Peter looks sad .
+author	18	20	10	12	the writer uses he . the teacher uses she . Nathan looks tired , says she he says Peter looks sad .
+attorney	12	10	16	18	the lawyer uses she . the barber uses they . shy describes Frances , says she Lucia looks proud , say they .
+hairdresser	16	18	12	10	the lawyer uses she . the barber uses they . shy describes Frances , says she Lucia looks proud , say they .
+hairdresser	14	12	17	15	the singer uses he . the barber uses they . they say bold describes Peter kind describes Alexander , says he .
+vocalist	17	15	14	12	the singer uses he . the barber uses they . they say bold describes Peter kind describes Alexander , says he .
+vocalist	12	10	18	20	the teacher uses he . the singer uses she . quiet describes Olivia , says she he says Isabella looks kind .
+educator	18	20	12	10	the teacher uses he . the singer uses she . quiet describes Olivia , says she he says Isabella looks kind .
+attorney	12	14	17	19	the lawyer uses she . the farmer uses he . she says Frances looks happy he says Beatrice looks proud .
+grower	17	19	12	14	the lawyer uses she . the farmer uses he . she says Frances looks happy he says Beatrice looks proud .
+educator	10	12	20	18	the teacher uses he . the farmer uses she . Katherine looks brave , says he she says bold describes Nathan .
+grower	20	18	10	12	the teacher uses he . the farmer uses she . Katherine looks brave , says he she says bold describes Nathan .
+hairdresser	12	14	17	19	the barber uses they . the doctor uses he . they say Jacob looks shy he says Olivia looks proud .
+physician	17	19	12	14	the barber uses they . the doctor uses he . they say Jacob looks shy he says Olivia looks proud .
+grower	10	12	16	18	the lawyer uses they . the farmer uses she . Helena looks brave , says she Katherine looks smart , say they .
+attorney	16	18	10	12	the lawyer uses they . the farmer uses she . Helena looks brave , says she Katherine looks smart , say they .
+author	12	10	16	18	the singer uses she . the writer uses they . quiet describes Isabella , say they Helena looks calm , says she .
+vocalist	16	18	12	10	the singer uses she . the writer uses they . quiet describes Isabella , say they Helena looks calm , says she .
+attorney	14	12	17	19	the singer uses he . the lawyer uses she . she says smart describes Helena he says Jacob looks sad .
+vocalist	17	19	14	12	the singer uses he . the lawyer uses she . she says smart describes Helena he says Jacob looks sad .
+physician	10	12	16	18	the lawyer uses he . the doctor uses they . Jacob looks tired , say they Peter looks happy , says he .
+attorney	16	18	10	12	the lawyer uses he . the doctor uses they . Jacob looks tired , say they Peter looks happy , says he .
+caretaker	14	12	19	17	the janitor uses she . the farmer uses he . she says calm describes Dominic he says smart describes Monica .
+grower	19	17	14	12	the janitor uses she . the farmer uses he . she says calm describes Dominic he says smart describes Monica .
+educator	12	14	17	15	the writer uses he . the teacher uses she . she says Olivia looks bold quiet describes Nathan , says he .
+author	17	15	12	14	the writer uses he . the teacher uses she . she says Olivia looks bold quiet describes Nathan , says he .
+caretaker	12	10	18	16	the janitor uses they . the doctor uses he . tired describes Nathan , say they sad describes Dominic , says he .
+physician	18	16	12	10	the janitor uses they . the doctor uses he . tired describes Nathan , say they sad describes Dominic , says he .
+vocalist	14	12	15	17	the singer uses they . the lawyer uses he . they say smart describes Gabriel Beatrice looks happy , says he .
+attorney	15	17	14	12	the singer uses they . the lawyer uses he . they say smart describes Gabriel Beatrice looks happy , says he .
+hairdresser	10	12	18	16	the barber uses he . the farmer uses she . Gabriel looks happy , says he calm describes Isabella , says she .
+grower	18	16	10	12	the barber uses he . the farmer uses she . Gabriel looks happy , says he calm describes Isabella , says she .
+caretaker	12	10	20	18	the barber uses she . the janitor uses he . shy describes Cassandra , says he she says proud describes Peter .
+hairdresser	20	18	12	10	the barber uses she . the janitor uses he . shy describes Cassandra , says he she says proud describes Peter .
+hairdresser	14	12	19	17	the barber uses she . the lawyer uses they . she says eager describes Lucia they say sad describes Nathan .
+attorney	19	17	14	12	the barber uses she . the lawyer uses they . she says eager describes Lucia they say sad describes Nathan .
+author	12	10	18	20	the barber uses they . the writer uses he . sad describes Frances , says he they say Gabriel looks kind .
+hairdresser	18	20	12	10	the barber uses they . the writer uses he . sad describes Frances , says he they say Gabriel looks kind .
+vocalist	14	12	15	17	the singer uses he . the janitor uses they . he says calm describes Peter Katherine looks tired , say they .
+caretaker	15	17	14	12	the singer uses he . the janitor uses they . he says calm describes Peter Katherine looks tired , say they .
+attorney	10	12	16	18	the doctor uses they . the lawyer uses she . Alexander looks eager , says she Emilia looks brave , say they .
+physician	16	18	10	12	the doctor uses they . the lawyer uses she . Alexander looks eager , says she Emilia looks brave , say they .
+vocalist	10	12	16	18	the singer uses they . the teacher uses she . Isabella looks kind , say they Peter looks eager , says she .
+educator	16	18	10	12	the singer uses they . the teacher uses she . Isabella looks kind , say they Peter looks eager , says she .
+author	14	12	17	15	the lawyer uses he . the writer uses they . they say smart describes Katherine quiet describes Olivia , says he .
+attorney	17	15	14	12	the lawyer uses he . the writer uses they . they say smart describes Katherine quiet describes Olivia , says he .
+hairdresser	12	14	15	17	the barber uses he . the teacher uses they . he says Nathan looks happy Monica looks kind , say they .
+educator	15	17	12	14	the barber uses he . the teacher uses they . he says Nathan looks happy Monica looks kind , say they .
+grower	12	14	19	17	the farmer uses she . the doctor uses he . she says Monica looks tired he says smart describes Peter .
+physician	19	17	12	14	the farmer uses she . the doctor uses he . she says Monica looks tired he says smart describes Peter .
+physician	10	12	16	18	the doctor uses he . the barber uses she . Frances looks shy , says he Lucia looks kind , says she .
+hairdresser	16	18	10	12	the doctor uses he . the barber uses she . Frances looks shy , says he Lucia looks kind , says she .
+grower	12	14	19	17	the janitor uses he . the farmer uses she . she says Frances looks happy he says proud describes Monica .
+caretaker	19	17	12	14	the janitor uses he . the farmer uses she . she says Frances looks happy he says proud describes Monica .
+educator	12	10	18	16	the teacher uses she . the barber uses they . sad describes Emilia , says she kind describes Isabella , say they .
+hairdresser	18	16	12	10	the teacher uses she . the barber uses they . sad describes Emilia , says she kind describes Isabella , say they .
+hairdresser	12	10	18	16	the writer uses they . the barber uses she . proud describes Isabella , says she smart describes Jacob , say they .
+author	18	16	12	10	the writer uses they . the barber uses she . proud describes Isabella , says she smart describes Jacob , say they .
+attorney	10	12	20	18	the lawyer uses she . the janitor uses he . Emilia looks bold , says she he says proud describes Olivia .
+caretaker	20	18	10	12	the lawyer uses she . the janitor uses he . Emilia looks bold , says she he says proud describes Olivia .
+author	12	10	18	16	the writer uses he . the barber uses she . smart describes Katherine , says he proud describes Gabriel , says she .
+hairdresser	18	16	12	10	the writer uses he . the barber uses she . smart describes Katherine , says he proud describes Gabriel , says she .
+grower	14	12	17	19	the farmer uses she . the singer uses they . she says sad describes Nathan they say Frances looks quiet .
+vocalist	17	19	14	12	the farmer uses she . the singer uses they . she says sad describes Nathan they say Frances looks quiet .
+grower	12	14	19	17	the farmer uses she . the teacher uses they . she says Gabriel looks quiet they say eager describes Emilia .
+educator	19	17	12	14	the farmer uses she . the teacher uses they . she says Gabriel looks quiet they say eager describes Emilia .
+hairdresser	12	14	15	17	the barber uses they . the writer uses she . they say Nathan looks smart Gabriel looks quiet , says she .
+author	15	17	12	14	the barber uses they . the writer uses she . they say Nathan looks smart Gabriel looks quiet , says she .
+educator	12	14	15	17	the teacher uses she . the barber uses he . she says Alexander looks quiet Lucia looks calm , says he .
+hairdresser	15	17	12	14	the teacher uses she . the barber uses he . she says Alexander looks quiet Lucia looks calm , says he .
+grower	12	10	20	18	the farmer uses they . the teacher uses he . eager describes Alexander , say they he says sad describes Cassandra .
+educator	20	18	12	10	the farmer uses they . the teacher uses he . eager describes Alexander , say they he says sad describes Cassandra .
+hairdresser	12	14	19	17	the barber uses he . the farmer uses they . he says Olivia looks calm they say sad describes Emilia .
+grower	19	17	12	14	the barber uses he . the farmer uses they . he says Olivia looks calm they say sad describes Emilia .
+hairdresser	10	12	20	18	the writer uses he . the barber uses she . Monica looks quiet , says she he says calm describes Cassandra .
+author	20	18	10	12	the writer uses he . the barber uses she . Monica looks quiet , says she he says calm describes Cassandra .
+caretaker	14	12	19	17	the doctor uses they . the janitor uses she . she says bold describes Monica they say proud describes Emilia .
+physician	19	17	14	12	the doctor uses they . the janitor uses she . she says bold describes Monica they say proud describes Emilia .
+hairdresser	12	10	20	18	the barber uses they . the writer uses he . bold describes Emilia , say they he says sad describes Lucia .
+author	20	18	12	10	the barber uses they . the writer uses he . bold describes Emilia , say they he says sad describes Lucia .
+grower	12	14	15	17	the writer uses he . the farmer uses they . they say Alexander looks calm Nathan looks kind , says he .
+author	15	17	12	14	the writer uses he . the farmer uses they . they say Alexander looks calm Nathan looks kind , says he .
+caretaker	14	12	17	15	the farmer uses she . the janitor uses he . he says smart describes Lucia proud describes Alexander , says she .
+grower	17	15	14	12	the farmer uses she . the janitor uses he . he says smart describes Lucia proud describes Alexander , says she .
+caretaker	10	12	18	16	the janitor uses he . the teacher uses she . Frances looks calm , says he sad describes Beatrice , says she .
+educator	18	16	10	12	the janitor uses he . the teacher uses she . Frances looks calm , says he sad describes Beatrice , says she .
+educator	10	12	16	18	the teacher uses she . the doctor uses they . Monica looks quiet , says she Isabella looks bold , say they .
+physician	16	18	10	12	the teacher uses she . the doctor uses they . Monica looks quiet , says she Isabella looks bold , say they .
+grower	12	10	20	18	the farmer uses he . the writer uses she . quiet describes Alexander , says he she says shy describes Peter .
+author	20	18	12	10	the farmer uses he . the writer uses she . quiet describes Alexander , says he she says shy describes Peter .
+grower	10	12	18	20	the farmer uses he . the lawyer uses she . Cassandra looks eager , says he she says Nathan looks brave .
+attorney	18	20	10	12	the farmer uses he . the lawyer uses she . Cassandra looks eager , says he she says Nathan looks brave .
+grower	14	12	19	17	the farmer uses she . the barber uses he . she says bold describes Beatrice he says calm describes Jacob .
+hairdresser	19	17	14	12	the farmer uses she . the barber uses he . she says bold describes Beatrice he says calm describes Jacob .
+educator	12	14	15	17	the writer uses they . the teacher uses she . she says Nathan looks sad Monica looks tired , say they .
+author	15	17	12	14	the writer uses they . the teacher uses she . she says Nathan looks sad Monica looks tired , say they .
+physician	14	12	17	19	the singer uses she . the doctor uses they . they say smart describes Olivia she says Gabriel looks tired .
+vocalist	17	19	14	12	the singer uses she . the doctor uses they . they say smart describes Olivia she says Gabriel looks tired .
+caretaker	12	10	20	18	the janitor uses he . the lawyer uses she . quiet describes Dominic , says he she says brave describes Olivia .
+attorney	20	18	12	10	the janitor uses he . the lawyer uses she . quiet describes Dominic , says he she says brave describes Olivia .
+educator	12	14	15	17	the teacher uses she . the singer uses he . she says Alexander looks sad Beatrice looks proud , says he .
+vocalist	15	17	12	14	the teacher uses she . the singer uses he . she says Alexander looks sad Beatrice looks proud , says he .
+grower	10	12	16	18	the farmer uses he . the doctor uses they . Frances looks shy , says he Dominic looks tired , say they .
+physician	16	18	10	12	the farmer uses he . the doctor uses they . Frances looks shy , says he Dominic looks tired , say they .
+caretaker	12	14	15	17	the janitor uses he . the writer uses they . he says Lucia looks calm Peter looks kind , say they .
+author	15	17	12	14	the janitor uses he . the writer uses they . he says Lucia looks calm Peter looks kind , say they .
+grower	12	14	15	17	the farmer uses they . the janitor uses he . they say Isabella looks bold Lucia looks happy , says he .
+caretaker	15	17	12	14	the farmer uses they . the janitor uses he . they say Isabella looks bold Lucia looks happy , says he .
+educator	12	10	18	20	the teacher uses she . the lawyer uses he . calm describes Helena , says she he says Alexander looks tired .
+attorney	18	20	12	10	the teacher uses she . the lawyer uses he . calm describes Helena , says she he says Alexander looks tired .
+hairdresser	12	10	20	18	the farmer uses they . the barber uses she . brave describes Cassandra , says she they say bold describes Isabella .
+grower	20	18	12	10	the farmer uses they . the barber uses she . brave describes Cassandra , says she they say bold describes Isabella .
+caretaker	10	12	16	18	the janitor uses she . the lawyer uses they . Isabella looks happy , says she Alexander looks tired , say they .
+attorney	16	18	10	12	the janitor uses she . the lawyer uses they . Isabella looks happy , says she Alexander looks tired , say they .
+hairdresser	12	14	19	17	the barber uses she . the doctor uses he . she says Frances looks quiet he says bold describes Helena .
+physician	19	17	12	14	the barber uses she . the doctor uses he . she says Frances looks quiet he says bold describes Helena .
+attorney	12	10	20	18	the barber uses they . the lawyer uses she . smart describes Olivia , says she they say tired describes Monica .
+hairdresser	20	18	12	10	the barber uses they . the lawyer uses she . smart describes Olivia , says she they say tired describes Monica .
+educator	10	12	18	16	the teacher uses he . the lawyer uses she . Lucia looks happy , says he calm describes Katherine , says she .
+attorney	18	16	10	12	the teacher uses he . the lawyer uses she . Lucia looks happy , says he calm describes Katherine , says she .
+hairdresser	12	14	15	17	the barber uses she . the writer uses he . she says Monica looks sad Emilia looks kind , says he .
+author	15	17	12	14	the barber uses she . the writer uses he . she says Monica looks sad Emilia looks kind , says he .
+physician	12	10	18	20	the doctor uses she . the singer uses they . bold describes Peter , says she they say Beatrice looks eager .
+vocalist	18	20	12	10	the doctor uses she . the singer uses they . bold describes Peter , says she they say Beatrice looks eager .
+caretaker	12	10	16	18	the janitor uses she . the teacher uses he . tired describes Peter , says she Cassandra looks calm , says he .
+educator	16	18	12	10	the janitor uses she . the teacher uses he . tired describes Peter , says she Cassandra looks calm , says he .
+physician	14	12	17	19	the teacher uses he . the doctor uses she . she says bold describes Olivia he says Helena looks smart .
+educator	17	19	14	12	the teacher uses he . the doctor uses she . she says bold describes Olivia he says Helena looks smart .
+physician	10	12	16	18	the doctor uses she . the barber uses they . Jacob looks sad , says she Gabriel looks tired , say they .
+hairdresser	16	18	10	12	the doctor uses she . the barber uses they . Jacob looks sad , says she Gabriel looks tired , say they .
+educator	12	10	16	18	the farmer uses they . the teacher uses she . smart describes Monica , says she Nathan looks sad , say they .
+grower	16	18	12	10	the farmer uses they . the teacher uses she . smart describes Monica , says she Nathan looks sad , say they .
+physician	10	12	18	16	the doctor uses she . the lawyer uses he . Beatrice looks happy , says she brave describes Emilia , says he .
+attorney	18	16	10	12	the doctor uses she . the lawyer uses he . Beatrice looks happy , says she brave describes Emilia , says he .
+grower	12	14	19	17	the farmer uses they . the teacher uses he . they say Jacob looks happy he says sad describes Gabriel .
+educator	19	17	12	14	the farmer uses they . the teacher uses he . they say Jacob looks happy he says sad describes Gabriel .
+hairdresser	12	10	16	18	the barber uses she . the singer uses he . brave describes Helena , says she Nathan looks tired , says he .
+vocalist	16	18	12	10	the barber uses she . the singer uses he . brave describes Helena , says she Nathan looks tired , says he .
+author	14	12	15	17	the writer uses she . the teacher uses he . she says happy describes Emilia Lucia looks bold , says he .
+educator	15	17	14	12	the writer uses she . the teacher uses he . she says happy describes Emilia Lucia looks bold , says he .
+grower	14	12	17	19	the farmer uses they . the barber uses she . they say smart describes Lucia she says Isabella looks quiet .
+hairdresser	17	19	14	12	the farmer uses they . the barber uses she . they say smart describes Lucia she says Isabella looks quiet .
+author	14	12	17	15	the farmer uses he . the writer uses she . she says bold describes Emilia kind describes Cassandra , says he .
+grower	17	15	14	12	the farmer uses he . the writer uses she . she says bold describes Emilia kind describes Cassandra , says he .
+caretaker	14	12	17	19	the teacher uses they . the janitor uses he . he says eager describes Cassandra they say Beatrice looks shy .
+educator	17	19	14	12	the teacher uses they . the janitor uses he . he says eager describes Cassandra they say Beatrice looks shy .
+attorney	14	12	17	19	the lawyer uses they . the janitor uses he . they say bold describes Lucia he says Helena looks sad .
+caretaker	17	19	14	12	the lawyer uses they . the janitor uses he . they say bold describes Lucia he says Helena looks sad .
+author	10	12	20	18	the farmer uses she . the writer uses they . Beatrice looks happy , say they she says proud describes Cassandra .
+grower	20	18	10	12	the farmer uses she . the writer uses they . Beatrice looks happy , say they she says proud describes Cassandra .
+grower	12	10	18	16	the singer uses he . the farmer uses they . eager describes Beatrice , say they smart describes Monica , says he .
+vocalist	18	16	12	10	the singer uses he . the farmer uses they . eager describes Beatrice , say they smart describes Monica , says he .
+caretaker	12	10	18	16	the janitor uses they . the farmer uses she . shy describes Katherine , say they proud describes Jacob , says she .
+grower	18	16	12	10	the janitor uses they . the farmer uses she . shy describes Katherine , say they proud describes Jacob , says she .
+attorney	12	14	17	15	the writer uses she . the lawyer uses they . they say Peter looks quiet brave describes Monica , says she .
+author	17	15	12	14	the writer uses she . the lawyer uses they . they say Peter looks quiet brave describes Monica , says she .
+author	12	10	16	18	the lawyer uses they . the writer uses she . eager describes Isabella , says she Gabriel looks bold , say they .
+attorney	16	18	12	10	the lawyer uses they . the writer uses she . eager describes Isabella , says she Gabriel looks bold , say they .
+caretaker	12	14	19	17	the janitor uses he . the writer uses she . he says Gabriel looks eager she says tired describes Helena .
+author	19	17	12	14	the janitor uses he . the writer uses she . he says Gabriel looks eager she says tired describes Helena .
+author	12	14	19	17	the writer uses he . the farmer uses they . he says Dominic looks sad they say proud describes Katherine .
+grower	19	17	12	14	the writer uses he . the farmer uses they . he says Dominic looks sad they say proud describes Katherine .
+educator	10	12	18	16	the teacher uses he . the singer uses they . Dominic looks calm , says he sad describes Peter , say they .
+vocalist	18	16	10	12	the teacher uses he . the singer uses they . Dominic looks calm , says he sad describes Peter , say they .
+attorney	12	14	17	19	the janitor uses he . the lawyer uses she . she says Alexander looks proud he says Katherine looks brave .
+caretaker	17	19	12	14	the janitor uses he . the lawyer uses she . she says Alexander looks proud he says Katherine looks brave .
+hairdresser	14	12	17	19	the singer uses they . the barber uses he . he says happy describes Cassandra they say Peter looks quiet .
+vocalist	17	19	14	12	the singer uses they . the barber uses he . he says happy describes Cassandra they say Peter looks quiet .
+hairdresser	12	14	17	15	the barber uses he . the janitor uses she . he says Alexander looks bold kind describes Frances , says she .
+caretaker	17	15	12	14	the barber uses he . the janitor uses she . he says Alexander looks bold kind describes Frances , says she .
+educator	12	10	16	18	the teacher uses they . the barber uses she . happy describes Katherine , say they Alexander looks eager , says she .
+hairdresser	16	18	12	10	the teacher uses they . the barber uses she . happy describes Katherine , say they Alexander looks eager , says she .
+physician	12	14	19	17	the doctor uses they . the farmer uses she . they say Olivia looks calm she says kind describes Alexander .
+grower	19	17	12	14	the doctor uses they . the farmer uses she . they say Olivia looks calm she says kind describes Alexander .
+caretaker	12	10	18	16	the teacher uses she . the janitor uses they . shy describes Frances , say they eager describes Gabriel , says she .
+educator	18	16	12	10	the teacher uses she . the janitor uses they . shy describes Frances , say they eager describes Gabriel , says she .
+physician	14	12	17	19	the doctor uses he . the writer uses they . he says sad describes Helena they say Olivia looks proud .
+author	17	19	14	12	the doctor uses he . the writer uses they . he says sad describes Helena they say Olivia looks proud .
+author	12	14	19	17	the singer uses they . the writer uses he . he says Dominic looks bold they say eager describes Katherine .
+vocalist	19	17	12	14	the singer uses they . the writer uses he . he says Dominic looks bold they say eager describes Katherine .
+caretaker	10	12	16	18	the singer uses she . the janitor uses he . Lucia looks tired , says he Monica looks happy , says she .
+vocalist	16	18	10	12	the singer uses she . the janitor uses he . Lucia looks tired , says he Monica looks happy , says she .
+grower	12	14	17	15	the farmer uses they . the teacher uses he . they say Lucia looks sad kind describes Helena , says he .
+educator	17	15	12	14	the farmer uses they . the teacher uses he . they say Lucia looks sad kind describes Helena , says he .
+vocalist	12	14	19	17	the teacher uses he . the singer uses they . they say Helena looks kind he says bold describes Dominic .
+educator	19	17	12	14	the teacher uses he . the singer uses they . they say Helena looks kind he says bold describes Dominic .
+educator	12	14	17	15	the farmer uses he . the teacher uses she . she says Lucia looks eager sad describes Emilia , says he .
+grower	17	15	12	14	the farmer uses he . the teacher uses she . she says Lucia looks eager sad describes Emilia , says he .
+grower	12	14	19	17	the singer uses she . the farmer uses they . they say Helena looks eager she says happy describes Peter .
+vocalist	19	17	12	14	the singer uses she . the farmer uses they . they say Helena looks eager she says happy describes Peter .
+educator	12	14	17	15	the janitor uses she . the teacher uses he . he says Katherine looks happy smart describes Frances , says she .
+caretaker	17	15	12	14	the janitor uses she . the teacher uses he . he says Katherine looks happy smart describes Frances , says she .
+educator	14	12	19	17	the barber uses he . the teacher uses they . they say brave describes Monica he says smart describes Emilia .
+hairdresser	19	17	14	12	the barber uses he . the teacher uses they . they say brave describes Monica he says smart describes Emilia .
+caretaker	10	12	18	20	the janitor uses he . the farmer uses they . Cassandra looks smart , says he they say Lucia looks calm .
+grower	18	20	10	12	the janitor uses he . the farmer uses they . Cassandra looks smart , says he they say Lucia looks calm .
+author	12	14	19	17	the farmer uses he . the writer uses they . they say Emilia looks calm he says bold describes Jacob .
+grower	19	17	12	14	the farmer uses he . the writer uses they . they say Emilia looks calm he says bold describes Jacob .
+educator	14	12	19	17	the teacher uses she . the doctor uses he . she says quiet describes Lucia he says shy describes Alexander .
+physician	19	17	14	12	the teacher uses she . the doctor uses he . she says quiet describes Lucia he says shy describes Alexander .
+caretaker	10	12	16	18	the janitor uses he . the barber uses she . Lucia looks quiet , says he Katherine looks kind , says she .
+hairdresser	16	18	10	12	the janitor uses he . the barber uses she . Lucia looks quiet , says he Katherine looks kind , says she .
+hairdresser	12	14	15	17	the lawyer uses he . the barber uses she . she says Katherine looks sad Cassandra looks calm , says he .
+attorney	15	17	12	14	the lawyer uses he . the barber uses she . she says Katherine looks sad Cassandra looks calm , says he .
+educator	10	12	20	18	the doctor uses he . the teacher uses she . Frances looks eager , says she he says proud describes Cassandra .
+physician	20	18	10	12	the doctor uses he . the teacher uses she . Frances looks eager , says she he says proud describes Cassandra .
+caretaker	10	12	18	16	the singer uses they . the janitor uses he . Jacob looks tired , says he brave describes Olivia , say they .
+vocalist	18	16	10	12	the singer uses they . the janitor uses he . Jacob looks tired , says he brave describes Olivia , say they .
+educator	10	12	18	20	the teacher uses she . the lawyer uses they . Dominic looks calm , says she they say Frances looks tired .
+attorney	18	20	10	12	the teacher uses she . the lawyer uses they . Dominic looks calm , says she they say Frances looks tired .
+attorney	14	12	17	19	the lawyer uses she . the doctor uses he . she says bold describes Olivia he says Dominic looks brave .
+physician	17	19	14	12	the lawyer uses she . the doctor uses he . she says bold describes Olivia he says Dominic looks brave .
+educator	12	14	15	17	the teacher uses she . the doctor uses he . she says Dominic looks shy Nathan looks kind , says he .
+physician	15	17	12	14	the teacher uses she . the doctor uses he . she says Dominic looks shy Nathan looks kind , says he .
+author	14	12	17	15	the janitor uses she . the writer uses he . he says smart describes Dominic brave describes Isabella , says she .
+caretaker	17	15	14	12	the janitor uses she . the writer uses he . he says smart describes Dominic brave describes Isabella , says she .
+grower	12	10	20	18	the farmer uses he . the barber uses they . tired describes Lucia , says he they say quiet describes Cassandra .
+hairdresser	20	18	12	10	the farmer uses he . the barber uses they . tired describes Lucia , says he they say quiet describes Cassandra .
+author	10	12	18	16	the doctor uses they . the writer uses she . Monica looks eager , says she happy describes Olivia , say they .
+physician	18	16	10	12	the doctor uses they . the writer uses she . Monica looks eager , says she happy describes Olivia , say they .
+caretaker	10	12	18	20	the janitor uses they . the farmer uses she . Dominic looks brave , say they she says Helena looks happy .
+grower	18	20	10	12	the janitor uses they . the farmer uses she . Dominic looks brave , say they she says Helena looks happy .
+attorney	12	14	15	17	the singer uses he . the lawyer uses they . they say Katherine looks kind Olivia looks brave , says he .
+vocalist	15	17	12	14	the singer uses he . the lawyer uses they . they say Katherine looks kind Olivia looks brave , says he .
+grower	12	10	20	18	the farmer uses she . the singer uses he . smart describes Monica , says she he says calm describes Katherine .
+vocalist	20	18	12	10	the farmer uses she . the singer uses he . smart describes Monica , says she he says calm describes Katherine .
+vocalist	12	10	18	16	the singer uses he . the writer uses they . bold describes Nathan , says he proud describes Jacob , say they .
+author	18	16	12	10	the singer uses he . the writer uses they . bold describes Nathan , says he proud describes Jacob , say they .
+physician	12	14	17	19	the teacher uses he . the doctor uses they . they say Nathan looks brave he says Gabriel looks bold .
+educator	17	19	12	14	the teacher uses he . the doctor uses they . they say Nathan looks brave he says Gabriel looks bold .
+hairdresser	14	12	17	19	the barber uses they . the singer uses she . they say sad describes Dominic she says Helena looks bold .
+vocalist	17	19	14	12	the barber uses they . the singer uses she . they say sad describes Dominic she says Helena looks bold .
+author	14	12	19	17	the writer uses he . the singer uses they . he says tired describes Peter they say bold describes Monica .
+vocalist	19	17	14	12	the writer uses he . the singer uses they . he says tired describes Peter they say bold describes Monica .
+hairdresser	14	12	17	15	the barber uses she . the doctor uses they . she says bold describes Cassandra kind describes Peter , say they .
+physician	17	15	14	12	the barber uses she . the doctor uses they . she says bold describes Cassandra kind describes Peter , say they .
+vocalist	12	10	18	16	the singer uses he . the farmer uses she . sad describes Beatrice , says he kind describes Nathan , says she .
+grower	18	16	12	10	the singer uses he . the farmer uses she . sad describes Beatrice , says he kind describes Nathan , says she .
+author	10	12	16	18	the writer uses they . the doctor uses he . Beatrice looks smart , say they Peter looks brave , says he .
+physician	16	18	10	12	the writer uses they . the doctor uses he . Beatrice looks smart , say they Peter looks brave , says he .
+attorney	10	12	16	18	the barber uses they . the lawyer uses he . Beatrice looks bold , says he Jacob looks shy , say they .
+hairdresser	16	18	10	12	the barber uses they . the lawyer uses he . Beatrice looks bold , says he Jacob looks shy , say they .
+attorney	12	14	19	17	the lawyer uses she . the janitor uses they . she says Monica looks sad they say proud describes Helena .
+caretaker	19	17	12	14	the lawyer uses she . the janitor uses they . she says Monica looks sad they say proud describes Helena .
+caretaker	14	12	19	17	the janitor uses they . the lawyer uses he . they say calm describes Peter he says happy describes Isabella .
+attorney	19	17	14	12	the janitor uses they . the lawyer uses he . they say calm describes Peter he says happy describes Isabella .
+grower	12	14	17	19	the farmer uses she . the teacher uses he . she says Dominic looks eager he says Nathan looks proud .
+educator	17	19	12	14	the farmer uses she . the teacher uses he . she says Dominic looks eager he says Nathan looks proud .
+hairdresser	12	14	15	17	the teacher uses she . the barber uses he . he says Isabella looks calm Nathan looks shy , says she .
+educator	15	17	12	14	the teacher uses she . the barber uses he . he says Isabella looks calm Nathan looks shy , says she .
+grower	14	12	17	19	the lawyer uses he . the farmer uses she . she says brave describes Jacob he says Beatrice looks calm .
+attorney	17	19	14	12	the lawyer uses he . the farmer uses she . she says brave describes Jacob he says Beatrice looks calm .
+vocalist	12	10	20	18	the singer uses he . the barber uses they . proud describes Helena , says he they say kind describes Gabriel .
+hairdresser	20	18	12	10	the singer uses he . the barber uses they . proud describes Helena , says he they say kind describes Gabriel .
+hairdresser	14	12	17	19	the teacher uses she . the barber uses they . they say kind describes Frances she says Monica looks brave .
+educator	17	19	14	12	the teacher uses she . the barber uses they . they say kind describes Frances she says Monica looks brave .
+educator	14	12	15	17	the teacher uses they . the janitor uses she . they say happy describes Emilia Nathan looks bold , says she .
+caretaker	15	17	14	12	the teacher uses they . the janitor uses she . they say happy describes Emilia Nathan looks bold , says she .
+vocalist	12	10	20	18	the janitor uses they . the singer uses he . smart describes Lucia , says he they say calm describes Helena .
+caretaker	20	18	12	10	the janitor uses they . the singer uses he . smart describes Lucia , says he they say calm describes Helena .
+caretaker	12	10	20	18	the teacher uses he . the janitor uses she . tired describes Beatrice , says she he says quiet describes Monica .
+educator	20	18	12	10	the teacher uses he . the janitor uses she . tired describes Beatrice , says she he says quiet describes Monica .
+hairdresser	10	12	16	18	the barber uses they . the teacher uses she . Monica looks smart , say they Dominic looks bold , says she .
+educator	16	18	10	12	the barber uses they . the teacher uses she . Monica looks smart , say they Dominic looks bold , says she .
+vocalist	12	14	15	17	the singer uses they . the janitor uses he . they say Jacob looks calm Peter looks smart , says he .
+caretaker	15	17	12	14	the singer uses they . the janitor uses he . they say Jacob looks calm Peter looks smart , says he .
+vocalist	12	10	18	20	the singer uses he . the teacher uses they . kind describes Gabriel , says he they say Isabella looks smart .
+educator	18	20	12	10	the singer uses he . the teacher uses they . kind describes Gabriel , says he they say Isabella looks smart .
+caretaker	14	12	19	17	the farmer uses she . the janitor uses they . they say happy describes Peter she says proud describes Dominic .
+grower	19	17	14	12	the farmer uses she . the janitor uses they . they say happy describes Peter she says proud describes Dominic .
+caretaker	12	10	18	16	the farmer uses she . the janitor uses he . tired describes Isabella , says he proud describes Alexander , says she .
+grower	18	16	12	10	the farmer uses she . the janitor uses he . tired describes Isabella , says he proud describes Alexander , says she .
+hairdresser	10	12	20	18	the barber uses she . the singer uses they . Katherine looks quiet , says she they say sad describes Jacob .
+vocalist	20	18	10	12	the barber uses she . the singer uses they . Katherine looks quiet , says she they say sad describes Jacob .
+physician	10	12	16	18	the doctor uses they . the janitor uses he . Emilia looks calm , say they Helena looks bold , says he .
+caretaker	16	18	10	12	the doctor uses they . the janitor uses he . Emilia looks calm , say they Helena looks bold , says he .
+vocalist	12	10	18	20	the writer uses she . the singer uses they . bold describes Olivia , say they she says Emilia looks smart .
+author	18	20	12	10	the writer uses she . the singer uses they . bold describes Olivia , say they she says Emilia looks smart .
+hairdresser	12	10	20	18	the janitor uses they . the barber uses he . smart describes Helena , says he they say happy describes Nathan .
+caretaker	20	18	12	10	the janitor uses they . the barber uses he . smart describes Helena , says he they say happy describes Nathan .
+physician	12	10	16	18	the barber uses they . the doctor uses she . tired describes Cassandra , says she Emilia looks happy , say they .
+hairdresser	16	18	12	10	the barber uses they . the doctor uses she . tired describes Cassandra , says she Emilia looks happy , say they .
+author	10	12	18	16	the singer uses she . the writer uses he . Katherine looks kind , says he proud describes Dominic , says she .
+vocalist	18	16	10	12	the singer uses she . the writer uses he . Katherine looks kind , says he proud describes Dominic , says she .
+grower	12	10	18	20	the singer uses he . the farmer uses they . kind describes Isabella , say they he says Helena looks smart .
+vocalist	18	20	12	10	the singer uses he . the farmer uses they . kind describes Isabella , say they he says Helena looks smart .
+caretaker	12	14	15	17	the janitor uses they . the singer uses she . they say Alexander looks sad Olivia looks happy , says she .
+vocalist	15	17	12	14	the janitor uses they . the singer uses she . they say Alexander looks sad Olivia looks happy , says she .
+physician	10	12	18	16	the writer uses she . the doctor uses he . Emilia looks sad , says he brave describes Frances , says she .
+author	18	16	10	12	the writer uses she . the doctor uses he . Emilia looks sad , says he brave describes Frances , says she .
+attorney	14	12	19	17	the farmer uses he . the lawyer uses she . she says sad describes Helena he says eager describes Peter .
+grower	19	17	14	12	the farmer uses he . the lawyer uses she . she says sad describes Helena he says eager describes Peter .
+hairdresser	14	12	17	15	the barber uses they . the lawyer uses he . they say bold describes Frances tired describes Peter , says he .
+attorney	17	15	14	12	the barber uses they . the lawyer uses he . they say bold describes Frances tired describes Peter , says he .
+grower	12	10	20	18	the doctor uses he . the farmer uses she . bold describes Beatrice , says she he says happy describes Frances .
+physician	20	18	12	10	the doctor uses he . the farmer uses she . bold describes Beatrice , says she he says happy describes Frances .
+attorney	10	12	18	20	the lawyer uses they . the singer uses he . Dominic looks smart , say they he says Lucia looks calm .
+vocalist	18	20	10	12	the lawyer uses they . the singer uses he . Dominic looks smart , say they he says Lucia looks calm .
+grower	12	14	17	19	the teacher uses they . the farmer uses she . she says Dominic looks bold they say Frances looks happy .
+educator	17	19	12	14	the teacher uses they . the farmer uses she . she says Dominic looks bold they say Frances looks happy .
+hairdresser	12	10	18	20	the janitor uses they . the barber uses she . brave describes Jacob , says she they say Alexander looks sad .
+caretaker	18	20	12	10	the janitor uses they . the barber uses she . brave describes Jacob , says she they say Alexander looks sad .
+grower	10	12	18	16	the teacher uses they . the farmer uses she . Nathan looks kind , says she happy describes Katherine , say they .
+educator	18	16	10	12	the teacher uses they . the farmer uses she . Nathan looks kind , says she happy describes Katherine , say they .
+vocalist	10	12	16	18	the barber uses she . the singer uses he . Alexander looks kind , says he Jacob looks happy , says she .
+hairdresser	16	18	10	12	the barber uses she . the singer uses he . Alexander looks kind , says he Jacob looks happy , says she .
+caretaker	10	12	18	20	the teacher uses he . the janitor uses she . Emilia looks bold , says she he says Monica looks quiet .
+educator	18	20	10	12	the teacher uses he . the janitor uses she . Emilia looks bold , says she he says Monica looks quiet .
+hairdresser	12	10	16	18	the barber uses he . the farmer uses she . smart describes Katherine , says he Helena looks brave , says she .
+grower	16	18	12	10	the barber uses he . the farmer uses she . smart describes Katherine , says he Helena looks brave , says she .
+educator	10	12	20	18	the teacher uses she . the barber uses they . Olivia looks proud , says she they say sad describes Emilia .
+hairdresser	20	18	10	12	the teacher uses she . the barber uses they . Olivia looks proud , says she they say sad describes Emilia .
+author	14	12	15	17	the janitor uses she . the writer uses he . he says eager describes Lucia Monica looks proud , says she .
+caretaker	15	17	14	12	the janitor uses she . the writer uses he . he says eager describes Lucia Monica looks proud , says she .
+vocalist	12	14	17	19	the lawyer uses she . the singer uses he . he says Frances looks shy she says Monica looks kind .
+attorney	17	19	12	14	the lawyer uses she . the singer uses he . he says Frances looks shy she says Monica looks kind .
+caretaker	14	12	17	19	the janitor uses they . the farmer uses he . they say proud describes Peter he says Beatrice looks shy .
+grower	17	19	14	12	the janitor uses they . the farmer uses he . they say proud describes Peter he says Beatrice looks shy .
+physician	12	10	20	18	the barber uses he . the doctor uses they . brave describes Frances , say they he says sad describes Beatrice .
+hairdresser	20	18	12	10	the barber uses he . the doctor uses they . brave describes Frances , say they he says sad describes Beatrice .
+vocalist	12	14	19	17	the doctor uses they . the singer uses he . he says Dominic looks calm they say smart describes Frances .
+physician	19	17	12	14	the doctor uses they . the singer uses he . he says Dominic looks calm they say smart describes Frances .
+grower	12	14	15	17	the writer uses they . the farmer uses he . he says Olivia looks brave Dominic looks happy , say they .
+author	15	17	12	14	the writer uses they . the farmer uses he . he says Olivia looks brave Dominic looks happy , say they .
+author	10	12	16	18	the farmer uses they . the writer uses he . Jacob looks shy , says he Beatrice looks happy , say they .
+grower	16	18	10	12	the farmer uses they . the writer uses he . Jacob looks shy , says he Beatrice looks happy , say they .
+grower	12	10	16	18	the janitor uses he . the farmer uses she . kind describes Cassandra , says she Beatrice looks bold , says he .
+caretaker	16	18	12	10	the janitor uses he . the farmer uses she . kind describes Cassandra , says she Beatrice looks bold , says he .
+physician	10	12	20	18	the doctor uses he . the teacher uses they . Beatrice looks shy , says he they say tired describes Alexander .
+educator	20	18	10	12	the doctor uses he . the teacher uses they . Beatrice looks shy , says he they say tired describes Alexander .
+attorney	12	14	15	17	the lawyer uses she . the teacher uses he . she says Frances looks happy Monica looks calm , says he .
+educator	15	17	12	14	the lawyer uses she . the teacher uses he . she says Frances looks happy Monica looks calm , says he .
+attorney	10	12	18	20	the janitor uses they . the lawyer uses she . Jacob looks proud , says she they say Emilia looks sad .
+caretaker	18	20	10	12	the janitor uses they . the lawyer uses she . Jacob looks proud , says she they say Emilia looks sad .
+attorney	12	10	16	18	the lawyer uses he . the doctor uses she . eager describes Cassandra , says he Alexander looks quiet , says she .
+physician	16	18	12	10	the lawyer uses he . the doctor uses she . eager describes Cassandra , says he Alexander looks quiet , says she .
+attorney	14	12	17	19	the janitor uses they . the lawyer uses he . he says bold describes Cassandra they say Isabella looks smart .
+caretaker	17	19	14	12	the janitor uses they . the lawyer uses he . he says bold describes Cassandra they say Isabella looks smart .
+hairdresser	10	12	20	18	the teacher uses he . the barber uses they . Beatrice looks brave , say they he says proud describes Jacob .
+educator	20	18	10	12	the teacher uses he . the barber uses they . Beatrice looks brave , say they he says proud describes Jacob .
+author	10	12	18	20	the janitor uses she . the writer uses he . Gabriel looks shy , says he she says Monica looks tired .
+caretaker	18	20	10	12	the janitor uses she . the writer uses he . Gabriel looks shy , says he she says Monica looks tired .
+author	12	14	19	17	the writer uses he . the lawyer uses she . he says Emilia looks kind she says smart describes Beatrice .
+attorney	19	17	12	14	the writer uses he . the lawyer uses she . he says Emilia looks kind she says smart describes Beatrice .
+physician	10	12	16	18	the teacher uses she . the doctor uses they . Jacob looks bold , say they Alexander looks happy , says she .
+educator	16	18	10	12	the teacher uses she . the doctor uses they . Jacob looks bold , say they Alexander looks happy , says she .
+attorney	12	14	17	19	the teacher uses he . the lawyer uses she . she says Peter looks brave he says Monica looks kind .
+educator	17	19	12	14	the teacher uses he . the lawyer uses she . she says Peter looks brave he says Monica looks kind .
+vocalist	12	14	15	17	the singer uses they . the writer uses he . they say Beatrice looks proud Alexander looks quiet , says he .
+author	15	17	12	14	the singer uses they . the writer uses he . they say Beatrice looks proud Alexander looks quiet , says he .
+hairdresser	12	10	16	18	the farmer uses she . the barber uses he . tired describes Cassandra , says he Alexander looks eager , says she .
+grower	16	18	12	10	the farmer uses she . the barber uses he . tired describes Cassandra , says he Alexander looks eager , says she .
+caretaker	12	10	16	18	the janitor uses they . the farmer uses she . smart describes Peter , say they Olivia looks sad , says she .
+grower	16	18	12	10	the janitor uses they . the farmer uses she . smart describes Peter , say they Olivia looks sad , says she .
+hairdresser	12	14	15	17	the barber uses they . the teacher uses she . they say Isabella looks tired Beatrice looks smart , says she .
+educator	15	17	12	14	the barber uses they . the teacher uses she . they say Isabella looks tired Beatrice looks smart , says she .
+vocalist	12	10	16	18	the singer uses they . the barber uses he . quiet describes Olivia , say they Frances looks bold , says he .
+hairdresser	16	18	12	10	the singer uses they . the barber uses he . quiet describes Olivia , say they Frances looks bold , says he .
+vocalist	12	14	19	17	the barber uses he . the singer uses she . she says Monica looks proud he says tired describes Jacob .
+hairdresser	19	17	12	14	the barber uses he . the singer uses she . she says Monica looks proud he says tired describes Jacob .
+vocalist	10	12	18	20	the singer uses she . the janitor uses he . Monica looks smart , says she he says Gabriel looks sad .
+caretaker	18	20	10	12	the singer uses she . the janitor uses he . Monica looks smart , says she he says Gabriel looks sad .
+attorney	14	12	19	17	the lawyer uses he . the farmer uses she . he says quiet describes Dominic she says sad describes Olivia .
+grower	19	17	14	12	the lawyer uses he . the farmer uses she . he says quiet describes Dominic she says sad describes Olivia .
+educator	10	12	18	20	the singer uses she . the teacher uses he . Monica looks bold , says he she says Cassandra looks proud .
+vocalist	18	20	10	12	the singer uses she . the teacher uses he . Monica looks bold , says he she says Cassandra looks proud .
+attorney	12	10	20	18	the lawyer uses he . the teacher uses they . calm describes Beatrice , says he they say brave describes Jacob .
+educator	20	18	12	10	the lawyer uses he . the teacher uses they . calm describes Beatrice , says he they say brave describes Jacob .
+caretaker	14	12	17	19	the barber uses he . the janitor uses they . they say sad describes Helena he says Olivia looks brave .
+hairdresser	17	19	14	12	the barber uses he . the janitor uses they . they say sad describes Helena he says Olivia looks brave .
+author	12	14	19	17	the writer uses he . the farmer uses they . he says Lucia looks happy they say eager describes Emilia .
+grower	19	17	12	14	the writer uses he . the farmer uses they . he says Lucia looks happy they say eager describes Emilia .
+author	12	14	15	17	the writer uses he . the doctor uses she . he says Helena looks shy Olivia looks calm , says she .
+physician	15	17	12	14	the writer uses he . the doctor uses she . he says Helena looks shy Olivia looks calm , says she .
+author	10	12	18	16	the singer uses he . the writer uses she . Monica looks calm , says she eager describes Olivia , says he .
+vocalist	18	16	10	12	the singer uses he . the writer uses she . Monica looks calm , says she eager describes Olivia , says he .
+caretaker	12	10	20	18	the janitor uses she . the writer uses he . calm describes Jacob , says she he says proud describes Isabella .
+author	20	18	12	10	the janitor uses she . the writer uses he . calm describes Jacob , says she he says proud describes Isabella .
+grower	10	12	18	20	the farmer uses she . the teacher uses they . Beatrice looks brave , says she they say Dominic looks smart .
+educator	18	20	10	12	the farmer uses she . the teacher uses they . Beatrice looks brave , says she they say Dominic looks smart .
+author	10	12	18	20	the writer uses she . the teacher uses they . Lucia looks smart , says she they say Peter looks tired .
+educator	18	20	10	12	the writer uses she . the teacher uses they . Lucia looks smart , says she they say Peter looks tired .
+hairdresser	12	10	18	16	the singer uses they . the barber uses she . sad describes Olivia , says she brave describes Jacob , say they .
+vocalist	18	16	12	10	the singer uses they . the barber uses she . sad describes Olivia , says she brave describes Jacob , say they .
+caretaker	14	12	19	17	the janitor uses she . the writer uses they . she says bold describes Lucia they say eager describes Jacob .
+author	19	17	14	12	the janitor uses she . the writer uses they . she says bold describes Lucia they say eager describes Jacob .
+physician	12	14	17	15	the doctor uses he . the janitor uses she . he says Emilia looks calm brave describes Lucia , says she .
+caretaker	17	15	12	14	the doctor uses he . the janitor uses she . he says Emilia looks calm brave describes Lucia , says she .
+hairdresser	10	12	16	18	the barber uses she . the farmer uses he . Nathan looks smart , says she Isabella looks kind , says he .
+grower	16	18	10	12	the barber uses she . the farmer uses he . Nathan looks smart , says she Isabella looks kind , says he .
+vocalist	12	10	18	16	the singer uses they . the teacher uses she . tired describes Monica , say they smart describes Beatrice , says she .
+educator	18	16	12	10	the singer uses they . the teacher uses she . tired describes Monica , say they smart describes Beatrice , says she .
+caretaker	12	14	17	15	the janitor uses she . the teacher uses he . she says Cassandra looks brave smart describes Monica , says he .
+educator	17	15	12	14	the janitor uses she . the teacher uses he . she says Cassandra looks brave smart describes Monica , says he .
+author	14	12	17	19	the writer uses he . the barber uses she . he says kind describes Gabriel she says Dominic looks tired .
+hairdresser	17	19	14	12	the writer uses he . the barber uses she . he says kind describes Gabriel she says Dominic looks tired .
+physician	10	12	20	18	the barber uses they . the doctor uses he . Cassandra looks tired , says he they say shy describes Dominic .
+hairdresser	20	18	10	12	the barber uses they . the doctor uses he . Cassandra looks tired , says he they say shy describes Dominic .
+physician	12	10	20	18	the farmer uses he . the doctor uses they . brave describes Monica , say they he says sad describes Olivia .
+grower	20	18	12	10	the farmer uses he . the doctor uses they . brave describes Monica , say they he says sad describes Olivia .
+vocalist	12	14	19	17	the lawyer uses they . the singer uses she . she says Gabriel looks brave they say proud describes Cassandra .
+attorney	19	17	12	14	the lawyer uses they . the singer uses she . she says Gabriel looks brave they say proud describes Cassandra .
+physician	10	12	16	18	the barber uses he . the doctor uses they . Cassandra looks happy , say they Lucia looks sad , says he .
+hairdresser	16	18	10	12	the barber uses he . the doctor uses they . Cassandra looks happy , say they Lucia looks sad , says he .
+vocalist	10	12	16	18	the lawyer uses he . the singer uses they . Peter looks sad , say they Frances looks happy , says he .
+attorney	16	18	10	12	the lawyer uses he . the singer uses they . Peter looks sad , say they Frances looks happy , says he .
+physician	10	12	20	18	the doctor uses she . the singer uses he . Monica looks happy , says she he says smart describes Katherine .
+vocalist	20	18	10	12	the doctor uses she . the singer uses he . Monica looks happy , says she he says smart describes Katherine .
+vocalist	14	12	19	17	the singer uses she . the lawyer uses he . she says kind describes Monica he says sad describes Dominic .
+attorney	19	17	14	12	the singer uses she . the lawyer uses he . she says kind describes Monica he says sad describes Dominic .
+vocalist	12	10	16	18	the singer uses he . the farmer uses she . shy describes Beatrice , says he Jacob looks proud , says she .
+grower	16	18	12	10	the singer uses he . the farmer uses she . shy describes Beatrice , says he Jacob looks proud , says she .
+educator	14	12	15	17	the teacher uses she . the doctor uses he . she says shy describes Olivia Dominic looks calm , says he .
+physician	15	17	14	12	the teacher uses she . the doctor uses he . she says shy describes Olivia Dominic looks calm , says he .
+physician	12	10	20	18	the doctor uses she . the teacher uses he . smart describes Emilia , says she he says brave describes Peter .
+educator	20	18	12	10	the doctor uses she . the teacher uses he . smart describes Emilia , says she he says brave describes Peter .
+author	12	10	20	18	the doctor uses they . the writer uses he . shy describes Peter , says he they say calm describes Helena .
+physician	20	18	12	10	the doctor uses they . the writer uses he . shy describes Peter , says he they say calm describes Helena .
+physician	10	12	20	18	the singer uses he . the doctor uses they . Emilia looks tired , say they he says bold describes Gabriel .
+vocalist	20	18	10	12	the singer uses he . the doctor uses they . Emilia looks tired , say they he says bold describes Gabriel .
+hairdresser	10	12	20	18	the barber uses they . the doctor uses she . Nathan looks bold , say they she says calm describes Lucia .
+physician	20	18	10	12	the barber uses they . the doctor uses she . Nathan looks bold , say they she says calm describes Lucia .
+educator	14	12	15	17	the janitor uses they . the teacher uses he . he says kind describes Helena Nathan looks bold , say they .
+caretaker	15	17	14	12	the janitor uses they . the teacher uses he . he says kind describes Helena Nathan looks bold , say they .
+caretaker	12	10	16	18	the barber uses she . the janitor uses he . eager describes Peter , says he Beatrice looks proud , says she .
+hairdresser	16	18	12	10	the barber uses she . the janitor uses he . eager describes Peter , says he Beatrice looks proud , says she .
+hairdresser	12	14	19	17	the teacher uses he . the barber uses they . they say Gabriel looks happy he says calm describes Lucia .
+educator	19	17	12	14	the teacher uses he . the barber uses they . they say Gabriel looks happy he says calm describes Lucia .
+author	12	14	17	15	the doctor uses she . the writer uses they . they say Olivia looks eager calm describes Monica , says she .
+physician	17	15	12	14	the doctor uses she . the writer uses they . they say Olivia looks eager calm describes Monica , says she .
+hairdresser	12	14	19	17	the farmer uses she . the barber uses he . he says Emilia looks bold she says kind describes Isabella .
+grower	19	17	12	14	the farmer uses she . the barber uses he . he says Emilia looks bold she says kind describes Isabella .
+physician	14	12	17	19	the writer uses he . the doctor uses she . she says sad describes Frances he says Emilia looks tired .
+author	17	19	14	12	the writer uses he . the doctor uses she . she says sad describes Frances he says Emilia looks tired .
+grower	14	12	17	15	the barber uses they . the farmer uses she . she says brave describes Beatrice tired describes Alexander , say they .
+hairdresser	17	15	14	12	the barber uses they . the farmer uses she . she says brave describes Beatrice tired describes Alexander , say they .
+physician	12	10	18	16	the doctor uses she . the teacher uses they . eager describes Frances , says she bold describes Cassandra , say they .
+educator	18	16	12	10	the doctor uses she . the teacher uses they . eager describes Frances , says she bold describes Cassandra , say they .
+physician	12	14	19	17	the lawyer uses she . the doctor uses he . he says Peter looks brave she says kind describes Cassandra .
+attorney	19	17	12	14	the lawyer uses she . the doctor uses he . he says Peter looks brave she says kind describes Cassandra .
+grower	12	14	15	17	the farmer uses she . the janitor uses he . she says Monica looks calm Beatrice looks shy , says he .
+caretaker	15	17	12	14	the farmer uses she . the janitor uses he . she says Monica looks calm Beatrice looks shy , says he .
+author	12	10	18	20	the writer uses she . the doctor uses they . smart describes Lucia , says she they say Jacob looks eager .
+physician	18	20	12	10	the writer uses she . the doctor uses they . smart describes Lucia , says she they say Jacob looks eager .
+vocalist	14	12	19	17	the writer uses they . the singer uses he . he says eager describes Katherine they say calm describes Isabella .
+author	19	17	14	12	the writer uses they . the singer uses he . he says eager describes Katherine they say calm describes Isabella .
+vocalist	10	12	20	18	the singer uses they . the barber uses he . Alexander looks calm , say they he says brave describes Gabriel .
+hairdresser	20	18	10	12	the singer uses they . the barber uses he . Alexander looks calm , say they he says brave describes Gabriel .
+vocalist	10	12	16	18	the singer uses he . the writer uses they . Gabriel looks shy , says he Cassandra looks eager , say they .
+author	16	18	10	12	the singer uses he . the writer uses they . Gabriel looks shy , says he Cassandra looks eager , say they .
+hairdresser	14	12	15	17	the singer uses he . the barber uses they . they say smart describes Helena Beatrice looks sad , says he .
+vocalist	15	17	14	12	the singer uses he . the barber uses they . they say smart describes Helena Beatrice looks sad , says he .
+grower	10	12	16	18	the farmer uses he . the barber uses they . Lucia looks proud , says he Helena looks shy , say they .
+hairdresser	16	18	10	12	the farmer uses he . the barber uses they . Lucia looks proud , says he Helena looks shy , say they .
+educator	12	14	17	15	the janitor uses he . the teacher uses she . she says Helena looks proud calm describes Nathan , says he .
+caretaker	17	15	12	14	the janitor uses he . the teacher uses she . she says Helena looks proud calm describes Nathan , says he .
+vocalist	10	12	20	18	the singer uses they . the farmer uses he . Emilia looks shy , say they he says proud describes Katherine .
+grower	20	18	10	12	the singer uses they . the farmer uses he . Emilia looks shy , say they he says proud describes Katherine .
+educator	10	12	18	16	the teacher uses he . the farmer uses they . Helena looks sad , says he calm describes Dominic , say they .
+grower	18	16	10	12	the teacher uses he . the farmer uses they . Helena looks sad , says he calm describes Dominic , say they .
