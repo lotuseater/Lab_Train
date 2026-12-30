@@ -1,0 +1,80 @@
+{
+  "schema": "w72-refresh-v1",
+  "seed": 1230,
+  "train_sources": {
+    "w72": 20000,
+    "union_logic": 4610,
+    "long_count": 4608,
+    "glue_bridge": 72
+  },
+  "subject_counts": {
+    "logic": 11301,
+    "ahead": 6691,
+    "counts": 11298
+  },
+  "source_sha256": {
+    "reasoning-formal-curve-20261225/w72/train.jsonl.gz": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
+    "reasoning-formal-curve-20261225/w72-tollens-combined-path/data/train.jsonl.gz": "302fce9a7f44215ce5710e73fe9434937f053c47305ba3817ede50629afa93bc",
+    "reasoning-formal-curve-20261225/w72-long-count-supplement/data/train.jsonl.gz": "cf22fadd7a006ffc420f6fe3559a7a2619241e4492bd99790dd4095dea900b4f",
+    "reasoning-glue-bridge-20261230/native/train.jsonl": "2409d8370730ff2b983c11eec992ec8e426294779391955cfe9338046c085af3",
+    "reasoning-formal-curve-20261225/w72/dev.jsonl.gz": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84",
+    "reasoning-formal-curve-20261225/w72/long.jsonl.gz": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85",
+    "reasoning-formal-curve-20261225/w72/words.jsonl.gz": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280",
+    "reasoning-formal-curve-20261225/w72/digits.jsonl.gz": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd",
+    "reasoning-formal-curve-20261225/w72/held_all.jsonl.gz": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8",
+    "reasoning-formal-curve-20261225/w72/other.jsonl.gz": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2",
+    "reasoning-formal-curve-20261225/w72-tollens-combined-path/data/held_tollens.jsonl.gz": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2",
+    "reasoning-formal-curve-20261225/w72-tollens-combined-path/data/held_tollens_path.jsonl.gz": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a",
+    "reasoning-formal-curve-20261225/w72-long-count-supplement/data/held.jsonl.gz": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4"
+  },
+  "source_exclusion_group_ids": {
+    "union_logic": [],
+    "long_count": [],
+    "glue_bridge": []
+  },
+  "train_record_digest": "df1b34e61173bd81fb9e75f976aefcd9b89f8c86cbffe91504e38073e04f4a4d",
+  "splits": {
+    "train": {
+      "rows": 29290,
+      "sha256": "b81b3009d821f102a33b2e2e836a2564e62f4f90009836c7e22b39c99ffc196b"
+    },
+    "dev": {
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+    },
+    "long": {
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    "words": {
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+    },
+    "digits": {
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+    },
+    "held_all": {
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+    },
+    "other": {
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+    },
+    "held_tollens": {
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2"
+    },
+    "held_tollens_path": {
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "held_longcount": {
+      "rows": 1152,
+      "sha256": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4"
+    }
+  },
+  "logic_targets": "exact",
+  "provenance": "Original W72 plus group-stratified #368 and all #370, #395 native train only; no text replay or #395 public dev. Held files copied byte-for-byte. Exact normalized ordered formal and normalized prompt overlap check; not a proof of graph isomorphism or blind transfer."
+}
