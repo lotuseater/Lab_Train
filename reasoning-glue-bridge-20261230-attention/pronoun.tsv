@@ -1,0 +1,512 @@
+Ava	12	10	16	14	Ava uses he . Zoe uses they . he says kind describes Beatrice . sad describes Dominic , say they .
+Zoe	16	14	12	10	Ava uses he . Zoe uses they . he says kind describes Beatrice . sad describes Dominic , say they .
+Roy	8	10	17	15	Roy uses he . Ava uses they . Nathan looks smart , says he and tired describes Olivia , say they .
+Ava	17	15	8	10	Roy uses he . Ava uses they . Nathan looks smart , says he and tired describes Olivia , say they .
+Mia	8	10	15	17	Mia uses they . Roy uses she . Emilia looks quiet , say they . Peter looks proud , says she .
+Roy	15	17	8	10	Mia uses they . Roy uses she . Emilia looks quiet , say they . Peter looks proud , says she .
+Mia	10	12	14	16	Roy uses he . Mia uses they . they say Gabriel looks quiet ; Olivia looks sad , says he .
+Roy	14	16	10	12	Roy uses he . Mia uses they . they say Gabriel looks quiet ; Olivia looks sad , says he .
+Roy	10	12	18	16	Roy uses he . Gil uses they . he says Alexander looks shy ; they say calm describes Monica .
+Gil	18	16	10	12	Roy uses he . Gil uses they . he says Alexander looks shy ; they say calm describes Monica .
+Jan	10	12	18	16	Jan uses they . Roy uses he . they say Alexander looks smart and he says sad describes Nathan .
+Roy	18	16	10	12	Jan uses they . Roy uses he . they say Alexander looks smart and he says sad describes Nathan .
+Roy	10	8	17	19	Roy uses they . Zoe uses he . brave describes Cassandra , say they . he says Gabriel looks bold .
+Zoe	17	19	10	8	Roy uses they . Zoe uses he . brave describes Cassandra , say they . he says Gabriel looks bold .
+Jan	10	12	14	16	Ava uses he . Jan uses she . she says Alexander looks bold . Monica looks kind , says he .
+Ava	14	16	10	12	Ava uses he . Jan uses she . she says Alexander looks bold . Monica looks kind , says he .
+Zoe	12	10	16	18	Ava uses they . Zoe uses he . he says eager describes Monica ; they say Beatrice looks tired .
+Ava	16	18	12	10	Ava uses they . Zoe uses he . he says eager describes Monica ; they say Beatrice looks tired .
+Ava	12	10	16	18	Gil uses he . Ava uses she . she says brave describes Jacob and he says Katherine looks smart .
+Gil	16	18	12	10	Gil uses he . Ava uses she . she says brave describes Jacob and he says Katherine looks smart .
+Mia	12	10	14	16	Jan uses they . Mia uses she . she says tired describes Helena . Katherine looks happy , say they .
+Jan	14	16	12	10	Jan uses they . Mia uses she . she says tired describes Helena . Katherine looks happy , say they .
+Mia	8	10	15	17	Mia uses she . Roy uses he . Helena looks calm , says she . Isabella looks smart , says he .
+Roy	15	17	8	10	Mia uses she . Roy uses he . Helena looks calm , says she . Isabella looks smart , says he .
+Jan	10	8	17	15	Mia uses they . Jan uses she . smart describes Alexander , says she . happy describes Nathan , say they .
+Mia	17	15	10	8	Mia uses they . Jan uses she . smart describes Alexander , says she . happy describes Nathan , say they .
+Mia	8	10	17	19	Jan uses she . Mia uses they . Gabriel looks shy , say they ; she says Helena looks smart .
+Jan	17	19	8	10	Jan uses she . Mia uses they . Gabriel looks shy , say they ; she says Helena looks smart .
+Zoe	10	8	17	15	Ava uses he . Zoe uses they . tired describes Monica , say they ; quiet describes Dominic , says he .
+Ava	17	15	10	8	Ava uses he . Zoe uses they . tired describes Monica , say they ; quiet describes Dominic , says he .
+Roy	10	8	15	17	Roy uses they . Gil uses he . brave describes Helena , say they . Beatrice looks tired , says he .
+Gil	15	17	10	8	Roy uses they . Gil uses he . brave describes Helena , say they . Beatrice looks tired , says he .
+Jan	8	10	17	15	Jan uses he . Ava uses she . Cassandra looks sad , says he . proud describes Beatrice , says she .
+Ava	17	15	8	10	Jan uses he . Ava uses she . Cassandra looks sad , says he . proud describes Beatrice , says she .
+Mia	10	12	14	16	Zoe uses she . Mia uses they . they say Lucia looks sad and Katherine looks tired , says she .
+Zoe	14	16	10	12	Zoe uses she . Mia uses they . they say Lucia looks sad and Katherine looks tired , says she .
+Ava	8	10	15	17	Ava uses they . Gil uses she . Lucia looks eager , say they . Dominic looks tired , says she .
+Gil	15	17	8	10	Ava uses they . Gil uses she . Lucia looks eager , say they . Dominic looks tired , says she .
+Roy	12	10	16	14	Roy uses they . Gil uses she . they say smart describes Peter ; kind describes Jacob , says she .
+Gil	16	14	12	10	Roy uses they . Gil uses she . they say smart describes Peter ; kind describes Jacob , says she .
+Zoe	12	10	16	14	Zoe uses she . Roy uses they . she says kind describes Helena ; bold describes Alexander , say they .
+Roy	16	14	12	10	Zoe uses she . Roy uses they . she says kind describes Helena ; bold describes Alexander , say they .
+Mia	10	12	18	16	Mia uses she . Ava uses he . she says Isabella looks smart . he says sad describes Peter .
+Ava	18	16	10	12	Mia uses she . Ava uses he . she says Isabella looks smart . he says sad describes Peter .
+Zoe	8	10	19	17	Roy uses she . Zoe uses they . Katherine looks brave , say they . she says eager describes Beatrice .
+Roy	19	17	8	10	Roy uses she . Zoe uses they . Katherine looks brave , say they . she says eager describes Beatrice .
+Roy	10	12	16	14	Roy uses she . Ava uses he . she says Alexander looks quiet . bold describes Olivia , says he .
+Ava	16	14	10	12	Roy uses she . Ava uses he . she says Alexander looks quiet . bold describes Olivia , says he .
+Gil	12	10	16	18	Gil uses he . Jan uses she . he says brave describes Gabriel . she says Beatrice looks quiet .
+Jan	16	18	12	10	Gil uses he . Jan uses she . he says brave describes Gabriel . she says Beatrice looks quiet .
+Roy	8	10	17	19	Zoe uses she . Roy uses they . Jacob looks shy , say they . she says Lucia looks brave .
+Zoe	17	19	8	10	Zoe uses she . Roy uses they . Jacob looks shy , say they . she says Lucia looks brave .
+Jan	8	10	17	19	Ava uses he . Jan uses she . Nathan looks tired , says she . he says Peter looks sad .
+Ava	17	19	8	10	Ava uses he . Jan uses she . Nathan looks tired , says she . he says Peter looks sad .
+Roy	10	8	15	17	Roy uses she . Jan uses they . shy describes Frances , says she and Lucia looks proud , say they .
+Jan	15	17	10	8	Roy uses she . Jan uses they . shy describes Frances , says she and Lucia looks proud , say they .
+Zoe	12	10	16	14	Roy uses he . Zoe uses they . they say bold describes Peter . kind describes Alexander , says he .
+Roy	16	14	12	10	Roy uses he . Zoe uses they . they say bold describes Peter . kind describes Alexander , says he .
+Gil	10	8	17	19	Zoe uses he . Gil uses she . quiet describes Olivia , says she ; he says Isabella looks kind .
+Zoe	17	19	10	8	Zoe uses he . Gil uses she . quiet describes Olivia , says she ; he says Isabella looks kind .
+Jan	10	12	16	18	Jan uses she . Mia uses he . she says Frances looks happy . he says Beatrice looks proud .
+Mia	16	18	10	12	Jan uses she . Mia uses he . she says Frances looks happy . he says Beatrice looks proud .
+Gil	8	10	19	17	Gil uses he . Mia uses she . Katherine looks brave , says he . she says bold describes Nathan .
+Mia	19	17	8	10	Gil uses he . Mia uses she . Katherine looks brave , says he . she says bold describes Nathan .
+Zoe	10	12	16	18	Zoe uses they . Jan uses he . they say Jacob looks shy and he says Olivia looks proud .
+Jan	16	18	10	12	Zoe uses they . Jan uses he . they say Jacob looks shy and he says Olivia looks proud .
+Gil	8	10	15	17	Roy uses they . Gil uses she . Helena looks brave , says she ; Katherine looks smart , say they .
+Roy	15	17	8	10	Roy uses they . Gil uses she . Helena looks brave , says she ; Katherine looks smart , say they .
+Jan	10	8	15	17	Ava uses she . Jan uses they . quiet describes Isabella , say they and Helena looks calm , says she .
+Ava	15	17	10	8	Ava uses she . Jan uses they . quiet describes Isabella , say they and Helena looks calm , says she .
+Mia	12	10	16	18	Roy uses he . Mia uses she . she says smart describes Helena ; he says Jacob looks sad .
+Roy	16	18	12	10	Roy uses he . Mia uses she . she says smart describes Helena ; he says Jacob looks sad .
+Roy	8	10	15	17	Zoe uses he . Roy uses they . Jacob looks tired , say they . Peter looks happy , says he .
+Zoe	15	17	8	10	Zoe uses he . Roy uses they . Jacob looks tired , say they . Peter looks happy , says he .
+Gil	12	10	18	16	Gil uses she . Ava uses he . she says calm describes Dominic ; he says smart describes Monica .
+Ava	18	16	12	10	Gil uses she . Ava uses he . she says calm describes Dominic ; he says smart describes Monica .
+Gil	10	12	16	14	Mia uses he . Gil uses she . she says Olivia looks bold . quiet describes Nathan , says he .
+Mia	16	14	10	12	Mia uses he . Gil uses she . she says Olivia looks bold . quiet describes Nathan , says he .
+Mia	10	8	17	15	Mia uses they . Jan uses he . tired describes Nathan , say they ; sad describes Dominic , says he .
+Jan	17	15	10	8	Mia uses they . Jan uses he . tired describes Nathan , say they ; sad describes Dominic , says he .
+Mia	12	10	14	16	Mia uses they . Roy uses he . they say smart describes Gabriel . Beatrice looks happy , says he .
+Roy	14	16	12	10	Mia uses they . Roy uses he . they say smart describes Gabriel . Beatrice looks happy , says he .
+Gil	8	10	17	15	Gil uses he . Ava uses she . Gabriel looks happy , says he . calm describes Isabella , says she .
+Ava	17	15	8	10	Gil uses he . Ava uses she . Gabriel looks happy , says he . calm describes Isabella , says she .
+Jan	10	8	19	17	Mia uses she . Jan uses he . shy describes Cassandra , says he ; she says proud describes Peter .
+Mia	19	17	10	8	Mia uses she . Jan uses he . shy describes Cassandra , says he ; she says proud describes Peter .
+Roy	12	10	18	16	Roy uses she . Zoe uses they . she says eager describes Lucia . they say sad describes Nathan .
+Zoe	18	16	12	10	Roy uses she . Zoe uses they . she says eager describes Lucia . they say sad describes Nathan .
+Ava	10	8	17	19	Roy uses they . Ava uses he . sad describes Frances , says he ; they say Gabriel looks kind .
+Roy	17	19	10	8	Roy uses they . Ava uses he . sad describes Frances , says he ; they say Gabriel looks kind .
+Mia	12	10	14	16	Mia uses he . Ava uses they . he says calm describes Peter . Katherine looks tired , say they .
+Ava	14	16	12	10	Mia uses he . Ava uses they . he says calm describes Peter . Katherine looks tired , say they .
+Jan	8	10	15	17	Gil uses they . Jan uses she . Alexander looks eager , says she ; Emilia looks brave , say they .
+Gil	15	17	8	10	Gil uses they . Jan uses she . Alexander looks eager , says she ; Emilia looks brave , say they .
+Ava	8	10	15	17	Ava uses they . Gil uses she . Isabella looks kind , say they . Peter looks eager , says she .
+Gil	15	17	8	10	Ava uses they . Gil uses she . Isabella looks kind , say they . Peter looks eager , says she .
+Ava	12	10	16	14	Gil uses he . Ava uses they . they say smart describes Katherine and quiet describes Olivia , says he .
+Gil	16	14	12	10	Gil uses he . Ava uses they . they say smart describes Katherine and quiet describes Olivia , says he .
+Roy	10	12	14	16	Roy uses he . Zoe uses they . he says Nathan looks happy and Monica looks kind , say they .
+Zoe	14	16	10	12	Roy uses he . Zoe uses they . he says Nathan looks happy and Monica looks kind , say they .
+Gil	10	12	18	16	Gil uses she . Jan uses he . she says Monica looks tired and he says smart describes Peter .
+Jan	18	16	10	12	Gil uses she . Jan uses he . she says Monica looks tired and he says smart describes Peter .
+Roy	8	10	15	17	Roy uses he . Jan uses she . Frances looks shy , says he . Lucia looks kind , says she .
+Jan	15	17	8	10	Roy uses he . Jan uses she . Frances looks shy , says he . Lucia looks kind , says she .
+Roy	10	12	18	16	Gil uses he . Roy uses she . she says Frances looks happy and he says proud describes Monica .
+Gil	18	16	10	12	Gil uses he . Roy uses she . she says Frances looks happy and he says proud describes Monica .
+Zoe	10	8	17	15	Zoe uses she . Gil uses they . sad describes Emilia , says she ; kind describes Isabella , say they .
+Gil	17	15	10	8	Zoe uses she . Gil uses they . sad describes Emilia , says she ; kind describes Isabella , say they .
+Jan	10	8	17	15	Mia uses they . Jan uses she . proud describes Isabella , says she . smart describes Jacob , say they .
+Mia	17	15	10	8	Mia uses they . Jan uses she . proud describes Isabella , says she . smart describes Jacob , say they .
+Gil	8	10	19	17	Gil uses she . Jan uses he . Emilia looks bold , says she . he says proud describes Olivia .
+Jan	19	17	8	10	Gil uses she . Jan uses he . Emilia looks bold , says she . he says proud describes Olivia .
+Roy	10	8	17	15	Roy uses he . Zoe uses she . smart describes Katherine , says he and proud describes Gabriel , says she .
+Zoe	17	15	10	8	Roy uses he . Zoe uses she . smart describes Katherine , says he and proud describes Gabriel , says she .
+Gil	12	10	16	18	Gil uses she . Mia uses they . she says sad describes Nathan ; they say Frances looks quiet .
+Mia	16	18	12	10	Gil uses she . Mia uses they . she says sad describes Nathan ; they say Frances looks quiet .
+Gil	10	12	18	16	Gil uses she . Ava uses they . she says Gabriel looks quiet and they say eager describes Emilia .
+Ava	18	16	10	12	Gil uses she . Ava uses they . she says Gabriel looks quiet and they say eager describes Emilia .
+Gil	10	12	14	16	Gil uses they . Ava uses she . they say Nathan looks smart . Gabriel looks quiet , says she .
+Ava	14	16	10	12	Gil uses they . Ava uses she . they say Nathan looks smart . Gabriel looks quiet , says she .
+Zoe	10	12	14	16	Zoe uses she . Roy uses he . she says Alexander looks quiet and Lucia looks calm , says he .
+Roy	14	16	10	12	Zoe uses she . Roy uses he . she says Alexander looks quiet and Lucia looks calm , says he .
+Jan	10	8	19	17	Jan uses they . Mia uses he . eager describes Alexander , say they ; he says sad describes Cassandra .
+Mia	19	17	10	8	Jan uses they . Mia uses he . eager describes Alexander , say they ; he says sad describes Cassandra .
+Ava	10	12	18	16	Ava uses he . Gil uses they . he says Olivia looks calm and they say sad describes Emilia .
+Gil	18	16	10	12	Ava uses he . Gil uses they . he says Olivia looks calm and they say sad describes Emilia .
+Mia	8	10	19	17	Gil uses he . Mia uses she . Monica looks quiet , says she and he says calm describes Cassandra .
+Gil	19	17	8	10	Gil uses he . Mia uses she . Monica looks quiet , says she and he says calm describes Cassandra .
+Zoe	12	10	18	16	Jan uses they . Zoe uses she . she says bold describes Monica . they say proud describes Emilia .
+Jan	18	16	12	10	Jan uses they . Zoe uses she . she says bold describes Monica . they say proud describes Emilia .
+Ava	10	8	19	17	Ava uses they . Mia uses he . bold describes Emilia , say they and he says sad describes Lucia .
+Mia	19	17	10	8	Ava uses they . Mia uses he . bold describes Emilia , say they and he says sad describes Lucia .
+Ava	10	12	14	16	Mia uses he . Ava uses they . they say Alexander looks calm and Nathan looks kind , says he .
+Mia	14	16	10	12	Mia uses he . Ava uses they . they say Alexander looks calm and Nathan looks kind , says he .
+Jan	12	10	16	14	Gil uses she . Jan uses he . he says smart describes Lucia and proud describes Alexander , says she .
+Gil	16	14	12	10	Gil uses she . Jan uses he . he says smart describes Lucia and proud describes Alexander , says she .
+Zoe	8	10	17	15	Zoe uses he . Ava uses she . Frances looks calm , says he and sad describes Beatrice , says she .
+Ava	17	15	8	10	Zoe uses he . Ava uses she . Frances looks calm , says he and sad describes Beatrice , says she .
+Roy	8	10	15	17	Roy uses she . Mia uses they . Monica looks quiet , says she ; Isabella looks bold , say they .
+Mia	15	17	8	10	Roy uses she . Mia uses they . Monica looks quiet , says she ; Isabella looks bold , say they .
+Jan	10	8	19	17	Jan uses he . Mia uses she . quiet describes Alexander , says he and she says shy describes Peter .
+Mia	19	17	10	8	Jan uses he . Mia uses she . quiet describes Alexander , says he and she says shy describes Peter .
+Zoe	8	10	17	19	Zoe uses he . Mia uses she . Cassandra looks eager , says he ; she says Nathan looks brave .
+Mia	17	19	8	10	Zoe uses he . Mia uses she . Cassandra looks eager , says he ; she says Nathan looks brave .
+Jan	12	10	18	16	Jan uses she . Gil uses he . she says bold describes Beatrice ; he says calm describes Jacob .
+Gil	18	16	12	10	Jan uses she . Gil uses he . she says bold describes Beatrice ; he says calm describes Jacob .
+Ava	10	12	14	16	Mia uses they . Ava uses she . she says Nathan looks sad ; Monica looks tired , say they .
+Mia	14	16	10	12	Mia uses they . Ava uses she . she says Nathan looks sad ; Monica looks tired , say they .
+Jan	12	10	16	18	Mia uses she . Jan uses they . they say smart describes Olivia . she says Gabriel looks tired .
+Mia	16	18	12	10	Mia uses she . Jan uses they . they say smart describes Olivia . she says Gabriel looks tired .
+Mia	10	8	19	17	Mia uses he . Ava uses she . quiet describes Dominic , says he ; she says brave describes Olivia .
+Ava	19	17	10	8	Mia uses he . Ava uses she . quiet describes Dominic , says he ; she says brave describes Olivia .
+Mia	10	12	14	16	Mia uses she . Gil uses he . she says Alexander looks sad and Beatrice looks proud , says he .
+Gil	14	16	10	12	Mia uses she . Gil uses he . she says Alexander looks sad and Beatrice looks proud , says he .
+Gil	8	10	15	17	Gil uses he . Ava uses they . Frances looks shy , says he and Dominic looks tired , say they .
+Ava	15	17	8	10	Gil uses he . Ava uses they . Frances looks shy , says he and Dominic looks tired , say they .
+Roy	10	12	14	16	Roy uses he . Jan uses they . he says Lucia looks calm and Peter looks kind , say they .
+Jan	14	16	10	12	Roy uses he . Jan uses they . he says Lucia looks calm and Peter looks kind , say they .
+Ava	10	12	14	16	Ava uses they . Zoe uses he . they say Isabella looks bold and Lucia looks happy , says he .
+Zoe	14	16	10	12	Ava uses they . Zoe uses he . they say Isabella looks bold and Lucia looks happy , says he .
+Zoe	10	8	17	19	Zoe uses she . Jan uses he . calm describes Helena , says she ; he says Alexander looks tired .
+Jan	17	19	10	8	Zoe uses she . Jan uses he . calm describes Helena , says she ; he says Alexander looks tired .
+Zoe	10	8	19	17	Gil uses they . Zoe uses she . brave describes Cassandra , says she . they say bold describes Isabella .
+Gil	19	17	10	8	Gil uses they . Zoe uses she . brave describes Cassandra , says she . they say bold describes Isabella .
+Gil	8	10	15	17	Gil uses she . Ava uses they . Isabella looks happy , says she ; Alexander looks tired , say they .
+Ava	15	17	8	10	Gil uses she . Ava uses they . Isabella looks happy , says she ; Alexander looks tired , say they .
+Zoe	10	12	18	16	Zoe uses she . Gil uses he . she says Frances looks quiet ; he says bold describes Helena .
+Gil	18	16	10	12	Zoe uses she . Gil uses he . she says Frances looks quiet ; he says bold describes Helena .
+Roy	10	8	19	17	Gil uses they . Roy uses she . smart describes Olivia , says she . they say tired describes Monica .
+Gil	19	17	10	8	Gil uses they . Roy uses she . smart describes Olivia , says she . they say tired describes Monica .
+Jan	8	10	17	15	Jan uses he . Gil uses she . Lucia looks happy , says he . calm describes Katherine , says she .
+Gil	17	15	8	10	Jan uses he . Gil uses she . Lucia looks happy , says he . calm describes Katherine , says she .
+Roy	10	12	14	16	Roy uses she . Jan uses he . she says Monica looks sad . Emilia looks kind , says he .
+Jan	14	16	10	12	Roy uses she . Jan uses he . she says Monica looks sad . Emilia looks kind , says he .
+Jan	10	8	17	19	Jan uses she . Mia uses they . bold describes Peter , says she and they say Beatrice looks eager .
+Mia	17	19	10	8	Jan uses she . Mia uses they . bold describes Peter , says she and they say Beatrice looks eager .
+Mia	10	8	15	17	Mia uses she . Jan uses he . tired describes Peter , says she and Cassandra looks calm , says he .
+Jan	15	17	10	8	Mia uses she . Jan uses he . tired describes Peter , says she and Cassandra looks calm , says he .
+Gil	12	10	16	18	Roy uses he . Gil uses she . she says bold describes Olivia and he says Helena looks smart .
+Roy	16	18	12	10	Roy uses he . Gil uses she . she says bold describes Olivia and he says Helena looks smart .
+Gil	8	10	15	17	Gil uses she . Ava uses they . Jacob looks sad , says she ; Gabriel looks tired , say they .
+Ava	15	17	8	10	Gil uses she . Ava uses they . Jacob looks sad , says she ; Gabriel looks tired , say they .
+Jan	10	8	15	17	Mia uses they . Jan uses she . smart describes Monica , says she ; Nathan looks sad , say they .
+Mia	15	17	10	8	Mia uses they . Jan uses she . smart describes Monica , says she ; Nathan looks sad , say they .
+Roy	8	10	17	15	Roy uses she . Gil uses he . Beatrice looks happy , says she ; brave describes Emilia , says he .
+Gil	17	15	8	10	Roy uses she . Gil uses he . Beatrice looks happy , says she ; brave describes Emilia , says he .
+Zoe	10	12	18	16	Zoe uses they . Gil uses he . they say Jacob looks happy ; he says sad describes Gabriel .
+Gil	18	16	10	12	Zoe uses they . Gil uses he . they say Jacob looks happy ; he says sad describes Gabriel .
+Jan	10	8	15	17	Jan uses she . Gil uses he . brave describes Helena , says she ; Nathan looks tired , says he .
+Gil	15	17	10	8	Jan uses she . Gil uses he . brave describes Helena , says she ; Nathan looks tired , says he .
+Ava	12	10	14	16	Ava uses she . Mia uses he . she says happy describes Emilia ; Lucia looks bold , says he .
+Mia	14	16	12	10	Ava uses she . Mia uses he . she says happy describes Emilia ; Lucia looks bold , says he .
+Zoe	12	10	16	18	Zoe uses they . Jan uses she . they say smart describes Lucia and she says Isabella looks quiet .
+Jan	16	18	12	10	Zoe uses they . Jan uses she . they say smart describes Lucia and she says Isabella looks quiet .
+Roy	12	10	16	14	Zoe uses he . Roy uses she . she says bold describes Emilia and kind describes Cassandra , says he .
+Zoe	16	14	12	10	Zoe uses he . Roy uses she . she says bold describes Emilia and kind describes Cassandra , says he .
+Ava	12	10	16	18	Roy uses they . Ava uses he . he says eager describes Cassandra . they say Beatrice looks shy .
+Roy	16	18	12	10	Roy uses they . Ava uses he . he says eager describes Cassandra . they say Beatrice looks shy .
+Zoe	12	10	16	18	Zoe uses they . Ava uses he . they say bold describes Lucia and he says Helena looks sad .
+Ava	16	18	12	10	Zoe uses they . Ava uses he . they say bold describes Lucia and he says Helena looks sad .
+Zoe	8	10	19	17	Ava uses she . Zoe uses they . Beatrice looks happy , say they and she says proud describes Cassandra .
+Ava	19	17	8	10	Ava uses she . Zoe uses they . Beatrice looks happy , say they and she says proud describes Cassandra .
+Zoe	10	8	17	15	Roy uses he . Zoe uses they . eager describes Beatrice , say they ; smart describes Monica , says he .
+Roy	17	15	10	8	Roy uses he . Zoe uses they . eager describes Beatrice , say they ; smart describes Monica , says he .
+Ava	10	8	17	15	Ava uses they . Mia uses she . shy describes Katherine , say they . proud describes Jacob , says she .
+Mia	17	15	10	8	Ava uses they . Mia uses she . shy describes Katherine , say they . proud describes Jacob , says she .
+Ava	10	12	16	14	Roy uses she . Ava uses they . they say Peter looks quiet . brave describes Monica , says she .
+Roy	16	14	10	12	Roy uses she . Ava uses they . they say Peter looks quiet . brave describes Monica , says she .
+Gil	10	8	15	17	Mia uses they . Gil uses she . eager describes Isabella , says she ; Gabriel looks bold , say they .
+Mia	15	17	10	8	Mia uses they . Gil uses she . eager describes Isabella , says she ; Gabriel looks bold , say they .
+Ava	10	12	18	16	Ava uses he . Gil uses she . he says Gabriel looks eager . she says tired describes Helena .
+Gil	18	16	10	12	Ava uses he . Gil uses she . he says Gabriel looks eager . she says tired describes Helena .
+Jan	10	12	18	16	Jan uses he . Mia uses they . he says Dominic looks sad . they say proud describes Katherine .
+Mia	18	16	10	12	Jan uses he . Mia uses they . he says Dominic looks sad . they say proud describes Katherine .
+Jan	8	10	17	15	Jan uses he . Ava uses they . Dominic looks calm , says he ; sad describes Peter , say they .
+Ava	17	15	8	10	Jan uses he . Ava uses they . Dominic looks calm , says he ; sad describes Peter , say they .
+Gil	10	12	16	18	Roy uses he . Gil uses she . she says Alexander looks proud and he says Katherine looks brave .
+Roy	16	18	10	12	Roy uses he . Gil uses she . she says Alexander looks proud and he says Katherine looks brave .
+Gil	12	10	16	18	Mia uses they . Gil uses he . he says happy describes Cassandra . they say Peter looks quiet .
+Mia	16	18	12	10	Mia uses they . Gil uses he . he says happy describes Cassandra . they say Peter looks quiet .
+Ava	10	12	16	14	Ava uses he . Zoe uses she . he says Alexander looks bold . kind describes Frances , says she .
+Zoe	16	14	10	12	Ava uses he . Zoe uses she . he says Alexander looks bold . kind describes Frances , says she .
+Zoe	10	8	15	17	Zoe uses they . Ava uses she . happy describes Katherine , say they . Alexander looks eager , says she .
+Ava	15	17	10	8	Zoe uses they . Ava uses she . happy describes Katherine , say they . Alexander looks eager , says she .
+Mia	10	12	18	16	Mia uses they . Ava uses she . they say Olivia looks calm . she says kind describes Alexander .
+Ava	18	16	10	12	Mia uses they . Ava uses she . they say Olivia looks calm . she says kind describes Alexander .
+Gil	10	8	17	15	Zoe uses she . Gil uses they . shy describes Frances , say they and eager describes Gabriel , says she .
+Zoe	17	15	10	8	Zoe uses she . Gil uses they . shy describes Frances , say they and eager describes Gabriel , says she .
+Roy	12	10	16	18	Roy uses he . Jan uses they . he says sad describes Helena . they say Olivia looks proud .
+Jan	16	18	12	10	Roy uses he . Jan uses they . he says sad describes Helena . they say Olivia looks proud .
+Zoe	10	12	18	16	Ava uses they . Zoe uses he . he says Dominic looks bold and they say eager describes Katherine .
+Ava	18	16	10	12	Ava uses they . Zoe uses he . he says Dominic looks bold and they say eager describes Katherine .
+Mia	8	10	15	17	Ava uses she . Mia uses he . Lucia looks tired , says he ; Monica looks happy , says she .
+Ava	15	17	8	10	Ava uses she . Mia uses he . Lucia looks tired , says he ; Monica looks happy , says she .
+Mia	10	12	16	14	Mia uses they . Zoe uses he . they say Lucia looks sad and kind describes Helena , says he .
+Zoe	16	14	10	12	Mia uses they . Zoe uses he . they say Lucia looks sad and kind describes Helena , says he .
+Roy	10	12	18	16	Mia uses he . Roy uses they . they say Helena looks kind . he says bold describes Dominic .
+Mia	18	16	10	12	Mia uses he . Roy uses they . they say Helena looks kind . he says bold describes Dominic .
+Mia	10	12	16	14	Roy uses he . Mia uses she . she says Lucia looks eager ; sad describes Emilia , says he .
+Roy	16	14	10	12	Roy uses he . Mia uses she . she says Lucia looks eager ; sad describes Emilia , says he .
+Jan	10	12	18	16	Mia uses she . Jan uses they . they say Helena looks eager . she says happy describes Peter .
+Mia	18	16	10	12	Mia uses she . Jan uses they . they say Helena looks eager . she says happy describes Peter .
+Zoe	10	12	16	14	Jan uses she . Zoe uses he . he says Katherine looks happy ; smart describes Frances , says she .
+Jan	16	14	10	12	Jan uses she . Zoe uses he . he says Katherine looks happy ; smart describes Frances , says she .
+Roy	12	10	18	16	Jan uses he . Roy uses they . they say brave describes Monica . he says smart describes Emilia .
+Jan	18	16	12	10	Jan uses he . Roy uses they . they say brave describes Monica . he says smart describes Emilia .
+Gil	8	10	17	19	Gil uses he . Mia uses they . Cassandra looks smart , says he and they say Lucia looks calm .
+Mia	17	19	8	10	Gil uses he . Mia uses they . Cassandra looks smart , says he and they say Lucia looks calm .
+Roy	10	12	18	16	Mia uses he . Roy uses they . they say Emilia looks calm . he says bold describes Jacob .
+Mia	18	16	10	12	Mia uses he . Roy uses they . they say Emilia looks calm . he says bold describes Jacob .
+Ava	12	10	18	16	Ava uses she . Gil uses he . she says quiet describes Lucia and he says shy describes Alexander .
+Gil	18	16	12	10	Ava uses she . Gil uses he . she says quiet describes Lucia and he says shy describes Alexander .
+Mia	8	10	15	17	Mia uses he . Zoe uses she . Lucia looks quiet , says he and Katherine looks kind , says she .
+Zoe	15	17	8	10	Mia uses he . Zoe uses she . Lucia looks quiet , says he and Katherine looks kind , says she .
+Zoe	10	12	14	16	Roy uses he . Zoe uses she . she says Katherine looks sad ; Cassandra looks calm , says he .
+Roy	14	16	10	12	Roy uses he . Zoe uses she . she says Katherine looks sad ; Cassandra looks calm , says he .
+Ava	8	10	19	17	Jan uses he . Ava uses she . Frances looks eager , says she . he says proud describes Cassandra .
+Jan	19	17	8	10	Jan uses he . Ava uses she . Frances looks eager , says she . he says proud describes Cassandra .
+Zoe	8	10	17	15	Jan uses they . Zoe uses he . Jacob looks tired , says he ; brave describes Olivia , say they .
+Jan	17	15	8	10	Jan uses they . Zoe uses he . Jacob looks tired , says he ; brave describes Olivia , say they .
+Jan	8	10	17	19	Jan uses she . Mia uses they . Dominic looks calm , says she and they say Frances looks tired .
+Mia	17	19	8	10	Jan uses she . Mia uses they . Dominic looks calm , says she and they say Frances looks tired .
+Mia	12	10	16	18	Mia uses she . Ava uses he . she says bold describes Olivia . he says Dominic looks brave .
+Ava	16	18	12	10	Mia uses she . Ava uses he . she says bold describes Olivia . he says Dominic looks brave .
+Ava	10	12	14	16	Ava uses she . Gil uses he . she says Dominic looks shy ; Nathan looks kind , says he .
+Gil	14	16	10	12	Ava uses she . Gil uses he . she says Dominic looks shy ; Nathan looks kind , says he .
+Ava	12	10	16	14	Zoe uses she . Ava uses he . he says smart describes Dominic ; brave describes Isabella , says she .
+Zoe	16	14	12	10	Zoe uses she . Ava uses he . he says smart describes Dominic ; brave describes Isabella , says she .
+Gil	10	8	19	17	Gil uses he . Jan uses they . tired describes Lucia , says he ; they say quiet describes Cassandra .
+Jan	19	17	10	8	Gil uses he . Jan uses they . tired describes Lucia , says he ; they say quiet describes Cassandra .
+Mia	8	10	17	15	Roy uses they . Mia uses she . Monica looks eager , says she and happy describes Olivia , say they .
+Roy	17	15	8	10	Roy uses they . Mia uses she . Monica looks eager , says she and happy describes Olivia , say they .
+Gil	8	10	17	19	Gil uses they . Ava uses she . Dominic looks brave , say they . she says Helena looks happy .
+Ava	17	19	8	10	Gil uses they . Ava uses she . Dominic looks brave , say they . she says Helena looks happy .
+Zoe	10	12	14	16	Gil uses he . Zoe uses they . they say Katherine looks kind . Olivia looks brave , says he .
+Gil	14	16	10	12	Gil uses he . Zoe uses they . they say Katherine looks kind . Olivia looks brave , says he .
+Mia	10	8	19	17	Mia uses she . Zoe uses he . smart describes Monica , says she ; he says calm describes Katherine .
+Zoe	19	17	10	8	Mia uses she . Zoe uses he . smart describes Monica , says she ; he says calm describes Katherine .
+Roy	10	8	17	15	Roy uses he . Jan uses they . bold describes Nathan , says he ; proud describes Jacob , say they .
+Jan	17	15	10	8	Roy uses he . Jan uses they . bold describes Nathan , says he ; proud describes Jacob , say they .
+Roy	10	12	16	18	Ava uses he . Roy uses they . they say Nathan looks brave . he says Gabriel looks bold .
+Ava	16	18	10	12	Ava uses he . Roy uses they . they say Nathan looks brave . he says Gabriel looks bold .
+Ava	12	10	16	18	Ava uses they . Zoe uses she . they say sad describes Dominic . she says Helena looks bold .
+Zoe	16	18	12	10	Ava uses they . Zoe uses she . they say sad describes Dominic . she says Helena looks bold .
+Mia	12	10	18	16	Mia uses he . Jan uses they . he says tired describes Peter ; they say bold describes Monica .
+Jan	18	16	12	10	Mia uses he . Jan uses they . he says tired describes Peter ; they say bold describes Monica .
+Zoe	12	10	16	14	Zoe uses she . Roy uses they . she says bold describes Cassandra . kind describes Peter , say they .
+Roy	16	14	12	10	Zoe uses she . Roy uses they . she says bold describes Cassandra . kind describes Peter , say they .
+Roy	10	8	17	15	Roy uses he . Jan uses she . sad describes Beatrice , says he and kind describes Nathan , says she .
+Jan	17	15	10	8	Roy uses he . Jan uses she . sad describes Beatrice , says he and kind describes Nathan , says she .
+Jan	8	10	15	17	Jan uses they . Mia uses he . Beatrice looks smart , say they . Peter looks brave , says he .
+Mia	15	17	8	10	Jan uses they . Mia uses he . Beatrice looks smart , say they . Peter looks brave , says he .
+Roy	8	10	15	17	Gil uses they . Roy uses he . Beatrice looks bold , says he . Jacob looks shy , say they .
+Gil	15	17	8	10	Gil uses they . Roy uses he . Beatrice looks bold , says he . Jacob looks shy , say they .
+Roy	10	12	18	16	Roy uses she . Mia uses they . she says Monica looks sad and they say proud describes Helena .
+Mia	18	16	10	12	Roy uses she . Mia uses they . she says Monica looks sad and they say proud describes Helena .
+Mia	12	10	18	16	Mia uses they . Gil uses he . they say calm describes Peter and he says happy describes Isabella .
+Gil	18	16	12	10	Mia uses they . Gil uses he . they say calm describes Peter and he says happy describes Isabella .
+Jan	10	12	16	18	Jan uses she . Roy uses he . she says Dominic looks eager and he says Nathan looks proud .
+Roy	16	18	10	12	Jan uses she . Roy uses he . she says Dominic looks eager and he says Nathan looks proud .
+Zoe	10	12	14	16	Ava uses she . Zoe uses he . he says Isabella looks calm . Nathan looks shy , says she .
+Ava	14	16	10	12	Ava uses she . Zoe uses he . he says Isabella looks calm . Nathan looks shy , says she .
+Ava	12	10	16	18	Gil uses he . Ava uses she . she says brave describes Jacob . he says Beatrice looks calm .
+Gil	16	18	12	10	Gil uses he . Ava uses she . she says brave describes Jacob . he says Beatrice looks calm .
+Mia	10	8	19	17	Mia uses he . Jan uses they . proud describes Helena , says he . they say kind describes Gabriel .
+Jan	19	17	10	8	Mia uses he . Jan uses they . proud describes Helena , says he . they say kind describes Gabriel .
+Mia	12	10	16	18	Zoe uses she . Mia uses they . they say kind describes Frances and she says Monica looks brave .
+Zoe	16	18	12	10	Zoe uses she . Mia uses they . they say kind describes Frances and she says Monica looks brave .
+Zoe	12	10	14	16	Zoe uses they . Ava uses she . they say happy describes Emilia . Nathan looks bold , says she .
+Ava	14	16	12	10	Zoe uses they . Ava uses she . they say happy describes Emilia . Nathan looks bold , says she .
+Jan	10	8	19	17	Zoe uses they . Jan uses he . smart describes Lucia , says he ; they say calm describes Helena .
+Zoe	19	17	10	8	Zoe uses they . Jan uses he . smart describes Lucia , says he ; they say calm describes Helena .
+Roy	10	8	19	17	Mia uses he . Roy uses she . tired describes Beatrice , says she and he says quiet describes Monica .
+Mia	19	17	10	8	Mia uses he . Roy uses she . tired describes Beatrice , says she and he says quiet describes Monica .
+Mia	8	10	15	17	Mia uses they . Jan uses she . Monica looks smart , say they . Dominic looks bold , says she .
+Jan	15	17	8	10	Mia uses they . Jan uses she . Monica looks smart , say they . Dominic looks bold , says she .
+Gil	10	12	14	16	Gil uses they . Ava uses he . they say Jacob looks calm ; Peter looks smart , says he .
+Ava	14	16	10	12	Gil uses they . Ava uses he . they say Jacob looks calm ; Peter looks smart , says he .
+Gil	10	8	17	19	Gil uses he . Roy uses they . kind describes Gabriel , says he . they say Isabella looks smart .
+Roy	17	19	10	8	Gil uses he . Roy uses they . kind describes Gabriel , says he . they say Isabella looks smart .
+Ava	12	10	18	16	Mia uses she . Ava uses they . they say happy describes Peter . she says proud describes Dominic .
+Mia	18	16	12	10	Mia uses she . Ava uses they . they say happy describes Peter . she says proud describes Dominic .
+Roy	10	8	17	15	Mia uses she . Roy uses he . tired describes Isabella , says he and proud describes Alexander , says she .
+Mia	17	15	10	8	Mia uses she . Roy uses he . tired describes Isabella , says he and proud describes Alexander , says she .
+Gil	8	10	19	17	Gil uses she . Ava uses they . Katherine looks quiet , says she . they say sad describes Jacob .
+Ava	19	17	8	10	Gil uses she . Ava uses they . Katherine looks quiet , says she . they say sad describes Jacob .
+Mia	8	10	15	17	Mia uses they . Ava uses he . Emilia looks calm , say they ; Helena looks bold , says he .
+Ava	15	17	8	10	Mia uses they . Ava uses he . Emilia looks calm , say they ; Helena looks bold , says he .
+Jan	10	8	17	19	Gil uses she . Jan uses they . bold describes Olivia , say they ; she says Emilia looks smart .
+Gil	17	19	10	8	Gil uses she . Jan uses they . bold describes Olivia , say they ; she says Emilia looks smart .
+Mia	10	8	19	17	Gil uses they . Mia uses he . smart describes Helena , says he and they say happy describes Nathan .
+Gil	19	17	10	8	Gil uses they . Mia uses he . smart describes Helena , says he and they say happy describes Nathan .
+Gil	10	8	15	17	Roy uses they . Gil uses she . tired describes Cassandra , says she and Emilia looks happy , say they .
+Roy	15	17	10	8	Roy uses they . Gil uses she . tired describes Cassandra , says she and Emilia looks happy , say they .
+Mia	8	10	17	15	Ava uses she . Mia uses he . Katherine looks kind , says he and proud describes Dominic , says she .
+Ava	17	15	8	10	Ava uses she . Mia uses he . Katherine looks kind , says he and proud describes Dominic , says she .
+Gil	10	8	17	19	Roy uses he . Gil uses they . kind describes Isabella , say they and he says Helena looks smart .
+Roy	17	19	10	8	Roy uses he . Gil uses they . kind describes Isabella , say they and he says Helena looks smart .
+Gil	10	12	14	16	Gil uses they . Mia uses she . they say Alexander looks sad and Olivia looks happy , says she .
+Mia	14	16	10	12	Gil uses they . Mia uses she . they say Alexander looks sad and Olivia looks happy , says she .
+Jan	8	10	17	15	Roy uses she . Jan uses he . Emilia looks sad , says he . brave describes Frances , says she .
+Roy	17	15	8	10	Roy uses she . Jan uses he . Emilia looks sad , says he . brave describes Frances , says she .
+Roy	12	10	18	16	Mia uses he . Roy uses she . she says sad describes Helena and he says eager describes Peter .
+Mia	18	16	12	10	Mia uses he . Roy uses she . she says sad describes Helena and he says eager describes Peter .
+Mia	12	10	16	14	Mia uses they . Roy uses he . they say bold describes Frances . tired describes Peter , says he .
+Roy	16	14	12	10	Mia uses they . Roy uses he . they say bold describes Frances . tired describes Peter , says he .
+Roy	10	8	19	17	Zoe uses he . Roy uses she . bold describes Beatrice , says she and he says happy describes Frances .
+Zoe	19	17	10	8	Zoe uses he . Roy uses she . bold describes Beatrice , says she and he says happy describes Frances .
+Gil	8	10	17	19	Gil uses they . Jan uses he . Dominic looks smart , say they . he says Lucia looks calm .
+Jan	17	19	8	10	Gil uses they . Jan uses he . Dominic looks smart , say they . he says Lucia looks calm .
+Roy	10	12	16	18	Zoe uses they . Roy uses she . she says Dominic looks bold and they say Frances looks happy .
+Zoe	16	18	10	12	Zoe uses they . Roy uses she . she says Dominic looks bold and they say Frances looks happy .
+Roy	10	8	17	19	Gil uses they . Roy uses she . brave describes Jacob , says she ; they say Alexander looks sad .
+Gil	17	19	10	8	Gil uses they . Roy uses she . brave describes Jacob , says she ; they say Alexander looks sad .
+Ava	8	10	17	15	Gil uses they . Ava uses she . Nathan looks kind , says she . happy describes Katherine , say they .
+Gil	17	15	8	10	Gil uses they . Ava uses she . Nathan looks kind , says she . happy describes Katherine , say they .
+Mia	8	10	15	17	Ava uses she . Mia uses he . Alexander looks kind , says he ; Jacob looks happy , says she .
+Ava	15	17	8	10	Ava uses she . Mia uses he . Alexander looks kind , says he ; Jacob looks happy , says she .
+Zoe	8	10	17	19	Ava uses he . Zoe uses she . Emilia looks bold , says she . he says Monica looks quiet .
+Ava	17	19	8	10	Ava uses he . Zoe uses she . Emilia looks bold , says she . he says Monica looks quiet .
+Zoe	10	8	15	17	Zoe uses he . Mia uses she . smart describes Katherine , says he and Helena looks brave , says she .
+Mia	15	17	10	8	Zoe uses he . Mia uses she . smart describes Katherine , says he and Helena looks brave , says she .
+Gil	8	10	19	17	Gil uses she . Zoe uses they . Olivia looks proud , says she ; they say sad describes Emilia .
+Zoe	19	17	8	10	Gil uses she . Zoe uses they . Olivia looks proud , says she ; they say sad describes Emilia .
+Gil	12	10	14	16	Mia uses she . Gil uses he . he says eager describes Lucia and Monica looks proud , says she .
+Mia	14	16	12	10	Mia uses she . Gil uses he . he says eager describes Lucia and Monica looks proud , says she .
+Mia	10	12	16	18	Ava uses she . Mia uses he . he says Frances looks shy . she says Monica looks kind .
+Ava	16	18	10	12	Ava uses she . Mia uses he . he says Frances looks shy . she says Monica looks kind .
+Mia	12	10	16	18	Mia uses they . Jan uses he . they say proud describes Peter . he says Beatrice looks shy .
+Jan	16	18	12	10	Mia uses they . Jan uses he . they say proud describes Peter . he says Beatrice looks shy .
+Roy	10	8	19	17	Jan uses he . Roy uses they . brave describes Frances , say they . he says sad describes Beatrice .
+Jan	19	17	10	8	Jan uses he . Roy uses they . brave describes Frances , say they . he says sad describes Beatrice .
+Jan	10	12	18	16	Ava uses they . Jan uses he . he says Dominic looks calm . they say smart describes Frances .
+Ava	18	16	10	12	Ava uses they . Jan uses he . he says Dominic looks calm . they say smart describes Frances .
+Ava	10	12	14	16	Gil uses they . Ava uses he . he says Olivia looks brave ; Dominic looks happy , say they .
+Gil	14	16	10	12	Gil uses they . Ava uses he . he says Olivia looks brave ; Dominic looks happy , say they .
+Mia	8	10	15	17	Ava uses they . Mia uses he . Jacob looks shy , says he ; Beatrice looks happy , say they .
+Ava	15	17	8	10	Ava uses they . Mia uses he . Jacob looks shy , says he ; Beatrice looks happy , say they .
+Zoe	10	8	15	17	Roy uses he . Zoe uses she . kind describes Cassandra , says she . Beatrice looks bold , says he .
+Roy	15	17	10	8	Roy uses he . Zoe uses she . kind describes Cassandra , says she . Beatrice looks bold , says he .
+Roy	8	10	19	17	Roy uses he . Mia uses they . Beatrice looks shy , says he and they say tired describes Alexander .
+Mia	19	17	8	10	Roy uses he . Mia uses they . Beatrice looks shy , says he and they say tired describes Alexander .
+Roy	10	12	14	16	Roy uses she . Jan uses he . she says Frances looks happy ; Monica looks calm , says he .
+Jan	14	16	10	12	Roy uses she . Jan uses he . she says Frances looks happy ; Monica looks calm , says he .
+Mia	8	10	17	19	Zoe uses they . Mia uses she . Jacob looks proud , says she and they say Emilia looks sad .
+Zoe	17	19	8	10	Zoe uses they . Mia uses she . Jacob looks proud , says she and they say Emilia looks sad .
+Jan	10	8	15	17	Jan uses he . Zoe uses she . eager describes Cassandra , says he ; Alexander looks quiet , says she .
+Zoe	15	17	10	8	Jan uses he . Zoe uses she . eager describes Cassandra , says he ; Alexander looks quiet , says she .
+Gil	12	10	16	18	Zoe uses they . Gil uses he . he says bold describes Cassandra . they say Isabella looks smart .
+Zoe	16	18	12	10	Zoe uses they . Gil uses he . he says bold describes Cassandra . they say Isabella looks smart .
+Ava	8	10	19	17	Jan uses he . Ava uses they . Beatrice looks brave , say they . he says proud describes Jacob .
+Jan	19	17	8	10	Jan uses he . Ava uses they . Beatrice looks brave , say they . he says proud describes Jacob .
+Ava	8	10	17	19	Gil uses she . Ava uses he . Gabriel looks shy , says he and she says Monica looks tired .
+Gil	17	19	8	10	Gil uses she . Ava uses he . Gabriel looks shy , says he and she says Monica looks tired .
+Ava	10	12	18	16	Ava uses he . Zoe uses she . he says Emilia looks kind ; she says smart describes Beatrice .
+Zoe	18	16	10	12	Ava uses he . Zoe uses she . he says Emilia looks kind ; she says smart describes Beatrice .
+Jan	8	10	15	17	Roy uses she . Jan uses they . Jacob looks bold , say they ; Alexander looks happy , says she .
+Roy	15	17	8	10	Roy uses she . Jan uses they . Jacob looks bold , say they ; Alexander looks happy , says she .
+Gil	10	12	16	18	Jan uses he . Gil uses she . she says Peter looks brave and he says Monica looks kind .
+Jan	16	18	10	12	Jan uses he . Gil uses she . she says Peter looks brave and he says Monica looks kind .
+Zoe	10	12	14	16	Zoe uses they . Jan uses he . they say Beatrice looks proud . Alexander looks quiet , says he .
+Jan	14	16	10	12	Zoe uses they . Jan uses he . they say Beatrice looks proud . Alexander looks quiet , says he .
+Zoe	10	8	15	17	Gil uses she . Zoe uses he . tired describes Cassandra , says he . Alexander looks eager , says she .
+Gil	15	17	10	8	Gil uses she . Zoe uses he . tired describes Cassandra , says he . Alexander looks eager , says she .
+Mia	10	8	15	17	Mia uses they . Gil uses she . smart describes Peter , say they . Olivia looks sad , says she .
+Gil	15	17	10	8	Mia uses they . Gil uses she . smart describes Peter , say they . Olivia looks sad , says she .
+Gil	10	12	14	16	Gil uses they . Jan uses she . they say Isabella looks tired . Beatrice looks smart , says she .
+Jan	14	16	10	12	Gil uses they . Jan uses she . they say Isabella looks tired . Beatrice looks smart , says she .
+Jan	10	8	15	17	Jan uses they . Ava uses he . quiet describes Olivia , say they . Frances looks bold , says he .
+Ava	15	17	10	8	Jan uses they . Ava uses he . quiet describes Olivia , say they . Frances looks bold , says he .
+Roy	10	12	18	16	Gil uses he . Roy uses she . she says Monica looks proud ; he says tired describes Jacob .
+Gil	18	16	10	12	Gil uses he . Roy uses she . she says Monica looks proud ; he says tired describes Jacob .
+Ava	8	10	17	19	Ava uses she . Mia uses he . Monica looks smart , says she ; he says Gabriel looks sad .
+Mia	17	19	8	10	Ava uses she . Mia uses he . Monica looks smart , says she ; he says Gabriel looks sad .
+Ava	12	10	18	16	Ava uses he . Mia uses she . he says quiet describes Dominic ; she says sad describes Olivia .
+Mia	18	16	12	10	Ava uses he . Mia uses she . he says quiet describes Dominic ; she says sad describes Olivia .
+Mia	8	10	17	19	Roy uses she . Mia uses he . Monica looks bold , says he . she says Cassandra looks proud .
+Roy	17	19	8	10	Roy uses she . Mia uses he . Monica looks bold , says he . she says Cassandra looks proud .
+Mia	10	8	19	17	Mia uses he . Roy uses they . calm describes Beatrice , says he . they say brave describes Jacob .
+Roy	19	17	10	8	Mia uses he . Roy uses they . calm describes Beatrice , says he . they say brave describes Jacob .
+Mia	12	10	16	18	Jan uses he . Mia uses they . they say sad describes Helena . he says Olivia looks brave .
+Jan	16	18	12	10	Jan uses he . Mia uses they . they say sad describes Helena . he says Olivia looks brave .
+Gil	10	12	18	16	Gil uses he . Jan uses they . he says Lucia looks happy ; they say eager describes Emilia .
+Jan	18	16	10	12	Gil uses he . Jan uses they . he says Lucia looks happy ; they say eager describes Emilia .
+Jan	10	12	14	16	Jan uses he . Gil uses she . he says Helena looks shy . Olivia looks calm , says she .
+Gil	14	16	10	12	Jan uses he . Gil uses she . he says Helena looks shy . Olivia looks calm , says she .
+Zoe	8	10	17	15	Gil uses he . Zoe uses she . Monica looks calm , says she and eager describes Olivia , says he .
+Gil	17	15	8	10	Gil uses he . Zoe uses she . Monica looks calm , says she and eager describes Olivia , says he .
+Mia	10	8	19	17	Mia uses she . Jan uses he . calm describes Jacob , says she and he says proud describes Isabella .
+Jan	19	17	10	8	Mia uses she . Jan uses he . calm describes Jacob , says she and he says proud describes Isabella .
+Mia	8	10	17	19	Mia uses she . Zoe uses they . Beatrice looks brave , says she and they say Dominic looks smart .
+Zoe	17	19	8	10	Mia uses she . Zoe uses they . Beatrice looks brave , says she and they say Dominic looks smart .
+Mia	8	10	17	19	Mia uses she . Jan uses they . Lucia looks smart , says she ; they say Peter looks tired .
+Jan	17	19	8	10	Mia uses she . Jan uses they . Lucia looks smart , says she ; they say Peter looks tired .
+Jan	10	8	17	15	Roy uses they . Jan uses she . sad describes Olivia , says she ; brave describes Jacob , say they .
+Roy	17	15	10	8	Roy uses they . Jan uses she . sad describes Olivia , says she ; brave describes Jacob , say they .
+Mia	12	10	18	16	Mia uses she . Gil uses they . she says bold describes Lucia ; they say eager describes Jacob .
+Gil	18	16	12	10	Mia uses she . Gil uses they . she says bold describes Lucia ; they say eager describes Jacob .
+Roy	10	12	16	14	Roy uses he . Jan uses she . he says Emilia looks calm ; brave describes Lucia , says she .
+Jan	16	14	10	12	Roy uses he . Jan uses she . he says Emilia looks calm ; brave describes Lucia , says she .
+Roy	8	10	15	17	Roy uses she . Gil uses he . Nathan looks smart , says she . Isabella looks kind , says he .
+Gil	15	17	8	10	Roy uses she . Gil uses he . Nathan looks smart , says she . Isabella looks kind , says he .
+Mia	10	8	17	15	Mia uses they . Ava uses she . tired describes Monica , say they ; smart describes Beatrice , says she .
+Ava	17	15	10	8	Mia uses they . Ava uses she . tired describes Monica , say they ; smart describes Beatrice , says she .
+Ava	10	12	16	14	Ava uses she . Roy uses he . she says Cassandra looks brave . smart describes Monica , says he .
+Roy	16	14	10	12	Ava uses she . Roy uses he . she says Cassandra looks brave . smart describes Monica , says he .
+Ava	12	10	16	18	Ava uses he . Jan uses she . he says kind describes Gabriel . she says Dominic looks tired .
+Jan	16	18	12	10	Ava uses he . Jan uses she . he says kind describes Gabriel . she says Dominic looks tired .
+Zoe	8	10	19	17	Jan uses they . Zoe uses he . Cassandra looks tired , says he . they say shy describes Dominic .
+Jan	19	17	8	10	Jan uses they . Zoe uses he . Cassandra looks tired , says he . they say shy describes Dominic .
+Mia	10	8	19	17	Zoe uses he . Mia uses they . brave describes Monica , say they ; he says sad describes Olivia .
+Zoe	19	17	10	8	Zoe uses he . Mia uses they . brave describes Monica , say they ; he says sad describes Olivia .
+Mia	10	12	18	16	Ava uses they . Mia uses she . she says Gabriel looks brave ; they say proud describes Cassandra .
+Ava	18	16	10	12	Ava uses they . Mia uses she . she says Gabriel looks brave ; they say proud describes Cassandra .
+Jan	8	10	15	17	Ava uses he . Jan uses they . Cassandra looks happy , say they . Lucia looks sad , says he .
+Ava	15	17	8	10	Ava uses he . Jan uses they . Cassandra looks happy , say they . Lucia looks sad , says he .
+Gil	8	10	15	17	Mia uses he . Gil uses they . Peter looks sad , say they ; Frances looks happy , says he .
+Mia	15	17	8	10	Mia uses he . Gil uses they . Peter looks sad , say they ; Frances looks happy , says he .
+Mia	8	10	19	17	Mia uses she . Zoe uses he . Monica looks happy , says she and he says smart describes Katherine .
+Zoe	19	17	8	10	Mia uses she . Zoe uses he . Monica looks happy , says she and he says smart describes Katherine .
+Jan	12	10	18	16	Jan uses she . Roy uses he . she says kind describes Monica and he says sad describes Dominic .
+Roy	18	16	12	10	Jan uses she . Roy uses he . she says kind describes Monica and he says sad describes Dominic .
+Roy	10	8	15	17	Roy uses he . Ava uses she . shy describes Beatrice , says he ; Jacob looks proud , says she .
+Ava	15	17	10	8	Roy uses he . Ava uses she . shy describes Beatrice , says he ; Jacob looks proud , says she .
+Ava	12	10	14	16	Ava uses she . Zoe uses he . she says shy describes Olivia and Dominic looks calm , says he .
+Zoe	14	16	12	10	Ava uses she . Zoe uses he . she says shy describes Olivia and Dominic looks calm , says he .
+Roy	10	8	19	17	Roy uses she . Gil uses he . smart describes Emilia , says she ; he says brave describes Peter .
+Gil	19	17	10	8	Roy uses she . Gil uses he . smart describes Emilia , says she ; he says brave describes Peter .
+Zoe	10	8	19	17	Roy uses they . Zoe uses he . shy describes Peter , says he and they say calm describes Helena .
+Roy	19	17	10	8	Roy uses they . Zoe uses he . shy describes Peter , says he and they say calm describes Helena .
+Gil	8	10	19	17	Zoe uses he . Gil uses they . Emilia looks tired , say they ; he says bold describes Gabriel .
+Zoe	19	17	8	10	Zoe uses he . Gil uses they . Emilia looks tired , say they ; he says bold describes Gabriel .
+Mia	8	10	19	17	Mia uses they . Jan uses she . Nathan looks bold , say they ; she says calm describes Lucia .
+Jan	19	17	8	10	Mia uses they . Jan uses she . Nathan looks bold , say they ; she says calm describes Lucia .
+Mia	12	10	14	16	Gil uses they . Mia uses he . he says kind describes Helena . Nathan looks bold , say they .
+Gil	14	16	12	10	Gil uses they . Mia uses he . he says kind describes Helena . Nathan looks bold , say they .
+Roy	10	8	15	17	Mia uses she . Roy uses he . eager describes Peter , says he and Beatrice looks proud , says she .
+Mia	15	17	10	8	Mia uses she . Roy uses he . eager describes Peter , says he and Beatrice looks proud , says she .
+Gil	10	12	18	16	Jan uses he . Gil uses they . they say Gabriel looks happy ; he says calm describes Lucia .
+Jan	18	16	10	12	Jan uses he . Gil uses they . they say Gabriel looks happy ; he says calm describes Lucia .
+Gil	10	12	16	14	Mia uses she . Gil uses they . they say Olivia looks eager ; calm describes Monica , says she .
+Mia	16	14	10	12	Mia uses she . Gil uses they . they say Olivia looks eager ; calm describes Monica , says she .
+Mia	10	12	18	16	Jan uses she . Mia uses he . he says Emilia looks bold ; she says kind describes Isabella .
+Jan	18	16	10	12	Jan uses she . Mia uses he . he says Emilia looks bold ; she says kind describes Isabella .
+Mia	12	10	16	18	Zoe uses he . Mia uses she . she says sad describes Frances . he says Emilia looks tired .
+Zoe	16	18	12	10	Zoe uses he . Mia uses she . she says sad describes Frances . he says Emilia looks tired .
+Ava	12	10	16	14	Gil uses they . Ava uses she . she says brave describes Beatrice and tired describes Alexander , say they .
+Gil	16	14	12	10	Gil uses they . Ava uses she . she says brave describes Beatrice and tired describes Alexander , say they .
+Roy	10	8	17	15	Roy uses she . Gil uses they . eager describes Frances , says she ; bold describes Cassandra , say they .
+Gil	17	15	10	8	Roy uses she . Gil uses they . eager describes Frances , says she ; bold describes Cassandra , say they .
+Mia	10	12	18	16	Zoe uses she . Mia uses he . he says Peter looks brave and she says kind describes Cassandra .
+Zoe	18	16	10	12	Zoe uses she . Mia uses he . he says Peter looks brave and she says kind describes Cassandra .
+Mia	10	12	14	16	Mia uses she . Jan uses he . she says Monica looks calm ; Beatrice looks shy , says he .
+Jan	14	16	10	12	Mia uses she . Jan uses he . she says Monica looks calm ; Beatrice looks shy , says he .
+Zoe	10	8	17	19	Zoe uses she . Roy uses they . smart describes Lucia , says she and they say Jacob looks eager .
+Roy	17	19	10	8	Zoe uses she . Roy uses they . smart describes Lucia , says she and they say Jacob looks eager .
+Ava	12	10	18	16	Roy uses they . Ava uses he . he says eager describes Katherine . they say calm describes Isabella .
+Roy	18	16	12	10	Roy uses they . Ava uses he . he says eager describes Katherine . they say calm describes Isabella .
+Jan	8	10	19	17	Jan uses they . Ava uses he . Alexander looks calm , say they . he says brave describes Gabriel .
+Ava	19	17	8	10	Jan uses they . Ava uses he . Alexander looks calm , say they . he says brave describes Gabriel .
+Zoe	8	10	15	17	Zoe uses he . Roy uses they . Gabriel looks shy , says he and Cassandra looks eager , say they .
+Roy	15	17	8	10	Zoe uses he . Roy uses they . Gabriel looks shy , says he and Cassandra looks eager , say they .
+Jan	12	10	14	16	Zoe uses he . Jan uses they . they say smart describes Helena ; Beatrice looks sad , says he .
+Zoe	14	16	12	10	Zoe uses he . Jan uses they . they say smart describes Helena ; Beatrice looks sad , says he .
+Zoe	8	10	15	17	Zoe uses he . Roy uses they . Lucia looks proud , says he and Helena looks shy , say they .
+Roy	15	17	8	10	Zoe uses he . Roy uses they . Lucia looks proud , says he and Helena looks shy , say they .
+Mia	10	12	16	14	Ava uses he . Mia uses she . she says Helena looks proud . calm describes Nathan , says he .
+Ava	16	14	10	12	Ava uses he . Mia uses she . she says Helena looks proud . calm describes Nathan , says he .
+Zoe	8	10	19	17	Zoe uses they . Gil uses he . Emilia looks shy , say they . he says proud describes Katherine .
+Gil	19	17	8	10	Zoe uses they . Gil uses he . Emilia looks shy , say they . he says proud describes Katherine .
+Zoe	8	10	17	15	Zoe uses he . Gil uses they . Helena looks sad , says he and calm describes Dominic , say they .
+Gil	17	15	8	10	Zoe uses he . Gil uses they . Helena looks sad , says he and calm describes Dominic , say they .
