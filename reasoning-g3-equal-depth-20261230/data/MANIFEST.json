@@ -1,0 +1,24 @@
+{
+  "eval_only": true,
+  "files": {
+    "held_en-input.jsonl.gz": {
+      "rows": 768,
+      "sha256": "28012aca2ab3c1dbe3aab693bab69a66ecc0579bd0bd751445d844ae2bc32709"
+    },
+    "held_en.jsonl.gz": {
+      "rows": 768,
+      "sha256": "ae04bf418e35cd92c42b9324d8d7eeb1e506a23d9428ecbe33fa365709933b54"
+    },
+    "held_uk-input.jsonl.gz": {
+      "rows": 768,
+      "sha256": "a12bad67ac4e5a79b98277e271c1c6b946f715281a7b786e6de09a4800853f30"
+    },
+    "held_uk.jsonl.gz": {
+      "rows": 768,
+      "sha256": "73d562da0c63ad74ecf6fc0869943f913b1e5939c09d9fea9de90a88c938cf20"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 125470,
+  "worlds": 96
+}

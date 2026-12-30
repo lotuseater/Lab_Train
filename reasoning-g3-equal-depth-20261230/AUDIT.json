@@ -1,0 +1,19 @@
+{
+  "groups": 192,
+  "rows": 1536,
+  "shortcuts": {
+    "en/ignore_goal/complete": 0,
+    "en/ignore_goal/rows": 384,
+    "en/ignore_person/complete": 0,
+    "en/ignore_person/rows": 384,
+    "en/ignore_root_swap/complete": 0,
+    "en/ignore_root_swap/rows": 384,
+    "uk/ignore_goal/complete": 0,
+    "uk/ignore_goal/rows": 384,
+    "uk/ignore_person/complete": 0,
+    "uk/ignore_person/rows": 384,
+    "uk/ignore_root_swap/complete": 0,
+    "uk/ignore_root_swap/rows": 384
+  },
+  "worlds": 96
+}
