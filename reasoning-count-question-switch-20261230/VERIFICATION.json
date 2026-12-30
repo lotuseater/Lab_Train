@@ -1,0 +1,35 @@
+{
+  "compared_source_rows": {
+    "w72/dev.jsonl.gz": 85,
+    "w72/digits.jsonl.gz": 85,
+    "w72/held_all.jsonl.gz": 255,
+    "w72/long.jsonl.gz": 85,
+    "w72/other.jsonl.gz": 255,
+    "w72/shown.jsonl.gz": 2,
+    "w72/train.jsonl.gz": 6666,
+    "w72/words.jsonl.gz": 85,
+    "w72-longmix/data/dev.jsonl.gz": 85,
+    "w72-longmix/data/digits.jsonl.gz": 85,
+    "w72-longmix/data/held_all.jsonl.gz": 255,
+    "w72-longmix/data/long.jsonl.gz": 85,
+    "w72-longmix/data/long2.jsonl.gz": 126,
+    "w72-longmix/data/other.jsonl.gz": 255,
+    "w72-longmix/data/shown.jsonl.gz": 2,
+    "w72-longmix/data/train-long.jsonl.gz": 1666,
+    "w72-longmix/data/train.jsonl.gz": 6666,
+    "w72-longmix/data/words.jsonl.gz": 85,
+    "w72-long-count-supplement/data/dev.jsonl.gz": 768,
+    "w72-long-count-supplement/data/held.jsonl.gz": 1152,
+    "w72-long-count-supplement/data/train.jsonl.gz": 4608
+  },
+  "legacy_numeric_shapes": 15311,
+  "exact_matches": 0,
+  "held_worlds": 256,
+  "reserved_worlds": 128,
+  "held_rows_by_language": {
+    "en": 2048,
+    "uk": 2048
+  },
+  "native_english_parsed_grounded_solved": 2048,
+  "native_engine_source_rev": "8cf3ba69"
+}

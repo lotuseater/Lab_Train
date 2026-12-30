@@ -1,0 +1,69 @@
+{
+  "files": {
+    "held-en-input.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "3dc1c0583bc718c3db12e86ff7093f4f26183755e9f1a8d0b72618c00f3bf637"
+    },
+    "held-en-key.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "4051f39810ed060bc3afb445f43edb990dc25c40d51624b3ca42926709b81382"
+    },
+    "held-uk-input.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "284e05d7a57778ff8d6a7338757b87c5fe80deddf51eec1b6b00ef6bc3bb271e"
+    },
+    "held-uk-key.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "6076518174be7a46d7af9f986d075fd61dcc7bff70306f3192a531aa35d2f00a"
+    },
+    "held-worlds.jsonl.gz": {
+      "rows": 256,
+      "sha256": "2be986e73b8f2154e2a77cc97094a5f9cf834c1d347363fbf41422c70415e360"
+    },
+    "held.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "5d027ceff1b036b3c475c152f12d64c7511a16eb57f2c6900cdcc05759a03340"
+    },
+    "reserved-fingerprints.jsonl.gz": {
+      "rows": 128,
+      "sha256": "233cda7cf13d0861237e729f508a7d1c6a4873ddbf82ae7b555a0ab5bae2d713"
+    }
+  },
+  "license": "CC0-1.0",
+  "seed": 11190,
+  "source": "Original synthetic civilian count stories, BOARD 11190",
+  "world_cells": {
+    "long/large/even": {
+      "held": 32,
+      "reserved": 16
+    },
+    "long/large/skewed": {
+      "held": 32,
+      "reserved": 16
+    },
+    "long/small/even": {
+      "held": 32,
+      "reserved": 16
+    },
+    "long/small/skewed": {
+      "held": 32,
+      "reserved": 16
+    },
+    "ordinary/large/even": {
+      "held": 32,
+      "reserved": 16
+    },
+    "ordinary/large/skewed": {
+      "held": 32,
+      "reserved": 16
+    },
+    "ordinary/small/even": {
+      "held": 32,
+      "reserved": 16
+    },
+    "ordinary/small/skewed": {
+      "held": 32,
+      "reserved": 16
+    }
+  }
+}
