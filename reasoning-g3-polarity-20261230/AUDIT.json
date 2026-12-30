@@ -1,0 +1,40 @@
+{
+  "crossed": {
+    "cues": {
+      "en/r_fact/0": 720,
+      "en/r_fact/1": 72,
+      "en/r_fact/2": 72,
+      "en/r_if/0": 72,
+      "en/r_if/1": 72,
+      "en/r_if/2": 72,
+      "en/r_ifnot/1": 216,
+      "en/r_not/1": 216,
+      "uk/r_fact/0": 720,
+      "uk/r_fact/1": 72,
+      "uk/r_fact/2": 72,
+      "uk/r_if/0": 72,
+      "uk/r_if/1": 72,
+      "uk/r_if/2": 72,
+      "uk/r_ifnot/1": 216,
+      "uk/r_not/1": 216
+    },
+    "pairs": 432,
+    "rows": 864,
+    "worlds": 216
+  },
+  "plain": {
+    "cues": {
+      "en/r_fact/0": 864,
+      "en/r_if/0": 216,
+      "en/r_ifnot/1": 216,
+      "en/r_not/1": 216,
+      "uk/r_fact/0": 864,
+      "uk/r_if/0": 216,
+      "uk/r_ifnot/1": 216,
+      "uk/r_not/1": 216
+    },
+    "pairs": 432,
+    "rows": 864,
+    "worlds": 216
+  }
+}
