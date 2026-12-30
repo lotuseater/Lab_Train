@@ -1,0 +1,259 @@
+{
+  "160_token_diagnostic": {
+    "baseline": {
+      "base": {
+        "answer_cut": 5247,
+        "answer_tokens_uncut": 2776928,
+        "excluded": 6999,
+        "kept_tokens": 11169696,
+        "max_uncut_tokens": 1901,
+        "prompt_cut": 42603,
+        "prompt_tokens_uncut": 16232227,
+        "rows": 96507,
+        "skipped": 0
+      }
+    },
+    "treatment": {
+      "base": {
+        "answer_cut": 4338,
+        "answer_tokens_uncut": 2063738,
+        "excluded": 6999,
+        "kept_tokens": 8588096,
+        "max_uncut_tokens": 1901,
+        "prompt_cut": 34644,
+        "prompt_tokens_uncut": 12783176,
+        "rows": 74130,
+        "skipped": 0
+      },
+      "logic-lt360/en": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 12546,
+        "excluded": 0,
+        "kept_tokens": 861055,
+        "max_uncut_tokens": 156,
+        "prompt_cut": 0,
+        "prompt_tokens_uncut": 848509,
+        "rows": 6273,
+        "skipped": 0
+      },
+      "logic-lt360/uk": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 11154,
+        "excluded": 0,
+        "kept_tokens": 892320,
+        "max_uncut_tokens": 301,
+        "prompt_cut": 5577,
+        "prompt_tokens_uncut": 1372975,
+        "rows": 5577,
+        "skipped": 0
+      },
+      "logic-lt374/en": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 2962,
+        "excluded": 0,
+        "kept_tokens": 231329,
+        "max_uncut_tokens": 175,
+        "prompt_cut": 743,
+        "prompt_tokens_uncut": 236047,
+        "rows": 1481,
+        "skipped": 0
+      },
+      "logic-lt374/uk": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 2612,
+        "excluded": 0,
+        "kept_tokens": 208960,
+        "max_uncut_tokens": 361,
+        "prompt_cut": 1306,
+        "prompt_tokens_uncut": 424132,
+        "rows": 1306,
+        "skipped": 0
+      },
+      "logic-lt375/en": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 1950,
+        "excluded": 0,
+        "kept_tokens": 139041,
+        "max_uncut_tokens": 153,
+        "prompt_cut": 0,
+        "prompt_tokens_uncut": 137091,
+        "rows": 975,
+        "skipped": 0
+      },
+      "logic-lt375/uk": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 1730,
+        "excluded": 0,
+        "kept_tokens": 138400,
+        "max_uncut_tokens": 270,
+        "prompt_cut": 865,
+        "prompt_tokens_uncut": 216455,
+        "rows": 865,
+        "skipped": 0
+      },
+      "logic-lt377/en": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 6266,
+        "excluded": 0,
+        "kept_tokens": 501280,
+        "max_uncut_tokens": 255,
+        "prompt_cut": 3133,
+        "prompt_tokens_uncut": 656715,
+        "rows": 3133,
+        "skipped": 0
+      },
+      "logic-lt377/uk": {
+        "answer_cut": 0,
+        "answer_tokens_uncut": 5534,
+        "excluded": 0,
+        "kept_tokens": 442720,
+        "max_uncut_tokens": 350,
+        "prompt_cut": 2767,
+        "prompt_tokens_uncut": 823021,
+        "rows": 2767,
+        "skipped": 0
+      }
+    }
+  },
+  "baseline": {
+    "base": {
+      "answer_cut": 2009,
+      "answer_tokens_kept": 2465623,
+      "answer_tokens_uncut": 2776928,
+      "excluded": 6999,
+      "kept_tokens": 16992248,
+      "max_uncut_tokens": 1901,
+      "prompt_cut": 12345,
+      "prompt_tokens_uncut": 16232227,
+      "rows": 96507,
+      "skipped": 0
+    }
+  },
+  "cap": 384,
+  "reader_source": "1be256bb8",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "totals": {
+    "baseline": {
+      "answer_tokens_kept": 2465623,
+      "kept_tokens": 16992248
+    },
+    "teacher": {
+      "answer_tokens_kept": 44754,
+      "kept_tokens": 4759699
+    },
+    "treatment": {
+      "answer_tokens_kept": 1867411,
+      "kept_tokens": 18036778
+    }
+  },
+  "treatment": {
+    "base": {
+      "answer_cut": 1566,
+      "answer_tokens_kept": 1822657,
+      "answer_tokens_uncut": 2063738,
+      "excluded": 6999,
+      "kept_tokens": 13277079,
+      "max_uncut_tokens": 1901,
+      "prompt_cut": 9669,
+      "prompt_tokens_uncut": 12783176,
+      "rows": 74130,
+      "skipped": 0
+    },
+    "logic-lt360/en": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 12546,
+      "answer_tokens_uncut": 12546,
+      "excluded": 0,
+      "kept_tokens": 861055,
+      "max_uncut_tokens": 156,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 848509,
+      "rows": 6273,
+      "skipped": 0
+    },
+    "logic-lt360/uk": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 11154,
+      "answer_tokens_uncut": 11154,
+      "excluded": 0,
+      "kept_tokens": 1384129,
+      "max_uncut_tokens": 301,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 1372975,
+      "rows": 5577,
+      "skipped": 0
+    },
+    "logic-lt374/en": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 2962,
+      "answer_tokens_uncut": 2962,
+      "excluded": 0,
+      "kept_tokens": 239009,
+      "max_uncut_tokens": 175,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 236047,
+      "rows": 1481,
+      "skipped": 0
+    },
+    "logic-lt374/uk": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 2612,
+      "answer_tokens_uncut": 2612,
+      "excluded": 0,
+      "kept_tokens": 426744,
+      "max_uncut_tokens": 361,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 424132,
+      "rows": 1306,
+      "skipped": 0
+    },
+    "logic-lt375/en": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 1950,
+      "answer_tokens_uncut": 1950,
+      "excluded": 0,
+      "kept_tokens": 139041,
+      "max_uncut_tokens": 153,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 137091,
+      "rows": 975,
+      "skipped": 0
+    },
+    "logic-lt375/uk": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 1730,
+      "answer_tokens_uncut": 1730,
+      "excluded": 0,
+      "kept_tokens": 218185,
+      "max_uncut_tokens": 270,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 216455,
+      "rows": 865,
+      "skipped": 0
+    },
+    "logic-lt377/en": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 6266,
+      "answer_tokens_uncut": 6266,
+      "excluded": 0,
+      "kept_tokens": 662981,
+      "max_uncut_tokens": 255,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 656715,
+      "rows": 3133,
+      "skipped": 0
+    },
+    "logic-lt377/uk": {
+      "answer_cut": 0,
+      "answer_tokens_kept": 5534,
+      "answer_tokens_uncut": 5534,
+      "excluded": 0,
+      "kept_tokens": 828555,
+      "max_uncut_tokens": 350,
+      "prompt_cut": 0,
+      "prompt_tokens_uncut": 823021,
+      "rows": 2767,
+      "skipped": 0
+    }
+  }
+}
