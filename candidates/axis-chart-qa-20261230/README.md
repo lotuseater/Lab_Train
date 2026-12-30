@@ -19,6 +19,16 @@ cmp axis-chart-qa-v1.zip /tmp/axis-chart-reproduced.zip
 
 Rows carry relative PNG paths within the split. Preserve the actual decoded pixels and keep IDs, split names, group IDs and image paths out of the model prompt. The generator checks an independent RGB reader against intended values, PNG decoding/CRC, distinct causal pairs, invariant pairs, identical calibration-hidden pixels, and zero image overlap across splits. The archive manifest pins every payload file. Data are CC0-1.0, see LICENSE-DATA.md.
 
+## Stage C local staging
+
+For the mixed chart/frame pilot, materialize only the train and held splits beside the trainer, using Python 3.11+ and an existing parent directory:
+
+```sh
+python3 materialize.py /path/to/run-data/axis-chart-qa-v1
+```
+
+The command checks the pinned ZIP hash, verifies every selected member and returns JSON with the resolved `axis_root`, archive hash and train/held row hashes. Use the returned root with `--picture-axis-root` when the run catalog admits `axis_mix`. It stages 866 files, including 864 PNGs. The dev split stays in the archive. An existing tree is reused only if its files exactly match. The command refuses a partial or altered tree and leaves its bytes as they were. Frame assets are staged by the existing frame path.
+
 ## Recommended use
 
 First qualify a read-only visual baseline on the exact Combined host and processor. Then test a small fixed-tower 2B image/text-matched pilot with image, swapped image and no-image controls. For each intervention measure both-correct, same-answer invariance, abstention and text retention separately. Promote a static mix only after same-family and held-renderer metrics, measured fit and ordinary retention. The existing Stage C picture selector needs a separate static reader or a mixed-bank adapter. This archive adds no training job or default. The shared bitmap alphabet, object palette and simple axis styles give no natural-image generalization claim.
