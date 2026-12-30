@@ -1,0 +1,384 @@
+baker	12	14	18	20	the nurse is Leo . the baker is Eve . Eve says Beth looks calm ; Leo says Dave looks happy .
+nurse	18	20	12	14	the nurse is Leo . the baker is Eve . Eve says Beth looks calm ; Leo says Dave looks happy .
+dancer	12	14	18	16	Eve is the pilot . the dancer is Ada . Ada says June looks calm and sad describes Liam , says Eve .
+pilot	18	16	12	14	Eve is the pilot . the dancer is Ada . Ada says June looks calm and sad describes Liam , says Eve .
+teacher	10	12	17	19	Ivy is the singer . Eve is the teacher . Erin looks kind , says Eve . June looks happy , says Ivy .
+singer	17	19	10	12	Ivy is the singer . Eve is the teacher . Erin looks kind , says Eve . June looks happy , says Ivy .
+teacher	10	12	21	19	Ada is the teacher . Leo is the nurse . Beth looks sad , says Ada ; Leo says happy describes Liam .
+nurse	21	19	10	12	Ada is the teacher . Leo is the nurse . Beth looks sad , says Ada ; Leo says happy describes Liam .
+writer	12	10	19	17	Tom is the writer . the judge is Ivy . proud describes Paul , says Tom . bold describes Neil , says Ivy .
+judge	19	17	12	10	Tom is the writer . the judge is Ivy . proud describes Paul , says Tom . bold describes Neil , says Ivy .
+writer	14	12	18	16	the judge is Ivy . the writer is Max . Max says happy describes Karl and tired describes Mona , says Ivy .
+judge	18	16	14	12	the judge is Ivy . the writer is Max . Max says happy describes Karl and tired describes Mona , says Ivy .
+judge	14	12	20	18	Max is the nurse . the judge is Eve . Eve says bold describes June . Max says shy describes Glen .
+nurse	20	18	14	12	Max is the nurse . the judge is Eve . Eve says bold describes June . Max says shy describes Glen .
+singer	12	10	19	17	Max is the singer . Leo is the writer . brave describes Mona , says Max . tired describes Glen , says Leo .
+writer	19	17	12	10	Max is the singer . Leo is the writer . brave describes Mona , says Max . tired describes Glen , says Leo .
+driver	12	10	19	21	Max is the driver . the judge is Leo . brave describes Karl , says Max ; Leo says Fred looks kind .
+judge	19	21	12	10	Max is the driver . the judge is Leo . brave describes Karl , says Max ; Leo says Fred looks kind .
+poet	10	12	21	19	the poet is Ada . Leo is the pilot . Erin looks calm , says Ada . Leo says shy describes Opal .
+pilot	21	19	10	12	the poet is Ada . Leo is the pilot . Erin looks calm , says Ada . Leo says shy describes Opal .
+driver	10	12	19	21	the driver is Ada . Max is the baker . Karl looks sad , says Ada ; Max says Liam looks shy .
+baker	19	21	10	12	the driver is Ada . Max is the baker . Karl looks sad , says Ada ; Max says Liam looks shy .
+baker	14	12	18	16	the baker is Tom . Max is the teacher . Tom says sad describes Mona . shy describes Fred , says Max .
+teacher	18	16	14	12	the baker is Tom . Max is the teacher . Tom says sad describes Mona . shy describes Fred , says Max .
+singer	12	10	21	19	Max is the judge . Tom is the singer . calm describes Mona , says Tom ; Max says brave describes Inez .
+judge	21	19	12	10	Max is the judge . Tom is the singer . calm describes Mona , says Tom ; Max says brave describes Inez .
+poet	12	14	16	18	the poet is Ivy . Ada is the writer . Ivy says Neil looks tired . Glen looks brave , says Ada .
+writer	16	18	12	14	the poet is Ivy . Ada is the writer . Ivy says Neil looks tired . Glen looks brave , says Ada .
+baker	10	12	21	19	the baker is Tom . the doctor is Ivy . Opal looks quiet , says Tom and Ivy says bold describes Dave .
+doctor	21	19	10	12	the baker is Tom . the doctor is Ivy . Opal looks quiet , says Tom and Ivy says bold describes Dave .
+nurse	12	10	21	19	the baker is Tom . Leo is the nurse . smart describes Beth , says Leo . Tom says shy describes Erin .
+baker	21	19	12	10	the baker is Tom . Leo is the nurse . smart describes Beth , says Leo . Tom says shy describes Erin .
+judge	12	10	19	17	Tom is the baker . Ada is the judge . tired describes Opal , says Ada and kind describes Inez , says Tom .
+baker	19	17	12	10	Tom is the baker . Ada is the judge . tired describes Opal , says Ada and kind describes Inez , says Tom .
+driver	12	14	20	18	Ivy is the dancer . Eve is the driver . Eve says Dave looks proud . Ivy says eager describes Mona .
+dancer	20	18	12	14	Ivy is the dancer . Eve is the driver . Eve says Dave looks proud . Ivy says eager describes Mona .
+writer	10	12	19	21	Max is the writer . Ada is the pilot . Hana looks smart , says Max ; Ada says Fred looks bold .
+pilot	19	21	10	12	Max is the writer . Ada is the pilot . Hana looks smart , says Max ; Ada says Fred looks bold .
+poet	12	10	19	17	Leo is the pilot . the poet is Ada . quiet describes Beth , says Ada . tired describes Glen , says Leo .
+pilot	19	17	12	10	Leo is the pilot . the poet is Ada . quiet describes Beth , says Ada . tired describes Glen , says Leo .
+doctor	10	12	17	19	Tom is the doctor . the poet is Ada . Erin looks smart , says Tom ; Alan looks calm , says Ada .
+poet	17	19	10	12	Tom is the doctor . the poet is Ada . Erin looks smart , says Tom ; Alan looks calm , says Ada .
+pilot	10	12	19	17	the poet is Ada . the pilot is Tom . June looks bold , says Tom . sad describes Glen , says Ada .
+poet	19	17	10	12	the poet is Ada . the pilot is Tom . June looks bold , says Tom . sad describes Glen , says Ada .
+pilot	12	14	18	20	the pilot is Ada . the doctor is Max . Ada says Inez looks kind . Max says Karl looks smart .
+doctor	18	20	12	14	the pilot is Ada . the doctor is Max . Ada says Inez looks kind . Max says Karl looks smart .
+cook	12	10	19	21	the cook is Tom . the nurse is Ada . brave describes Glen , says Tom and Ada says Mona looks tired .
+nurse	19	21	12	10	the cook is Tom . the nurse is Ada . brave describes Glen , says Tom and Ada says Mona looks tired .
+pilot	14	12	20	18	Leo is the judge . the pilot is Max . Max says kind describes Hana . Leo says shy describes Opal .
+judge	20	18	14	12	Leo is the judge . the pilot is Max . Max says kind describes Hana . Leo says shy describes Opal .
+baker	12	14	18	16	the baker is Eve . Tom is the driver . Eve says Inez looks sad . proud describes Mona , says Tom .
+driver	18	16	12	14	the baker is Eve . Tom is the driver . Eve says Inez looks sad . proud describes Mona , says Tom .
+nurse	12	10	17	19	the nurse is Max . the doctor is Ada . brave describes Paul , says Max ; Erin looks happy , says Ada .
+doctor	17	19	12	10	the nurse is Max . the doctor is Ada . brave describes Paul , says Max ; Erin looks happy , says Ada .
+poet	14	12	20	18	the nurse is Tom . Ada is the poet . Ada says sad describes Neil and Tom says brave describes Opal .
+nurse	20	18	14	12	the nurse is Tom . Ada is the poet . Ada says sad describes Neil and Tom says brave describes Opal .
+driver	12	10	19	17	the driver is Max . the pilot is Eve . eager describes Erin , says Max ; bold describes Alan , says Eve .
+pilot	19	17	12	10	the driver is Max . the pilot is Eve . eager describes Erin , says Max ; bold describes Alan , says Eve .
+poet	10	12	19	17	Eve is the nurse . Max is the poet . Opal looks calm , says Max ; tired describes Paul , says Eve .
+nurse	19	17	10	12	Eve is the nurse . Max is the poet . Opal looks calm , says Max ; tired describes Paul , says Eve .
+nurse	12	10	17	19	Ada is the nurse . Leo is the teacher . brave describes Cara , says Ada and Fred looks proud , says Leo .
+teacher	17	19	12	10	Ada is the nurse . Leo is the teacher . brave describes Cara , says Ada and Fred looks proud , says Leo .
+judge	14	12	16	18	Tom is the teacher . the judge is Max . Max says kind describes Paul . Dave looks smart , says Tom .
+teacher	16	18	14	12	Tom is the teacher . the judge is Max . Max says kind describes Paul . Dave looks smart , says Tom .
+writer	10	12	21	19	Max is the writer . the dancer is Ivy . Paul looks brave , says Max ; Ivy says sad describes Hana .
+dancer	21	19	10	12	Max is the writer . the dancer is Ivy . Paul looks brave , says Max ; Ivy says sad describes Hana .
+singer	12	10	17	19	Tom is the nurse . the singer is Max . sad describes Mona , says Max and June looks brave , says Tom .
+nurse	17	19	12	10	Tom is the nurse . the singer is Max . sad describes Mona , says Max and June looks brave , says Tom .
+baker	14	12	16	18	Leo is the baker . Eve is the judge . Leo says brave describes Alan . Opal looks bold , says Eve .
+judge	16	18	14	12	Leo is the baker . Eve is the judge . Leo says brave describes Alan . Opal looks bold , says Eve .
+dancer	14	12	20	18	Tom is the writer . Ivy is the dancer . Ivy says sad describes Hana and Tom says proud describes Alan .
+writer	20	18	14	12	Tom is the writer . Ivy is the dancer . Ivy says sad describes Hana and Tom says proud describes Alan .
+singer	12	10	21	19	Ivy is the singer . the poet is Max . happy describes Mona , says Ivy ; Max says quiet describes Karl .
+poet	21	19	12	10	Ivy is the singer . the poet is Max . happy describes Mona , says Ivy ; Max says quiet describes Karl .
+nurse	12	14	16	18	the nurse is Ada . the pilot is Tom . Ada says Erin looks kind ; Inez looks tired , says Tom .
+pilot	16	18	12	14	the nurse is Ada . the pilot is Tom . Ada says Erin looks kind ; Inez looks tired , says Tom .
+doctor	14	12	16	18	Ivy is the singer . Max is the doctor . Max says sad describes Opal ; Inez looks shy , says Ivy .
+singer	16	18	14	12	Ivy is the singer . Max is the doctor . Max says sad describes Opal ; Inez looks shy , says Ivy .
+writer	12	14	20	18	Ivy is the writer . Ada is the nurse . Ivy says Neil looks kind ; Ada says eager describes Mona .
+nurse	20	18	12	14	Ivy is the writer . Ada is the nurse . Ivy says Neil looks kind ; Ada says eager describes Mona .
+poet	14	12	18	20	the poet is Ivy . the writer is Ada . Ivy says sad describes Karl ; Ada says June looks bold .
+writer	18	20	14	12	the poet is Ivy . the writer is Ada . Ivy says sad describes Karl ; Ada says June looks bold .
+judge	12	10	19	17	the driver is Ada . Leo is the judge . eager describes Erin , says Leo . happy describes Dave , says Ada .
+driver	19	17	12	10	the driver is Ada . Leo is the judge . eager describes Erin , says Leo . happy describes Dave , says Ada .
+nurse	14	12	20	18	the nurse is Eve . Tom is the poet . Eve says happy describes Mona and Tom says brave describes Cara .
+poet	20	18	14	12	the nurse is Eve . Tom is the poet . Eve says happy describes Mona and Tom says brave describes Cara .
+doctor	10	12	21	19	Leo is the doctor . the teacher is Max . Alan looks happy , says Leo and Max says quiet describes Hana .
+teacher	21	19	10	12	Leo is the doctor . the teacher is Max . Alan looks happy , says Leo and Max says quiet describes Hana .
+singer	14	12	18	16	Leo is the singer . Eve is the teacher . Leo says calm describes Inez ; quiet describes Paul , says Eve .
+teacher	18	16	14	12	Leo is the singer . Eve is the teacher . Leo says calm describes Inez ; quiet describes Paul , says Eve .
+doctor	12	14	18	20	the doctor is Ada . Ivy is the pilot . Ada says Erin looks proud . Ivy says Inez looks kind .
+pilot	18	20	12	14	the doctor is Ada . Ivy is the pilot . Ada says Erin looks proud . Ivy says Inez looks kind .
+writer	10	12	19	21	the nurse is Tom . Ada is the writer . Glen looks shy , says Ada . Tom says Fred looks bold .
+nurse	19	21	10	12	the nurse is Tom . Ada is the writer . Glen looks shy , says Ada . Tom says Fred looks bold .
+pilot	12	14	18	16	the pilot is Tom . Ivy is the nurse . Tom says Paul looks kind ; bold describes Opal , says Ivy .
+nurse	18	16	12	14	the pilot is Tom . Ivy is the nurse . Tom says Paul looks kind ; bold describes Opal , says Ivy .
+driver	14	12	20	18	the driver is Max . Eve is the singer . Max says bold describes June ; Eve says quiet describes Fred .
+singer	20	18	14	12	the driver is Max . Eve is the singer . Max says bold describes June ; Eve says quiet describes Fred .
+singer	12	10	19	17	the singer is Leo . Ivy is the cook . brave describes Inez , says Leo and tired describes Karl , says Ivy .
+cook	19	17	12	10	the singer is Leo . Ivy is the cook . brave describes Inez , says Leo and tired describes Karl , says Ivy .
+teacher	10	12	21	19	Max is the writer . Leo is the teacher . Dave looks sad , says Leo ; Max says happy describes Opal .
+writer	21	19	10	12	Max is the writer . Leo is the teacher . Dave looks sad , says Leo ; Max says happy describes Opal .
+dancer	12	14	18	20	Ivy is the dancer . the doctor is Eve . Ivy says Glen looks happy ; Eve says Neil looks quiet .
+doctor	18	20	12	14	Ivy is the dancer . the doctor is Eve . Ivy says Glen looks happy ; Eve says Neil looks quiet .
+singer	12	10	21	19	Max is the baker . the singer is Eve . smart describes Opal , says Eve ; Max says proud describes Erin .
+baker	21	19	12	10	Max is the baker . the singer is Eve . smart describes Opal , says Eve ; Max says proud describes Erin .
+doctor	12	10	19	17	the writer is Tom . the doctor is Leo . kind describes Hana , says Leo and proud describes Dave , says Tom .
+writer	19	17	12	10	the writer is Tom . the doctor is Leo . kind describes Hana , says Leo and proud describes Dave , says Tom .
+poet	12	14	18	20	Leo is the poet . the judge is Tom . Leo says Neil looks tired . Tom says Dave looks proud .
+judge	18	20	12	14	Leo is the poet . the judge is Tom . Leo says Neil looks tired . Tom says Dave looks proud .
+cook	12	14	18	16	Eve is the cook . Max is the dancer . Eve says Paul looks brave and proud describes Dave , says Max .
+dancer	18	16	12	14	Eve is the cook . Max is the dancer . Eve says Paul looks brave and proud describes Dave , says Max .
+poet	12	10	19	17	Ada is the singer . Max is the poet . calm describes Beth , says Max and shy describes Alan , says Ada .
+singer	19	17	12	10	Ada is the singer . Max is the poet . calm describes Beth , says Max and shy describes Alan , says Ada .
+pilot	12	14	16	18	the dancer is Eve . the pilot is Ivy . Ivy says Inez looks eager and Paul looks sad , says Eve .
+dancer	16	18	12	14	the dancer is Eve . the pilot is Ivy . Ivy says Inez looks eager and Paul looks sad , says Eve .
+judge	14	12	18	16	Ada is the judge . Ivy is the doctor . Ada says bold describes Opal . tired describes Alan , says Ivy .
+doctor	18	16	14	12	Ada is the judge . Ivy is the doctor . Ada says bold describes Opal . tired describes Alan , says Ivy .
+singer	10	12	17	19	the singer is Leo . Ada is the poet . Inez looks eager , says Leo and Mona looks calm , says Ada .
+poet	17	19	10	12	the singer is Leo . Ada is the poet . Inez looks eager , says Leo and Mona looks calm , says Ada .
+nurse	14	12	18	16	Tom is the writer . Ivy is the nurse . Ivy says proud describes Hana and brave describes Inez , says Tom .
+writer	18	16	14	12	Tom is the writer . Ivy is the nurse . Ivy says proud describes Hana and brave describes Inez , says Tom .
+doctor	10	12	21	19	the judge is Tom . Leo is the doctor . Erin looks eager , says Leo . Tom says sad describes Hana .
+judge	21	19	10	12	the judge is Tom . Leo is the doctor . Erin looks eager , says Leo . Tom says sad describes Hana .
+teacher	10	12	21	19	the nurse is Ada . the teacher is Leo . Liam looks shy , says Leo ; Ada says brave describes Beth .
+nurse	21	19	10	12	the nurse is Ada . the teacher is Leo . Liam looks shy , says Leo ; Ada says brave describes Beth .
+driver	10	12	19	17	Eve is the pilot . the driver is Max . Beth looks proud , says Max ; kind describes Erin , says Eve .
+pilot	19	17	10	12	Eve is the pilot . the driver is Max . Beth looks proud , says Max ; kind describes Erin , says Eve .
+nurse	14	12	20	18	the baker is Max . the nurse is Ivy . Ivy says calm describes Hana ; Max says brave describes Mona .
+baker	20	18	14	12	the baker is Max . the nurse is Ivy . Ivy says calm describes Hana ; Max says brave describes Mona .
+judge	12	14	20	18	Ada is the nurse . the judge is Tom . Tom says Dave looks calm ; Ada says brave describes Karl .
+nurse	20	18	12	14	Ada is the nurse . the judge is Tom . Tom says Dave looks calm ; Ada says brave describes Karl .
+driver	12	10	19	21	the dancer is Ivy . Eve is the driver . shy describes Paul , says Eve ; Ivy says Alan looks kind .
+dancer	19	21	12	10	the dancer is Ivy . Eve is the driver . shy describes Paul , says Eve ; Ivy says Alan looks kind .
+judge	10	12	19	17	Ada is the dancer . Tom is the judge . Karl looks quiet , says Tom and kind describes Cara , says Ada .
+dancer	19	17	10	12	Ada is the dancer . Tom is the judge . Karl looks quiet , says Tom and kind describes Cara , says Ada .
+cook	14	12	18	16	the baker is Ada . Tom is the cook . Tom says smart describes Paul . brave describes Cara , says Ada .
+baker	18	16	14	12	the baker is Ada . Tom is the cook . Tom says smart describes Paul . brave describes Cara , says Ada .
+teacher	14	12	18	16	Eve is the cook . the teacher is Max . Max says bold describes Cara and sad describes Karl , says Eve .
+cook	18	16	14	12	Eve is the cook . the teacher is Max . Max says bold describes Cara and sad describes Karl , says Eve .
+driver	10	12	21	19	Max is the driver . the teacher is Eve . Cara looks happy , says Max ; Eve says shy describes Glen .
+teacher	21	19	10	12	Max is the driver . the teacher is Eve . Cara looks happy , says Max ; Eve says shy describes Glen .
+judge	12	10	17	19	Leo is the teacher . the judge is Tom . eager describes Erin , says Tom and Paul looks happy , says Leo .
+teacher	17	19	12	10	Leo is the teacher . the judge is Tom . eager describes Erin , says Tom and Paul looks happy , says Leo .
+cook	10	12	19	17	the driver is Leo . the cook is Ada . Alan looks kind , says Ada and proud describes Glen , says Leo .
+driver	19	17	10	12	the driver is Leo . the cook is Ada . Alan looks kind , says Ada and proud describes Glen , says Leo .
+judge	12	10	21	19	the poet is Tom . Ada is the judge . proud describes Cara , says Ada . Tom says happy describes Hana .
+poet	21	19	12	10	the poet is Tom . Ada is the judge . proud describes Cara , says Ada . Tom says happy describes Hana .
+pilot	12	10	19	17	the pilot is Eve . the poet is Ivy . happy describes Liam , says Eve ; proud describes Glen , says Ivy .
+poet	19	17	12	10	the pilot is Eve . the poet is Ivy . happy describes Liam , says Eve ; proud describes Glen , says Ivy .
+writer	14	12	18	20	the doctor is Eve . the writer is Ada . Ada says smart describes Alan . Eve says Paul looks happy .
+doctor	18	20	14	12	the doctor is Eve . the writer is Ada . Ada says smart describes Alan . Eve says Paul looks happy .
+writer	12	10	19	17	the writer is Max . Ivy is the dancer . proud describes Karl , says Max ; brave describes Neil , says Ivy .
+dancer	19	17	12	10	the writer is Max . Ivy is the dancer . proud describes Karl , says Max ; brave describes Neil , says Ivy .
+poet	14	12	16	18	the poet is Ivy . the doctor is Max . Ivy says eager describes Cara and Beth looks kind , says Max .
+doctor	16	18	14	12	the poet is Ivy . the doctor is Max . Ivy says eager describes Cara and Beth looks kind , says Max .
+teacher	12	14	18	16	Max is the teacher . Eve is the poet . Max says Alan looks tired ; eager describes June , says Eve .
+poet	18	16	12	14	Max is the teacher . Eve is the poet . Max says Alan looks tired ; eager describes June , says Eve .
+cook	12	14	20	18	the writer is Tom . the cook is Max . Max says Beth looks eager . Tom says happy describes Karl .
+writer	20	18	12	14	the writer is Tom . the cook is Max . Max says Beth looks eager . Tom says happy describes Karl .
+cook	12	10	17	19	the cook is Max . the doctor is Eve . kind describes Dave , says Max and Alan looks brave , says Eve .
+doctor	17	19	12	10	the cook is Max . the doctor is Eve . kind describes Dave , says Max and Alan looks brave , says Eve .
+judge	10	12	19	21	the judge is Leo . the cook is Max . Fred looks sad , says Leo ; Max says June looks calm .
+cook	19	21	10	12	the judge is Leo . the cook is Max . Fred looks sad , says Leo ; Max says June looks calm .
+writer	10	12	19	21	the writer is Eve . Max is the poet . Alan looks sad , says Eve . Max says Paul looks bold .
+poet	19	21	10	12	the writer is Eve . Max is the poet . Alan looks sad , says Eve . Max says Paul looks bold .
+writer	10	12	21	19	the dancer is Eve . Tom is the writer . Alan looks kind , says Tom . Eve says smart describes Fred .
+dancer	21	19	10	12	the dancer is Eve . Tom is the writer . Alan looks kind , says Tom . Eve says smart describes Fred .
+singer	14	12	16	18	the teacher is Leo . the singer is Ivy . Ivy says sad describes Karl ; Opal looks proud , says Leo .
+teacher	16	18	14	12	the teacher is Leo . the singer is Ivy . Ivy says sad describes Karl ; Opal looks proud , says Leo .
+cook	10	12	19	21	Ada is the cook . the poet is Tom . Mona looks happy , says Ada . Tom says Fred looks eager .
+poet	19	21	10	12	Ada is the cook . the poet is Tom . Mona looks happy , says Ada . Tom says Fred looks eager .
+teacher	14	12	16	18	Ivy is the teacher . the driver is Eve . Ivy says happy describes Glen and Liam looks tired , says Eve .
+driver	16	18	14	12	Ivy is the teacher . the driver is Eve . Ivy says happy describes Glen and Liam looks tired , says Eve .
+poet	14	12	18	20	Ada is the nurse . Max is the poet . Max says sad describes Glen . Ada says Beth looks happy .
+nurse	18	20	14	12	Ada is the nurse . Max is the poet . Max says sad describes Glen . Ada says Beth looks happy .
+doctor	10	12	17	19	the doctor is Tom . the pilot is Max . Neil looks bold , says Tom and Opal looks quiet , says Max .
+pilot	17	19	10	12	the doctor is Tom . the pilot is Max . Neil looks bold , says Tom and Opal looks quiet , says Max .
+poet	12	10	19	17	the poet is Ada . Eve is the dancer . kind describes June , says Ada . eager describes Fred , says Eve .
+dancer	19	17	12	10	the poet is Ada . Eve is the dancer . kind describes June , says Ada . eager describes Fred , says Eve .
+cook	12	10	19	17	the cook is Ada . the dancer is Leo . proud describes Neil , says Ada and happy describes Paul , says Leo .
+dancer	19	17	12	10	the cook is Ada . the dancer is Leo . proud describes Neil , says Ada and happy describes Paul , says Leo .
+baker	14	12	20	18	the poet is Ada . the baker is Eve . Eve says calm describes Paul and Ada says quiet describes Karl .
+poet	20	18	14	12	the poet is Ada . the baker is Eve . Eve says calm describes Paul and Ada says quiet describes Karl .
+cook	14	12	20	18	Ada is the cook . the teacher is Eve . Ada says quiet describes Liam ; Eve says kind describes Opal .
+teacher	20	18	14	12	Ada is the cook . the teacher is Eve . Ada says quiet describes Liam ; Eve says kind describes Opal .
+doctor	14	12	20	18	the nurse is Max . Tom is the doctor . Tom says brave describes Inez and Max says eager describes Karl .
+nurse	20	18	14	12	the nurse is Max . Tom is the doctor . Tom says brave describes Inez and Max says eager describes Karl .
+writer	10	12	17	19	Eve is the writer . Leo is the doctor . Cara looks quiet , says Eve . June looks calm , says Leo .
+doctor	17	19	10	12	Eve is the writer . Leo is the doctor . Cara looks quiet , says Eve . June looks calm , says Leo .
+teacher	12	10	19	17	the pilot is Leo . the teacher is Ivy . bold describes Alan , says Ivy ; shy describes Neil , says Leo .
+pilot	19	17	12	10	the pilot is Leo . the teacher is Ivy . bold describes Alan , says Ivy ; shy describes Neil , says Leo .
+writer	12	14	18	20	the judge is Leo . the writer is Max . Max says Inez looks eager ; Leo says Mona looks proud .
+judge	18	20	12	14	the judge is Leo . the writer is Max . Max says Inez looks eager ; Leo says Mona looks proud .
+baker	14	12	16	18	Tom is the cook . the baker is Eve . Eve says kind describes Alan ; Dave looks proud , says Tom .
+cook	16	18	14	12	Tom is the cook . the baker is Eve . Eve says kind describes Alan ; Dave looks proud , says Tom .
+writer	12	10	19	21	the singer is Ada . Leo is the writer . quiet describes Fred , says Leo . Ada says Karl looks brave .
+singer	19	21	12	10	the singer is Ada . Leo is the writer . quiet describes Fred , says Leo . Ada says Karl looks brave .
+driver	14	12	20	18	the driver is Leo . Eve is the teacher . Leo says quiet describes Alan ; Eve says shy describes Karl .
+teacher	20	18	14	12	the driver is Leo . Eve is the teacher . Leo says quiet describes Alan ; Eve says shy describes Karl .
+driver	10	12	19	17	the dancer is Ivy . the driver is Max . Beth looks calm , says Max ; smart describes Inez , says Ivy .
+dancer	19	17	10	12	the dancer is Ivy . the driver is Max . Beth looks calm , says Max ; smart describes Inez , says Ivy .
+cook	12	14	18	16	Max is the nurse . the cook is Leo . Leo says Beth looks proud and quiet describes Inez , says Max .
+nurse	18	16	12	14	Max is the nurse . the cook is Leo . Leo says Beth looks proud and quiet describes Inez , says Max .
+teacher	12	14	16	18	the teacher is Tom . the poet is Leo . Tom says Erin looks proud and Neil looks calm , says Leo .
+poet	16	18	12	14	the teacher is Tom . the poet is Leo . Tom says Erin looks proud and Neil looks calm , says Leo .
+driver	12	10	21	19	Ivy is the driver . the nurse is Max . calm describes Beth , says Ivy and Max says proud describes Cara .
+nurse	21	19	12	10	Ivy is the driver . the nurse is Max . calm describes Beth , says Ivy and Max says proud describes Cara .
+teacher	12	10	19	17	Ivy is the teacher . Leo is the dancer . kind describes Glen , says Ivy and sad describes Erin , says Leo .
+dancer	19	17	12	10	Ivy is the teacher . Leo is the dancer . kind describes Glen , says Ivy and sad describes Erin , says Leo .
+dancer	14	12	18	20	Max is the writer . Ivy is the dancer . Ivy says bold describes Liam and Max says Alan looks shy .
+writer	18	20	14	12	Max is the writer . Ivy is the dancer . Ivy says bold describes Liam and Max says Alan looks shy .
+cook	10	12	19	17	Ivy is the cook . Eve is the pilot . Liam looks shy , says Ivy ; smart describes Glen , says Eve .
+pilot	19	17	10	12	Ivy is the cook . Eve is the pilot . Liam looks shy , says Ivy ; smart describes Glen , says Eve .
+pilot	12	14	20	18	Ivy is the doctor . the pilot is Leo . Leo says Alan looks happy and Ivy says quiet describes Erin .
+doctor	20	18	12	14	Ivy is the doctor . the pilot is Leo . Leo says Alan looks happy and Ivy says quiet describes Erin .
+pilot	14	12	16	18	Leo is the pilot . the cook is Tom . Leo says shy describes Cara and Fred looks proud , says Tom .
+cook	16	18	14	12	Leo is the pilot . the cook is Tom . Leo says shy describes Cara and Fred looks proud , says Tom .
+dancer	12	14	18	20	the dancer is Max . Tom is the doctor . Max says Karl looks sad . Tom says Liam looks shy .
+doctor	18	20	12	14	the dancer is Max . Tom is the doctor . Max says Karl looks sad . Tom says Liam looks shy .
+driver	10	12	19	17	the driver is Leo . the writer is Ivy . Hana looks calm , says Leo . sad describes Fred , says Ivy .
+writer	19	17	10	12	the driver is Leo . the writer is Ivy . Hana looks calm , says Leo . sad describes Fred , says Ivy .
+nurse	14	12	18	16	the nurse is Tom . the doctor is Ivy . Tom says eager describes Erin and kind describes Opal , says Ivy .
+doctor	18	16	14	12	the nurse is Tom . the doctor is Ivy . Tom says eager describes Erin and kind describes Opal , says Ivy .
+dancer	10	12	19	17	the dancer is Ivy . Max is the poet . Erin looks eager , says Ivy ; sad describes Mona , says Max .
+poet	19	17	10	12	the dancer is Ivy . Max is the poet . Erin looks eager , says Ivy ; sad describes Mona , says Max .
+pilot	12	14	20	18	the poet is Eve . Ada is the pilot . Ada says Erin looks sad and Eve says kind describes Paul .
+poet	20	18	12	14	the poet is Eve . Ada is the pilot . Ada says Erin looks sad and Eve says kind describes Paul .
+cook	10	12	19	21	Ada is the cook . Eve is the doctor . Hana looks calm , says Ada and Eve says Karl looks happy .
+doctor	19	21	10	12	Ada is the cook . Eve is the doctor . Hana looks calm , says Ada and Eve says Karl looks happy .
+nurse	12	14	16	18	Eve is the nurse . Ivy is the cook . Eve says Opal looks kind and Neil looks tired , says Ivy .
+cook	16	18	12	14	Eve is the nurse . Ivy is the cook . Eve says Opal looks kind and Neil looks tired , says Ivy .
+pilot	12	14	16	18	Ivy is the poet . Tom is the pilot . Tom says June looks happy ; Paul looks tired , says Ivy .
+poet	16	18	12	14	Ivy is the poet . Tom is the pilot . Tom says June looks happy ; Paul looks tired , says Ivy .
+driver	12	10	17	19	Tom is the driver . the poet is Max . eager describes Paul , says Tom . Fred looks kind , says Max .
+poet	17	19	12	10	Tom is the driver . the poet is Max . eager describes Paul , says Tom . Fred looks kind , says Max .
+driver	12	10	17	19	Leo is the teacher . Eve is the driver . calm describes Erin , says Eve . Beth looks eager , says Leo .
+teacher	17	19	12	10	Leo is the teacher . Eve is the driver . calm describes Erin , says Eve . Beth looks eager , says Leo .
+cook	14	12	16	18	the poet is Eve . the cook is Leo . Leo says eager describes Opal and Cara looks tired , says Eve .
+poet	16	18	14	12	the poet is Eve . the cook is Leo . Leo says eager describes Opal and Cara looks tired , says Eve .
+poet	14	12	20	18	Max is the cook . Tom is the poet . Tom says sad describes Fred ; Max says proud describes Liam .
+cook	20	18	14	12	Max is the cook . Tom is the poet . Tom says sad describes Fred ; Max says proud describes Liam .
+judge	10	12	17	19	the judge is Ada . the singer is Leo . Karl looks calm , says Ada . Liam looks shy , says Leo .
+singer	17	19	10	12	the judge is Ada . the singer is Leo . Karl looks calm , says Ada . Liam looks shy , says Leo .
+cook	10	12	17	19	Ada is the cook . the pilot is Max . Alan looks eager , says Ada and Liam looks brave , says Max .
+pilot	17	19	10	12	Ada is the cook . the pilot is Max . Alan looks eager , says Ada and Liam looks brave , says Max .
+doctor	12	10	19	21	Max is the doctor . Leo is the nurse . eager describes Dave , says Max and Leo says Glen looks smart .
+nurse	19	21	12	10	Max is the doctor . Leo is the nurse . eager describes Dave , says Max and Leo says Glen looks smart .
+doctor	12	10	19	17	the doctor is Ivy . Tom is the teacher . brave describes Dave , says Ivy . smart describes Inez , says Tom .
+teacher	19	17	12	10	the doctor is Ivy . Tom is the teacher . brave describes Dave , says Ivy . smart describes Inez , says Tom .
+writer	12	10	17	19	the writer is Tom . Ivy is the teacher . kind describes Opal , says Tom . Liam looks proud , says Ivy .
+teacher	17	19	12	10	the writer is Tom . Ivy is the teacher . kind describes Opal , says Tom . Liam looks proud , says Ivy .
+pilot	10	12	19	17	the pilot is Leo . the judge is Max . Paul looks calm , says Leo . kind describes Liam , says Max .
+judge	19	17	10	12	the pilot is Leo . the judge is Max . Paul looks calm , says Leo . kind describes Liam , says Max .
+teacher	10	12	19	21	the pilot is Tom . the teacher is Leo . Paul looks eager , says Leo ; Tom says Liam looks brave .
+pilot	19	21	10	12	the pilot is Tom . the teacher is Leo . Paul looks eager , says Leo ; Tom says Liam looks brave .
+pilot	10	12	19	21	Max is the driver . the pilot is Ada . Liam looks calm , says Ada and Max says Inez looks happy .
+driver	19	21	10	12	Max is the driver . the pilot is Ada . Liam looks calm , says Ada and Max says Inez looks happy .
+nurse	10	12	21	19	the driver is Tom . the nurse is Ada . Liam looks sad , says Ada . Tom says tired describes Mona .
+driver	21	19	10	12	the driver is Tom . the nurse is Ada . Liam looks sad , says Ada . Tom says tired describes Mona .
+judge	12	14	18	16	Eve is the poet . Ada is the judge . Ada says Erin looks quiet . sad describes Alan , says Eve .
+poet	18	16	12	14	Eve is the poet . Ada is the judge . Ada says Erin looks quiet . sad describes Alan , says Eve .
+pilot	14	12	18	16	Eve is the pilot . the poet is Tom . Eve says tired describes Inez ; bold describes Paul , says Tom .
+poet	18	16	14	12	Eve is the pilot . the poet is Tom . Eve says tired describes Inez ; bold describes Paul , says Tom .
+writer	12	14	20	18	Tom is the driver . Ada is the writer . Ada says Karl looks proud . Tom says quiet describes Liam .
+driver	20	18	12	14	Tom is the driver . Ada is the writer . Ada says Karl looks proud . Tom says quiet describes Liam .
+teacher	12	14	16	18	the poet is Tom . the teacher is Leo . Leo says Neil looks shy . Inez looks happy , says Tom .
+poet	16	18	12	14	the poet is Tom . the teacher is Leo . Leo says Neil looks shy . Inez looks happy , says Tom .
+cook	12	10	17	19	Max is the cook . Leo is the pilot . bold describes Paul , says Max and Cara looks kind , says Leo .
+pilot	17	19	12	10	Max is the cook . Leo is the pilot . bold describes Paul , says Max and Cara looks kind , says Leo .
+dancer	12	14	18	20	Eve is the doctor . Ivy is the dancer . Ivy says Neil looks happy and Eve says Mona looks kind .
+doctor	18	20	12	14	Eve is the doctor . Ivy is the dancer . Ivy says Neil looks happy and Eve says Mona looks kind .
+doctor	12	10	19	21	the judge is Ada . Eve is the doctor . kind describes Erin , says Eve ; Ada says Opal looks bold .
+judge	19	21	12	10	the judge is Ada . Eve is the doctor . kind describes Erin , says Eve ; Ada says Opal looks bold .
+dancer	12	10	19	17	the nurse is Leo . the dancer is Ivy . brave describes Beth , says Ivy . kind describes Mona , says Leo .
+nurse	19	17	12	10	the nurse is Leo . the dancer is Ivy . brave describes Beth , says Ivy . kind describes Mona , says Leo .
+poet	12	14	18	20	Eve is the baker . Tom is the poet . Tom says Liam looks happy and Eve says June looks bold .
+baker	18	20	12	14	Eve is the baker . Tom is the poet . Tom says Liam looks happy and Eve says June looks bold .
+judge	12	14	16	18	the singer is Tom . Leo is the judge . Leo says Fred looks eager . Opal looks brave , says Tom .
+singer	16	18	12	14	the singer is Tom . Leo is the judge . Leo says Fred looks eager . Opal looks brave , says Tom .
+nurse	10	12	19	21	the dancer is Tom . the nurse is Leo . June looks happy , says Leo ; Tom says Inez looks sad .
+dancer	19	21	10	12	the dancer is Tom . the nurse is Leo . June looks happy , says Leo ; Tom says Inez looks sad .
+singer	12	14	20	18	Eve is the baker . the singer is Ada . Ada says Inez looks kind ; Eve says smart describes Beth .
+baker	20	18	12	14	Eve is the baker . the singer is Ada . Ada says Inez looks kind ; Eve says smart describes Beth .
+dancer	14	12	18	16	Eve is the dancer . Ada is the singer . Eve says kind describes Inez . smart describes Opal , says Ada .
+singer	18	16	14	12	Eve is the dancer . Ada is the singer . Eve says kind describes Inez . smart describes Opal , says Ada .
+cook	12	10	17	19	the cook is Max . Ada is the teacher . smart describes Karl , says Max ; Dave looks proud , says Ada .
+teacher	17	19	12	10	the cook is Max . Ada is the teacher . smart describes Karl , says Max ; Dave looks proud , says Ada .
+poet	12	14	18	16	the dancer is Leo . the poet is Max . Max says Paul looks kind and tired describes Erin , says Leo .
+dancer	18	16	12	14	the dancer is Leo . the poet is Max . Max says Paul looks kind and tired describes Erin , says Leo .
+pilot	14	12	18	16	Ivy is the pilot . Tom is the nurse . Ivy says quiet describes Mona . bold describes Liam , says Tom .
+nurse	18	16	14	12	Ivy is the pilot . Tom is the nurse . Ivy says quiet describes Mona . bold describes Liam , says Tom .
+nurse	14	12	16	18	Ada is the baker . Leo is the nurse . Leo says shy describes Dave and Mona looks smart , says Ada .
+baker	16	18	14	12	Ada is the baker . Leo is the nurse . Leo says shy describes Dave and Mona looks smart , says Ada .
+driver	12	10	19	21	Max is the cook . Ada is the driver . calm describes Opal , says Ada ; Max says Inez looks smart .
+cook	19	21	12	10	Max is the cook . Ada is the driver . calm describes Opal , says Ada ; Max says Inez looks smart .
+dancer	14	12	18	20	Eve is the pilot . the dancer is Max . Max says proud describes Mona . Eve says Fred looks kind .
+pilot	18	20	14	12	Eve is the pilot . the dancer is Max . Max says proud describes Mona . Eve says Fred looks kind .
+driver	12	14	16	18	the baker is Max . Ada is the driver . Ada says Opal looks shy . Erin looks sad , says Max .
+baker	16	18	12	14	the baker is Max . Ada is the driver . Ada says Opal looks shy . Erin looks sad , says Max .
+poet	14	12	20	18	Leo is the poet . the baker is Tom . Leo says eager describes Erin ; Tom says tired describes Cara .
+baker	20	18	14	12	Leo is the poet . the baker is Tom . Leo says eager describes Erin ; Tom says tired describes Cara .
+judge	12	14	20	18	the judge is Leo . Eve is the cook . Leo says Hana looks bold . Eve says eager describes Alan .
+cook	20	18	12	14	the judge is Leo . Eve is the cook . Leo says Hana looks bold . Eve says eager describes Alan .
+driver	12	14	16	18	Ivy is the driver . Max is the doctor . Ivy says Opal looks happy and Hana looks kind , says Max .
+doctor	16	18	12	14	Ivy is the driver . Max is the doctor . Ivy says Opal looks happy and Hana looks kind , says Max .
+pilot	10	12	19	17	Max is the pilot . Ivy is the singer . Paul looks quiet , says Max . calm describes Hana , says Ivy .
+singer	19	17	10	12	Max is the pilot . Ivy is the singer . Paul looks quiet , says Max . calm describes Hana , says Ivy .
+dancer	10	12	19	17	Max is the dancer . the singer is Leo . June looks happy , says Max ; calm describes Dave , says Leo .
+singer	19	17	10	12	Max is the dancer . the singer is Leo . June looks happy , says Max ; calm describes Dave , says Leo .
+pilot	12	14	18	16	the nurse is Max . the pilot is Tom . Tom says Fred looks calm ; sad describes Hana , says Max .
+nurse	18	16	12	14	the nurse is Max . the pilot is Tom . Tom says Fred looks calm ; sad describes Hana , says Max .
+judge	10	12	19	17	Max is the driver . Ivy is the judge . Cara looks calm , says Ivy and eager describes Mona , says Max .
+driver	19	17	10	12	Max is the driver . Ivy is the judge . Cara looks calm , says Ivy and eager describes Mona , says Max .
+baker	12	14	18	20	Ivy is the judge . Ada is the baker . Ada says Paul looks kind ; Ivy says Karl looks happy .
+judge	18	20	12	14	Ivy is the judge . Ada is the baker . Ada says Paul looks kind ; Ivy says Karl looks happy .
+nurse	12	14	20	18	Leo is the cook . the nurse is Tom . Tom says Glen looks calm . Leo says quiet describes Neil .
+cook	20	18	12	14	Leo is the cook . the nurse is Tom . Tom says Glen looks calm . Leo says quiet describes Neil .
+doctor	14	12	16	18	the doctor is Eve . the baker is Ada . Eve says sad describes Glen ; Opal looks kind , says Ada .
+baker	16	18	14	12	the doctor is Eve . the baker is Ada . Eve says sad describes Glen ; Opal looks kind , says Ada .
+writer	12	10	19	17	the dancer is Ada . Eve is the writer . shy describes Fred , says Eve ; kind describes Neil , says Ada .
+dancer	19	17	12	10	the dancer is Ada . Eve is the writer . shy describes Fred , says Eve ; kind describes Neil , says Ada .
+pilot	12	10	17	19	Ada is the nurse . Leo is the pilot . bold describes Glen , says Leo . Opal looks sad , says Ada .
+nurse	17	19	12	10	Ada is the nurse . Leo is the pilot . bold describes Glen , says Leo . Opal looks sad , says Ada .
+baker	12	14	18	20	the teacher is Max . the baker is Ada . Ada says Fred looks proud ; Max says Liam looks happy .
+teacher	18	20	12	14	the teacher is Max . the baker is Ada . Ada says Fred looks proud ; Max says Liam looks happy .
+pilot	12	10	19	17	the pilot is Eve . Leo is the judge . eager describes Beth , says Eve . proud describes Opal , says Leo .
+judge	19	17	12	10	the pilot is Eve . Leo is the judge . eager describes Beth , says Eve . proud describes Opal , says Leo .
+judge	12	10	19	21	Eve is the judge . the nurse is Tom . smart describes June , says Eve ; Tom says Dave looks quiet .
+nurse	19	21	12	10	Eve is the judge . the nurse is Tom . smart describes June , says Eve ; Tom says Dave looks quiet .
+writer	14	12	16	18	the writer is Eve . the dancer is Leo . Eve says brave describes Karl . Glen looks happy , says Leo .
+dancer	16	18	14	12	the writer is Eve . the dancer is Leo . Eve says brave describes Karl . Glen looks happy , says Leo .
+doctor	12	14	20	18	the doctor is Ada . the poet is Eve . Ada says Opal looks tired and Eve says bold describes Mona .
+poet	20	18	12	14	the doctor is Ada . the poet is Eve . Ada says Opal looks tired and Eve says bold describes Mona .
+baker	12	14	18	20	Tom is the baker . the driver is Leo . Tom says Dave looks calm ; Leo says Opal looks brave .
+driver	18	20	12	14	Tom is the baker . the driver is Leo . Tom says Dave looks calm ; Leo says Opal looks brave .
+baker	14	12	16	18	the baker is Max . the teacher is Tom . Max says happy describes Beth ; Liam looks kind , says Tom .
+teacher	16	18	14	12	the baker is Max . the teacher is Tom . Max says happy describes Beth ; Liam looks kind , says Tom .
+poet	12	10	19	21	the poet is Max . Eve is the writer . tired describes Glen , says Max and Eve says Neil looks shy .
+writer	19	21	12	10	the poet is Max . Eve is the writer . tired describes Glen , says Max and Eve says Neil looks shy .
+driver	12	10	19	17	Ivy is the driver . Tom is the baker . tired describes Alan , says Ivy ; sad describes Erin , says Tom .
+baker	19	17	12	10	Ivy is the driver . Tom is the baker . tired describes Alan , says Ivy ; sad describes Erin , says Tom .
+nurse	12	14	16	18	Eve is the nurse . Tom is the cook . Eve says Beth looks kind and Inez looks bold , says Tom .
+cook	16	18	12	14	Eve is the nurse . Tom is the cook . Eve says Beth looks kind and Inez looks bold , says Tom .
+dancer	12	14	18	20	Max is the dancer . the cook is Tom . Max says Fred looks shy and Tom says Liam looks calm .
+cook	18	20	12	14	Max is the dancer . the cook is Tom . Max says Fred looks shy and Tom says Liam looks calm .
+pilot	12	10	19	17	the teacher is Max . Ada is the pilot . happy describes Glen , says Ada ; kind describes Karl , says Max .
+teacher	19	17	12	10	the teacher is Max . Ada is the pilot . happy describes Glen , says Ada ; kind describes Karl , says Max .
+pilot	14	12	16	18	the doctor is Ada . the pilot is Tom . Tom says tired describes June . Beth looks smart , says Ada .
+doctor	16	18	14	12	the doctor is Ada . the pilot is Tom . Tom says tired describes June . Beth looks smart , says Ada .
+singer	10	12	19	21	Eve is the dancer . the singer is Max . Glen looks bold , says Max and Eve says Cara looks proud .
+dancer	19	21	10	12	Eve is the dancer . the singer is Max . Glen looks bold , says Max and Eve says Cara looks proud .
+driver	12	10	19	21	Max is the driver . Tom is the singer . proud describes Cara , says Max ; Tom says Karl looks quiet .
+singer	19	21	12	10	Max is the driver . Tom is the singer . proud describes Cara , says Max ; Tom says Karl looks quiet .
+dancer	10	12	17	19	the teacher is Ivy . the dancer is Eve . Alan looks smart , says Eve . Erin looks quiet , says Ivy .
+teacher	17	19	10	12	the teacher is Ivy . the dancer is Eve . Alan looks smart , says Eve . Erin looks quiet , says Ivy .
+baker	10	12	19	17	Eve is the baker . the poet is Tom . Opal looks kind , says Eve . sad describes Paul , says Tom .
+poet	19	17	10	12	Eve is the baker . the poet is Tom . Opal looks kind , says Eve . sad describes Paul , says Tom .
+dancer	10	12	21	19	the dancer is Ada . Max is the singer . Paul looks smart , says Ada . Max says bold describes Cara .
+singer	21	19	10	12	the dancer is Ada . Max is the singer . Paul looks smart , says Ada . Max says bold describes Cara .
+poet	12	10	17	19	the poet is Tom . Ada is the pilot . bold describes Cara , says Tom ; Mona looks happy , says Ada .
+pilot	17	19	12	10	the poet is Tom . Ada is the pilot . bold describes Cara , says Tom ; Mona looks happy , says Ada .
+pilot	12	14	16	18	Eve is the pilot . Leo is the driver . Eve says Fred looks brave and Glen looks quiet , says Leo .
+driver	16	18	12	14	Eve is the pilot . Leo is the driver . Eve says Fred looks brave and Glen looks quiet , says Leo .
+dancer	10	12	21	19	the dancer is Leo . Ivy is the driver . Fred looks happy , says Leo and Ivy says shy describes June .
+driver	21	19	10	12	the dancer is Leo . Ivy is the driver . Fred looks happy , says Leo and Ivy says shy describes June .
+singer	14	12	20	18	the doctor is Eve . the singer is Ada . Ada says tired describes Liam . Eve says sad describes Mona .
+doctor	20	18	14	12	the doctor is Eve . the singer is Ada . Ada says tired describes Liam . Eve says sad describes Mona .
+nurse	12	10	19	21	the writer is Ivy . the nurse is Eve . smart describes Karl , says Eve and Ivy says June looks sad .
+writer	19	21	12	10	the writer is Ivy . the nurse is Eve . smart describes Karl , says Eve and Ivy says June looks sad .
+baker	12	10	17	19	Max is the driver . Ada is the baker . eager describes Alan , says Ada ; Paul looks calm , says Max .
+driver	17	19	12	10	Max is the driver . Ada is the baker . eager describes Alan , says Ada ; Paul looks calm , says Max .
+doctor	10	12	21	19	Max is the teacher . Ada is the doctor . Mona looks happy , says Ada ; Max says sad describes Inez .
+teacher	21	19	10	12	Max is the teacher . Ada is the doctor . Mona looks happy , says Ada ; Max says sad describes Inez .
+pilot	10	12	19	21	the pilot is Leo . Tom is the writer . Liam looks eager , says Leo ; Tom says Glen looks smart .
+writer	19	21	10	12	the pilot is Leo . Tom is the writer . Liam looks eager , says Leo ; Tom says Glen looks smart .
+writer	10	12	19	21	Tom is the writer . Max is the poet . Glen looks calm , says Tom and Max says Beth looks smart .
+poet	19	21	10	12	Tom is the writer . Max is the poet . Glen looks calm , says Tom and Max says Beth looks smart .
+doctor	12	10	17	19	the doctor is Tom . the singer is Max . quiet describes June , says Tom . Glen looks brave , says Max .
+singer	17	19	12	10	the doctor is Tom . the singer is Max . quiet describes June , says Tom . Glen looks brave , says Max .
+singer	12	14	16	18	Ada is the singer . Tom is the dancer . Ada says Liam looks happy and Fred looks brave , says Tom .
+dancer	16	18	12	14	Ada is the singer . Tom is the dancer . Ada says Liam looks happy and Fred looks brave , says Tom .
+nurse	12	10	21	19	the judge is Leo . the nurse is Tom . tired describes Paul , says Tom . Leo says bold describes Erin .
+judge	21	19	12	10	the judge is Leo . the nurse is Tom . tired describes Paul , says Tom . Leo says bold describes Erin .

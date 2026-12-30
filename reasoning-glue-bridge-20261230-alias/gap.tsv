@@ -1,0 +1,384 @@
+painter	16	18	22	24	the local community editor is Roy . the local community painter is Jan . Jan says Beatrice looks calm ; Roy says Dominic looks happy .
+editor	22	24	16	18	the local community editor is Roy . the local community painter is Jan . Jan says Beatrice looks calm ; Roy says Dominic looks happy .
+librarian	16	18	22	20	Jan is the local community barber . the local community librarian is Mia . Mia says Jacob looks calm and sad describes Lucia , says Jan .
+barber	22	20	16	18	Jan is the local community barber . the local community librarian is Mia . Mia says Jacob looks calm and sad describes Lucia , says Jan .
+actor	14	16	21	23	Gil is the local community dentist . Jan is the local community actor . Emilia looks kind , says Jan . Jacob looks happy , says Gil .
+dentist	21	23	14	16	Gil is the local community dentist . Jan is the local community actor . Emilia looks kind , says Jan . Jacob looks happy , says Gil .
+actor	14	16	25	23	Mia is the local community actor . Roy is the local community editor . Beatrice looks sad , says Mia ; Roy says happy describes Lucia .
+editor	25	23	14	16	Mia is the local community actor . Roy is the local community editor . Beatrice looks sad , says Mia ; Roy says happy describes Lucia .
+artist	16	14	23	21	Ava is the local community artist . the local community tailor is Gil . proud describes Peter , says Ava . bold describes Nathan , says Gil .
+tailor	23	21	16	14	Ava is the local community artist . the local community tailor is Gil . proud describes Peter , says Ava . bold describes Nathan , says Gil .
+artist	18	16	22	20	the local community tailor is Gil . the local community artist is Zoe . Zoe says happy describes Katherine and tired describes Monica , says Gil .
+tailor	22	20	18	16	the local community tailor is Gil . the local community artist is Zoe . Zoe says happy describes Katherine and tired describes Monica , says Gil .
+tailor	18	16	24	22	Zoe is the local community editor . the local community tailor is Jan . Jan says bold describes Jacob . Zoe says shy describes Gabriel .
+editor	24	22	18	16	Zoe is the local community editor . the local community tailor is Jan . Jan says bold describes Jacob . Zoe says shy describes Gabriel .
+dentist	16	14	23	21	Zoe is the local community dentist . Roy is the local community artist . brave describes Monica , says Zoe . tired describes Gabriel , says Roy .
+artist	23	21	16	14	Zoe is the local community dentist . Roy is the local community artist . brave describes Monica , says Zoe . tired describes Gabriel , says Roy .
+lawyer	16	14	23	25	Zoe is the local community lawyer . the local community tailor is Roy . brave describes Katherine , says Zoe ; Roy says Frances looks kind .
+tailor	23	25	16	14	Zoe is the local community lawyer . the local community tailor is Roy . brave describes Katherine , says Zoe ; Roy says Frances looks kind .
+farmer	14	16	25	23	the local community farmer is Mia . Roy is the local community barber . Emilia looks calm , says Mia . Roy says shy describes Olivia .
+barber	25	23	14	16	the local community farmer is Mia . Roy is the local community barber . Emilia looks calm , says Mia . Roy says shy describes Olivia .
+lawyer	14	16	23	25	the local community lawyer is Mia . Zoe is the local community painter . Katherine looks sad , says Mia ; Zoe says Lucia looks shy .
+painter	23	25	14	16	the local community lawyer is Mia . Zoe is the local community painter . Katherine looks sad , says Mia ; Zoe says Lucia looks shy .
+painter	18	16	22	20	the local community painter is Ava . Zoe is the local community actor . Ava says sad describes Monica . shy describes Frances , says Zoe .
+actor	22	20	18	16	the local community painter is Ava . Zoe is the local community actor . Ava says sad describes Monica . shy describes Frances , says Zoe .
+dentist	16	14	25	23	Zoe is the local community tailor . Ava is the local community dentist . calm describes Monica , says Ava ; Zoe says brave describes Isabella .
+tailor	25	23	16	14	Zoe is the local community tailor . Ava is the local community dentist . calm describes Monica , says Ava ; Zoe says brave describes Isabella .
+farmer	16	18	20	22	the local community farmer is Gil . Mia is the local community artist . Gil says Nathan looks tired . Gabriel looks brave , says Mia .
+artist	20	22	16	18	the local community farmer is Gil . Mia is the local community artist . Gil says Nathan looks tired . Gabriel looks brave , says Mia .
+painter	14	16	25	23	the local community painter is Ava . the local community engineer is Gil . Olivia looks quiet , says Ava and Gil says bold describes Dominic .
+engineer	25	23	14	16	the local community painter is Ava . the local community engineer is Gil . Olivia looks quiet , says Ava and Gil says bold describes Dominic .
+editor	16	14	25	23	the local community painter is Ava . Roy is the local community editor . smart describes Beatrice , says Roy . Ava says shy describes Emilia .
+painter	25	23	16	14	the local community painter is Ava . Roy is the local community editor . smart describes Beatrice , says Roy . Ava says shy describes Emilia .
+tailor	16	14	23	21	Ava is the local community painter . Mia is the local community tailor . tired describes Olivia , says Mia and kind describes Isabella , says Ava .
+painter	23	21	16	14	Ava is the local community painter . Mia is the local community tailor . tired describes Olivia , says Mia and kind describes Isabella , says Ava .
+lawyer	16	18	24	22	Gil is the local community librarian . Jan is the local community lawyer . Jan says Dominic looks proud . Gil says eager describes Monica .
+librarian	24	22	16	18	Gil is the local community librarian . Jan is the local community lawyer . Jan says Dominic looks proud . Gil says eager describes Monica .
+artist	14	16	23	25	Zoe is the local community artist . Mia is the local community barber . Helena looks smart , says Zoe ; Mia says Frances looks bold .
+barber	23	25	14	16	Zoe is the local community artist . Mia is the local community barber . Helena looks smart , says Zoe ; Mia says Frances looks bold .
+farmer	16	14	23	21	Roy is the local community barber . the local community farmer is Mia . quiet describes Beatrice , says Mia . tired describes Gabriel , says Roy .
+barber	23	21	16	14	Roy is the local community barber . the local community farmer is Mia . quiet describes Beatrice , says Mia . tired describes Gabriel , says Roy .
+engineer	14	16	21	23	Ava is the local community engineer . the local community farmer is Mia . Emilia looks smart , says Ava ; Alexander looks calm , says Mia .
+farmer	21	23	14	16	Ava is the local community engineer . the local community farmer is Mia . Emilia looks smart , says Ava ; Alexander looks calm , says Mia .
+barber	14	16	23	21	the local community farmer is Mia . the local community barber is Ava . Jacob looks bold , says Ava . sad describes Gabriel , says Mia .
+farmer	23	21	14	16	the local community farmer is Mia . the local community barber is Ava . Jacob looks bold , says Ava . sad describes Gabriel , says Mia .
+barber	16	18	22	24	the local community barber is Mia . the local community engineer is Zoe . Mia says Isabella looks kind . Zoe says Katherine looks smart .
+engineer	22	24	16	18	the local community barber is Mia . the local community engineer is Zoe . Mia says Isabella looks kind . Zoe says Katherine looks smart .
+author	16	14	23	25	the local community author is Ava . the local community editor is Mia . brave describes Gabriel , says Ava and Mia says Monica looks tired .
+editor	23	25	16	14	the local community author is Ava . the local community editor is Mia . brave describes Gabriel , says Ava and Mia says Monica looks tired .
+barber	18	16	24	22	Roy is the local community tailor . the local community barber is Zoe . Zoe says kind describes Helena . Roy says shy describes Olivia .
+tailor	24	22	18	16	Roy is the local community tailor . the local community barber is Zoe . Zoe says kind describes Helena . Roy says shy describes Olivia .
+painter	16	18	22	20	the local community painter is Jan . Ava is the local community lawyer . Jan says Isabella looks sad . proud describes Monica , says Ava .
+lawyer	22	20	16	18	the local community painter is Jan . Ava is the local community lawyer . Jan says Isabella looks sad . proud describes Monica , says Ava .
+editor	16	14	21	23	the local community editor is Zoe . the local community engineer is Mia . brave describes Peter , says Zoe ; Emilia looks happy , says Mia .
+engineer	21	23	16	14	the local community editor is Zoe . the local community engineer is Mia . brave describes Peter , says Zoe ; Emilia looks happy , says Mia .
+farmer	18	16	24	22	the local community editor is Ava . Mia is the local community farmer . Mia says sad describes Nathan and Ava says brave describes Olivia .
+editor	24	22	18	16	the local community editor is Ava . Mia is the local community farmer . Mia says sad describes Nathan and Ava says brave describes Olivia .
+lawyer	16	14	23	21	the local community lawyer is Zoe . the local community barber is Jan . eager describes Emilia , says Zoe ; bold describes Alexander , says Jan .
+barber	23	21	16	14	the local community lawyer is Zoe . the local community barber is Jan . eager describes Emilia , says Zoe ; bold describes Alexander , says Jan .
+farmer	14	16	23	21	Jan is the local community editor . Zoe is the local community farmer . Olivia looks calm , says Zoe ; tired describes Peter , says Jan .
+editor	23	21	14	16	Jan is the local community editor . Zoe is the local community farmer . Olivia looks calm , says Zoe ; tired describes Peter , says Jan .
+editor	16	14	21	23	Mia is the local community editor . Roy is the local community actor . brave describes Cassandra , says Mia and Frances looks proud , says Roy .
+actor	21	23	16	14	Mia is the local community editor . Roy is the local community actor . brave describes Cassandra , says Mia and Frances looks proud , says Roy .
+tailor	18	16	20	22	Ava is the local community actor . the local community tailor is Zoe . Zoe says kind describes Peter . Dominic looks smart , says Ava .
+actor	20	22	18	16	Ava is the local community actor . the local community tailor is Zoe . Zoe says kind describes Peter . Dominic looks smart , says Ava .
+artist	14	16	25	23	Zoe is the local community artist . the local community librarian is Gil . Peter looks brave , says Zoe ; Gil says sad describes Helena .
+librarian	25	23	14	16	Zoe is the local community artist . the local community librarian is Gil . Peter looks brave , says Zoe ; Gil says sad describes Helena .
+dentist	16	14	21	23	Ava is the local community editor . the local community dentist is Zoe . sad describes Monica , says Zoe and Jacob looks brave , says Ava .
+editor	21	23	16	14	Ava is the local community editor . the local community dentist is Zoe . sad describes Monica , says Zoe and Jacob looks brave , says Ava .
+painter	18	16	20	22	Roy is the local community painter . Jan is the local community tailor . Roy says brave describes Alexander . Olivia looks bold , says Jan .
+tailor	20	22	18	16	Roy is the local community painter . Jan is the local community tailor . Roy says brave describes Alexander . Olivia looks bold , says Jan .
+librarian	18	16	24	22	Ava is the local community artist . Gil is the local community librarian . Gil says sad describes Helena and Ava says proud describes Alexander .
+artist	24	22	18	16	Ava is the local community artist . Gil is the local community librarian . Gil says sad describes Helena and Ava says proud describes Alexander .
+dentist	16	14	25	23	Gil is the local community dentist . the local community farmer is Zoe . happy describes Monica , says Gil ; Zoe says quiet describes Katherine .
+farmer	25	23	16	14	Gil is the local community dentist . the local community farmer is Zoe . happy describes Monica , says Gil ; Zoe says quiet describes Katherine .
+editor	16	18	20	22	the local community editor is Mia . the local community barber is Ava . Mia says Emilia looks kind ; Isabella looks tired , says Ava .
+barber	20	22	16	18	the local community editor is Mia . the local community barber is Ava . Mia says Emilia looks kind ; Isabella looks tired , says Ava .
+engineer	18	16	20	22	Gil is the local community dentist . Zoe is the local community engineer . Zoe says sad describes Olivia ; Isabella looks shy , says Gil .
+dentist	20	22	18	16	Gil is the local community dentist . Zoe is the local community engineer . Zoe says sad describes Olivia ; Isabella looks shy , says Gil .
+artist	16	18	24	22	Gil is the local community artist . Mia is the local community editor . Gil says Nathan looks kind ; Mia says eager describes Monica .
+editor	24	22	16	18	Gil is the local community artist . Mia is the local community editor . Gil says Nathan looks kind ; Mia says eager describes Monica .
+farmer	18	16	22	24	the local community farmer is Gil . the local community artist is Mia . Gil says sad describes Katherine ; Mia says Jacob looks bold .
+artist	22	24	18	16	the local community farmer is Gil . the local community artist is Mia . Gil says sad describes Katherine ; Mia says Jacob looks bold .
+tailor	16	14	23	21	the local community lawyer is Mia . Roy is the local community tailor . eager describes Emilia , says Roy . happy describes Dominic , says Mia .
+lawyer	23	21	16	14	the local community lawyer is Mia . Roy is the local community tailor . eager describes Emilia , says Roy . happy describes Dominic , says Mia .
+editor	18	16	24	22	the local community editor is Jan . Ava is the local community farmer . Jan says happy describes Monica and Ava says brave describes Cassandra .
+farmer	24	22	18	16	the local community editor is Jan . Ava is the local community farmer . Jan says happy describes Monica and Ava says brave describes Cassandra .
+engineer	14	16	25	23	Roy is the local community engineer . the local community actor is Zoe . Alexander looks happy , says Roy and Zoe says quiet describes Helena .
+actor	25	23	14	16	Roy is the local community engineer . the local community actor is Zoe . Alexander looks happy , says Roy and Zoe says quiet describes Helena .
+dentist	18	16	22	20	Roy is the local community dentist . Jan is the local community actor . Roy says calm describes Isabella ; quiet describes Peter , says Jan .
+actor	22	20	18	16	Roy is the local community dentist . Jan is the local community actor . Roy says calm describes Isabella ; quiet describes Peter , says Jan .
+engineer	16	18	22	24	the local community engineer is Mia . Gil is the local community barber . Mia says Emilia looks proud . Gil says Isabella looks kind .
+barber	22	24	16	18	the local community engineer is Mia . Gil is the local community barber . Mia says Emilia looks proud . Gil says Isabella looks kind .
+artist	14	16	23	25	the local community editor is Ava . Mia is the local community artist . Gabriel looks shy , says Mia . Ava says Frances looks bold .
+editor	23	25	14	16	the local community editor is Ava . Mia is the local community artist . Gabriel looks shy , says Mia . Ava says Frances looks bold .
+barber	16	18	22	20	the local community barber is Ava . Gil is the local community editor . Ava says Peter looks kind ; bold describes Olivia , says Gil .
+editor	22	20	16	18	the local community barber is Ava . Gil is the local community editor . Ava says Peter looks kind ; bold describes Olivia , says Gil .
+lawyer	18	16	24	22	the local community lawyer is Zoe . Jan is the local community dentist . Zoe says bold describes Jacob ; Jan says quiet describes Frances .
+dentist	24	22	18	16	the local community lawyer is Zoe . Jan is the local community dentist . Zoe says bold describes Jacob ; Jan says quiet describes Frances .
+dentist	16	14	23	21	the local community dentist is Roy . Gil is the local community author . brave describes Isabella , says Roy and tired describes Katherine , says Gil .
+author	23	21	16	14	the local community dentist is Roy . Gil is the local community author . brave describes Isabella , says Roy and tired describes Katherine , says Gil .
+actor	14	16	25	23	Zoe is the local community artist . Roy is the local community actor . Dominic looks sad , says Roy ; Zoe says happy describes Olivia .
+artist	25	23	14	16	Zoe is the local community artist . Roy is the local community actor . Dominic looks sad , says Roy ; Zoe says happy describes Olivia .
+librarian	16	18	22	24	Gil is the local community librarian . the local community engineer is Jan . Gil says Gabriel looks happy ; Jan says Nathan looks quiet .
+engineer	22	24	16	18	Gil is the local community librarian . the local community engineer is Jan . Gil says Gabriel looks happy ; Jan says Nathan looks quiet .
+dentist	16	14	25	23	Zoe is the local community painter . the local community dentist is Jan . smart describes Olivia , says Jan ; Zoe says proud describes Emilia .
+painter	25	23	16	14	Zoe is the local community painter . the local community dentist is Jan . smart describes Olivia , says Jan ; Zoe says proud describes Emilia .
+engineer	16	14	23	21	the local community artist is Ava . the local community engineer is Roy . kind describes Helena , says Roy and proud describes Dominic , says Ava .
+artist	23	21	16	14	the local community artist is Ava . the local community engineer is Roy . kind describes Helena , says Roy and proud describes Dominic , says Ava .
+farmer	16	18	22	24	Roy is the local community farmer . the local community tailor is Ava . Roy says Nathan looks tired . Ava says Dominic looks proud .
+tailor	22	24	16	18	Roy is the local community farmer . the local community tailor is Ava . Roy says Nathan looks tired . Ava says Dominic looks proud .
+author	16	18	22	20	Jan is the local community author . Zoe is the local community librarian . Jan says Peter looks brave and proud describes Dominic , says Zoe .
+librarian	22	20	16	18	Jan is the local community author . Zoe is the local community librarian . Jan says Peter looks brave and proud describes Dominic , says Zoe .
+farmer	16	14	23	21	Mia is the local community dentist . Zoe is the local community farmer . calm describes Beatrice , says Zoe and shy describes Alexander , says Mia .
+dentist	23	21	16	14	Mia is the local community dentist . Zoe is the local community farmer . calm describes Beatrice , says Zoe and shy describes Alexander , says Mia .
+barber	16	18	20	22	the local community librarian is Jan . the local community barber is Gil . Gil says Isabella looks eager and Peter looks sad , says Jan .
+librarian	20	22	16	18	the local community librarian is Jan . the local community barber is Gil . Gil says Isabella looks eager and Peter looks sad , says Jan .
+tailor	18	16	22	20	Mia is the local community tailor . Gil is the local community engineer . Mia says bold describes Olivia . tired describes Alexander , says Gil .
+engineer	22	20	18	16	Mia is the local community tailor . Gil is the local community engineer . Mia says bold describes Olivia . tired describes Alexander , says Gil .
+dentist	14	16	21	23	the local community dentist is Roy . Mia is the local community farmer . Isabella looks eager , says Roy and Monica looks calm , says Mia .
+farmer	21	23	14	16	the local community dentist is Roy . Mia is the local community farmer . Isabella looks eager , says Roy and Monica looks calm , says Mia .
+editor	18	16	22	20	Ava is the local community artist . Gil is the local community editor . Gil says proud describes Helena and brave describes Isabella , says Ava .
+artist	22	20	18	16	Ava is the local community artist . Gil is the local community editor . Gil says proud describes Helena and brave describes Isabella , says Ava .
+engineer	14	16	25	23	the local community tailor is Ava . Roy is the local community engineer . Emilia looks eager , says Roy . Ava says sad describes Helena .
+tailor	25	23	14	16	the local community tailor is Ava . Roy is the local community engineer . Emilia looks eager , says Roy . Ava says sad describes Helena .
+actor	14	16	25	23	the local community editor is Mia . the local community actor is Roy . Lucia looks shy , says Roy ; Mia says brave describes Beatrice .
+editor	25	23	14	16	the local community editor is Mia . the local community actor is Roy . Lucia looks shy , says Roy ; Mia says brave describes Beatrice .
+lawyer	14	16	23	21	Jan is the local community barber . the local community lawyer is Zoe . Beatrice looks proud , says Zoe ; kind describes Emilia , says Jan .
+barber	23	21	14	16	Jan is the local community barber . the local community lawyer is Zoe . Beatrice looks proud , says Zoe ; kind describes Emilia , says Jan .
+editor	18	16	24	22	the local community painter is Zoe . the local community editor is Gil . Gil says calm describes Helena ; Zoe says brave describes Monica .
+painter	24	22	18	16	the local community painter is Zoe . the local community editor is Gil . Gil says calm describes Helena ; Zoe says brave describes Monica .
+tailor	16	18	24	22	Mia is the local community editor . the local community tailor is Ava . Ava says Dominic looks calm ; Mia says brave describes Katherine .
+editor	24	22	16	18	Mia is the local community editor . the local community tailor is Ava . Ava says Dominic looks calm ; Mia says brave describes Katherine .
+lawyer	16	14	23	25	the local community librarian is Gil . Jan is the local community lawyer . shy describes Peter , says Jan ; Gil says Alexander looks kind .
+librarian	23	25	16	14	the local community librarian is Gil . Jan is the local community lawyer . shy describes Peter , says Jan ; Gil says Alexander looks kind .
+tailor	14	16	23	21	Mia is the local community librarian . Ava is the local community tailor . Katherine looks quiet , says Ava and kind describes Cassandra , says Mia .
+librarian	23	21	14	16	Mia is the local community librarian . Ava is the local community tailor . Katherine looks quiet , says Ava and kind describes Cassandra , says Mia .
+author	18	16	22	20	the local community painter is Mia . Ava is the local community author . Ava says smart describes Peter . brave describes Cassandra , says Mia .
+painter	22	20	18	16	the local community painter is Mia . Ava is the local community author . Ava says smart describes Peter . brave describes Cassandra , says Mia .
+actor	18	16	22	20	Jan is the local community author . the local community actor is Zoe . Zoe says bold describes Cassandra and sad describes Katherine , says Jan .
+author	22	20	18	16	Jan is the local community author . the local community actor is Zoe . Zoe says bold describes Cassandra and sad describes Katherine , says Jan .
+lawyer	14	16	25	23	Zoe is the local community lawyer . the local community actor is Jan . Cassandra looks happy , says Zoe ; Jan says shy describes Gabriel .
+actor	25	23	14	16	Zoe is the local community lawyer . the local community actor is Jan . Cassandra looks happy , says Zoe ; Jan says shy describes Gabriel .
+tailor	16	14	21	23	Roy is the local community actor . the local community tailor is Ava . eager describes Emilia , says Ava and Peter looks happy , says Roy .
+actor	21	23	16	14	Roy is the local community actor . the local community tailor is Ava . eager describes Emilia , says Ava and Peter looks happy , says Roy .
+author	14	16	23	21	the local community lawyer is Roy . the local community author is Mia . Alexander looks kind , says Mia and proud describes Gabriel , says Roy .
+lawyer	23	21	14	16	the local community lawyer is Roy . the local community author is Mia . Alexander looks kind , says Mia and proud describes Gabriel , says Roy .
+tailor	16	14	25	23	the local community farmer is Ava . Mia is the local community tailor . proud describes Cassandra , says Mia . Ava says happy describes Helena .
+farmer	25	23	16	14	the local community farmer is Ava . Mia is the local community tailor . proud describes Cassandra , says Mia . Ava says happy describes Helena .
+barber	16	14	23	21	the local community barber is Jan . the local community farmer is Gil . happy describes Lucia , says Jan ; proud describes Gabriel , says Gil .
+farmer	23	21	16	14	the local community barber is Jan . the local community farmer is Gil . happy describes Lucia , says Jan ; proud describes Gabriel , says Gil .
+artist	18	16	22	24	the local community engineer is Jan . the local community artist is Mia . Mia says smart describes Alexander . Jan says Peter looks happy .
+engineer	22	24	18	16	the local community engineer is Jan . the local community artist is Mia . Mia says smart describes Alexander . Jan says Peter looks happy .
+artist	16	14	23	21	the local community artist is Zoe . Gil is the local community librarian . proud describes Katherine , says Zoe ; brave describes Nathan , says Gil .
+librarian	23	21	16	14	the local community artist is Zoe . Gil is the local community librarian . proud describes Katherine , says Zoe ; brave describes Nathan , says Gil .
+farmer	18	16	20	22	the local community farmer is Gil . the local community engineer is Zoe . Gil says eager describes Cassandra and Beatrice looks kind , says Zoe .
+engineer	20	22	18	16	the local community farmer is Gil . the local community engineer is Zoe . Gil says eager describes Cassandra and Beatrice looks kind , says Zoe .
+actor	16	18	22	20	Zoe is the local community actor . Jan is the local community farmer . Zoe says Alexander looks tired ; eager describes Jacob , says Jan .
+farmer	22	20	16	18	Zoe is the local community actor . Jan is the local community farmer . Zoe says Alexander looks tired ; eager describes Jacob , says Jan .
+author	16	18	24	22	the local community artist is Ava . the local community author is Zoe . Zoe says Beatrice looks eager . Ava says happy describes Katherine .
+artist	24	22	16	18	the local community artist is Ava . the local community author is Zoe . Zoe says Beatrice looks eager . Ava says happy describes Katherine .
+author	16	14	21	23	the local community author is Zoe . the local community engineer is Jan . kind describes Dominic , says Zoe and Alexander looks brave , says Jan .
+engineer	21	23	16	14	the local community author is Zoe . the local community engineer is Jan . kind describes Dominic , says Zoe and Alexander looks brave , says Jan .
+tailor	14	16	23	25	the local community tailor is Roy . the local community author is Zoe . Frances looks sad , says Roy ; Zoe says Jacob looks calm .
+author	23	25	14	16	the local community tailor is Roy . the local community author is Zoe . Frances looks sad , says Roy ; Zoe says Jacob looks calm .
+artist	14	16	23	25	the local community artist is Jan . Zoe is the local community farmer . Alexander looks sad , says Jan . Zoe says Peter looks bold .
+farmer	23	25	14	16	the local community artist is Jan . Zoe is the local community farmer . Alexander looks sad , says Jan . Zoe says Peter looks bold .
+artist	14	16	25	23	the local community librarian is Jan . Ava is the local community artist . Alexander looks kind , says Ava . Jan says smart describes Frances .
+librarian	25	23	14	16	the local community librarian is Jan . Ava is the local community artist . Alexander looks kind , says Ava . Jan says smart describes Frances .
+dentist	18	16	20	22	the local community actor is Roy . the local community dentist is Gil . Gil says sad describes Katherine ; Olivia looks proud , says Roy .
+actor	20	22	18	16	the local community actor is Roy . the local community dentist is Gil . Gil says sad describes Katherine ; Olivia looks proud , says Roy .
+author	14	16	23	25	Mia is the local community author . the local community farmer is Ava . Monica looks happy , says Mia . Ava says Frances looks eager .
+farmer	23	25	14	16	Mia is the local community author . the local community farmer is Ava . Monica looks happy , says Mia . Ava says Frances looks eager .
+actor	18	16	20	22	Gil is the local community actor . the local community lawyer is Jan . Gil says happy describes Gabriel and Lucia looks tired , says Jan .
+lawyer	20	22	18	16	Gil is the local community actor . the local community lawyer is Jan . Gil says happy describes Gabriel and Lucia looks tired , says Jan .
+farmer	18	16	22	24	Mia is the local community editor . Zoe is the local community farmer . Zoe says sad describes Gabriel . Mia says Beatrice looks happy .
+editor	22	24	18	16	Mia is the local community editor . Zoe is the local community farmer . Zoe says sad describes Gabriel . Mia says Beatrice looks happy .
+engineer	14	16	21	23	the local community engineer is Ava . the local community barber is Zoe . Nathan looks bold , says Ava and Olivia looks quiet , says Zoe .
+barber	21	23	14	16	the local community engineer is Ava . the local community barber is Zoe . Nathan looks bold , says Ava and Olivia looks quiet , says Zoe .
+farmer	16	14	23	21	the local community farmer is Mia . Jan is the local community librarian . kind describes Jacob , says Mia . eager describes Frances , says Jan .
+librarian	23	21	16	14	the local community farmer is Mia . Jan is the local community librarian . kind describes Jacob , says Mia . eager describes Frances , says Jan .
+author	16	14	23	21	the local community author is Mia . the local community librarian is Roy . proud describes Nathan , says Mia and happy describes Peter , says Roy .
+librarian	23	21	16	14	the local community author is Mia . the local community librarian is Roy . proud describes Nathan , says Mia and happy describes Peter , says Roy .
+painter	18	16	24	22	the local community farmer is Mia . the local community painter is Jan . Jan says calm describes Peter and Mia says quiet describes Katherine .
+farmer	24	22	18	16	the local community farmer is Mia . the local community painter is Jan . Jan says calm describes Peter and Mia says quiet describes Katherine .
+author	18	16	24	22	Mia is the local community author . the local community actor is Jan . Mia says quiet describes Lucia ; Jan says kind describes Olivia .
+actor	24	22	18	16	Mia is the local community author . the local community actor is Jan . Mia says quiet describes Lucia ; Jan says kind describes Olivia .
+engineer	18	16	24	22	the local community editor is Zoe . Ava is the local community engineer . Ava says brave describes Isabella and Zoe says eager describes Katherine .
+editor	24	22	18	16	the local community editor is Zoe . Ava is the local community engineer . Ava says brave describes Isabella and Zoe says eager describes Katherine .
+artist	14	16	21	23	Jan is the local community artist . Roy is the local community engineer . Cassandra looks quiet , says Jan . Jacob looks calm , says Roy .
+engineer	21	23	14	16	Jan is the local community artist . Roy is the local community engineer . Cassandra looks quiet , says Jan . Jacob looks calm , says Roy .
+actor	16	14	23	21	the local community barber is Roy . the local community actor is Gil . bold describes Alexander , says Gil ; shy describes Nathan , says Roy .
+barber	23	21	16	14	the local community barber is Roy . the local community actor is Gil . bold describes Alexander , says Gil ; shy describes Nathan , says Roy .
+artist	16	18	22	24	the local community tailor is Roy . the local community artist is Zoe . Zoe says Isabella looks eager ; Roy says Monica looks proud .
+tailor	22	24	16	18	the local community tailor is Roy . the local community artist is Zoe . Zoe says Isabella looks eager ; Roy says Monica looks proud .
+painter	18	16	20	22	Ava is the local community author . the local community painter is Jan . Jan says kind describes Alexander ; Dominic looks proud , says Ava .
+author	20	22	18	16	Ava is the local community author . the local community painter is Jan . Jan says kind describes Alexander ; Dominic looks proud , says Ava .
+artist	16	14	23	25	the local community dentist is Mia . Roy is the local community artist . quiet describes Frances , says Roy . Mia says Katherine looks brave .
+dentist	23	25	16	14	the local community dentist is Mia . Roy is the local community artist . quiet describes Frances , says Roy . Mia says Katherine looks brave .
+lawyer	18	16	24	22	the local community lawyer is Roy . Jan is the local community actor . Roy says quiet describes Alexander ; Jan says shy describes Katherine .
+actor	24	22	18	16	the local community lawyer is Roy . Jan is the local community actor . Roy says quiet describes Alexander ; Jan says shy describes Katherine .
+lawyer	14	16	23	21	the local community librarian is Gil . the local community lawyer is Zoe . Beatrice looks calm , says Zoe ; smart describes Isabella , says Gil .
+librarian	23	21	14	16	the local community librarian is Gil . the local community lawyer is Zoe . Beatrice looks calm , says Zoe ; smart describes Isabella , says Gil .
+author	16	18	22	20	Zoe is the local community editor . the local community author is Roy . Roy says Beatrice looks proud and quiet describes Isabella , says Zoe .
+editor	22	20	16	18	Zoe is the local community editor . the local community author is Roy . Roy says Beatrice looks proud and quiet describes Isabella , says Zoe .
+actor	16	18	20	22	the local community actor is Ava . the local community farmer is Roy . Ava says Emilia looks proud and Nathan looks calm , says Roy .
+farmer	20	22	16	18	the local community actor is Ava . the local community farmer is Roy . Ava says Emilia looks proud and Nathan looks calm , says Roy .
+lawyer	16	14	25	23	Gil is the local community lawyer . the local community editor is Zoe . calm describes Beatrice , says Gil and Zoe says proud describes Cassandra .
+editor	25	23	16	14	Gil is the local community lawyer . the local community editor is Zoe . calm describes Beatrice , says Gil and Zoe says proud describes Cassandra .
+actor	16	14	23	21	Gil is the local community actor . Roy is the local community librarian . kind describes Gabriel , says Gil and sad describes Emilia , says Roy .
+librarian	23	21	16	14	Gil is the local community actor . Roy is the local community librarian . kind describes Gabriel , says Gil and sad describes Emilia , says Roy .
+librarian	18	16	22	24	Zoe is the local community artist . Gil is the local community librarian . Gil says bold describes Lucia and Zoe says Alexander looks shy .
+artist	22	24	18	16	Zoe is the local community artist . Gil is the local community librarian . Gil says bold describes Lucia and Zoe says Alexander looks shy .
+author	14	16	23	21	Gil is the local community author . Jan is the local community barber . Lucia looks shy , says Gil ; smart describes Gabriel , says Jan .
+barber	23	21	14	16	Gil is the local community author . Jan is the local community barber . Lucia looks shy , says Gil ; smart describes Gabriel , says Jan .
+barber	16	18	24	22	Gil is the local community engineer . the local community barber is Roy . Roy says Alexander looks happy and Gil says quiet describes Emilia .
+engineer	24	22	16	18	Gil is the local community engineer . the local community barber is Roy . Roy says Alexander looks happy and Gil says quiet describes Emilia .
+barber	18	16	20	22	Roy is the local community barber . the local community author is Ava . Roy says shy describes Cassandra and Frances looks proud , says Ava .
+author	20	22	18	16	Roy is the local community barber . the local community author is Ava . Roy says shy describes Cassandra and Frances looks proud , says Ava .
+librarian	16	18	22	24	the local community librarian is Zoe . Ava is the local community engineer . Zoe says Katherine looks sad . Ava says Lucia looks shy .
+engineer	22	24	16	18	the local community librarian is Zoe . Ava is the local community engineer . Zoe says Katherine looks sad . Ava says Lucia looks shy .
+lawyer	14	16	23	21	the local community lawyer is Roy . the local community artist is Gil . Helena looks calm , says Roy . sad describes Frances , says Gil .
+artist	23	21	14	16	the local community lawyer is Roy . the local community artist is Gil . Helena looks calm , says Roy . sad describes Frances , says Gil .
+editor	18	16	22	20	the local community editor is Ava . the local community engineer is Gil . Ava says eager describes Emilia and kind describes Olivia , says Gil .
+engineer	22	20	18	16	the local community editor is Ava . the local community engineer is Gil . Ava says eager describes Emilia and kind describes Olivia , says Gil .
+librarian	14	16	23	21	the local community librarian is Gil . Zoe is the local community farmer . Emilia looks eager , says Gil ; sad describes Monica , says Zoe .
+farmer	23	21	14	16	the local community librarian is Gil . Zoe is the local community farmer . Emilia looks eager , says Gil ; sad describes Monica , says Zoe .
+barber	16	18	24	22	the local community farmer is Jan . Mia is the local community barber . Mia says Emilia looks sad and Jan says kind describes Peter .
+farmer	24	22	16	18	the local community farmer is Jan . Mia is the local community barber . Mia says Emilia looks sad and Jan says kind describes Peter .
+author	14	16	23	25	Mia is the local community author . Jan is the local community engineer . Helena looks calm , says Mia and Jan says Katherine looks happy .
+engineer	23	25	14	16	Mia is the local community author . Jan is the local community engineer . Helena looks calm , says Mia and Jan says Katherine looks happy .
+editor	16	18	20	22	Jan is the local community editor . Gil is the local community author . Jan says Olivia looks kind and Nathan looks tired , says Gil .
+author	20	22	16	18	Jan is the local community editor . Gil is the local community author . Jan says Olivia looks kind and Nathan looks tired , says Gil .
+barber	16	18	20	22	Gil is the local community farmer . Ava is the local community barber . Ava says Jacob looks happy ; Peter looks tired , says Gil .
+farmer	20	22	16	18	Gil is the local community farmer . Ava is the local community barber . Ava says Jacob looks happy ; Peter looks tired , says Gil .
+lawyer	16	14	21	23	Ava is the local community lawyer . the local community farmer is Zoe . eager describes Peter , says Ava . Frances looks kind , says Zoe .
+farmer	21	23	16	14	Ava is the local community lawyer . the local community farmer is Zoe . eager describes Peter , says Ava . Frances looks kind , says Zoe .
+lawyer	16	14	21	23	Roy is the local community actor . Jan is the local community lawyer . calm describes Emilia , says Jan . Beatrice looks eager , says Roy .
+actor	21	23	16	14	Roy is the local community actor . Jan is the local community lawyer . calm describes Emilia , says Jan . Beatrice looks eager , says Roy .
+author	18	16	20	22	the local community farmer is Jan . the local community author is Roy . Roy says eager describes Olivia and Cassandra looks tired , says Jan .
+farmer	20	22	18	16	the local community farmer is Jan . the local community author is Roy . Roy says eager describes Olivia and Cassandra looks tired , says Jan .
+farmer	18	16	24	22	Zoe is the local community author . Ava is the local community farmer . Ava says sad describes Frances ; Zoe says proud describes Lucia .
+author	24	22	18	16	Zoe is the local community author . Ava is the local community farmer . Ava says sad describes Frances ; Zoe says proud describes Lucia .
+tailor	14	16	21	23	the local community tailor is Mia . the local community dentist is Roy . Katherine looks calm , says Mia . Lucia looks shy , says Roy .
+dentist	21	23	14	16	the local community tailor is Mia . the local community dentist is Roy . Katherine looks calm , says Mia . Lucia looks shy , says Roy .
+author	14	16	21	23	Mia is the local community author . the local community barber is Zoe . Alexander looks eager , says Mia and Lucia looks brave , says Zoe .
+barber	21	23	14	16	Mia is the local community author . the local community barber is Zoe . Alexander looks eager , says Mia and Lucia looks brave , says Zoe .
+engineer	16	14	23	25	Zoe is the local community engineer . Roy is the local community editor . eager describes Dominic , says Zoe and Roy says Gabriel looks smart .
+editor	23	25	16	14	Zoe is the local community engineer . Roy is the local community editor . eager describes Dominic , says Zoe and Roy says Gabriel looks smart .
+engineer	16	14	23	21	the local community engineer is Gil . Ava is the local community actor . brave describes Dominic , says Gil . smart describes Isabella , says Ava .
+actor	23	21	16	14	the local community engineer is Gil . Ava is the local community actor . brave describes Dominic , says Gil . smart describes Isabella , says Ava .
+artist	16	14	21	23	the local community artist is Ava . Gil is the local community actor . kind describes Olivia , says Ava . Lucia looks proud , says Gil .
+actor	21	23	16	14	the local community artist is Ava . Gil is the local community actor . kind describes Olivia , says Ava . Lucia looks proud , says Gil .
+barber	14	16	23	21	the local community barber is Roy . the local community tailor is Zoe . Peter looks calm , says Roy . kind describes Lucia , says Zoe .
+tailor	23	21	14	16	the local community barber is Roy . the local community tailor is Zoe . Peter looks calm , says Roy . kind describes Lucia , says Zoe .
+actor	14	16	23	25	the local community barber is Ava . the local community actor is Roy . Peter looks eager , says Roy ; Ava says Lucia looks brave .
+barber	23	25	14	16	the local community barber is Ava . the local community actor is Roy . Peter looks eager , says Roy ; Ava says Lucia looks brave .
+barber	14	16	23	25	Zoe is the local community lawyer . the local community barber is Mia . Lucia looks calm , says Mia and Zoe says Isabella looks happy .
+lawyer	23	25	14	16	Zoe is the local community lawyer . the local community barber is Mia . Lucia looks calm , says Mia and Zoe says Isabella looks happy .
+editor	14	16	25	23	the local community lawyer is Ava . the local community editor is Mia . Lucia looks sad , says Mia . Ava says tired describes Monica .
+lawyer	25	23	14	16	the local community lawyer is Ava . the local community editor is Mia . Lucia looks sad , says Mia . Ava says tired describes Monica .
+tailor	16	18	22	20	Jan is the local community farmer . Mia is the local community tailor . Mia says Emilia looks quiet . sad describes Alexander , says Jan .
+farmer	22	20	16	18	Jan is the local community farmer . Mia is the local community tailor . Mia says Emilia looks quiet . sad describes Alexander , says Jan .
+barber	18	16	22	20	Jan is the local community barber . the local community farmer is Ava . Jan says tired describes Isabella ; bold describes Peter , says Ava .
+farmer	22	20	18	16	Jan is the local community barber . the local community farmer is Ava . Jan says tired describes Isabella ; bold describes Peter , says Ava .
+artist	16	18	24	22	Ava is the local community lawyer . Mia is the local community artist . Mia says Katherine looks proud . Ava says quiet describes Lucia .
+lawyer	24	22	16	18	Ava is the local community lawyer . Mia is the local community artist . Mia says Katherine looks proud . Ava says quiet describes Lucia .
+actor	16	18	20	22	the local community farmer is Ava . the local community actor is Roy . Roy says Nathan looks shy . Isabella looks happy , says Ava .
+farmer	20	22	16	18	the local community farmer is Ava . the local community actor is Roy . Roy says Nathan looks shy . Isabella looks happy , says Ava .
+author	16	14	21	23	Zoe is the local community author . Roy is the local community barber . bold describes Peter , says Zoe and Cassandra looks kind , says Roy .
+barber	21	23	16	14	Zoe is the local community author . Roy is the local community barber . bold describes Peter , says Zoe and Cassandra looks kind , says Roy .
+librarian	16	18	22	24	Jan is the local community engineer . Gil is the local community librarian . Gil says Nathan looks happy and Jan says Monica looks kind .
+engineer	22	24	16	18	Jan is the local community engineer . Gil is the local community librarian . Gil says Nathan looks happy and Jan says Monica looks kind .
+engineer	16	14	23	25	the local community tailor is Mia . Jan is the local community engineer . kind describes Emilia , says Jan ; Mia says Olivia looks bold .
+tailor	23	25	16	14	the local community tailor is Mia . Jan is the local community engineer . kind describes Emilia , says Jan ; Mia says Olivia looks bold .
+librarian	16	14	23	21	the local community editor is Roy . the local community librarian is Gil . brave describes Beatrice , says Gil . kind describes Monica , says Roy .
+editor	23	21	16	14	the local community editor is Roy . the local community librarian is Gil . brave describes Beatrice , says Gil . kind describes Monica , says Roy .
+farmer	16	18	22	24	Jan is the local community painter . Ava is the local community farmer . Ava says Lucia looks happy and Jan says Jacob looks bold .
+painter	22	24	16	18	Jan is the local community painter . Ava is the local community farmer . Ava says Lucia looks happy and Jan says Jacob looks bold .
+tailor	16	18	20	22	the local community dentist is Ava . Roy is the local community tailor . Roy says Frances looks eager . Olivia looks brave , says Ava .
+dentist	20	22	16	18	the local community dentist is Ava . Roy is the local community tailor . Roy says Frances looks eager . Olivia looks brave , says Ava .
+editor	14	16	23	25	the local community librarian is Ava . the local community editor is Roy . Jacob looks happy , says Roy ; Ava says Isabella looks sad .
+librarian	23	25	14	16	the local community librarian is Ava . the local community editor is Roy . Jacob looks happy , says Roy ; Ava says Isabella looks sad .
+dentist	16	18	24	22	Jan is the local community painter . the local community dentist is Mia . Mia says Isabella looks kind ; Jan says smart describes Beatrice .
+painter	24	22	16	18	Jan is the local community painter . the local community dentist is Mia . Mia says Isabella looks kind ; Jan says smart describes Beatrice .
+librarian	18	16	22	20	Jan is the local community librarian . Mia is the local community dentist . Jan says kind describes Isabella . smart describes Olivia , says Mia .
+dentist	22	20	18	16	Jan is the local community librarian . Mia is the local community dentist . Jan says kind describes Isabella . smart describes Olivia , says Mia .
+author	16	14	21	23	the local community author is Zoe . Mia is the local community actor . smart describes Katherine , says Zoe ; Dominic looks proud , says Mia .
+actor	21	23	16	14	the local community author is Zoe . Mia is the local community actor . smart describes Katherine , says Zoe ; Dominic looks proud , says Mia .
+farmer	16	18	22	20	the local community librarian is Roy . the local community farmer is Zoe . Zoe says Peter looks kind and tired describes Emilia , says Roy .
+librarian	22	20	16	18	the local community librarian is Roy . the local community farmer is Zoe . Zoe says Peter looks kind and tired describes Emilia , says Roy .
+barber	18	16	22	20	Gil is the local community barber . Ava is the local community editor . Gil says quiet describes Monica . bold describes Lucia , says Ava .
+editor	22	20	18	16	Gil is the local community barber . Ava is the local community editor . Gil says quiet describes Monica . bold describes Lucia , says Ava .
+editor	18	16	20	22	Mia is the local community painter . Roy is the local community editor . Roy says shy describes Dominic and Monica looks smart , says Mia .
+painter	20	22	18	16	Mia is the local community painter . Roy is the local community editor . Roy says shy describes Dominic and Monica looks smart , says Mia .
+lawyer	16	14	23	25	Zoe is the local community author . Mia is the local community lawyer . calm describes Olivia , says Mia ; Zoe says Isabella looks smart .
+author	23	25	16	14	Zoe is the local community author . Mia is the local community lawyer . calm describes Olivia , says Mia ; Zoe says Isabella looks smart .
+librarian	18	16	22	24	Jan is the local community barber . the local community librarian is Zoe . Zoe says proud describes Monica . Jan says Frances looks kind .
+barber	22	24	18	16	Jan is the local community barber . the local community librarian is Zoe . Zoe says proud describes Monica . Jan says Frances looks kind .
+lawyer	16	18	20	22	the local community painter is Zoe . Mia is the local community lawyer . Mia says Olivia looks shy . Emilia looks sad , says Zoe .
+painter	20	22	16	18	the local community painter is Zoe . Mia is the local community lawyer . Mia says Olivia looks shy . Emilia looks sad , says Zoe .
+farmer	18	16	24	22	Roy is the local community farmer . the local community painter is Ava . Roy says eager describes Emilia ; Ava says tired describes Cassandra .
+painter	24	22	18	16	Roy is the local community farmer . the local community painter is Ava . Roy says eager describes Emilia ; Ava says tired describes Cassandra .
+tailor	16	18	24	22	the local community tailor is Roy . Jan is the local community author . Roy says Helena looks bold . Jan says eager describes Alexander .
+author	24	22	16	18	the local community tailor is Roy . Jan is the local community author . Roy says Helena looks bold . Jan says eager describes Alexander .
+lawyer	16	18	20	22	Gil is the local community lawyer . Zoe is the local community engineer . Gil says Olivia looks happy and Helena looks kind , says Zoe .
+engineer	20	22	16	18	Gil is the local community lawyer . Zoe is the local community engineer . Gil says Olivia looks happy and Helena looks kind , says Zoe .
+barber	14	16	23	21	Zoe is the local community barber . Gil is the local community dentist . Peter looks quiet , says Zoe . calm describes Helena , says Gil .
+dentist	23	21	14	16	Zoe is the local community barber . Gil is the local community dentist . Peter looks quiet , says Zoe . calm describes Helena , says Gil .
+librarian	14	16	23	21	Zoe is the local community librarian . the local community dentist is Roy . Jacob looks happy , says Zoe ; calm describes Dominic , says Roy .
+dentist	23	21	14	16	Zoe is the local community librarian . the local community dentist is Roy . Jacob looks happy , says Zoe ; calm describes Dominic , says Roy .
+barber	16	18	22	20	the local community editor is Zoe . the local community barber is Ava . Ava says Frances looks calm ; sad describes Helena , says Zoe .
+editor	22	20	16	18	the local community editor is Zoe . the local community barber is Ava . Ava says Frances looks calm ; sad describes Helena , says Zoe .
+tailor	14	16	23	21	Zoe is the local community lawyer . Gil is the local community tailor . Cassandra looks calm , says Gil and eager describes Monica , says Zoe .
+lawyer	23	21	14	16	Zoe is the local community lawyer . Gil is the local community tailor . Cassandra looks calm , says Gil and eager describes Monica , says Zoe .
+painter	16	18	22	24	Gil is the local community tailor . Mia is the local community painter . Mia says Peter looks kind ; Gil says Katherine looks happy .
+tailor	22	24	16	18	Gil is the local community tailor . Mia is the local community painter . Mia says Peter looks kind ; Gil says Katherine looks happy .
+editor	16	18	24	22	Roy is the local community author . the local community editor is Ava . Ava says Gabriel looks calm . Roy says quiet describes Nathan .
+author	24	22	16	18	Roy is the local community author . the local community editor is Ava . Ava says Gabriel looks calm . Roy says quiet describes Nathan .
+engineer	18	16	20	22	the local community engineer is Jan . the local community painter is Mia . Jan says sad describes Gabriel ; Olivia looks kind , says Mia .
+painter	20	22	18	16	the local community engineer is Jan . the local community painter is Mia . Jan says sad describes Gabriel ; Olivia looks kind , says Mia .
+artist	16	14	23	21	the local community librarian is Mia . Jan is the local community artist . shy describes Frances , says Jan ; kind describes Nathan , says Mia .
+librarian	23	21	16	14	the local community librarian is Mia . Jan is the local community artist . shy describes Frances , says Jan ; kind describes Nathan , says Mia .
+barber	16	14	21	23	Mia is the local community editor . Roy is the local community barber . bold describes Gabriel , says Roy . Olivia looks sad , says Mia .
+editor	21	23	16	14	Mia is the local community editor . Roy is the local community barber . bold describes Gabriel , says Roy . Olivia looks sad , says Mia .
+painter	16	18	22	24	the local community actor is Zoe . the local community painter is Mia . Mia says Frances looks proud ; Zoe says Lucia looks happy .
+actor	22	24	16	18	the local community actor is Zoe . the local community painter is Mia . Mia says Frances looks proud ; Zoe says Lucia looks happy .
+barber	16	14	23	21	the local community barber is Jan . Roy is the local community tailor . eager describes Beatrice , says Jan . proud describes Olivia , says Roy .
+tailor	23	21	16	14	the local community barber is Jan . Roy is the local community tailor . eager describes Beatrice , says Jan . proud describes Olivia , says Roy .
+tailor	16	14	23	25	Jan is the local community tailor . the local community editor is Ava . smart describes Jacob , says Jan ; Ava says Dominic looks quiet .
+editor	23	25	16	14	Jan is the local community tailor . the local community editor is Ava . smart describes Jacob , says Jan ; Ava says Dominic looks quiet .
+artist	18	16	20	22	the local community artist is Jan . the local community librarian is Roy . Jan says brave describes Katherine . Gabriel looks happy , says Roy .
+librarian	20	22	18	16	the local community artist is Jan . the local community librarian is Roy . Jan says brave describes Katherine . Gabriel looks happy , says Roy .
+engineer	16	18	24	22	the local community engineer is Mia . the local community farmer is Jan . Mia says Olivia looks tired and Jan says bold describes Monica .
+farmer	24	22	16	18	the local community engineer is Mia . the local community farmer is Jan . Mia says Olivia looks tired and Jan says bold describes Monica .
+painter	16	18	22	24	Ava is the local community painter . the local community lawyer is Roy . Ava says Dominic looks calm ; Roy says Olivia looks brave .
+lawyer	22	24	16	18	Ava is the local community painter . the local community lawyer is Roy . Ava says Dominic looks calm ; Roy says Olivia looks brave .
+painter	18	16	20	22	the local community painter is Zoe . the local community actor is Ava . Zoe says happy describes Beatrice ; Lucia looks kind , says Ava .
+actor	20	22	18	16	the local community painter is Zoe . the local community actor is Ava . Zoe says happy describes Beatrice ; Lucia looks kind , says Ava .
+farmer	16	14	23	25	the local community farmer is Zoe . Jan is the local community artist . tired describes Gabriel , says Zoe and Jan says Nathan looks shy .
+artist	23	25	16	14	the local community farmer is Zoe . Jan is the local community artist . tired describes Gabriel , says Zoe and Jan says Nathan looks shy .
+lawyer	16	14	23	21	Gil is the local community lawyer . Ava is the local community painter . tired describes Alexander , says Gil ; sad describes Emilia , says Ava .
+painter	23	21	16	14	Gil is the local community lawyer . Ava is the local community painter . tired describes Alexander , says Gil ; sad describes Emilia , says Ava .
+editor	16	18	20	22	Jan is the local community editor . Ava is the local community author . Jan says Beatrice looks kind and Isabella looks bold , says Ava .
+author	20	22	16	18	Jan is the local community editor . Ava is the local community author . Jan says Beatrice looks kind and Isabella looks bold , says Ava .
+librarian	16	18	22	24	Zoe is the local community librarian . the local community author is Ava . Zoe says Frances looks shy and Ava says Lucia looks calm .
+author	22	24	16	18	Zoe is the local community librarian . the local community author is Ava . Zoe says Frances looks shy and Ava says Lucia looks calm .
+barber	16	14	23	21	the local community actor is Zoe . Mia is the local community barber . happy describes Gabriel , says Mia ; kind describes Katherine , says Zoe .
+actor	23	21	16	14	the local community actor is Zoe . Mia is the local community barber . happy describes Gabriel , says Mia ; kind describes Katherine , says Zoe .
+barber	18	16	20	22	the local community engineer is Mia . the local community barber is Ava . Ava says tired describes Jacob . Beatrice looks smart , says Mia .
+engineer	20	22	18	16	the local community engineer is Mia . the local community barber is Ava . Ava says tired describes Jacob . Beatrice looks smart , says Mia .
+dentist	14	16	23	25	Jan is the local community librarian . the local community dentist is Zoe . Gabriel looks bold , says Zoe and Jan says Cassandra looks proud .
+librarian	23	25	14	16	Jan is the local community librarian . the local community dentist is Zoe . Gabriel looks bold , says Zoe and Jan says Cassandra looks proud .
+lawyer	16	14	23	25	Zoe is the local community lawyer . Ava is the local community dentist . proud describes Cassandra , says Zoe ; Ava says Katherine looks quiet .
+dentist	23	25	16	14	Zoe is the local community lawyer . Ava is the local community dentist . proud describes Cassandra , says Zoe ; Ava says Katherine looks quiet .
+librarian	14	16	21	23	the local community actor is Gil . the local community librarian is Jan . Alexander looks smart , says Jan . Emilia looks quiet , says Gil .
+actor	21	23	14	16	the local community actor is Gil . the local community librarian is Jan . Alexander looks smart , says Jan . Emilia looks quiet , says Gil .
+painter	14	16	23	21	Jan is the local community painter . the local community farmer is Ava . Olivia looks kind , says Jan . sad describes Peter , says Ava .
+farmer	23	21	14	16	Jan is the local community painter . the local community farmer is Ava . Olivia looks kind , says Jan . sad describes Peter , says Ava .
+librarian	14	16	25	23	the local community librarian is Mia . Zoe is the local community dentist . Peter looks smart , says Mia . Zoe says bold describes Cassandra .
+dentist	25	23	14	16	the local community librarian is Mia . Zoe is the local community dentist . Peter looks smart , says Mia . Zoe says bold describes Cassandra .
+farmer	16	14	21	23	the local community farmer is Ava . Mia is the local community barber . bold describes Cassandra , says Ava ; Monica looks happy , says Mia .
+barber	21	23	16	14	the local community farmer is Ava . Mia is the local community barber . bold describes Cassandra , says Ava ; Monica looks happy , says Mia .
+barber	16	18	20	22	Jan is the local community barber . Roy is the local community lawyer . Jan says Frances looks brave and Gabriel looks quiet , says Roy .
+lawyer	20	22	16	18	Jan is the local community barber . Roy is the local community lawyer . Jan says Frances looks brave and Gabriel looks quiet , says Roy .
+librarian	14	16	25	23	the local community librarian is Roy . Gil is the local community lawyer . Frances looks happy , says Roy and Gil says shy describes Jacob .
+lawyer	25	23	14	16	the local community librarian is Roy . Gil is the local community lawyer . Frances looks happy , says Roy and Gil says shy describes Jacob .
+dentist	18	16	24	22	the local community engineer is Jan . the local community dentist is Mia . Mia says tired describes Lucia . Jan says sad describes Monica .
+engineer	24	22	18	16	the local community engineer is Jan . the local community dentist is Mia . Mia says tired describes Lucia . Jan says sad describes Monica .
+editor	16	14	23	25	the local community artist is Gil . the local community editor is Jan . smart describes Katherine , says Jan and Gil says Jacob looks sad .
+artist	23	25	16	14	the local community artist is Gil . the local community editor is Jan . smart describes Katherine , says Jan and Gil says Jacob looks sad .
+painter	16	14	21	23	Zoe is the local community lawyer . Mia is the local community painter . eager describes Alexander , says Mia ; Peter looks calm , says Zoe .
+lawyer	21	23	16	14	Zoe is the local community lawyer . Mia is the local community painter . eager describes Alexander , says Mia ; Peter looks calm , says Zoe .
+engineer	14	16	25	23	Zoe is the local community actor . Mia is the local community engineer . Monica looks happy , says Mia ; Zoe says sad describes Isabella .
+actor	25	23	14	16	Zoe is the local community actor . Mia is the local community engineer . Monica looks happy , says Mia ; Zoe says sad describes Isabella .
+barber	14	16	23	25	the local community barber is Roy . Ava is the local community artist . Lucia looks eager , says Roy ; Ava says Gabriel looks smart .
+artist	23	25	14	16	the local community barber is Roy . Ava is the local community artist . Lucia looks eager , says Roy ; Ava says Gabriel looks smart .
+artist	14	16	23	25	Ava is the local community artist . Zoe is the local community farmer . Gabriel looks calm , says Ava and Zoe says Beatrice looks smart .
+farmer	23	25	14	16	Ava is the local community artist . Zoe is the local community farmer . Gabriel looks calm , says Ava and Zoe says Beatrice looks smart .
+engineer	16	14	21	23	the local community engineer is Ava . the local community dentist is Zoe . quiet describes Jacob , says Ava . Gabriel looks brave , says Zoe .
+dentist	21	23	16	14	the local community engineer is Ava . the local community dentist is Zoe . quiet describes Jacob , says Ava . Gabriel looks brave , says Zoe .
+dentist	16	18	20	22	Mia is the local community dentist . Ava is the local community librarian . Mia says Lucia looks happy and Frances looks brave , says Ava .
+librarian	20	22	16	18	Mia is the local community dentist . Ava is the local community librarian . Mia says Lucia looks happy and Frances looks brave , says Ava .
+editor	16	14	25	23	the local community tailor is Roy . the local community editor is Ava . tired describes Peter , says Ava . Roy says bold describes Emilia .
+tailor	25	23	16	14	the local community tailor is Roy . the local community editor is Ava . tired describes Peter , says Ava . Roy says bold describes Emilia .

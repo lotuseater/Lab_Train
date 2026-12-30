@@ -1,0 +1,384 @@
+painter	18	20	12	14	the painter is Roy . the editor is Jan . Jan says Beatrice looks calm ; Roy says Dominic looks happy .
+editor	12	14	18	20	the painter is Roy . the editor is Jan . Jan says Beatrice looks calm ; Roy says Dominic looks happy .
+librarian	18	16	12	14	Jan is the librarian . the barber is Mia . Mia says Jacob looks calm and sad describes Lucia , says Jan .
+barber	12	14	18	16	Jan is the librarian . the barber is Mia . Mia says Jacob looks calm and sad describes Lucia , says Jan .
+actor	17	19	10	12	Gil is the actor . Jan is the dentist . Emilia looks kind , says Jan . Jacob looks happy , says Gil .
+dentist	10	12	17	19	Gil is the actor . Jan is the dentist . Emilia looks kind , says Jan . Jacob looks happy , says Gil .
+actor	21	19	10	12	Mia is the editor . Roy is the actor . Beatrice looks sad , says Mia ; Roy says happy describes Lucia .
+editor	10	12	21	19	Mia is the editor . Roy is the actor . Beatrice looks sad , says Mia ; Roy says happy describes Lucia .
+artist	19	17	12	10	Ava is the tailor . the artist is Gil . proud describes Peter , says Ava . bold describes Nathan , says Gil .
+tailor	12	10	19	17	Ava is the tailor . the artist is Gil . proud describes Peter , says Ava . bold describes Nathan , says Gil .
+artist	18	16	14	12	the artist is Gil . the tailor is Zoe . Zoe says happy describes Katherine and tired describes Monica , says Gil .
+tailor	14	12	18	16	the artist is Gil . the tailor is Zoe . Zoe says happy describes Katherine and tired describes Monica , says Gil .
+tailor	20	18	14	12	Zoe is the tailor . the editor is Jan . Jan says bold describes Jacob . Zoe says shy describes Gabriel .
+editor	14	12	20	18	Zoe is the tailor . the editor is Jan . Jan says bold describes Jacob . Zoe says shy describes Gabriel .
+dentist	19	17	12	10	Zoe is the artist . Roy is the dentist . brave describes Monica , says Zoe . tired describes Gabriel , says Roy .
+artist	12	10	19	17	Zoe is the artist . Roy is the dentist . brave describes Monica , says Zoe . tired describes Gabriel , says Roy .
+lawyer	19	21	12	10	Zoe is the tailor . the lawyer is Roy . brave describes Katherine , says Zoe ; Roy says Frances looks kind .
+tailor	12	10	19	21	Zoe is the tailor . the lawyer is Roy . brave describes Katherine , says Zoe ; Roy says Frances looks kind .
+farmer	21	19	10	12	the barber is Mia . Roy is the farmer . Emilia looks calm , says Mia . Roy says shy describes Olivia .
+barber	10	12	21	19	the barber is Mia . Roy is the farmer . Emilia looks calm , says Mia . Roy says shy describes Olivia .
+lawyer	19	21	10	12	the painter is Mia . Zoe is the lawyer . Katherine looks sad , says Mia ; Zoe says Lucia looks shy .
+painter	10	12	19	21	the painter is Mia . Zoe is the lawyer . Katherine looks sad , says Mia ; Zoe says Lucia looks shy .
+painter	18	16	14	12	the actor is Ava . Zoe is the painter . Ava says sad describes Monica . shy describes Frances , says Zoe .
+actor	14	12	18	16	the actor is Ava . Zoe is the painter . Ava says sad describes Monica . shy describes Frances , says Zoe .
+dentist	21	19	12	10	Zoe is the dentist . Ava is the tailor . calm describes Monica , says Ava ; Zoe says brave describes Isabella .
+tailor	12	10	21	19	Zoe is the dentist . Ava is the tailor . calm describes Monica , says Ava ; Zoe says brave describes Isabella .
+farmer	16	18	12	14	the artist is Gil . Mia is the farmer . Gil says Nathan looks tired . Gabriel looks brave , says Mia .
+artist	12	14	16	18	the artist is Gil . Mia is the farmer . Gil says Nathan looks tired . Gabriel looks brave , says Mia .
+painter	21	19	10	12	the engineer is Ava . the painter is Gil . Olivia looks quiet , says Ava and Gil says bold describes Dominic .
+engineer	10	12	21	19	the engineer is Ava . the painter is Gil . Olivia looks quiet , says Ava and Gil says bold describes Dominic .
+editor	21	19	12	10	the editor is Ava . Roy is the painter . smart describes Beatrice , says Roy . Ava says shy describes Emilia .
+painter	12	10	21	19	the editor is Ava . Roy is the painter . smart describes Beatrice , says Roy . Ava says shy describes Emilia .
+tailor	19	17	12	10	Ava is the tailor . Mia is the painter . tired describes Olivia , says Mia and kind describes Isabella , says Ava .
+painter	12	10	19	17	Ava is the tailor . Mia is the painter . tired describes Olivia , says Mia and kind describes Isabella , says Ava .
+lawyer	20	18	12	14	Gil is the lawyer . Jan is the librarian . Jan says Dominic looks proud . Gil says eager describes Monica .
+librarian	12	14	20	18	Gil is the lawyer . Jan is the librarian . Jan says Dominic looks proud . Gil says eager describes Monica .
+artist	19	21	10	12	Zoe is the barber . Mia is the artist . Helena looks smart , says Zoe ; Mia says Frances looks bold .
+barber	10	12	19	21	Zoe is the barber . Mia is the artist . Helena looks smart , says Zoe ; Mia says Frances looks bold .
+farmer	19	17	12	10	Roy is the farmer . the barber is Mia . quiet describes Beatrice , says Mia . tired describes Gabriel , says Roy .
+barber	12	10	19	17	Roy is the farmer . the barber is Mia . quiet describes Beatrice , says Mia . tired describes Gabriel , says Roy .
+engineer	17	19	10	12	Ava is the farmer . the engineer is Mia . Emilia looks smart , says Ava ; Alexander looks calm , says Mia .
+farmer	10	12	17	19	Ava is the farmer . the engineer is Mia . Emilia looks smart , says Ava ; Alexander looks calm , says Mia .
+barber	19	17	10	12	the barber is Mia . the farmer is Ava . Jacob looks bold , says Ava . sad describes Gabriel , says Mia .
+farmer	10	12	19	17	the barber is Mia . the farmer is Ava . Jacob looks bold , says Ava . sad describes Gabriel , says Mia .
+barber	18	20	12	14	the engineer is Mia . the barber is Zoe . Mia says Isabella looks kind . Zoe says Katherine looks smart .
+engineer	12	14	18	20	the engineer is Mia . the barber is Zoe . Mia says Isabella looks kind . Zoe says Katherine looks smart .
+author	19	21	12	10	the editor is Ava . the author is Mia . brave describes Gabriel , says Ava and Mia says Monica looks tired .
+editor	12	10	19	21	the editor is Ava . the author is Mia . brave describes Gabriel , says Ava and Mia says Monica looks tired .
+barber	20	18	14	12	Roy is the barber . the tailor is Zoe . Zoe says kind describes Helena . Roy says shy describes Olivia .
+tailor	14	12	20	18	Roy is the barber . the tailor is Zoe . Zoe says kind describes Helena . Roy says shy describes Olivia .
+painter	18	16	12	14	the lawyer is Jan . Ava is the painter . Jan says Isabella looks sad . proud describes Monica , says Ava .
+lawyer	12	14	18	16	the lawyer is Jan . Ava is the painter . Jan says Isabella looks sad . proud describes Monica , says Ava .
+editor	17	19	12	10	the engineer is Zoe . the editor is Mia . brave describes Peter , says Zoe ; Emilia looks happy , says Mia .
+engineer	12	10	17	19	the engineer is Zoe . the editor is Mia . brave describes Peter , says Zoe ; Emilia looks happy , says Mia .
+farmer	20	18	14	12	the farmer is Ava . Mia is the editor . Mia says sad describes Nathan and Ava says brave describes Olivia .
+editor	14	12	20	18	the farmer is Ava . Mia is the editor . Mia says sad describes Nathan and Ava says brave describes Olivia .
+lawyer	19	17	12	10	the barber is Zoe . the lawyer is Jan . eager describes Emilia , says Zoe ; bold describes Alexander , says Jan .
+barber	12	10	19	17	the barber is Zoe . the lawyer is Jan . eager describes Emilia , says Zoe ; bold describes Alexander , says Jan .
+farmer	19	17	10	12	Jan is the farmer . Zoe is the editor . Olivia looks calm , says Zoe ; tired describes Peter , says Jan .
+editor	10	12	19	17	Jan is the farmer . Zoe is the editor . Olivia looks calm , says Zoe ; tired describes Peter , says Jan .
+editor	17	19	12	10	Mia is the actor . Roy is the editor . brave describes Cassandra , says Mia and Frances looks proud , says Roy .
+actor	12	10	17	19	Mia is the actor . Roy is the editor . brave describes Cassandra , says Mia and Frances looks proud , says Roy .
+tailor	16	18	14	12	Ava is the tailor . the actor is Zoe . Zoe says kind describes Peter . Dominic looks smart , says Ava .
+actor	14	12	16	18	Ava is the tailor . the actor is Zoe . Zoe says kind describes Peter . Dominic looks smart , says Ava .
+artist	21	19	10	12	Zoe is the librarian . the artist is Gil . Peter looks brave , says Zoe ; Gil says sad describes Helena .
+librarian	10	12	21	19	Zoe is the librarian . the artist is Gil . Peter looks brave , says Zoe ; Gil says sad describes Helena .
+dentist	17	19	12	10	Ava is the dentist . the editor is Zoe . sad describes Monica , says Zoe and Jacob looks brave , says Ava .
+editor	12	10	17	19	Ava is the dentist . the editor is Zoe . sad describes Monica , says Zoe and Jacob looks brave , says Ava .
+painter	16	18	14	12	Roy is the tailor . Jan is the painter . Roy says brave describes Alexander . Olivia looks bold , says Jan .
+tailor	14	12	16	18	Roy is the tailor . Jan is the painter . Roy says brave describes Alexander . Olivia looks bold , says Jan .
+librarian	20	18	14	12	Ava is the librarian . Gil is the artist . Gil says sad describes Helena and Ava says proud describes Alexander .
+artist	14	12	20	18	Ava is the librarian . Gil is the artist . Gil says sad describes Helena and Ava says proud describes Alexander .
+dentist	21	19	12	10	Gil is the farmer . the dentist is Zoe . happy describes Monica , says Gil ; Zoe says quiet describes Katherine .
+farmer	12	10	21	19	Gil is the farmer . the dentist is Zoe . happy describes Monica , says Gil ; Zoe says quiet describes Katherine .
+editor	16	18	12	14	the barber is Mia . the editor is Ava . Mia says Emilia looks kind ; Isabella looks tired , says Ava .
+barber	12	14	16	18	the barber is Mia . the editor is Ava . Mia says Emilia looks kind ; Isabella looks tired , says Ava .
+engineer	16	18	14	12	Gil is the engineer . Zoe is the dentist . Zoe says sad describes Olivia ; Isabella looks shy , says Gil .
+dentist	14	12	16	18	Gil is the engineer . Zoe is the dentist . Zoe says sad describes Olivia ; Isabella looks shy , says Gil .
+artist	20	18	12	14	Gil is the editor . Mia is the artist . Gil says Nathan looks kind ; Mia says eager describes Monica .
+editor	12	14	20	18	Gil is the editor . Mia is the artist . Gil says Nathan looks kind ; Mia says eager describes Monica .
+farmer	18	20	14	12	the artist is Gil . the farmer is Mia . Gil says sad describes Katherine ; Mia says Jacob looks bold .
+artist	14	12	18	20	the artist is Gil . the farmer is Mia . Gil says sad describes Katherine ; Mia says Jacob looks bold .
+tailor	19	17	12	10	the tailor is Mia . Roy is the lawyer . eager describes Emilia , says Roy . happy describes Dominic , says Mia .
+lawyer	12	10	19	17	the tailor is Mia . Roy is the lawyer . eager describes Emilia , says Roy . happy describes Dominic , says Mia .
+editor	20	18	14	12	the farmer is Jan . Ava is the editor . Jan says happy describes Monica and Ava says brave describes Cassandra .
+farmer	14	12	20	18	the farmer is Jan . Ava is the editor . Jan says happy describes Monica and Ava says brave describes Cassandra .
+engineer	21	19	10	12	Roy is the actor . the engineer is Zoe . Alexander looks happy , says Roy and Zoe says quiet describes Helena .
+actor	10	12	21	19	Roy is the actor . the engineer is Zoe . Alexander looks happy , says Roy and Zoe says quiet describes Helena .
+dentist	18	16	14	12	Roy is the actor . Jan is the dentist . Roy says calm describes Isabella ; quiet describes Peter , says Jan .
+actor	14	12	18	16	Roy is the actor . Jan is the dentist . Roy says calm describes Isabella ; quiet describes Peter , says Jan .
+engineer	18	20	12	14	the barber is Mia . Gil is the engineer . Mia says Emilia looks proud . Gil says Isabella looks kind .
+barber	12	14	18	20	the barber is Mia . Gil is the engineer . Mia says Emilia looks proud . Gil says Isabella looks kind .
+artist	19	21	10	12	the artist is Ava . Mia is the editor . Gabriel looks shy , says Mia . Ava says Frances looks bold .
+editor	10	12	19	21	the artist is Ava . Mia is the editor . Gabriel looks shy , says Mia . Ava says Frances looks bold .
+barber	18	16	12	14	the editor is Ava . Gil is the barber . Ava says Peter looks kind ; bold describes Olivia , says Gil .
+editor	12	14	18	16	the editor is Ava . Gil is the barber . Ava says Peter looks kind ; bold describes Olivia , says Gil .
+lawyer	20	18	14	12	the dentist is Zoe . Jan is the lawyer . Zoe says bold describes Jacob ; Jan says quiet describes Frances .
+dentist	14	12	20	18	the dentist is Zoe . Jan is the lawyer . Zoe says bold describes Jacob ; Jan says quiet describes Frances .
+dentist	19	17	12	10	the author is Roy . Gil is the dentist . brave describes Isabella , says Roy and tired describes Katherine , says Gil .
+author	12	10	19	17	the author is Roy . Gil is the dentist . brave describes Isabella , says Roy and tired describes Katherine , says Gil .
+actor	21	19	10	12	Zoe is the actor . Roy is the artist . Dominic looks sad , says Roy ; Zoe says happy describes Olivia .
+artist	10	12	21	19	Zoe is the actor . Roy is the artist . Dominic looks sad , says Roy ; Zoe says happy describes Olivia .
+librarian	18	20	12	14	Gil is the engineer . the librarian is Jan . Gil says Gabriel looks happy ; Jan says Nathan looks quiet .
+engineer	12	14	18	20	Gil is the engineer . the librarian is Jan . Gil says Gabriel looks happy ; Jan says Nathan looks quiet .
+dentist	21	19	12	10	Zoe is the dentist . the painter is Jan . smart describes Olivia , says Jan ; Zoe says proud describes Emilia .
+painter	12	10	21	19	Zoe is the dentist . the painter is Jan . smart describes Olivia , says Jan ; Zoe says proud describes Emilia .
+engineer	19	17	12	10	the engineer is Ava . the artist is Roy . kind describes Helena , says Roy and proud describes Dominic , says Ava .
+artist	12	10	19	17	the engineer is Ava . the artist is Roy . kind describes Helena , says Roy and proud describes Dominic , says Ava .
+farmer	18	20	12	14	Roy is the tailor . the farmer is Ava . Roy says Nathan looks tired . Ava says Dominic looks proud .
+tailor	12	14	18	20	Roy is the tailor . the farmer is Ava . Roy says Nathan looks tired . Ava says Dominic looks proud .
+author	18	16	12	14	Jan is the librarian . Zoe is the author . Jan says Peter looks brave and proud describes Dominic , says Zoe .
+librarian	12	14	18	16	Jan is the librarian . Zoe is the author . Jan says Peter looks brave and proud describes Dominic , says Zoe .
+farmer	19	17	12	10	Mia is the farmer . Zoe is the dentist . calm describes Beatrice , says Zoe and shy describes Alexander , says Mia .
+dentist	12	10	19	17	Mia is the farmer . Zoe is the dentist . calm describes Beatrice , says Zoe and shy describes Alexander , says Mia .
+barber	16	18	12	14	the barber is Jan . the librarian is Gil . Gil says Isabella looks eager and Peter looks sad , says Jan .
+librarian	12	14	16	18	the barber is Jan . the librarian is Gil . Gil says Isabella looks eager and Peter looks sad , says Jan .
+tailor	18	16	14	12	Mia is the engineer . Gil is the tailor . Mia says bold describes Olivia . tired describes Alexander , says Gil .
+engineer	14	12	18	16	Mia is the engineer . Gil is the tailor . Mia says bold describes Olivia . tired describes Alexander , says Gil .
+dentist	17	19	10	12	the farmer is Roy . Mia is the dentist . Isabella looks eager , says Roy and Monica looks calm , says Mia .
+farmer	10	12	17	19	the farmer is Roy . Mia is the dentist . Isabella looks eager , says Roy and Monica looks calm , says Mia .
+editor	18	16	14	12	Ava is the editor . Gil is the artist . Gil says proud describes Helena and brave describes Isabella , says Ava .
+artist	14	12	18	16	Ava is the editor . Gil is the artist . Gil says proud describes Helena and brave describes Isabella , says Ava .
+engineer	21	19	10	12	the engineer is Ava . Roy is the tailor . Emilia looks eager , says Roy . Ava says sad describes Helena .
+tailor	10	12	21	19	the engineer is Ava . Roy is the tailor . Emilia looks eager , says Roy . Ava says sad describes Helena .
+actor	21	19	10	12	the actor is Mia . the editor is Roy . Lucia looks shy , says Roy ; Mia says brave describes Beatrice .
+editor	10	12	21	19	the actor is Mia . the editor is Roy . Lucia looks shy , says Roy ; Mia says brave describes Beatrice .
+lawyer	19	17	10	12	Jan is the lawyer . the barber is Zoe . Beatrice looks proud , says Zoe ; kind describes Emilia , says Jan .
+barber	10	12	19	17	Jan is the lawyer . the barber is Zoe . Beatrice looks proud , says Zoe ; kind describes Emilia , says Jan .
+editor	20	18	14	12	the editor is Zoe . the painter is Gil . Gil says calm describes Helena ; Zoe says brave describes Monica .
+painter	14	12	20	18	the editor is Zoe . the painter is Gil . Gil says calm describes Helena ; Zoe says brave describes Monica .
+tailor	20	18	12	14	Mia is the tailor . the editor is Ava . Ava says Dominic looks calm ; Mia says brave describes Katherine .
+editor	12	14	20	18	Mia is the tailor . the editor is Ava . Ava says Dominic looks calm ; Mia says brave describes Katherine .
+lawyer	19	21	12	10	the lawyer is Gil . Jan is the librarian . shy describes Peter , says Jan ; Gil says Alexander looks kind .
+librarian	12	10	19	21	the lawyer is Gil . Jan is the librarian . shy describes Peter , says Jan ; Gil says Alexander looks kind .
+tailor	19	17	10	12	Mia is the tailor . Ava is the librarian . Katherine looks quiet , says Ava and kind describes Cassandra , says Mia .
+librarian	10	12	19	17	Mia is the tailor . Ava is the librarian . Katherine looks quiet , says Ava and kind describes Cassandra , says Mia .
+author	18	16	14	12	the author is Mia . Ava is the painter . Ava says smart describes Peter . brave describes Cassandra , says Mia .
+painter	14	12	18	16	the author is Mia . Ava is the painter . Ava says smart describes Peter . brave describes Cassandra , says Mia .
+actor	18	16	14	12	Jan is the actor . the author is Zoe . Zoe says bold describes Cassandra and sad describes Katherine , says Jan .
+author	14	12	18	16	Jan is the actor . the author is Zoe . Zoe says bold describes Cassandra and sad describes Katherine , says Jan .
+lawyer	21	19	10	12	Zoe is the actor . the lawyer is Jan . Cassandra looks happy , says Zoe ; Jan says shy describes Gabriel .
+actor	10	12	21	19	Zoe is the actor . the lawyer is Jan . Cassandra looks happy , says Zoe ; Jan says shy describes Gabriel .
+tailor	17	19	12	10	Roy is the tailor . the actor is Ava . eager describes Emilia , says Ava and Peter looks happy , says Roy .
+actor	12	10	17	19	Roy is the tailor . the actor is Ava . eager describes Emilia , says Ava and Peter looks happy , says Roy .
+author	19	17	10	12	the author is Roy . the lawyer is Mia . Alexander looks kind , says Mia and proud describes Gabriel , says Roy .
+lawyer	10	12	19	17	the author is Roy . the lawyer is Mia . Alexander looks kind , says Mia and proud describes Gabriel , says Roy .
+tailor	21	19	12	10	the tailor is Ava . Mia is the farmer . proud describes Cassandra , says Mia . Ava says happy describes Helena .
+farmer	12	10	21	19	the tailor is Ava . Mia is the farmer . proud describes Cassandra , says Mia . Ava says happy describes Helena .
+barber	19	17	12	10	the farmer is Jan . the barber is Gil . happy describes Lucia , says Jan ; proud describes Gabriel , says Gil .
+farmer	12	10	19	17	the farmer is Jan . the barber is Gil . happy describes Lucia , says Jan ; proud describes Gabriel , says Gil .
+artist	18	20	14	12	the artist is Jan . the engineer is Mia . Mia says smart describes Alexander . Jan says Peter looks happy .
+engineer	14	12	18	20	the artist is Jan . the engineer is Mia . Mia says smart describes Alexander . Jan says Peter looks happy .
+artist	19	17	12	10	the librarian is Zoe . Gil is the artist . proud describes Katherine , says Zoe ; brave describes Nathan , says Gil .
+librarian	12	10	19	17	the librarian is Zoe . Gil is the artist . proud describes Katherine , says Zoe ; brave describes Nathan , says Gil .
+farmer	16	18	14	12	the engineer is Gil . the farmer is Zoe . Gil says eager describes Cassandra and Beatrice looks kind , says Zoe .
+engineer	14	12	16	18	the engineer is Gil . the farmer is Zoe . Gil says eager describes Cassandra and Beatrice looks kind , says Zoe .
+actor	18	16	12	14	Zoe is the farmer . Jan is the actor . Zoe says Alexander looks tired ; eager describes Jacob , says Jan .
+farmer	12	14	18	16	Zoe is the farmer . Jan is the actor . Zoe says Alexander looks tired ; eager describes Jacob , says Jan .
+author	20	18	12	14	the author is Ava . the artist is Zoe . Zoe says Beatrice looks eager . Ava says happy describes Katherine .
+artist	12	14	20	18	the author is Ava . the artist is Zoe . Zoe says Beatrice looks eager . Ava says happy describes Katherine .
+author	17	19	12	10	the engineer is Zoe . the author is Jan . kind describes Dominic , says Zoe and Alexander looks brave , says Jan .
+engineer	12	10	17	19	the engineer is Zoe . the author is Jan . kind describes Dominic , says Zoe and Alexander looks brave , says Jan .
+tailor	19	21	10	12	the author is Roy . the tailor is Zoe . Frances looks sad , says Roy ; Zoe says Jacob looks calm .
+author	10	12	19	21	the author is Roy . the tailor is Zoe . Frances looks sad , says Roy ; Zoe says Jacob looks calm .
+artist	19	21	10	12	the farmer is Jan . Zoe is the artist . Alexander looks sad , says Jan . Zoe says Peter looks bold .
+farmer	10	12	19	21	the farmer is Jan . Zoe is the artist . Alexander looks sad , says Jan . Zoe says Peter looks bold .
+artist	21	19	10	12	the artist is Jan . Ava is the librarian . Alexander looks kind , says Ava . Jan says smart describes Frances .
+librarian	10	12	21	19	the artist is Jan . Ava is the librarian . Alexander looks kind , says Ava . Jan says smart describes Frances .
+dentist	16	18	14	12	the dentist is Roy . the actor is Gil . Gil says sad describes Katherine ; Olivia looks proud , says Roy .
+actor	14	12	16	18	the dentist is Roy . the actor is Gil . Gil says sad describes Katherine ; Olivia looks proud , says Roy .
+author	19	21	10	12	Mia is the farmer . the author is Ava . Monica looks happy , says Mia . Ava says Frances looks eager .
+farmer	10	12	19	21	Mia is the farmer . the author is Ava . Monica looks happy , says Mia . Ava says Frances looks eager .
+actor	16	18	14	12	Gil is the lawyer . the actor is Jan . Gil says happy describes Gabriel and Lucia looks tired , says Jan .
+lawyer	14	12	16	18	Gil is the lawyer . the actor is Jan . Gil says happy describes Gabriel and Lucia looks tired , says Jan .
+farmer	18	20	14	12	Mia is the farmer . Zoe is the editor . Zoe says sad describes Gabriel . Mia says Beatrice looks happy .
+editor	14	12	18	20	Mia is the farmer . Zoe is the editor . Zoe says sad describes Gabriel . Mia says Beatrice looks happy .
+engineer	17	19	10	12	the barber is Ava . the engineer is Zoe . Nathan looks bold , says Ava and Olivia looks quiet , says Zoe .
+barber	10	12	17	19	the barber is Ava . the engineer is Zoe . Nathan looks bold , says Ava and Olivia looks quiet , says Zoe .
+farmer	19	17	12	10	the librarian is Mia . Jan is the farmer . kind describes Jacob , says Mia . eager describes Frances , says Jan .
+librarian	12	10	19	17	the librarian is Mia . Jan is the farmer . kind describes Jacob , says Mia . eager describes Frances , says Jan .
+author	19	17	12	10	the librarian is Mia . the author is Roy . proud describes Nathan , says Mia and happy describes Peter , says Roy .
+librarian	12	10	19	17	the librarian is Mia . the author is Roy . proud describes Nathan , says Mia and happy describes Peter , says Roy .
+painter	20	18	14	12	the painter is Mia . the farmer is Jan . Jan says calm describes Peter and Mia says quiet describes Katherine .
+farmer	14	12	20	18	the painter is Mia . the farmer is Jan . Jan says calm describes Peter and Mia says quiet describes Katherine .
+author	20	18	14	12	Mia is the actor . the author is Jan . Mia says quiet describes Lucia ; Jan says kind describes Olivia .
+actor	14	12	20	18	Mia is the actor . the author is Jan . Mia says quiet describes Lucia ; Jan says kind describes Olivia .
+engineer	20	18	14	12	the engineer is Zoe . Ava is the editor . Ava says brave describes Isabella and Zoe says eager describes Katherine .
+editor	14	12	20	18	the engineer is Zoe . Ava is the editor . Ava says brave describes Isabella and Zoe says eager describes Katherine .
+artist	17	19	10	12	Jan is the engineer . Roy is the artist . Cassandra looks quiet , says Jan . Jacob looks calm , says Roy .
+engineer	10	12	17	19	Jan is the engineer . Roy is the artist . Cassandra looks quiet , says Jan . Jacob looks calm , says Roy .
+actor	19	17	12	10	the actor is Roy . the barber is Gil . bold describes Alexander , says Gil ; shy describes Nathan , says Roy .
+barber	12	10	19	17	the actor is Roy . the barber is Gil . bold describes Alexander , says Gil ; shy describes Nathan , says Roy .
+artist	18	20	12	14	the artist is Roy . the tailor is Zoe . Zoe says Isabella looks eager ; Roy says Monica looks proud .
+tailor	12	14	18	20	the artist is Roy . the tailor is Zoe . Zoe says Isabella looks eager ; Roy says Monica looks proud .
+painter	16	18	14	12	Ava is the painter . the author is Jan . Jan says kind describes Alexander ; Dominic looks proud , says Ava .
+author	14	12	16	18	Ava is the painter . the author is Jan . Jan says kind describes Alexander ; Dominic looks proud , says Ava .
+artist	19	21	12	10	the artist is Mia . Roy is the dentist . quiet describes Frances , says Roy . Mia says Katherine looks brave .
+dentist	12	10	19	21	the artist is Mia . Roy is the dentist . quiet describes Frances , says Roy . Mia says Katherine looks brave .
+lawyer	20	18	14	12	the actor is Roy . Jan is the lawyer . Roy says quiet describes Alexander ; Jan says shy describes Katherine .
+actor	14	12	20	18	the actor is Roy . Jan is the lawyer . Roy says quiet describes Alexander ; Jan says shy describes Katherine .
+lawyer	19	17	10	12	the lawyer is Gil . the librarian is Zoe . Beatrice looks calm , says Zoe ; smart describes Isabella , says Gil .
+librarian	10	12	19	17	the lawyer is Gil . the librarian is Zoe . Beatrice looks calm , says Zoe ; smart describes Isabella , says Gil .
+author	18	16	12	14	Zoe is the author . the editor is Roy . Roy says Beatrice looks proud and quiet describes Isabella , says Zoe .
+editor	12	14	18	16	Zoe is the author . the editor is Roy . Roy says Beatrice looks proud and quiet describes Isabella , says Zoe .
+actor	16	18	12	14	the farmer is Ava . the actor is Roy . Ava says Emilia looks proud and Nathan looks calm , says Roy .
+farmer	12	14	16	18	the farmer is Ava . the actor is Roy . Ava says Emilia looks proud and Nathan looks calm , says Roy .
+lawyer	21	19	12	10	Gil is the editor . the lawyer is Zoe . calm describes Beatrice , says Gil and Zoe says proud describes Cassandra .
+editor	12	10	21	19	Gil is the editor . the lawyer is Zoe . calm describes Beatrice , says Gil and Zoe says proud describes Cassandra .
+actor	19	17	12	10	Gil is the librarian . Roy is the actor . kind describes Gabriel , says Gil and sad describes Emilia , says Roy .
+librarian	12	10	19	17	Gil is the librarian . Roy is the actor . kind describes Gabriel , says Gil and sad describes Emilia , says Roy .
+librarian	18	20	14	12	Zoe is the librarian . Gil is the artist . Gil says bold describes Lucia and Zoe says Alexander looks shy .
+artist	14	12	18	20	Zoe is the librarian . Gil is the artist . Gil says bold describes Lucia and Zoe says Alexander looks shy .
+author	19	17	10	12	Gil is the barber . Jan is the author . Lucia looks shy , says Gil ; smart describes Gabriel , says Jan .
+barber	10	12	19	17	Gil is the barber . Jan is the author . Lucia looks shy , says Gil ; smart describes Gabriel , says Jan .
+barber	20	18	12	14	Gil is the barber . the engineer is Roy . Roy says Alexander looks happy and Gil says quiet describes Emilia .
+engineer	12	14	20	18	Gil is the barber . the engineer is Roy . Roy says Alexander looks happy and Gil says quiet describes Emilia .
+barber	16	18	14	12	Roy is the author . the barber is Ava . Roy says shy describes Cassandra and Frances looks proud , says Ava .
+author	14	12	16	18	Roy is the author . the barber is Ava . Roy says shy describes Cassandra and Frances looks proud , says Ava .
+librarian	18	20	12	14	the engineer is Zoe . Ava is the librarian . Zoe says Katherine looks sad . Ava says Lucia looks shy .
+engineer	12	14	18	20	the engineer is Zoe . Ava is the librarian . Zoe says Katherine looks sad . Ava says Lucia looks shy .
+lawyer	19	17	10	12	the artist is Roy . the lawyer is Gil . Helena looks calm , says Roy . sad describes Frances , says Gil .
+artist	10	12	19	17	the artist is Roy . the lawyer is Gil . Helena looks calm , says Roy . sad describes Frances , says Gil .
+editor	18	16	14	12	the engineer is Ava . the editor is Gil . Ava says eager describes Emilia and kind describes Olivia , says Gil .
+engineer	14	12	18	16	the engineer is Ava . the editor is Gil . Ava says eager describes Emilia and kind describes Olivia , says Gil .
+librarian	19	17	10	12	the farmer is Gil . Zoe is the librarian . Emilia looks eager , says Gil ; sad describes Monica , says Zoe .
+farmer	10	12	19	17	the farmer is Gil . Zoe is the librarian . Emilia looks eager , says Gil ; sad describes Monica , says Zoe .
+barber	20	18	12	14	the barber is Jan . Mia is the farmer . Mia says Emilia looks sad and Jan says kind describes Peter .
+farmer	12	14	20	18	the barber is Jan . Mia is the farmer . Mia says Emilia looks sad and Jan says kind describes Peter .
+author	19	21	10	12	Mia is the engineer . Jan is the author . Helena looks calm , says Mia and Jan says Katherine looks happy .
+engineer	10	12	19	21	Mia is the engineer . Jan is the author . Helena looks calm , says Mia and Jan says Katherine looks happy .
+editor	16	18	12	14	Jan is the author . Gil is the editor . Jan says Olivia looks kind and Nathan looks tired , says Gil .
+author	12	14	16	18	Jan is the author . Gil is the editor . Jan says Olivia looks kind and Nathan looks tired , says Gil .
+barber	16	18	12	14	Gil is the barber . Ava is the farmer . Ava says Jacob looks happy ; Peter looks tired , says Gil .
+farmer	12	14	16	18	Gil is the barber . Ava is the farmer . Ava says Jacob looks happy ; Peter looks tired , says Gil .
+lawyer	17	19	12	10	Ava is the farmer . the lawyer is Zoe . eager describes Peter , says Ava . Frances looks kind , says Zoe .
+farmer	12	10	17	19	Ava is the farmer . the lawyer is Zoe . eager describes Peter , says Ava . Frances looks kind , says Zoe .
+lawyer	17	19	12	10	Roy is the lawyer . Jan is the actor . calm describes Emilia , says Jan . Beatrice looks eager , says Roy .
+actor	12	10	17	19	Roy is the lawyer . Jan is the actor . calm describes Emilia , says Jan . Beatrice looks eager , says Roy .
+author	16	18	14	12	the author is Jan . the farmer is Roy . Roy says eager describes Olivia and Cassandra looks tired , says Jan .
+farmer	14	12	16	18	the author is Jan . the farmer is Roy . Roy says eager describes Olivia and Cassandra looks tired , says Jan .
+farmer	20	18	14	12	Zoe is the farmer . Ava is the author . Ava says sad describes Frances ; Zoe says proud describes Lucia .
+author	14	12	20	18	Zoe is the farmer . Ava is the author . Ava says sad describes Frances ; Zoe says proud describes Lucia .
+tailor	17	19	10	12	the dentist is Mia . the tailor is Roy . Katherine looks calm , says Mia . Lucia looks shy , says Roy .
+dentist	10	12	17	19	the dentist is Mia . the tailor is Roy . Katherine looks calm , says Mia . Lucia looks shy , says Roy .
+author	17	19	10	12	Mia is the barber . the author is Zoe . Alexander looks eager , says Mia and Lucia looks brave , says Zoe .
+barber	10	12	17	19	Mia is the barber . the author is Zoe . Alexander looks eager , says Mia and Lucia looks brave , says Zoe .
+engineer	19	21	12	10	Zoe is the editor . Roy is the engineer . eager describes Dominic , says Zoe and Roy says Gabriel looks smart .
+editor	12	10	19	21	Zoe is the editor . Roy is the engineer . eager describes Dominic , says Zoe and Roy says Gabriel looks smart .
+engineer	19	17	12	10	the actor is Gil . Ava is the engineer . brave describes Dominic , says Gil . smart describes Isabella , says Ava .
+actor	12	10	19	17	the actor is Gil . Ava is the engineer . brave describes Dominic , says Gil . smart describes Isabella , says Ava .
+artist	17	19	12	10	the actor is Ava . Gil is the artist . kind describes Olivia , says Ava . Lucia looks proud , says Gil .
+actor	12	10	17	19	the actor is Ava . Gil is the artist . kind describes Olivia , says Ava . Lucia looks proud , says Gil .
+barber	19	17	10	12	the tailor is Roy . the barber is Zoe . Peter looks calm , says Roy . kind describes Lucia , says Zoe .
+tailor	10	12	19	17	the tailor is Roy . the barber is Zoe . Peter looks calm , says Roy . kind describes Lucia , says Zoe .
+actor	19	21	10	12	the actor is Ava . the barber is Roy . Peter looks eager , says Roy ; Ava says Lucia looks brave .
+barber	10	12	19	21	the actor is Ava . the barber is Roy . Peter looks eager , says Roy ; Ava says Lucia looks brave .
+barber	19	21	10	12	Zoe is the barber . the lawyer is Mia . Lucia looks calm , says Mia and Zoe says Isabella looks happy .
+lawyer	10	12	19	21	Zoe is the barber . the lawyer is Mia . Lucia looks calm , says Mia and Zoe says Isabella looks happy .
+editor	21	19	10	12	the editor is Ava . the lawyer is Mia . Lucia looks sad , says Mia . Ava says tired describes Monica .
+lawyer	10	12	21	19	the editor is Ava . the lawyer is Mia . Lucia looks sad , says Mia . Ava says tired describes Monica .
+tailor	18	16	12	14	Jan is the tailor . Mia is the farmer . Mia says Emilia looks quiet . sad describes Alexander , says Jan .
+farmer	12	14	18	16	Jan is the tailor . Mia is the farmer . Mia says Emilia looks quiet . sad describes Alexander , says Jan .
+barber	18	16	14	12	Jan is the farmer . the barber is Ava . Jan says tired describes Isabella ; bold describes Peter , says Ava .
+farmer	14	12	18	16	Jan is the farmer . the barber is Ava . Jan says tired describes Isabella ; bold describes Peter , says Ava .
+artist	20	18	12	14	Ava is the artist . Mia is the lawyer . Mia says Katherine looks proud . Ava says quiet describes Lucia .
+lawyer	12	14	20	18	Ava is the artist . Mia is the lawyer . Mia says Katherine looks proud . Ava says quiet describes Lucia .
+actor	16	18	12	14	the actor is Ava . the farmer is Roy . Roy says Nathan looks shy . Isabella looks happy , says Ava .
+farmer	12	14	16	18	the actor is Ava . the farmer is Roy . Roy says Nathan looks shy . Isabella looks happy , says Ava .
+author	17	19	12	10	Zoe is the barber . Roy is the author . bold describes Peter , says Zoe and Cassandra looks kind , says Roy .
+barber	12	10	17	19	Zoe is the barber . Roy is the author . bold describes Peter , says Zoe and Cassandra looks kind , says Roy .
+librarian	18	20	12	14	Jan is the librarian . Gil is the engineer . Gil says Nathan looks happy and Jan says Monica looks kind .
+engineer	12	14	18	20	Jan is the librarian . Gil is the engineer . Gil says Nathan looks happy and Jan says Monica looks kind .
+engineer	19	21	12	10	the engineer is Mia . Jan is the tailor . kind describes Emilia , says Jan ; Mia says Olivia looks bold .
+tailor	12	10	19	21	the engineer is Mia . Jan is the tailor . kind describes Emilia , says Jan ; Mia says Olivia looks bold .
+librarian	19	17	12	10	the librarian is Roy . the editor is Gil . brave describes Beatrice , says Gil . kind describes Monica , says Roy .
+editor	12	10	19	17	the librarian is Roy . the editor is Gil . brave describes Beatrice , says Gil . kind describes Monica , says Roy .
+farmer	18	20	12	14	Jan is the farmer . Ava is the painter . Ava says Lucia looks happy and Jan says Jacob looks bold .
+painter	12	14	18	20	Jan is the farmer . Ava is the painter . Ava says Lucia looks happy and Jan says Jacob looks bold .
+tailor	16	18	12	14	the tailor is Ava . Roy is the dentist . Roy says Frances looks eager . Olivia looks brave , says Ava .
+dentist	12	14	16	18	the tailor is Ava . Roy is the dentist . Roy says Frances looks eager . Olivia looks brave , says Ava .
+editor	19	21	10	12	the editor is Ava . the librarian is Roy . Jacob looks happy , says Roy ; Ava says Isabella looks sad .
+librarian	10	12	19	21	the editor is Ava . the librarian is Roy . Jacob looks happy , says Roy ; Ava says Isabella looks sad .
+dentist	20	18	12	14	Jan is the dentist . the painter is Mia . Mia says Isabella looks kind ; Jan says smart describes Beatrice .
+painter	12	14	20	18	Jan is the dentist . the painter is Mia . Mia says Isabella looks kind ; Jan says smart describes Beatrice .
+librarian	18	16	14	12	Jan is the dentist . Mia is the librarian . Jan says kind describes Isabella . smart describes Olivia , says Mia .
+dentist	14	12	18	16	Jan is the dentist . Mia is the librarian . Jan says kind describes Isabella . smart describes Olivia , says Mia .
+author	17	19	12	10	the actor is Zoe . Mia is the author . smart describes Katherine , says Zoe ; Dominic looks proud , says Mia .
+actor	12	10	17	19	the actor is Zoe . Mia is the author . smart describes Katherine , says Zoe ; Dominic looks proud , says Mia .
+farmer	18	16	12	14	the farmer is Roy . the librarian is Zoe . Zoe says Peter looks kind and tired describes Emilia , says Roy .
+librarian	12	14	18	16	the farmer is Roy . the librarian is Zoe . Zoe says Peter looks kind and tired describes Emilia , says Roy .
+barber	18	16	14	12	Gil is the editor . Ava is the barber . Gil says quiet describes Monica . bold describes Lucia , says Ava .
+editor	14	12	18	16	Gil is the editor . Ava is the barber . Gil says quiet describes Monica . bold describes Lucia , says Ava .
+editor	16	18	14	12	Mia is the editor . Roy is the painter . Roy says shy describes Dominic and Monica looks smart , says Mia .
+painter	14	12	16	18	Mia is the editor . Roy is the painter . Roy says shy describes Dominic and Monica looks smart , says Mia .
+lawyer	19	21	12	10	Zoe is the lawyer . Mia is the author . calm describes Olivia , says Mia ; Zoe says Isabella looks smart .
+author	12	10	19	21	Zoe is the lawyer . Mia is the author . calm describes Olivia , says Mia ; Zoe says Isabella looks smart .
+librarian	18	20	14	12	Jan is the librarian . the barber is Zoe . Zoe says proud describes Monica . Jan says Frances looks kind .
+barber	14	12	18	20	Jan is the librarian . the barber is Zoe . Zoe says proud describes Monica . Jan says Frances looks kind .
+lawyer	16	18	12	14	the lawyer is Zoe . Mia is the painter . Mia says Olivia looks shy . Emilia looks sad , says Zoe .
+painter	12	14	16	18	the lawyer is Zoe . Mia is the painter . Mia says Olivia looks shy . Emilia looks sad , says Zoe .
+farmer	20	18	14	12	Roy is the painter . the farmer is Ava . Roy says eager describes Emilia ; Ava says tired describes Cassandra .
+painter	14	12	20	18	Roy is the painter . the farmer is Ava . Roy says eager describes Emilia ; Ava says tired describes Cassandra .
+tailor	20	18	12	14	the author is Roy . Jan is the tailor . Roy says Helena looks bold . Jan says eager describes Alexander .
+author	12	14	20	18	the author is Roy . Jan is the tailor . Roy says Helena looks bold . Jan says eager describes Alexander .
+lawyer	16	18	12	14	Gil is the engineer . Zoe is the lawyer . Gil says Olivia looks happy and Helena looks kind , says Zoe .
+engineer	12	14	16	18	Gil is the engineer . Zoe is the lawyer . Gil says Olivia looks happy and Helena looks kind , says Zoe .
+barber	19	17	10	12	Zoe is the dentist . Gil is the barber . Peter looks quiet , says Zoe . calm describes Helena , says Gil .
+dentist	10	12	19	17	Zoe is the dentist . Gil is the barber . Peter looks quiet , says Zoe . calm describes Helena , says Gil .
+librarian	19	17	10	12	Zoe is the dentist . the librarian is Roy . Jacob looks happy , says Zoe ; calm describes Dominic , says Roy .
+dentist	10	12	19	17	Zoe is the dentist . the librarian is Roy . Jacob looks happy , says Zoe ; calm describes Dominic , says Roy .
+barber	18	16	12	14	the barber is Zoe . the editor is Ava . Ava says Frances looks calm ; sad describes Helena , says Zoe .
+editor	12	14	18	16	the barber is Zoe . the editor is Ava . Ava says Frances looks calm ; sad describes Helena , says Zoe .
+tailor	19	17	10	12	Zoe is the tailor . Gil is the lawyer . Cassandra looks calm , says Gil and eager describes Monica , says Zoe .
+lawyer	10	12	19	17	Zoe is the tailor . Gil is the lawyer . Cassandra looks calm , says Gil and eager describes Monica , says Zoe .
+painter	18	20	12	14	Gil is the painter . Mia is the tailor . Mia says Peter looks kind ; Gil says Katherine looks happy .
+tailor	12	14	18	20	Gil is the painter . Mia is the tailor . Mia says Peter looks kind ; Gil says Katherine looks happy .
+editor	20	18	12	14	Roy is the editor . the author is Ava . Ava says Gabriel looks calm . Roy says quiet describes Nathan .
+author	12	14	20	18	Roy is the editor . the author is Ava . Ava says Gabriel looks calm . Roy says quiet describes Nathan .
+engineer	16	18	14	12	the painter is Jan . the engineer is Mia . Jan says sad describes Gabriel ; Olivia looks kind , says Mia .
+painter	14	12	16	18	the painter is Jan . the engineer is Mia . Jan says sad describes Gabriel ; Olivia looks kind , says Mia .
+artist	19	17	12	10	the artist is Mia . Jan is the librarian . shy describes Frances , says Jan ; kind describes Nathan , says Mia .
+librarian	12	10	19	17	the artist is Mia . Jan is the librarian . shy describes Frances , says Jan ; kind describes Nathan , says Mia .
+barber	17	19	12	10	Mia is the barber . Roy is the editor . bold describes Gabriel , says Roy . Olivia looks sad , says Mia .
+editor	12	10	17	19	Mia is the barber . Roy is the editor . bold describes Gabriel , says Roy . Olivia looks sad , says Mia .
+painter	18	20	12	14	the painter is Zoe . the actor is Mia . Mia says Frances looks proud ; Zoe says Lucia looks happy .
+actor	12	14	18	20	the painter is Zoe . the actor is Mia . Mia says Frances looks proud ; Zoe says Lucia looks happy .
+barber	19	17	12	10	the tailor is Jan . Roy is the barber . eager describes Beatrice , says Jan . proud describes Olivia , says Roy .
+tailor	12	10	19	17	the tailor is Jan . Roy is the barber . eager describes Beatrice , says Jan . proud describes Olivia , says Roy .
+tailor	19	21	12	10	Jan is the editor . the tailor is Ava . smart describes Jacob , says Jan ; Ava says Dominic looks quiet .
+editor	12	10	19	21	Jan is the editor . the tailor is Ava . smart describes Jacob , says Jan ; Ava says Dominic looks quiet .
+artist	16	18	14	12	the librarian is Jan . the artist is Roy . Jan says brave describes Katherine . Gabriel looks happy , says Roy .
+librarian	14	12	16	18	the librarian is Jan . the artist is Roy . Jan says brave describes Katherine . Gabriel looks happy , says Roy .
+engineer	20	18	12	14	the farmer is Mia . the engineer is Jan . Mia says Olivia looks tired and Jan says bold describes Monica .
+farmer	12	14	20	18	the farmer is Mia . the engineer is Jan . Mia says Olivia looks tired and Jan says bold describes Monica .
+painter	18	20	12	14	Ava is the lawyer . the painter is Roy . Ava says Dominic looks calm ; Roy says Olivia looks brave .
+lawyer	12	14	18	20	Ava is the lawyer . the painter is Roy . Ava says Dominic looks calm ; Roy says Olivia looks brave .
+painter	16	18	14	12	the actor is Zoe . the painter is Ava . Zoe says happy describes Beatrice ; Lucia looks kind , says Ava .
+actor	14	12	16	18	the actor is Zoe . the painter is Ava . Zoe says happy describes Beatrice ; Lucia looks kind , says Ava .
+farmer	19	21	12	10	the artist is Zoe . Jan is the farmer . tired describes Gabriel , says Zoe and Jan says Nathan looks shy .
+artist	12	10	19	21	the artist is Zoe . Jan is the farmer . tired describes Gabriel , says Zoe and Jan says Nathan looks shy .
+lawyer	19	17	12	10	Gil is the painter . Ava is the lawyer . tired describes Alexander , says Gil ; sad describes Emilia , says Ava .
+painter	12	10	19	17	Gil is the painter . Ava is the lawyer . tired describes Alexander , says Gil ; sad describes Emilia , says Ava .
+editor	16	18	12	14	Jan is the author . Ava is the editor . Jan says Beatrice looks kind and Isabella looks bold , says Ava .
+author	12	14	16	18	Jan is the author . Ava is the editor . Jan says Beatrice looks kind and Isabella looks bold , says Ava .
+librarian	18	20	12	14	Zoe is the author . the librarian is Ava . Zoe says Frances looks shy and Ava says Lucia looks calm .
+author	12	14	18	20	Zoe is the author . the librarian is Ava . Zoe says Frances looks shy and Ava says Lucia looks calm .
+barber	19	17	12	10	the barber is Zoe . Mia is the actor . happy describes Gabriel , says Mia ; kind describes Katherine , says Zoe .
+actor	12	10	19	17	the barber is Zoe . Mia is the actor . happy describes Gabriel , says Mia ; kind describes Katherine , says Zoe .
+barber	16	18	14	12	the barber is Mia . the engineer is Ava . Ava says tired describes Jacob . Beatrice looks smart , says Mia .
+engineer	14	12	16	18	the barber is Mia . the engineer is Ava . Ava says tired describes Jacob . Beatrice looks smart , says Mia .
+dentist	19	21	10	12	Jan is the dentist . the librarian is Zoe . Gabriel looks bold , says Zoe and Jan says Cassandra looks proud .
+librarian	10	12	19	21	Jan is the dentist . the librarian is Zoe . Gabriel looks bold , says Zoe and Jan says Cassandra looks proud .
+lawyer	19	21	12	10	Zoe is the dentist . Ava is the lawyer . proud describes Cassandra , says Zoe ; Ava says Katherine looks quiet .
+dentist	12	10	19	21	Zoe is the dentist . Ava is the lawyer . proud describes Cassandra , says Zoe ; Ava says Katherine looks quiet .
+librarian	17	19	10	12	the librarian is Gil . the actor is Jan . Alexander looks smart , says Jan . Emilia looks quiet , says Gil .
+actor	10	12	17	19	the librarian is Gil . the actor is Jan . Alexander looks smart , says Jan . Emilia looks quiet , says Gil .
+painter	19	17	10	12	Jan is the farmer . the painter is Ava . Olivia looks kind , says Jan . sad describes Peter , says Ava .
+farmer	10	12	19	17	Jan is the farmer . the painter is Ava . Olivia looks kind , says Jan . sad describes Peter , says Ava .
+librarian	21	19	10	12	the dentist is Mia . Zoe is the librarian . Peter looks smart , says Mia . Zoe says bold describes Cassandra .
+dentist	10	12	21	19	the dentist is Mia . Zoe is the librarian . Peter looks smart , says Mia . Zoe says bold describes Cassandra .
+farmer	17	19	12	10	the barber is Ava . Mia is the farmer . bold describes Cassandra , says Ava ; Monica looks happy , says Mia .
+barber	12	10	17	19	the barber is Ava . Mia is the farmer . bold describes Cassandra , says Ava ; Monica looks happy , says Mia .
+barber	16	18	12	14	Jan is the lawyer . Roy is the barber . Jan says Frances looks brave and Gabriel looks quiet , says Roy .
+lawyer	12	14	16	18	Jan is the lawyer . Roy is the barber . Jan says Frances looks brave and Gabriel looks quiet , says Roy .
+librarian	21	19	10	12	the lawyer is Roy . Gil is the librarian . Frances looks happy , says Roy and Gil says shy describes Jacob .
+lawyer	10	12	21	19	the lawyer is Roy . Gil is the librarian . Frances looks happy , says Roy and Gil says shy describes Jacob .
+dentist	20	18	14	12	the dentist is Jan . the engineer is Mia . Mia says tired describes Lucia . Jan says sad describes Monica .
+engineer	14	12	20	18	the dentist is Jan . the engineer is Mia . Mia says tired describes Lucia . Jan says sad describes Monica .
+editor	19	21	12	10	the editor is Gil . the artist is Jan . smart describes Katherine , says Jan and Gil says Jacob looks sad .
+artist	12	10	19	21	the editor is Gil . the artist is Jan . smart describes Katherine , says Jan and Gil says Jacob looks sad .
+painter	17	19	12	10	Zoe is the painter . Mia is the lawyer . eager describes Alexander , says Mia ; Peter looks calm , says Zoe .
+lawyer	12	10	17	19	Zoe is the painter . Mia is the lawyer . eager describes Alexander , says Mia ; Peter looks calm , says Zoe .
+engineer	21	19	10	12	Zoe is the engineer . Mia is the actor . Monica looks happy , says Mia ; Zoe says sad describes Isabella .
+actor	10	12	21	19	Zoe is the engineer . Mia is the actor . Monica looks happy , says Mia ; Zoe says sad describes Isabella .
+barber	19	21	10	12	the artist is Roy . Ava is the barber . Lucia looks eager , says Roy ; Ava says Gabriel looks smart .
+artist	10	12	19	21	the artist is Roy . Ava is the barber . Lucia looks eager , says Roy ; Ava says Gabriel looks smart .
+artist	19	21	10	12	Ava is the farmer . Zoe is the artist . Gabriel looks calm , says Ava and Zoe says Beatrice looks smart .
+farmer	10	12	19	21	Ava is the farmer . Zoe is the artist . Gabriel looks calm , says Ava and Zoe says Beatrice looks smart .
+engineer	17	19	12	10	the dentist is Ava . the engineer is Zoe . quiet describes Jacob , says Ava . Gabriel looks brave , says Zoe .
+dentist	12	10	17	19	the dentist is Ava . the engineer is Zoe . quiet describes Jacob , says Ava . Gabriel looks brave , says Zoe .
+dentist	16	18	12	14	Mia is the librarian . Ava is the dentist . Mia says Lucia looks happy and Frances looks brave , says Ava .
+librarian	12	14	16	18	Mia is the librarian . Ava is the dentist . Mia says Lucia looks happy and Frances looks brave , says Ava .
+editor	21	19	12	10	the editor is Roy . the tailor is Ava . tired describes Peter , says Ava . Roy says bold describes Emilia .
+tailor	12	10	21	19	the editor is Roy . the tailor is Ava . tired describes Peter , says Ava . Roy says bold describes Emilia .
