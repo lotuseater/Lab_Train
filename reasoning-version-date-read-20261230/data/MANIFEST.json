@@ -1,0 +1,21 @@
+{
+  "license": "CC0-1.0",
+  "worlds": 64,
+  "split": "held-only",
+  "purpose": "Versioned library figures, bilingual date and key counterfactuals",
+  "provenance": [
+    "BOARD 11451",
+    "BOARD 11454",
+    "BOARD 11464"
+  ],
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "fa34996fc124a2afe8be558f4202e56fad02621770d7b2c97caa77978619476e"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "9aa009a8f22d2866eda1feba3fe857dd716fc533e9db72f6b8aac6260dc62e62"
+    }
+  }
+}

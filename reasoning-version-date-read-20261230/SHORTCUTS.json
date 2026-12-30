@@ -1,0 +1,502 @@
+{
+  "always_none": {
+    "all": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 256,
+      "cutoff_sweeps": 512,
+      "exact": 512,
+      "rows": 2048,
+      "shift_pairs": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/between": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/boundary": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/latest": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/none": {
+      "both_shift_exact": 256,
+      "exact": 512,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 64,
+      "worlds": 64
+    },
+    "en": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/0": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/100": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "uk": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "versions/3": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    },
+    "versions/7": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    }
+  },
+  "ignore_cutoff": {
+    "all": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 256,
+      "cutoff_sweeps": 512,
+      "exact": 512,
+      "rows": 2048,
+      "shift_pairs": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/between": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/boundary": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/latest": {
+      "both_shift_exact": 256,
+      "exact": 512,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 64,
+      "worlds": 64
+    },
+    "cut/none": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "en": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/0": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/100": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "uk": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "versions/3": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    },
+    "versions/7": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 128,
+      "cutoff_sweeps": 256,
+      "exact": 256,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    }
+  },
+  "ignore_field": {
+    "all": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 708,
+      "cutoff_sweeps": 512,
+      "exact": 1416,
+      "rows": 2048,
+      "shift_pairs": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/between": {
+      "both_shift_exact": 196,
+      "exact": 392,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 49,
+      "worlds": 64
+    },
+    "cut/boundary": {
+      "both_shift_exact": 256,
+      "exact": 512,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 64,
+      "worlds": 64
+    },
+    "cut/latest": {
+      "both_shift_exact": 256,
+      "exact": 512,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 64,
+      "worlds": 64
+    },
+    "cut/none": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "en": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 354,
+      "cutoff_sweeps": 256,
+      "exact": 708,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/0": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 708,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/100": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 708,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "uk": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 354,
+      "cutoff_sweeps": 256,
+      "exact": 708,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "versions/3": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 372,
+      "cutoff_sweeps": 256,
+      "exact": 744,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    },
+    "versions/7": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 336,
+      "cutoff_sweeps": 256,
+      "exact": 672,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    }
+  },
+  "ignore_site": {
+    "all": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 412,
+      "cutoff_sweeps": 512,
+      "exact": 824,
+      "rows": 2048,
+      "shift_pairs": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/between": {
+      "both_shift_exact": 132,
+      "exact": 264,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 33,
+      "worlds": 64
+    },
+    "cut/boundary": {
+      "both_shift_exact": 116,
+      "exact": 232,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 29,
+      "worlds": 64
+    },
+    "cut/latest": {
+      "both_shift_exact": 164,
+      "exact": 328,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 41,
+      "worlds": 64
+    },
+    "cut/none": {
+      "both_shift_exact": 0,
+      "exact": 0,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "en": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 206,
+      "cutoff_sweeps": 256,
+      "exact": 412,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/0": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 412,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/100": {
+      "all_cutoffs_exact": 0,
+      "cutoff_sweeps": 256,
+      "exact": 412,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "uk": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 206,
+      "cutoff_sweeps": 256,
+      "exact": 412,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "versions/3": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 212,
+      "cutoff_sweeps": 256,
+      "exact": 424,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    },
+    "versions/7": {
+      "all_cutoffs_exact": 0,
+      "both_shift_exact": 200,
+      "cutoff_sweeps": 256,
+      "exact": 400,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    }
+  },
+  "last_eligible_mention": {
+    "all": {
+      "all_cutoffs_exact": 44,
+      "both_shift_exact": 656,
+      "cutoff_sweeps": 512,
+      "exact": 1312,
+      "rows": 2048,
+      "shift_pairs": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/between": {
+      "both_shift_exact": 82,
+      "exact": 164,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/boundary": {
+      "both_shift_exact": 256,
+      "exact": 512,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 64,
+      "worlds": 64
+    },
+    "cut/latest": {
+      "both_shift_exact": 62,
+      "exact": 124,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "cut/none": {
+      "both_shift_exact": 256,
+      "exact": 512,
+      "rows": 512,
+      "shift_pairs": 256,
+      "strict_world": 64,
+      "worlds": 64
+    },
+    "en": {
+      "all_cutoffs_exact": 22,
+      "both_shift_exact": 328,
+      "cutoff_sweeps": 256,
+      "exact": 656,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/0": {
+      "all_cutoffs_exact": 22,
+      "cutoff_sweeps": 256,
+      "exact": 656,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "offset/100": {
+      "all_cutoffs_exact": 22,
+      "cutoff_sweeps": 256,
+      "exact": 656,
+      "rows": 1024,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "uk": {
+      "all_cutoffs_exact": 22,
+      "both_shift_exact": 328,
+      "cutoff_sweeps": 256,
+      "exact": 656,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 64
+    },
+    "versions/3": {
+      "all_cutoffs_exact": 32,
+      "both_shift_exact": 358,
+      "cutoff_sweeps": 256,
+      "exact": 716,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    },
+    "versions/7": {
+      "all_cutoffs_exact": 12,
+      "both_shift_exact": 298,
+      "cutoff_sweeps": 256,
+      "exact": 596,
+      "rows": 1024,
+      "shift_pairs": 512,
+      "strict_world": 0,
+      "worlds": 32
+    }
+  }
+}
