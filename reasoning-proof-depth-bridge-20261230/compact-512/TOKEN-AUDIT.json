@@ -1,0 +1,27 @@
+{
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "train_512": {
+    "rows": 1792,
+    "cap": 512,
+    "max_uncut_sequence": 460,
+    "clipped_prompt_rows": 0,
+    "clipped_answer_rows": 0,
+    "kept_answer_tokens": 3584
+  },
+  "held_512": {
+    "rows": 512,
+    "cap": 512,
+    "max_uncut_sequence": 578,
+    "clipped_prompt_rows": 16,
+    "clipped_answer_rows": 0,
+    "kept_answer_tokens": 1024
+  },
+  "held_768": {
+    "rows": 512,
+    "cap": 768,
+    "max_uncut_sequence": 578,
+    "clipped_prompt_rows": 0,
+    "clipped_answer_rows": 0,
+    "kept_answer_tokens": 1024
+  }
+}
