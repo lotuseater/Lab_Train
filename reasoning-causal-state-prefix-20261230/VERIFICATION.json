@@ -1,0 +1,40 @@
+{
+  "byte_rebuild": true,
+  "distinct_world_variants": 1344,
+  "held": {
+    "contexts": 768,
+    "lamps/long/persistent": 16,
+    "lamps/long/reset": 16,
+    "lamps/short/persistent": 16,
+    "lamps/short/reset": 16,
+    "order/long/persistent": 16,
+    "order/long/reset": 16,
+    "order/short/persistent": 16,
+    "order/short/reset": 16,
+    "places/long/persistent": 16,
+    "places/long/reset": 16,
+    "places/short/persistent": 16,
+    "places/short/reset": 16,
+    "prefix_states": 11476,
+    "questions": 1536,
+    "worlds": 192
+  },
+  "train": {
+    "contexts": 1920,
+    "lamps/long/persistent": 40,
+    "lamps/long/reset": 40,
+    "lamps/short/persistent": 40,
+    "lamps/short/reset": 40,
+    "order/long/persistent": 40,
+    "order/long/reset": 40,
+    "order/short/persistent": 40,
+    "order/short/reset": 40,
+    "places/long/persistent": 40,
+    "places/long/reset": 40,
+    "places/short/persistent": 40,
+    "places/short/reset": 40,
+    "prefix_states": 28568,
+    "questions": 3840,
+    "worlds": 480
+  }
+}
