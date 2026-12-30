@@ -1,0 +1,37 @@
+{
+  "held-three-digit-control.jsonl": {
+    "answer_tokens": 640,
+    "max_tokens": 58,
+    "prompt_tokens": 7216,
+    "rows": 160,
+    "sha256": "0c2a152df698c29cbb1bddb59ef13f705c1fdfa3c762d56483009e1b974b96d2"
+  },
+  "held-three-digit-role.jsonl": {
+    "answer_tokens": 640,
+    "max_tokens": 58,
+    "prompt_tokens": 7216,
+    "rows": 160,
+    "sha256": "30c2207c9ca26d019b86a028da0aa28e842d51a007348e914ba8c54ad8d98c3d"
+  },
+  "held-two-digit.jsonl": {
+    "answer_tokens": 480,
+    "max_tokens": 56,
+    "prompt_tokens": 7056,
+    "rows": 160,
+    "sha256": "8ceee50afbf19ff593b4e176fdbfa9ee27e6946b27780e77310df069a66f89d3"
+  },
+  "train-control.jsonl": {
+    "answer_tokens": 1280,
+    "max_tokens": 61,
+    "prompt_tokens": 14560,
+    "rows": 320,
+    "sha256": "734b0347767a7d56b7227f2b0f211f17485006921342acc9839642665c0deff6"
+  },
+  "train-role.jsonl": {
+    "answer_tokens": 1280,
+    "max_tokens": 61,
+    "prompt_tokens": 14560,
+    "rows": 320,
+    "sha256": "8d1693f346f2180c5491443306d58ec2f3370d9304fb2a1091017ca767bc168a"
+  }
+}

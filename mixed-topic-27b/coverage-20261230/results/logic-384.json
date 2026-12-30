@@ -1,0 +1,2053 @@
+{
+  "draws_per_attempt": 8,
+  "eligible_groups": 74113,
+  "excluded": 6999,
+  "exclusion_sha256": "f3a13997e2c01a8fcd1626837d482f43b59f7d86e77ccd32d38f5d5dfc66723b",
+  "omitted": 0,
+  "strata": {
+    "all": {
+      "answer_clipped_rows": 1566,
+      "answer_tokens": 1867411,
+      "groups": 74113,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 28118.34,
+          "expected_prompt_tokens": 299507.56,
+          "expected_rows": 1600.0,
+          "probability_zero": 0.0
+        },
+        "2000": {
+          "expected_answer_tokens": 281183.44,
+          "expected_prompt_tokens": 2995075.58,
+          "expected_rows": 16000.0,
+          "probability_zero": 0.0
+        },
+        "500": {
+          "expected_answer_tokens": 70295.86,
+          "expected_prompt_tokens": 748768.89,
+          "expected_rows": 4000.0,
+          "probability_zero": 0.0
+        }
+      },
+      "prompt_clipped_rows": 9669,
+      "prompt_tokens": 16169367,
+      "rows": 89508
+    },
+    "full-length/129–256": {
+      "answer_clipped_rows": 42,
+      "answer_tokens": 544154,
+      "groups": 29137,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 6854.71,
+          "expected_prompt_tokens": 102903.34,
+          "expected_rows": 588.9448,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 68547.14,
+          "expected_prompt_tokens": 1029033.37,
+          "expected_rows": 5889.4481,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 17136.78,
+          "expected_prompt_tokens": 257258.34,
+          "expected_rows": 1472.362,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 5758731,
+      "rows": 33588
+    },
+    "full-length/over-256": {
+      "answer_clipped_rows": 1524,
+      "answer_tokens": 738391,
+      "groups": 25460,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 11490.31,
+          "expected_prompt_tokens": 164924.16,
+          "expected_rows": 520.9019,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 114903.07,
+          "expected_prompt_tokens": 1649241.59,
+          "expected_rows": 5209.0187,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 28725.77,
+          "expected_prompt_tokens": 412310.4,
+          "expected_rows": 1302.2547,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 9669,
+      "prompt_tokens": 8607909,
+      "rows": 27870
+    },
+    "full-length/up-to-128": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 584866,
+      "groups": 23165,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 9773.32,
+          "expected_prompt_tokens": 31680.06,
+          "expected_rows": 490.1533,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 97733.24,
+          "expected_prompt_tokens": 316800.62,
+          "expected_rows": 4901.5332,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 24433.31,
+          "expected_prompt_tokens": 79200.16,
+          "expected_rows": 1225.3833,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 1802727,
+      "rows": 28050
+    },
+    "language/en": {
+      "answer_clipped_rows": 1565,
+      "answer_tokens": 930057,
+      "groups": 42890,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 14782.29,
+          "expected_prompt_tokens": 169429.81,
+          "expected_rows": 860.9214,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 147822.85,
+          "expected_prompt_tokens": 1694298.15,
+          "expected_rows": 8609.2139,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 36955.71,
+          "expected_prompt_tokens": 423574.54,
+          "expected_rows": 2152.3035,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 7551,
+      "prompt_tokens": 8759722,
+      "rows": 47447
+    },
+    "language/uk": {
+      "answer_clipped_rows": 1,
+      "answer_tokens": 937354,
+      "groups": 37255,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 13336.06,
+          "expected_prompt_tokens": 130077.74,
+          "expected_rows": 739.0786,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 133360.59,
+          "expected_prompt_tokens": 1300777.43,
+          "expected_rows": 7390.7861,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 33340.15,
+          "expected_prompt_tokens": 325194.36,
+          "expected_rows": 1847.6965,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 2118,
+      "prompt_tokens": 7409645,
+      "rows": 42061
+    },
+    "topic-language/analysis/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 9035,
+      "groups": 348,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 165.51,
+          "expected_prompt_tokens": 287.43,
+          "expected_rows": 7.297,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1655.09,
+          "expected_prompt_tokens": 2874.31,
+          "expected_rows": 72.9697,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 413.77,
+          "expected_prompt_tokens": 718.58,
+          "expected_rows": 18.2424,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 16877,
+      "rows": 408
+    },
+    "topic-language/analysis/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 11669,
+      "groups": 395,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 211.8,
+          "expected_prompt_tokens": 530.22,
+          "expected_rows": 8.3116,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2117.96,
+          "expected_prompt_tokens": 5302.17,
+          "expected_rows": 83.1163,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 529.49,
+          "expected_prompt_tokens": 1325.54,
+          "expected_rows": 20.7791,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 30223,
+      "rows": 455
+    },
+    "topic-language/concise/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 11742,
+      "groups": 45,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 5.2,
+          "expected_prompt_tokens": 22.21,
+          "expected_rows": 0.4857,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 52.04,
+          "expected_prompt_tokens": 222.07,
+          "expected_rows": 4.8574,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 13.01,
+          "expected_prompt_tokens": 55.52,
+          "expected_rows": 1.2144,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 37689,
+      "rows": 856
+    },
+    "topic-language/concise/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 15931,
+      "groups": 45,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 6.95,
+          "expected_prompt_tokens": 33.15,
+          "expected_rows": 0.4857,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 69.51,
+          "expected_prompt_tokens": 331.47,
+          "expected_rows": 4.8574,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 17.38,
+          "expected_prompt_tokens": 82.87,
+          "expected_rows": 1.2144,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 55758,
+      "rows": 856
+    },
+    "topic-language/cpp/en": {
+      "answer_clipped_rows": 1263,
+      "answer_tokens": 344746,
+      "groups": 2036,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 6882.09,
+          "expected_prompt_tokens": 6920.24,
+          "expected_rows": 41.9036,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 68820.94,
+          "expected_prompt_tokens": 69202.38,
+          "expected_rows": 419.0358,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 17205.23,
+          "expected_prompt_tokens": 17300.6,
+          "expected_rows": 104.7589,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1259,
+      "prompt_tokens": 398364,
+      "rows": 2493
+    },
+    "topic-language/cpp/uk": {
+      "answer_clipped_rows": 1,
+      "answer_tokens": 41285,
+      "groups": 172,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 112.59,
+          "expected_prompt_tokens": 316.7,
+          "expected_rows": 1.6623,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1125.88,
+          "expected_prompt_tokens": 3167.0,
+          "expected_rows": 16.6233,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 281.47,
+          "expected_prompt_tokens": 791.75,
+          "expected_rows": 4.1558,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1,
+      "prompt_tokens": 117674,
+      "rows": 629
+    },
+    "topic-language/drone-navigation/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 19965,
+      "groups": 237,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 85.47,
+          "expected_prompt_tokens": 122.31,
+          "expected_rows": 2.5583,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 854.7,
+          "expected_prompt_tokens": 1223.13,
+          "expected_rows": 25.5826,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 213.68,
+          "expected_prompt_tokens": 305.78,
+          "expected_rows": 6.3956,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 28654,
+      "rows": 507
+    },
+    "topic-language/drone-navigation/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 24452,
+      "groups": 237,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 115.12,
+          "expected_prompt_tokens": 205.25,
+          "expected_rows": 2.5583,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1151.22,
+          "expected_prompt_tokens": 2052.51,
+          "expected_rows": 25.5826,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 287.81,
+          "expected_prompt_tokens": 513.13,
+          "expected_rows": 6.3956,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 46023,
+      "rows": 507
+    },
+    "topic-language/english-evidence/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 14628,
+      "groups": 712,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 287.7,
+          "expected_prompt_tokens": 608.99,
+          "expected_rows": 15.0833,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2876.98,
+          "expected_prompt_tokens": 6089.94,
+          "expected_rows": 150.8327,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 719.24,
+          "expected_prompt_tokens": 1522.49,
+          "expected_rows": 37.7082,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 35469,
+      "rows": 772
+    },
+    "topic-language/flight-simulation/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 15891,
+      "groups": 187,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 81.89,
+          "expected_prompt_tokens": 93.42,
+          "expected_rows": 2.0185,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 818.93,
+          "expected_prompt_tokens": 934.21,
+          "expected_rows": 20.1854,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 204.73,
+          "expected_prompt_tokens": 233.55,
+          "expected_rows": 5.0463,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 21214,
+      "rows": 347
+    },
+    "topic-language/flight-simulation/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 19799,
+      "groups": 187,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 103.19,
+          "expected_prompt_tokens": 146.07,
+          "expected_rows": 2.0185,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1031.94,
+          "expected_prompt_tokens": 1460.65,
+          "expected_rows": 20.1854,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 257.98,
+          "expected_prompt_tokens": 365.16,
+          "expected_rows": 5.0463,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 31551,
+      "rows": 347
+    },
+    "topic-language/logic-lt360/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 12546,
+      "groups": 6273,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 226.51,
+          "expected_prompt_tokens": 15319.05,
+          "expected_rows": 113.2541,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2265.08,
+          "expected_prompt_tokens": 153190.51,
+          "expected_rows": 1132.5408,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 566.27,
+          "expected_prompt_tokens": 38297.63,
+          "expected_rows": 283.1352,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 848509,
+      "rows": 6273
+    },
+    "topic-language/logic-lt360/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 11154,
+      "groups": 5577,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 196.46,
+          "expected_prompt_tokens": 24185.09,
+          "expected_rows": 98.2284,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1964.57,
+          "expected_prompt_tokens": 241850.9,
+          "expected_rows": 982.2838,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 491.14,
+          "expected_prompt_tokens": 60462.73,
+          "expected_rows": 245.571,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 1372975,
+      "rows": 5577
+    },
+    "topic-language/logic-lt374/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 2962,
+      "groups": 1481,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 53.69,
+          "expected_prompt_tokens": 4278.08,
+          "expected_rows": 26.8455,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 536.91,
+          "expected_prompt_tokens": 42780.83,
+          "expected_rows": 268.4549,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 134.23,
+          "expected_prompt_tokens": 10695.21,
+          "expected_rows": 67.1137,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 236047,
+      "rows": 1481
+    },
+    "topic-language/logic-lt374/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 2612,
+      "groups": 1306,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 46.13,
+          "expected_prompt_tokens": 7490.73,
+          "expected_rows": 23.0675,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 461.35,
+          "expected_prompt_tokens": 74907.34,
+          "expected_rows": 230.6748,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 115.34,
+          "expected_prompt_tokens": 18726.84,
+          "expected_rows": 57.6687,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 424132,
+      "rows": 1306
+    },
+    "topic-language/logic-lt375/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 1950,
+      "groups": 975,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 35.38,
+          "expected_prompt_tokens": 2487.11,
+          "expected_rows": 17.6919,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 353.84,
+          "expected_prompt_tokens": 24871.1,
+          "expected_rows": 176.919,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 88.46,
+          "expected_prompt_tokens": 6217.78,
+          "expected_rows": 44.2298,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 137091,
+      "rows": 975
+    },
+    "topic-language/logic-lt375/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 1730,
+      "groups": 865,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 30.63,
+          "expected_prompt_tokens": 3832.83,
+          "expected_rows": 15.3172,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 306.34,
+          "expected_prompt_tokens": 38328.28,
+          "expected_rows": 153.1715,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 76.59,
+          "expected_prompt_tokens": 9582.07,
+          "expected_rows": 38.2929,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 216455,
+      "rows": 865
+    },
+    "topic-language/logic-lt377/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 6266,
+      "groups": 3133,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 113.49,
+          "expected_prompt_tokens": 11896.48,
+          "expected_rows": 56.7458,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1134.92,
+          "expected_prompt_tokens": 118964.82,
+          "expected_rows": 567.4578,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 283.73,
+          "expected_prompt_tokens": 29741.21,
+          "expected_rows": 141.8645,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 656715,
+      "rows": 3133
+    },
+    "topic-language/logic-lt377/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 5534,
+      "groups": 2767,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 97.69,
+          "expected_prompt_tokens": 14529.23,
+          "expected_rows": 48.8443,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 976.89,
+          "expected_prompt_tokens": 145292.3,
+          "expected_rows": 488.4433,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 244.22,
+          "expected_prompt_tokens": 36323.07,
+          "expected_rows": 122.1108,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 823021,
+      "rows": 2767
+    },
+    "topic-language/logic/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 201647,
+      "groups": 13988,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 3054.23,
+          "expected_prompt_tokens": 81561.3,
+          "expected_rows": 300.4169,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 30542.33,
+          "expected_prompt_tokens": 815613.02,
+          "expected_rows": 3004.1693,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 7635.58,
+          "expected_prompt_tokens": 203903.26,
+          "expected_rows": 751.0423,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 4774,
+      "prompt_tokens": 3955410,
+      "rows": 14858
+    },
+    "topic-language/logic/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 103842,
+      "groups": 1570,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 617.49,
+          "expected_prompt_tokens": 7387.84,
+          "expected_rows": 32.3506,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 6174.92,
+          "expected_prompt_tokens": 73878.43,
+          "expected_rows": 323.506,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 1543.73,
+          "expected_prompt_tokens": 18469.61,
+          "expected_rows": 80.8765,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 333,
+      "prompt_tokens": 588912,
+      "rows": 2440
+    },
+    "topic-language/machine-learning/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 11491,
+      "groups": 193,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 94.35,
+          "expected_prompt_tokens": 83.54,
+          "expected_rows": 2.0833,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 943.51,
+          "expected_prompt_tokens": 835.37,
+          "expected_rows": 20.8331,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 235.88,
+          "expected_prompt_tokens": 208.84,
+          "expected_rows": 5.2083,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 12224,
+      "rows": 253
+    },
+    "topic-language/machine-learning/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 14148,
+      "groups": 193,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 122.93,
+          "expected_prompt_tokens": 130.17,
+          "expected_rows": 2.0833,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1229.34,
+          "expected_prompt_tokens": 1301.69,
+          "expected_rows": 20.8331,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 307.33,
+          "expected_prompt_tokens": 325.42,
+          "expected_rows": 5.2083,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 19844,
+      "rows": 253
+    },
+    "topic-language/mathematics/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 34149,
+      "groups": 1433,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 301.62,
+          "expected_prompt_tokens": 2491.25,
+          "expected_rows": 28.3279,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 3016.15,
+          "expected_prompt_tokens": 24912.53,
+          "expected_rows": 283.2791,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 754.04,
+          "expected_prompt_tokens": 6228.13,
+          "expected_rows": 70.8198,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 128400,
+      "rows": 1621
+    },
+    "topic-language/mathematics/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 37723,
+      "groups": 849,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 294.18,
+          "expected_prompt_tokens": 1537.96,
+          "expected_rows": 15.6842,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2941.76,
+          "expected_prompt_tokens": 15379.61,
+          "expected_rows": 156.8416,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 735.44,
+          "expected_prompt_tokens": 3844.9,
+          "expected_rows": 39.2104,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 89738,
+      "rows": 1036
+    },
+    "topic-language/physics/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 17396,
+      "groups": 403,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 220.24,
+          "expected_prompt_tokens": 291.4,
+          "expected_rows": 6.5612,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2202.45,
+          "expected_prompt_tokens": 2913.96,
+          "expected_rows": 65.6115,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 550.61,
+          "expected_prompt_tokens": 728.49,
+          "expected_rows": 16.4029,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 21954,
+      "rows": 494
+    },
+    "topic-language/physics/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 21286,
+      "groups": 409,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 260.57,
+          "expected_prompt_tokens": 499.38,
+          "expected_rows": 6.6979,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2605.67,
+          "expected_prompt_tokens": 4993.78,
+          "expected_rows": 66.9788,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 651.42,
+          "expected_prompt_tokens": 1248.44,
+          "expected_rows": 16.7447,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 35892,
+      "rows": 499
+    },
+    "topic-language/planning/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 7992,
+      "groups": 389,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 144.17,
+          "expected_prompt_tokens": 388.94,
+          "expected_rows": 8.1821,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1441.69,
+          "expected_prompt_tokens": 3889.41,
+          "expected_rows": 81.821,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 360.42,
+          "expected_prompt_tokens": 972.35,
+          "expected_rows": 20.4553,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 23866,
+      "rows": 469
+    },
+    "topic-language/planning/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 9178,
+      "groups": 384,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 165.5,
+          "expected_prompt_tokens": 556.53,
+          "expected_rows": 8.0742,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1654.99,
+          "expected_prompt_tokens": 5565.34,
+          "expected_rows": 80.7416,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 413.75,
+          "expected_prompt_tokens": 1391.33,
+          "expected_rows": 20.1854,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 34599,
+      "rows": 464
+    },
+    "topic-language/practical-pc/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 7634,
+      "groups": 175,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 62.7,
+          "expected_prompt_tokens": 86.79,
+          "expected_rows": 1.889,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 626.99,
+          "expected_prompt_tokens": 867.92,
+          "expected_rows": 18.8901,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 156.75,
+          "expected_prompt_tokens": 216.98,
+          "expected_rows": 4.7225,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 13088,
+      "rows": 235
+    },
+    "topic-language/practical-pc/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 10507,
+      "groups": 175,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 88.04,
+          "expected_prompt_tokens": 122.56,
+          "expected_rows": 1.889,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 880.44,
+          "expected_prompt_tokens": 1225.64,
+          "expected_rows": 18.8901,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 220.11,
+          "expected_prompt_tokens": 306.41,
+          "expected_rows": 4.7225,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 18502,
+      "rows": 235
+    },
+    "topic-language/probability/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 80387,
+      "groups": 5379,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 600.2,
+          "expected_prompt_tokens": 30089.3,
+          "expected_rows": 113.7398,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 6001.95,
+          "expected_prompt_tokens": 300892.96,
+          "expected_rows": 1137.3983,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 1500.49,
+          "expected_prompt_tokens": 75223.24,
+          "expected_rows": 284.3496,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1105,
+      "prompt_tokens": 1555656,
+      "rows": 6230
+    },
+    "topic-language/probability/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 86619,
+      "groups": 1095,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 306.74,
+          "expected_prompt_tokens": 5784.75,
+          "expected_rows": 21.2145,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 3067.44,
+          "expected_prompt_tokens": 57847.49,
+          "expected_rows": 212.1445,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 766.86,
+          "expected_prompt_tokens": 14461.87,
+          "expected_rows": 53.0361,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 506,
+      "prompt_tokens": 492136,
+      "rows": 1941
+    },
+    "topic-language/python/en": {
+      "answer_clipped_rows": 1,
+      "answer_tokens": 17977,
+      "groups": 317,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 243.78,
+          "expected_prompt_tokens": 430.59,
+          "expected_rows": 4.7387,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2437.75,
+          "expected_prompt_tokens": 4305.91,
+          "expected_rows": 47.3871,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 609.44,
+          "expected_prompt_tokens": 1076.48,
+          "expected_rows": 11.8468,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1,
+      "prompt_tokens": 31818,
+      "rows": 407
+    },
+    "topic-language/python/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 12487,
+      "groups": 176,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 81.0,
+          "expected_prompt_tokens": 107.31,
+          "expected_rows": 1.6947,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 810.02,
+          "expected_prompt_tokens": 1073.12,
+          "expected_rows": 16.9471,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 202.51,
+          "expected_prompt_tokens": 268.28,
+          "expected_rows": 4.2368,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 19314,
+      "rows": 266
+    },
+    "topic-language/recall/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 1640,
+      "groups": 389,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 31.05,
+          "expected_prompt_tokens": 427.39,
+          "expected_rows": 8.1101,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 310.52,
+          "expected_prompt_tokens": 4273.91,
+          "expected_rows": 81.1014,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 77.63,
+          "expected_prompt_tokens": 1068.48,
+          "expected_rows": 20.2753,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 26617,
+      "rows": 449
+    },
+    "topic-language/recall/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 1713,
+      "groups": 368,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 32.63,
+          "expected_prompt_tokens": 617.57,
+          "expected_rows": 7.6568,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 326.28,
+          "expected_prompt_tokens": 6175.65,
+          "expected_rows": 76.5678,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 81.57,
+          "expected_prompt_tokens": 1543.91,
+          "expected_rows": 19.1419,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 37846,
+      "rows": 428
+    },
+    "topic-language/software-engineering/en": {
+      "answer_clipped_rows": 301,
+      "answer_tokens": 86799,
+      "groups": 597,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 1664.46,
+          "expected_prompt_tokens": 2118.12,
+          "expected_rows": 11.1829,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 16644.61,
+          "expected_prompt_tokens": 21181.17,
+          "expected_rows": 111.8292,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 4161.15,
+          "expected_prompt_tokens": 5295.29,
+          "expected_rows": 27.9573,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 412,
+      "prompt_tokens": 119271,
+      "rows": 699
+    },
+    "topic-language/software-engineering/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 16765,
+      "groups": 158,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 90.3,
+          "expected_prompt_tokens": 160.82,
+          "expected_rows": 1.7055,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 903.03,
+          "expected_prompt_tokens": 1608.25,
+          "expected_rows": 17.055,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 225.76,
+          "expected_prompt_tokens": 402.06,
+          "expected_rows": 4.2638,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 32755,
+      "rows": 260
+    },
+    "topic-language/spatial/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 17154,
+      "groups": 3896,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 321.9,
+          "expected_prompt_tokens": 9031.11,
+          "expected_rows": 83.6884,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 3219.0,
+          "expected_prompt_tokens": 90311.12,
+          "expected_rows": 836.8842,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 804.75,
+          "expected_prompt_tokens": 22577.78,
+          "expected_rows": 209.2211,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 425547,
+      "rows": 3971
+    },
+    "topic-language/spatial/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 7870,
+      "groups": 535,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 78.4,
+          "expected_prompt_tokens": 1634.57,
+          "expected_rows": 11.129,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 784.02,
+          "expected_prompt_tokens": 16345.74,
+          "expected_rows": 111.2895,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 196.0,
+          "expected_prompt_tokens": 4086.44,
+          "expected_rows": 27.8224,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 87385,
+      "rows": 610
+    },
+    "topic-language/tool-use/en": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 6060,
+      "groups": 396,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 106.65,
+          "expected_prompt_tokens": 394.75,
+          "expected_rows": 8.1173,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1066.48,
+          "expected_prompt_tokens": 3947.54,
+          "expected_rows": 81.1733,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 266.62,
+          "expected_prompt_tokens": 986.88,
+          "expected_rows": 20.2933,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 29242,
+      "rows": 516
+    },
+    "topic-language/tool-use/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 6774,
+      "groups": 405,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 117.91,
+          "expected_prompt_tokens": 555.01,
+          "expected_rows": 8.3116,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 1179.06,
+          "expected_prompt_tokens": 5550.07,
+          "expected_rows": 83.1163,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 294.77,
+          "expected_prompt_tokens": 1387.52,
+          "expected_rows": 20.7791,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 42545,
+      "rows": 525
+    },
+    "topic-language/ukrainian/uk": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 474276,
+      "groups": 19459,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 10159.8,
+          "expected_prompt_tokens": 59714.0,
+          "expected_rows": 420.0936,
+          "probability_zero": 4.457637998689771e-215
+        },
+        "2000": {
+          "expected_answer_tokens": 101597.97,
+          "expected_prompt_tokens": 597139.99,
+          "expected_rows": 4200.9364,
+          "probability_zero": 0.0
+        },
+        "500": {
+          "expected_answer_tokens": 25399.49,
+          "expected_prompt_tokens": 149285.0,
+          "expected_rows": 1050.2341,
+          "probability_zero": 0.0
+        }
+      },
+      "prompt_clipped_rows": 1278,
+      "prompt_tokens": 2792365,
+      "rows": 19795
+    },
+    "topic/analysis": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 20704,
+      "groups": 723,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 377.3,
+          "expected_prompt_tokens": 817.65,
+          "expected_rows": 15.6086,
+          "probability_zero": 1.297355920886618e-07
+        },
+        "2000": {
+          "expected_answer_tokens": 3773.05,
+          "expected_prompt_tokens": 8176.49,
+          "expected_rows": 156.086,
+          "probability_zero": 1.6282077655639902e-77
+        },
+        "500": {
+          "expected_answer_tokens": 943.26,
+          "expected_prompt_tokens": 2044.12,
+          "expected_rows": 39.0215,
+          "probability_zero": 3.0964308345328273e-18
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 47100,
+      "rows": 863
+    },
+    "topic/concise": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 27673,
+      "groups": 45,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 12.16,
+          "expected_prompt_tokens": 55.35,
+          "expected_rows": 0.9715,
+          "probability_zero": 0.37440232091105075
+        },
+        "2000": {
+          "expected_answer_tokens": 121.55,
+          "expected_prompt_tokens": 553.54,
+          "expected_rows": 9.7149,
+          "probability_zero": 1.759756752415741e-05
+        },
+        "500": {
+          "expected_answer_tokens": 30.39,
+          "expected_prompt_tokens": 138.38,
+          "expected_rows": 2.4287,
+          "probability_zero": 0.08229168447289416
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 93447,
+      "rows": 1712
+    },
+    "topic/cpp": {
+      "answer_clipped_rows": 1264,
+      "answer_tokens": 386031,
+      "groups": 2037,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 6994.68,
+          "expected_prompt_tokens": 7236.94,
+          "expected_rows": 43.5659,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 69946.81,
+          "expected_prompt_tokens": 72369.38,
+          "expected_rows": 435.6591,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 17486.7,
+          "expected_prompt_tokens": 18092.35,
+          "expected_rows": 108.9148,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1260,
+      "prompt_tokens": 516038,
+      "rows": 3122
+    },
+    "topic/drone-navigation": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 44417,
+      "groups": 237,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 200.59,
+          "expected_prompt_tokens": 327.56,
+          "expected_rows": 5.1165,
+          "probability_zero": 0.005622985238871781
+        },
+        "2000": {
+          "expected_answer_tokens": 2005.93,
+          "expected_prompt_tokens": 3275.65,
+          "expected_rows": 51.1651,
+          "probability_zero": 8.367016427871567e-26
+        },
+        "500": {
+          "expected_answer_tokens": 501.48,
+          "expected_prompt_tokens": 818.91,
+          "expected_rows": 12.7913,
+          "probability_zero": 1.9050891466440508e-06
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 74677,
+      "rows": 1014
+    },
+    "topic/english-evidence": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 14628,
+      "groups": 712,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 287.7,
+          "expected_prompt_tokens": 608.99,
+          "expected_rows": 15.0833,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 2876.98,
+          "expected_prompt_tokens": 6089.94,
+          "expected_rows": 150.8327,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 719.24,
+          "expected_prompt_tokens": 1522.49,
+          "expected_rows": 37.7082,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 35469,
+      "rows": 772
+    },
+    "topic/flight-simulation": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 35690,
+      "groups": 187,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 185.09,
+          "expected_prompt_tokens": 239.49,
+          "expected_rows": 4.0371,
+          "probability_zero": 0.016798258617973807
+        },
+        "2000": {
+          "expected_answer_tokens": 1850.87,
+          "expected_prompt_tokens": 2394.87,
+          "expected_rows": 40.3708,
+          "probability_zero": 1.6624279027194373e-20
+        },
+        "500": {
+          "expected_answer_tokens": 462.72,
+          "expected_prompt_tokens": 598.72,
+          "expected_rows": 10.0927,
+          "probability_zero": 3.077891188377731e-05
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 52765,
+      "rows": 694
+    },
+    "topic/logic": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 305489,
+      "groups": 15416,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 3671.72,
+          "expected_prompt_tokens": 88949.15,
+          "expected_rows": 332.7675,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 36717.25,
+          "expected_prompt_tokens": 889491.45,
+          "expected_rows": 3327.6753,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 9179.31,
+          "expected_prompt_tokens": 222372.86,
+          "expected_rows": 831.9188,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 5107,
+      "prompt_tokens": 4544322,
+      "rows": 17298
+    },
+    "topic/logic-lt360": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 23700,
+      "groups": 9796,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 422.96,
+          "expected_prompt_tokens": 39504.14,
+          "expected_rows": 211.4825,
+          "probability_zero": 2.1405570777519075e-100
+        },
+        "2000": {
+          "expected_answer_tokens": 4229.65,
+          "expected_prompt_tokens": 395041.41,
+          "expected_rows": 2114.8247,
+          "probability_zero": 0.0
+        },
+        "500": {
+          "expected_answer_tokens": 1057.41,
+          "expected_prompt_tokens": 98760.35,
+          "expected_rows": 528.7062,
+          "probability_zero": 1.9871632752178398e-254
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 2221484,
+      "rows": 11850
+    },
+    "topic/logic-lt374": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 5574,
+      "groups": 2312,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 99.83,
+          "expected_prompt_tokens": 11768.82,
+          "expected_rows": 49.913,
+          "probability_zero": 5.405055069816897e-23
+        },
+        "2000": {
+          "expected_answer_tokens": 998.26,
+          "expected_prompt_tokens": 117688.18,
+          "expected_rows": 499.1297,
+          "probability_zero": 2.449564893828491e-249
+        },
+        "500": {
+          "expected_answer_tokens": 249.56,
+          "expected_prompt_tokens": 29422.04,
+          "expected_rows": 124.7824,
+          "probability_zero": 2.3862735971219674e-57
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 660179,
+      "rows": 2787
+    },
+    "topic/logic-lt375": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 3680,
+      "groups": 1529,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 66.02,
+          "expected_prompt_tokens": 6319.94,
+          "expected_rows": 33.0091,
+          "probability_zero": 2.2603128600945987e-15
+        },
+        "2000": {
+          "expected_answer_tokens": 660.18,
+          "expected_prompt_tokens": 63199.38,
+          "expected_rows": 330.0905,
+          "probability_zero": 3.896288580948973e-164
+        },
+        "500": {
+          "expected_answer_tokens": 165.05,
+          "expected_prompt_tokens": 15799.85,
+          "expected_rows": 82.5226,
+          "probability_zero": 5.771858972256396e-38
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 353546,
+      "rows": 1840
+    },
+    "topic/logic-lt377": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 11800,
+      "groups": 4891,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 211.18,
+          "expected_prompt_tokens": 26425.71,
+          "expected_rows": 105.5901,
+          "probability_zero": 1.0518015916614645e-48
+        },
+        "2000": {
+          "expected_answer_tokens": 2111.8,
+          "expected_prompt_tokens": 264257.12,
+          "expected_rows": 1055.9011,
+          "probability_zero": 0.0
+        },
+        "500": {
+          "expected_answer_tokens": 527.95,
+          "expected_prompt_tokens": 66064.28,
+          "expected_rows": 263.9753,
+          "probability_zero": 9.093678008126128e-123
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 1479736,
+      "rows": 5900
+    },
+    "topic/machine-learning": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 25639,
+      "groups": 193,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 217.28,
+          "expected_prompt_tokens": 213.71,
+          "expected_rows": 4.1666,
+          "probability_zero": 0.014731458551340757
+        },
+        "2000": {
+          "expected_answer_tokens": 2172.84,
+          "expected_prompt_tokens": 2137.06,
+          "expected_rows": 41.6661,
+          "probability_zero": 3.847480875916603e-21
+        },
+        "500": {
+          "expected_answer_tokens": 543.21,
+          "expected_prompt_tokens": 534.27,
+          "expected_rows": 10.4165,
+          "probability_zero": 2.204433938771897e-05
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 32068,
+      "rows": 506
+    },
+    "topic/mathematics": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 71872,
+      "groups": 2067,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 595.79,
+          "expected_prompt_tokens": 4029.21,
+          "expected_rows": 44.0121,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 5957.91,
+          "expected_prompt_tokens": 40292.15,
+          "expected_rows": 440.1207,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 1489.48,
+          "expected_prompt_tokens": 10073.04,
+          "expected_rows": 110.0302,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 218138,
+      "rows": 2657
+    },
+    "topic/physics": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 38682,
+      "groups": 645,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 480.81,
+          "expected_prompt_tokens": 790.77,
+          "expected_rows": 13.259,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 4808.12,
+          "expected_prompt_tokens": 7907.74,
+          "expected_rows": 132.5903,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 1202.03,
+          "expected_prompt_tokens": 1976.94,
+          "expected_rows": 33.1476,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 57846,
+      "rows": 993
+    },
+    "topic/planning": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 17170,
+      "groups": 753,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 309.67,
+          "expected_prompt_tokens": 945.48,
+          "expected_rows": 16.2563,
+          "probability_zero": 6.695973413625126e-08
+        },
+        "2000": {
+          "expected_answer_tokens": 3096.68,
+          "expected_prompt_tokens": 9454.75,
+          "expected_rows": 162.5626,
+          "probability_zero": 1.0161832946870533e-80
+        },
+        "500": {
+          "expected_answer_tokens": 774.17,
+          "expected_prompt_tokens": 2363.69,
+          "expected_rows": 40.6406,
+          "probability_zero": 5.761199946753018e-19
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 58465,
+      "rows": 933
+    },
+    "topic/practical-pc": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 18141,
+      "groups": 175,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 150.74,
+          "expected_prompt_tokens": 209.36,
+          "expected_rows": 3.778,
+          "probability_zero": 0.02184174127338283
+        },
+        "2000": {
+          "expected_answer_tokens": 1507.43,
+          "expected_prompt_tokens": 2093.56,
+          "expected_rows": 37.7801,
+          "probability_zero": 3.102417796204357e-19
+        },
+        "500": {
+          "expected_answer_tokens": 376.86,
+          "expected_prompt_tokens": 523.39,
+          "expected_rows": 9.445,
+          "probability_zero": 5.999697005106346e-05
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 31590,
+      "rows": 470
+    },
+    "topic/probability": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 167006,
+      "groups": 6284,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 906.94,
+          "expected_prompt_tokens": 35874.04,
+          "expected_rows": 134.9543,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 9069.39,
+          "expected_prompt_tokens": 358740.45,
+          "expected_rows": 1349.5428,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 2267.35,
+          "expected_prompt_tokens": 89685.11,
+          "expected_rows": 337.3857,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1611,
+      "prompt_tokens": 2047792,
+      "rows": 8171
+    },
+    "topic/python": {
+      "answer_clipped_rows": 1,
+      "answer_tokens": 30464,
+      "groups": 317,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 324.78,
+          "expected_prompt_tokens": 537.9,
+          "expected_rows": 6.4334,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 3247.78,
+          "expected_prompt_tokens": 5379.03,
+          "expected_rows": 64.3342,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 811.94,
+          "expected_prompt_tokens": 1344.76,
+          "expected_rows": 16.0835,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 1,
+      "prompt_tokens": 51132,
+      "rows": 673
+    },
+    "topic/recall": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 3353,
+      "groups": 737,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 63.68,
+          "expected_prompt_tokens": 1044.96,
+          "expected_rows": 15.7669,
+          "probability_zero": null
+        },
+        "2000": {
+          "expected_answer_tokens": 636.79,
+          "expected_prompt_tokens": 10449.56,
+          "expected_rows": 157.6691,
+          "probability_zero": null
+        },
+        "500": {
+          "expected_answer_tokens": 159.2,
+          "expected_prompt_tokens": 2612.39,
+          "expected_rows": 39.4173,
+          "probability_zero": null
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 64463,
+      "rows": 877
+    },
+    "topic/software-engineering": {
+      "answer_clipped_rows": 301,
+      "answer_tokens": 103564,
+      "groups": 597,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 1754.76,
+          "expected_prompt_tokens": 2278.94,
+          "expected_rows": 12.8884,
+          "probability_zero": 2.080630025267076e-06
+        },
+        "2000": {
+          "expected_answer_tokens": 17547.64,
+          "expected_prompt_tokens": 22789.42,
+          "expected_rows": 128.8843,
+          "probability_zero": 4.522833130207366e-64
+        },
+        "500": {
+          "expected_answer_tokens": 4386.91,
+          "expected_prompt_tokens": 5697.35,
+          "expected_rows": 32.2211,
+          "probability_zero": 3.589015303781755e-15
+        }
+      },
+      "prompt_clipped_rows": 412,
+      "prompt_tokens": 152026,
+      "rows": 959
+    },
+    "topic/spatial": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 25024,
+      "groups": 4392,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 400.3,
+          "expected_prompt_tokens": 10665.69,
+          "expected_rows": 94.8174,
+          "probability_zero": 1.1787300647284179e-43
+        },
+        "2000": {
+          "expected_answer_tokens": 4003.02,
+          "expected_prompt_tokens": 106656.86,
+          "expected_rows": 948.1737,
+          "probability_zero": 0.0
+        },
+        "500": {
+          "expected_answer_tokens": 1000.76,
+          "expected_prompt_tokens": 26664.22,
+          "expected_rows": 237.0434,
+          "probability_zero": 6.458640028829502e-110
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 512932,
+      "rows": 4581
+    },
+    "topic/tool-use": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 12834,
+      "groups": 761,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 224.55,
+          "expected_prompt_tokens": 949.76,
+          "expected_rows": 16.429,
+          "probability_zero": 5.612997948078061e-08
+        },
+        "2000": {
+          "expected_answer_tokens": 2245.54,
+          "expected_prompt_tokens": 9497.61,
+          "expected_rows": 164.2897,
+          "probability_zero": 1.4194639592404087e-81
+        },
+        "500": {
+          "expected_answer_tokens": 561.39,
+          "expected_prompt_tokens": 2374.4,
+          "expected_rows": 41.0724,
+          "probability_zero": 3.6787602257806505e-19
+        }
+      },
+      "prompt_clipped_rows": 0,
+      "prompt_tokens": 71787,
+      "rows": 1041
+    },
+    "topic/ukrainian": {
+      "answer_clipped_rows": 0,
+      "answer_tokens": 474276,
+      "groups": 19459,
+      "projected": {
+        "200": {
+          "expected_answer_tokens": 10159.8,
+          "expected_prompt_tokens": 59714.0,
+          "expected_rows": 420.0936,
+          "probability_zero": 4.457637998689771e-215
+        },
+        "2000": {
+          "expected_answer_tokens": 101597.97,
+          "expected_prompt_tokens": 597139.99,
+          "expected_rows": 4200.9364,
+          "probability_zero": 0.0
+        },
+        "500": {
+          "expected_answer_tokens": 25399.49,
+          "expected_prompt_tokens": 149285.0,
+          "expected_rows": 1050.2341,
+          "probability_zero": 0.0
+        }
+      },
+      "prompt_clipped_rows": 1278,
+      "prompt_tokens": 2792365,
+      "rows": 19795
+    }
+  }
+}
