@@ -1,0 +1,46 @@
+{
+  "license": "CC0-1.0",
+  "evaluation_only": true,
+  "statement_counts": [
+    12,
+    18,
+    24,
+    25,
+    28,
+    32
+  ],
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 246,
+      "sha256": "8f1d5ebbd02037923d8d92fa38e0493fe2272e57cdbca83f353ab346dbe43cda"
+    },
+    "dev-input.jsonl.gz": {
+      "rows": 246,
+      "sha256": "8752f57517424778652ade815abeae3bcf8de6f2bad0118848a3f74538a6aca0"
+    },
+    "dev_uk.jsonl.gz": {
+      "rows": 246,
+      "sha256": "0eab2751e7771b4720667926974b0fcfb6054dd0c7aedba9e61103855aaa5a0d"
+    },
+    "dev_uk-input.jsonl.gz": {
+      "rows": 246,
+      "sha256": "4b3c302806b16237bc6db4c248c032db55fd805ae5d6b7731552aab7ae5f3f71"
+    },
+    "held.jsonl.gz": {
+      "rows": 738,
+      "sha256": "8c0340f4f46f36a74fdae2fffca324f5fa934f64a9936497de3b404b69ee8009"
+    },
+    "held-input.jsonl.gz": {
+      "rows": 738,
+      "sha256": "f515937ef07c7a406e13e0be1a6893ec7675a843d3793c66e2283ad67074d7b6"
+    },
+    "held_uk.jsonl.gz": {
+      "rows": 738,
+      "sha256": "1aa03eced362e1d33ff9ee54f1fc3c541b61cbce2e477f1448648cf07826bd61"
+    },
+    "held_uk-input.jsonl.gz": {
+      "rows": 738,
+      "sha256": "cbf267bace2f8c4909ad67b8b54f407026af0a939e24e324aae79669e849183a"
+    }
+  }
+}
