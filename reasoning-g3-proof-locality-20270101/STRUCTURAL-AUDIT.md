@@ -1,0 +1,3 @@
+# Abstract structural comparison
+
+Independent JavaScript CPU enumeration: 256 world indices × all 6 branch permutations × 3 labels = 4608 cases per construction. Old and new closure labels 4608/4608. Named signed directed degree equality across triples: old 768/1536, new 1536/1536. Retrospective majority oracle using intervention family, shared flag, queried-root overlap with other persons, and sorted signs of rules targeting other persons' explicit facts: old 2304/4608, new 1536/4608. This signature differs from the earlier 58.33% oracle. This is abstract enumeration, not a serialized corpus audit or model accuracy. Exact generator compilation, prompt parsing, tokenizer caps and full locality regression remain pending. No bank or training activation.
