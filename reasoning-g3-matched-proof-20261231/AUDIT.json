@@ -1,0 +1,32 @@
+{
+  "all_signature_invariant": 2048,
+  "answer_per_language_class": 1024,
+  "changed_statement_pair_counts": {
+    "interior_edge/1": 3072,
+    "root_swap/2": 2048,
+    "root_swap/3": 1024
+  },
+  "gzip_sha256": "d4f224d4b4c0308a4a046572215eda2e6a098f288259b0e7d878423b49b3658c",
+  "independent_boolean_model_oracle": "all 768 distinct formal world/query pairs, all 6144 renderings independently parsed and checked",
+  "matched_triples": 2048,
+  "max_prompt_utf8_bytes": 2132,
+  "proof_depths": {
+    "5": 3840,
+    "6": 1536,
+    "7": 768
+  },
+  "raw_sha256": "33a044c0dae7892fa207a6eeeaf08dc4b4c26540807d9fd1c97e2b931e7d7166",
+  "rows": 6144,
+  "semantic_world_queries": 768,
+  "shortcut_ceiling_correct": 2048,
+  "shortcut_ceiling_total": 6144,
+  "shortcut_complete_groups": 0,
+  "statement_lengths": {
+    "17": 768,
+    "18": 768,
+    "20": 768,
+    "21": 3840
+  },
+  "statements": 122880,
+  "worlds": 256
+}
