@@ -1,0 +1,9 @@
+{
+  "file": "train.jsonl.gz",
+  "license": "CC0-1.0",
+  "rows": 4096,
+  "seed": 126850,
+  "sha256": "9ce7b06f64e7ed1663df13b1ce27666509f4a77bbcc0b7c403235b6ac7ae4505",
+  "split": "train",
+  "worlds": 128
+}
