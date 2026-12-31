@@ -1,0 +1,68 @@
+{
+  "native_source": "52308790add255756d668a0e3ae03388f22be61c",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "scope": {
+    "en": {
+      "answer_tokens": 2048,
+      "focus_tokens": 41856,
+      "formal_string_tokens": 150016,
+      "max_prompt_tokens": 127,
+      "min_prompt_tokens": 113,
+      "numbers": 0,
+      "prompt_tokens": 247296,
+      "question_roles": 4096,
+      "question_tokens": 31616,
+      "questions": 2048,
+      "rows": 2048,
+      "slots": 10240,
+      "statement_roles": 20480
+    },
+    "uk": {
+      "answer_tokens": 2048,
+      "focus_tokens": 62336,
+      "formal_string_tokens": 150016,
+      "max_prompt_tokens": 188,
+      "min_prompt_tokens": 165,
+      "numbers": 0,
+      "prompt_tokens": 363008,
+      "question_roles": 4096,
+      "question_tokens": 40832,
+      "questions": 2048,
+      "rows": 2048,
+      "slots": 10240,
+      "statement_roles": 20480
+    }
+  },
+  "ordinary": {
+    "en": {
+      "answer_tokens": 2048,
+      "focus_tokens": 43904,
+      "formal_string_tokens": 150016,
+      "max_prompt_tokens": 128,
+      "min_prompt_tokens": 114,
+      "numbers": 0,
+      "prompt_tokens": 249344,
+      "question_roles": 4096,
+      "question_tokens": 31616,
+      "questions": 2048,
+      "rows": 2048,
+      "slots": 10240,
+      "statement_roles": 20480
+    },
+    "uk": {
+      "answer_tokens": 2048,
+      "focus_tokens": 62848,
+      "formal_string_tokens": 150016,
+      "max_prompt_tokens": 188,
+      "min_prompt_tokens": 164,
+      "numbers": 0,
+      "prompt_tokens": 363520,
+      "question_roles": 4096,
+      "question_tokens": 40832,
+      "questions": 2048,
+      "rows": 2048,
+      "slots": 10240,
+      "statement_roles": 20480
+    }
+  }
+}

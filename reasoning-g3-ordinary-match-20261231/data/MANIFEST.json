@@ -1,0 +1,11 @@
+{
+  "file": "train.jsonl.gz",
+  "license": "CC0-1.0",
+  "rows": 4096,
+  "sha256": "fb518debf21a0c13d3d7483111193d3ac6c593d69af7a01fd19eec9cfc442bb4",
+  "source_commit": "91c7ebe0344e1a126ffce2689a3406bf2c90a062",
+  "source_path": "reasoning-g3-implication-scope-20261231/data/train.jsonl.gz",
+  "source_sha256": "9ce7b06f64e7ed1663df13b1ce27666509f4a77bbcc0b7c403235b6ac7ae4505",
+  "split": "train",
+  "worlds": 128
+}
