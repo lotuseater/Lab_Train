@@ -1,0 +1,412 @@
+{
+  "schema": "lab-g3-prompt-only-shards.v1",
+  "eval_only": true,
+  "source_commits": {
+    "#415": "aa2d9167dfffa09d68912577ec61077605273415",
+    "#416": "92e9bb86f7fe607a1c21126acc3dc4111261527d"
+  },
+  "source_sha256": {
+    "orig-en": "68143f800cc44d5767a45458b7f5049b98ff04f50eff7386241f7476e1bb8753",
+    "orig-uk": "4ad18961368d2ce2e8ccb4cfe4d01283d30f51db0d5c04248f9ccfbb3c513904",
+    "swap-en": "832d519549626b9c470af7973ab465cb96fe3d9f1c1f35f1cea2bded988107b4",
+    "swap-uk": "52e247eb346cee7306666593ad214ddd59f1b95d1db31286bc04793da68ff60c"
+  },
+  "order_salt": "learning-lab-g3-free-panel-20261231-v1",
+  "worlds": 192,
+  "rows": 4608,
+  "cap": 64,
+  "shards": [
+    {
+      "file": "held-00.jsonl.gz",
+      "worlds": [
+        "g3unseen-197c17305e57b6b9",
+        "g3unseen-b1eea9206a737f23",
+        "g3unseen-195ad440235e6dc6",
+        "g3unseen-e08205f9568caa33",
+        "g3unseen-43aaae97476bf2cf",
+        "g3unseen-c236a50b740b1132",
+        "g3unseen-d166531617e537c9",
+        "g3unseen-9699a99ec83d9711",
+        "g3unseen-1172a2f38d695d1e",
+        "g3unseen-5aa01f8cac554a08"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "1479e69925878ca87c2d3d81da80c9598361b095f3ac79074cbcbb85af383417",
+      "decoded_sha256": "25813795e0495abed0bf47d1a4ff2e320a18d8283cfb44083dfd421b6fc055bb",
+      "id_order_sha256": "b818e4289c07994038612ae0d800a22ffa974469d3c159f87f64efe7594dcfc9"
+    },
+    {
+      "file": "held-01.jsonl.gz",
+      "worlds": [
+        "g3unseen-3bf985c60037d6d8",
+        "g3unseen-4836d0397ca3c25a",
+        "g3unseen-e1dcf52d88b528e7",
+        "g3unseen-7b8048777744fb79",
+        "g3unseen-0e8270025032ff6b",
+        "g3unseen-08f3e0d6ce027182",
+        "g3unseen-febc55bac437013e",
+        "g3unseen-edd61d8f8f3a115c",
+        "g3unseen-1ee78c61c808c138",
+        "g3unseen-47c578a290af33b1"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "19d64f67feb1b3b484d89c78ff97d240e1544782af7602c57b49ace116bf8bb9",
+      "decoded_sha256": "3202c8ff82b8155e3ae170237e150291602863ddcc14f673bf2908263a57efa1",
+      "id_order_sha256": "bbbe011e06c22d329c5f61b14842c8fdc44f395fd73d9eeb591ab00a55f56574"
+    },
+    {
+      "file": "held-02.jsonl.gz",
+      "worlds": [
+        "g3unseen-445500942858876e",
+        "g3unseen-bf3706861b23d306",
+        "g3unseen-81be5046bf30cedd",
+        "g3unseen-1dc2dfa7e4ef482d",
+        "g3unseen-1d2f0cc2a0ee88e6",
+        "g3unseen-7be89bf0f3638829",
+        "g3unseen-4ecd1a2c4d87b158",
+        "g3unseen-cdbcfeb7d3de9dc9",
+        "g3unseen-31439cd556a2b25f",
+        "g3unseen-393add6357fb8a27"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "02c69c8a907a1311451776545f2cb1ce35f075d6194acae8743fd4615b990ad1",
+      "decoded_sha256": "71dd4a7a9a009e0ea1c648b77b02fbdbed28661d414c0362393bb0be30bbbf9e",
+      "id_order_sha256": "f0f245c99475c6eeca7bc1886c8422d09b802a232b86fe5e143f984277e9d9e7"
+    },
+    {
+      "file": "held-03.jsonl.gz",
+      "worlds": [
+        "g3unseen-37c03da9cc2e656e",
+        "g3unseen-ac66a065201babb8",
+        "g3unseen-9178bab568a347ef",
+        "g3unseen-db269bec85b4be84",
+        "g3unseen-86f83f6db9c6103e",
+        "g3unseen-1d01835021e6fd53",
+        "g3unseen-f09adb8a4cac1585",
+        "g3unseen-4d3dcb59fa017ac4",
+        "g3unseen-b4b899733d712bc3",
+        "g3unseen-9aa679b424821b83"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "11dd44ae4da45535fc84d61eb143963a4561a08f3d795a4114fc3c7c3fcb5a1d",
+      "decoded_sha256": "3c2d744c7e46bf084bd2818f2c3d5b7e9eb48bc17a39178a75abd9e26c71059d",
+      "id_order_sha256": "3a15839bd8d16b34b072ff688100eac7a3e0c8420a26b0b33d14fb1fe89afeff"
+    },
+    {
+      "file": "held-04.jsonl.gz",
+      "worlds": [
+        "g3unseen-0489b49ee40bce27",
+        "g3unseen-b62c95235c366812",
+        "g3unseen-78359b5b112d9c36",
+        "g3unseen-2f24ea67b0b333e3",
+        "g3unseen-072ff9b4ae88c5de",
+        "g3unseen-5bca97a1e5ddc30f",
+        "g3unseen-72c38e256ef126b9",
+        "g3unseen-5f73bbbb835d7e78",
+        "g3unseen-a4918e54bd2df845",
+        "g3unseen-5f3be09c27558576"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "3b5adee7e01a9917517545616dabfa5eb172e9259cf06a512a3984b5ae8bf8bf",
+      "decoded_sha256": "57460d982eaf02070d67ddcd1a97dc4f712911a5cff22a383b63b2fc474ecf3d",
+      "id_order_sha256": "66e8820217edbb0e1989e44313063d62a66459b6ba8ca938997b2e5aac463954"
+    },
+    {
+      "file": "held-05.jsonl.gz",
+      "worlds": [
+        "g3unseen-f1f56b9f379f668b",
+        "g3unseen-565d73ec7084bdee",
+        "g3unseen-318bd0b0c2464a59",
+        "g3unseen-0bdd3e4d1c236e2c",
+        "g3unseen-2060b97202584b1f",
+        "g3unseen-74185cb76d115494",
+        "g3unseen-b8a21ca6990baec1",
+        "g3unseen-f702763e56cec374",
+        "g3unseen-e46d6d18be284939",
+        "g3unseen-9cd0d103ccfdcf25"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "1fed680926a70afa24a2b1ce5009982af7ae49aa3a8df1e298d3f4d96b21fb79",
+      "decoded_sha256": "febda5c7e5456705faceda2d202a26f9f99b8aae231b637f65939eb735fcd628",
+      "id_order_sha256": "49afd05e1a84fe740308041aab16ae6404bdfd6337e3284070c2b270e0874609"
+    },
+    {
+      "file": "held-06.jsonl.gz",
+      "worlds": [
+        "g3unseen-599a96c2968fd565",
+        "g3unseen-d486459b865e2ac2",
+        "g3unseen-3c86b1957c5e6a58",
+        "g3unseen-8627e97d873783de",
+        "g3unseen-db26ccad25540abb",
+        "g3unseen-6e39e512c8d9a8e4",
+        "g3unseen-2f93ba2a9b3520c9",
+        "g3unseen-ebcfbf758c147e5b",
+        "g3unseen-2239c74485188efa",
+        "g3unseen-6731966fd0b4326c"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "5039dea198f0ea5d91738820b0e951ea565b425af67997b3d073d90d1b4dcfa7",
+      "decoded_sha256": "57dd1d356424bd88ca413db017bb111f7ca9d2dc37e95423558c3031b4b35cc5",
+      "id_order_sha256": "d34acef1358957149ca4f2b6d0c8b67f1fc85a13634ddc218f80b28e9d4589af"
+    },
+    {
+      "file": "held-07.jsonl.gz",
+      "worlds": [
+        "g3unseen-65a840a3d0a15730",
+        "g3unseen-8e644d48d369fe5f",
+        "g3unseen-416b0818298a1c51",
+        "g3unseen-3f548abb08cd8a6e",
+        "g3unseen-31513eb3d6780b5f",
+        "g3unseen-2c828a5e7ea00a0f",
+        "g3unseen-e557fe34b4bac530",
+        "g3unseen-7d79163449fcc097",
+        "g3unseen-044bce637952933a",
+        "g3unseen-84de2725c348501f"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "808b04a3ddabddbcb4cf4c430319c73c21497333ecb0d97ce657ef068d5f1f79",
+      "decoded_sha256": "ba9450cb1e7369f74079f79411688924bff1c26525e13e48639d087b81ac41bf",
+      "id_order_sha256": "3c5384d9332b6d468202e61ab129cdaf3597e16c7fc001d4a46a0f7874decbf0"
+    },
+    {
+      "file": "held-08.jsonl.gz",
+      "worlds": [
+        "g3unseen-5cec43261586c5c4",
+        "g3unseen-077f436c080e0bee",
+        "g3unseen-d4fff1a5ad13a09e",
+        "g3unseen-41a6634bcae6ca7d",
+        "g3unseen-b34105c94250fa69",
+        "g3unseen-f53b8b42ef60f8d5",
+        "g3unseen-c2c4a8c855b8b6b0",
+        "g3unseen-c9ff7cbb93b08877",
+        "g3unseen-e2ee81b706ab870b",
+        "g3unseen-542f358f64f49a82"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "328a0df944ea7792022a2532ef75d526c45615e29805abb44e7d7b69161dfd80",
+      "decoded_sha256": "564789739906a881e5a81a3c914835ebcc4c98e3f85d10ba059d54514d268f82",
+      "id_order_sha256": "86402682d118ed0cfe2c60b2b1d1b1be4776ebc9c825d34285f7e46f9e39f846"
+    },
+    {
+      "file": "held-09.jsonl.gz",
+      "worlds": [
+        "g3unseen-3a8b77b35fe40066",
+        "g3unseen-6e3a7c0abf37e70d",
+        "g3unseen-11d0d4673dde760b",
+        "g3unseen-9f948cf928aae091",
+        "g3unseen-09b8349ba1009995",
+        "g3unseen-8ebada0873a9120c",
+        "g3unseen-9c932e07ab0dce9d",
+        "g3unseen-a8ff9f825a786d3d",
+        "g3unseen-caf9e06c0e8a3afd",
+        "g3unseen-c94a4da5a23d5c0c"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "121e860a30264b73a8e2113de26d7d0d6cefdbeff095504e74bc59405c08fd60",
+      "decoded_sha256": "b7c379ac196e1ad562e8a9aafc755406be8b355873c1d296d0eaa0fb86f2e317",
+      "id_order_sha256": "c9baa531f4163f7fe3087ede84c3d017f57a78ce6c164209f1fb0fd94b4cd86f"
+    },
+    {
+      "file": "held-10.jsonl.gz",
+      "worlds": [
+        "g3unseen-c6c5a90927236b80",
+        "g3unseen-2bf32bd9f04b3ea4",
+        "g3unseen-28891e146edc1276",
+        "g3unseen-726685481f4c0e74",
+        "g3unseen-635591e45d3b2ae7",
+        "g3unseen-43a5a9e3c8a9205f",
+        "g3unseen-305919c48c8521ce",
+        "g3unseen-3bd12adef8eff290",
+        "g3unseen-a51e639a09259ef9",
+        "g3unseen-f4903357933514f4"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "7347b65611566b6126ab51785ebb3d41973dc1a8bd40d6cea2a992d19246099c",
+      "decoded_sha256": "f96c3a01d9939eb248f955ad90f2ffb0fc95d67bf4e9a5228efd82780bb064d3",
+      "id_order_sha256": "a4f48631e7911b780154c0a5cabdac1601801160ba90a5bb2ad2f2492b57b2d8"
+    },
+    {
+      "file": "held-11.jsonl.gz",
+      "worlds": [
+        "g3unseen-020590fef7a2b5c0",
+        "g3unseen-5e0fdc220deeaef4",
+        "g3unseen-4c6041adedb7526f",
+        "g3unseen-699d1f3769da0436",
+        "g3unseen-d64f725be2e54dca",
+        "g3unseen-66daf2b268881832",
+        "g3unseen-9e995476d4ff80eb",
+        "g3unseen-65d84c76f4e07990",
+        "g3unseen-4fc032cb1e2fddfd",
+        "g3unseen-ff69a1472d764716"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "e46f40731de1add732fa6b8c8917c88ed43001fc3ef2f9cc3c68075787bd8498",
+      "decoded_sha256": "08be8c13fd7fb6bfd67a77a04b35f4f3a07abb9caa4d7128786944af15f2ce23",
+      "id_order_sha256": "96d7a671cad1a991ec9909e38a5c5479af1062c6d9a73383ab59ad8f8f560823"
+    },
+    {
+      "file": "held-12.jsonl.gz",
+      "worlds": [
+        "g3unseen-e4cdc0e44104f941",
+        "g3unseen-537ab52fc29f79f7",
+        "g3unseen-16b5135bd7aed424",
+        "g3unseen-b91023ba1c8a7936",
+        "g3unseen-bd21199b895de71b",
+        "g3unseen-e14780b36e532f26",
+        "g3unseen-cf5b8e794ec71d11",
+        "g3unseen-902c361f8f9099c0",
+        "g3unseen-028157aab1ccda43",
+        "g3unseen-64ccaabc4c0f700f"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "97e7657d4f3fd16df332fd1ca68fb5d42c8132c9507e92901a46e02c882c0c93",
+      "decoded_sha256": "2a469030cd50055b1c5e1a5887f2602240314e842545df50c832c51b5c79c66c",
+      "id_order_sha256": "d9085aa8fde96d049f631a2c9fd95e0f6c1250a14a94abaa77b60c7c1f514180"
+    },
+    {
+      "file": "held-13.jsonl.gz",
+      "worlds": [
+        "g3unseen-4a6714bf5338ebb9",
+        "g3unseen-0163731f058c2e61",
+        "g3unseen-d36e433f6705f837",
+        "g3unseen-e36d3191af100241",
+        "g3unseen-7ff01630903dcb4d",
+        "g3unseen-dd04bad6e689b1e5",
+        "g3unseen-23f2229222532de2",
+        "g3unseen-e4c76e44263ccbdf",
+        "g3unseen-b7ff9c53df1e5f43",
+        "g3unseen-639a3355a391a532"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "612b46bfa66d496ff022dc0958dc9d5111b26d6aabbe2d203c190602a332db50",
+      "decoded_sha256": "74b7f2348052ea538e866879ea412c20f1ade4792cc2ad717f131b9715ac0e66",
+      "id_order_sha256": "a2529f5465ec0167571a3f3373c3d93d87033e0d0fa46a5962431c65e8df8128"
+    },
+    {
+      "file": "held-14.jsonl.gz",
+      "worlds": [
+        "g3unseen-dd223e3f6d2d1a07",
+        "g3unseen-ad6df8504f6e7120",
+        "g3unseen-ec36ba398f5d61db",
+        "g3unseen-123cc4148b5b639a",
+        "g3unseen-0e980bf2c5b581fb",
+        "g3unseen-91d2f0563a2b7fa3",
+        "g3unseen-879743ebb8305dcf",
+        "g3unseen-13906fd756c1e5e1",
+        "g3unseen-c065714867c866d6",
+        "g3unseen-4edeab25e2f4b87f"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "4dee1fa13a55af8cac2b1d82b1a878a56f6add93eb16eeea93684a29d7c7d5a8",
+      "decoded_sha256": "4f213ff494328f985c2350f317134fe09fb8bb062f7d45cfb7b6fe9211c8d440",
+      "id_order_sha256": "4e26630255ef83afbdf400ec81f0f982df2c13dffcb9e16839ea9bd930fdf3d0"
+    },
+    {
+      "file": "held-15.jsonl.gz",
+      "worlds": [
+        "g3unseen-b4cf3ad654fffc39",
+        "g3unseen-675faf7069097889",
+        "g3unseen-58c5a824ef9dc6ff",
+        "g3unseen-5c81a042c63c9040",
+        "g3unseen-7c5e374225ab9ab7",
+        "g3unseen-9f22148feb86481e",
+        "g3unseen-9a2d91f537b5e766",
+        "g3unseen-95473cb8b0df98f0",
+        "g3unseen-792fd247773756e0",
+        "g3unseen-033bad206068d0d2"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "8417b132ec6a798fe1d373a1fa92da661ef331f3dc22717c3de239a925977362",
+      "decoded_sha256": "e3fb332b536b571d7099fe092d7cad11262d1e76b37a4d7188c868010f3583d0",
+      "id_order_sha256": "8db2b428269c843ef04ad72c96a7e98aa1916b4063f20427f2214af26fc36f58"
+    },
+    {
+      "file": "held-16.jsonl.gz",
+      "worlds": [
+        "g3unseen-c5e636a29096105c",
+        "g3unseen-3b6f57038a840c07",
+        "g3unseen-0ed209175e17c98d",
+        "g3unseen-2716a50b1329cd79",
+        "g3unseen-86f3a71b4ef1254c",
+        "g3unseen-204409c2af4fb284",
+        "g3unseen-bf006d3dd3865998",
+        "g3unseen-7f05b93447784768",
+        "g3unseen-8b7de03dd6c83d8c",
+        "g3unseen-286d84a1cd67b300"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "72b6debcee76c46426a4efb4250241295b43ce26b2b35fdabae5c907e821d7ae",
+      "decoded_sha256": "3d8c45791b087654358d616cdae79ae3db56039adeb51a351612eeadbac23e35",
+      "id_order_sha256": "26707d0294d76387b954190254d729f5c1fa73ddf09379851d3fb5aaa87f70a0"
+    },
+    {
+      "file": "held-17.jsonl.gz",
+      "worlds": [
+        "g3unseen-9282b2e3e541dc2d",
+        "g3unseen-7a4961d9715e09c4",
+        "g3unseen-a8065b92a98072f3",
+        "g3unseen-740b599b59111f99",
+        "g3unseen-c192fbc5f2a41add",
+        "g3unseen-e527dbdb88940685",
+        "g3unseen-24a638aa3aa9d76b",
+        "g3unseen-d7584b6af54ef1ef",
+        "g3unseen-9167b3d6964e5603",
+        "g3unseen-a429a40a0b018397"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "f720e620a34e3d9eaa69aaedaa5574d8c0d9d5dbdcdb8d4c2133ef804fc28626",
+      "decoded_sha256": "536a95b73e4a5404673339834b454302d70f1584966400bba0fc14874dbd4f44",
+      "id_order_sha256": "bd26cb09f544863fc69953c95713abce97113f374865375b36875aa8203add9d"
+    },
+    {
+      "file": "held-18.jsonl.gz",
+      "worlds": [
+        "g3unseen-a860eede5b01d3a2",
+        "g3unseen-c47bce254feb1976",
+        "g3unseen-7d778a5b02a0af19",
+        "g3unseen-a91920d3e71b0d94",
+        "g3unseen-4a18631e6b5c7a3d",
+        "g3unseen-1e7886ef9bcf646d",
+        "g3unseen-a2a1e3db060c4291",
+        "g3unseen-d9cd8f28ece453b8",
+        "g3unseen-749da55be59ae18a",
+        "g3unseen-c66800ccae8d05bf"
+      ],
+      "rows": 240,
+      "cap_total": 15360,
+      "sha256": "ecee5f7b4d8534b3931a7569b2ff2163d0d2534f5fa8472b4114e540e10010fc",
+      "decoded_sha256": "c3b5f5ee38028eb52c5b2510f064006dbdbb1a9b6bf2f02b6d528b9df740aab8",
+      "id_order_sha256": "ceda6ad08b8270b33f489d337ef934a2874c7097f643c1027bd5190f1aadc462"
+    },
+    {
+      "file": "held-19.jsonl.gz",
+      "worlds": [
+        "g3unseen-bdadfd8eb859dce0",
+        "g3unseen-0ab61055b3cdc72e"
+      ],
+      "rows": 48,
+      "cap_total": 3072,
+      "sha256": "8e409f7a330ca517b3fe12a98997ed152eded5bbb0da12634ba1c0e7511479b4",
+      "decoded_sha256": "37152d298c88b1e3fc5db78d7f3b836de385b8c585ad0f3528c4c8b029c947e4",
+      "id_order_sha256": "17fc0b3dbcaafbce5297a35eb766b950818d20df0107fb93150cc5da6b2a97f8"
+    }
+  ]
+}
