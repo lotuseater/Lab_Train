@@ -1,0 +1,10 @@
+{
+  "split": "train",
+  "seed": 2026123104,
+  "license": "CC0-1.0",
+  "worlds": 256,
+  "rows": 6144,
+  "file": "train.jsonl.gz",
+  "sha256": "d4f224d4b4c0308a4a046572215eda2e6a098f288259b0e7d878423b49b3658c",
+  "purpose": "matched chain-sensitive candidate, actual Native tokenizer/registration pending"
+}
