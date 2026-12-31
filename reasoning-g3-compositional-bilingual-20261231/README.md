@@ -22,7 +22,7 @@ The exact real C++23 Lab formal engine (source revision 180856b138659c1bb39a40d6
 ```sh
 LAB=/path/to/pinned/probabilistic-learning-lab
 g++ -std=c++23 -O2 -Wall -Wextra -I"$LAB/tools/lab-nn/include" verify_native.cpp "$LAB/tools/lab-nn/src/reasoning/formal_engine.cpp" -o verify_native
-python3 -c 'import json; [print(r["formal"], r["answer"], r["prompt"].replace("\\n"," "),sep="\\t") for l in open("train.jsonl") for r in [json.loads(l)]]' | ./verify_native
+python3 -c 'import json; [print(r["formal"], r["answer"], r["prompt"].replace("\n"," "),sep="\t") for l in open("train.jsonl") for r in [json.loads(l)]]' | ./verify_native
 ```
 
 The exact pinned engine passed all 6,144 parse, ground, and solve checks. This is native formal-engine logic qualification, not B2/Stage C loader/tokenizer qualification or model training. Original CC0-1.0 synthetic material.
