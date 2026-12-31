@@ -1,0 +1,25 @@
+{
+  "distinct_focus_per_world_both_languages": 16,
+  "matched_per_language": {
+    "en": {
+      "question_roles": 4096,
+      "questions": 2048,
+      "r_fact": 4096,
+      "r_if": 3072,
+      "r_ifnot": 3072,
+      "statement_roles": 20480
+    },
+    "uk": {
+      "question_roles": 4096,
+      "questions": 2048,
+      "r_fact": 4096,
+      "r_if": 3072,
+      "r_ifnot": 3072,
+      "statement_roles": 20480
+    }
+  },
+  "pairs": 4096,
+  "repetitions_per_distinct_focus": 2,
+  "rows_per_language_sign_and_ordinary_form": 256,
+  "worlds": 128
+}
