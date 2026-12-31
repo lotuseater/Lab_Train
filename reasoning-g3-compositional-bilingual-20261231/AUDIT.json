@@ -1,0 +1,51 @@
+{
+  "answer_per_language_class": 1024,
+  "gzip_sha256": "9d7683e68c6e68b6be18a0695cd89186141b93a2d811d7754e46cd8fdeec2744",
+  "independent_boolean_model_oracle": "all 768 distinct formal world/query pairs, all 6144 renderings independently parsed and checked",
+  "max_prompt_utf8_bytes": 1929,
+  "proof_depths": {
+    "3": 1248,
+    "4": 1224,
+    "5": 1224,
+    "6": 1224,
+    "7": 1224
+  },
+  "raw_sha256": "fbbba92919c2ba4c6c7e6b37c132242cd9ceed660a51cf25834863a01cfc089d",
+  "rows": 6144,
+  "semantic_world_queries": 768,
+  "statement_lengths": {
+    "15": 1248,
+    "16": 1224,
+    "17": 1224,
+    "18": 1224,
+    "19": 1224
+  },
+  "statements": 104400,
+  "template_counts": {
+    "en/r_fact/0": 4608,
+    "en/r_fact/1": 4608,
+    "en/r_fact/2": 4608,
+    "en/r_fact/3": 4608,
+    "en/r_if/4": 7290,
+    "en/r_if/5": 7290,
+    "en/r_if/6": 7290,
+    "en/r_if/7": 7290,
+    "en/r_ifnot/10": 1152,
+    "en/r_ifnot/11": 1152,
+    "en/r_ifnot/8": 1152,
+    "en/r_ifnot/9": 1152,
+    "uk/r_fact/0": 4608,
+    "uk/r_fact/1": 4608,
+    "uk/r_fact/2": 4608,
+    "uk/r_fact/3": 4608,
+    "uk/r_if/4": 7290,
+    "uk/r_if/5": 7290,
+    "uk/r_if/6": 7290,
+    "uk/r_if/7": 7290,
+    "uk/r_ifnot/10": 1152,
+    "uk/r_ifnot/11": 1152,
+    "uk/r_ifnot/8": 1152,
+    "uk/r_ifnot/9": 1152
+  },
+  "worlds": 256
+}
