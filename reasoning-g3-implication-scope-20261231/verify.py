@@ -83,6 +83,11 @@ def models(facts, rules, who, goal):
 
 
 def main():
+    assignments = tuple(product((False, True), repeat=2))
+    negative = {(a, b) for a, b in assignments if not a or not b}
+    positive = {(a, b) for a, b in assignments if not a or b}
+    assert {(b, a) for a, b in negative} == negative
+    assert {(b, a) for a, b in positive} != positive
     data = HOME / "data"
     pin = json.loads((data / "MANIFEST.json").read_bytes())
     path = data / pin["file"]
