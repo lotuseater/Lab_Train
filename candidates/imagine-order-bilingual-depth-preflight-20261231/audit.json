@@ -1,0 +1,14 @@
+{
+  "rows": 288,
+  "worlds": 24,
+  "groups": 12,
+  "rows_per_language_axis_label": 24,
+  "premise_layout_checks": 23328,
+  "unknown_with_other_axis_entailment": 96,
+  "unknown_rows": 96,
+  "max_prompt_bytes": 1479,
+  "files": {
+    "pilot-a.jsonl": "e5cd34e4b0026fbdd544fc0b861f0c98e64c3065f41585296ad78b53c1b11922",
+    "pilot-b.jsonl": "725c9ac47840fe2ae8cbd69b583a0a68746493633dddb59bee3b7e789584043c"
+  }
+}
