@@ -1,0 +1,10 @@
+{
+  "split": "train",
+  "seed": 2026123103,
+  "license": "CC0-1.0",
+  "worlds": 256,
+  "rows": 6144,
+  "file": "train.jsonl.gz",
+  "sha256": "9d7683e68c6e68b6be18a0695cd89186141b93a2d811d7754e46cd8fdeec2744",
+  "purpose": "candidate compositional bilingual rule and question wording for G3/general-language joint training; native bank registration pending"
+}
