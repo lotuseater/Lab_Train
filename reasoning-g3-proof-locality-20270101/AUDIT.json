@@ -1,0 +1,77 @@
+{
+  "new": {
+    "balanced_answer_language": 1024,
+    "boolean_consistency": "all 768 distinct cases with satisfiability witnesses",
+    "change_counts_all_rendered_pairs": {
+      "2": 4096,
+      "3": 2048
+    },
+    "first_joint_signed_1WL_distinction_worlds": {
+      "3": 160,
+      "4": 96
+    },
+    "max_prompt_utf8_bytes": 2701,
+    "prompt_grounding": "all rows independently reparsed exact offsets",
+    "proof_depths": {
+      "5": 3840,
+      "6": 1536,
+      "7": 768
+    },
+    "rendered_triples": 2048,
+    "rows": 6144,
+    "same_named_degrees_worlds": 256,
+    "semantic_cases": 768,
+    "signature_5fold_world_held_correct": 256,
+    "signature_classes": 6,
+    "signature_equal_rendered_triples": 2048,
+    "signature_retrospective_correct": 256,
+    "signature_semantic_total": 768,
+    "statement_lengths": {
+      "21": 3840,
+      "24": 1536,
+      "27": 768
+    },
+    "total_statements": 138240,
+    "worlds": 256
+  },
+  "old": {
+    "balanced_answer_language": 1024,
+    "boolean_consistency": "all 768 distinct cases with satisfiability witnesses",
+    "change_counts_all_rendered_pairs": {
+      "1": 3072,
+      "2": 2048,
+      "3": 1024
+    },
+    "first_joint_signed_1WL_distinction_worlds": {
+      "1": 128,
+      "3": 128
+    },
+    "max_prompt_utf8_bytes": 2132,
+    "prompt_grounding": "all rows independently reparsed exact offsets",
+    "proof_depths": {
+      "5": 3840,
+      "6": 1536,
+      "7": 768
+    },
+    "rendered_triples": 2048,
+    "rows": 6144,
+    "same_named_degrees_worlds": 128,
+    "semantic_cases": 768,
+    "signature_5fold_world_held_correct": 384,
+    "signature_classes": 16,
+    "signature_equal_rendered_triples": 1024,
+    "signature_retrospective_correct": 384,
+    "signature_semantic_total": 768,
+    "statement_lengths": {
+      "17": 768,
+      "18": 768,
+      "20": 768,
+      "21": 3840
+    },
+    "total_statements": 122880,
+    "worlds": 256
+  },
+  "overlap_names": 0,
+  "overlap_prompts": 0,
+  "warning": "local signatures and 1-WL, not universal lower bound or trained model accuracy"
+}

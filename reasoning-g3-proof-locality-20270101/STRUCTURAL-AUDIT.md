@@ -1,0 +1,3 @@
+# Actual structural audit
+
+The exact #423 serialized corpus and the newly generated #425 candidate were both audited in CPU. The earlier abstract enumeration is superseded by the actual result in `AUDIT.json`: a local prompt-derived incidence feature yields 384/768 on world-held folds for #423 and 256/768 for #425. The two data sets have 6,144 renderings each, 256 worlds, no name or exact prompt overlap. Named signed directed degrees match across all 256 new triples vs 128 previously. The first distinguishing joint signed 1-WL radius shifts from 1/3 to 3/4 (not a universal complexity lower bound). No model-quality measurement. The new 21–27 statements require actual Native tokenizer cap and full-world registration before use.

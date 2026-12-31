@@ -1,4 +1,6 @@
-# Matched bilingual proof edits (train-only candidate)
+# Matched bilingual proof edits (historical train-only candidate)
+
+**Superseded for answer CE by #425:** actual CPU comparison found a stronger prompt-derived local incidence signature scores 384/768 (50%) across independent world folds. Preserve this immutable corpus for provenance and wording-only use; prefer the symmetric replacement in `reasoning-g3-proof-locality-20270101` after its Native token/registration check. Do not change active training or held panels.
 
 The earlier #422's labels were valid, but its data generator let a reader answer from the queried person's shared fact and the last rule's sign without traversing the proof. Keep that bank for wording supervision only. This fresh candidate is designed to remove that exact shortcut.
 

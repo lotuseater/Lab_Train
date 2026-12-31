@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "purpose": "CPU-qualified graph-locality replacement for #423 candidate; Native tokenizer/registration required before use; never a held set",
+  "raw_sha256": "ad5e281cc3cee5adb97ebb51ce2c4aef329249a88d4eec3b957d3586d00690e1",
+  "rows": 6144,
+  "seed": 202701010425,
+  "shards": [
+    {
+      "bytes": 462813,
+      "file": "train-00.jsonl.gz",
+      "first_world": "localityproof-425000",
+      "git_blob": "dbb98f5981d37697bc4db1c032c5c3d7090e3a24",
+      "last_world": "localityproof-425063",
+      "raw_sha256": "fbd8ff07870c5128b703352b0104968547242af586f44b7cd9af33da61066b36",
+      "rows": 1536,
+      "sha256": "d839e3c616e6a6a9faad726e8afad88b4b0912fb46450749d6cd23e87ba62170",
+      "worlds": 64
+    },
+    {
+      "bytes": 461691,
+      "file": "train-01.jsonl.gz",
+      "first_world": "localityproof-425064",
+      "git_blob": "3885145e7612fda074513f8ad1a85b90a4a2a7e0",
+      "last_world": "localityproof-425127",
+      "raw_sha256": "64f0917be36402678a2cebcd29ae5a4a9c65cb840ca247bd03ac074c296745fb",
+      "rows": 1536,
+      "sha256": "643788d1db638c163593ce0173cd77a59c8d18a1d4044522efd49dedcd3fd2e6",
+      "worlds": 64
+    },
+    {
+      "bytes": 223977,
+      "file": "train-02.jsonl.gz",
+      "first_world": "localityproof-425128",
+      "git_blob": "288a014f8592a435b15888700f5130eef9acc7ff",
+      "last_world": "localityproof-425191",
+      "raw_sha256": "32895b07ba3b800d25515cc58cb8e1d1919b07904bc54c7ea17ba66fe6a81638",
+      "rows": 1536,
+      "sha256": "cdc2171f9fc44a2b4c301ac1771408b0da424cb42aafd3fcba788afea922d63f",
+      "worlds": 64
+    },
+    {
+      "bytes": 223875,
+      "file": "train-03.jsonl.gz",
+      "first_world": "localityproof-425192",
+      "git_blob": "20a6408b71c59bc62ad1798b7d84035c1dc2fee1",
+      "last_world": "localityproof-425255",
+      "raw_sha256": "c463b099acbd362fb55052f6d5dff0e6f75f685490daad83bcc19d40673a1c5f",
+      "rows": 1536,
+      "sha256": "e7a45a6f8006f7c476e590bbfabea0ac612b13b46923d98e9e5be59336983ee2",
+      "worlds": 64
+    }
+  ],
+  "split": "train",
+  "worlds": 256
+}
