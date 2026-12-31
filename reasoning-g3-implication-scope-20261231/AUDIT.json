@@ -1,0 +1,11 @@
+{
+  "crossed_cells": 64,
+  "final_labels_per_language": {
+    "false": 512,
+    "true": 512,
+    "unknown": 1024
+  },
+  "per_cell": 64,
+  "rows": 4096,
+  "worlds": 128
+}
