@@ -1,0 +1,32 @@
+name: Verify semantic photo training targets
+on:
+  pull_request:
+    branches: [main]
+    paths: [".github/workflows/vision-photo-train-targets-0101.yml"]
+permissions:
+  contents: read
+jobs:
+  train-adapter:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-outlines-20270101
+            candidates/real-photo-referents-v2/data/train
+            candidates/real-photo-referents-v2/data/sources.jsonl
+            candidates/real-photo-semantic-referents-v1/data/train
+      - name: Prepare train-only targets and verify exact reconstruction
+        run: |
+          python3 -m pip install Pillow==13.0.0
+          python3 -B candidates/real-photo-outlines-20270101/export-semantic-train.py --out "$RUNNER_TEMP/semantic-train"
+          python3 -B candidates/real-photo-outlines-20270101/export-semantic-train.py --out "$RUNNER_TEMP/semantic-repeat"
+          cmp "$RUNNER_TEMP/semantic-train/train.jsonl" "$RUNNER_TEMP/semantic-repeat/train.jsonl"
+          cmp "$RUNNER_TEMP/semantic-train/audit.json" "$RUNNER_TEMP/semantic-repeat/audit.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: semantic-train-target-verification
+          path: ${{ runner.temp }}/semantic-train/
