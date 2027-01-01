@@ -34,7 +34,7 @@ jobs:
           from huggingface_hub import HfApi, hf_hub_download
           repo = os.environ["HF_REPO"]
           info = HfApi().model_info(repo, files_metadata=True)
-          model = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower() == "qwen3.5-9b-q4_k_m.gguf"]
+          model = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower() == "qwen3.5-2b-q4_k_m.gguf"]
           projectors = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower().startswith("mmproj") and x.rfilename.endswith(".gguf")]
           projector = [x for x in projectors if pathlib.PurePosixPath(x.rfilename).name.lower() == "mmproj-f16.gguf"]
           if not projector and len(projectors) == 1:
