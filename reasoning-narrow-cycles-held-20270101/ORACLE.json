@@ -1,0 +1,39 @@
+{
+  "bilingual_prompts": 2048,
+  "cyclic_rows": 512,
+  "formal_rows": 1024,
+  "labels": {
+    "false": 192,
+    "true": 192,
+    "unknown": 640
+  },
+  "labels_by_evidence": {
+    "branch/false": 128,
+    "branch/true": 128,
+    "detached/unknown": 256,
+    "off_person/unknown": 256,
+    "seeded/false": 64,
+    "seeded/true": 64,
+    "seeded/unknown": 128
+  },
+  "max_implication_indegree": 2,
+  "max_implication_outdegree": 2,
+  "oracle": "exhaustive truth-table filtering over complete Boolean valuations",
+  "query_on_cycle_labels": {
+    "false": 128,
+    "true": 64,
+    "unknown": 256
+  },
+  "ring_to_cut_answer_flips": {
+    "branch": 0,
+    "detached": 0,
+    "off_person": 0,
+    "seeded": 128
+  },
+  "worlds_by_cycle_length": {
+    "2": 16,
+    "3": 16,
+    "4": 16,
+    "5": 16
+  }
+}
