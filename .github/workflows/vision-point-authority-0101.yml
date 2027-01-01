@@ -1,0 +1,31 @@
+name: Verify point-authoritative photo dataset
+on:
+  pull_request:
+    paths:
+      - 'candidates/real-photo-point-authority-v1/**'
+      - '.github/workflows/vision-point-authority-0101.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-point-authority-cpu-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          sparse-checkout: |
+            candidates/real-photo-point-authority-v1
+            candidates/real-photo-referents-v1/data
+            candidates/real-photo-referents-v2/data
+      - run: python3 -m pip install Pillow==13.0.0
+      - name: Replay and validate all positive pairs and background rows
+        run: |
+          python3 candidates/real-photo-point-authority-v1/pack.py --out "$RUNNER_TEMP/point"
+          python3 candidates/real-photo-point-authority-v1/pack.py --out "$RUNNER_TEMP/replay"
+          diff -r "$RUNNER_TEMP/point" "$RUNNER_TEMP/replay"
+          python3 candidates/real-photo-point-authority-v1/verify.py "$RUNNER_TEMP/point"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: point-authority-v1
+          path: ${{ runner.temp }}/point
