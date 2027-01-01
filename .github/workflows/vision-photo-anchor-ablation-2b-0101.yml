@@ -34,7 +34,7 @@ jobs:
           from huggingface_hub import HfApi, hf_hub_download
           repo = os.environ["HF_REPO"]
           info = HfApi().model_info(repo, files_metadata=True)
-          model = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower() == "qwen3.5-2b-q4_k_m.gguf"]
+          model = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower() == "qwen3.5-9b-q4_k_m.gguf"]
           projectors = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower().startswith("mmproj") and x.rfilename.endswith(".gguf")]
           projector = [x for x in projectors if pathlib.PurePosixPath(x.rfilename).name.lower() == "mmproj-f16.gguf"]
           if not projector and len(projectors) == 1:
@@ -73,10 +73,11 @@ jobs:
             sleep 2
           done
           curl -fsS http://127.0.0.1:18091/health
-          for spec in "input.jsonl:fd647940dbae6d3cf92b705885658c0f9296dbb3" "key.jsonl:5e243edfd605a32d18bfcee5f13d8975b19fa53f" "anchor-interventions.jsonl:3ebf336cefc56fac3093957435c16248e91ddc66" "same-photo-pairs.jsonl:9c0dd19906d8642bfa60965fd4f6bed93ded5851"; do
+          for spec in "input.jsonl:fd647940dbae6d3cf99b705885658c0f9296dbb3" "key.jsonl:5e243edfd605a32d18bfcee5f13d8975b19fa53f" "anchor-interventions.jsonl:3ebf336cefc56fac3093957435c16248e91ddc66" "same-photo-pairs.jsonl:9c0dd19906d8649bfa60965fd4f6bed93ded5851"; do
             name=${spec%%:*}
             hash=${spec#*:}
-            test "$(git hash-object "../real-photo-semantic-referents-v1/data/held/$name")" = "$hash"
+            observed=$(git hash-object "../real-photo-semantic-referents-v1/data/held/$name")
+            if [[ "$observed" != "$hash" ]]; then printf "%s: got %s expected %s\n" "$name" "$observed" "$hash"; exit 1; fi
           done
           python3 anchor455-smoke.py --port 18091 --model "$MODEL_LABEL" --revision "$revision" --output "$RUNNER_TEMP/outline2-anchor-ablation.jsonl"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
