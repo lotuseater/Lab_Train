@@ -1,0 +1,21 @@
+name: Validate native photo mask restoration
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/vision-native-mask-join-0101.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-native-mask-join-cv-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-point-authority-v2
+            candidates/photo-gate-risk-calibration-v1
+      - run: python3 -m pip install Pillow==13.0.0 scipy==1.16.3
+      - run: python3 candidates/real-photo-point-authority-v2/test-native-mask-join.py
