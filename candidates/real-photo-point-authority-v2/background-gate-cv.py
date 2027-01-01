@@ -31,8 +31,9 @@ def local_evidence(features, mask_logits):
     ), dim=1)
 
 
-def by_fold(context, target, groups, seed):
+def by_fold(context, target, groups, seed, external=None):
     scores = torch.empty_like(target)
+    external_scores = []
     for fold in range(5):
         test = groups == fold
         fit = ~test
@@ -55,7 +56,9 @@ def by_fold(context, target, groups, seed):
             opt.step()
         with torch.no_grad():
             scores[test] = gate(z[test]).flatten()
-    return scores
+            if external is not None:
+                external_scores.append(gate((external - center) / scale).flatten())
+    return scores if external is None else (scores, torch.stack(external_scores))
 
 
 def main(folder, encoder):
