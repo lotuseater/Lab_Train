@@ -1,0 +1,67 @@
+{
+  "arms": {
+    "base": {
+      "answer_tokens": {
+        "en/false": 263,
+        "en/true": 286,
+        "en/unknown": 91,
+        "uk/false": 192,
+        "uk/true": 192
+      },
+      "prompt_tokens": {
+        "en": 39352,
+        "uk": 21352
+      },
+      "rows": 1024,
+      "sha256": "a3f8a10461cc666f20ae9dcd8e9cef19bcd7c50cbdd2c5a6ef9b95ba080d5a06"
+    },
+    "both": {
+      "answer_tokens": {
+        "en/false": 215,
+        "en/true": 238,
+        "en/unknown": 187,
+        "uk/false": 144,
+        "uk/true": 144,
+        "uk/unknown": 96
+      },
+      "prompt_tokens": {
+        "en": 39337,
+        "uk": 21339
+      },
+      "rows": 1024,
+      "sha256": "1d943753a602c7df9839eb650bd192b247f0802e78e08018f0ad099d99f14fb9"
+    },
+    "en": {
+      "answer_tokens": {
+        "en/false": 167,
+        "en/true": 190,
+        "en/unknown": 283,
+        "uk/false": 192,
+        "uk/true": 192
+      },
+      "prompt_tokens": {
+        "en": 39324,
+        "uk": 21352
+      },
+      "rows": 1024,
+      "sha256": "c5a2f21dd770addc33dcf9e625e6ec8b0a0f204ce16b3aa140bc80ca749bb340"
+    },
+    "repeat": {
+      "answer_tokens": {
+        "en/false": 167,
+        "en/true": 190,
+        "en/unknown": 283,
+        "uk/false": 192,
+        "uk/true": 192
+      },
+      "prompt_tokens": {
+        "en": 47284,
+        "uk": 21352
+      },
+      "rows": 1024,
+      "sha256": "c904aa3406bc711736ca0844ed957d6a0a821b53b855bb4c9225aa838600d179"
+    }
+  },
+  "comments": "The #556 writer experiment reuses #478 worlds. This report reconstructs its train arms only; no held was read.",
+  "source_commit": "853f2d123bec61bd9ca74a05b1184288e8433498"
+}

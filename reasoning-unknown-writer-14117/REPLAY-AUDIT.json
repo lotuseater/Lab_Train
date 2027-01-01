@@ -1,0 +1,407 @@
+{
+  "canonical_logic_only": "Exact standalone signed response after whitespace and terminal punctuation; excludes explanations and unclassified responses.",
+  "cells": {
+    "en/false": {
+      "full_target_count": 4071,
+      "kept_ce_labels": 8142,
+      "registered_groups": 4071,
+      "rows": 4071,
+      "surface_answer_rows": {
+        "false": 3667,
+        "no": 404
+      },
+      "topics": 5
+    },
+    "en/other": {
+      "full_target_count": 34589,
+      "kept_ce_labels": 911059,
+      "registered_groups": 31021,
+      "rows": 36154,
+      "surface_answer_rows": {},
+      "topics": 29
+    },
+    "en/true": {
+      "full_target_count": 4081,
+      "kept_ce_labels": 8162,
+      "registered_groups": 4081,
+      "rows": 4081,
+      "surface_answer_rows": {
+        "true": 3674,
+        "yes": 407
+      },
+      "topics": 5
+    },
+    "en/unknown": {
+      "full_target_count": 4931,
+      "kept_ce_labels": 9862,
+      "registered_groups": 4931,
+      "rows": 4931,
+      "surface_answer_rows": {
+        "unknown": 4931
+      },
+      "topics": 5
+    },
+    "uk/false": {
+      "full_target_count": 3433,
+      "kept_ce_labels": 6866,
+      "registered_groups": 3433,
+      "rows": 3433,
+      "surface_answer_rows": {
+        "false": 3252,
+        "\u043d\u0456": 181
+      },
+      "topics": 5
+    },
+    "uk/other": {
+      "full_target_count": 31078,
+      "kept_ce_labels": 915102,
+      "registered_groups": 26273,
+      "rows": 31079,
+      "surface_answer_rows": {},
+      "topics": 18
+    },
+    "uk/true": {
+      "full_target_count": 3465,
+      "kept_ce_labels": 6930,
+      "registered_groups": 3465,
+      "rows": 3465,
+      "surface_answer_rows": {
+        "true": 3275,
+        "\u0442\u0430\u043a": 190
+      },
+      "topics": 5
+    },
+    "uk/unknown": {
+      "full_target_count": 4084,
+      "kept_ce_labels": 8456,
+      "registered_groups": 4084,
+      "rows": 4084,
+      "surface_answer_rows": {
+        "unknown": 3988,
+        "\u043d\u0435\u0432\u0456\u0434\u043e\u043c\u043e": 96
+      },
+      "topics": 5
+    }
+  },
+  "draw_note": "Expectations for group-uniform then member-uniform sampling (including a complete randomized group epoch in expectation), not realized future steps.",
+  "expected_kept_labels_per_16_group_draws": {
+    "en/false": 1.4749558591208995,
+    "en/other": 141.85164903244078,
+    "en/true": 1.4743186374075696,
+    "en/unknown": 1.791017828932521,
+    "uk/false": 1.2039242237179233,
+    "uk/other": 127.30236723441351,
+    "uk/true": 1.212632920466765,
+    "uk/unknown": 1.492373252618583
+  },
+  "fallback_piece_mask": "CE labels count after TextReader, answer split and text_row layout. No dated/scene/node-capacity filtering is assumed.",
+  "logic_family_cells": {
+    "logic-lt360/en/false": {
+      "full_target_count": 2087,
+      "kept_ce_labels": 4174,
+      "registered_groups": 2087,
+      "rows": 2087,
+      "surface_answer_rows": {
+        "false": 2087
+      },
+      "topics": 1
+    },
+    "logic-lt360/en/true": {
+      "full_target_count": 2105,
+      "kept_ce_labels": 4210,
+      "registered_groups": 2105,
+      "rows": 2105,
+      "surface_answer_rows": {
+        "true": 2105
+      },
+      "topics": 1
+    },
+    "logic-lt360/en/unknown": {
+      "full_target_count": 2081,
+      "kept_ce_labels": 4162,
+      "registered_groups": 2081,
+      "rows": 2081,
+      "surface_answer_rows": {
+        "unknown": 2081
+      },
+      "topics": 1
+    },
+    "logic-lt360/uk/false": {
+      "full_target_count": 1861,
+      "kept_ce_labels": 3722,
+      "registered_groups": 1861,
+      "rows": 1861,
+      "surface_answer_rows": {
+        "false": 1861
+      },
+      "topics": 1
+    },
+    "logic-lt360/uk/true": {
+      "full_target_count": 1871,
+      "kept_ce_labels": 3742,
+      "registered_groups": 1871,
+      "rows": 1871,
+      "surface_answer_rows": {
+        "true": 1871
+      },
+      "topics": 1
+    },
+    "logic-lt360/uk/unknown": {
+      "full_target_count": 1845,
+      "kept_ce_labels": 3690,
+      "registered_groups": 1845,
+      "rows": 1845,
+      "surface_answer_rows": {
+        "unknown": 1845
+      },
+      "topics": 1
+    },
+    "logic-lt374/en/false": {
+      "full_target_count": 491,
+      "kept_ce_labels": 982,
+      "registered_groups": 491,
+      "rows": 491,
+      "surface_answer_rows": {
+        "false": 491
+      },
+      "topics": 1
+    },
+    "logic-lt374/en/true": {
+      "full_target_count": 493,
+      "kept_ce_labels": 986,
+      "registered_groups": 493,
+      "rows": 493,
+      "surface_answer_rows": {
+        "true": 493
+      },
+      "topics": 1
+    },
+    "logic-lt374/en/unknown": {
+      "full_target_count": 497,
+      "kept_ce_labels": 994,
+      "registered_groups": 497,
+      "rows": 497,
+      "surface_answer_rows": {
+        "unknown": 497
+      },
+      "topics": 1
+    },
+    "logic-lt374/uk/false": {
+      "full_target_count": 438,
+      "kept_ce_labels": 876,
+      "registered_groups": 438,
+      "rows": 438,
+      "surface_answer_rows": {
+        "false": 438
+      },
+      "topics": 1
+    },
+    "logic-lt374/uk/true": {
+      "full_target_count": 438,
+      "kept_ce_labels": 876,
+      "registered_groups": 438,
+      "rows": 438,
+      "surface_answer_rows": {
+        "true": 438
+      },
+      "topics": 1
+    },
+    "logic-lt374/uk/unknown": {
+      "full_target_count": 430,
+      "kept_ce_labels": 860,
+      "registered_groups": 430,
+      "rows": 430,
+      "surface_answer_rows": {
+        "unknown": 430
+      },
+      "topics": 1
+    },
+    "logic-lt375/en/false": {
+      "full_target_count": 48,
+      "kept_ce_labels": 96,
+      "registered_groups": 48,
+      "rows": 48,
+      "surface_answer_rows": {
+        "false": 48
+      },
+      "topics": 1
+    },
+    "logic-lt375/en/true": {
+      "full_target_count": 48,
+      "kept_ce_labels": 96,
+      "registered_groups": 48,
+      "rows": 48,
+      "surface_answer_rows": {
+        "true": 48
+      },
+      "topics": 1
+    },
+    "logic-lt375/en/unknown": {
+      "full_target_count": 879,
+      "kept_ce_labels": 1758,
+      "registered_groups": 879,
+      "rows": 879,
+      "surface_answer_rows": {
+        "unknown": 879
+      },
+      "topics": 1
+    },
+    "logic-lt375/uk/false": {
+      "full_target_count": 42,
+      "kept_ce_labels": 84,
+      "registered_groups": 42,
+      "rows": 42,
+      "surface_answer_rows": {
+        "false": 42
+      },
+      "topics": 1
+    },
+    "logic-lt375/uk/true": {
+      "full_target_count": 42,
+      "kept_ce_labels": 84,
+      "registered_groups": 42,
+      "rows": 42,
+      "surface_answer_rows": {
+        "true": 42
+      },
+      "topics": 1
+    },
+    "logic-lt375/uk/unknown": {
+      "full_target_count": 781,
+      "kept_ce_labels": 1562,
+      "registered_groups": 781,
+      "rows": 781,
+      "surface_answer_rows": {
+        "unknown": 781
+      },
+      "topics": 1
+    },
+    "logic-lt377/en/false": {
+      "full_target_count": 1041,
+      "kept_ce_labels": 2082,
+      "registered_groups": 1041,
+      "rows": 1041,
+      "surface_answer_rows": {
+        "false": 1041
+      },
+      "topics": 1
+    },
+    "logic-lt377/en/true": {
+      "full_target_count": 1028,
+      "kept_ce_labels": 2056,
+      "registered_groups": 1028,
+      "rows": 1028,
+      "surface_answer_rows": {
+        "true": 1028
+      },
+      "topics": 1
+    },
+    "logic-lt377/en/unknown": {
+      "full_target_count": 1064,
+      "kept_ce_labels": 2128,
+      "registered_groups": 1064,
+      "rows": 1064,
+      "surface_answer_rows": {
+        "unknown": 1064
+      },
+      "topics": 1
+    },
+    "logic-lt377/uk/false": {
+      "full_target_count": 911,
+      "kept_ce_labels": 1822,
+      "registered_groups": 911,
+      "rows": 911,
+      "surface_answer_rows": {
+        "false": 911
+      },
+      "topics": 1
+    },
+    "logic-lt377/uk/true": {
+      "full_target_count": 924,
+      "kept_ce_labels": 1848,
+      "registered_groups": 924,
+      "rows": 924,
+      "surface_answer_rows": {
+        "true": 924
+      },
+      "topics": 1
+    },
+    "logic-lt377/uk/unknown": {
+      "full_target_count": 932,
+      "kept_ce_labels": 1864,
+      "registered_groups": 932,
+      "rows": 932,
+      "surface_answer_rows": {
+        "unknown": 932
+      },
+      "topics": 1
+    },
+    "logic/en/false": {
+      "full_target_count": 404,
+      "kept_ce_labels": 808,
+      "registered_groups": 404,
+      "rows": 404,
+      "surface_answer_rows": {
+        "no": 404
+      },
+      "topics": 1
+    },
+    "logic/en/true": {
+      "full_target_count": 407,
+      "kept_ce_labels": 814,
+      "registered_groups": 407,
+      "rows": 407,
+      "surface_answer_rows": {
+        "yes": 407
+      },
+      "topics": 1
+    },
+    "logic/en/unknown": {
+      "full_target_count": 410,
+      "kept_ce_labels": 820,
+      "registered_groups": 410,
+      "rows": 410,
+      "surface_answer_rows": {
+        "unknown": 410
+      },
+      "topics": 1
+    },
+    "logic/uk/false": {
+      "full_target_count": 181,
+      "kept_ce_labels": 362,
+      "registered_groups": 181,
+      "rows": 181,
+      "surface_answer_rows": {
+        "\u043d\u0456": 181
+      },
+      "topics": 1
+    },
+    "logic/uk/true": {
+      "full_target_count": 190,
+      "kept_ce_labels": 380,
+      "registered_groups": 190,
+      "rows": 190,
+      "surface_answer_rows": {
+        "\u0442\u0430\u043a": 190
+      },
+      "topics": 1
+    },
+    "logic/uk/unknown": {
+      "full_target_count": 96,
+      "kept_ce_labels": 480,
+      "registered_groups": 96,
+      "rows": 96,
+      "surface_answer_rows": {
+        "\u043d\u0435\u0432\u0456\u0434\u043e\u043c\u043e": 96
+      },
+      "topics": 1
+    }
+  },
+  "native_rows": 91298,
+  "pin": "c90769fb9df5341f6b6945be9f8c7e76e864b28d5a80ec990a70515cfc1b133f",
+  "registered_groups": 75327,
+  "scope": "topics21-logic-bridge; native TextReader and no-node Stage C replay layout; 384 cap, stride1, all 6 verified exclusions",
+  "skipped": {
+    "left out": 6999
+  }
+}

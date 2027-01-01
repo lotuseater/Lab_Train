@@ -1,0 +1,18 @@
+{
+  "authored_families": 16,
+  "exhaustive_boolean_truth_table_rows": 768,
+  "format": "Native B2/C full formal row",
+  "input_sha256": "6d75035ab23382691dac44ec9d7940175fda5fb00be78deedebb0d181c48c9c6",
+  "language_label_counts": {
+    "en/false": 128,
+    "en/true": 128,
+    "en/unknown": 128,
+    "uk/false": 128,
+    "uk/true": 128,
+    "uk/unknown": 128
+  },
+  "rows": 768,
+  "train_only": true,
+  "whole_world_labels_and_word_bag_checked": 128,
+  "worlds": 128
+}

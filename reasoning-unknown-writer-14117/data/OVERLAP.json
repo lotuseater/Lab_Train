@@ -1,0 +1,109 @@
+{
+  "distinct_instantiated_worlds": 128,
+  "distinct_named_formal_problems": 384,
+  "references": {
+    "#478 word train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 1024,
+      "sha256": "a3f8a10461cc666f20ae9dcd8e9cef19bcd7c50cbdd2c5a6ef9b95ba080d5a06"
+    },
+    "#532 train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 42226,
+      "sha256": "cf68ab227c5a2fd6965ab52f70afe746f69a0b4bb6d8a9955ab0cead90d9524c"
+    },
+    "#545 dev prompts": {
+      "overlap": {
+        "ids": 0,
+        "prompts": 0
+      },
+      "rows": 96,
+      "sha256": "7490f7e315ceb463d8ebb4641996782861659f954d3fe64779559431e00c1da0"
+    },
+    "#545 test prompts": {
+      "overlap": {
+        "ids": 0,
+        "prompts": 0
+      },
+      "rows": 384,
+      "sha256": "2d8c780247e9442cd6104ef9e68fece0867c71f51b084286d64165a1d5e0bb65"
+    },
+    "#551 Combined prompts": {
+      "overlap": {
+        "ids": 0,
+        "prompts": 0
+      },
+      "rows": 1536,
+      "sha256": "5f2ee8c4058756ec7afcd994390cbc2df4bb5f0f0981634eb56299906bc0db1e"
+    },
+    "#551 train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 4608,
+      "sha256": "42d7214925c4cd444edbd413e104a348cac7393f342562921f03b8f2dc413be9"
+    },
+    "#556 base train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 1024,
+      "sha256": "a3f8a10461cc666f20ae9dcd8e9cef19bcd7c50cbdd2c5a6ef9b95ba080d5a06"
+    },
+    "#556 both train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 1024,
+      "sha256": "1d943753a602c7df9839eb650bd192b247f0802e78e08018f0ad099d99f14fb9"
+    },
+    "#556 en train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 1024,
+      "sha256": "c5a2f21dd770addc33dcf9e625e6ec8b0a0f204ce16b3aa140bc80ca749bb340"
+    },
+    "#556 repeat train": {
+      "overlap": {
+        "ids": 0,
+        "named_formal_problems": 0,
+        "named_worlds": 0,
+        "operand_normalized_prompts": 0,
+        "prompts": 0
+      },
+      "rows": 1024,
+      "sha256": "c904aa3406bc711736ca0844ed957d6a0a821b53b855bb4c9225aa838600d179"
+    }
+  },
+  "rows": 768,
+  "sealed_scope": "No #480/#553 or other sealed keys are loaded. Small abstract rule motifs recur."
+}

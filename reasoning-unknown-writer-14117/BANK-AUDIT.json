@@ -1,0 +1,938 @@
+{
+  "bank_census": {
+    "cyclic551_optional_4608": {
+      "cells": {
+        "en/false": {
+          "base_answer_tokens": 768,
+          "distinct_rows": 768,
+          "distinct_source_members": 1,
+          "explicit_families": 8,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 768,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 1536
+        },
+        "en/true": {
+          "base_answer_tokens": 768,
+          "distinct_rows": 768,
+          "distinct_source_members": 1,
+          "explicit_families": 8,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 768,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 1536
+        },
+        "en/unknown": {
+          "base_answer_tokens": 768,
+          "distinct_rows": 768,
+          "distinct_source_members": 1,
+          "explicit_families": 8,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 768,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 1536
+        },
+        "uk/false": {
+          "base_answer_tokens": 768,
+          "distinct_rows": 768,
+          "distinct_source_members": 1,
+          "explicit_families": 8,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 768,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 1536
+        },
+        "uk/true": {
+          "base_answer_tokens": 768,
+          "distinct_rows": 768,
+          "distinct_source_members": 1,
+          "explicit_families": 8,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 768,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 1536
+        },
+        "uk/unknown": {
+          "base_answer_tokens": 768,
+          "distinct_rows": 768,
+          "distinct_source_members": 1,
+          "explicit_families": 8,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 768,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 1536
+        }
+      },
+      "other_answer_tokens": {},
+      "sha256": "42d7214925c4cd444edbd413e104a348cac7393f342562921f03b8f2dc413be9"
+    },
+    "proof_varied_39530": {
+      "cells": {
+        "en/false": {
+          "base_answer_tokens": 5748,
+          "distinct_rows": 5748,
+          "distinct_source_members": 6,
+          "explicit_families": 7,
+          "inferred_language_rows": 8,
+          "named_premise_proxies": 2245,
+          "registered_worlds": 1948,
+          "rows": 5748,
+          "rows_without_explicit_family": 3781,
+          "rows_without_registered_world": 2245,
+          "with_one_newline_token": 11496
+        },
+        "en/true": {
+          "base_answer_tokens": 4316,
+          "distinct_rows": 4316,
+          "distinct_source_members": 7,
+          "explicit_families": 6,
+          "inferred_language_rows": 8,
+          "named_premise_proxies": 2186,
+          "registered_worlds": 809,
+          "rows": 4316,
+          "rows_without_explicit_family": 3978,
+          "rows_without_registered_world": 2186,
+          "with_one_newline_token": 8632
+        },
+        "en/unknown": {
+          "base_answer_tokens": 6357,
+          "distinct_rows": 6357,
+          "distinct_source_members": 7,
+          "explicit_families": 13,
+          "inferred_language_rows": 8,
+          "named_premise_proxies": 2260,
+          "registered_worlds": 2076,
+          "rows": 6357,
+          "rows_without_explicit_family": 4052,
+          "rows_without_registered_world": 2260,
+          "with_one_newline_token": 12714
+        },
+        "uk/false": {
+          "base_answer_tokens": 1536,
+          "distinct_rows": 1536,
+          "distinct_source_members": 5,
+          "explicit_families": 0,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 512,
+          "rows": 1536,
+          "rows_without_explicit_family": 1536,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 3072
+        },
+        "uk/true": {
+          "base_answer_tokens": 1792,
+          "distinct_rows": 1792,
+          "distinct_source_members": 6,
+          "explicit_families": 0,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 640,
+          "rows": 1792,
+          "rows_without_explicit_family": 1792,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 3584
+        },
+        "uk/unknown": {
+          "base_answer_tokens": 1792,
+          "distinct_rows": 1792,
+          "distinct_source_members": 6,
+          "explicit_families": 0,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 640,
+          "rows": 1792,
+          "rows_without_explicit_family": 1792,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 3584
+        }
+      },
+      "other_answer_tokens": {
+        "en": 55831
+      },
+      "sha256": "63931c15ca0aa7206b1708415d16f012329972b1880e94f15a981b03c3ba5715"
+    },
+    "reader532_42226": {
+      "cells": {
+        "en/false": {
+          "base_answer_tokens": 6120,
+          "distinct_rows": 6120,
+          "distinct_source_members": 10,
+          "explicit_families": 23,
+          "inferred_language_rows": 8,
+          "named_premise_proxies": 2245,
+          "registered_worlds": 2128,
+          "rows": 6120,
+          "rows_without_explicit_family": 4025,
+          "rows_without_registered_world": 2245,
+          "with_one_newline_token": 12240
+        },
+        "en/true": {
+          "base_answer_tokens": 4688,
+          "distinct_rows": 4688,
+          "distinct_source_members": 11,
+          "explicit_families": 22,
+          "inferred_language_rows": 8,
+          "named_premise_proxies": 2186,
+          "registered_worlds": 989,
+          "rows": 4688,
+          "rows_without_explicit_family": 4222,
+          "rows_without_registered_world": 2186,
+          "with_one_newline_token": 9376
+        },
+        "en/unknown": {
+          "base_answer_tokens": 6961,
+          "distinct_rows": 6961,
+          "distinct_source_members": 11,
+          "explicit_families": 29,
+          "inferred_language_rows": 8,
+          "named_premise_proxies": 2260,
+          "registered_worlds": 2256,
+          "rows": 6961,
+          "rows_without_explicit_family": 4528,
+          "rows_without_registered_world": 2260,
+          "with_one_newline_token": 13922
+        },
+        "uk/false": {
+          "base_answer_tokens": 1908,
+          "distinct_rows": 1908,
+          "distinct_source_members": 9,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 692,
+          "rows": 1908,
+          "rows_without_explicit_family": 1780,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 3816
+        },
+        "uk/true": {
+          "base_answer_tokens": 2164,
+          "distinct_rows": 2164,
+          "distinct_source_members": 10,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 820,
+          "rows": 2164,
+          "rows_without_explicit_family": 2036,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 4328
+        },
+        "uk/unknown": {
+          "base_answer_tokens": 2396,
+          "distinct_rows": 2396,
+          "distinct_source_members": 10,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 820,
+          "rows": 2396,
+          "rows_without_explicit_family": 2268,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 4792
+        }
+      },
+      "other_answer_tokens": {
+        "en": 55831
+      },
+      "sha256": "cf68ab227c5a2fd6965ab52f70afe746f69a0b4bb6d8a9955ab0cead90d9524c"
+    },
+    "reader532_grouped_tail_768": {
+      "cells": {
+        "en/false": {
+          "base_answer_tokens": 128,
+          "distinct_rows": 128,
+          "distinct_source_members": 1,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 128,
+          "rows": 128,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 256
+        },
+        "en/true": {
+          "base_answer_tokens": 128,
+          "distinct_rows": 128,
+          "distinct_source_members": 1,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 128,
+          "rows": 128,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 256
+        },
+        "en/unknown": {
+          "base_answer_tokens": 128,
+          "distinct_rows": 128,
+          "distinct_source_members": 1,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 128,
+          "rows": 128,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 256
+        },
+        "uk/false": {
+          "base_answer_tokens": 128,
+          "distinct_rows": 128,
+          "distinct_source_members": 1,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 128,
+          "rows": 128,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 256
+        },
+        "uk/true": {
+          "base_answer_tokens": 128,
+          "distinct_rows": 128,
+          "distinct_source_members": 1,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 128,
+          "rows": 128,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 256
+        },
+        "uk/unknown": {
+          "base_answer_tokens": 128,
+          "distinct_rows": 128,
+          "distinct_source_members": 1,
+          "explicit_families": 16,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 128,
+          "rows": 128,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 256
+        }
+      },
+      "other_answer_tokens": {}
+    },
+    "word478_1024": {
+      "cells": {
+        "en/false": {
+          "base_answer_tokens": 263,
+          "distinct_rows": 263,
+          "distinct_source_members": 1,
+          "explicit_families": 10,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 60,
+          "registered_worlds": 203,
+          "rows": 263,
+          "rows_without_explicit_family": 60,
+          "rows_without_registered_world": 60,
+          "with_one_newline_token": 526
+        },
+        "en/true": {
+          "base_answer_tokens": 286,
+          "distinct_rows": 286,
+          "distinct_source_members": 1,
+          "explicit_families": 11,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 82,
+          "registered_worlds": 203,
+          "rows": 286,
+          "rows_without_explicit_family": 82,
+          "rows_without_registered_world": 82,
+          "with_one_newline_token": 572
+        },
+        "en/unknown": {
+          "base_answer_tokens": 91,
+          "distinct_rows": 91,
+          "distinct_source_members": 1,
+          "explicit_families": 10,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 72,
+          "registered_worlds": 17,
+          "rows": 91,
+          "rows_without_explicit_family": 72,
+          "rows_without_registered_world": 72,
+          "with_one_newline_token": 182
+        },
+        "uk/false": {
+          "base_answer_tokens": 192,
+          "distinct_rows": 192,
+          "distinct_source_members": 1,
+          "explicit_families": 6,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 192,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 384
+        },
+        "uk/true": {
+          "base_answer_tokens": 192,
+          "distinct_rows": 192,
+          "distinct_source_members": 1,
+          "explicit_families": 6,
+          "inferred_language_rows": 0,
+          "named_premise_proxies": 0,
+          "registered_worlds": 192,
+          "rows": 192,
+          "rows_without_explicit_family": 0,
+          "rows_without_registered_world": 0,
+          "with_one_newline_token": 384
+        }
+      },
+      "other_answer_tokens": {},
+      "sha256": "a3f8a10461cc666f20ae9dcd8e9cef19bcd7c50cbdd2c5a6ef9b95ba080d5a06"
+    }
+  },
+  "draw_note": "The pinned #6590 attempt sampler and first stress batch, replayed offline. No weights, no realized skips or optimizer updates. B2 supervises structured roles; answer lengths describe exposed rows, not B2 answer CE.",
+  "explicit_tfu_answer_base_tokens": {
+    "false": 1,
+    "true": 1,
+    "unknown": 1
+  },
+  "language_note": "Explicit top-level or nested language metadata takes precedence; otherwise a Cyrillic-scanned prompt is UK and remaining prompts are EN.",
+  "seed0_b2_draw_replay": {
+    "balanced_iid": {
+      "full": {
+        "cells": {
+          "en/false": {
+            "base_answer_tokens": 6958,
+            "distinct_rows": 4106,
+            "distinct_source_members": 10,
+            "explicit_families": 23,
+            "inferred_language_rows": 6,
+            "named_premise_proxies": 1515,
+            "registered_worlds": 1692,
+            "rows": 6958,
+            "rows_without_explicit_family": 4391,
+            "rows_without_registered_world": 2460,
+            "with_one_newline_token": 13916
+          },
+          "en/true": {
+            "base_answer_tokens": 5297,
+            "distinct_rows": 3134,
+            "distinct_source_members": 11,
+            "explicit_families": 22,
+            "inferred_language_rows": 9,
+            "named_premise_proxies": 1460,
+            "registered_worlds": 892,
+            "rows": 5297,
+            "rows_without_explicit_family": 4585,
+            "rows_without_registered_world": 2437,
+            "with_one_newline_token": 10594
+          },
+          "en/unknown": {
+            "base_answer_tokens": 7969,
+            "distinct_rows": 4698,
+            "distinct_source_members": 11,
+            "explicit_families": 29,
+            "inferred_language_rows": 6,
+            "named_premise_proxies": 1514,
+            "registered_worlds": 1851,
+            "rows": 7969,
+            "rows_without_explicit_family": 5123,
+            "rows_without_registered_world": 2558,
+            "with_one_newline_token": 15938
+          },
+          "uk/false": {
+            "base_answer_tokens": 2353,
+            "distinct_rows": 1351,
+            "distinct_source_members": 9,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 653,
+            "rows": 2353,
+            "rows_without_explicit_family": 1988,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 4706
+          },
+          "uk/true": {
+            "base_answer_tokens": 2632,
+            "distinct_rows": 1480,
+            "distinct_source_members": 10,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 759,
+            "rows": 2632,
+            "rows_without_explicit_family": 2255,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 5264
+          },
+          "uk/unknown": {
+            "base_answer_tokens": 2877,
+            "distinct_rows": 1655,
+            "distinct_source_members": 10,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 768,
+            "rows": 2877,
+            "rows_without_explicit_family": 2490,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 5754
+          }
+        },
+        "other_answer_tokens": {
+          "en": 61781
+        }
+      },
+      "tail": {
+        "cells": {
+          "en/false": {
+            "base_answer_tokens": 385,
+            "distinct_rows": 121,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 121,
+            "rows": 385,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 770
+          },
+          "en/true": {
+            "base_answer_tokens": 373,
+            "distinct_rows": 121,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 121,
+            "rows": 373,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 746
+          },
+          "en/unknown": {
+            "base_answer_tokens": 363,
+            "distinct_rows": 126,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 126,
+            "rows": 363,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 726
+          },
+          "uk/false": {
+            "base_answer_tokens": 365,
+            "distinct_rows": 122,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 122,
+            "rows": 365,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 730
+          },
+          "uk/true": {
+            "base_answer_tokens": 377,
+            "distinct_rows": 120,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 120,
+            "rows": 377,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 754
+          },
+          "uk/unknown": {
+            "base_answer_tokens": 387,
+            "distinct_rows": 125,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 125,
+            "rows": 387,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 774
+          }
+        },
+        "other_answer_tokens": {}
+      },
+      "total_draws": 48000
+    },
+    "grouped": {
+      "full": {
+        "cells": {
+          "en/false": {
+            "base_answer_tokens": 6946,
+            "distinct_rows": 4113,
+            "distinct_source_members": 10,
+            "explicit_families": 23,
+            "inferred_language_rows": 6,
+            "named_premise_proxies": 1515,
+            "registered_worlds": 1699,
+            "rows": 6946,
+            "rows_without_explicit_family": 4391,
+            "rows_without_registered_world": 2460,
+            "with_one_newline_token": 13892
+          },
+          "en/true": {
+            "base_answer_tokens": 5297,
+            "distinct_rows": 3141,
+            "distinct_source_members": 11,
+            "explicit_families": 22,
+            "inferred_language_rows": 9,
+            "named_premise_proxies": 1460,
+            "registered_worlds": 899,
+            "rows": 5297,
+            "rows_without_explicit_family": 4585,
+            "rows_without_registered_world": 2437,
+            "with_one_newline_token": 10594
+          },
+          "en/unknown": {
+            "base_answer_tokens": 7979,
+            "distinct_rows": 4700,
+            "distinct_source_members": 11,
+            "explicit_families": 29,
+            "inferred_language_rows": 6,
+            "named_premise_proxies": 1514,
+            "registered_worlds": 1853,
+            "rows": 7979,
+            "rows_without_explicit_family": 5123,
+            "rows_without_registered_world": 2558,
+            "with_one_newline_token": 15958
+          },
+          "uk/false": {
+            "base_answer_tokens": 2365,
+            "distinct_rows": 1357,
+            "distinct_source_members": 9,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 659,
+            "rows": 2365,
+            "rows_without_explicit_family": 1988,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 4730
+          },
+          "uk/true": {
+            "base_answer_tokens": 2632,
+            "distinct_rows": 1488,
+            "distinct_source_members": 10,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 767,
+            "rows": 2632,
+            "rows_without_explicit_family": 2255,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 5264
+          },
+          "uk/unknown": {
+            "base_answer_tokens": 2867,
+            "distinct_rows": 1658,
+            "distinct_source_members": 10,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 771,
+            "rows": 2867,
+            "rows_without_explicit_family": 2490,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 5734
+          }
+        },
+        "other_answer_tokens": {
+          "en": 61781
+        }
+      },
+      "tail": {
+        "cells": {
+          "en/false": {
+            "base_answer_tokens": 373,
+            "distinct_rows": 128,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 128,
+            "rows": 373,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 746
+          },
+          "en/true": {
+            "base_answer_tokens": 373,
+            "distinct_rows": 128,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 128,
+            "rows": 373,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 746
+          },
+          "en/unknown": {
+            "base_answer_tokens": 373,
+            "distinct_rows": 128,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 128,
+            "rows": 373,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 746
+          },
+          "uk/false": {
+            "base_answer_tokens": 377,
+            "distinct_rows": 128,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 128,
+            "rows": 377,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 754
+          },
+          "uk/true": {
+            "base_answer_tokens": 377,
+            "distinct_rows": 128,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 128,
+            "rows": 377,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 754
+          },
+          "uk/unknown": {
+            "base_answer_tokens": 377,
+            "distinct_rows": 128,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 128,
+            "rows": 377,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 754
+          }
+        },
+        "other_answer_tokens": {}
+      },
+      "total_draws": 48000
+    },
+    "uniform": {
+      "full": {
+        "cells": {
+          "en/false": {
+            "base_answer_tokens": 6974,
+            "distinct_rows": 4189,
+            "distinct_source_members": 10,
+            "explicit_families": 23,
+            "inferred_language_rows": 6,
+            "named_premise_proxies": 1541,
+            "registered_worlds": 1709,
+            "rows": 6974,
+            "rows_without_explicit_family": 4609,
+            "rows_without_registered_world": 2593,
+            "with_one_newline_token": 13948
+          },
+          "en/true": {
+            "base_answer_tokens": 5318,
+            "distinct_rows": 3157,
+            "distinct_source_members": 11,
+            "explicit_families": 22,
+            "inferred_language_rows": 6,
+            "named_premise_proxies": 1464,
+            "registered_worlds": 888,
+            "rows": 5318,
+            "rows_without_explicit_family": 4786,
+            "rows_without_registered_world": 2469,
+            "with_one_newline_token": 10636
+          },
+          "en/unknown": {
+            "base_answer_tokens": 7901,
+            "distinct_rows": 4685,
+            "distinct_source_members": 11,
+            "explicit_families": 29,
+            "inferred_language_rows": 9,
+            "named_premise_proxies": 1521,
+            "registered_worlds": 1825,
+            "rows": 7901,
+            "rows_without_explicit_family": 5158,
+            "rows_without_registered_world": 2613,
+            "with_one_newline_token": 15802
+          },
+          "uk/false": {
+            "base_answer_tokens": 2172,
+            "distinct_rows": 1276,
+            "distinct_source_members": 9,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 616,
+            "rows": 2172,
+            "rows_without_explicit_family": 2011,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 4344
+          },
+          "uk/true": {
+            "base_answer_tokens": 2461,
+            "distinct_rows": 1471,
+            "distinct_source_members": 10,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 735,
+            "rows": 2461,
+            "rows_without_explicit_family": 2334,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 4922
+          },
+          "uk/unknown": {
+            "base_answer_tokens": 2636,
+            "distinct_rows": 1584,
+            "distinct_source_members": 10,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 721,
+            "rows": 2636,
+            "rows_without_explicit_family": 2488,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 5272
+          }
+        },
+        "other_answer_tokens": {
+          "en": 63917
+        }
+      },
+      "tail": {
+        "cells": {
+          "en/false": {
+            "base_answer_tokens": 148,
+            "distinct_rows": 85,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 85,
+            "rows": 148,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 296
+          },
+          "en/true": {
+            "base_answer_tokens": 150,
+            "distinct_rows": 93,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 93,
+            "rows": 150,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 300
+          },
+          "en/unknown": {
+            "base_answer_tokens": 149,
+            "distinct_rows": 88,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 88,
+            "rows": 149,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 298
+          },
+          "uk/false": {
+            "base_answer_tokens": 161,
+            "distinct_rows": 97,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 97,
+            "rows": 161,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 322
+          },
+          "uk/true": {
+            "base_answer_tokens": 127,
+            "distinct_rows": 80,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 80,
+            "rows": 127,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 254
+          },
+          "uk/unknown": {
+            "base_answer_tokens": 148,
+            "distinct_rows": 90,
+            "distinct_source_members": 1,
+            "explicit_families": 16,
+            "inferred_language_rows": 0,
+            "named_premise_proxies": 0,
+            "registered_worlds": 90,
+            "rows": 148,
+            "rows_without_explicit_family": 0,
+            "rows_without_registered_world": 0,
+            "with_one_newline_token": 296
+          }
+        },
+        "other_answer_tokens": {}
+      },
+      "total_draws": 48000
+    }
+  },
+  "tokenizer_pin": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "world_note": "Named premise hashes count legacy proxies only when a world ID is unavailable. Explicit world and family counts do not imply unique semantic graphs; counts can overlap across cells. Source-member counts are packaging provenance and are not substitutes for language families."
+}

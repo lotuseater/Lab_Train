@@ -1,0 +1,92 @@
+{
+  "all_answers_one_base_token": true,
+  "equally_one_optional_newline_token": true,
+  "match_prompt_delta": {
+    "en": 0,
+    "uk": 0
+  },
+  "native_reader": {
+    "2b": {
+      "activation_rows": 0,
+      "answer_max": 1,
+      "answer_tokens": 768,
+      "bracket_rows": 0,
+      "bracket_statements": 0,
+      "file": "train.jsonl.gz",
+      "formal_oracle_rows": 768,
+      "incorrect_hint_fields": 0,
+      "local_rows": 0,
+      "local_statements": 0,
+      "plain_rows": 0,
+      "plain_statements": 0,
+      "prompt_max": 242,
+      "prompt_tokens": 105615,
+      "skipped": {},
+      "statements": 6240,
+      "valid_rows": 768
+    },
+    "9b": {
+      "activation_rows": 0,
+      "answer_max": 1,
+      "answer_tokens": 768,
+      "bracket_rows": 0,
+      "bracket_statements": 0,
+      "file": "train.jsonl.gz",
+      "formal_oracle_rows": 768,
+      "incorrect_hint_fields": 0,
+      "local_rows": 0,
+      "local_statements": 0,
+      "plain_rows": 0,
+      "plain_statements": 0,
+      "prompt_max": 242,
+      "prompt_tokens": 105615,
+      "skipped": {},
+      "statements": 6240,
+      "valid_rows": 768
+    }
+  },
+  "prompt_id_collisions": 0,
+  "prompt_range": [
+    80,
+    242
+  ],
+  "roundtrip_rows": 768,
+  "tokenizer_pin": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "writer_match": {
+    "unknown_bilingual": {
+      "base_answer_tokens": 512,
+      "cells": {
+        "en/false": 96,
+        "en/true": 96,
+        "en/unknown": 64,
+        "uk/false": 96,
+        "uk/true": 96,
+        "uk/unknown": 64
+      },
+      "prompt_tokens": {
+        "en": 29546,
+        "uk": 40864
+      },
+      "rows": 512,
+      "with_one_newline_token": 1024,
+      "worlds": 128
+    },
+    "unknown_en_only": {
+      "base_answer_tokens": 512,
+      "cells": {
+        "en/false": 64,
+        "en/true": 64,
+        "en/unknown": 128,
+        "uk/false": 128,
+        "uk/true": 128
+      },
+      "prompt_tokens": {
+        "en": 29546,
+        "uk": 40864
+      },
+      "rows": 512,
+      "with_one_newline_token": 1024,
+      "worlds": 128
+    }
+  }
+}
