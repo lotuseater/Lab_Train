@@ -19,8 +19,71 @@
     "bigint_visible_prompt_reparse": "640/640",
     "within_panel_unique_prompts": "640/640",
     "native_cpp23": "PASS (root independent GCC14.2 -Wall -Wextra -Werror plus UBSan; both byte-identical 640 inputs/keys)",
-    "pinned_tokenizer": "pending: no model tokenizer assets or transformers/tokenizers/sentencepiece/tiktoken installed in selected cloud",
-    "corpus_overlap": "partial: normalized casefold whitespace exact prompts 0/17280 across official train-only #210 and #212; no raw prior held read; normalized templates/operands and complete 9B train banks still pending"
+    "pinned_tokenizer": {
+      "status": "PASS",
+      "source": "coordinator BOARD13166",
+      "models": [
+        "2B",
+        "9B"
+      ],
+      "tokenizer_sha256_prefix": "fe000e3ed39ed12b",
+      "same_row_lengths": true,
+      "prompt_tokens": {
+        "min": 14,
+        "median": 35,
+        "max": 51,
+        "max_uk": 51,
+        "max_en": 45
+      },
+      "unsupported": 0,
+      "byte_roundtrip": "640/640",
+      "over256": 0,
+      "over512": 0,
+      "adjacent_pairs_equal_token_ids": "0/32",
+      "render": "trainer adds newline before answer, no extra template",
+      "digits": "one token per digit; sign separate"
+    },
+    "corpus_overlap": {
+      "status": "PASS for named prompt checks; not global or all-numeral holdout",
+      "source": "coordinator BOARD13166 plus previous #210/#212 screen",
+      "prior_train_banks": [
+        {
+          "name": "formal-v1-w72",
+          "rows": 20000,
+          "normalized_prompt_overlap": 0,
+          "numbers_masked_overlap": 0
+        },
+        {
+          "name": "topics21",
+          "rows": 96507,
+          "normalized_prompt_overlap": 0,
+          "numbers_masked_overlap": 0
+        },
+        {
+          "name": "#210/#212",
+          "rows": 17280,
+          "normalized_prompt_overlap": 0,
+          "numbers_masked_overlap": "not checked"
+        }
+      ],
+      "familiar_abs_magnitude_base_pair_ids_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        18,
+        31
+      ],
+      "familiar_abs_magnitude_pairs": "12/32",
+      "pair18": "groups90–94; one magnitude seen in 212 topics21 cpp prompts; report separately",
+      "limitation": "Screen exact selected additional training/replay banks for each evaluated checkpoint before claiming disjoint. Familiar magnitude is not prompt overlap; not a fully unseen-number test."
+    }
   },
   "blobs": {
     "generate.cpp": "c65cb82a8f43f51e3e833ea04de2003950ea7f97",
@@ -112,5 +175,35 @@
       "overlap": 0,
       "sha256_decompressed": "041858d49b336c1fd420a40d7305fc6029958d2a8cc863f9a901b77ce14231fd"
     }
-  ]
+  ],
+  "frozen_split": {
+    "kind": "held-only",
+    "ce_registration": false,
+    "row_ids": "unchanged",
+    "frozen_blobs": {
+      "generate.cpp": "c65cb82a8f43f51e3e833ea04de2003950ea7f97",
+      "data/held-input.jsonl": "38b7e777f6ac4314172978b41dc6045e10b5d927",
+      "data/held-key.jsonl": "b76f2fb7152e806d3935a573154bdc7b49b25092"
+    },
+    "qualifier_board": 13166,
+    "qualifier_head": "1c342ec97c508430f43fc52a1a52f632ff58ee9c"
+  },
+  "reporting": {
+    "pair_cluster": "floor(group/5), 32 numeric pairs",
+    "strata": [
+      "language",
+      "operation",
+      "band",
+      "FP32 adjacent collision",
+      "familiar magnitude 12 vs 20",
+      "pair18 separate"
+    ],
+    "metrics": [
+      "exact decimal free-answer",
+      "teacher-forced full answer sequence",
+      "both twins correct",
+      "both languages correct"
+    ],
+    "rules": "do not expose key; retain IDs and all 640 held; no training registration"
+  }
 }
