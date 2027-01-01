@@ -1,0 +1,87 @@
+name: Verify multigrid photo scoring
+on:
+  pull_request:
+    paths:
+      - 'candidates/real-photo-outlines-20270101/**'
+      - '.github/workflows/vision-open-multigrid-verify-0101.yml'
+permissions:
+  contents: read
+jobs:
+  score:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-photo-multigrid-cpu-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-outlines-20270101
+            candidates/real-photo-point-authority-v1
+            candidates/real-photo-point-authority-v2
+            candidates/real-photo-referents-v1/data
+            candidates/real-photo-referents-v2/data
+      - run: python3 -m pip install Pillow==13.0.0
+      - name: Score exact 24 and 48 held banks with synthetic decoded responses
+        run: |
+          export PACK_WORK="$RUNNER_TEMP/packs"
+          python3 candidates/real-photo-point-authority-v1/pack.py --out "$PACK_WORK"
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess, sys
+          from pathlib import Path
+          work = Path(os.environ["PACK_WORK"])
+          candidate = Path("candidates/real-photo-point-authority-v2/data")
+          scorer = Path("candidates/real-photo-outlines-20270101/compare-native-point-outlines.py")
+          def records(file):
+              return [json.loads(line) for line in file.read_text().splitlines()]
+          def digest(file):
+              return hashlib.sha256(file.read_bytes()).hexdigest()
+          manifest_hash = digest(candidate / "MANIFEST.json")
+          assert manifest_hash == "1062f60809fa0e5e9c9bb1264599cde3f5e747bc00638c91e336f497e6d51b25"
+          manifest = json.loads((candidate / "MANIFEST.json").read_text())
+          for name, expected in manifest["files"].items():
+              assert digest(candidate / name) == expected, name
+          sources = {row["image"]: row for row in records(candidate / "sources.jsonl")}
+          for split, count in (("train", 132), ("held", 56)):
+              keys = {row["id"]: row["answer"] for row in records(candidate / split / "targets.jsonl")}
+              checks = 0
+              for row in records(candidate / split / "inputs.jsonl"):
+                  answer = keys[row["id"]]
+                  if answer["status"] == "outlined":
+                      pos = [(2*round(coord*(axis-1)/1000)+1)*48//(2*axis)
+                             for coord, axis in zip(row["anchor"], sources[row["image"]]["size"], strict=True)]
+                      target = pos[1]*48+pos[0]
+                      end = 0
+                      for index, length in enumerate(answer["runs"]):
+                          end += length
+                          if target < end:
+                              assert index%2, row["id"]
+                              break
+                      assert sum(answer["runs"]) == 2304
+                      checks += 1
+              assert checks == count
+              print(f"#467 {split}: {checks} positive RLE+anchor checks")
+          for grid, held, n, positives, negatives, photos in ((24, work/"held", 32, 22, 10, 5), (48, candidate/"held", 70, 56, 14, 14)):
+              identity = {"grid":grid, "format":"rle-row-major-background-first-v1",
+                          "held_inputs_sha256":digest(held/"inputs.jsonl"), "held_targets_sha256":digest(held/"targets.jsonl")}
+              if grid == 48:
+                  identity["manifest_sha256"] = manifest_hash
+              keys = {row["id"]: row for row in records(held/"targets.jsonl")}
+              raw = []
+              for row in records(held/"inputs.jsonl"):
+                  source = sources[row["image"]] if grid == 48 else row
+                  raw.append({"id":row["id"], "stop":"eos", "text":json.dumps(keys[row["id"]]["answer"]),
+                              "image_frame":{"sha256":source["image_sha256"], "size":source["size"], "source_anchor":row["anchor"]}})
+              nobody = [{**r, "stop":"token_cap"} for r in raw]
+              source = work/f"{grid}-dummy.json"
+              scores = work/f"{grid}-scores.json"
+              source.write_text(json.dumps({"picture_stream":{"open_identity":identity}, "picture_open_rows":{"normal":raw, "none":nobody}}))
+              subprocess.run([sys.executable, str(scorer), "--native-result", str(source), "--held", str(held), "--out", str(scores)], check=True)
+              result = json.loads(scores.read_text())
+              all_rows = result["all"]
+              assert result["grid"] == grid and not result["klt"] and all_rows["rows"] == n and all_rows["photos"] == photos
+              assert all_rows["raw"]["positiveCorrect"] == positives and all_rows["raw"]["backgroundCorrect"] == negatives
+              assert all_rows["none"]["incomplete"] == n and all_rows["none"]["positiveCorrect"] == 0
+              assert all_rows["refined"]["backgroundCorrect"] == negatives
+              print(f"{grid} synthetic codec fixture, no model: " + json.dumps({k:all_rows[k] for k in ("photos","rows","raw","refined","none")}))
+          PY
