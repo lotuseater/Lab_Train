@@ -1,0 +1,263 @@
+# Each block is an independently authored train-only world.
+@en quarry-catalogue archives
+seed Mabel Flint Cork Linen | Mabel's intake card in the quarry archive now carries the label {state}, in the space reserved for the current classification.
+r_if Flint Shelf | The catalogue clerk transcribes a Flint classification as Shelf when she prepares the index, even if a card arrived after the usual sorting hour.
+r_if Shelf Open | A card indexed as Shelf gets the Open flag on the public catalogue; the flag concerns the record, not the physical room.
+r_if Cork Desk | The Cork classification sends a record to Desk for internal review.
+r_ifnot Desk Open | Records at Desk are explicitly marked as lacking the Open flag while the archival queue is reviewed.
+r_fact Jonas Shelf | The entry for Jonas, which is on a different ledger page, is already indexed as Shelf.
+q_logic Mabel Open | Does Mabel's record have the Open flag?
+
+@en ferry-loading transit
+r_ifnot Moor Sail | A request in the Moor queue fails the Sail check, even if there are still seats left on the ferry.
+seed Orla Tern Pike Wren | While reconciling the booking slips at the end of the shift, the clerk finds {state} in the classification box on Orla's request.
+r_if Tern Pier | Tern requests advance to Pier rather than being sent back to the ticket window.
+r_if Pier Rail | On this particular route, a request marked Pier is also given Rail because the ramp is shared.
+r_if Rail Sail | The dispatcher accepts Rail as sufficient for issuing a Sail clearance.
+r_if Pike Moor | Requests bearing Pike are assigned to Moor, the queue set aside for slips requiring inspection.
+r_fact Ivo Rail | Ivo's request was processed in a separate batch and already has Rail.
+q_logic Orla Sail | Has the dispatch office issued, or ruled out, Sail clearance for Orla?
+
+@en orchard-tasting food
+r_fact Priya Clean | At the orchard, the organizer has already put Clean on Priya's tasting record after checking the empty trays.
+r_and Plum Clean Plate | The kitchen assigns Plate to records that have both Plum and Clean.
+r_if Plate Taste | Once Plate appears on a record, the organizer authorizes Taste for that entry without waiting for the display table to be ready.
+seed Priya Plum Tart Rind | In the variety field on Priya's card, the entry currently shown is {state}; the note about the delivery hour is kept separately.
+r_if Tart Rest | When a tasting card is filed under Tart, its entry moves to Rest until a new batch is ready.
+r_ifnot Rest Taste | An entry in Rest is recorded as not having Taste, even if the volunteer sets a plate nearby.
+r_fact Rowan Plate | Rowan's record from the morning session already has Plate.
+q_logic Priya Taste | Does Priya's tasting record qualify for Taste?
+
+@en rehearsal-locker music
+r_if Reed Bench | Instrument slips listed under Reed go first to Bench, where the staff cross-check the ticket request.
+r_if Bench Felt | Bench slips acquire Felt after the first pass through the rehearsal desk.
+seed Nessa Reed Bow Peg | Nessa's slip gives the instrument category as {state}, with the time of the rehearsal written on the reverse.
+r_if Felt Stage | With Felt in the log, the desk enters Stage on the slip so it can circulate with that evening's program.
+r_if Stage Ready | The program editor treats Stage as enough to mark the slip Ready for release to the rehearsal group.
+r_if Bow Vault | The alternative route is different: Bow slips are assigned to Vault for storage.
+r_ifnot Vault Ready | In the rehearsal log, using Vault explicitly takes Ready off the list of flags for the slip.
+r_not Arlen Ready | Arlen, a different musician whose request arrived yesterday, is marked as not Ready.
+q_logic Nessa Ready | Is Nessa's rehearsal slip Ready under these rules?
+
+@en pane-workshop craft
+r_if Blue Sand | Blue is the workshop's signal to move a repair card to Sand for preliminary handling, even if the frame itself looks intact.
+r_if Sand Glaze | Cards at Sand receive Glaze under the glazing bench's current instructions.
+r_if Glaze Done | The foreman signs a repair card Done as soon as it reaches Glaze.
+seed Idris Blue Ochre Teal | On the line for the batch label, Idris's card says {state}; the frame dimensions do not enter this classification.
+r_if Ochre Tray | A card labelled Ochre gets Tray, the status used for work still waiting on a check.
+r_ifnot Tray Done | Anything under Tray is expressly not Done for purposes of the workshop register.
+r_fact Evren Done | Evren's earlier repair is already marked Done in that register.
+q_logic Idris Done | What can be concluded about the Done mark on Idris's card?
+
+@en seed-library gardening
+r_if Basil Packet | Entries of type Basil are marked Packet so the shelves can be restocked without reopening every drawer.
+r_if Packet Label | A Packet entry qualifies for Label when the next copy of the lending list is prepared.
+r_if Label Lend | With Label present, the coordinator marks the entry Lend; the library does not require a separate signature for that route.
+r_if Mint Hold | A Mint entry instead receives Hold pending a check of the envelope.
+seed Sabine Basil Mint Sage | The donor card for Sabine gives {state} as the type of entry, and no other donor card refers to this envelope.
+r_ifnot Hold Lend | The lending list treats Hold as proof that an entry is not marked Lend.
+r_fact Nevin Label | The envelope under Nevin's name has Label, independently of the entry being checked.
+q_logic Sabine Lend | Does Sabine's seed-library entry carry Lend?
+
+@en geology-tour education
+r_if Calcite Map | A Calcite specimen card goes on the Map list used to prepare the tour of the geology room.
+r_if Map Route | The tour assistant issues Route to any card already on Map so it can be included in the visitor packet.
+r_fact Talin Pin | The rack inventory already shows Pin on Talin's card; this note refers to the same specimen.
+r_and Route Pin Show | The guide uses Route together with Pin to mark a card Show.
+seed Talin Calcite Shale Mica | In the rock-type field for Talin's specimen, the assistant reads {state}, copied directly from the donor slip.
+r_if Shale Store | Shale cards are classified as Store for the cabinet behind the demonstration table.
+r_ifnot Store Show | A card classified as Store is explicitly excluded from Show, even during the afternoon tour.
+r_fact Keir Route | Keir's specimen card also has Route, but the Pin entry named above does not refer to it.
+q_logic Talin Show | Is Talin's specimen card marked Show in the guide's list?
+
+@en textile-market retail
+r_if Berry Loom | A Berry order is sent to Loom, the part of the market ledger used by the weaving team.
+r_if Loom Bolt | Once an order is in Loom, the weaving team writes Bolt on the buyer's card so the material can be located.
+r_if Bolt Fold | A Bolt marking causes the packing clerk to enter Fold on the same card.
+r_if Fold Parcel | Entering Fold automatically gives the order Parcel for the end-of-day list.
+r_if Parcel Send | The dispatcher counts a Parcel entry as sufficient to mark the order Send.
+seed Cora Berry Moss Clay | The buyer's card for Cora now shows {state} in its swatch field, the only field affected by the buyer's phone call.
+r_if Moss Stall | If the card shows Moss, the order belongs at Stall, where a customer can inspect the swatch in person.
+r_ifnot Stall Send | Orders at Stall are recorded as withheld from Send, even when their packing slips have been printed.
+r_fact Edda Fold | The market card for Edda already says Fold, under a different order number.
+q_logic Cora Send | Is the order under Cora recorded as Send?
+
+@en reading-room library
+r_if Birch Drawer | Applications labelled Birch go into Drawer for checking by the reading-room assistant.
+r_if Drawer Stamp | Being assigned to Drawer is enough to acquire Stamp under the reading-room rules posted this week.
+r_if Stamp Admit | The guard uses Stamp as the instruction to put Admit on a visitor's record.
+r_if Fir Return | An application labelled Fir is sent to Return so the applicant can review the information originally submitted.
+r_if Return Check | An application at Return is also marked Check to prevent it from being processed again by mistake.
+r_ifnot Check Admit | Once Check appears, the record is explicitly not marked Admit.
+seed Dione Birch Fir Ash | Dione's visitor card carries {state} as the application label, according to the copy at the entrance.
+r_not Beno Admit | The card belonging to Beno is separately recorded as not Admit.
+q_logic Dione Admit | Does Dione's reading-room card say Admit?
+
+@en print-exchange arts
+seed Elin Indigo Sepia Umber | The only colour-family entry on Elin's exchange card is {state}, copied from the margin of the original print rather than its paper wrapper.
+r_if Indigo Rack | Indigo puts a print card on Rack for the exchange table.
+r_fact Elin Slip | Elin's card already carries Slip, which confirms that its descriptive note arrived.
+r_and Rack Slip Offer | The exchange organizer marks a card Offer when it has both Rack and Slip, before inviting collectors to look through it.
+r_if Offer Trade | An Offer card is entered as Trade on the sheet the volunteers use at the table.
+r_if Sepia Case | Prints classified as Sepia are recorded in Case for the separate cabinet display.
+r_ifnot Case Trade | A card in Case is explicitly not Trade: the cabinet prints are not in the exchange.
+r_fact Dina Rack | Dina's card has Rack; this does not tell us about the descriptive note for Elin.
+q_logic Elin Trade | Under these entries, is Elin's print marked Trade?
+
+@en greenhouse-order gardening
+r_if Fern Mist | Fern orders go through Mist, which is the first queue on the propagation bench.
+r_if Mist Tray | The propagation bench assigns Tray to each Mist order once the labels are copied.
+r_if Tray Warm | Orders at Tray go into Warm; the calendar date is immaterial to this transfer.
+r_if Warm Grow | A Warm order counts as Grow automatically on the supervisor's worksheet.
+r_if Palm Shade | Palm orders go instead to Shade for review at the unheated bench.
+r_if Shade Cool | Every Shade order is marked Cool before the check of pot sizes.
+r_ifnot Cool Grow | At that stage the worksheet specifically says not Grow for a Cool order.
+seed Enid Fern Palm Reed | The plant-family square on Enid's order contains {state}; the number of empty trays is recorded on a different page.
+r_fact Cato Warm | Cato's order already has Warm and is listed on the preceding page.
+q_logic Enid Grow | Under the greenhouse rules, has Enid's order received Grow?
+
+@en school-booth school
+seed Ellis Brass Paper Glass | The display booth entry for Ellis identifies {state} in the material field, which the organizer copied from the back of the exhibit card.
+r_if Brass Token | In the exhibit ledger, Brass earns Token while the booths are being set out.
+r_fact Ellis Clip | Ellis has also been assigned Clip, the notation used when the display caption is already attached.
+r_and Token Clip Table | The layout volunteer assigns Table to an exhibit with both Token and Clip.
+r_if Table Visit | A card assigned Table gets Visit, regardless of which row of the hall it occupies.
+r_if Paper Folder | Paper sends the entry to Folder, the listing used for the classroom archive.
+r_if Folder Away | The classroom archive adds Away to an entry filed as Folder.
+r_ifnot Away Visit | An entry with Away is specifically not Visit, since it remains outside the booth display.
+r_not Zora Visit | The organizer has recorded that Zora's separate project does not have Visit.
+q_logic Ellis Visit | Is Visit marked for the exhibit submitted by Ellis?
+
+@uk museum-drawer archives
+seed Lina Album Folio Spine | У картці Lina працівниця фонду звірила поле класифікації: там стоїть мітка {state}, а час приймання записано на іншому боці.
+r_if Album Index | Картку з міткою Album під час розбору записують під позначкою Index, навіть якщо її принесли вже після звичайної години сортування.
+r_if Index Verified | Перед підготовкою відкритого каталогу кожному записові з Index приписують Verified.
+r_if Verified Public | Для відкритого каталогу будь-який запис зі статусом Verified отримує Public, незалежно від того, у якій шухляді лежить картка.
+r_if Folio Review | Позначка Folio спрямовує запис на Review, тобто до списку для внутрішньої перевірки.
+r_ifnot Review Public | Для запису, віднесеного до Review, у відомості прямо зазначають відсутність Public.
+r_fact Marta Index | Запис Marta лежить в іншій теці, але позначка Index у ньому вже є.
+q_logic Lina Public | Чи має запис Lina позначку Public за наведеними правилами?
+
+@uk mountain-bus transit
+r_ifnot Stop Board | Заявка в черзі Stop однозначно не має допуску Board, навіть коли в автобусі ще є вільні місця.
+r_if Pine Gate | Якщо в бланку є Pine, диспетчер переносить заявку до списку Gate без повторного походу до каси.
+r_fact Toma Ticket | На заявці Toma чергова вже поставила Ticket після перевірки квитка.
+r_and Gate Ticket Queue | Якщо на одній заявці є Gate і Ticket, чергова приписує Queue.
+r_if Queue Board | Наявність Queue достатня для того, щоб у відомості з’явився допуск Board.
+seed Toma Pine Elm Fir | Під час звіряння відомості чергова прочитала {state} у полі класифікації заявки Toma.
+r_if Elm Stop | Позначка Elm спрямовує заявку в Stop для додаткової перевірки.
+r_fact Yara Queue | Заявку Yara розглядали окремо, і Queue там уже стоїть.
+q_logic Toma Board | Чи можна підтвердити допуск Board для заявки Toma?
+
+@uk bakery-trial food
+r_fact Nadiya Washed | Організаторка дегустації вже внесла Washed до картки Nadiya після огляду чистих таць.
+r_and Pear Washed Serving | Для запису, де є одночасно Pear і Washed, кухня ставить Serving, щоб його було видно в списку подач.
+r_if Serving Sample | Коли в картці стоїть Serving, випічку дозволяють подати на дегустацію і вписують Sample, не чекаючи на решту столів.
+seed Nadiya Pear Crumb Peel | У графі про начинку на картці Nadiya зараз зазначено {state}, а примітка про годину доставки є окремою.
+r_if Crumb Waiting | Картка з Crumb переходить у Waiting, доки пекарня готує іншу партію.
+r_ifnot Waiting Sample | Запис у Waiting прямо позначено як такий, що не має Sample.
+r_fact Iryna Serving | На картці Iryna з ранкової партії позначку Serving вже зроблено.
+q_logic Nadiya Sample | Чи є в картці Nadiya дозвіл Sample?
+
+@uk concert-notes music
+r_if Flute Stand | Заявки з Flute несуть на Stand, де помічниця звіряє, кому видано пюпітри.
+seed Oksana Flute Viola Oboe | У полі про категорію на заявці Oksana записано {state}, а годину репетиції дивляться на звороті.
+r_if Stand Score | Після перенесення заявки в Stand їй одразу ставлять Score за правилом цієї репетиційної зали.
+r_if Score Program | Наявність Score дозволяє внести Program, щоб заявку долучили до вечірньої програми.
+r_if Program Release | Заявку зі Program редактор програми позначає Release, не перепитуючи адміністратора.
+r_if Viola Store | Для Viola порядок інший: таку заявку переводять у Store на зберігання.
+r_ifnot Store Release | Позначка Store у журналі означає, що Release для цієї заявки прямо відхилено.
+r_not Halyna Release | Для Halyna у вчорашній заявці окремо зробили запис про відсутність Release.
+q_logic Oksana Release | Чи має заявка Oksana позначку Release?
+
+@uk pottery-shelf craft
+seed Mykola Azure Amber Ivory | На талоні Mykola у полі партії стоїть {state}; розміри виробу для цього рішення не використовують.
+r_if Azure Clay | Позначка Azure переводить талон у Clay для підготовки глини, навіть якщо полиця для наступної партії ще зайнята.
+r_if Clay Kiln | Із Clay талони за внутрішньою інструкцією майстерні отримують Kiln.
+r_if Kiln Finished | Талон із Kiln майстер одразу оформлює як Finished.
+r_if Amber Review | Позначка Amber закріплює за талоном Review, тобто чергу на додатковий огляд.
+r_ifnot Review Finished | Для Review в обліку прямо вказано, що Finished ще немає.
+r_fact Ostap Finished | Попереднє замовлення Ostap уже позначене Finished в тому самому журналі.
+q_logic Mykola Finished | Чи оформлено талон Mykola як Finished?
+
+@uk community-swap gardening
+r_if Dill Sort | Картки Dill переводять у Sort, список для розбору спільної скрині.
+r_if Sort Bundle | Картка зі списку Sort дістає Bundle, щоб під час обміну конверт не довелося шукати повторно.
+r_if Bundle Ticket | Запис із Bundle під час підготовки списку отримує Ticket.
+r_if Ticket Issue | Щойно є Ticket, відповідальна волонтерка ставить Issue без додаткового підпису.
+r_if Thyme Reserve | Запис Thyme натомість переходить у Reserve, доки перевіряють конверт із насінням.
+r_ifnot Reserve Issue | У списку на видачу Reserve є підставою прямо записати, що Issue немає.
+seed Vira Dill Thyme Tarragon | У картці Vira вид запису позначено як {state}; інших карток для цього конверта в цій шухляді немає.
+r_fact Taras Ticket | Для конверта Taras позначку Ticket зробили ще напередодні.
+q_logic Vira Issue | Чи стоїть Issue на записі для конверта Vira?
+
+@uk stone-exhibit education
+r_fact Bohdan Mount | На картці зразка Bohdan уже є Mount після перевірки стелажа; примітка стосується саме цього зразка.
+r_if Quartz Survey | Картку з Quartz помічниця додає до переліку Survey для екскурсії в залі.
+r_if Survey Trail | Наявність Survey означає, що картка дістає Trail і її можна долучити до пакета матеріалів екскурсовода.
+r_and Trail Mount Display | Позначку Display екскурсовод ставить тоді, коли на тій самій картці є і Trail, і Mount.
+seed Bohdan Quartz Slate Flint | У графі типу каменю на картці Bohdan переписано {state} з початкової бірки.
+r_if Slate Cabinet | Картки з Slate ідуть до Cabinet, тобто до шафи за демонстраційним столом.
+r_ifnot Cabinet Display | У переліку на показ прямо зазначено, що запис зі Cabinet не має Display.
+r_fact Lada Trail | Зразок Lada має Trail, але запис про Mount вище не належить цій картці.
+q_logic Bohdan Display | Чи є Display на картці зразка Bohdan?
+
+@uk fair-orders retail
+r_if Cherry Thread | Замовлення Cherry передають до Thread, окремої частини книги замовлень, з якою працюють ткалі.
+r_if Thread Roll | Коли картку переносять у Thread, ткалі вписують Roll, щоб пакувальниця могла легко знайти матеріал.
+r_if Roll Wrap | Позначка Roll є достатньою підставою одразу вписати Wrap на ту саму картку.
+r_if Wrap Crate | Після запису Wrap замовлення автоматично отримує Crate для вечірнього списку.
+r_if Crate Dispatch | У відомості на відправлення наявність Crate означає, що треба поставити Dispatch.
+seed Milena Cherry Birch Stone | У картці Milena після дзвінка покупчині у полі зразка стоїть {state}, інші графи дзвінок не зачепив.
+r_if Birch Counter | Картку з Birch передають до Counter, де покупчиня зможе оглянути зразок особисто.
+r_ifnot Counter Dispatch | Для замовлення в Counter прямо знімають Dispatch, хоч друк накладної міг відбутися раніше.
+r_fact Sofiya Wrap | Замовлення Sofiya з іншим номером уже має Wrap.
+q_logic Milena Dispatch | Чи позначено замовлення Milena як Dispatch?
+
+@uk manuscript-room library
+r_if Aster Tray | Заявки Aster помічник передає в Tray для перевірки перед роботою з рукописами.
+r_if Tray Seal | За правилами цього тижня самого запису Tray достатньо, щоб проставити Seal.
+r_fact Lesya Copy | На картці Lesya з минулого відвідування лишився Copy, і його сьогодні перевірили.
+r_and Seal Copy Permit | Охоронець вносить Permit, коли в одній картці є Seal і Copy.
+r_if Iris Review | Заявку Iris передають до Review, щоб відвідувач міг перевірити, що подав первинно.
+r_if Review Pause | Заявка з Review також дістає Pause, аби її помилково не опрацювали вдруге.
+r_ifnot Pause Permit | Наявність Pause прямо виключає позначку Permit.
+seed Lesya Aster Iris Clover | У копії біля входу на картці Lesya стоїть {state} як категорія заявки.
+r_not Ulyana Permit | Для Ulyana на окремій картці прямо записано, що Permit немає.
+q_logic Lesya Permit | Чи має читацька картка Lesya позначку Permit?
+
+@uk etching-exchange arts
+seed Roksolana Azure Sienna Copper | На картці Roksolana є лише один запис про колірну групу, {state}, скопійований з поля самого відбитка.
+r_if Azure Stand | Картка Azure одразу потрапляє в Stand для обмінного столу.
+r_fact Roksolana Caption | У цій картці Roksolana вже стоїть Caption, що підтверджує одержання опису відбитка.
+r_and Stand Caption Entry | Організатор ставить Entry, коли в одній картці є і Stand, і Caption.
+r_if Entry Ledger | Картка з Entry одразу дістає Ledger для поточної відомості.
+r_if Ledger Swap | Волонтери записують картку з Ledger як Swap у відомості обмінного столу.
+r_if Sienna Display | Відбитки Sienna ідуть у Display для показу в окремій вітрині.
+r_ifnot Display Swap | Наявність Display прямо означає, що Swap для цієї картки немає: показ не є обміном.
+r_fact Yaryna Stand | Є ще картка Yaryna з Stand, але вона не стосується відбитка Roksolana.
+q_logic Roksolana Swap | Чи позначено відбиток Roksolana як Swap?
+
+@uk winter-greenhouse gardening
+r_if Ivy Rain | Замовлення Ivy потрапляють до Rain, першої черги на столі для живців.
+r_if Rain Bench | На столі для живців кожному замовленню Rain приписують Bench після копіювання бирок.
+r_if Bench Heat | Картку з Bench переводять до Heat, незалежно від числа на календарі.
+r_if Heat Germinate | Замовлення Heat автоматично має Germinate у робочій відомості наглядачки.
+r_if Cedar Shelter | Замовлення Cedar переводять до Shelter на огляд біля неопалюваної полиці.
+r_if Shelter Chill | Усі картки Shelter позначають Chill ще до перевірки розмірів горщиків.
+r_ifnot Chill Germinate | Для Chill відомість прямо вказує відсутність Germinate на цьому етапі.
+seed Marichka Ivy Cedar Spruce | На бланку Marichka у полі виду рослини записано {state}, а запас вільних горщиків обліковують окремо.
+r_fact Zakhar Heat | Картка Zakhar була на попередній сторінці й уже має Heat.
+q_logic Marichka Germinate | Чи має замовлення Marichka позначку Germinate?
+
+@uk school-gallery school
+seed Pavlo Copper Parchment Porcelain | У картці виставки для Pavlo чергова переписала з бірки {state} як матеріал роботи.
+r_if Copper Entry | У книзі виставки робота Copper отримує Entry під час підготовки місць у залі.
+r_fact Pavlo Caption | Для Pavlo є також Caption: підпис до роботи вже прикріпили.
+r_and Entry Caption Stand | Волонтерка відводить місце Stand роботі, що має одночасно Entry і Caption.
+r_if Stand View | Якщо картці відвели Stand, їй ставлять View незалежно від ряду в залі.
+r_if Parchment Binder | Позначка Parchment переводить роботу до Binder, списку класного архіву.
+r_if Binder Archive | У класному архіві до запису Binder додають Archive ще до розкладання папок.
+r_ifnot Archive View | Для Archive прямо вказано відсутність View, бо робота лишається поза виставкою.
+r_not Ilya View | Для окремої роботи Ilya відповідальна вже записала, що View немає.
+q_logic Pavlo View | Чи отримала робота Pavlo позначку View?

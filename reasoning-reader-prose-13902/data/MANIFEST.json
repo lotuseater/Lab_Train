@@ -1,0 +1,157 @@
+{
+  "authored": {
+    "depth": {
+      "2": 21,
+      "3": 19,
+      "4": 6,
+      "5": 2,
+      "None": 24
+    },
+    "domains": {
+      "archives": 6,
+      "arts": 6,
+      "craft": 6,
+      "education": 6,
+      "food": 6,
+      "gardening": 12,
+      "library": 6,
+      "music": 6,
+      "retail": 6,
+      "school": 6,
+      "transit": 6
+    },
+    "languages": {
+      "en": 36,
+      "uk": 36
+    },
+    "rows": 72,
+    "sha256": "c02bcdf45300828dae8628347626c6c6132b0ac10245c2e7d810ca1b70f4657f",
+    "source_sha256": "b40d026d14a54d287b2aa7bf55e63fac3d14c720a1f92fe79c4bc6ed1f63b70a",
+    "worlds": 24
+  },
+  "candidate": {
+    "rows": 41458,
+    "sha256": "43a890e9e1fcb90f09435af14ab3995f6e8609f7b39a100487899dc8557d6986"
+  },
+  "excluded_held": {
+    "518": {
+      "commit": "e0b2fd7f21db3f2d233f468bbf8a1836b579b861",
+      "repo_path": "reasoning-scope-13833/held.jsonl.gz",
+      "rows": 256,
+      "sha256": "691c406e5a12a6f25fd8d19c1c72d85fe558540d662213a92878f8e0ccd7c430"
+    },
+    "520": {
+      "commit": "2046027b6b45245deb5aacfc7a847ea0ebc00c04",
+      "repo_path": "reasoning-plain-13855/held.jsonl.gz",
+      "rows": 320,
+      "sha256": "cca2874050f4bf41da7c9a0aeb3383be91e1321fe736d47dbdcdd6e2e1e2f3a2"
+    },
+    "525": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-transfer-13862/held.jsonl.gz",
+      "rows": 576,
+      "sha256": "93d50aec5cfa2113a18d2c68a7beb773ca619271237c360f5b26e216fcbf3485"
+    },
+    "legacy-dev": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/dev.jsonl.gz",
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+    },
+    "legacy-digits": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/digits.jsonl.gz",
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+    },
+    "legacy-held_all": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_all.jsonl.gz",
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+    },
+    "legacy-held_longcount": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_longcount.jsonl.gz",
+      "rows": 1152,
+      "sha256": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4"
+    },
+    "legacy-held_tollens": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_tollens.jsonl.gz",
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2"
+    },
+    "legacy-held_tollens_path": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_tollens_path.jsonl.gz",
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "legacy-long": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/long.jsonl.gz",
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    "legacy-other": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/other.jsonl.gz",
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+    },
+    "legacy-words": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/words.jsonl.gz",
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+    },
+    "prose-held_en.jsonl.gz": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-unseen-wording-20261230/data/held_en.jsonl.gz",
+      "rows": 1152,
+      "sha256": "01ba027e399e835c1b1cb45ec31e0d6a8ed33ed80e1b63526388fb94a6c8dd1f"
+    },
+    "prose-held_uk.jsonl.gz": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-unseen-wording-20261230/data/held_uk.jsonl.gz",
+      "rows": 1152,
+      "sha256": "3e149fcf663160c2cf703306f2f54ff05b7718b07fafae8facc33d7b2ffd084b"
+    },
+    "swap-en": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-query-swap-20261230/data/held_en.jsonl.gz",
+      "rows": 1152,
+      "sha256": "9f19461d7332c8c5d12799a03898c4e81859d9fa7978a76ab95d297d6703dd17"
+    },
+    "swap-uk": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-query-swap-20261230/data/held_uk.jsonl.gz",
+      "rows": 1152,
+      "sha256": "53ff542625dec9083ef33fe34867d2e9ee582fa05d4484994b39453bc99f46b3"
+    }
+  },
+  "member_order": [
+    "exact #527 materialized train",
+    "exact #525 train",
+    "authored prose train"
+  ],
+  "native_audited_commit": "84c204225d897e115559536d3064b33d8a6ca003",
+  "registered_in_native_catalog": false,
+  "role": "train-only B2 and C proposal",
+  "supplement": {
+    "rows": 648,
+    "sha256": "1d44c58f2273f12ad5e1d527afb3607f7d7806b8f343475f1d741e47e5299c3e"
+  },
+  "transfer": {
+    "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+    "path": "reasoning-transfer-13862/train.jsonl.gz",
+    "rows": 576,
+    "sha256": "537c51f699cd5f69a53e3cf0c424e326fc7b71ede824e04385cab85ae38d9725"
+  },
+  "unchanged_parent": {
+    "commit": "d9a2dc25cdd09eb2291e513411cdd4830f7fc76e",
+    "rows": 40810,
+    "sha256": "bb1221035eb3cb3f526c7c88cf83a5685b88dc85800d76e76f8130accf20909f"
+  }
+}
