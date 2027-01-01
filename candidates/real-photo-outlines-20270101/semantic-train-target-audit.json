@@ -1,0 +1,18 @@
+{
+  "rows": 332,
+  "photos": 75,
+  "target_masks": 66,
+  "counts": {
+    "point_conditioned_mask": 132,
+    "unassisted_outlined": 132,
+    "unassisted_target_absent": 54,
+    "unassisted_ambiguous_target": 14
+  },
+  "grid_side": 24,
+  "min_iou": 0.6458804523424879,
+  "median_iou": 0.891360793107518,
+  "mean_iou": 0.8624797683929782,
+  "max_runs": 67,
+  "train_jsonl_sha256": "2cd439ac2413ffd173065cfe403ca54fe0c907d041a2860c0b98486b7760c8a0",
+  "sourceRun": 53113310645
+}
