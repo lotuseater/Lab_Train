@@ -26,12 +26,12 @@ def records(path, inventory, name):
     return rows
 
 
-def read_inputs(frames):
-    manifest = json.loads((HOME / "data/MANIFEST.json").read_bytes())
-    grid.check(manifest["asset_manifest_sha256"] == ASSET_PIN, "held asset pin")
+def read_inputs(frames, *, home=HOME, split="held", asset_pin=ASSET_PIN, views=130, rows=1040):
+    manifest = json.loads((home / "data/MANIFEST.json").read_bytes())
+    grid.check(manifest["asset_manifest_sha256"] == asset_pin and manifest["split"] == split, "held asset pin")
     files = manifest["files"]
-    inputs = records(HOME / "data", files, "held/inputs.jsonl.gz")
-    controls = {row["id"]: row for row in records(HOME / "data", files, "held/controls.jsonl.gz")}
+    inputs = records(home / "data", files, f"{split}/inputs.jsonl.gz")
+    controls = {row["id"]: row for row in records(home / "data", files, f"{split}/controls.jsonl.gz")}
     cache = {}
 
     def pixels(key):
@@ -63,7 +63,7 @@ def read_inputs(frames):
         rgb.append(photo)
         clean.append(reference)
         cues.append(mark)
-    grid.check(len(set(names)) == 130 and len(names) == 1040, "held view count")
+    grid.check(len(set(names)) == views and len(names) == rows, "held view count")
     paths = {key: frames / (key + ".png") for key in sorted(set(names))}
     return files, inputs, controls, paths, names, *(torch.stack(items) for items in (rgb, clean, cues))
 
