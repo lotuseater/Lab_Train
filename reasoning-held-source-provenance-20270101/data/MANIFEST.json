@@ -1,0 +1,65 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 720,
+      "sha256": "004a7b4d5a5cab28314ade65842ee03f92cf1d44f96c415bc0ac164877712b8e"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 360,
+      "sha256": "a579d9ae5e66f65b49789039ed6bc007fbffb92289da3358c3b78c9b1ee4453d"
+    },
+    "held-native-witness.jsonl.gz": {
+      "rows": 576,
+      "sha256": "3cbf4535a8d5c201595cbe3330542cf372143d22546ef281a07c4acc3064bb42"
+    }
+  },
+  "generator": "source-provenance-held-v1",
+  "license": "lab-generated",
+  "seed": 1364201,
+  "split": "held-only",
+  "train_audit": {
+    "432": {
+      "cycle_anywhere": 0,
+      "logic": 16477,
+      "path": "reasoning-formal-expanded-20270101/data/train.jsonl.gz",
+      "query_on_cycle": 0,
+      "query_on_cycle_labels": {},
+      "sha256": "038a4b9f5350ddec9f37fa91479bc7ba2831c3affff039db5118b8fa6195ac4d",
+      "source_commit": "0f027857ba29318b665790e04e54703e6dc26123",
+      "total": 48627
+    },
+    "474": {
+      "cycle_anywhere": 0,
+      "logic": 480,
+      "path": "reasoning-formal-expanded-20270101/path-omission-retention-v1/addon.train.jsonl.gz",
+      "query_on_cycle": 0,
+      "query_on_cycle_labels": {},
+      "sha256": "05e5f784ef3bb6f82d180fd3ffc4e3e51d88402ebd26f18564bb0359967917a6",
+      "source_commit": "c7a7ec2629909f5aa2164a2ee3222bc9f62f5dcc",
+      "total": 480
+    },
+    "481": {
+      "cycle_anywhere": 1152,
+      "logic": 2304,
+      "path": "reasoning-cyclic-implications-20270101/data/train/formal.jsonl.gz",
+      "query_on_cycle": 960,
+      "query_on_cycle_labels": {
+        "false": 384,
+        "true": 192,
+        "unknown": 384
+      },
+      "sha256": "10773789077b2b46431a258136a13c44083cfb84ed7dba1039dd56bf97461a9a",
+      "source_commit": "4337a41660163fbab338f4f07a25c0575fe8436d",
+      "total": 2304
+    },
+    "481_pairs": {
+      "branch_answer_flips": 0,
+      "branch_pairs": 384,
+      "off_person_answer_flips": 0,
+      "off_person_pairs": 384,
+      "seeded_answer_flips": 384,
+      "seeded_pairs": 384
+    }
+  },
+  "worlds": 24
+}
