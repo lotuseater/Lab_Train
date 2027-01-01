@@ -1,0 +1,23 @@
+{
+  "baseline_accepted": 260,
+  "baseline_threshold": 0,
+  "calibration_foreground": 384,
+  "calibration_manifest_sha256": "229bcb06bdcf4a883403e36014d526648e87dc542ae4158c451133061266193d",
+  "calibration_packet_sha256": "889cfbc7a55012ebc33076c4ca8a04383c33dd133b3180a6950620e05a8de191",
+  "calibration_sources": 48,
+  "candidate_accepted": 260,
+  "candidate_threshold": -0.2872506082057953,
+  "policy": "closest_foreground_coverage_prefer_no_undershoot",
+  "provenance": {
+    "baseline": "eb267f918d17358188f9270d5446cfc52a454b9ff31451a866444d059b152ef9",
+    "candidate": "a309845123061b1518af045d64a66089a02f387e837076cb83ee8aa4a81d635a",
+    "mask": "3b2236261f7ed1b6d2ff5ea165f635d1d522a883f5ceed80b2dc334e2bd61534",
+    "preprocess": "a466f3420cade7026f6b3723b5bd4f4ea767087ca5f86acd39cc771e2cb7feea"
+  },
+  "version": 1,
+  "policy_sha256": "efc2cfe0481b30fbc9930413a72f5746ba28a0e28217941dabe604e5b1be0bf5",
+  "run": 53172121126,
+  "job": 164656442130,
+  "artifact_id": 18415253319,
+  "artifact_expires_at": "2027-04-01T17:18:45Z"
+}
