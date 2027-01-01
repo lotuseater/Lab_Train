@@ -1,0 +1,177 @@
+{
+  "330-held-notices": {
+    "raw_target_width_rows": {
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "48": 0,
+      "64": 0
+    },
+    "rows": 5760,
+    "sources": [
+      {
+        "commit": "5b461593d8ccb38d6c0191e8a4e670642804f449",
+        "path": "reasoning-dated-arithmetic-20261229/data/held-input.jsonl.gz",
+        "rows": 5760,
+        "sha256": "375dcf80a8c07e9537ee8a4b86ca0992835355959c63a7b738b9f53cf1264c98"
+      }
+    ],
+    "visible_histogram": {
+      "3": 1170,
+      "4": 1920,
+      "5": 1920,
+      "6": 750
+    }
+  },
+  "330-train-notices": {
+    "raw_target_width_rows": {
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "48": 0,
+      "64": 0
+    },
+    "rows": 11520,
+    "sources": [
+      {
+        "commit": "5b461593d8ccb38d6c0191e8a4e670642804f449",
+        "path": "reasoning-dated-arithmetic-20261229/data/train.jsonl.gz",
+        "rows": 11520,
+        "sha256": "9a095c5c80606749b960d5202a919ed8f7cd22f5d46c06ff97ed76926c2511b7"
+      }
+    ],
+    "visible_histogram": {
+      "3": 2340,
+      "4": 3840,
+      "5": 3840,
+      "6": 1500
+    }
+  },
+  "340-train-full": {
+    "raw_target_width_rows": {
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "48": 0,
+      "64": 0
+    },
+    "rows": 96,
+    "sources": [
+      {
+        "commit": "7495b85ee5f0fbceb96c77a925edc2ddf97e76f0",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-replay-smoke-v1/full/train.jsonl.gz",
+        "rows": 96,
+        "sha256": "d2bf8a98efe2552b855c2424e7c1d1350a0c0c0a156914da144ff0e51a5d028d"
+      }
+    ],
+    "visible_histogram": {
+      "3": 24,
+      "4": 30,
+      "5": 42
+    }
+  },
+  "346-held-full": {
+    "raw_target_width_rows": {
+      "8": 24,
+      "16": 6,
+      "32": 0,
+      "48": 0,
+      "64": 0
+    },
+    "rows": 48,
+    "sources": [
+      {
+        "commit": "3832a33cdd6a9228c7971e1d6fa2b638d0048c97",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-v1/history.jsonl.gz",
+        "rows": 48,
+        "sha256": "26e858fea38a4e7189e9791b37b1f1b437346be6d5c2877e4c93a5f0a3d1177f"
+      }
+    ],
+    "visible_histogram": {
+      "7": 12,
+      "8": 24,
+      "13": 6,
+      "16": 6
+    }
+  },
+  "348-held-full": {
+    "raw_target_width_rows": {
+      "8": 198,
+      "16": 0,
+      "32": 0,
+      "48": 0,
+      "64": 0
+    },
+    "rows": 1152,
+    "sources": [
+      {
+        "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-01/history.jsonl.gz",
+        "rows": 192,
+        "sha256": "8d31fa509342f585b8bd16213bc926ba8af084469e4454d2fdf644a232c5e4fe"
+      },
+      {
+        "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-02/history.jsonl.gz",
+        "rows": 192,
+        "sha256": "1d833a9d71f9f2df4b7bdda4a6c667389efc5e4768475142e684aecd5887f8d4"
+      },
+      {
+        "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-03/history.jsonl.gz",
+        "rows": 192,
+        "sha256": "20439467c5ceca292057abf445e8ae4f9dc85876a382203dbc0af1f062d98298"
+      },
+      {
+        "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-04/history.jsonl.gz",
+        "rows": 192,
+        "sha256": "26b2153742c9672e405284dae0915b9fd2e081357eb6d0f11478f7df27af3cda"
+      },
+      {
+        "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-05/history.jsonl.gz",
+        "rows": 192,
+        "sha256": "cfac3a944419ef409d286613a3136dbf47fdbae7a67bafdfb84e79ab7904766f"
+      },
+      {
+        "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-06/history.jsonl.gz",
+        "rows": 192,
+        "sha256": "ce276c96d1e2288a3df1833256c067896c8a3773efca8d581dfad6f307d0c71f"
+      }
+    ],
+    "visible_histogram": {
+      "4": 66,
+      "5": 168,
+      "6": 234,
+      "7": 330,
+      "8": 198,
+      "9": 156
+    }
+  },
+  "471-train-full": {
+    "raw_target_width_rows": {
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "48": 0,
+      "64": 0
+    },
+    "rows": 11232,
+    "sources": [
+      {
+        "commit": "9044aae86563628df22fe3d43119e9c2caa41a0e",
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-replay-expanded-v1/data/train.jsonl.gz",
+        "rows": 11232,
+        "sha256": "3e6779ea1af1b62711d45b2e9eb3b9ae5c0dece3629a609843679b3e9d654e3f"
+      }
+    ],
+    "visible_histogram": {
+      "3": 2208,
+      "4": 3696,
+      "5": 3828,
+      "6": 1500
+    }
+  }
+}

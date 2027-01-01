@@ -1,0 +1,26 @@
+{
+  "absent_correct_is_unknown": 30,
+  "all_stale_and_swapped_change_reference": 120,
+  "independent_swap_pairs": 30,
+  "past_collision_counts": {
+    "ids": 0,
+    "normalized_prompts": 0,
+    "visible_payloads": 0
+  },
+  "quality_used_as_training": false,
+  "rejection_visible_nodes": 65,
+  "rows_per_present_arm_by_visible_width": {
+    "8": 24,
+    "16": 24,
+    "32": 24,
+    "48": 24,
+    "64": 24
+  },
+  "rows_per_scope": {
+    "current": 30,
+    "retrospective": 30,
+    "undated": 30,
+    "unknown": 30
+  },
+  "worlds": 60
+}
