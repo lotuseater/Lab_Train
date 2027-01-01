@@ -1,0 +1,33 @@
+{
+  "checked_held_rows": 2763,
+  "exact_held_or_exclusion_overlap": 0,
+  "history_pairs": 400,
+  "independent_history_answers": 800,
+  "order_invariant_pair_complete_at_most": 0,
+  "order_invariant_row_accuracy_at_most": 0.5,
+  "ordinary_groups": 2400,
+  "rows": 3200,
+  "strata": {
+    "en/analysis": 200,
+    "en/english-evidence": 200,
+    "en/language": 200,
+    "en/mathematics": 200,
+    "en/memory-history-exchange": 100,
+    "en/memory-history-reset": 100,
+    "en/memory-history-scale": 100,
+    "en/memory-history-transfer": 100,
+    "en/probability": 200,
+    "en/recall": 200,
+    "uk/analysis": 200,
+    "uk/mathematics": 200,
+    "uk/memory-history-exchange": 100,
+    "uk/memory-history-reset": 100,
+    "uk/memory-history-scale": 100,
+    "uk/memory-history-transfer": 100,
+    "uk/planning": 200,
+    "uk/probability": 200,
+    "uk/recall": 200,
+    "uk/ukrainian": 200
+  },
+  "train_sha256": "ed736bd34e55326cdc3c2312423cf37706d472b4f9d73321476e3a72bf2e0ef3"
+}

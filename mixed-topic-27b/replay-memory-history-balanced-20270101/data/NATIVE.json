@@ -1,0 +1,151 @@
+{
+  "effective_sha256": "1aa40d9703fc91beb33ebe671a8597b3603b97ba83a832501a01de98d0b39b26",
+  "excluded_rows": 0,
+  "history_targets": 14572,
+  "node_capacity": 32,
+  "raw_sha256": "38a892497bf70a3389e3f1cf59f1254f9484392a8adf679a3eaafa00a2abfcb8",
+  "rows": 3200,
+  "strata": {
+    "en/analysis": {
+      "answer": 4400,
+      "max_length": 81,
+      "max_statements": 5,
+      "prompt": 8097,
+      "rows": 200
+    },
+    "en/english-evidence": {
+      "answer": 3876,
+      "max_length": 119,
+      "max_statements": 5,
+      "prompt": 8793,
+      "rows": 200
+    },
+    "en/language": {
+      "answer": 775,
+      "max_length": 75,
+      "max_statements": 3,
+      "prompt": 7550,
+      "rows": 200
+    },
+    "en/mathematics": {
+      "answer": 3883,
+      "max_length": 176,
+      "max_statements": 5,
+      "prompt": 16246,
+      "rows": 200
+    },
+    "en/memory-history-exchange": {
+      "answer": 1512,
+      "max_length": 128,
+      "max_statements": 9,
+      "prompt": 10796,
+      "rows": 100
+    },
+    "en/memory-history-reset": {
+      "answer": 1512,
+      "max_length": 133,
+      "max_statements": 9,
+      "prompt": 11120,
+      "rows": 100
+    },
+    "en/memory-history-scale": {
+      "answer": 1554,
+      "max_length": 128,
+      "max_statements": 9,
+      "prompt": 10818,
+      "rows": 100
+    },
+    "en/memory-history-transfer": {
+      "answer": 1502,
+      "max_length": 133,
+      "max_statements": 9,
+      "prompt": 11304,
+      "rows": 100
+    },
+    "en/probability": {
+      "answer": 2869,
+      "max_length": 384,
+      "max_statements": 23,
+      "prompt": 44566,
+      "rows": 200
+    },
+    "en/recall": {
+      "answer": 759,
+      "max_length": 96,
+      "max_statements": 5,
+      "prompt": 10388,
+      "rows": 200
+    },
+    "uk/analysis": {
+      "answer": 5060,
+      "max_length": 109,
+      "max_statements": 4,
+      "prompt": 12881,
+      "rows": 200
+    },
+    "uk/mathematics": {
+      "answer": 5286,
+      "max_length": 209,
+      "max_statements": 7,
+      "prompt": 18621,
+      "rows": 200
+    },
+    "uk/memory-history-exchange": {
+      "answer": 2116,
+      "max_length": 215,
+      "max_statements": 9,
+      "prompt": 18384,
+      "rows": 100
+    },
+    "uk/memory-history-reset": {
+      "answer": 2108,
+      "max_length": 216,
+      "max_statements": 9,
+      "prompt": 18516,
+      "rows": 100
+    },
+    "uk/memory-history-scale": {
+      "answer": 2164,
+      "max_length": 209,
+      "max_statements": 9,
+      "prompt": 18192,
+      "rows": 100
+    },
+    "uk/memory-history-transfer": {
+      "answer": 2104,
+      "max_length": 219,
+      "max_statements": 9,
+      "prompt": 19138,
+      "rows": 100
+    },
+    "uk/planning": {
+      "answer": 4135,
+      "max_length": 130,
+      "max_statements": 3,
+      "prompt": 14296,
+      "rows": 200
+    },
+    "uk/probability": {
+      "answer": 8132,
+      "max_length": 337,
+      "max_statements": 10,
+      "prompt": 34920,
+      "rows": 200
+    },
+    "uk/recall": {
+      "answer": 853,
+      "max_length": 114,
+      "max_statements": 5,
+      "prompt": 15855,
+      "rows": 200
+    },
+    "uk/ukrainian": {
+      "answer": 4756,
+      "max_length": 371,
+      "max_statements": 14,
+      "prompt": 24848,
+      "rows": 200
+    }
+  },
+  "total_targets": 59356
+}
