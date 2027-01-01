@@ -1,0 +1,30 @@
+{
+  "geometry_scout_worlds": {
+    "held": 54,
+    "train": 87
+  },
+  "published_held_worlds": 0,
+  "published_train_worlds": 66,
+  "reviewed_background_proposals": 30,
+  "rights_status": {
+    "rights_verified": 246,
+    "unavailable_or_unverified": 56
+  },
+  "screen_candidates": 302,
+  "train_family_worlds": {
+    "birds": 11,
+    "everyday items": 4,
+    "farm animals": 9,
+    "flowers and plants": 9,
+    "furniture": 5,
+    "produce": 9,
+    "tableware and containers": 11,
+    "transport": 8
+  },
+  "upstream_sha256": {
+    "classes.csv": "2fa47fb1b87e71c90b9fbee2dc1184eb8c59601bb811ea4424b200653cedff8e",
+    "images.csv": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+    "labels.csv": "d5ff236d3cdbba36dac1ee6f7fdf9a26934205cbec5b933b0872722e2b6d3417",
+    "seg.csv": "a876ff7a1a68de771e668baa9886f0ca2331992cd4af5497401be41828a5de89"
+  }
+}

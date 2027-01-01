@@ -1,0 +1,105 @@
+{
+  "answer_tokens": {
+    "train/gap-0/en/outlined": {
+      "max": 348,
+      "rows": 384,
+      "sum": 41942,
+      "with_one_eos": 42326
+    },
+    "train/gap-0/en/target_absent": {
+      "max": 7,
+      "rows": 120,
+      "sum": 840,
+      "with_one_eos": 960
+    },
+    "train/gap-0/uk/outlined": {
+      "max": 348,
+      "rows": 384,
+      "sum": 41942,
+      "with_one_eos": 42326
+    },
+    "train/gap-0/uk/target_absent": {
+      "max": 7,
+      "rows": 120,
+      "sum": 840,
+      "with_one_eos": 960
+    },
+    "train/gap-64/en/outlined": {
+      "max": 348,
+      "rows": 384,
+      "sum": 41942,
+      "with_one_eos": 42326
+    },
+    "train/gap-64/en/target_absent": {
+      "max": 7,
+      "rows": 120,
+      "sum": 840,
+      "with_one_eos": 960
+    },
+    "train/gap-64/uk/outlined": {
+      "max": 348,
+      "rows": 384,
+      "sum": 41942,
+      "with_one_eos": 42326
+    },
+    "train/gap-64/uk/target_absent": {
+      "max": 7,
+      "rows": 120,
+      "sum": 840,
+      "with_one_eos": 960
+    },
+    "train/gap-8/en/outlined": {
+      "max": 348,
+      "rows": 384,
+      "sum": 41942,
+      "with_one_eos": 42326
+    },
+    "train/gap-8/en/target_absent": {
+      "max": 7,
+      "rows": 120,
+      "sum": 840,
+      "with_one_eos": 960
+    },
+    "train/gap-8/uk/outlined": {
+      "max": 348,
+      "rows": 384,
+      "sum": 41942,
+      "with_one_eos": 42326
+    },
+    "train/gap-8/uk/target_absent": {
+      "max": 7,
+      "rows": 120,
+      "sum": 840,
+      "with_one_eos": 960
+    }
+  },
+  "distinct_distractor_photos": {
+    "gap-0": 0,
+    "gap-64": 64,
+    "gap-8": 8
+  },
+  "masks": 132,
+  "mean_letterbox_codec_iou": 0.8776289123066268,
+  "min_dhash_to_prior": 14,
+  "min_dhash_within": 16,
+  "min_letterbox_codec_iou": 0.7359050445103857,
+  "split_report": {
+    "train/gap-0": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 504,
+      "rows": 1008
+    },
+    "train/gap-64": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 504,
+      "rows": 1008
+    },
+    "train/gap-8": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 504,
+      "rows": 1008
+    }
+  },
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "worlds": 66
+}

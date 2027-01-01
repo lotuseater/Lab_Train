@@ -14,14 +14,15 @@ from PIL import Image
 from assets import HOME, SIZE, author, digest, estimate_hash, historical, lines, prepare, write_image, write_jsonl
 
 
-def materialize(repo, zips, cache, out):
-    pins, prior, hashes = historical(repo)
+def materialize(repo, zips, cache, out, *, selection=HOME/"selection.jsonl",
+                source_history=historical, asset_id="independent-photo-history-v1-assets"):
+    pins, prior, hashes = source_history(repo)
     source_ids = {r["photo_id"] for r in prior}
     photo_ids = {r["source_rights"]["flickr_photo_id"] for r in prior}
     photos_sha = {r["archive_jpeg_sha256"] for r in prior}
     authors = {author(r["source_rights"]["creator_profile"]) for r in prior}
     credits = {r["source_rights"]["credit_in_open_images"].casefold() for r in prior}
-    selected = lines(HOME/"selection.jsonl")
+    selected = lines(selection)
     selected_ids = {r["id"] for r in selected}
     annotation = zips.parent/"seg.csv"
     masks_by_source = defaultdict(list)
@@ -91,8 +92,8 @@ def materialize(repo, zips, cache, out):
     write_jsonl(out/"masks.jsonl",masks)
     files = {f.relative_to(out).as_posix():digest(f.read_bytes())
              for f in sorted(out.rglob("*")) if f.is_file() and f.name != "MANIFEST.json"}
-    spec = dict(id="independent-photo-history-v1-assets",size=SIZE,grid=48,
-                selection_sha256=digest((HOME/"selection.jsonl").read_bytes()),
+    spec = dict(id=asset_id,size=SIZE,grid=48,
+                selection_sha256=digest(selection.read_bytes()),
                 segmentation_index_sha256=digest(annotation.read_bytes()),previous_pins=pins,files=files)
     (out/"MANIFEST.json").write_text(json.dumps(spec,sort_keys=True,indent=2)+"\n")
     print(json.dumps(dict(photos=len(photos),masks=len(masks),
