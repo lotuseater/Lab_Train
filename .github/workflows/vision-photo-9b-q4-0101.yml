@@ -1,0 +1,86 @@
+name: Held 9B public Q4 CPU photo smoke
+on:
+  pull_request:
+    branches: [main]
+    paths: [".github/workflows/vision-photo-9b-q4-0101.yml"]
+permissions:
+  contents: read
+jobs:
+  photo:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      HF_REPO: unsloth/Qwen3.5-9B-GGUF
+      MODEL_LABEL: Qwen3.5-9B-public-GGUF-Q4_K_M
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-pilot-20261230
+            candidates/real-photo-outlines-20270101
+      - name: Provision pinned CPU executable, public weights and photo decoder
+        shell: bash
+        run: |
+          python3 -m pip install huggingface-hub==1.6.0
+          npm install --prefix "$RUNNER_TEMP/outline-deps" --ignore-scripts --no-save jpeg-js@0.4.4
+          ln -s "$RUNNER_TEMP/outline-deps/node_modules" candidates/real-photo-outlines-20270101/node_modules
+          mkdir -p "$RUNNER_TEMP/llama"
+          curl --fail --location --retry 2 -o "$RUNNER_TEMP/llama.tar.gz" -- "https://github.com/ggml-org/llama.cpp/releases/download/b13880/llama-b13880-bin-ubuntu-x64.tar.gz"
+          printf '%s  %s\n' '968a0f3ce8e134d4495c13cbe3eedbbbd3f41e5955024181b2bdbf8d9d5cb2f6' "$RUNNER_TEMP/llama.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/llama.tar.gz" -C "$RUNNER_TEMP/llama"
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib
+          from huggingface_hub import HfApi, hf_hub_download
+          repo = os.environ["HF_REPO"]
+          info = HfApi().model_info(repo, files_metadata=True)
+          model = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower() == "qwen3.5-9b-q4_k_m.gguf"]
+          projectors = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower().startswith("mmproj") and x.rfilename.endswith(".gguf")]
+          projector = [x for x in projectors if pathlib.PurePosixPath(x.rfilename).name.lower() == "mmproj-f16.gguf"]
+          if not projector and len(projectors) == 1:
+              projector = projectors
+          if len(model) != 1 or len(projector) != 1:
+              raise ValueError(f"expected exact Q4_K_M weights and one vision projector, found model={model}, projector={projectors}")
+          receipt = {"repo": repo, "revision": info.sha, "files": {}}
+          for key, item in (("model", model[0]), ("projector", projector[0])):
+              path = hf_hub_download(repo, item.rfilename, revision=info.sha)
+              with open(path, "rb") as stream:
+                  digest = hashlib.file_digest(stream, "sha256").hexdigest()
+              expected = {"model":"03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8", "projector":"f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"}
+              if not item.lfs or digest != item.lfs.sha256 or digest != expected[key]:
+                  raise ValueError("hash mismatch for " + item.rfilename)
+              receipt["files"][key] = {"path": path, "filename": item.rfilename, "sha256": digest}
+          out = pathlib.Path(os.environ["RUNNER_TEMP"])
+          (out / "outline9-model.json").write_text(json.dumps(receipt, indent=2))
+          print(json.dumps(receipt))
+          PY
+      - name: Run matched direct-outline and native-box 9B smoke
+        working-directory: candidates/real-photo-outlines-20270101
+        shell: bash
+        run: |
+          server=$(find "$RUNNER_TEMP/llama" -type f -name llama-server -print -quit)
+          test -x "$server"
+          export LD_LIBRARY_PATH="$(dirname "$server"):${LD_LIBRARY_PATH:-}"
+          model=$(jq -r '.files.model.path' "$RUNNER_TEMP/outline9-model.json")
+          projector=$(jq -r '.files.projector.path' "$RUNNER_TEMP/outline9-model.json")
+          revision=$(jq -r '.revision' "$RUNNER_TEMP/outline9-model.json")
+          "$server" -m "$model" --mmproj "$projector" --alias "$MODEL_LABEL" -ngl 0 --no-mmproj-offload --host 127.0.0.1 --port 18091 -c 2048 -t 4 -np 1 --reasoning off --no-webui > "$RUNNER_TEMP/outline9-server.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 100); do
+            if curl -fsS http://127.0.0.1:18091/health >/dev/null; then break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then tail -n 50 "$RUNNER_TEMP/outline9-server.log"; exit 1; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:18091/health
+          for mode in direct box; do
+            node capture-llama.mjs 18091 "$MODEL_LABEL" "$revision" "$RUNNER_TEMP/outline9-$mode.jsonl" "$mode"
+            node compare-model-outlines.mjs "$RUNNER_TEMP/outline9-$mode.jsonl" > "$RUNNER_TEMP/outline9-$mode-result.json"
+            cat "$RUNNER_TEMP/outline9-$mode-result.json"
+          done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: held-9b-q4-photos
+          path: ${{ runner.temp }}/outline9-*
