@@ -3,6 +3,7 @@ import {readFileSync, writeFileSync} from "node:fs";
 import {dirname, resolve} from "node:path";
 import {fileURLToPath} from "node:url";
 import {outlineScore, overlaySvg, rows} from "./outline.mjs";
+import {scorePairs, trainingLocationPrior} from "./panel.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const readText = file => readFileSync(file, "utf8");
@@ -38,18 +39,11 @@ function verify() {
   return Object.fromEntries(Object.entries(data).map(([key, points]) => [key, points.length]));
 }
 
-function evaluate(predictionFile) {
-  const rows = readText(predictionFile).trim().split("\n").filter(Boolean).map(line => JSON.parse(line));
-  const predictions = new Map(rows.map(row => [row.id, row.answer]));
-  if (predictions.size !== rows.length) throw new Error("duplicate prediction id");
-  const allowed = new Set([...data.held, ...data.controls].map(row => row.id));
-  for (const id of predictions.keys()) {
-    if (!allowed.has(id)) throw new Error("unexpected evaluation id: " + id);
-  }
+function evaluate(lookup) {
   const scored = [...data.held, ...data.controls].map(row => {
-    const hasPrediction = predictions.has(row.id);
+    const answer = lookup(row);
     return {id: row.id, sourceGroup: row.source_group, language: row.language, referenceStatus: row.answer.status,
-      ...outlineScore(row.answer, predictions.get(row.id)), hasPrediction};
+      ...outlineScore(row.answer, answer), hasPrediction: answer !== undefined};
   });
   const byStatus = {};
   for (const status of ["outlined", "target_absent", "need_image"]) {
@@ -58,7 +52,18 @@ function evaluate(predictionFile) {
       passed: cohort.filter(row => row.pass).length, wellFormed: cohort.filter(row => row.valid).length};
     if (status === "outlined") byStatus[status].meanIou = cohort.reduce((sum, row) => sum + row.iou, 0) / cohort.length;
   }
-  return {byStatus, rows: scored};
+  return {byStatus, pairs: scorePairs(data.held, lookup), rows: scored};
+}
+
+function readPredictions(predictionFile) {
+  const rows = readText(predictionFile).trim().split("\n").filter(Boolean).map(line => JSON.parse(line));
+  const predictions = new Map(rows.map(row => [row.id, row.answer]));
+  if (predictions.size !== rows.length) throw new Error("duplicate prediction id");
+  const allowed = new Set([...data.held, ...data.controls].map(row => row.id));
+  for (const id of predictions.keys()) {
+    if (!allowed.has(id)) throw new Error("unexpected evaluation id: " + id);
+  }
+  return row => predictions.get(row.id);
 }
 
 const [command, arg, out, prediction] = process.argv.slice(2);
@@ -67,7 +72,10 @@ switch (command) {
     console.log(JSON.stringify(verify()));
     break;
   case "score":
-    console.log(JSON.stringify(evaluate(arg), null, 2));
+    console.log(JSON.stringify(evaluate(readPredictions(arg)), null, 2));
+    break;
+  case "baseline":
+    console.log(JSON.stringify(evaluate(trainingLocationPrior(data.train)), null, 2));
     break;
   case "render": {
     const row = [...data.train, ...data.held].find(item => item.id === arg);
@@ -76,5 +84,5 @@ switch (command) {
     writeFileSync(out, overlaySvg(answer, verifiedJpeg(row).toString("base64")));
     break;
   }
-  default: throw new Error("use verify, score PREDICTIONS.jsonl, or render ROW_ID OUT.svg [PREDICTION.json]");
+  default: throw new Error("use verify, baseline, score PREDICTIONS.jsonl, or render ROW_ID OUT.svg [PREDICTION.json]");
 }
