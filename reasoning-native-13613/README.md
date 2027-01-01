@@ -49,3 +49,13 @@ Decompressed SHA256 with Python 3.12:
 
     7ec8442f51ee49123d7eceadbc04ae350d1e005dc7d075e4c674a835b241fa7b  gap.jsonl
     d1a7b34b5f47cc301748f28a24e24f774ca97db95e0bd487c9bd1127fddbb2f6  broken.jsonl
+
+## W72 gap read-only twin
+
+Run `python3 gap_twin.py /path/to/solve_fields NEW_DIRECTORY` with
+Python 3.12. Native uses the committed compressed bytes. This optional
+evaluation twin preserves the W72 train digest and replaces the two
+unknown halves in w72-trait. Dev holds direct then gap. Words holds front
+then broken. Long stays novel then partial. The same 16 groups recur
+across panels. Use the panel field to count them. No rows are new
+training examples. Never combine the twins as independent evidence.
