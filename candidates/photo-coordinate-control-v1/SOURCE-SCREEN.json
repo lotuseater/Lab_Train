@@ -1,0 +1,22 @@
+{
+  "accepted": {
+    "animals": 41,
+    "buildings": 4,
+    "made objects": 20
+  },
+  "acquisition_pool": 751,
+  "geometry_options": {
+    "animals": 83,
+    "buildings": 6,
+    "made objects": 57
+  },
+  "review_atlas": {
+    "animals": 53,
+    "buildings": 6,
+    "made objects": 38
+  },
+  "rights_status": {
+    "rights_verified": 594,
+    "unavailable_or_unverified": 157
+  }
+}

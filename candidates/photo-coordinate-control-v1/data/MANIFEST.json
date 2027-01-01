@@ -1,0 +1,33 @@
+{
+  "asset_manifest_sha256": "23539bb76753dee88eef6e5f72a4ffa7451a4b34ed36053ef49f6b0b75dff627",
+  "files": {
+    "frames.jsonl.gz": {
+      "rows": 650,
+      "sha256": "bb376e54b7f1b6e2eefbf35478b3e9b425c0930d9975898d3d842eaa0bab8bfc"
+    },
+    "held/controls.jsonl.gz": {
+      "rows": 1040,
+      "sha256": "cd8e2eb1d4dca7aba3aa2be045be57ad306debb508d7df641b63ffc1ded2fca1"
+    },
+    "held/inputs.jsonl.gz": {
+      "rows": 1040,
+      "sha256": "61b00728f79615562c0bc74b79c242b9dbcd41c89407b2bd474c6b201369501c"
+    },
+    "held/key.jsonl.gz": {
+      "rows": 1040,
+      "sha256": "2fe3282723771afc37765df66249c5e4d29f8fe3d094fe5d139af7bd1f296d07"
+    }
+  },
+  "folded_worlds": {
+    "0": 14,
+    "1": 13,
+    "2": 13,
+    "3": 13,
+    "4": 12
+  },
+  "id": "photo-coordinate-control-v1",
+  "pairs": 520,
+  "rows": 1040,
+  "split": "held",
+  "worlds": 65
+}

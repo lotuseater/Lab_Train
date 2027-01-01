@@ -1,0 +1,26 @@
+{
+  "boundary_distance_pixels": [
+    11.180339887498949,
+    15.0,
+    15.524174696260024
+  ],
+  "exact_coordinate_match_by_world_language_ordinal": true,
+  "families": {
+    "animals": 41,
+    "buildings": 4,
+    "made objects": 20
+  },
+  "folded_worlds": {
+    "0": 14,
+    "1": 13,
+    "2": 13,
+    "3": 13,
+    "4": 12
+  },
+  "independent_prior_worlds": 447,
+  "mask_iou_mean": 0.9189850260237099,
+  "mask_iou_min": 0.7246608140462889,
+  "min_prior_dhash": 12,
+  "rows": 1040,
+  "worlds": 65
+}

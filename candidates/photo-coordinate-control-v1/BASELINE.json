@@ -1,0 +1,72 @@
+{
+  "coordinate_held": {
+    "literal_marker_center": {
+      "17": {
+        "auc": 0.5,
+        "false": 0,
+        "negatives": 520,
+        "positives": 520,
+        "present": 0
+      },
+      "29": {
+        "auc": 0.5,
+        "false": 0,
+        "negatives": 520,
+        "positives": 520,
+        "present": 0
+      }
+    },
+    "paper_coordinate_proxy": {
+      "17": {
+        "auc": 0.49988165497779846,
+        "false": 0,
+        "negatives": 520,
+        "positives": 520,
+        "present": 0
+      },
+      "29": {
+        "auc": 0.499970406293869,
+        "false": 0,
+        "negatives": 520,
+        "positives": 520,
+        "present": 0
+      }
+    }
+  },
+  "historical_513": {
+    "literal_marker_center": {
+      "17": {
+        "auc": 0.9277439713478088,
+        "false": 32,
+        "negatives": 500,
+        "positives": 500,
+        "present": 412
+      },
+      "29": {
+        "auc": 0.9340800046920776,
+        "false": 32,
+        "negatives": 500,
+        "positives": 500,
+        "present": 404
+      }
+    },
+    "paper_coordinate_proxy": {
+      "17": {
+        "auc": 0.9284480214118958,
+        "false": 32,
+        "negatives": 500,
+        "positives": 500,
+        "present": 408
+      },
+      "29": {
+        "auc": 0.934656023979187,
+        "false": 28,
+        "negatives": 500,
+        "positives": 500,
+        "present": 404
+      }
+    }
+  },
+  "pinned_517_head": "548e186ffba61edfec76847800ac8f25590b29d9",
+  "trainable_control": "coordinates only; CPU"
+}
