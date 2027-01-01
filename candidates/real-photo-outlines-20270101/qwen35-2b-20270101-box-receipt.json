@@ -1,0 +1,285 @@
+{
+  "workflowRun": 53110038185,
+  "artifact": 18390161401,
+  "artifactSha256": "78c530c8818c0cd644cdfb92b3d6817b6663169d736eca90e4a20824f374a725",
+  "predictions": [
+    {
+      "id": "photo-03-animal-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [418, 256, 694, 824], \"label\": \"visible animal\"}\n]\n```\n",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "new_tokens": 46,
+      "cap": 320,
+      "seconds": 9.438,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [62, 124, 196, 600], \"label\": \"thick visible tree trunk on the far left\"}\n]\n```\n",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "new_tokens": 52,
+      "cap": 320,
+      "seconds": 10.351,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [799, 119, 880, 738], \"label\": \"thick visible tree trunk near the right edge\"}\n]\n```\n",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "new_tokens": 53,
+      "cap": 320,
+      "seconds": 10.918,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-11-animal-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [200, 466, 640, 508], \"label\": \"animal\"}\n]\n```\n",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "new_tokens": 45,
+      "cap": 320,
+      "seconds": 9.222,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-15-building-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [36, 228, 980, 784], \"label\": \"main visible building\"}\n]\n```\n",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "new_tokens": 46,
+      "cap": 320,
+      "seconds": 9.5,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-03-animal-en-no-image",
+      "answer": "{\"status\":\"need_image\"}\n",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "new_tokens": 9,
+      "cap": 320,
+      "seconds": 1.835,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    }
+  ],
+  "result": {
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "device": "cpu",
+    "maxNewTokens": 320,
+    "smoke": true,
+    "proposalBox": true,
+    "actualRows": 6,
+    "expectedRows": 42,
+    "meanGenerationSeconds": 8.544,
+    "summary": {
+      "outlined": {
+        "n": 4,
+        "rawPassed": 3,
+        "refinedPassed": 3,
+        "validResponses": 4,
+        "rawMeanIoU": 0.6553264327381122,
+        "refinedMeanIoU": 0.6716484932514065,
+        "selected": 4,
+        "refined": 1,
+        "rawMeanSpillOnSelected": 12477.5,
+        "refinedMeanSpillOnSelected": 10090.25,
+        "meanRefinementMs": 33.0034845
+      },
+      "target_absent": {
+        "n": 1,
+        "rawPassed": 0,
+        "refinedPassed": 0,
+        "validResponses": 1
+      },
+      "need_image": {
+        "n": 1,
+        "rawPassed": 1,
+        "refinedPassed": 1,
+        "validResponses": 1
+      }
+    },
+    "pairs": {
+      "samePromptChangedPhoto": {
+        "n": 1,
+        "rawBoth": 0,
+        "refinedBoth": 0
+      },
+      "samePhotoChangedTarget": {
+        "n": 1,
+        "rawBoth": 0,
+        "refinedBoth": 0
+      }
+    },
+    "results": [
+      {
+        "id": "photo-03-animal-en",
+        "status": "outlined",
+        "raw": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.5759141969407265,
+          "pass": true,
+          "recall": 0.8963128283814572,
+          "backgroundPixels": 11965
+        },
+        "refined": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.5759141969407265,
+          "pass": true,
+          "recall": 0.8963128283814572,
+          "backgroundPixels": 11965
+        },
+        "applied": false,
+        "generationSeconds": 9.438,
+        "generatedTokens": 46,
+        "proposalKind": "box",
+        "pointHit": null,
+        "refusal": "change_budget",
+        "seeds": 49,
+        "refinementMs": 63.975739000000004
+      },
+      {
+        "id": "photo-07-tree_trunk_left-en",
+        "status": "outlined",
+        "raw": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.852674769683363,
+          "pass": true,
+          "recall": 0.9877141063581741,
+          "backgroundPixels": 1766
+        },
+        "refined": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.852674769683363,
+          "pass": true,
+          "recall": 0.9877141063581741,
+          "backgroundPixels": 1766
+        },
+        "applied": false,
+        "generationSeconds": 10.351,
+        "generatedTokens": 52,
+        "proposalKind": "box",
+        "pointHit": null,
+        "refusal": "change_budget",
+        "seeds": 35,
+        "refinementMs": 34.211203999999995
+      },
+      {
+        "id": "photo-07-tree_trunk_right-en",
+        "status": "outlined",
+        "raw": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.4980504289056408,
+          "pass": false,
+          "recall": 0.7855678556785568,
+          "backgroundPixels": 4224
+        },
+        "refined": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.4980504289056408,
+          "pass": false,
+          "recall": 0.7855678556785568,
+          "backgroundPixels": 4224
+        },
+        "applied": false,
+        "generationSeconds": 10.918,
+        "generatedTokens": 53,
+        "proposalKind": "box",
+        "pointHit": null,
+        "refusal": "change_budget",
+        "seeds": 28,
+        "refinementMs": 3.458236999999997
+      },
+      {
+        "id": "photo-11-animal-en",
+        "status": "target_absent",
+        "raw": {
+          "valid": true,
+          "statusCorrect": false,
+          "iou": null,
+          "pass": false
+        },
+        "refined": {
+          "valid": true,
+          "statusCorrect": false,
+          "iou": null,
+          "pass": false
+        },
+        "applied": false,
+        "generationSeconds": 9.222,
+        "generatedTokens": 45,
+        "proposalKind": "box",
+        "pointHit": null
+      },
+      {
+        "id": "photo-15-building-en",
+        "status": "outlined",
+        "raw": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.6946663354227183,
+          "pass": true,
+          "recall": 1,
+          "backgroundPixels": 31955
+        },
+        "refined": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": 0.7599545774758956,
+          "pass": true,
+          "recall": 0.994167893151401,
+          "backgroundPixels": 22406
+        },
+        "applied": true,
+        "generationSeconds": 9.5,
+        "generatedTokens": 46,
+        "proposalKind": "box",
+        "pointHit": null,
+        "refusal": null,
+        "seeds": 49,
+        "refinementMs": 30.368757999999985
+      },
+      {
+        "id": "photo-03-animal-en-no-image",
+        "status": "need_image",
+        "raw": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": null,
+          "pass": true
+        },
+        "refined": {
+          "valid": true,
+          "statusCorrect": true,
+          "iou": null,
+          "pass": true
+        },
+        "applied": false,
+        "generationSeconds": 1.835,
+        "generatedTokens": 9,
+        "proposalKind": null,
+        "pointHit": null
+      }
+    ]
+  }
+}
