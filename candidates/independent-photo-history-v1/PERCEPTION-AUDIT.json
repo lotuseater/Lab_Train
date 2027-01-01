@@ -1,0 +1,49 @@
+{
+  "commit": "75ea5dd5643222ba9aefadda2d3406df7c7cde4d",
+  "splits": {
+    "train": {
+      "ambiguous_groups_with_distinct_earlier_frames": 0,
+      "bytes_sha256": "2947b63694acbe5aeb81d4d077c4d317572075e7099e2905185f761081d405a7",
+      "deterministic_final_only_majority_ceiling": 2654,
+      "exact_final_frame_ambiguous_groups": 0,
+      "exact_final_frame_question_options_groups": 2608,
+      "rows": 2654,
+      "rows_by_frame_count": {
+        "1": 2152,
+        "2": 502
+      },
+      "rows_by_kind_and_frame_count": {
+        "count/1": 676,
+        "gone/2": 254,
+        "in_line/1": 526,
+        "left_of/1": 950,
+        "moved_most/2": 248
+      },
+      "rows_in_ambiguous_groups": 0,
+      "same_full_input_conflict_groups": 0,
+      "videos": 240
+    },
+    "valid": {
+      "ambiguous_groups_with_distinct_earlier_frames": 0,
+      "bytes_sha256": "b8e0421cb7c0350a637e1832faef40b94636c0bcdb1221a18006ef96da9b78b9",
+      "deterministic_final_only_majority_ceiling": 1882,
+      "exact_final_frame_ambiguous_groups": 0,
+      "exact_final_frame_question_options_groups": 1799,
+      "rows": 1882,
+      "rows_by_frame_count": {
+        "1": 1608,
+        "2": 274
+      },
+      "rows_by_kind_and_frame_count": {
+        "count/1": 510,
+        "gone/2": 152,
+        "in_line/1": 402,
+        "left_of/1": 696,
+        "moved_most/2": 122
+      },
+      "rows_in_ambiguous_groups": 0,
+      "same_full_input_conflict_groups": 0,
+      "videos": 59
+    }
+  }
+}
