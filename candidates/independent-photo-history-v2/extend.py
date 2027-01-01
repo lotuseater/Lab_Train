@@ -2,8 +2,12 @@
 from argparse import ArgumentParser
 import json
 from pathlib import Path
+import sys
 
 from acquire_extension import known
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "independent-photo-history-v1"))
+
 from assets import lines, scout
 from build_sequences import GAPS, build
 from pack_photos import materialize

@@ -58,9 +58,10 @@ def prepare(entry, cache, archive):
             return None
         targets.append(dict(mask=padded, raw=raw_mask, upstream=meta, anchor=xy,
                             runs=runs, codec_iou=iou, restored=restored))
-    a, b = targets
-    if a["restored"].getpixel(b["anchor"]) or b["restored"].getpixel(a["anchor"]):
-        return None
+    if len(targets) == 2:
+        a, b = targets
+        if a["restored"].getpixel(b["anchor"]) or b["restored"].getpixel(a["anchor"]):
+            return None
     return photo, square, targets, offset, (digest(raw), digest(original), distance)
 
 
