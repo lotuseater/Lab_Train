@@ -1,0 +1,25 @@
+name: Check train photo history controls
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/vision-history-0101.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-history-cpu-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-point-authority-v2
+            candidates/real-photo-outlines-20270101
+      - run: python3 -m pip install Pillow==13.0.0
+      - run: node candidates/real-photo-outlines-20270101/test-photo-outcomes.mjs
+      - run: |
+          for gap in 0 8 64; do
+            python3 candidates/real-photo-point-authority-v2/photo-history.py "/tmp/history-$gap" --gap "$gap"
+          done
