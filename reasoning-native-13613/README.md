@@ -32,3 +32,20 @@ length generalization. Aggregate by panel and group. Never combine these
 with #480 as independent observations. Rebuild with Python 3.11+
 using `python3 twin.py NEW_DIRECTORY` with the W72 tree present. Gzip
 headers can vary across Python versions. Native uses the committed bytes.
+
+## Direct questions without proof
+
+After build.py, run `python3 direct_unknown.py BANK /path/to/solve_fields`
+to add two optional evaluation splits of 64 rows each. The direct and
+fresh badge questions used in reader evaluation only have true/false
+labels. These controls use the same direct wording when proof is missing.
+Gap asks for a trait absent from the graph. Broken asks about a conclusion
+where the queried person's starting fact no longer supports the rule.
+These are rephrasings of missing and partial. All 128 labels are unknown.
+Keep the shared groups held together, including translations. Never train
+on these rows. The original six splits and W72 twin remain unchanged.
+
+Decompressed SHA256 with Python 3.12:
+
+    7ec8442f51ee49123d7eceadbc04ae350d1e005dc7d075e4c674a835b241fa7b  gap.jsonl
+    d1a7b34b5f47cc301748f28a24e24f774ca97db95e0bd487c9bd1127fddbb2f6  broken.jsonl
