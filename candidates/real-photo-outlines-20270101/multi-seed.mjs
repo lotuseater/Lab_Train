@@ -82,6 +82,39 @@ function flood(seed, rgb, allowed, union) {
   }
 }
 
+function boundary(mask) {
+  const pixels = new Uint8Array(AREA);
+  const indices = [];
+  for (let i = 0; i < AREA; i++) {
+    if (!mask[i]) continue;
+    const x = i % SIDE, y = (i / SIDE) | 0;
+    if (x === 0 || y === 0 || x + 1 === SIDE || y + 1 === SIDE ||
+        !mask[i - 1] || !mask[i + 1] || !mask[i - SIDE] || !mask[i + SIDE]) {
+      pixels[i] = 1;
+      indices.push(i);
+    }
+  }
+  return {pixels, indices};
+}
+
+function boundaryF1(gold, predicted) {
+  const reference = boundary(gold), candidate = boundary(predicted);
+  const matched = (list, other) => list.filter(i => {
+    const x = i % SIDE, y = (i / SIDE) | 0;
+    for (let dy = -3; dy <= 3; dy++) {
+      if (y + dy < 0 || y + dy >= SIDE) continue;
+      for (let dx = -3; dx <= 3; dx++) {
+        if (dx*dx + dy*dy > 9 || x + dx < 0 || x + dx >= SIDE) continue;
+        if (other[i + dy*SIDE + dx]) return true;
+      }
+    }
+    return false;
+  }).length;
+  const precision = matched(candidate.indices, reference.pixels) / Math.max(1,candidate.indices.length);
+  const recall = matched(reference.indices, candidate.pixels) / Math.max(1,reference.indices.length);
+  return (precision + recall) > 0 ? (2 * precision * recall)/(precision + recall) : 0;
+}
+
 function maskScore(expected, predicted) {
   let hit = 0, spill = 0, missed = 0;
   for (let i = 0; i < AREA; i++) {
@@ -89,7 +122,7 @@ function maskScore(expected, predicted) {
     else if (predicted[i]) spill++;
     else if (expected[i]) missed++;
   }
-  return {iou: hit / (hit + spill + missed), recall: hit / (hit + missed), backgroundPixels: spill};
+  return {iou: hit / (hit + spill + missed), recall: hit / (hit + missed), backgroundPixels: spill, boundaryF1At3px: boundaryF1(expected,predicted)};
 }
 
 function refineOutline(answer, rgb) {

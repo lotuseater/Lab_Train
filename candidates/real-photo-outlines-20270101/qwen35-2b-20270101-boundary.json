@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "id": "photo-03-animal-en",
+      "raw": {
+        "iou": 0.5759141969407265,
+        "recall": 0.8963128283814572,
+        "backgroundPixels": 11965,
+        "boundaryF1At3px": 0.134952113766083
+      },
+      "refined": {
+        "iou": 0.5759141969407265,
+        "recall": 0.8963128283814572,
+        "backgroundPixels": 11965,
+        "boundaryF1At3px": 0.134952113766083
+      },
+      "applied": false
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "raw": {
+        "iou": 0.852674769683363,
+        "recall": 0.9877141063581741,
+        "backgroundPixels": 1766,
+        "boundaryF1At3px": 0.6083833780969914
+      },
+      "refined": {
+        "iou": 0.852674769683363,
+        "recall": 0.9877141063581741,
+        "backgroundPixels": 1766,
+        "boundaryF1At3px": 0.6083833780969914
+      },
+      "applied": false
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "raw": {
+        "iou": 0.4980504289056408,
+        "recall": 0.7855678556785568,
+        "backgroundPixels": 4224,
+        "boundaryF1At3px": 0.02401097644637549
+      },
+      "refined": {
+        "iou": 0.4980504289056408,
+        "recall": 0.7855678556785568,
+        "backgroundPixels": 4224,
+        "boundaryF1At3px": 0.02401097644637549
+      },
+      "applied": false
+    },
+    {
+      "id": "photo-15-building-en",
+      "raw": {
+        "iou": 0.6946663354227183,
+        "recall": 1,
+        "backgroundPixels": 31955,
+        "boundaryF1At3px": 0.048465266558966075
+      },
+      "refined": {
+        "iou": 0.7599545774758956,
+        "recall": 0.994167893151401,
+        "backgroundPixels": 22406,
+        "boundaryF1At3px": 0.2420203271856444
+      },
+      "applied": true
+    }
+  ],
+  "sourceRun": 53110038185,
+  "pixels": "pinned decoded held JPEGs",
+  "meanRawBoundaryF1": 0.203952933717104,
+  "meanRefinedBoundaryF1": 0.25234169887377356
+}

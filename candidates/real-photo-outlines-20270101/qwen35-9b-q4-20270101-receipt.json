@@ -1,0 +1,592 @@
+{
+  "artifact": [
+    {
+      "id": 18391036102,
+      "sha": "sha256:621250bece79eea5dc2c80b1c747cec8231450a9c8468131e359327069262468"
+    }
+  ],
+  "run": 53111219340,
+  "model": {
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "files": {
+      "model": {
+        "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+      },
+      "projector": {
+        "filename": "mmproj-F16.gguf",
+        "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "photo-03-animal-en",
+      "answer": "```json\n{\n    \"image_id\": \"Picture 2\",\n    \"animal_1\": {\n        \"point_2d\": [\n            527,\n            527\n        ],\n        \"label\": \"bird\"\n    }\n}\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 64,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 33.997113589,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": false
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "answer": "```json\n[\n\t{\"point_2d\": [118, 368], \"label\": \"thick visible tree trunk on the far left\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 41,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 28.336683179,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": false
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "answer": "```json\n[\n\t{\"point_2d\": [866, 461], \"label\": \"thick visible tree trunk near the right edge\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 41,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 28.304123166999997,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": false
+    },
+    {
+      "id": "photo-11-animal-en",
+      "answer": "target_absent",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 4,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 19.35358096400001,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": false
+    },
+    {
+      "id": "photo-15-building-en",
+      "answer": "```json\n[\n\t{\"point_2d\": [501, 567], \"label\": \"main visible building\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 35,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 27.184016915,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": false
+    },
+    {
+      "id": "photo-03-animal-en-no-image",
+      "answer": "{\"status\":\"target_absent\"}",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 8,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 5.146572478999995,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": false
+    },
+    {
+      "id": "photo-03-animal-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [345, 259, 695, 821], \"label\": \"animal\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 43,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 29.662648805999996,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [58, 122, 208, 612], \"label\": \"thick visible tree trunk on the far left.\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 51,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 32.492459646,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [819, 120, 904, 731], \"label\": \"thick visible tree trunk near the right edge.\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 52,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 32.808059271,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-11-animal-en",
+      "answer": "{\"status\":\"target_absent\"}",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 8,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 21.604269296,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-15-building-en",
+      "answer": "```json\n[\n\t{\"bbox_2d\": [40, 231, 976, 777], \"label\": \"main visible building.\"}\n]\n```",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 45,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 30.335638862000007,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    },
+    {
+      "id": "photo-03-animal-en-no-image",
+      "answer": "{\"status\":\"need_image\"}",
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "new_tokens": 7,
+      "finish_reason": "stop",
+      "cap": 320,
+      "seconds": 6.120669461999991,
+      "device": "cpu",
+      "smoke": true,
+      "proposal_box": true
+    }
+  ],
+  "parsed": [
+    {
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "device": "cpu",
+      "maxNewTokens": 320,
+      "smoke": true,
+      "proposalBox": false,
+      "actualRows": 6,
+      "expectedRows": 42,
+      "meanGenerationSeconds": 23.720348382166666,
+      "summary": {
+        "outlined": {
+          "n": 4,
+          "rawPassed": 0,
+          "refinedPassed": 0,
+          "validResponses": 0,
+          "rawMeanIoU": 0,
+          "refinedMeanIoU": 0,
+          "rawMeanBoundaryF1At3px": 0,
+          "refinedMeanBoundaryF1At3px": 0,
+          "selected": 0,
+          "refined": 0,
+          "rawMeanSpillOnSelected": null,
+          "refinedMeanSpillOnSelected": null,
+          "meanRefinementMs": null
+        },
+        "target_absent": {
+          "n": 1,
+          "rawPassed": 0,
+          "refinedPassed": 0,
+          "validResponses": 0
+        },
+        "need_image": {
+          "n": 1,
+          "rawPassed": 0,
+          "refinedPassed": 0,
+          "validResponses": 1
+        }
+      },
+      "pairs": {
+        "samePromptChangedPhoto": {
+          "n": 1,
+          "rawBoth": 0,
+          "refinedBoth": 0
+        },
+        "samePhotoChangedTarget": {
+          "n": 1,
+          "rawBoth": 0,
+          "refinedBoth": 0
+        }
+      },
+      "results": [
+        {
+          "id": "photo-03-animal-en",
+          "status": "outlined",
+          "raw": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "refined": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "applied": false,
+          "generationSeconds": 33.997113589,
+          "generatedTokens": 64,
+          "proposalKind": null,
+          "pointHit": null
+        },
+        {
+          "id": "photo-07-tree_trunk_left-en",
+          "status": "outlined",
+          "raw": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "refined": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "applied": false,
+          "generationSeconds": 28.336683179,
+          "generatedTokens": 41,
+          "proposalKind": "point",
+          "pointHit": true
+        },
+        {
+          "id": "photo-07-tree_trunk_right-en",
+          "status": "outlined",
+          "raw": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "refined": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "applied": false,
+          "generationSeconds": 28.304123166999997,
+          "generatedTokens": 41,
+          "proposalKind": "point",
+          "pointHit": true
+        },
+        {
+          "id": "photo-11-animal-en",
+          "status": "target_absent",
+          "raw": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": null,
+            "pass": false
+          },
+          "refined": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": null,
+            "pass": false
+          },
+          "applied": false,
+          "generationSeconds": 19.35358096400001,
+          "generatedTokens": 4,
+          "proposalKind": null,
+          "pointHit": null
+        },
+        {
+          "id": "photo-15-building-en",
+          "status": "outlined",
+          "raw": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "refined": {
+            "valid": false,
+            "statusCorrect": false,
+            "iou": 0,
+            "pass": false
+          },
+          "applied": false,
+          "generationSeconds": 27.184016915,
+          "generatedTokens": 35,
+          "proposalKind": "point",
+          "pointHit": true
+        },
+        {
+          "id": "photo-03-animal-en-no-image",
+          "status": "need_image",
+          "raw": {
+            "valid": true,
+            "statusCorrect": false,
+            "iou": null,
+            "pass": false
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": false,
+            "iou": null,
+            "pass": false
+          },
+          "applied": false,
+          "generationSeconds": 5.146572478999995,
+          "generatedTokens": 8,
+          "proposalKind": null,
+          "pointHit": null
+        }
+      ]
+    },
+    {
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "device": "cpu",
+      "maxNewTokens": 320,
+      "smoke": true,
+      "proposalBox": true,
+      "actualRows": 6,
+      "expectedRows": 42,
+      "meanGenerationSeconds": 25.503957557166668,
+      "summary": {
+        "outlined": {
+          "n": 4,
+          "rawPassed": 4,
+          "refinedPassed": 3,
+          "validResponses": 4,
+          "rawMeanIoU": 0.6787188867631215,
+          "refinedMeanIoU": 0.6732260280059752,
+          "rawMeanBoundaryF1At3px": 0.18213449043959878,
+          "refinedMeanBoundaryF1At3px": 0.2489161108966063,
+          "selected": 4,
+          "refined": 2,
+          "rawMeanSpillOnSelected": 13469.75,
+          "refinedMeanSpillOnSelected": 12561.5,
+          "meanRefinementMs": 50.5442165
+        },
+        "target_absent": {
+          "n": 1,
+          "rawPassed": 1,
+          "refinedPassed": 1,
+          "validResponses": 1
+        },
+        "need_image": {
+          "n": 1,
+          "rawPassed": 1,
+          "refinedPassed": 1,
+          "validResponses": 1
+        }
+      },
+      "pairs": {
+        "samePromptChangedPhoto": {
+          "n": 1,
+          "rawBoth": 1,
+          "refinedBoth": 0
+        },
+        "samePhotoChangedTarget": {
+          "n": 1,
+          "rawBoth": 1,
+          "refinedBoth": 1
+        }
+      },
+      "results": [
+        {
+          "id": "photo-03-animal-en",
+          "status": "outlined",
+          "raw": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.5445117776819899,
+            "pass": true,
+            "recall": 0.9985121123355186,
+            "backgroundPixels": 17932,
+            "boundaryF1At3px": 0.07403825488931873
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.4627455332371546,
+            "pass": false,
+            "recall": 0.9694053098991026,
+            "backgroundPixels": 23548,
+            "boundaryF1At3px": 0.1702935592230174
+          },
+          "applied": true,
+          "generationSeconds": 29.662648805999996,
+          "generatedTokens": 43,
+          "proposalKind": "box",
+          "pointHit": null,
+          "refusal": null,
+          "seeds": 49,
+          "refinementMs": 109.780363
+        },
+        {
+          "id": "photo-07-tree_trunk_left-en",
+          "status": "outlined",
+          "raw": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.7582896439027712,
+            "pass": true,
+            "recall": 0.9987445072190835,
+            "backgroundPixels": 3536,
+            "boundaryF1At3px": 0.38524113887274847
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.7582896439027712,
+            "pass": true,
+            "recall": 0.9987445072190835,
+            "backgroundPixels": 3536,
+            "boundaryF1At3px": 0.38524113887274847
+          },
+          "applied": false,
+          "generationSeconds": 32.492459646,
+          "generatedTokens": 51,
+          "proposalKind": "box",
+          "pointHit": null,
+          "refusal": "change_budget",
+          "seeds": 35,
+          "refinementMs": 50.187138000000004
+        },
+        {
+          "id": "photo-07-tree_trunk_right-en",
+          "status": "outlined",
+          "raw": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.699750192159877,
+            "pass": true,
+            "recall": 0.995353286866202,
+            "backgroundPixels": 3091,
+            "boundaryF1At3px": 0.15906771455736504
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.699750192159877,
+            "pass": true,
+            "recall": 0.995353286866202,
+            "backgroundPixels": 3091,
+            "boundaryF1At3px": 0.15906771455736504
+          },
+          "applied": false,
+          "generationSeconds": 32.808059271,
+          "generatedTokens": 52,
+          "proposalKind": "box",
+          "pointHit": null,
+          "refusal": "change_budget",
+          "seeds": 28,
+          "refinementMs": 6.025407999999999
+        },
+        {
+          "id": "photo-11-animal-en",
+          "status": "target_absent",
+          "raw": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": null,
+            "pass": true
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": null,
+            "pass": true
+          },
+          "applied": false,
+          "generationSeconds": 21.604269296,
+          "generatedTokens": 8,
+          "proposalKind": null,
+          "pointHit": null
+        },
+        {
+          "id": "photo-15-building-en",
+          "status": "outlined",
+          "raw": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.7123239333078484,
+            "pass": true,
+            "recall": 0.9996011058995062,
+            "backgroundPixels": 29320,
+            "boundaryF1At3px": 0.11019085343896291
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": 0.7721187427240978,
+            "pass": true,
+            "recall": 0.9852821831886769,
+            "backgroundPixels": 20071,
+            "boundaryF1At3px": 0.28106203093329435
+          },
+          "applied": true,
+          "generationSeconds": 30.335638862000007,
+          "generatedTokens": 45,
+          "proposalKind": "box",
+          "pointHit": null,
+          "refusal": null,
+          "seeds": 49,
+          "refinementMs": 36.18395699999999
+        },
+        {
+          "id": "photo-03-animal-en-no-image",
+          "status": "need_image",
+          "raw": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": null,
+            "pass": true
+          },
+          "refined": {
+            "valid": true,
+            "statusCorrect": true,
+            "iou": null,
+            "pass": true
+          },
+          "applied": false,
+          "generationSeconds": 6.120669461999991,
+          "generatedTokens": 7,
+          "proposalKind": null,
+          "pointHit": null
+        }
+      ]
+    }
+  ],
+  "nestedPointDiagnostic": {
+    "id": "photo-03-animal-en",
+    "point": [
+      236,
+      236
+    ],
+    "pointInGold": true
+  },
+  "backend": {
+    "tag": "b13880",
+    "assetSha256": "968a0f3ce8e134d4495c13cbe3eedbbbd3f41e5955024181b2bdbf8d9d5cb2f6",
+    "cpu": true
+  }
+}
