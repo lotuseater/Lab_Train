@@ -1,0 +1,171 @@
+{
+  "banks": {
+    "candidates/civil-arithmetic-edge-cases-20261226/train.en.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "96ad5f2be5109df6ec3070dc22c411c8a50918cef4cb48eea2d2afd3178c37fe",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-arithmetic-edge-cases-20261226/train.uk.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "ae45b2b7a02e6f155188fb34233ed2c56057b335737cf55c13551f562b306a44",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x01.en.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "9ba10caa72c7878bdda775a2c7294cc4d9cf0d15f5980b0c04dfaf855cce723c",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x01.uk.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "a8588f91019e825faafe0bb63bed9c09f9763fd945f9806845fcad72dd95b81a",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x02.en.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "dc6fc1f6266b4b04a5a83fbf8955935bfc538a01452de6afd60da2738fd46c8f",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x02.uk.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "9dc6cf2e0fec9d0fe0c3d41e25881c0aeab40c0ce0fed80da678b085698ec428",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x03.en.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "b2c4cbe69d3e3b9ed673c0ea842d0cb69180b752dfa93712824d5307aac80070",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x03.uk.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "46ceb587ddb579c39f50d711374e50b75eee40a6331a3c846f7679a9609d32af",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x04.en.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "9d7a415018c6ce91eda37f8f0d7054174a24be607f7e74abe5264686e0d57d09",
+      "shared_operand_magnitudes": 0
+    },
+    "candidates/civil-crossed-cards-20261226/train.x04.uk.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 1728,
+      "sha256": "8fffad37c8c1819b9ec6ddc84b326321e86758592634db061aae8b2741f65708",
+      "shared_operand_magnitudes": 0
+    },
+    "mixed-topic-27b/replay-21topic-20261225/train.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 96507,
+      "sha256": "e1f581b6414609e22545a4e96d912ccf56dbbcd826d7aee1de07bc2e4c775f24",
+      "shared_operand_magnitudes": 0
+    },
+    "reasoning-exact-integer-boundary-20270101/data/held-input.jsonl": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 640,
+      "sha256": "9b00e53c185aecfa06de964305839196ed0d0e3851e6cd0e2f19da2c5bbbaa45",
+      "shared_operand_magnitudes": 0
+    },
+    "reasoning-formal-curve-20261225/w72/train.jsonl.gz": {
+      "exact_prompt": 0,
+      "number_masked_prompt": 0,
+      "rows": 20000,
+      "sha256": "08b7d3d941cb771b9e1a95f3bc0301fc9f7da43d64af0defc520a92d8ccb4fbd",
+      "shared_operand_magnitudes": 0
+    }
+  },
+  "distinct_six_digit_prefixes_by_band": {
+    "40": 32,
+    "44": 32,
+    "49": 32,
+    "53": 33
+  },
+  "gap_count": 96,
+  "gap_max": 762170000,
+  "gap_min": 10000,
+  "labels": {
+    "add/en/False": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "add/en/True": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "add/uk/False": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "add/uk/True": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "cmp/en/False": {
+      "negative": 128,
+      "positive": 128,
+      "unknown": 128,
+      "zero": 128
+    },
+    "cmp/en/True": {
+      "negative": 128,
+      "positive": 128,
+      "unknown": 128,
+      "zero": 128
+    },
+    "cmp/uk/False": {
+      "negative": 128,
+      "positive": 128,
+      "unknown": 128,
+      "zero": 128
+    },
+    "cmp/uk/True": {
+      "negative": 128,
+      "positive": 128,
+      "unknown": 128,
+      "zero": 128
+    },
+    "sub/en/False": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "sub/en/True": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "sub/uk/False": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    },
+    "sub/uk/True": {
+      "negative": 256,
+      "positive": 256,
+      "unknown": 128
+    }
+  },
+  "source_commit": "f406a72ae15a90a5f2b72dc84cb495b3c3f810c5"
+}

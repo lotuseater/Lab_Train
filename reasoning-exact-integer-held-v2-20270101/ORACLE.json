@@ -1,0 +1,71 @@
+{
+  "clusters": 128,
+  "distinct_answers": 708,
+  "rows": 7168,
+  "shortcut_correct_rows": {
+    "digit_string_compare_else_copy": {
+      "complete_clusters": 0,
+      "correct": 3072,
+      "en/add/alias": 128,
+      "en/add/nonalias": 128,
+      "en/cmp/alias": 512,
+      "en/cmp/nonalias": 512,
+      "en/sub/alias": 128,
+      "en/sub/nonalias": 128,
+      "uk/add/alias": 128,
+      "uk/add/nonalias": 128,
+      "uk/cmp/alias": 512,
+      "uk/cmp/nonalias": 512,
+      "uk/sub/alias": 128,
+      "uk/sub/nonalias": 128
+    },
+    "fp32": {
+      "complete_clusters": 0,
+      "correct": 2560,
+      "en/add/alias": 128,
+      "en/add/nonalias": 128,
+      "en/cmp/alias": 256,
+      "en/cmp/nonalias": 512,
+      "en/sub/alias": 128,
+      "en/sub/nonalias": 128,
+      "uk/add/alias": 128,
+      "uk/add/nonalias": 128,
+      "uk/cmp/alias": 256,
+      "uk/cmp/nonalias": 512,
+      "uk/sub/alias": 128,
+      "uk/sub/nonalias": 128
+    },
+    "last_digit_centered": {
+      "complete_clusters": 0,
+      "correct": 2048,
+      "en/add/alias": 128,
+      "en/add/nonalias": 128,
+      "en/cmp/alias": 256,
+      "en/cmp/nonalias": 256,
+      "en/sub/alias": 128,
+      "en/sub/nonalias": 128,
+      "uk/add/alias": 128,
+      "uk/add/nonalias": 128,
+      "uk/cmp/alias": 256,
+      "uk/cmp/nonalias": 256,
+      "uk/sub/alias": 128,
+      "uk/sub/nonalias": 128
+    },
+    "last_four_signed": {
+      "complete_clusters": 0,
+      "correct": 2048,
+      "en/add/alias": 128,
+      "en/add/nonalias": 128,
+      "en/cmp/alias": 256,
+      "en/cmp/nonalias": 256,
+      "en/sub/alias": 128,
+      "en/sub/nonalias": 128,
+      "uk/add/alias": 128,
+      "uk/add/nonalias": 128,
+      "uk/cmp/alias": 256,
+      "uk/cmp/nonalias": 256,
+      "uk/sub/alias": 128,
+      "uk/sub/nonalias": 128
+    }
+  }
+}

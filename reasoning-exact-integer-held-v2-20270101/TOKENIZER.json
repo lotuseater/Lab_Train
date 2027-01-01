@@ -1,0 +1,48 @@
+{
+  "2B": {
+    "by_language": {
+      "en": {
+        "max_newline_plus_answer": 19,
+        "maximum": 87,
+        "median": 70.0,
+        "minimum": 54,
+        "rows": 3584,
+        "tokens_over_256": 0
+      },
+      "uk": {
+        "max_newline_plus_answer": 19,
+        "maximum": 118,
+        "median": 96.0,
+        "minimum": 77,
+        "rows": 3584,
+        "tokens_over_256": 0
+      }
+    },
+    "prompt_token_id_sha256": "92c979c8c039391f6902c7804b4fc4995281c6455e9fd87330937a9bbb403e75",
+    "roundtrip": 7168,
+    "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  "9B": {
+    "by_language": {
+      "en": {
+        "max_newline_plus_answer": 19,
+        "maximum": 87,
+        "median": 70.0,
+        "minimum": 54,
+        "rows": 3584,
+        "tokens_over_256": 0
+      },
+      "uk": {
+        "max_newline_plus_answer": 19,
+        "maximum": 118,
+        "median": 96.0,
+        "minimum": 77,
+        "rows": 3584,
+        "tokens_over_256": 0
+      }
+    },
+    "prompt_token_id_sha256": "92c979c8c039391f6902c7804b4fc4995281c6455e9fd87330937a9bbb403e75",
+    "roundtrip": 7168,
+    "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  }
+}
