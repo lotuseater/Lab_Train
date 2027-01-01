@@ -1,0 +1,64 @@
+name: Point-authoritative outline scoring fixture
+on:
+  pull_request:
+    paths:
+      - 'candidates/real-photo-outlines-20270101/**'
+      - '.github/workflows/vision-native-outline-score-0101.yml'
+permissions:
+  contents: read
+jobs:
+  score:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-native-outline-score-cpu-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-outlines-20270101
+            candidates/real-photo-point-authority-v1
+            candidates/real-photo-referents-v1/data
+            candidates/real-photo-referents-v2/data
+      - run: python3 -m pip install Pillow==13.0.0
+      - name: Run scorer on all held PNGs with a synthetic decoder fixture
+        run: |
+          export POINT_PACK="$RUNNER_TEMP/pack"
+          python3 candidates/real-photo-point-authority-v1/pack.py --out "$POINT_PACK"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ["POINT_PACK"])
+          held = root / "held"
+          inputs = [json.loads(x) for x in (held / "inputs.jsonl").read_text().splitlines()]
+          targets = {x["id"]: x["answer"] for x in map(json.loads,(held / "targets.jsonl").read_text().splitlines())}
+          audit = json.loads((root / "audit.json").read_text())["held"]
+          identity = {"held_inputs_sha256": audit["inputs_sha256"], "held_targets_sha256": audit["targets_sha256"]}
+          raw = [{"id": x["id"], "image_frame": {"sha256": x["image_sha256"], "size": x["size"], "source_anchor": x["anchor"]},
+                  "text": json.dumps(targets[x["id"]])} for x in inputs]
+          none = [{**r, "text": "fixture malformed response"} for r in raw]
+          fixture = {"picture_stream": {"open_identity": identity}, "picture_open_rows": {"normal": raw, "none": none}}
+          (root / "fixture.json").write_text(json.dumps(fixture))
+          fixture["picture_open_rows"]["normal"] = raw[:-1]
+          (root / "incomplete.json").write_text(json.dumps(fixture))
+          PY
+          python3 candidates/real-photo-outlines-20270101/compare-native-point-outlines.py --held "$POINT_PACK/held" --native-result "$POINT_PACK/fixture.json" --out "$POINT_PACK/fixture-scores.json"
+          if python3 candidates/real-photo-outlines-20270101/compare-native-point-outlines.py --held "$POINT_PACK/held" --native-result "$POINT_PACK/incomplete.json" --out "$POINT_PACK/incomplete-scores.json"; then
+            echo "incomplete receipt was accepted"
+            exit 1
+          fi
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          r = json.loads((Path(os.environ["POINT_PACK"]) / "fixture-scores.json").read_text())
+          a = r["all"]
+          assert not r["klt"] and a["rows"] == 32 and a["photos"] == 5
+          assert a["raw"]["invalid"] == 0 and a["raw"]["positiveCorrect"] == 22
+          assert a["raw"]["backgroundCorrect"] == 10 and a["raw"]["pairs"] == 14 and a["raw"]["bothCorrect"] == 14
+          assert a["none"]["invalid"] == 32 and a["none"]["positiveCorrect"] == 0
+          assert a["refined"]["backgroundCorrect"] == 10 and a["refined"]["invalid"] == 0
+          assert all(row["refinement"]["seconds"] == 0 for row in r["rows"] if row["target_id"] is None)
+          assert a["refinementApplied"] > 0
+          print("Synthetic decoder fixture, real PNGs; no model loaded")
+          print(json.dumps({**a, "klt":r["klt"]}, sort_keys=True))
+          PY
