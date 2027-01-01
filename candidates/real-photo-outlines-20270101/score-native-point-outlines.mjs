@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import {performance} from "node:perf_hooks";
+import {deflateRawSync} from "node:zlib";
 import {maskScore, refineMask} from "./multi-seed.mjs";
 
 function decode(text, stop, width, height, gridSize) {
@@ -33,6 +34,11 @@ function decode(text, stop, width, height, gridSize) {
 }
 
 function unpack(text) { return Buffer.from(text,"base64"); }
+function sourcePixel(anchor, side) {
+  const scaled = anchor * (side - 1);
+  const whole = Math.floor(scaled / 1000), rest = scaled % 1000;
+  return whole + Number(rest > 500 || (rest === 500 && whole % 2 === 1));
+}
 function average(values) { return values.length ? values.reduce((a,b)=>a+b,0)/values.length : null; }
 
 function score(records) {
@@ -65,6 +71,7 @@ function score(records) {
       invalid:records.filter(r=>r[arm].status === "invalid").length,
       incomplete:records.filter(r=>r[arm].status === "incomplete").length,
       wrongInstance:positives.filter(r=>r[arm].wrongInstance).length,
+      positiveAnchorHits:positives.filter(r=>r[arm].anchorHit).length,
       pairs,bothCorrect,
     };
   };
@@ -77,12 +84,13 @@ function score(records) {
   };
 }
 
-const {cases,assets,grid} = JSON.parse(fs.readFileSync(0,"utf8"));
+const {cases,assets,grid,exportEdits = false} = JSON.parse(fs.readFileSync(0,"utf8"));
 if (![24,48,64].includes(grid)) throw new Error("unsupported mask grid");
 for (const asset of Object.values(assets)) {
   asset.rgb = unpack(asset.rgb);
   asset.masks = Object.fromEntries(Object.entries(asset.masks).map(([id,data])=>[id,unpack(data)]));
 }
+const edits = [];
 const rows = cases.map(row => {
   const asset = assets[row.photo_id];
   const [width,height] = asset.size;
@@ -93,18 +101,25 @@ const rows = cases.map(row => {
   const seconds = raw.mask ? (performance.now()-start)/1000 : 0;
   const expected = row.target_id === null ? null : asset.masks[row.target_id];
   if (row.target_id !== null && !expected) throw new Error("unknown target mask: " + row.id);
+  const selectedPixel = sourcePixel(row.anchor[1],height)*width + sourcePixel(row.anchor[0],width);
   const measure = candidate => {
-    if (!expected) return {status:candidate.status};
+    const anchorHit = Boolean(candidate.mask?.[selectedPixel]);
+    if (!expected) return {status:candidate.status,anchorHit};
     const mask = candidate.mask ?? new Uint8Array(width*height);
     const metrics = maskScore(expected,mask,width,height);
     const donorIoU = candidate.mask ? Math.max(0,...Object.entries(asset.masks)
       .filter(([id])=>id!==row.target_id).map(([,donor])=>maskScore(donor,mask,width,height).iou)) : 0;
-    return {status:candidate.status,...metrics,donorIoU,wrongInstance:donorIoU>metrics.iou,
+    return {status:candidate.status,anchorHit,...metrics,donorIoU,wrongInstance:donorIoU>metrics.iou,
       pass:metrics.iou>=.5 && metrics.iou>donorIoU};
   };
+  const refined = {status:raw.status,mask:stage.mask ?? raw.mask};
+  if (exportEdits && raw.mask) {
+    const compact = mask => deflateRawSync(mask).toString("base64");
+    edits.push({id:row.id,photo_id:row.photo_id,raw:compact(raw.mask),refined:compact(refined.mask)});
+  }
   const {normal, none: noPhoto, ...identity} = row;
-  return {...identity,raw:measure(raw),refined:measure({status:raw.status,mask:stage.mask ?? raw.mask}),none:measure(none),
+  return {...identity,raw:measure(raw),refined:measure(refined),none:measure(none),
     refinement:{applied:stage.applied,seedCount:stage.seedCount,reason:stage.reason ?? null,seconds}};
 });
 const cohorts = Object.fromEntries(["en","uk"].map(language=>[language,score(rows.filter(r=>r.language===language))]));
-console.log(JSON.stringify({klt:false,grid,all:score(rows),cohorts,rows}));
+console.log(JSON.stringify({klt:false,grid,all:score(rows),cohorts,rows,...(exportEdits ? {edits} : {})}));
