@@ -35,6 +35,8 @@ def capture(args):
     if args.smoke:
         rows = [row for row in rows if row["id"] in SMOKE_IDS]
         assert {row["id"] for row in rows} == SMOKE_IDS
+    if args.proposal_box and not args.smoke:
+        raise ValueError("the proposal-box prompt is currently qualified only on the English smoke rows")
     with args.output.open("x", encoding="utf-8") as out, torch.inference_mode():
         for row in rows:
             content = []
@@ -47,7 +49,17 @@ def capture(args):
                         raise ValueError("image size mismatch: " + row["id"])
                     image = photo.convert("RGB")
                 content.append({"type":"image", "image": image})
-            content.append({"type":"text", "text": row["prompt"]})
+            prompt = row["prompt"]
+            if args.proposal_box:
+                first = prompt.split(" Return only JSON", 1)[0]
+                target = first.removeprefix("Mark ").removesuffix(" with one closed outline.")
+                prompt = (
+                    f"Locate {target}. If visible, return only a JSON array with one object "
+                    'with "bbox_2d": [left, top, right, bottom] using integer coordinates from 0 to 1000 '
+                    'relative to the full image. If the target is absent return {"status":"target_absent"}; '
+                    'if the image is missing return {"status":"need_image"}.'
+                )
+            content.append({"type":"text", "text": prompt})
             chat = [{"role":"user", "content":content}]
             batch = processor.apply_chat_template(
                 chat, add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors="pt",
@@ -63,6 +75,7 @@ def capture(args):
                 "id":row["id"], "answer":answer, "model":args.model, "revision":args.revision,
                 "new_tokens":int(continuation.shape[1]), "cap":args.max_new_tokens,
                 "seconds":round(time.monotonic() - start, 3), "device":args.device, "smoke":args.smoke,
+                "proposal_box":args.proposal_box,
             }
             print(json.dumps(result, ensure_ascii=False), file=out, flush=True)
             print(f'{row["id"]}: {result["new_tokens"]} tokens, {result["seconds"]} s', flush=True)
@@ -76,6 +89,7 @@ def main():
     arg.add_argument("--max-new-tokens", type=int, default=768)
     arg.add_argument("--cpu-threads", type=int, default=4)
     arg.add_argument("--smoke", action="store_true")
+    arg.add_argument("--proposal-box", action="store_true")
     capture(arg.parse_args())
 
 if __name__ == "__main__":
