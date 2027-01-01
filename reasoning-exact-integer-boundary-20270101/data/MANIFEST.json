@@ -1,0 +1,30 @@
+{
+  "format": "held-only diagnostic separate input/key; cf Lab_Train #326",
+  "rows": 640,
+  "groups": 160,
+  "independent_numeric_pairs": 32,
+  "collision_pairs_by_band": [
+    0,
+    2,
+    7,
+    8
+  ],
+  "band_starts": [
+    37,
+    16777208,
+    91177304,
+    2147483632
+  ],
+  "checks": {
+    "bigint_visible_prompt_reparse": "640/640",
+    "within_panel_unique_prompts": "640/640",
+    "native_cpp23": "pending",
+    "pinned_tokenizer": "pending",
+    "corpus_overlap": "pending"
+  },
+  "blobs": {
+    "generate.cpp": "c65cb82a8f43f51e3e833ea04de2003950ea7f97",
+    "data/held-input.jsonl": "38b7e777f6ac4314172978b41dc6045e10b5d927",
+    "data/held-key.jsonl": "b76f2fb7152e806d3935a573154bdc7b49b25092"
+  }
+}
