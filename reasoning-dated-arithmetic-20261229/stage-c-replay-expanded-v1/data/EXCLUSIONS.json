@@ -1,0 +1,46 @@
+{
+  "groups": {
+    "dated-arith/train/0012": {
+      "visible_payload": 8
+    },
+    "dated-arith/train/0017": {
+      "full_history": 8,
+      "visible_payload": 8
+    },
+    "dated-arith/train/0021": {
+      "full_history": 8,
+      "visible_payload": 8
+    },
+    "dated-arith/train/0029": {
+      "full_history": 16,
+      "visible_payload": 16
+    },
+    "dated-arith/train/0040": {
+      "visible_payload": 4
+    },
+    "dated-arith/train/0104": {
+      "visible_payload": 8
+    },
+    "dated-arith/train/0125": {
+      "visible_payload": 16
+    },
+    "dated-arith/train/0196": {
+      "visible_payload": 4
+    },
+    "dated-arith/train/0222": {
+      "full_history": 8,
+      "visible_payload": 8
+    },
+    "dated-arith/train/0292": {
+      "visible_payload": 12
+    },
+    "dated-arith/train/0389": {
+      "visible_payload": 4
+    },
+    "dated-arith/train/0397": {
+      "visible_payload": 4
+    }
+  },
+  "rows": 288,
+  "worlds": 12
+}

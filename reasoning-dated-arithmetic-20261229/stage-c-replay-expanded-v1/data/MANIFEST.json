@@ -1,0 +1,62 @@
+{
+  "board": [
+    13534,
+    13535,
+    13536,
+    13539
+  ],
+  "candidate_catalog": "dated-expanded-v1",
+  "excluded_worlds": 12,
+  "files": {
+    "AUDIT.json": "90219a9c6af231e16353cb0c08d977b295f2c9eb3aa47018dd0652de783021f3",
+    "EXCLUSIONS.json": "6a9b4dd8f86c155d3d59cead7ee353c073ba8cafe7712054c8667272015aebd7",
+    "NATIVE.json": "163060a459f377abb49704351e0f177838453f17898fa8de891835b90381f3f9",
+    "groups.jsonl": "dc02e8daf416c87189a7d72c4be5c1d935df43f0e92c9683af1e52ccba23cb97",
+    "train.jsonl.gz": "3e6779ea1af1b62711d45b2e9eb3b9ae5c0dece3629a609843679b3e9d654e3f"
+  },
+  "minimum_reader_replay_tokens": 470,
+  "native_dated_replay_header_matches_commit": "a30703051881d3f701bc08e65552324b157353f8",
+  "native_effective_sha256": "2366bbbb17b0a0500bb847d3df148e73f6dcf71724d6107d24b0d120acecf2da",
+  "native_source_commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+  "parent_held_restoration": {
+    "commit": "3832a33cdd6a9228c7971e1d6fa2b638d0048c97",
+    "inputs": [
+      {
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-v1/prompts.jsonl.gz",
+        "sha256": "a05a0bc90bd1107d670e601ad5557184fa061e21cdd53afe88a1e4d79eba96c4"
+      },
+      {
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-v1/history.jsonl.gz",
+        "sha256": "26e858fea38a4e7189e9791b37b1f1b437346be6d5c2877e4c93a5f0a3d1177f"
+      },
+      {
+        "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-v1/history-pruned.jsonl.gz",
+        "sha256": "c410d85316066ada6f78af5e4736f7fbf8c93d8d046cf389d087343e90a9502d"
+      }
+    ]
+  },
+  "parent_smoke": {
+    "commit": "7495b85ee5f0fbceb96c77a925edc2ddf97e76f0",
+    "sha256": "d2bf8a98efe2552b855c2424e7c1d1350a0c0c0a156914da144ff0e51a5d028d"
+  },
+  "parent_source": {
+    "commit": "5b461593d8ccb38d6c0191e8a4e670642804f449",
+    "held_prompts": {
+      "path": "reasoning-dated-arithmetic-20261229/data/held-input.jsonl.gz",
+      "sha256": "375dcf80a8c07e9537ee8a4b86ca0992835355959c63a7b738b9f53cf1264c98"
+    },
+    "train": {
+      "path": "reasoning-dated-arithmetic-20261229/data/train.jsonl.gz",
+      "sha256": "9a095c5c80606749b960d5202a919ed8f7cd22f5d46c06ff97ed76926c2511b7"
+    }
+  },
+  "projector_source_commit": "5cee46a14ee22ad62c3823d47319d223be433f08",
+  "recommended_replay_tokens": 512,
+  "rows": 11232,
+  "schema": "dated-replay.v1",
+  "scope": "train-only",
+  "source_rows": 11520,
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "verified_node_capacity": 64,
+  "worlds": 468
+}
