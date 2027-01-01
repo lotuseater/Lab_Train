@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "en/no": 352,
+    "en/unknown": 320,
+    "en/yes": 352,
+    "uk/no": 352,
+    "uk/unknown": 320,
+    "uk/yes": 352
+  },
+  "changed_contrasts": 256,
+  "held_sha256": "0f10b18fa4e5bd1757ef5e2a86a293f622bdd8fb730e4e5249ed19f3bdc60ca3",
+  "pilot_root_affected_path_lengths": [
+    2
+  ],
+  "rows": 2048,
+  "stable_contrasts": 1280,
+  "structural_counts": {
+    "root_affected_path_3": 96,
+    "root_affected_path_4": 32
+  },
+  "world_metadata_sha256": "75e24b46068073279aa9297ddf6713bd33755d1dd6219d5b33d212a1e735367b",
+  "worlds": 128
+}

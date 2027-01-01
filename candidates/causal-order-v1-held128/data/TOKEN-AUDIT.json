@@ -1,0 +1,18 @@
+{
+  "prompt_lengths_by_language": {
+    "en": {
+      "max": 461,
+      "min": 323,
+      "rows": 1024,
+      "tokens": 396800
+    },
+    "uk": {
+      "max": 482,
+      "min": 310,
+      "rows": 1024,
+      "tokens": 398976
+    }
+  },
+  "round_trip": 2048,
+  "source_tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+}

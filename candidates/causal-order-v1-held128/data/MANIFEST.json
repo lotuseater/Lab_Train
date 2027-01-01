@@ -1,0 +1,25 @@
+{
+  "board": 13463,
+  "data_kind": "causal-order-v1",
+  "deployed_tokenizer_pin": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "files": {
+    "AUDIT.json": "508b37ed541eb2ecd348a3ae3c303cf86272bbcdbeb35b77d82b06e2ec9a8fcd",
+    "NATIVE.json": "d5488acd3e5425d89c1bd6bf136391a2ddf15a37d98abd53f2d08caf79b7890a",
+    "TOKEN-AUDIT.json": "bfbae3b61712474deba052b43843d4ea7b26b65d4e640717972259b9bc93a235",
+    "held.jsonl": "0f10b18fa4e5bd1757ef5e2a86a293f622bdd8fb730e4e5249ed19f3bdc60ca3",
+    "worlds.jsonl": "75e24b46068073279aa9297ddf6713bd33755d1dd6219d5b33d212a1e735367b"
+  },
+  "generator": {
+    "seed_begin": 202701011463,
+    "seed_end": 202701011590,
+    "source_sha256": "8abd5e3d37d5749c38ffbdddb42b16d9e53ea49fda3dffa30dd61c71d5a255f5",
+    "version": "causal-held-v128/1"
+  },
+  "native_source_commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+  "parent_files": {
+    "candidates/causal-order-v1-20270101/train.jsonl": "9aa2bd6e78455e55890abb571769fb48a8a004f59a839cd14af5420021475c13",
+    "candidates/causal-order-v1-20270101/valid.jsonl": "ff919497fda89364c30a96bb460fb78bfb251be41d9de6041a274ed8eef397ec"
+  },
+  "parent_lab_train_commit": "a73ab2751df0a4aca265a1118fb66f135c8d7471",
+  "purpose": "held-only"
+}
