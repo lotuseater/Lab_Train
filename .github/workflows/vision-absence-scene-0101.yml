@@ -1,0 +1,22 @@
+name: Check coarse scene presence shortcut
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/vision-absence-scene-0101.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-absence-scene-cpu-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/independent-photo-history-v1
+            candidates/independent-photo-history-v2
+            candidates/photo-history-instance-absence-v1
+      - run: python3 -m pip install Pillow==13.0.0
+      - run: python3 candidates/photo-history-instance-absence-v1/scene_control.py
