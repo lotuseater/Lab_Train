@@ -1,0 +1,29 @@
+{
+  "#532-train": {
+    "matching_degree_profile": 0,
+    "named_graphs": 8935,
+    "sha256": "cf68ab227c5a2fd6965ab52f70afe746f69a0b4bb6d8a9955ab0cead90d9524c",
+    "topology_overlap": 0
+  },
+  "combined": {
+    "positive_rule_graphs": 128
+  },
+  "reasoning-formal-expanded-20270101/data/train.jsonl.gz": {
+    "matching_degree_profile": 0,
+    "named_graphs": 9525,
+    "sha256": "038a4b9f5350ddec9f37fa91479bc7ba2831c3affff039db5118b8fa6195ac4d",
+    "topology_overlap": 0
+  },
+  "reasoning-formal-expanded-20270101/path-omission-retention-v1/addon.train.jsonl.gz": {
+    "matching_degree_profile": 0,
+    "named_graphs": 120,
+    "sha256": "05e5f784ef3bb6f82d180fd3ffc4e3e51d88402ebd26f18564bb0359967917a6",
+    "topology_overlap": 0
+  },
+  "specialist": {
+    "positive_rule_graphs": 128
+  },
+  "train": {
+    "positive_rule_graphs": 384
+  }
+}

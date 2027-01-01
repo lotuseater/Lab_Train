@@ -1,0 +1,30 @@
+{
+  "source": {
+    "commit": "4337a41660163fbab338f4f07a25c0575fe8436d",
+    "formal_rows": 2304,
+    "new_query_rows": 576,
+    "path": "reasoning-cyclic-implications-20270101/data/train/formal.jsonl.gz",
+    "reused_formal_rows": 1728,
+    "sha256": "10773789077b2b46431a258136a13c44083cfb84ed7dba1039dd56bf97461a9a",
+    "source_worlds": 192
+  },
+  "train": {
+    "labels_by_language": {
+      "en/false": 768,
+      "en/true": 768,
+      "en/unknown": 768,
+      "uk/false": 768,
+      "uk/true": 768,
+      "uk/unknown": 768
+    },
+    "pair_checks": {
+      "branch": 768,
+      "off_person": 384,
+      "query_switch_groups": 384,
+      "seeded": 768
+    },
+    "rows": 4608,
+    "sha256": "42d7214925c4cd444edbd413e104a348cac7393f342562921f03b8f2dc413be9",
+    "worlds": 192
+  }
+}
