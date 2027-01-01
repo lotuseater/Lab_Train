@@ -175,7 +175,7 @@ def gate_features(x):
     return torch.cat([avg(w),avg(x[:,5:6]),x.mean((2,3))],1)
 
 
-def train(x,y,draws,area,seed):
+def train(x,y,draws,area,seed,*,soft_targets=None):
     # Same initial weights, batch indices, architecture and joint dose for all masks.
     torch.manual_seed(seed)
     head = nn.Sequential(nn.Conv2d(12,16,3,padding=1),nn.SiLU(),
@@ -196,7 +196,11 @@ def train(x,y,draws,area,seed):
             bce = bce/gold.mean((1,2,3)).clamp_min(.01).sqrt()
         p = pred.sigmoid()
         dice = (2*(p*gold).sum((1,2,3))+1)/((p+gold).sum((1,2,3))+1)
-        loss = ((bce+1-dice)*present).sum()/present.sum().clamp_min(1)+classification
+        mask_loss = bce + 1 - dice
+        if soft_targets is not None:
+            soft = F.binary_cross_entropy_with_logits(pred,soft_targets[ix],reduction="none").mean((1,2,3))
+            mask_loss = mask_loss + .35 * soft
+        loss = (mask_loss*present).sum()/present.sum().clamp_min(1)+classification
         opt.zero_grad()
         loss.backward()
         opt.step()
