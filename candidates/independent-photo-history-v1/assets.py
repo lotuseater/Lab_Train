@@ -82,8 +82,8 @@ def absence_proposals(photo, targets, offset):
     return options
 
 
-def scout(args):
-    _, prior, signatures = historical(args.repo)
+def scout(args, source_history=historical, quotas=(3, 2)):
+    _, prior, signatures = source_history(args.repo)
     previous_ids = {r["photo_id"] for r in prior}
     credits = {r["source_rights"]["credit_in_open_images"].casefold() for r in prior}
     authors = {author(r["source_rights"]["creator_profile"]) for r in prior}
@@ -100,7 +100,7 @@ def scout(args):
             creator = author(proof["creator_profile"])
             credit, flickr_id = proof["credit_in_open_images"].casefold(), proof["flickr_photo_id"]
             if (i in previous_ids or creator in authors or credit in credits or flickr_id in flickr
-                or counts[split,family] >= (3 if split == "train" else 2)):
+                or counts[split,family] >= quotas[split == "held"]):
                 continue
             if i[0] not in archives:
                 archives[i[0]] = stack.enter_context(ZipFile(args.zips / f"{i[0]}.zip"))

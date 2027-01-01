@@ -31,7 +31,7 @@ def mask_answer(mask, answer):
     return restored, float(np.logical_and(restored,gold).sum()/np.logical_or(restored,gold).sum())
 
 
-def verify(args):
+def verify(args, source_history=historical, splits=("train","held")):
     spec = json.loads((args.data/"MANIFEST.json").read_text())
     raw_assets = (args.assets/"MANIFEST.json").read_bytes()
     assets = json.loads(raw_assets)
@@ -41,7 +41,7 @@ def verify(args):
     for name, item in spec["files"].items():
         path = args.data/name
         assert digest(path.read_bytes()) == item["sha256"] and len(rows(path)) == item["rows"]
-    pins, old, earlier = historical(args.repo)
+    pins, old, earlier = source_history(args.repo)
     assert pins == assets["previous_pins"]
     previous_id = {s["photo_id"] for s in old}
     previous_author = {s["source_rights"]["creator_profile"] for s in old}
@@ -114,7 +114,8 @@ def verify(args):
             assert not changed[py,px]
 
     token_items, labels, summary = [], [], {}
-    for split,gap in product(("train","held"),GAPS):
+    assert set(spec["views"]) == {f"{split}/gap-{gap}" for split,gap in product(splits,GAPS)}
+    for split,gap in product(splits,GAPS):
         path = args.data/split/f"gap-{gap}"
         prompts = {r["id"]:r for r in rows(path/"inputs.jsonl.gz")}
         controls = {r["id"]:r for r in rows(path/"controls.jsonl.gz")}

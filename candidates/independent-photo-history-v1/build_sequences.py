@@ -45,7 +45,7 @@ def marker(image, point, alternate):
     return view
 
 
-def build(assets,out,frame_dir):
+def build(assets,out,frame_dir, *, panel_id="independent-photo-history-v1", splits=("train","held")):
     raw = (assets/"MANIFEST.json").read_bytes()
     frozen = json.loads(raw)
     for name,expected in frozen["files"].items():
@@ -83,8 +83,10 @@ def build(assets,out,frame_dir):
 
     out.mkdir(parents=True,exist_ok=True)
     names, summary = {}, {}
-    for split,gap in product(("train","held"),GAPS):
+    for split,gap in product(splits,GAPS):
         photos = sorted(r["photo_id"] for r in sources if r["split"] == split)
+        if len(photos) < 2:
+            raise ValueError(f"each split needs a distinct distractor source: {split}")
         prompts, keys, controls = [], [], []
         for pos,p in enumerate(photos):
             distractors = [clean[photos[(pos+1+j%(len(photos)-1))%len(photos)]] for j in range(gap)]
@@ -111,7 +113,7 @@ def build(assets,out,frame_dir):
                               absent_rows=sum(k["target_id"] is None for k in keys))
     names["frames.jsonl.gz"] = save_rows(out/"frames.jsonl.gz",[
         dict(id=k,**v) for k,v in sorted(frames.items())])
-    manifest = dict(id="independent-photo-history-v1",asset_manifest_sha256=digest(raw),
+    manifest = dict(id=panel_id,asset_manifest_sha256=digest(raw),
                     frame_identity="sha256 of decoded 448x448 RGB bytes",gap_unit="distractor frames",
                     cue_shapes="three nested square outlines, center at reviewed anchor",
                     files=names, views=summary)
