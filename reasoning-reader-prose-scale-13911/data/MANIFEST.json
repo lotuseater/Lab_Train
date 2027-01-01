@@ -1,0 +1,150 @@
+{
+  "authored_surface_file_sha256": "38b226ce5dbeb1c1b991bb57513f0940586cce5fed6329c5c684cece5287743a",
+  "base_531": {
+    "commit": "27b03a53e75540d78e8250c4bbca4f30836d0741",
+    "digest": "43a890e9e1fcb90f09435af14ab3995f6e8609f7b39a100487899dc8557d6986",
+    "rows": 41458
+  },
+  "candidate": {
+    "catalog_registered": false,
+    "rows": 42226,
+    "sha256": "cf68ab227c5a2fd6965ab52f70afe746f69a0b4bb6d8a9955ab0cead90d9524c"
+  },
+  "conjunction_shapes_by_language": {
+    "en/00": 32,
+    "en/01": 32,
+    "en/10": 32,
+    "en/11": 32,
+    "uk/00": 32,
+    "uk/01": 32,
+    "uk/10": 32,
+    "uk/11": 32
+  },
+  "exact_prompt_id_world_formal_and_normalized_prompt_overlap": 0,
+  "generated_member": {
+    "distinct_graph_profiles": 256,
+    "rows": 768,
+    "sha256": "a181b0c2ef860e85fb79235f0b7cc210dc7b770c683bd600f7e1f4375c248576",
+    "surface_families": 32,
+    "worlds": 256
+  },
+  "held_audit": {
+    "518": {
+      "commit": "e0b2fd7f21db3f2d233f468bbf8a1836b579b861",
+      "repo_path": "reasoning-scope-13833/held.jsonl.gz",
+      "rows": 256,
+      "sha256": "691c406e5a12a6f25fd8d19c1c72d85fe558540d662213a92878f8e0ccd7c430"
+    },
+    "520": {
+      "commit": "2046027b6b45245deb5aacfc7a847ea0ebc00c04",
+      "repo_path": "reasoning-plain-13855/held.jsonl.gz",
+      "rows": 320,
+      "sha256": "cca2874050f4bf41da7c9a0aeb3383be91e1321fe736d47dbdcdd6e2e1e2f3a2"
+    },
+    "525": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-transfer-13862/held.jsonl.gz",
+      "rows": 576,
+      "sha256": "93d50aec5cfa2113a18d2c68a7beb773ca619271237c360f5b26e216fcbf3485"
+    },
+    "legacy-dev": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/dev.jsonl.gz",
+      "rows": 256,
+      "sha256": "21a0dc071b9e0920b9bc819fef0e5a301e840b17d95043b9e31cf393e6703a84"
+    },
+    "legacy-digits": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/digits.jsonl.gz",
+      "rows": 85,
+      "sha256": "977e1827159449b43bb99f8ab2d47a5e0e34db2f695a2b2a8110999cb54aaffd"
+    },
+    "legacy-held_all": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_all.jsonl.gz",
+      "rows": 768,
+      "sha256": "e333617afe950ae3cb540c1b1d1e463282cc0d33543a7aae75e34cbd762e6ca8"
+    },
+    "legacy-held_longcount": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_longcount.jsonl.gz",
+      "rows": 1152,
+      "sha256": "51117905a35fd0be3f97aa5145dc172a8a712bb3e19c58b75538b1f6db26c9c4"
+    },
+    "legacy-held_tollens": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_tollens.jsonl.gz",
+      "rows": 480,
+      "sha256": "9ef42f0f3d4b86d317eab4fc9d8043af1387dfafc60ff093d9fa3dbba4a570a2"
+    },
+    "legacy-held_tollens_path": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/held_tollens_path.jsonl.gz",
+      "rows": 97,
+      "sha256": "527291c467c58975f68a8b9d8d54bc0d88a0573cc2c495503815940589f46c3a"
+    },
+    "legacy-long": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/long.jsonl.gz",
+      "rows": 256,
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    "legacy-other": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/other.jsonl.gz",
+      "rows": 768,
+      "sha256": "975ab9ecdfadb34b061dc77dcaeac131788fc885c7bbc2569f0fd680261e3bd2"
+    },
+    "legacy-words": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-formal-refresh-20261230/data/words.jsonl.gz",
+      "rows": 256,
+      "sha256": "bb07c68828dad67223d94921c30a6925eacccc77c13159f36a87880537f0a280"
+    },
+    "prose-held_en.jsonl.gz": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-unseen-wording-20261230/data/held_en.jsonl.gz",
+      "rows": 1152,
+      "sha256": "01ba027e399e835c1b1cb45ec31e0d6a8ed33ed80e1b63526388fb94a6c8dd1f"
+    },
+    "prose-held_uk.jsonl.gz": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-unseen-wording-20261230/data/held_uk.jsonl.gz",
+      "rows": 1152,
+      "sha256": "3e149fcf663160c2cf703306f2f54ff05b7718b07fafae8facc33d7b2ffd084b"
+    },
+    "swap-en": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-query-swap-20261230/data/held_en.jsonl.gz",
+      "rows": 1152,
+      "sha256": "9f19461d7332c8c5d12799a03898c4e81859d9fa7978a76ab95d297d6703dd17"
+    },
+    "swap-uk": {
+      "commit": "579db80dcd16e4669d68c91aeaec42dd7685f751",
+      "repo_path": "reasoning-g3-query-swap-20261230/data/held_uk.jsonl.gz",
+      "rows": 1152,
+      "sha256": "53ff542625dec9083ef33fe34867d2e9ee582fa05d4484994b39453bc99f46b3"
+    }
+  },
+  "independent_sat_oracle_rows": 768,
+  "language_label": {
+    "en|false": 128,
+    "en|true": 128,
+    "en|unknown": 128,
+    "uk|false": 128,
+    "uk|true": 128,
+    "uk|unknown": 128
+  },
+  "proof_depth": {
+    "2": 64,
+    "3": 64,
+    "4": 64,
+    "5": 64,
+    "6": 64,
+    "7": 64,
+    "8": 64,
+    "9": 64,
+    "None": 256
+  },
+  "split": "train"
+}
