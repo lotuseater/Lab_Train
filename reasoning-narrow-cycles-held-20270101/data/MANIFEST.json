@@ -1,0 +1,53 @@
+{
+  "files": {
+    "held-input.jsonl.gz": {
+      "rows": 2048,
+      "sha256": "3c63c8652a099b30ac6a433de4cfeb97eff9221eea839151861fce1e5746f775"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 1024,
+      "sha256": "43853ad84990ea97d6675843963385a4d34f9aedf907baa1ef5baf4043f1c433"
+    },
+    "held_narrow.jsonl.gz": {
+      "rows": 1024,
+      "sha256": "cd692585be4abca07de554612a5f6de7f7e2d2e531416abe314a392d9a298e77"
+    }
+  },
+  "graph_screen": {
+    "432": {
+      "commit": "0f027857ba29318b665790e04e54703e6dc26123",
+      "path": "reasoning-formal-expanded-20270101/data/train.jsonl.gz",
+      "rows": 48627,
+      "sha256": "038a4b9f5350ddec9f37fa91479bc7ba2831c3affff039db5118b8fa6195ac4d"
+    },
+    "474": {
+      "commit": "c7a7ec2629909f5aa2164a2ee3222bc9f62f5dcc",
+      "path": "reasoning-formal-expanded-20270101/path-omission-retention-v1/addon.train.jsonl.gz",
+      "rows": 480,
+      "sha256": "05e5f784ef3bb6f82d180fd3ffc4e3e51d88402ebd26f18564bb0359967917a6"
+    },
+    "481-held": {
+      "commit": "4337a41660163fbab338f4f07a25c0575fe8436d",
+      "path": "reasoning-cyclic-implications-20270101/data/held/formal-key.jsonl.gz",
+      "rows": 768,
+      "sha256": "936d593b2ca41c1f30a7f092a4bb47c15a8a7cec6ed9299508e3088c03072b4a"
+    },
+    "481-train": {
+      "commit": "4337a41660163fbab338f4f07a25c0575fe8436d",
+      "path": "reasoning-cyclic-implications-20270101/data/train/formal.jsonl.gz",
+      "rows": 2304,
+      "sha256": "10773789077b2b46431a258136a13c44083cfb84ed7dba1039dd56bf97461a9a"
+    },
+    "482-held": {
+      "commit": "988eaf1e740bec0a343adaaa7b24336de4a747a9",
+      "path": "reasoning-held-source-provenance-20270101/data/held-native-witness.jsonl.gz",
+      "rows": 576,
+      "sha256": "3cbf4535a8d5c201595cbe3330542cf372143d22546ef281a07c4acc3064bb42"
+    }
+  },
+  "id": "narrow-cycles-held-v1",
+  "license": "lab-generated",
+  "seed": 1366201,
+  "split": "held-only",
+  "worlds": 64
+}
