@@ -1,0 +1,139 @@
+{
+  "native_slot_reader": {
+    "2b": [
+      {
+        "activation_rows": 0,
+        "answer_max": 1,
+        "answer_tokens": 96,
+        "bracket_rows": 0,
+        "bracket_statements": 0,
+        "file": "dev-gold.jsonl.gz",
+        "formal_oracle_rows": 96,
+        "incorrect_hint_fields": 0,
+        "local_rows": 0,
+        "local_statements": 0,
+        "plain_rows": 0,
+        "plain_statements": 0,
+        "prompt_max": 543,
+        "prompt_tokens": 35886,
+        "skipped": {},
+        "split": "dev",
+        "statements": 2064,
+        "valid_rows": 96
+      },
+      {
+        "activation_rows": 0,
+        "answer_max": 1,
+        "answer_tokens": 384,
+        "bracket_rows": 0,
+        "bracket_statements": 0,
+        "file": "test-gold.jsonl.gz",
+        "formal_oracle_rows": 384,
+        "incorrect_hint_fields": 0,
+        "local_rows": 0,
+        "local_statements": 0,
+        "plain_rows": 0,
+        "plain_statements": 0,
+        "prompt_max": 716,
+        "prompt_tokens": 176403,
+        "skipped": {},
+        "split": "test",
+        "statements": 9696,
+        "valid_rows": 384
+      }
+    ],
+    "9b": [
+      {
+        "activation_rows": 0,
+        "answer_max": 1,
+        "answer_tokens": 96,
+        "bracket_rows": 0,
+        "bracket_statements": 0,
+        "file": "dev-gold.jsonl.gz",
+        "formal_oracle_rows": 96,
+        "incorrect_hint_fields": 0,
+        "local_rows": 0,
+        "local_statements": 0,
+        "plain_rows": 0,
+        "plain_statements": 0,
+        "prompt_max": 543,
+        "prompt_tokens": 35886,
+        "skipped": {},
+        "split": "dev",
+        "statements": 2064,
+        "valid_rows": 96
+      },
+      {
+        "activation_rows": 0,
+        "answer_max": 1,
+        "answer_tokens": 384,
+        "bracket_rows": 0,
+        "bracket_statements": 0,
+        "file": "test-gold.jsonl.gz",
+        "formal_oracle_rows": 384,
+        "incorrect_hint_fields": 0,
+        "local_rows": 0,
+        "local_statements": 0,
+        "plain_rows": 0,
+        "plain_statements": 0,
+        "prompt_max": 716,
+        "prompt_tokens": 176403,
+        "skipped": {},
+        "split": "test",
+        "statements": 9696,
+        "valid_rows": 384
+      }
+    ]
+  },
+  "native_tokenizers_parity": true,
+  "prompt_id_collisions": 0,
+  "raw_base_answer_token_count": 480,
+  "roundtrip_rows": 480,
+  "splits": {
+    "dev": {
+      "prompt_ids_sha256": "a7f0ff911dbb0886bb902ffa596ba35218f45e464b4ed3c16c4355d50a29cb91",
+      "rows": 96,
+      "tokens_by_language": {
+        "en": {
+          "max": 543,
+          "min": 243,
+          "over_1024": 0,
+          "over_512": 3,
+          "over_768": 0,
+          "total": 17793
+        },
+        "uk": {
+          "max": 526,
+          "min": 227,
+          "over_1024": 0,
+          "over_512": 3,
+          "over_768": 0,
+          "total": 18093
+        }
+      }
+    },
+    "test": {
+      "prompt_ids_sha256": "4482489ebd71881c09d662accce369632ddbb18e57d4d98c84d435b4ffeeb0de",
+      "rows": 384,
+      "tokens_by_language": {
+        "en": {
+          "max": 582,
+          "min": 288,
+          "over_1024": 0,
+          "over_512": 27,
+          "over_768": 0,
+          "total": 82917
+        },
+        "uk": {
+          "max": 716,
+          "min": 266,
+          "over_1024": 0,
+          "over_512": 72,
+          "over_768": 0,
+          "total": 93486
+        }
+      }
+    }
+  },
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+}
