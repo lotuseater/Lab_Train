@@ -1,0 +1,100 @@
+{
+  "answer_format_counts": {
+    "('en', 0)": 4564,
+    "('en', 1)": 4625,
+    "('en', 10)": 4652,
+    "('en', 11)": 4640,
+    "('en', 12)": 4572,
+    "('en', 13)": 4588,
+    "('en', 14)": 4574,
+    "('en', 15)": 4527,
+    "('en', 2)": 4588,
+    "('en', 3)": 4632,
+    "('en', 4)": 4649,
+    "('en', 5)": 4686,
+    "('en', 6)": 4624,
+    "('en', 7)": 4640,
+    "('en', 8)": 4639,
+    "('en', 9)": 4528,
+    "('uk', 0)": 393,
+    "('uk', 1)": 380,
+    "('uk', 10)": 404,
+    "('uk', 11)": 380,
+    "('uk', 12)": 362,
+    "('uk', 13)": 372,
+    "('uk', 14)": 391,
+    "('uk', 15)": 385,
+    "('uk', 2)": 417,
+    "('uk', 3)": 385,
+    "('uk', 4)": 381,
+    "('uk', 5)": 391,
+    "('uk', 6)": 354,
+    "('uk', 7)": 362,
+    "('uk', 8)": 400,
+    "('uk', 9)": 387
+  },
+  "entry_counts": {
+    "('en', 3)": 14819,
+    "('en', 4)": 14636,
+    "('en', 5)": 14554,
+    "('en', 6)": 15028,
+    "('en', 7)": 14691,
+    "('uk', 3)": 1197,
+    "('uk', 4)": 1237,
+    "('uk', 5)": 1237,
+    "('uk', 6)": 1266,
+    "('uk', 7)": 1207
+  },
+  "family_counts": {
+    "('en', 0)": 12288,
+    "('en', 1)": 12288,
+    "('en', 2)": 12288,
+    "('en', 3)": 12288,
+    "('en', 4)": 12288,
+    "('en', 5)": 12288,
+    "('uk', 0)": 1024,
+    "('uk', 1)": 1024,
+    "('uk', 2)": 1024,
+    "('uk', 3)": 1024,
+    "('uk', 4)": 1024,
+    "('uk', 5)": 1024
+  },
+  "independent_exact": 79872,
+  "native_matching": "not measured; no tokenizer estimate accepted",
+  "prompt_character_min_max_mean": {
+    "en": [
+      750,
+      1383,
+      1037.4377848307292
+    ],
+    "uk": [
+      603,
+      1228,
+      893.884765625
+    ]
+  },
+  "rows": 79872,
+  "schema": "ordinary-control-candidates.audit.v1",
+  "stream_sha256": "c95e4c3b0cfaa51440d91daa46f7a0ef3f940902150237041132483a5cc512cd",
+  "unique_prompts": 79872,
+  "unique_worlds": 79872,
+  "source_hashes": {
+    "generate.cpp": "f01ea773ff5b53e240257b220f89b909d2e5ff2ecf364c924a33937b76d3e06b",
+    "verify.py": "698dbc4f404b1667e5e7e4d5d58c622ad1019b8ec222c079b04b811271fce06d",
+    "candidate_metadata.cpp": "dca6ac49a8baabf3e1b35e120e6e7f5c4e9c448372005f6c5736644f0b7aeabf",
+    "select_pairs.py": "673ca2988ff736c244b134a8828026cb9bfe04d84aa928c5103f7c3f2fb04147"
+  },
+  "compiler": "g++ 14.2.0 -std=c++23 -Wall -Wextra -Werror -O2",
+  "selector_fixture": "pass, 3 negative checks",
+  "v1_actual": {
+    "head": "043f6302cb5b49da0ba417d3260e48cd1a253fbc",
+    "board": "13025",
+    "raw": 30720,
+    "eligible_en": 20834,
+    "eligible_uk": 2363,
+    "cut_or_unsplit": 7523,
+    "exact_pairs": 45,
+    "teacher_a9": 153,
+    "candidate_a9": 0
+  }
+}
