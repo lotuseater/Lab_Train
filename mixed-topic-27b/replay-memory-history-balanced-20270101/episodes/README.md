@@ -18,5 +18,3 @@ cmp rebuilt.jsonl episodes.jsonl
 g++ -std=c++23 -O2 -I LAB_NN_INCLUDE -I NLOHMANN_INCLUDE encode_native.cpp -lpcre2-8 -o encode_native
 python -B verify_episode_tokenizer.py ../data/train.jsonl.gz episodes.jsonl ./encode_native TOKENIZER_DIR
 ```
-
-Pass an absolute executable path or one that resolves on PATH when invoking the verifier.

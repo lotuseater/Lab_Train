@@ -35,7 +35,7 @@ def check(bank, index, executable, tokenizer_dir):
             raise ValueError("bank identity mismatch")
         strings.extend((row["prompt"], head, tail, "\n" + row["response"]))
         strings.extend(re.findall(r"[0-9]+", row["response"]))
-    encoded = subprocess.run([str(executable), str(tokenizer_dir)],
+    encoded = subprocess.run([str(executable.resolve()), str(tokenizer_dir)],
                              input="".join(json.dumps({"prompt": s}) + "\n" for s in strings),
                              encoding="utf-8", capture_output=True, check=True)
     native = list(map(json.loads, encoded.stdout.splitlines()))
