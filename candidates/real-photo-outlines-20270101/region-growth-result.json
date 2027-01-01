@@ -1,0 +1,777 @@
+{
+  "summary": {
+    "uniquePhotos": 3,
+    "targets": 4,
+    "cases": 12,
+    "boxOnly": {
+      "meanIou": 0.4645508418674656,
+      "meanRecall": 0.9996629004510159,
+      "meanSpill": 25723,
+      "passes": 3,
+      "refusals": 0,
+      "inside": 0
+    },
+    "centerGrow": {
+      "meanIou": 0.4490527429504024,
+      "meanRecall": 0.7541096579936518,
+      "meanSpill": 20499.916666666668,
+      "passes": 4,
+      "refusals": 7,
+      "inside": 11
+    },
+    "cornerGrow": {
+      "meanIou": 0.4645508418674656,
+      "meanRecall": 0.9996629004510159,
+      "meanSpill": 25723,
+      "passes": 3,
+      "refusals": 12,
+      "inside": 7
+    }
+  },
+  "output": [
+    {
+      "id": "photo-03-animal-en",
+      "source": "photo-03",
+      "shift": [
+        0,
+        0
+      ],
+      "proposal": [
+        144,
+        96,
+        320,
+        384
+      ],
+      "boxOnly": {
+        "iou": 0.4204445487068207,
+        "recall": 1,
+        "backgroundPixels": 29646,
+        "foregroundPixels": 51153
+      },
+      "centerGrow": {
+        "seed": [
+          232,
+          240
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 680,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.031617612870228295,
+          "recall": 0.031617612870228295,
+          "backgroundPixels": 0,
+          "foregroundPixels": 680
+        },
+        "final": {
+          "iou": 0.4204445487068207,
+          "recall": 1,
+          "backgroundPixels": 29646,
+          "foregroundPixels": 51153
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          232,
+          300
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 6,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.0002789789370902497,
+          "recall": 0.0002789789370902497,
+          "backgroundPixels": 0,
+          "foregroundPixels": 6
+        },
+        "final": {
+          "iou": 0.4204445487068207,
+          "recall": 1,
+          "backgroundPixels": 29646,
+          "foregroundPixels": 51153
+        }
+      }
+    },
+    {
+      "id": "photo-03-animal-en",
+      "source": "photo-03",
+      "shift": [
+        -12,
+        10
+      ],
+      "proposal": [
+        128,
+        112,
+        304,
+        400
+      ],
+      "boxOnly": {
+        "iou": 0.4185864896524795,
+        "recall": 0.9968847352024922,
+        "backgroundPixels": 29713,
+        "foregroundPixels": 51153
+      },
+      "centerGrow": {
+        "seed": [
+          216,
+          256
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 1680,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.07811410238526992,
+          "recall": 0.07811410238526992,
+          "backgroundPixels": 0,
+          "foregroundPixels": 1680
+        },
+        "final": {
+          "iou": 0.4185864896524795,
+          "recall": 0.9968847352024922,
+          "backgroundPixels": 29713,
+          "foregroundPixels": 51153
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          232,
+          300
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 6,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.0002789789370902497,
+          "recall": 0.0002789789370902497,
+          "backgroundPixels": 0,
+          "foregroundPixels": 6
+        },
+        "final": {
+          "iou": 0.4185864896524795,
+          "recall": 0.9968847352024922,
+          "backgroundPixels": 29713,
+          "foregroundPixels": 51153
+        }
+      }
+    },
+    {
+      "id": "photo-03-animal-en",
+      "source": "photo-03",
+      "shift": [
+        12,
+        -10
+      ],
+      "proposal": [
+        160,
+        96,
+        336,
+        368
+      ],
+      "boxOnly": {
+        "iou": 0.4444881156782028,
+        "recall": 0.9990700702096992,
+        "backgroundPixels": 26834,
+        "foregroundPixels": 48321
+      },
+      "centerGrow": {
+        "seed": [
+          248,
+          232
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 616,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.028641837541265633,
+          "recall": 0.028641837541265633,
+          "backgroundPixels": 0,
+          "foregroundPixels": 616
+        },
+        "final": {
+          "iou": 0.4444881156782028,
+          "recall": 0.9990700702096992,
+          "backgroundPixels": 26834,
+          "foregroundPixels": 48321
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          224,
+          164
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 92,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.004277677035383828,
+          "recall": 0.004277677035383828,
+          "backgroundPixels": 0,
+          "foregroundPixels": 92
+        },
+        "final": {
+          "iou": 0.4444881156782028,
+          "recall": 0.9990700702096992,
+          "backgroundPixels": 26834,
+          "foregroundPixels": 48321
+        }
+      }
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "source": "photo-07",
+      "shift": [
+        0,
+        0
+      ],
+      "proposal": [
+        16,
+        48,
+        112,
+        288
+      ],
+      "boxOnly": {
+        "iou": 0.47700731488214915,
+        "recall": 1,
+        "backgroundPixels": 12226,
+        "foregroundPixels": 23377
+      },
+      "centerGrow": {
+        "seed": [
+          64,
+          168
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 7533,
+        "refusal": null,
+        "raw": {
+          "iou": 0.5065312046444121,
+          "recall": 0.5633575464083939,
+          "backgroundPixels": 1251,
+          "foregroundPixels": 7533
+        },
+        "final": {
+          "iou": 0.5065312046444121,
+          "recall": 0.5633575464083939,
+          "backgroundPixels": 1251,
+          "foregroundPixels": 7533
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          84,
+          184
+        ],
+        "seedOnTarget": false,
+        "pixelsGrown": 2,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0,
+          "recall": 0,
+          "backgroundPixels": 2,
+          "foregroundPixels": 2
+        },
+        "final": {
+          "iou": 0.47700731488214915,
+          "recall": 1,
+          "backgroundPixels": 12226,
+          "foregroundPixels": 23377
+        }
+      }
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "source": "photo-07",
+      "shift": [
+        -12,
+        10
+      ],
+      "proposal": [
+        0,
+        48,
+        96,
+        288
+      ],
+      "boxOnly": {
+        "iou": 0.47700731488214915,
+        "recall": 1,
+        "backgroundPixels": 12226,
+        "foregroundPixels": 23377
+      },
+      "centerGrow": {
+        "seed": [
+          48,
+          168
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 5584,
+        "refusal": null,
+        "raw": {
+          "iou": 0.4876877944706196,
+          "recall": 0.49197381400771234,
+          "backgroundPixels": 98,
+          "foregroundPixels": 5584
+        },
+        "final": {
+          "iou": 0.4876877944706196,
+          "recall": 0.49197381400771234,
+          "backgroundPixels": 98,
+          "foregroundPixels": 5584
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          28,
+          188
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 1,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.0000896780557797507,
+          "recall": 0.0000896780557797507,
+          "backgroundPixels": 0,
+          "foregroundPixels": 1
+        },
+        "final": {
+          "iou": 0.47700731488214915,
+          "recall": 1,
+          "backgroundPixels": 12226,
+          "foregroundPixels": 23377
+        }
+      }
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "source": "photo-07",
+      "shift": [
+        12,
+        -10
+      ],
+      "proposal": [
+        16,
+        32,
+        112,
+        272
+      ],
+      "boxOnly": {
+        "iou": 0.47700731488214915,
+        "recall": 1,
+        "backgroundPixels": 12226,
+        "foregroundPixels": 23377
+      },
+      "centerGrow": {
+        "seed": [
+          64,
+          152
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 7173,
+        "refusal": null,
+        "raw": {
+          "iou": 0.4769081969855727,
+          "recall": 0.5306250560487848,
+          "backgroundPixels": 1256,
+          "foregroundPixels": 7173
+        },
+        "final": {
+          "iou": 0.4769081969855727,
+          "recall": 0.5306250560487848,
+          "backgroundPixels": 1256,
+          "foregroundPixels": 7173
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          88,
+          124
+        ],
+        "seedOnTarget": false,
+        "pixelsGrown": 1,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0,
+          "recall": 0,
+          "backgroundPixels": 1,
+          "foregroundPixels": 1
+        },
+        "final": {
+          "iou": 0.47700731488214915,
+          "recall": 1,
+          "backgroundPixels": 12226,
+          "foregroundPixels": 23377
+        }
+      }
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "source": "photo-07",
+      "shift": [
+        0,
+        0
+      ],
+      "proposal": [
+        352,
+        48,
+        416,
+        336
+      ],
+      "boxOnly": {
+        "iou": 0.3895129092360926,
+        "recall": 1,
+        "backgroundPixels": 11468,
+        "foregroundPixels": 18785
+      },
+      "centerGrow": {
+        "seed": [
+          384,
+          192
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 1859,
+        "refusal": null,
+        "raw": {
+          "iou": 0.2398324550736387,
+          "recall": 0.24258575919092523,
+          "backgroundPixels": 84,
+          "foregroundPixels": 1859
+        },
+        "final": {
+          "iou": 0.2398324550736387,
+          "recall": 0.24258575919092523,
+          "backgroundPixels": 84,
+          "foregroundPixels": 1859
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          400,
+          200
+        ],
+        "seedOnTarget": false,
+        "pixelsGrown": 607,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.0003787400580734756,
+          "recall": 0.0004100041000410004,
+          "backgroundPixels": 604,
+          "foregroundPixels": 607
+        },
+        "final": {
+          "iou": 0.3895129092360926,
+          "recall": 1,
+          "backgroundPixels": 11468,
+          "foregroundPixels": 18785
+        }
+      }
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "source": "photo-07",
+      "shift": [
+        -12,
+        10
+      ],
+      "proposal": [
+        336,
+        48,
+        400,
+        352
+      ],
+      "boxOnly": {
+        "iou": 0.3690794451450189,
+        "recall": 1,
+        "backgroundPixels": 12508,
+        "foregroundPixels": 19825
+      },
+      "centerGrow": {
+        "seed": [
+          368,
+          200
+        ],
+        "seedOnTarget": false,
+        "pixelsGrown": 787,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.01655795283492223,
+          "recall": 0.018040180401804017,
+          "backgroundPixels": 655,
+          "foregroundPixels": 787
+        },
+        "final": {
+          "iou": 0.3690794451450189,
+          "recall": 1,
+          "backgroundPixels": 12508,
+          "foregroundPixels": 19825
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          360,
+          140
+        ],
+        "seedOnTarget": false,
+        "pixelsGrown": 4,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0,
+          "recall": 0,
+          "backgroundPixels": 4,
+          "foregroundPixels": 4
+        },
+        "final": {
+          "iou": 0.3690794451450189,
+          "recall": 1,
+          "backgroundPixels": 12508,
+          "foregroundPixels": 19825
+        }
+      }
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "source": "photo-07",
+      "shift": [
+        12,
+        -10
+      ],
+      "proposal": [
+        352,
+        32,
+        432,
+        336
+      ],
+      "boxOnly": {
+        "iou": 0.29617486338797816,
+        "recall": 1,
+        "backgroundPixels": 17388,
+        "foregroundPixels": 24705
+      },
+      "centerGrow": {
+        "seed": [
+          392,
+          184
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 1813,
+        "refusal": null,
+        "raw": {
+          "iou": 0.21977287909151635,
+          "recall": 0.22481891485581523,
+          "backgroundPixels": 168,
+          "foregroundPixels": 1813
+        },
+        "final": {
+          "iou": 0.21977287909151635,
+          "recall": 0.22481891485581523,
+          "backgroundPixels": 168,
+          "foregroundPixels": 1813
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          400,
+          200
+        ],
+        "seedOnTarget": false,
+        "pixelsGrown": 614,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.00037840565085771945,
+          "recall": 0.0004100041000410004,
+          "backgroundPixels": 611,
+          "foregroundPixels": 614
+        },
+        "final": {
+          "iou": 0.29617486338797816,
+          "recall": 1,
+          "backgroundPixels": 17388,
+          "foregroundPixels": 24705
+        }
+      }
+    },
+    {
+      "id": "photo-15-building-en",
+      "source": "photo-15",
+      "shift": [
+        0,
+        0
+      ],
+      "proposal": [
+        0,
+        96,
+        447,
+        368
+      ],
+      "boxOnly": {
+        "iou": 0.5944286368393511,
+        "recall": 1,
+        "backgroundPixels": 49603,
+        "foregroundPixels": 122304
+      },
+      "centerGrow": {
+        "seed": [
+          223,
+          232
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 3895,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.05357560418701256,
+          "recall": 0.05357560418701256,
+          "backgroundPixels": 0,
+          "foregroundPixels": 3895
+        },
+        "final": {
+          "iou": 0.5944286368393511,
+          "recall": 1,
+          "backgroundPixels": 49603,
+          "foregroundPixels": 122304
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          324,
+          264
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 1,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.000013754968982544945,
+          "recall": 0.000013754968982544945,
+          "backgroundPixels": 0,
+          "foregroundPixels": 1
+        },
+        "final": {
+          "iou": 0.5944286368393511,
+          "recall": 1,
+          "backgroundPixels": 49603,
+          "foregroundPixels": 122304
+        }
+      }
+    },
+    {
+      "id": "photo-15-building-en",
+      "source": "photo-15",
+      "shift": [
+        -12,
+        10
+      ],
+      "proposal": [
+        0,
+        96,
+        447,
+        368
+      ],
+      "boxOnly": {
+        "iou": 0.5944286368393511,
+        "recall": 1,
+        "backgroundPixels": 49603,
+        "foregroundPixels": 122304
+      },
+      "centerGrow": {
+        "seed": [
+          223,
+          232
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 3895,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.05357560418701256,
+          "recall": 0.05357560418701256,
+          "backgroundPixels": 0,
+          "foregroundPixels": 3895
+        },
+        "final": {
+          "iou": 0.5944286368393511,
+          "recall": 1,
+          "backgroundPixels": 49603,
+          "foregroundPixels": 122304
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          324,
+          264
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 1,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.000013754968982544945,
+          "recall": 0.000013754968982544945,
+          "backgroundPixels": 0,
+          "foregroundPixels": 1
+        },
+        "final": {
+          "iou": 0.5944286368393511,
+          "recall": 1,
+          "backgroundPixels": 49603,
+          "foregroundPixels": 122304
+        }
+      }
+    },
+    {
+      "id": "photo-15-building-en",
+      "source": "photo-15",
+      "shift": [
+        12,
+        -10
+      ],
+      "proposal": [
+        16,
+        80,
+        447,
+        352
+      ],
+      "boxOnly": {
+        "iou": 0.6164445122778456,
+        "recall": 1,
+        "backgroundPixels": 45235,
+        "foregroundPixels": 117936
+      },
+      "centerGrow": {
+        "seed": [
+          231,
+          216
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 3895,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.05357560418701256,
+          "recall": 0.05357560418701256,
+          "backgroundPixels": 0,
+          "foregroundPixels": 3895
+        },
+        "final": {
+          "iou": 0.6164445122778456,
+          "recall": 1,
+          "backgroundPixels": 45235,
+          "foregroundPixels": 117936
+        }
+      },
+      "cornerGrow": {
+        "seed": [
+          208,
+          160
+        ],
+        "seedOnTarget": true,
+        "pixelsGrown": 4,
+        "refusal": "under_5_percent_roi",
+        "raw": {
+          "iou": 0.00005501987593017978,
+          "recall": 0.00005501987593017978,
+          "backgroundPixels": 0,
+          "foregroundPixels": 4
+        },
+        "final": {
+          "iou": 0.6164445122778456,
+          "recall": 1,
+          "backgroundPixels": 45235,
+          "foregroundPixels": 117936
+        }
+      }
+    }
+  ]
+}

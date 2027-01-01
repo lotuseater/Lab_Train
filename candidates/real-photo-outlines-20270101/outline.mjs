@@ -128,4 +128,6 @@ function rows(config, manifest) {
   return data;
 }
 
-export {SIDE, overlaySvg, outlineScore, parseOutline, rows};
+const rasterOutline = points => mask(polygon(points));
+
+export {SIDE, overlaySvg, outlineScore, parseOutline, rasterOutline, rows};
