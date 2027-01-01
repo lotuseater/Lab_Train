@@ -1,0 +1,29 @@
+{
+  "files": {
+    "index.jsonl.gz": {
+      "rows": 480,
+      "sha256": "3f5911ec3a4e8ebb0756c21800e889989f2f77478d85a8ecb409cf66e7150472"
+    },
+    "train.jsonl.gz": {
+      "rows": 480,
+      "sha256": "36f87b63d724c48598ee3b6f93d2be11d7b7c6fb82d22d6473622ca564cbfc22"
+    }
+  },
+  "history_pairs": 120,
+  "id": "dated-capacity-train-v1",
+  "license": "lab-generated",
+  "recommended_replay_tokens": 512,
+  "rows": 480,
+  "schema": "dated-replay.v1",
+  "seed": 1371801,
+  "split": "train-only",
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "widths": [
+    8,
+    16,
+    32,
+    48,
+    64
+  ],
+  "worlds": 240
+}

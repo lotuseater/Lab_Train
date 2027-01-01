@@ -1,0 +1,154 @@
+{
+  "balanced_cells": 240,
+  "checked_collisions": {
+    "group": 0,
+    "history": 0,
+    "id": 0,
+    "prompt": 0,
+    "snapshot": 0,
+    "wording": 0
+  },
+  "different_gold_prompt_twins": 240,
+  "labels": {
+    "numeric": 240,
+    "undated": 60,
+    "unknown": 180
+  },
+  "rows": 480,
+  "rows_per_width": {
+    "8": 96,
+    "16": 96,
+    "32": 96,
+    "48": 96,
+    "64": 96
+  },
+  "screened_blobs": [
+    {
+      "commit": "5b461593d8ccb38d6c0191e8a4e670642804f449",
+      "path": "reasoning-dated-arithmetic-20261229/data/train.jsonl.gz",
+      "rows": 11520,
+      "sha256": "9a095c5c80606749b960d5202a919ed8f7cd22f5d46c06ff97ed76926c2511b7"
+    },
+    {
+      "commit": "5b461593d8ccb38d6c0191e8a4e670642804f449",
+      "path": "reasoning-dated-arithmetic-20261229/data/held-input.jsonl.gz",
+      "rows": 5760,
+      "sha256": "375dcf80a8c07e9537ee8a4b86ca0992835355959c63a7b738b9f53cf1264c98"
+    },
+    {
+      "commit": "9044aae86563628df22fe3d43119e9c2caa41a0e",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-replay-expanded-v1/data/train.jsonl.gz",
+      "rows": 11232,
+      "sha256": "3e6779ea1af1b62711d45b2e9eb3b9ae5c0dece3629a609843679b3e9d654e3f"
+    },
+    {
+      "commit": "3832a33cdd6a9228c7971e1d6fa2b638d0048c97",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-v1/prompts.jsonl.gz",
+      "rows": 48,
+      "sha256": "a05a0bc90bd1107d670e601ad5557184fa061e21cdd53afe88a1e4d79eba96c4"
+    },
+    {
+      "commit": "3832a33cdd6a9228c7971e1d6fa2b638d0048c97",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-v1/history.jsonl.gz",
+      "rows": 48,
+      "sha256": "26e858fea38a4e7189e9791b37b1f1b437346be6d5c2877e4c93a5f0a3d1177f"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-01/prompts.jsonl.gz",
+      "rows": 192,
+      "sha256": "cd80d1dff640a2b8ce6d36a8033b13a6f52669e21c83bb6499397f01fda1c5db"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-01/history.jsonl.gz",
+      "rows": 192,
+      "sha256": "8d31fa509342f585b8bd16213bc926ba8af084469e4454d2fdf644a232c5e4fe"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-02/prompts.jsonl.gz",
+      "rows": 192,
+      "sha256": "06e2a47e9bcabb5701137f97a65e7ff67b505e2b6496d2f639091c9d6b998022"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-02/history.jsonl.gz",
+      "rows": 192,
+      "sha256": "1d833a9d71f9f2df4b7bdda4a6c667389efc5e4768475142e684aecd5887f8d4"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-03/prompts.jsonl.gz",
+      "rows": 192,
+      "sha256": "4fec52ad5cf1e8b08aab306e65893a054b14255aed59855c3006d9ad7df22aa8"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-03/history.jsonl.gz",
+      "rows": 192,
+      "sha256": "20439467c5ceca292057abf445e8ae4f9dc85876a382203dbc0af1f062d98298"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-04/prompts.jsonl.gz",
+      "rows": 192,
+      "sha256": "c665c5f086bc5bc5ea513ba37a055de6620865530bfe162be099a979c2fa344f"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-04/history.jsonl.gz",
+      "rows": 192,
+      "sha256": "26b2153742c9672e405284dae0915b9fd2e081357eb6d0f11478f7df27af3cda"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-05/prompts.jsonl.gz",
+      "rows": 192,
+      "sha256": "c1e25355e926ced77cbbef40bced0abfd616bec9fe2f2a727658dcc47808be9c"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-05/history.jsonl.gz",
+      "rows": 192,
+      "sha256": "cfac3a944419ef409d286613a3136dbf47fdbae7a67bafdfb84e79ab7904766f"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-06/prompts.jsonl.gz",
+      "rows": 192,
+      "sha256": "4d67ebf8ca4226afd5066fc6bab18f7c0b137f6227b09289e2d2a77ec370cac6"
+    },
+    {
+      "commit": "bc84013700c82873f2aef7b8ee815d44ef059a76",
+      "path": "reasoning-dated-arithmetic-20261229/stage-c-held-restoration-48-v1/shard-06/history.jsonl.gz",
+      "rows": 192,
+      "sha256": "ce276c96d1e2288a3df1833256c067896c8a3773efca8d581dfad6f307d0c71f"
+    },
+    {
+      "commit": "5b55bc3f768bc99cbbccc3d064d96762bd3a86f7",
+      "path": "reasoning-dated-capacity-held-20270101/data/quality/prompts.jsonl.gz",
+      "rows": 120,
+      "sha256": "d24ee66f2c420ea4b51a8870f3305d60c002ecdf51e9bd66cef86032bc15e871"
+    },
+    {
+      "commit": "5b55bc3f768bc99cbbccc3d064d96762bd3a86f7",
+      "path": "reasoning-dated-capacity-held-20270101/data/quality/correct.jsonl.gz",
+      "rows": 120,
+      "sha256": "6ba01641423a348637f4b9de82c7479d3c4e95578acee8660daec9bc46a4e215"
+    },
+    {
+      "commit": "5b55bc3f768bc99cbbccc3d064d96762bd3a86f7",
+      "path": "reasoning-dated-capacity-held-20270101/data/quality/stale.jsonl.gz",
+      "rows": 120,
+      "sha256": "661e73279af52e4298cf1630a0358e649838b1f2a3d6aeb6c4de58016e037cf3"
+    },
+    {
+      "commit": "5b55bc3f768bc99cbbccc3d064d96762bd3a86f7",
+      "path": "reasoning-dated-capacity-held-20270101/data/quality/swapped.jsonl.gz",
+      "rows": 120,
+      "sha256": "0755771f4ca0b91e7f71d9aa8ec0b9cc459796dd7cadda86b0de4118e418fa9f"
+    }
+  ],
+  "worlds": 240
+}
