@@ -1,0 +1,33 @@
+{
+  "background_rows": 22,
+  "bilingual_point_groups": 28,
+  "iou_mean": 0.8666757059026532,
+  "iou_min": 0.744475138121547,
+  "min_dhash_to_earlier": 18,
+  "min_dhash_within": 24,
+  "photos": 14,
+  "positive_rows": 56,
+  "protected_pixels": 3840828,
+  "small_positive_rows": 42,
+  "small_source_masks": 21,
+  "source_masks": 28,
+  "token_dose": {
+    "counts": {
+      "outlined": {
+        "max_tokens": 161,
+        "mean_tokens": 89.32142857142857,
+        "rows": 56,
+        "tokens": 5002,
+        "with_one_eos": 5058
+      },
+      "target_absent": {
+        "max_tokens": 7,
+        "mean_tokens": 7.0,
+        "rows": 22,
+        "tokens": 154,
+        "with_one_eos": 176
+      }
+    },
+    "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+  }
+}
