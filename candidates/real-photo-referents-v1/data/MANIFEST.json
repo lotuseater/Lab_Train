@@ -1,0 +1,49 @@
+{
+  "edit": {
+    "mode": "inward binary boundary stroke",
+    "radius_px": 2,
+    "sRGB": [
+      255,
+      40,
+      183
+    ]
+  },
+  "instances": 26,
+  "photos": 19,
+  "records_sha256": {
+    "held/input.jsonl": "d9de6e85cc3519487f2c308b8c8c19e03e1757cb1feff0daa496a6aa1d223f47",
+    "held/key.jsonl": "8e0da076137a5261fcc3d870bac1708db0236582065d5af67988e635f0494599",
+    "held/targets.jsonl": "8e3cf02b4d3afe6a72fb2f759aea3de98d407f6a926c5165d6c7765cf49917bf",
+    "review.jsonl": "2c08d0368328e91f6b5620afae59defba9cfdf6958515520b8f93836e98b8a87",
+    "sources.jsonl": "8b102ce04d8bd03fcb13389699691338972fc1ffd3568407442145c990c72842",
+    "train/input.jsonl": "dab364c980ea80cb8370ab33f9643162fd0fb9cbdf492632b192fbfb9b3f308a",
+    "train/key.jsonl": "9ce3cb7910d406d71ace07976822857278e8707198382578bfbe927136d88206",
+    "train/targets.jsonl": "69defb35800f0fd856a051576e7d7ecce631d4ee19c1e138ec7eee4396b8f61d"
+  },
+  "split_counts": {
+    "held": {
+      "ambiguous_target": 10,
+      "outlined": 24,
+      "target_absent": 26
+    },
+    "train": {
+      "ambiguous_target": 12,
+      "outlined": 28,
+      "target_absent": 28
+    }
+  },
+  "upstream": [
+    {
+      "sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+      "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv"
+    },
+    {
+      "sha256": "a876ff7a1a68de771e668baa9886f0ca2331992cd4af5497401be41828a5de89",
+      "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-object-segmentation.csv"
+    },
+    {
+      "sha256": "d8bbd59410af14835d7733165a7bb8a3f0213981b22dd5077b0b9f7878991ff2",
+      "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-bbox.csv"
+    }
+  ]
+}
