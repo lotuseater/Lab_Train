@@ -30,3 +30,16 @@ GitHub Actions [run 53109453288](https://github.com/lotuseater/Lab_Train/actions
 For the direct request no positive generated the polygon contract. All four positive responses contained point proposals (one nested), and those points hit the corresponding masks on a separate normalized-coordinate diagnostic. The direct prompt missed the missing-image status and gave plain text for target absence. The explicit box prompt produced four usable rectangles, correctly abstained for the pond and correctly flagged the missing image. Raw versus multi-seed IoU was .679→.673, pass at .5 was 4/4→3/4 and boundary F1 at 3px was .182→.249. Mean spill fell 13,470→12,562 background pixels. Refinement improved cabin IoU .712→.772 and reduced bird IoU .545→.463. Both-correct held photo swap was 1/1→0/1 and both-correct same-photo trunk swap was 1/1 in both arms. Keep the raw box as the default for this pilot and hold refined output for a test with better guards. KLT stays off.
 
 The actual 2B boxes rescored with the same boundary metric are in `qwen35-2b-20270101-boundary.json` (mean F1 .204→.252). Next independent source data with cats and ambiguity are in Lab_Train #450. Use a verified observed anchor first, then compare same-photo own/swapped, blank or missing, and gold-point oracle with the same refiner. Keep the held image/key separation and cluster by source photo. The potentially reusable server client only makes a localhost inference request and checks the packaged photo hash; the one-off workflow is kept out of this merged data change.
+
+## Native point-authoritative held scoring
+
+Run after the saved Combined checkpoint produces a complete open-picture report:
+
+```sh
+python3 candidates/real-photo-outlines-20270101/compare-native-point-outlines.py \
+  --native-result /path/to/stage-c-result.json --held /path/to/pack/held --out /path/to/paired-scores.json
+```
+
+The scorer joins the real PNGs and full-resolution masks from the [point-authoritative panel](../real-photo-point-authority-v1/). It checks the held input and target SHA-256 values and refuses missing or duplicated rows. Both outline arms use the same free-decoded 24×24 mask. The raw arm upsamples it to the source frame. The refinement arm additionally uses the existing multi-seed color growth and change budget in the same frame. It uses no KLT features or gold-mask inputs during refinement. No-photo and background outcomes are included separately. Both-correct requires distinct targets to pass within the same photo and language. A positive passes at IoU ≥ 0.5 and higher IoU against its own mask than against any other labeled instance.
+
+[CPU fixture](https://github.com/lotuseater/Lab_Train/actions/runs/53116711003) used all 32 held rows and five real PNGs with the gold codec outputs as synthetic model responses. It rejected an incomplete receipt. Multi-seed applied to 16 rows. Mean IoU was .8821 raw and .8772 refined, boundary F1 at 3px .5640 and .6122, and mean spill 1,234 and 827 pixels. Both arms had 14/14 positive pairs and 10/10 background abstentions. These figures qualify the scorer and characterize the fixture. Model performance requires a saved Combined checkpoint and its actual free responses.
