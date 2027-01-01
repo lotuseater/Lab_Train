@@ -36,9 +36,13 @@ def require(condition, cause):
         raise ValueError(cause)
 
 
-def read(path):
+def read_bytes(path):
     data = path.read_bytes()
-    return list(map(json.loads, (gzip.decompress(data) if path.suffix == ".gz" else data).splitlines()))
+    return gzip.decompress(data) if path.suffix == ".gz" else data
+
+
+def read(path):
+    return list(map(json.loads, read_bytes(path).splitlines()))
 
 
 def key(row):
@@ -111,7 +115,7 @@ def main(args):
             "effective groups")
     strata = Counter(f"{r['language']}/{r['topic']}" for r in corpus)
     require(Counter(strata.values()) == {100: 8, 200: 12}, "stratum counts")
-    print(json.dumps({"rows": 3200, "train_sha256": hashlib.sha256(args.train.read_bytes()).hexdigest(),
+    print(json.dumps({"rows": 3200, "train_jsonl_sha256": hashlib.sha256(read_bytes(args.train)).hexdigest(),
                       "history_pairs": len(pair_map), "independent_history_answers": 2 * len(pair_map),
                       "order_invariant_pair_complete_at_most": 0,
                       "order_invariant_row_accuracy_at_most": 0.5,
