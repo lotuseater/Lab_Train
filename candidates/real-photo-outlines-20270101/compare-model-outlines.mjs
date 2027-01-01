@@ -69,6 +69,8 @@ for (const status of ["outlined","target_absent","need_image"]) {
     const selected = rows.filter(r => r.raw.valid && r.raw.statusCorrect);
     Object.assign(summary[status],{
       rawMeanIoU:mean(rows.map(r=>r.raw.iou)), refinedMeanIoU:mean(rows.map(r=>r.refined.iou)),
+      rawMeanBoundaryF1At3px:mean(rows.map(r=>r.raw.boundaryF1At3px ?? 0)),
+      refinedMeanBoundaryF1At3px:mean(rows.map(r=>r.refined.boundaryF1At3px ?? 0)),
       selected: selected.length, refined:rows.filter(r=>r.applied).length,
       rawMeanSpillOnSelected:mean(selected.map(r=>r.raw.backgroundPixels)),
       refinedMeanSpillOnSelected:mean(selected.map(r=>r.refined.backgroundPixels)),
