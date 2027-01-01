@@ -1,0 +1,43 @@
+{
+  "distinct_prompts": 6144,
+  "distinct_world_topologies": 512,
+  "oracle": "exhaustive complete Boolean valuations",
+  "splits": {
+    "held": {
+      "bilingual": 1536,
+      "formal": 768,
+      "formal_labels": {
+        "false": 192,
+        "true": 192,
+        "unknown": 384
+      },
+      "query_on_cycle": 320,
+      "unknown_with_query_on_cycle": 128,
+      "worlds": 64,
+      "worlds_by_depth": {
+        "2": 16,
+        "3": 16,
+        "4": 16,
+        "5": 16
+      }
+    },
+    "train": {
+      "bilingual": 4608,
+      "formal": 2304,
+      "formal_labels": {
+        "false": 576,
+        "true": 576,
+        "unknown": 1152
+      },
+      "query_on_cycle": 960,
+      "unknown_with_query_on_cycle": 384,
+      "worlds": 192,
+      "worlds_by_depth": {
+        "2": 48,
+        "3": 48,
+        "4": 48,
+        "5": 48
+      }
+    }
+  }
+}
