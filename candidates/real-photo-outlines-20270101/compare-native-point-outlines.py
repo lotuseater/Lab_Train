@@ -5,9 +5,11 @@ import base64
 import hashlib
 import json
 from pathlib import Path
+import re
 import subprocess
+import zlib
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageFilter, ImageOps
 
 
 def read_lines(path):
@@ -34,12 +36,60 @@ def image_bytes(path, expected, size, mode):
         return base64.b64encode(decoded.tobytes()).decode()
 
 
+def render_edits(directory, jobs, photos, cases):
+    """Render an inward 3-pixel stroke and compare pixels after PNG readback."""
+    if directory.exists():
+        raise FileExistsError(directory)
+    directory.mkdir()
+    receipts = {}
+    for job in jobs:
+        row_id = job["id"]
+        if not re.fullmatch(r"[a-z0-9-]+", row_id) or row_id in receipts or cases[row_id] != job["photo_id"]:
+            raise ValueError(f"unexpected outline edit identity: {row_id}")
+        photo = photos[job["photo_id"]]
+        size = tuple(photo["size"])
+        total = size[0] * size[1]
+        original = Image.frombytes("RGB", size, base64.b64decode(photo["rgb"], validate=True))
+        receipts[row_id] = {}
+        for arm in ("raw", "refined"):
+            decoder = zlib.decompressobj(-zlib.MAX_WBITS)
+            bits = decoder.decompress(base64.b64decode(job[arm], validate=True), total + 1)
+            if len(bits) != total or not decoder.eof or decoder.unused_data or set(bits) - {0, 1}:
+                raise ValueError(f"invalid outline mask for {row_id}/{arm}")
+            mask = Image.frombytes("L", size, bits).point(lambda value: value * 255)
+            inset = ImageOps.expand(mask, border=3, fill=0).filter(ImageFilter.MinFilter(7))
+            stroke = ImageChops.subtract(mask, inset.crop((3, 3, size[0]+3, size[1]+3)))
+            if not stroke.getbbox():
+                raise ValueError(f"empty outline stroke for {row_id}/{arm}")
+            color = Image.new("RGB", size, (255, 40, 183))
+            path = directory / f"{row_id}-{arm}.png"
+            with path.open("xb") as output:
+                Image.composite(color, original, stroke).save(output, format="PNG")
+            with Image.open(path) as output:
+                rendered = output.convert("RGB")
+                outside = ImageChops.multiply(ImageChops.difference(rendered, original),
+                                               ImageOps.invert(stroke).convert("RGB"))
+                inside = ImageChops.multiply(ImageChops.difference(rendered, color), stroke.convert("RGB"))
+                if outside.getbbox() or inside.getbbox():
+                    raise RuntimeError(f"stroke edit changed unexpected pixels for {row_id}/{arm}")
+            stroke_pixels = stroke.histogram()[255]
+            receipts[row_id][arm] = {
+                "file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                "source_image_sha256": photo["sha256"], "stroke_pixels": stroke_pixels,
+                "protected_pixels": total - stroke_pixels,
+            }
+    return receipts
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--native-result", required=True, type=Path)
     parser.add_argument("--held", required=True, type=Path, help="pack.py's held directory")
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--edits-dir", type=Path, help="save optional raw and refined outline PNGs in a new directory")
     args = parser.parse_args()
+    if args.out.exists():
+        raise FileExistsError(args.out)
     here = Path(__file__).resolve().parent
     repo = here.parents[1]
     report = json.loads(args.native_result.read_text())
@@ -108,7 +158,7 @@ def main():
         photo_id = photo["id"]
         if photo_id not in assets:
             assets[photo_id] = {
-                "size": photo["size"],
+                "size": photo["size"], "sha256": photo["image_sha256"],
                 "rgb": image_bytes(source / photo["image"], photo["image_sha256"], photo["size"], "RGB"),
                 "masks": {
                     mask["id"]: image_bytes(source / mask["mask"], mask["sha256"], photo["size"], "L")
@@ -128,11 +178,18 @@ def main():
             "normal_stop": arms["normal"][row_id]["stop"], "none_stop": arms["none"][row_id]["stop"],
         })
     result = subprocess.run(["node", str(here / "score-native-point-outlines.mjs")],
-                            input=json.dumps({"cases": cases, "assets": assets, "grid": grid}), text=True,
+                            input=json.dumps({"cases": cases, "assets": assets, "grid": grid,
+                                              "exportEdits": args.edits_dir is not None}), text=True,
                             capture_output=True, check=True)
     scores = json.loads(result.stdout)
     scores["native_report_sha256"] = hashlib.sha256(args.native_result.read_bytes()).hexdigest()
     scores["held_identity"] = identity
+    if args.edits_dir is not None:
+        jobs = scores.pop("edits")
+        eligible = {row["id"]: row["photo_id"] for row in scores["rows"] if row["raw"]["status"] == "outlined"}
+        if {job["id"]: job["photo_id"] for job in jobs} != eligible or len(jobs) != len(eligible):
+            raise RuntimeError("the PNG inputs do not match the scored outline rows")
+        scores["edits"] = render_edits(args.edits_dir, jobs, assets, eligible)
     with args.out.open("x", encoding="utf-8") as out:
         json.dump(scores, out, indent=2, sort_keys=True)
         out.write("\n")
