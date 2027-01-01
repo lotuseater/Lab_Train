@@ -1,0 +1,95 @@
+{
+  "board_thread": [
+    13406,
+    13412,
+    13413,
+    13414
+  ],
+  "catalog_candidate": "memory-history-revisions-v1",
+  "split": "train-only",
+  "parent": {
+    "repo": "lotuseater/Lab_Train",
+    "commit": "46990420440da84d9ef045056dffa91dfd30b357",
+    "path": "mixed-topic-27b/replay-memory-history-balanced-20270101/data",
+    "bank_sha256": "38a892497bf70a3389e3f1cf59f1254f9484392a8adf679a3eaafa00a2abfcb8",
+    "manifest_sha256": "b196454ef9711a42991d888fd2f890861f33a8b282133683b419fb26c6157e68"
+  },
+  "index_schema_parent": {
+    "commit": "66b81b9550464b6e473c574d3be09956e81df196",
+    "pull_request": 441
+  },
+  "held_and_exclusion_pins": [
+    {
+      "commit": "330bf34e0cbd2983560cb559c4606647bf5b37a4",
+      "path": "mixed-topic-27b/replay-version-teacher-pilot-20261230/data/held.jsonl",
+      "sha256": "020481835c36f445ed4bbb134476437ac42198086969eb08890358a2d07323c1"
+    },
+    {
+      "commit": "0f027857ba29318b665790e04e54703e6dc26123",
+      "path": "reasoning-formal-curve-20261225/w72/long.jsonl.gz",
+      "sha256": "0b629f29dd5060f2e0f3a8d8fe3fef41ee2c2aff18b6afe9a8d611ad0c30cf85"
+    },
+    {
+      "commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+      "path": "tools/lab-nn/tests/fixtures/eval_check_v1.jsonl",
+      "sha256": "a4708897a05d45bcf2af07cae6db34dd66d2597f1d0d741b68facd1ccf8b0cb6"
+    },
+    {
+      "commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+      "path": "tools/lab-nn/tests/fixtures/eval_check_v2.jsonl",
+      "sha256": "e29c9687c7adca26b8ec055c4bca986bb821e7effc5ccf4979e204c83670cfa0"
+    },
+    {
+      "commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+      "path": "tools/lab-nn/tests/fixtures/eval_confirm_v1.jsonl",
+      "sha256": "c4ccba4f3a5b7cd4f2612b16a8b36043a82c6c22bb4be135298021d8139e6598"
+    },
+    {
+      "commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+      "path": "tools/lab-nn/tests/fixtures/eval_panel_v1.jsonl",
+      "sha256": "b7e23b00be8b31585675f39e9dcc2d9005fb6463c85b46aa219fa073afd47360"
+    },
+    {
+      "commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+      "path": "tools/lab-nn/tests/fixtures/general_text_lab_train.jsonl",
+      "sha256": "1b47fc43403ecbb5f1d632b3f3efbf1ded282dd1b1ce32bedb3042801a5c1291"
+    }
+  ],
+  "near_exclusion_pin": {
+    "commit": "0f027857ba29318b665790e04e54703e6dc26123",
+    "path": "mixed-topic-27b/replay-21topic-logic-bridge-20261230/data/replay-21topic-near-compares-v2.jsonl",
+    "sha256": "5541f19a68eee79326dd15f7f082ea9de95c1bdc2194998054954a0365f7d404"
+  },
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "native_source_commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+  "outputs": {
+    "train.jsonl.gz": "43802a95ba1a55c0ed94dbef67d8ce9eda77b3794e7c3e1396abaebabb4db7f7",
+    "episodes.jsonl": "1425958358fb51380860d015e66a1eb9ad744782e4f2e06454f6c256ec7a4771",
+    "AUDIT.json": "53b04a436177515a73d462c4890404250f3107c10a048d57f988f2fa8072cf24",
+    "NATIVE.json": "400986b351d35dc3deef807cf08a8e6be5f7631c2c419b92ebacad4ebd95c951"
+  },
+  "native_effective_sha256": "aa87f5b7821ec5af22cc70783461de114262c0de9190a76b0e81d9bc0e03df19",
+  "schedule": {
+    "updates": 800,
+    "replay_rows": 16,
+    "rows_per_epoch": 3200,
+    "epochs": 4,
+    "tokens": 384,
+    "order": "epoch",
+    "groups": 0,
+    "stride": 1
+  },
+  "history_dose_per_epoch": {
+    "all_prompt_tokens": 356027,
+    "all_answer_tokens": 67984,
+    "changed_field_tokens": 14400,
+    "changed_field_fraction": 0.21181454459872912,
+    "changed_token_positions": 12056,
+    "changed_token_position_fraction": 0.17733584372793598
+  },
+  "baseline_comparison": {
+    "all_prompt_tokens": 335329,
+    "all_answer_tokens": 59356,
+    "changed_field_tokens": 2106
+  }
+}
