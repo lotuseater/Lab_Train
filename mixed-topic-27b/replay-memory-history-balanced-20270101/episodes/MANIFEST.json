@@ -1,0 +1,33 @@
+{
+  "audit_sha256": {
+    "INDEX-AUDIT.json": "0a1e53254501f7697c98c3c5a00bd225a8b86dd58e2ea75272f8a76ecde75bd0",
+    "NATIVE-INDEX-AUDIT.json": "2d473a5bc9cc955b36fd9a11e6d22f153b578fa2d77fa79272d6ab2877e586c4"
+  },
+  "bank": {
+    "commit": "46990420440da84d9ef045056dffa91dfd30b357",
+    "excluded_id_and_held_sources": "See the pinned bank manifest for exact exclusion pins.",
+    "manifest_path": "mixed-topic-27b/replay-memory-history-balanced-20270101/data/MANIFEST.json",
+    "manifest_sha256": "b196454ef9711a42991d888fd2f890861f33a8b282133683b419fb26c6157e68",
+    "path": "mixed-topic-27b/replay-memory-history-balanced-20270101/data/train.jsonl.gz",
+    "sha256": "38a892497bf70a3389e3f1cf59f1254f9484392a8adf679a3eaafa00a2abfcb8"
+  },
+  "board": 13402,
+  "dose_per_epoch": {
+    "all_answer_tokens": 59356,
+    "changed_field_answer_tokens": 2106,
+    "history_row_answer_tokens": 14572
+  },
+  "episode_index": {
+    "languages": {
+      "en": 400,
+      "uk": 400
+    },
+    "pairs": 400,
+    "path": "episodes.jsonl",
+    "rows": 800,
+    "sha256": "950d304ff03f81b01c1c9b200e2c09d5191b5520d958b5e35fa01d5203bdaa98"
+  },
+  "kind": "train-only episode metadata",
+  "native_encoder_source_commit": "a279e99791f7b273e8af0e92edc58b26605d26dd",
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+}
