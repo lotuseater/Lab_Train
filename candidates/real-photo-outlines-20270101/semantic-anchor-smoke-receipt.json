@@ -1,0 +1,1396 @@
+{
+  "checkpointComparator": {
+    "llama": "b13880",
+    "assetSha256": "968a0f3ce8e134d4495c13cbe3eedbbbd3f41e5955024181b2bdbf8d9d5cb2f6"
+  },
+  "tiny2B": {
+    "id": 53113485361,
+    "artifact": [
+      {
+        "id": 18390184457,
+        "digest": "sha256:2ec91bd12f3346482fdbbfdc51851815318258af542bc2ee89bc9251c72ed143"
+      }
+    ],
+    "model": {
+      "repo": "unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "files": {
+        "model": {
+          "filename": "Qwen3.5-2B-Q4_K_M.gguf",
+          "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+        },
+        "projector": {
+          "filename": "mmproj-F16.gguf",
+          "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7"
+        }
+      }
+    },
+    "summary": {
+      "model": "Qwen3.5-2B-public-GGUF-Q4_K_M",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "sample": [
+        "semantic-02eaecd683dbdb9f-0-en",
+        "semantic-02eaecd683dbdb9f-1-en",
+        "semantic-976649e55a61ced7-0-en",
+        "semantic-976649e55a61ced7-1-en",
+        "semantic-4e78bf53fe975e7c-0-en",
+        "semantic-984127def1f87734-0bt9lr-target_absent-en",
+        "semantic-02eaecd683dbdb9f-02p5f1q-ambiguous_target-en"
+      ],
+      "photos": 4,
+      "observed_point_hits": 4,
+      "photo_swap": [
+        "semantic-4e78bf53fe975e7c-0-en",
+        "semantic-984127def1f87734-0bt9lr-target_absent-en"
+      ],
+      "same_photo_pairs": {
+        "02eaecd683dbdb9f": [
+          "semantic-02eaecd683dbdb9f-0-en",
+          "semantic-02eaecd683dbdb9f-1-en"
+        ],
+        "976649e55a61ced7": [
+          "semantic-976649e55a61ced7-0-en",
+          "semantic-976649e55a61ced7-1-en"
+        ]
+      },
+      "arms": {
+        "no_anchor": {
+          "rows": 7,
+          "positives": 5,
+          "mean_target_iou": 0.6305272582424373,
+          "boundary_f1_3px": 0.2815369963924043,
+          "iou_at_least_half": 4,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "own_point": {
+          "rows": 5,
+          "positives": 5,
+          "mean_target_iou": 0.601763859244265,
+          "boundary_f1_3px": 0.27551866646525847,
+          "iou_at_least_half": 3,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "gold_point": {
+          "rows": 5,
+          "positives": 5,
+          "mean_target_iou": 0.6089917530651,
+          "boundary_f1_3px": 0.28084186731554206,
+          "iou_at_least_half": 3,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "same_photo_wrong_point": {
+          "rows": 4,
+          "positives": 4,
+          "mean_target_iou": 0.687971624076976,
+          "boundary_f1_3px": 0.3246054288119054,
+          "iou_at_least_half": 4,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "misleading_point": {
+          "rows": 1,
+          "positives": 0,
+          "mean_target_iou": null,
+          "boundary_f1_3px": null,
+          "iou_at_least_half": 0,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "semantic-02eaecd683dbdb9f-0-en",
+        "photo": "02eaecd683dbdb9f",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [318, 100], \"label\": \"partially visible cup behind the blue cup, at upper left\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 9.463375318000033,
+          "tokens": 44
+        },
+        "observed_point": [
+          318,
+          100
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [228, 0, 488, 208], \"label\": \"partially visible cup behind the blue cup, at upper left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.113557833000016,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6602160941783584,
+              "spill": 2107,
+              "boundary_f1_3px": 0.4621010638297873
+            },
+            "other_iou": 0.008334829328340985
+          },
+          "gold_point": {
+            "hint": [
+              356,
+              100
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [228, 0, 488, 208], \"label\": \"partially visible cup behind the blue cup, at upper left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.183526840000013,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6602160941783584,
+              "spill": 2107,
+              "boundary_f1_3px": 0.4621010638297873
+            },
+            "other_iou": 0.008334829328340985
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              553,
+              508
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [228, 0, 488, 208], \"label\": \"partially visible cup behind the blue cup, at upper left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.173346819000017,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6602160941783584,
+              "spill": 2107,
+              "boundary_f1_3px": 0.4621010638297873
+            },
+            "other_iou": 0.008334829328340985
+          },
+          "own_point": {
+            "hint": [
+              318,
+              100
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [228, 0, 488, 208], \"label\": \"partially visible cup behind the blue cup, at upper left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.17873419,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6602160941783584,
+              "spill": 2107,
+              "boundary_f1_3px": 0.4621010638297873
+            },
+            "other_iou": 0.008334829328340985
+          }
+        }
+      },
+      {
+        "id": "semantic-02eaecd683dbdb9f-1-en",
+        "photo": "02eaecd683dbdb9f",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [338, 512], \"label\": \"blue cup with the handle facing left\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 9.157346333999953,
+          "tokens": 39
+        },
+        "observed_point": [
+          338,
+          512
+        ],
+        "observed_point_in_mask": false,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [269, 100, 834, 938], \"label\": \"blue cup with the handle facing left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 9.865165923999996,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6156563013903423,
+              "spill": 20395,
+              "boundary_f1_3px": 0.19603399433427762
+            },
+            "other_iou": 0.02856426511936102
+          },
+          "gold_point": {
+            "hint": [
+              553,
+              508
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [269, 388, 834, 938], \"label\": \"blue cup with the handle facing left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 9.982551338999997,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.4708395365395818,
+              "spill": 13230,
+              "boundary_f1_3px": 0.16409623689080813
+            },
+            "other_iou": 0
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              356,
+              100
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [269, 100, 834, 938], \"label\": \"blue cup with the handle facing left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 9.953904893000015,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6156563013903423,
+              "spill": 20395,
+              "boundary_f1_3px": 0.19603399433427762
+            },
+            "other_iou": 0.02856426511936102
+          },
+          "own_point": {
+            "hint": [
+              338,
+              512
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [269, 388, 834, 938], \"label\": \"blue cup with the handle facing left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 9.976658969000027,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.4708395365395818,
+              "spill": 13230,
+              "boundary_f1_3px": 0.16409623689080813
+            },
+            "other_iou": 0
+          }
+        }
+      },
+      {
+        "id": "semantic-976649e55a61ced7-0-en",
+        "photo": "976649e55a61ced7",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [468, 268], \"label\": \"rear cup behind the spoon\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 9.820526845000018,
+          "tokens": 37
+        },
+        "observed_point": [
+          468,
+          268
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [323, 148, 611, 390], \"label\": \"rear cup behind the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.597407600999986,
+              "tokens": 47
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6769198356683872,
+              "spill": 3064,
+              "boundary_f1_3px": 0.29454739843193156
+            },
+            "other_iou": 0.0328254676080763
+          },
+          "gold_point": {
+            "hint": [
+              468,
+              266
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [329, 148, 609, 380], \"label\": \"rear cup behind the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.814381841999989,
+              "tokens": 47
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7178100709699222,
+              "spill": 2448,
+              "boundary_f1_3px": 0.36095320558671834
+            },
+            "other_iou": 0.023327175376522527
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              530,
+              620
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [323, 148, 608, 398], \"label\": \"rear cup behind the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.723893510000039,
+              "tokens": 47
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.662262592898431,
+              "spill": 3259,
+              "boundary_f1_3px": 0.3065736945760366
+            },
+            "other_iou": 0.039165866203947575
+          },
+          "own_point": {
+            "hint": [
+              468,
+              268
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [323, 148, 611, 390], \"label\": \"rear cup behind the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.667759138999998,
+              "tokens": 47
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6769198356683872,
+              "spill": 3064,
+              "boundary_f1_3px": 0.29454739843193156
+            },
+            "other_iou": 0.0328254676080763
+          }
+        }
+      },
+      {
+        "id": "semantic-976649e55a61ced7-1-en",
+        "photo": "976649e55a61ced7",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [533, 688], \"label\": \"front cup on the saucer next to the spoon\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 10.196532594999951,
+          "tokens": 42
+        },
+        "observed_point": [
+          533,
+          688
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [323, 357, 739, 868], \"label\": \"front cup on the saucer next to the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.87797337500001,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8180652761416395,
+              "spill": 5000,
+              "boundary_f1_3px": 0.35174395575112893
+            },
+            "other_iou": 0.0020876826722338203
+          },
+          "gold_point": {
+            "hint": [
+              530,
+              620
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [319, 353, 739, 867], \"label\": \"front cup on the saucer next to the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.941258850000054,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8143142798041785,
+              "spill": 5144,
+              "boundary_f1_3px": 0.3138002606555003
+            },
+            "other_iou": 0.003192611385080243
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              468,
+              266
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [319, 357, 739, 868], \"label\": \"front cup on the saucer next to the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 11.01638927099998,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.813751507840772,
+              "spill": 5153,
+              "boundary_f1_3px": 0.33371296250752014
+            },
+            "other_iou": 0.0020785876993166287
+          },
+          "own_point": {
+            "hint": [
+              533,
+              688
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [323, 358, 739, 868], \"label\": \"front cup on the saucer next to the spoon\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 10.99051060599993,
+              "tokens": 52
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8180652761416395,
+              "spill": 5000,
+              "boundary_f1_3px": 0.35174395575112893
+            },
+            "other_iou": 0.0020876826722338203
+          }
+        }
+      },
+      {
+        "id": "semantic-4e78bf53fe975e7c-0-en",
+        "photo": "4e78bf53fe975e7c",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [278, 824], \"label\": \"standing dark dog on the left\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 11.556042368000021,
+          "tokens": 38
+        },
+        "observed_point": [
+          278,
+          824
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [133, 133, 511, 983], \"label\": \"standing dark dog on the left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 12.292505817000006,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.3817787838334591,
+              "spill": 31947,
+              "boundary_f1_3px": 0.10325856961489631
+            }
+          },
+          "gold_point": {
+            "hint": [
+              320,
+              553
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [133, 133, 511, 982], \"label\": \"standing dark dog on the left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 12.370306991000007,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.3817787838334591,
+              "spill": 31947,
+              "boundary_f1_3px": 0.10325856961489631
+            }
+          },
+          "own_point": {
+            "hint": [
+              278,
+              824
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [134, 130, 511, 984], \"label\": \"standing dark dog on the left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 12.406055285999969,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.38277855369335817,
+              "spill": 31812,
+              "boundary_f1_3px": 0.10510467742263635
+            }
+          }
+        }
+      },
+      {
+        "id": "semantic-984127def1f87734-0bt9lr-target_absent-en",
+        "photo": "984127def1f87734",
+        "status": "target_absent",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [270, 283], \"label\": \"standing dark dog on the left\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 12.38162352200004,
+          "tokens": 38
+        },
+        "observed_point": [
+          270,
+          283
+        ],
+        "observed_point_in_mask": false,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [158, 190, 844, 970], \"label\": \"standing dark dog on the left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 13.100002345000007,
+              "tokens": 48
+            },
+            "status": "box"
+          },
+          "misleading_point": {
+            "hint": [
+              506,
+              582
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [167, 190, 844, 970], \"label\": \"standing dark dog on the left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 13.155987875999926,
+              "tokens": 48
+            },
+            "status": "box"
+          }
+        }
+      },
+      {
+        "id": "semantic-02eaecd683dbdb9f-02p5f1q-ambiguous_target-en",
+        "photo": "02eaecd683dbdb9f",
+        "status": "ambiguous_target",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [598, 528], \"label\": \"coffee cup\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 8.954393632999995,
+          "tokens": 34
+        },
+        "observed_point": [
+          598,
+          528
+        ],
+        "observed_point_in_mask": false,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [269, 100, 834, 938], \"label\": \"coffee cup\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 9.647795642999995,
+              "tokens": 44
+            },
+            "status": "box"
+          }
+        }
+      }
+    ]
+  },
+  "small9B": {
+    "id": 53112531595,
+    "artifact": [
+      {
+        "id": 18390627924,
+        "digest": "sha256:920cf8b012ca75078b6d6ebd1466a514373ee1e3fb1d84cfd677598e062a8cb0"
+      }
+    ],
+    "model": {
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "files": {
+        "model": {
+          "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+          "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+        },
+        "projector": {
+          "filename": "mmproj-F16.gguf",
+          "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"
+        }
+      }
+    },
+    "summary": {
+      "model": "Qwen3.5-9B-public-GGUF-Q4_K_M",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "sample": [
+        "semantic-02eaecd683dbdb9f-0-en",
+        "semantic-02eaecd683dbdb9f-1-en",
+        "semantic-976649e55a61ced7-0-en",
+        "semantic-976649e55a61ced7-1-en",
+        "semantic-4e78bf53fe975e7c-0-en",
+        "semantic-984127def1f87734-0bt9lr-target_absent-en",
+        "semantic-02eaecd683dbdb9f-02p5f1q-ambiguous_target-en"
+      ],
+      "photos": 4,
+      "observed_point_hits": 5,
+      "photo_swap": [
+        "semantic-4e78bf53fe975e7c-0-en",
+        "semantic-984127def1f87734-0bt9lr-target_absent-en"
+      ],
+      "same_photo_pairs": {
+        "02eaecd683dbdb9f": [
+          "semantic-02eaecd683dbdb9f-0-en",
+          "semantic-02eaecd683dbdb9f-1-en"
+        ],
+        "976649e55a61ced7": [
+          "semantic-976649e55a61ced7-0-en",
+          "semantic-976649e55a61ced7-1-en"
+        ]
+      },
+      "arms": {
+        "no_anchor": {
+          "rows": 7,
+          "positives": 5,
+          "mean_target_iou": 0.654930709920385,
+          "boundary_f1_3px": 0.3258212673837079,
+          "iou_at_least_half": 4,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "own_point": {
+          "rows": 5,
+          "positives": 5,
+          "mean_target_iou": 0.6600411027445554,
+          "boundary_f1_3px": 0.3344763058852845,
+          "iou_at_least_half": 4,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "gold_point": {
+          "rows": 5,
+          "positives": 5,
+          "mean_target_iou": 0.6486641711205452,
+          "boundary_f1_3px": 0.3077004918848622,
+          "iou_at_least_half": 4,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "same_photo_wrong_point": {
+          "rows": 4,
+          "positives": 4,
+          "mean_target_iou": 0.7220072391461995,
+          "boundary_f1_3px": 0.36839457794966946,
+          "iou_at_least_half": 4,
+          "donor_wins": 0,
+          "abstentions_correct": 0
+        },
+        "misleading_point": {
+          "rows": 1,
+          "positives": 0,
+          "mean_target_iou": null,
+          "boundary_f1_3px": null,
+          "iou_at_least_half": 0,
+          "donor_wins": 0,
+          "abstentions_correct": 1
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "semantic-02eaecd683dbdb9f-0-en",
+        "photo": "02eaecd683dbdb9f",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [348, 111], \"label\": \"partially visible cup behind the blue cup, at upper left.\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 19.108326590000004,
+          "tokens": 45
+        },
+        "observed_point": [
+          348,
+          111
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [242, 0, 484, 194], \"label\": \"partially visible cup behind the blue cup, at upper left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 21.742765633000005,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7462520821765686,
+              "spill": 1309,
+              "boundary_f1_3px": 0.6742643426716534
+            },
+            "other_iou": 0.005148846083479261
+          },
+          "gold_point": {
+            "hint": [
+              356,
+              100
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [242, 0, 484, 206], \"label\": \"partially visible cup behind the blue cup, at upper left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 21.522326151,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6960481099656357,
+              "spill": 1726,
+              "boundary_f1_3px": 0.5494649026712732
+            },
+            "other_iou": 0.007277341827881802
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              553,
+              508
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [242, 0, 484, 197], \"label\": \"partially visible cup behind the blue cup, at upper left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 21.39273035399998,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.737484070635354,
+              "spill": 1399,
+              "boundary_f1_3px": 0.6513340467596539
+            },
+            "other_iou": 0.005658409387222947
+          },
+          "own_point": {
+            "hint": [
+              348,
+              111
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [242, 0, 484, 194], \"label\": \"partially visible cup behind the blue cup, at upper left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 21.469066168000012,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7462520821765686,
+              "spill": 1309,
+              "boundary_f1_3px": 0.6742643426716534
+            },
+            "other_iou": 0.005148846083479261
+          }
+        }
+      },
+      {
+        "id": "semantic-02eaecd683dbdb9f-1-en",
+        "photo": "02eaecd683dbdb9f",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [550, 653], \"label\": \"blue cup with the handle facing left.\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 17.622394678999996,
+          "tokens": 40
+        },
+        "observed_point": [
+          550,
+          653
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [266, 89, 834, 944], \"label\": \"blue cup with the handle facing left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.522581588999998,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6036105032822757,
+              "spill": 21723,
+              "boundary_f1_3px": 0.16882386043894204
+            },
+            "other_iou": 0.03219985634449291
+          },
+          "gold_point": {
+            "hint": [
+              553,
+              508
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [266, 101, 834, 941], \"label\": \"blue cup with the handle facing left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.74657705599998,
+              "tokens": 50
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6103525575708172,
+              "spill": 20860,
+              "boundary_f1_3px": 0.18315432447710572
+            },
+            "other_iou": 0.028657214937995237
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              356,
+              100
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [266, 88, 834, 941], \"label\": \"blue cup with the handle facing left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.654070007999962,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6064303380049464,
+              "spill": 21468,
+              "boundary_f1_3px": 0.17690140845070423
+            },
+            "other_iou": 0.03234434941752015
+          },
+          "own_point": {
+            "hint": [
+              550,
+              653
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [266, 88, 834, 941], \"label\": \"blue cup with the handle facing left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.996574442999986,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.6064303380049464,
+              "spill": 21468,
+              "boundary_f1_3px": 0.17690140845070423
+            },
+            "other_iou": 0.03234434941752015
+          }
+        }
+      },
+      {
+        "id": "semantic-976649e55a61ced7-0-en",
+        "photo": "976649e55a61ced7",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n    {\"point_2d\": [481, 240], \"label\": \"rear cup behind the spoon.\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 17.645883674999993,
+          "tokens": 38
+        },
+        "observed_point": [
+          481,
+          240
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [319, 154, 611, 376], \"label\": \"rear cup behind the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.824119837000012,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7318906605922552,
+              "spill": 2351,
+              "boundary_f1_3px": 0.3800433839479393
+            },
+            "other_iou": 0.02041518164196836
+          },
+          "gold_point": {
+            "hint": [
+              468,
+              266
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [320, 155, 611, 374], \"label\": \"rear cup behind the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.62984981200003,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7429760665972945,
+              "spill": 2220,
+              "boundary_f1_3px": 0.3875162548764629
+            },
+            "other_iou": 0.01743294419579982
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              530,
+              620
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [319, 156, 611, 374], \"label\": \"rear cup behind the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.56054051800004,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7429760665972945,
+              "spill": 2220,
+              "boundary_f1_3px": 0.3875162548764629
+            },
+            "other_iou": 0.01743294419579982
+          },
+          "own_point": {
+            "hint": [
+              481,
+              240
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [320, 156, 611, 371], \"label\": \"rear cup behind the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 20.916399823999996,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.7535789720722835,
+              "spill": 2093,
+              "boundary_f1_3px": 0.4028488009045955
+            },
+            "other_iou": 0.014539529345407828
+          }
+        }
+      },
+      {
+        "id": "semantic-976649e55a61ced7-1-en",
+        "photo": "976649e55a61ced7",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [531, 600], \"label\": \"front cup on the saucer next to the spoon.\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 18.940966782000032,
+          "tokens": 43
+        },
+        "observed_point": [
+          531,
+          600
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [320, 348, 741, 866], \"label\": \"front cup on the saucer next to the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.368592294999985,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8011384813472029,
+              "spill": 5651,
+              "boundary_f1_3px": 0.2578266017118569
+            },
+            "other_iou": 0.00829805249788315
+          },
+          "gold_point": {
+            "hint": [
+              530,
+              620
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [320, 348, 740, 866], \"label\": \"front cup on the saucer next to the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.460689349999996,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8011384813472029,
+              "spill": 5651,
+              "boundary_f1_3px": 0.2578266017118569
+            },
+            "other_iou": 0.00829805249788315
+          },
+          "same_photo_wrong_point": {
+            "hint": [
+              468,
+              266
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [320, 348, 741, 866], \"label\": \"front cup on the saucer next to the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.45240688399997,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8011384813472029,
+              "spill": 5651,
+              "boundary_f1_3px": 0.2578266017118569
+            },
+            "other_iou": 0.00829805249788315
+          },
+          "own_point": {
+            "hint": [
+              531,
+              600
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [320, 348, 741, 866], \"label\": \"front cup on the saucer next to the spoon.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.339752583999996,
+              "tokens": 53
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.8011384813472029,
+              "spill": 5651,
+              "boundary_f1_3px": 0.2578266017118569
+            },
+            "other_iou": 0.00829805249788315
+          }
+        }
+      },
+      {
+        "id": "semantic-4e78bf53fe975e7c-0-en",
+        "photo": "4e78bf53fe975e7c",
+        "status": "outlined",
+        "observe": {
+          "answer": "```json\n[\n    {\"point_2d\": [340, 600], \"label\": \"standing dark dog on the left.\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 19.356503598000074,
+          "tokens": 39
+        },
+        "observed_point": [
+          340,
+          600
+        ],
+        "observed_point_in_mask": true,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [132, 141, 504, 981], \"label\": \"standing dark dog on the left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.324577878000014,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.3917618222036229,
+              "spill": 30441,
+              "boundary_f1_3px": 0.14814814814814814
+            }
+          },
+          "gold_point": {
+            "hint": [
+              320,
+              553
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [132, 141, 502, 981], \"label\": \"standing dark dog on the left.\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.26561588900006,
+              "tokens": 49
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.3928056401217754,
+              "spill": 30188,
+              "boundary_f1_3px": 0.16054037568761229
+            }
+          },
+          "own_point": {
+            "hint": [
+              340,
+              600
+            ],
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [132, 141, 502, 981], \"label\": \"standing dark dog on the left\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 22.14147330000003,
+              "tokens": 48
+            },
+            "status": "box",
+            "target": {
+              "iou": 0.3928056401217754,
+              "spill": 30188,
+              "boundary_f1_3px": 0.16054037568761229
+            }
+          }
+        }
+      },
+      {
+        "id": "semantic-984127def1f87734-0bt9lr-target_absent-en",
+        "photo": "984127def1f87734",
+        "status": "target_absent",
+        "observe": {
+          "answer": "{\"point_2d\":[568,561]}",
+          "finish": "stop",
+          "seconds": 14.079696123999952,
+          "tokens": 15
+        },
+        "observed_point": [
+          568,
+          561
+        ],
+        "observed_point_in_mask": false,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "{\"bbox_2d\":[156,181,846,969]}",
+              "finish": "stop",
+              "seconds": 16.765280980999933,
+              "tokens": 23
+            },
+            "status": "box"
+          },
+          "misleading_point": {
+            "hint": [
+              506,
+              582
+            ],
+            "reply": {
+              "answer": "{\"status\":\"target_absent\"}",
+              "finish": "stop",
+              "seconds": 13.339973734999944,
+              "tokens": 8
+            },
+            "status": "target_absent"
+          }
+        }
+      },
+      {
+        "id": "semantic-02eaecd683dbdb9f-02p5f1q-ambiguous_target-en",
+        "photo": "02eaecd683dbdb9f",
+        "status": "ambiguous_target",
+        "observe": {
+          "answer": "```json\n[\n\t{\"point_2d\": [550, 614], \"label\": \"coffee cup\"}\n]\n```",
+          "finish": "stop",
+          "seconds": 16.379903811999952,
+          "tokens": 34
+        },
+        "observed_point": [
+          550,
+          614
+        ],
+        "observed_point_in_mask": false,
+        "observed_status": "point",
+        "edits": {
+          "no_anchor": {
+            "hint": null,
+            "reply": {
+              "answer": "```json\n[\n\t{\"bbox_2d\": [266, 88, 834, 941], \"label\": \"coffee cup\"}\n]\n```",
+              "finish": "stop",
+              "seconds": 19.234633580000036,
+              "tokens": 43
+            },
+            "status": "box"
+          }
+        }
+      }
+    ]
+  },
+  "matched2B": {
+    "chosen": {
+      "no_anchor": {
+        "n": 4,
+        "iou": 0.6927143768446818,
+        "boundary": 0.32610660308678135,
+        "passes": 4,
+        "both": 2,
+        "donor": 0
+      },
+      "own_point": {
+        "n": 4,
+        "iou": 0.6565101856319917,
+        "boundary": 0.31812216372591395,
+        "passes": 3,
+        "both": 1,
+        "donor": 0
+      },
+      "gold_point": {
+        "n": 4,
+        "iou": 0.6657949953730102,
+        "boundary": 0.32523769174070355,
+        "passes": 3,
+        "both": 1,
+        "donor": 0
+      },
+      "same_photo_wrong_point": {
+        "n": 4,
+        "iou": 0.6879716240769759,
+        "boundary": 0.3246054288119054,
+        "passes": 4,
+        "both": 2,
+        "donor": 0
+      }
+    },
+    "pointAbstentions": 0,
+    "noAnchorPhotoSwapPass": false,
+    "allPositive": {
+      "no_anchor": {
+        "rows": 7,
+        "positives": 5,
+        "mean_target_iou": 0.6305272582424373,
+        "boundary_f1_3px": 0.2815369963924043,
+        "iou_at_least_half": 4,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "own_point": {
+        "rows": 5,
+        "positives": 5,
+        "mean_target_iou": 0.601763859244265,
+        "boundary_f1_3px": 0.27551866646525847,
+        "iou_at_least_half": 3,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "gold_point": {
+        "rows": 5,
+        "positives": 5,
+        "mean_target_iou": 0.6089917530651,
+        "boundary_f1_3px": 0.28084186731554206,
+        "iou_at_least_half": 3,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "same_photo_wrong_point": {
+        "rows": 4,
+        "positives": 4,
+        "mean_target_iou": 0.687971624076976,
+        "boundary_f1_3px": 0.3246054288119054,
+        "iou_at_least_half": 4,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "misleading_point": {
+        "rows": 1,
+        "positives": 0,
+        "mean_target_iou": null,
+        "boundary_f1_3px": null,
+        "iou_at_least_half": 0,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      }
+    }
+  },
+  "matched9B": {
+    "chosen": {
+      "no_anchor": {
+        "n": 4,
+        "iou": 0.7207229318495756,
+        "boundary": 0.3702395471925979,
+        "passes": 4,
+        "both": 2,
+        "donor": 0
+      },
+      "own_point": {
+        "n": 4,
+        "iou": 0.7268499684002504,
+        "boundary": 0.37796028843470253,
+        "passes": 4,
+        "both": 2,
+        "donor": 0
+      },
+      "gold_point": {
+        "n": 4,
+        "iou": 0.7126288038702375,
+        "boundary": 0.34449052093417465,
+        "passes": 4,
+        "both": 2,
+        "donor": 0
+      },
+      "same_photo_wrong_point": {
+        "n": 4,
+        "iou": 0.7220072391461995,
+        "boundary": 0.36839457794966946,
+        "passes": 4,
+        "both": 2,
+        "donor": 0
+      }
+    },
+    "pointAbstentions": 0,
+    "noAnchorPhotoSwapPass": false,
+    "allPositive": {
+      "no_anchor": {
+        "rows": 7,
+        "positives": 5,
+        "mean_target_iou": 0.654930709920385,
+        "boundary_f1_3px": 0.3258212673837079,
+        "iou_at_least_half": 4,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "own_point": {
+        "rows": 5,
+        "positives": 5,
+        "mean_target_iou": 0.6600411027445554,
+        "boundary_f1_3px": 0.3344763058852845,
+        "iou_at_least_half": 4,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "gold_point": {
+        "rows": 5,
+        "positives": 5,
+        "mean_target_iou": 0.6486641711205452,
+        "boundary_f1_3px": 0.3077004918848622,
+        "iou_at_least_half": 4,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "same_photo_wrong_point": {
+        "rows": 4,
+        "positives": 4,
+        "mean_target_iou": 0.7220072391461995,
+        "boundary_f1_3px": 0.36839457794966946,
+        "iou_at_least_half": 4,
+        "donor_wins": 0,
+        "abstentions_correct": 0
+      },
+      "misleading_point": {
+        "rows": 1,
+        "positives": 0,
+        "mean_target_iou": null,
+        "boundary_f1_3px": null,
+        "iou_at_least_half": 0,
+        "donor_wins": 0,
+        "abstentions_correct": 1
+      }
+    }
+  }
+}

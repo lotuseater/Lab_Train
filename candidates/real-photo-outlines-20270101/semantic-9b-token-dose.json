@@ -1,0 +1,55 @@
+{
+  "sourceRun": 53113680404,
+  "revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "buckets": {
+    "point_conditioned_mask/outlined/no-prefix": {
+      "rows": 132,
+      "tokens": 12854,
+      "median": 103,
+      "max": 161
+    },
+    "point_conditioned_mask/outlined/blank-prefix": {
+      "rows": 132,
+      "tokens": 12854,
+      "median": 103,
+      "max": 161
+    },
+    "unassisted_anchor/outlined/no-prefix": {
+      "rows": 132,
+      "tokens": 1980,
+      "median": 15,
+      "max": 15
+    },
+    "unassisted_anchor/outlined/blank-prefix": {
+      "rows": 132,
+      "tokens": 1980,
+      "median": 15,
+      "max": 15
+    },
+    "unassisted_anchor/target_absent/no-prefix": {
+      "rows": 54,
+      "tokens": 378,
+      "median": 7,
+      "max": 7
+    },
+    "unassisted_anchor/target_absent/blank-prefix": {
+      "rows": 54,
+      "tokens": 378,
+      "median": 7,
+      "max": 7
+    },
+    "unassisted_anchor/ambiguous_target/no-prefix": {
+      "rows": 14,
+      "tokens": 84,
+      "median": 6,
+      "max": 6
+    },
+    "unassisted_anchor/ambiguous_target/blank-prefix": {
+      "rows": 14,
+      "tokens": 84,
+      "median": 6,
+      "max": 6
+    }
+  }
+}
