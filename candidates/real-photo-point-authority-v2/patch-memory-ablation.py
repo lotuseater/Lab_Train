@@ -41,6 +41,8 @@ def encode(photos, static, extra, frames, packet, encoder):
             check(name not in paths_by_photo and hashlib.sha256(path.read_bytes()).hexdigest()==manifest[rel],"source")
             paths_by_photo[name] = path
     check(len(paths_by_photo)==47+len(extra),"source count")
+    if encoder.endswith("-grid"):
+        return grid_caches(paths_by_photo,encoder)
     if encoder=="qwen":
         return qwen_photo_visibility.encode(paths_by_photo,frames,packet)
     paths = {}
@@ -64,6 +66,69 @@ def encode(photos, static, extra, frames, packet, encoder):
            bytes_per_photo=cache[name].numel()*4,
            hashes={k:hashlib.sha256(v.read_bytes()).hexdigest() for k,v in paths.items()})
     return cache
+
+
+def spatial_rows(grouped):
+    # Qwen processor order is [group_y,group_x,within_y,within_x].
+    return grouped.reshape(14,14,2,2,-1).permute(0,2,1,3,4).reshape(784,-1)
+
+
+def grid_caches(paths,encoder):
+    """Two resolutions of the same block outputs. Do not normalize before pooling."""
+    qwen = encoder=="qwen-grid"
+    if qwen:
+        proc,tower,_,_ = qwen_photo_visibility.load()
+        # Verify order against an actual processor call with 784 distinct tiles.
+        import numpy as np
+        pixels = np.zeros((448,448,3),dtype=np.uint8)
+        for i in range(784):
+            y,x = divmod(i,28)
+            pixels[16*y:16*y+16,16*x:16*x+16] = [i%256,i//256,0]
+        batch = proc.image_processor(images=[Image.fromarray(pixels)],return_tensors="pt")
+        flat = spatial_rows(batch["pixel_values"]).reshape(784,3,2,16,16)
+        check(len(torch.unique(flat[:,0,0,0,0]))==256 and len(torch.unique(flat[:,1,0,0,0]))==4,"processor channels")
+        for channel,values in enumerate([torch.arange(784)%256,torch.arange(784)//256]):
+            _,rank = torch.unique(flat[:,channel,0,0,0],sorted=True,return_inverse=True)
+            check(torch.equal(rank,values),"processor spatial row order")
+    else:
+        tower = Dinov2Model.from_pretrained(MODEL,revision=REV,use_safetensors=True).eval().requires_grad_(False)
+    fine,coarse,legacy = {},{},{}
+    start = time.perf_counter()
+    for name,path in paths.items():
+        with Image.open(path) as im:
+            size = 448 if qwen else 392
+            image = im.convert("RGB").resize((size,size),Image.Resampling.BICUBIC)
+        with torch.no_grad():
+            if qwen:
+                b = proc.image_processor(images=[image],return_tensors="pt")
+                check(b["image_grid_thw"].tolist()==[[1,28,28]],"grid")
+                trace = []
+                handles = [tower.blocks[i].register_forward_hook(
+                    lambda m,a,x:trace.append(x.float())) for i in (7,15,23)]
+                try:
+                    result = tower(b["pixel_values"].to(torch.bfloat16),grid_thw=b["image_grid_thw"])
+                finally:
+                    for h in handles:
+                        h.remove()
+                check(len(trace)==3 and torch.equal(trace[2],result.last_hidden_state.float()),"block taps")
+                high = torch.stack([spatial_rows(x) for x in trace])
+                low = torch.stack([x.reshape(196,4,-1).mean(1) for x in trace])
+                legacy[name] = F.normalize(torch.stack([F.pad(x,(0,1024)) for x in low[:2]]+
+                                                       [result.pooler_output.float()]),dim=-1)
+            else:
+                pixel = torch.frombuffer(bytearray(image.tobytes()),dtype=torch.uint8).view(size,size,3).float()/255
+                pixel = (pixel-torch.tensor([.485,.456,.406]))/torch.tensor([.229,.224,.225])
+                states = tower(pixel.permute(2,0,1)[None],output_hidden_states=True).hidden_states
+                high = torch.stack([states[i][0,1:] for i in BLOCKS])
+            pooled = high.reshape(3,14,2,14,2,-1).mean((2,4)).reshape(3,196,-1)
+            check(high.shape[1]==784 and torch.isfinite(high).all(),"invalid fine features")
+            if qwen:
+                check(torch.allclose(pooled,low,rtol=1e-5,atol=1e-5),"wrong patch groups")
+            fine[name] = F.normalize(high,dim=-1)
+            coarse[name] = F.normalize(pooled,dim=-1)
+    report(encoder=encoder,photos=len(paths),seconds=time.perf_counter()-start,
+           fine_bytes=high.numel()*4,coarse_bytes=pooled.numel()*4)
+    return {"fine28":fine,"coarse14":coarse,**({"merged14":legacy} if qwen else {})}
 
 
 def features(rgb,ref,marks,names,cache,wrong=False):
@@ -223,11 +288,21 @@ def transfer_panel():
 
 
 def main(folder,encoder):
-    check(encoder in ("qwen","dino"),"use qwen or dino")
+    check(encoder in ("qwen","dino","qwen-grid","dino-grid"),"invalid encoder")
     rgb,ref,mem,order,y,names,_,donor,fit,dev = probe.prepare(folder)
     srgb,sref,smark,sgold,snames = probe.small_panel()
     paths,images,packet,pn,prgb,pref,mark,pgold,pswap = transfer_panel()
     cache = encode(names,snames,paths,images,packet,encoder)
+    grids = cache if encoder.endswith("-grid") else {"original":cache}
+    for layout,bank in grids.items():
+        evaluate(layout,bank,(rgb,ref,mem,order,y,names,donor,fit,dev),
+                 (srgb,sref,smark,sgold,snames),(pn,prgb,pref,mark,pgold,pswap))
+
+
+def evaluate(layout,cache,ordered_data,static_data,transfer_data):
+    rgb,ref,mem,order,y,names,donor,fit,dev = ordered_data
+    srgb,sref,smark,sgold,snames = static_data
+    pn,prgb,pref,mark,pgold,pswap = transfer_data
     px = features(prgb,pref,mark,pn,cache)
     pempty = features(prgb,pref,torch.zeros_like(mark),pn,cache)
     pwrong = features(prgb,pref,mark,pn,cache,True)
@@ -250,7 +325,8 @@ def main(folder,encoder):
     check(torch.equal(own[:,:3],own[swap,:3]) and not torch.equal(own[:,3],own[swap,3]),"swap drift")
     for seed in (17,29):
         draws = train_ids[torch.randint(len(train_ids),(300,8),generator=torch.Generator().manual_seed(seed))]
-        for colour,vit,area in itertools.product((False,True),repeat=3):
+        settings = itertools.product((False,True),repeat=3) if layout=="original" else [(True,True,False)]
+        for colour,vit,area in settings:
             start = time.perf_counter()
             head,gate = train(route(x,colour,vit),y,draws,area,seed)
             seconds = time.perf_counter()-start
@@ -275,7 +351,7 @@ def main(folder,encoder):
                     if not vit:
                         check(summary["own"]==summary["wrong"] and summary["static"]==summary["static_wrong"],"negative control")
                     summary["transfer"] = {k:ordered(v[i],pgold,pswap,pn) for k,v in ptest.items()}
-                    report(seed=seed, colour=colour,vit=vit,area=area,gate=bool(i),seconds=seconds,**summary)
+                    report(layout=layout,seed=seed, colour=colour,vit=vit,area=area,gate=bool(i),seconds=seconds,**summary)
 
 
 if __name__ == "__main__":
