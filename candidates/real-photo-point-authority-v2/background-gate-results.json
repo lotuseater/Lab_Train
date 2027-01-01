@@ -1,0 +1,170 @@
+{
+  "qwen": [
+    {
+      "arm": "original",
+      "auc": 0.7182080149650574,
+      "both": 28,
+      "correct": 104,
+      "encoder": "qwen-grid",
+      "false": 348,
+      "macro": 0.3236480024456978,
+      "seed": 17
+    },
+    {
+      "arm": "refit",
+      "auc": 0.9665279984474182,
+      "both": 80,
+      "correct": 96,
+      "encoder": "qwen-grid",
+      "false": 28,
+      "macro": 0.31049447947740555,
+      "seed": 17
+    },
+    {
+      "arm": "refit_local",
+      "auc": 0.9670400023460388,
+      "both": 76,
+      "correct": 92,
+      "encoder": "qwen-grid",
+      "false": 40,
+      "macro": 0.3117445655465126,
+      "seed": 17
+    },
+    {
+      "arm": "original",
+      "auc": 0.7347840070724487,
+      "both": 40,
+      "correct": 96,
+      "encoder": "qwen-grid",
+      "false": 284,
+      "macro": 0.2920873118042946,
+      "seed": 29
+    },
+    {
+      "arm": "refit",
+      "auc": 0.9686400294303894,
+      "both": 76,
+      "correct": 88,
+      "encoder": "qwen-grid",
+      "false": 32,
+      "macro": 0.2981209681630135,
+      "seed": 29
+    },
+    {
+      "arm": "refit_local",
+      "auc": 0.9658880233764648,
+      "both": 76,
+      "correct": 88,
+      "encoder": "qwen-grid",
+      "false": 36,
+      "macro": 0.2903007681965828,
+      "seed": 29
+    }
+  ],
+  "dino": [
+    {
+      "arm": "original",
+      "auc": 0.7538560032844543,
+      "both": 88,
+      "correct": 160,
+      "encoder": "dino-grid",
+      "false": 280,
+      "macro": 0.38830669099092485,
+      "seed": 17
+    },
+    {
+      "arm": "refit",
+      "auc": 0.9875199794769287,
+      "both": 152,
+      "correct": 168,
+      "encoder": "dino-grid",
+      "false": 24,
+      "macro": 0.40000664299726485,
+      "seed": 17
+    },
+    {
+      "arm": "refit_local",
+      "auc": 0.9887359738349915,
+      "both": 160,
+      "correct": 172,
+      "encoder": "dino-grid",
+      "false": 24,
+      "macro": 0.40871208542585374,
+      "seed": 17
+    },
+    {
+      "arm": "original",
+      "auc": 0.7692800164222717,
+      "both": 120,
+      "correct": 160,
+      "encoder": "dino-grid",
+      "false": 196,
+      "macro": 0.33444657376408576,
+      "seed": 29
+    },
+    {
+      "arm": "refit",
+      "auc": 0.9873279929161072,
+      "both": 160,
+      "correct": 172,
+      "encoder": "dino-grid",
+      "false": 20,
+      "macro": 0.3685870541632175,
+      "seed": 29
+    },
+    {
+      "arm": "refit_local",
+      "auc": 0.9883520007133484,
+      "both": 164,
+      "correct": 172,
+      "encoder": "dino-grid",
+      "false": 16,
+      "macro": 0.3685870541632175,
+      "seed": 29
+    }
+  ],
+  "cue": [
+    {
+      "arm": "position",
+      "auc": 0.9284480214118958,
+      "false": 32,
+      "present": 408,
+      "seed": 17
+    },
+    {
+      "arm": "colour",
+      "auc": 0.8977919816970825,
+      "false": 56,
+      "present": 368,
+      "seed": 17
+    },
+    {
+      "arm": "position_colour",
+      "auc": 0.922432005405426,
+      "false": 44,
+      "present": 396,
+      "seed": 17
+    },
+    {
+      "arm": "position",
+      "auc": 0.934656023979187,
+      "false": 28,
+      "present": 404,
+      "seed": 29
+    },
+    {
+      "arm": "colour",
+      "auc": 0.8881279826164246,
+      "false": 56,
+      "present": 352,
+      "seed": 29
+    },
+    {
+      "arm": "position_colour",
+      "auc": 0.913536012172699,
+      "false": 48,
+      "present": 396,
+      "seed": 29
+    }
+  ]
+}
