@@ -1,0 +1,101 @@
+{
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "tokens_by_split_language_grid_status": {
+    "held/en/24/outlined": {
+      "max": 132,
+      "mean": 71.17857142857143,
+      "rows": 28,
+      "tokens": 1993
+    },
+    "held/en/24/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 7,
+      "tokens": 49
+    },
+    "held/en/48/outlined": {
+      "max": 292,
+      "mean": 146.53571428571428,
+      "rows": 28,
+      "tokens": 4103
+    },
+    "held/en/48/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 7,
+      "tokens": 49
+    },
+    "held/uk/24/outlined": {
+      "max": 132,
+      "mean": 71.17857142857143,
+      "rows": 28,
+      "tokens": 1993
+    },
+    "held/uk/24/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 7,
+      "tokens": 49
+    },
+    "held/uk/48/outlined": {
+      "max": 292,
+      "mean": 146.53571428571428,
+      "rows": 28,
+      "tokens": 4103
+    },
+    "held/uk/48/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 7,
+      "tokens": 49
+    },
+    "train/en/24/outlined": {
+      "max": 196,
+      "mean": 67.5909090909091,
+      "rows": 66,
+      "tokens": 4461
+    },
+    "train/en/24/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 15,
+      "tokens": 105
+    },
+    "train/en/48/outlined": {
+      "max": 471,
+      "mean": 146.63636363636363,
+      "rows": 66,
+      "tokens": 9678
+    },
+    "train/en/48/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 15,
+      "tokens": 105
+    },
+    "train/uk/24/outlined": {
+      "max": 196,
+      "mean": 67.5909090909091,
+      "rows": 66,
+      "tokens": 4461
+    },
+    "train/uk/24/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 15,
+      "tokens": 105
+    },
+    "train/uk/48/outlined": {
+      "max": 471,
+      "mean": 146.63636363636363,
+      "rows": 66,
+      "tokens": 9678
+    },
+    "train/uk/48/target_absent": {
+      "max": 7,
+      "mean": 7.0,
+      "rows": 15,
+      "tokens": 105
+    }
+  }
+}

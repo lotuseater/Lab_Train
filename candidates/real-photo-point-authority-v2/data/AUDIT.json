@@ -1,0 +1,69 @@
+{
+  "codec": {
+    "held/24": {
+      "anchor_hits": 28,
+      "masks": 28,
+      "mean_iou": 0.8514415637351421,
+      "min_iou": 0.576837416481069
+    },
+    "held/32": {
+      "anchor_hits": 28,
+      "masks": 28,
+      "mean_iou": 0.8814313811637942,
+      "min_iou": 0.7071751777634131
+    },
+    "held/48": {
+      "anchor_hits": 28,
+      "masks": 28,
+      "mean_iou": 0.9131648972493075,
+      "min_iou": 0.7948905109489051
+    },
+    "train/24": {
+      "anchor_hits": 65,
+      "masks": 66,
+      "mean_iou": 0.7997001815881133,
+      "min_iou": 0.5840586349060926
+    },
+    "train/32": {
+      "anchor_hits": 65,
+      "masks": 66,
+      "mean_iou": 0.8332821657522091,
+      "min_iou": 0.5664399092970521
+    },
+    "train/48": {
+      "anchor_hits": 66,
+      "masks": 66,
+      "mean_iou": 0.8812870854542961,
+      "min_iou": 0.7511848341232228
+    }
+  },
+  "held/background_rows": 14,
+  "held/birds/photos": 3,
+  "held/cats/photos": 2,
+  "held/dogs/photos": 1,
+  "held/farm-animals/photos": 2,
+  "held/flowers/photos": 2,
+  "held/fruit/photos": 2,
+  "held/nearby": 9,
+  "held/photos": 14,
+  "held/positive_pair_language_groups": 28,
+  "held/positive_rows": 56,
+  "held/rows": 70,
+  "held/tableware/photos": 2,
+  "min_dhash_between_new": 17,
+  "min_dhash_to_pilots": 13,
+  "protected_pixels_verified": 13594584,
+  "train/background_rows": 30,
+  "train/birds/photos": 6,
+  "train/cats/photos": 3,
+  "train/dogs/photos": 4,
+  "train/farm-animals/photos": 5,
+  "train/flowers/photos": 5,
+  "train/fruit/photos": 5,
+  "train/nearby": 20,
+  "train/photos": 33,
+  "train/positive_pair_language_groups": 66,
+  "train/positive_rows": 132,
+  "train/rows": 162,
+  "train/tableware/photos": 5
+}
