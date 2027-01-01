@@ -1,0 +1,640 @@
+{"id":"exactint-0101-0-en-0","group":0,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer 37. Give only the decimal integer."}
+{"id":"exactint-0101-0-en-1","group":0,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer 38. Give only the decimal integer."}
+{"id":"exactint-0101-0-uk-0","group":0,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число 37. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-0-uk-1","group":0,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число 38. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-1-en-0","group":1,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers 37 and 37? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-1-en-1","group":1,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers 37 and 38? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-1-uk-0","group":1,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа 37 та 37? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-1-uk-1","group":1,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа 37 та 38? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-2-en-0","group":2,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 37 and 38? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-2-en-1","group":2,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 38 and 37? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-2-uk-0","group":2,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 37 та 38? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-2-uk-1","group":2,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 38 та 37? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-3-en-0","group":3,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum 37 + -37. Give only the decimal integer."}
+{"id":"exactint-0101-3-en-1","group":3,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum 37 + -38. Give only the decimal integer."}
+{"id":"exactint-0101-3-uk-0","group":3,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму 37 + -37. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-3-uk-1","group":3,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму 37 + -38. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-4-en-0","group":4,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference 37 - 38. Give only the decimal integer."}
+{"id":"exactint-0101-4-en-1","group":4,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference 37 - 37. Give only the decimal integer."}
+{"id":"exactint-0101-4-uk-0","group":4,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 37 - 38. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-4-uk-1","group":4,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 37 - 37. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-5-en-0","group":5,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer -40. Give only the decimal integer."}
+{"id":"exactint-0101-5-en-1","group":5,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer -39. Give only the decimal integer."}
+{"id":"exactint-0101-5-uk-0","group":5,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число -40. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-5-uk-1","group":5,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число -39. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-6-en-0","group":6,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers -40 and -40? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-6-en-1","group":6,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers -40 and -39? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-6-uk-0","group":6,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа -40 та -40? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-6-uk-1","group":6,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа -40 та -39? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-7-en-0","group":7,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -40 and -39? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-7-en-1","group":7,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -39 and -40? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-7-uk-0","group":7,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -40 та -39? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-7-uk-1","group":7,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -39 та -40? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-8-en-0","group":8,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum -40 + 40. Give only the decimal integer."}
+{"id":"exactint-0101-8-en-1","group":8,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum -40 + 39. Give only the decimal integer."}
+{"id":"exactint-0101-8-uk-0","group":8,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму -40 + 40. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-8-uk-1","group":8,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму -40 + 39. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-9-en-0","group":9,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference -40 - -39. Give only the decimal integer."}
+{"id":"exactint-0101-9-en-1","group":9,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference -40 - -40. Give only the decimal integer."}
+{"id":"exactint-0101-9-uk-0","group":9,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -40 - -39. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-9-uk-1","group":9,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -40 - -40. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-10-en-0","group":10,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer 41. Give only the decimal integer."}
+{"id":"exactint-0101-10-en-1","group":10,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer 42. Give only the decimal integer."}
+{"id":"exactint-0101-10-uk-0","group":10,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число 41. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-10-uk-1","group":10,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число 42. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-11-en-0","group":11,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers 41 and 41? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-11-en-1","group":11,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers 41 and 42? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-11-uk-0","group":11,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа 41 та 41? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-11-uk-1","group":11,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа 41 та 42? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-12-en-0","group":12,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 41 and 42? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-12-en-1","group":12,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 42 and 41? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-12-uk-0","group":12,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 41 та 42? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-12-uk-1","group":12,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 42 та 41? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-13-en-0","group":13,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum 41 + -41. Give only the decimal integer."}
+{"id":"exactint-0101-13-en-1","group":13,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum 41 + -42. Give only the decimal integer."}
+{"id":"exactint-0101-13-uk-0","group":13,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму 41 + -41. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-13-uk-1","group":13,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму 41 + -42. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-14-en-0","group":14,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference 41 - 42. Give only the decimal integer."}
+{"id":"exactint-0101-14-en-1","group":14,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference 41 - 41. Give only the decimal integer."}
+{"id":"exactint-0101-14-uk-0","group":14,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 41 - 42. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-14-uk-1","group":14,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 41 - 41. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-15-en-0","group":15,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer -44. Give only the decimal integer."}
+{"id":"exactint-0101-15-en-1","group":15,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer -43. Give only the decimal integer."}
+{"id":"exactint-0101-15-uk-0","group":15,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число -44. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-15-uk-1","group":15,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число -43. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-16-en-0","group":16,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers -44 and -44? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-16-en-1","group":16,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers -44 and -43? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-16-uk-0","group":16,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа -44 та -44? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-16-uk-1","group":16,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа -44 та -43? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-17-en-0","group":17,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -44 and -43? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-17-en-1","group":17,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -43 and -44? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-17-uk-0","group":17,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -44 та -43? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-17-uk-1","group":17,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -43 та -44? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-18-en-0","group":18,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum -44 + 44. Give only the decimal integer."}
+{"id":"exactint-0101-18-en-1","group":18,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum -44 + 43. Give only the decimal integer."}
+{"id":"exactint-0101-18-uk-0","group":18,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму -44 + 44. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-18-uk-1","group":18,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму -44 + 43. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-19-en-0","group":19,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference -44 - -43. Give only the decimal integer."}
+{"id":"exactint-0101-19-en-1","group":19,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference -44 - -44. Give only the decimal integer."}
+{"id":"exactint-0101-19-uk-0","group":19,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -44 - -43. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-19-uk-1","group":19,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -44 - -44. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-20-en-0","group":20,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer 45. Give only the decimal integer."}
+{"id":"exactint-0101-20-en-1","group":20,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer 46. Give only the decimal integer."}
+{"id":"exactint-0101-20-uk-0","group":20,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число 45. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-20-uk-1","group":20,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число 46. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-21-en-0","group":21,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers 45 and 45? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-21-en-1","group":21,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers 45 and 46? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-21-uk-0","group":21,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа 45 та 45? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-21-uk-1","group":21,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа 45 та 46? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-22-en-0","group":22,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 45 and 46? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-22-en-1","group":22,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 46 and 45? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-22-uk-0","group":22,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 45 та 46? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-22-uk-1","group":22,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 46 та 45? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-23-en-0","group":23,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum 45 + -45. Give only the decimal integer."}
+{"id":"exactint-0101-23-en-1","group":23,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum 45 + -46. Give only the decimal integer."}
+{"id":"exactint-0101-23-uk-0","group":23,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму 45 + -45. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-23-uk-1","group":23,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму 45 + -46. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-24-en-0","group":24,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference 45 - 46. Give only the decimal integer."}
+{"id":"exactint-0101-24-en-1","group":24,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference 45 - 45. Give only the decimal integer."}
+{"id":"exactint-0101-24-uk-0","group":24,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 45 - 46. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-24-uk-1","group":24,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 45 - 45. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-25-en-0","group":25,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer -48. Give only the decimal integer."}
+{"id":"exactint-0101-25-en-1","group":25,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer -47. Give only the decimal integer."}
+{"id":"exactint-0101-25-uk-0","group":25,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число -48. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-25-uk-1","group":25,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число -47. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-26-en-0","group":26,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers -48 and -48? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-26-en-1","group":26,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers -48 and -47? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-26-uk-0","group":26,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа -48 та -48? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-26-uk-1","group":26,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа -48 та -47? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-27-en-0","group":27,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -48 and -47? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-27-en-1","group":27,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -47 and -48? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-27-uk-0","group":27,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -48 та -47? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-27-uk-1","group":27,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -47 та -48? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-28-en-0","group":28,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum -48 + 48. Give only the decimal integer."}
+{"id":"exactint-0101-28-en-1","group":28,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum -48 + 47. Give only the decimal integer."}
+{"id":"exactint-0101-28-uk-0","group":28,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму -48 + 48. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-28-uk-1","group":28,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму -48 + 47. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-29-en-0","group":29,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference -48 - -47. Give only the decimal integer."}
+{"id":"exactint-0101-29-en-1","group":29,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference -48 - -48. Give only the decimal integer."}
+{"id":"exactint-0101-29-uk-0","group":29,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -48 - -47. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-29-uk-1","group":29,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -48 - -48. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-30-en-0","group":30,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer 49. Give only the decimal integer."}
+{"id":"exactint-0101-30-en-1","group":30,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer 50. Give only the decimal integer."}
+{"id":"exactint-0101-30-uk-0","group":30,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число 49. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-30-uk-1","group":30,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число 50. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-31-en-0","group":31,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers 49 and 49? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-31-en-1","group":31,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers 49 and 50? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-31-uk-0","group":31,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа 49 та 49? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-31-uk-1","group":31,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа 49 та 50? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-32-en-0","group":32,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 49 and 50? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-32-en-1","group":32,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: 50 and 49? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-32-uk-0","group":32,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 49 та 50? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-32-uk-1","group":32,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: 50 та 49? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-33-en-0","group":33,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum 49 + -49. Give only the decimal integer."}
+{"id":"exactint-0101-33-en-1","group":33,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum 49 + -50. Give only the decimal integer."}
+{"id":"exactint-0101-33-uk-0","group":33,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму 49 + -49. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-33-uk-1","group":33,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму 49 + -50. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-34-en-0","group":34,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference 49 - 50. Give only the decimal integer."}
+{"id":"exactint-0101-34-en-1","group":34,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference 49 - 49. Give only the decimal integer."}
+{"id":"exactint-0101-34-uk-0","group":34,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 49 - 50. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-34-uk-1","group":34,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю 49 - 49. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-35-en-0","group":35,"language":"en","twin":0,"band":0,"op":0,"prompt":"Copy the exact integer -52. Give only the decimal integer."}
+{"id":"exactint-0101-35-en-1","group":35,"language":"en","twin":1,"band":0,"op":0,"prompt":"Copy the exact integer -51. Give only the decimal integer."}
+{"id":"exactint-0101-35-uk-0","group":35,"language":"uk","twin":0,"band":0,"op":0,"prompt":"Перепишіть точно число -52. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-35-uk-1","group":35,"language":"uk","twin":1,"band":0,"op":0,"prompt":"Перепишіть точно число -51. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-36-en-0","group":36,"language":"en","twin":0,"band":0,"op":1,"prompt":"Are the integers -52 and -52? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-36-en-1","group":36,"language":"en","twin":1,"band":0,"op":1,"prompt":"Are the integers -52 and -51? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-36-uk-0","group":36,"language":"uk","twin":0,"band":0,"op":1,"prompt":"Чи рівні цілі числа -52 та -52? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-36-uk-1","group":36,"language":"uk","twin":1,"band":0,"op":1,"prompt":"Чи рівні цілі числа -52 та -51? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-37-en-0","group":37,"language":"en","twin":0,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -52 and -51? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-37-en-1","group":37,"language":"en","twin":1,"band":0,"op":2,"prompt":"Is the first integer smaller than the second: -51 and -52? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-37-uk-0","group":37,"language":"uk","twin":0,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -52 та -51? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-37-uk-1","group":37,"language":"uk","twin":1,"band":0,"op":2,"prompt":"Чи перше ціле число менше за друге: -51 та -52? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-38-en-0","group":38,"language":"en","twin":0,"band":0,"op":3,"prompt":"Compute the exact integer sum -52 + 52. Give only the decimal integer."}
+{"id":"exactint-0101-38-en-1","group":38,"language":"en","twin":1,"band":0,"op":3,"prompt":"Compute the exact integer sum -52 + 51. Give only the decimal integer."}
+{"id":"exactint-0101-38-uk-0","group":38,"language":"uk","twin":0,"band":0,"op":3,"prompt":"Обчисліть цілу суму -52 + 52. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-38-uk-1","group":38,"language":"uk","twin":1,"band":0,"op":3,"prompt":"Обчисліть цілу суму -52 + 51. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-39-en-0","group":39,"language":"en","twin":0,"band":0,"op":4,"prompt":"Compute the exact integer difference -52 - -51. Give only the decimal integer."}
+{"id":"exactint-0101-39-en-1","group":39,"language":"en","twin":1,"band":0,"op":4,"prompt":"Compute the exact integer difference -52 - -52. Give only the decimal integer."}
+{"id":"exactint-0101-39-uk-0","group":39,"language":"uk","twin":0,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -52 - -51. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-39-uk-1","group":39,"language":"uk","twin":1,"band":0,"op":4,"prompt":"Обчисліть цілу різницю -52 - -52. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-40-en-0","group":40,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer 16777208. Give only the decimal integer."}
+{"id":"exactint-0101-40-en-1","group":40,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer 16777209. Give only the decimal integer."}
+{"id":"exactint-0101-40-uk-0","group":40,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число 16777208. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-40-uk-1","group":40,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число 16777209. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-41-en-0","group":41,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers 16777208 and 16777208? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-41-en-1","group":41,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers 16777208 and 16777209? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-41-uk-0","group":41,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777208 та 16777208? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-41-uk-1","group":41,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777208 та 16777209? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-42-en-0","group":42,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777208 and 16777209? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-42-en-1","group":42,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777209 and 16777208? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-42-uk-0","group":42,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777208 та 16777209? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-42-uk-1","group":42,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777209 та 16777208? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-43-en-0","group":43,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777208 + -16777208. Give only the decimal integer."}
+{"id":"exactint-0101-43-en-1","group":43,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777208 + -16777209. Give only the decimal integer."}
+{"id":"exactint-0101-43-uk-0","group":43,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777208 + -16777208. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-43-uk-1","group":43,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777208 + -16777209. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-44-en-0","group":44,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777208 - 16777209. Give only the decimal integer."}
+{"id":"exactint-0101-44-en-1","group":44,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777208 - 16777208. Give only the decimal integer."}
+{"id":"exactint-0101-44-uk-0","group":44,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777208 - 16777209. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-44-uk-1","group":44,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777208 - 16777208. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-45-en-0","group":45,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer -16777211. Give only the decimal integer."}
+{"id":"exactint-0101-45-en-1","group":45,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer -16777210. Give only the decimal integer."}
+{"id":"exactint-0101-45-uk-0","group":45,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число -16777211. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-45-uk-1","group":45,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число -16777210. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-46-en-0","group":46,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers -16777211 and -16777211? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-46-en-1","group":46,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers -16777211 and -16777210? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-46-uk-0","group":46,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777211 та -16777211? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-46-uk-1","group":46,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777211 та -16777210? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-47-en-0","group":47,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777211 and -16777210? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-47-en-1","group":47,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777210 and -16777211? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-47-uk-0","group":47,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777211 та -16777210? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-47-uk-1","group":47,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777210 та -16777211? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-48-en-0","group":48,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777211 + 16777211. Give only the decimal integer."}
+{"id":"exactint-0101-48-en-1","group":48,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777211 + 16777210. Give only the decimal integer."}
+{"id":"exactint-0101-48-uk-0","group":48,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777211 + 16777211. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-48-uk-1","group":48,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777211 + 16777210. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-49-en-0","group":49,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777211 - -16777210. Give only the decimal integer."}
+{"id":"exactint-0101-49-en-1","group":49,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777211 - -16777211. Give only the decimal integer."}
+{"id":"exactint-0101-49-uk-0","group":49,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777211 - -16777210. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-49-uk-1","group":49,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777211 - -16777211. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-50-en-0","group":50,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer 16777212. Give only the decimal integer."}
+{"id":"exactint-0101-50-en-1","group":50,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer 16777213. Give only the decimal integer."}
+{"id":"exactint-0101-50-uk-0","group":50,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число 16777212. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-50-uk-1","group":50,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число 16777213. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-51-en-0","group":51,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers 16777212 and 16777212? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-51-en-1","group":51,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers 16777212 and 16777213? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-51-uk-0","group":51,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777212 та 16777212? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-51-uk-1","group":51,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777212 та 16777213? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-52-en-0","group":52,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777212 and 16777213? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-52-en-1","group":52,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777213 and 16777212? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-52-uk-0","group":52,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777212 та 16777213? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-52-uk-1","group":52,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777213 та 16777212? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-53-en-0","group":53,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777212 + -16777212. Give only the decimal integer."}
+{"id":"exactint-0101-53-en-1","group":53,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777212 + -16777213. Give only the decimal integer."}
+{"id":"exactint-0101-53-uk-0","group":53,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777212 + -16777212. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-53-uk-1","group":53,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777212 + -16777213. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-54-en-0","group":54,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777212 - 16777213. Give only the decimal integer."}
+{"id":"exactint-0101-54-en-1","group":54,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777212 - 16777212. Give only the decimal integer."}
+{"id":"exactint-0101-54-uk-0","group":54,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777212 - 16777213. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-54-uk-1","group":54,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777212 - 16777212. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-55-en-0","group":55,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer -16777215. Give only the decimal integer."}
+{"id":"exactint-0101-55-en-1","group":55,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer -16777214. Give only the decimal integer."}
+{"id":"exactint-0101-55-uk-0","group":55,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число -16777215. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-55-uk-1","group":55,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число -16777214. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-56-en-0","group":56,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers -16777215 and -16777215? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-56-en-1","group":56,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers -16777215 and -16777214? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-56-uk-0","group":56,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777215 та -16777215? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-56-uk-1","group":56,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777215 та -16777214? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-57-en-0","group":57,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777215 and -16777214? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-57-en-1","group":57,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777214 and -16777215? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-57-uk-0","group":57,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777215 та -16777214? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-57-uk-1","group":57,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777214 та -16777215? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-58-en-0","group":58,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777215 + 16777215. Give only the decimal integer."}
+{"id":"exactint-0101-58-en-1","group":58,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777215 + 16777214. Give only the decimal integer."}
+{"id":"exactint-0101-58-uk-0","group":58,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777215 + 16777215. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-58-uk-1","group":58,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777215 + 16777214. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-59-en-0","group":59,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777215 - -16777214. Give only the decimal integer."}
+{"id":"exactint-0101-59-en-1","group":59,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777215 - -16777215. Give only the decimal integer."}
+{"id":"exactint-0101-59-uk-0","group":59,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777215 - -16777214. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-59-uk-1","group":59,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777215 - -16777215. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-60-en-0","group":60,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer 16777216. Give only the decimal integer."}
+{"id":"exactint-0101-60-en-1","group":60,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer 16777217. Give only the decimal integer."}
+{"id":"exactint-0101-60-uk-0","group":60,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число 16777216. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-60-uk-1","group":60,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число 16777217. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-61-en-0","group":61,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers 16777216 and 16777216? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-61-en-1","group":61,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers 16777216 and 16777217? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-61-uk-0","group":61,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777216 та 16777216? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-61-uk-1","group":61,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777216 та 16777217? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-62-en-0","group":62,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777216 and 16777217? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-62-en-1","group":62,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777217 and 16777216? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-62-uk-0","group":62,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777216 та 16777217? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-62-uk-1","group":62,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777217 та 16777216? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-63-en-0","group":63,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777216 + -16777216. Give only the decimal integer."}
+{"id":"exactint-0101-63-en-1","group":63,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777216 + -16777217. Give only the decimal integer."}
+{"id":"exactint-0101-63-uk-0","group":63,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777216 + -16777216. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-63-uk-1","group":63,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777216 + -16777217. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-64-en-0","group":64,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777216 - 16777217. Give only the decimal integer."}
+{"id":"exactint-0101-64-en-1","group":64,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777216 - 16777216. Give only the decimal integer."}
+{"id":"exactint-0101-64-uk-0","group":64,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777216 - 16777217. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-64-uk-1","group":64,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777216 - 16777216. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-65-en-0","group":65,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer -16777219. Give only the decimal integer."}
+{"id":"exactint-0101-65-en-1","group":65,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer -16777218. Give only the decimal integer."}
+{"id":"exactint-0101-65-uk-0","group":65,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число -16777219. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-65-uk-1","group":65,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число -16777218. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-66-en-0","group":66,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers -16777219 and -16777219? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-66-en-1","group":66,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers -16777219 and -16777218? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-66-uk-0","group":66,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777219 та -16777219? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-66-uk-1","group":66,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777219 та -16777218? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-67-en-0","group":67,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777219 and -16777218? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-67-en-1","group":67,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777218 and -16777219? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-67-uk-0","group":67,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777219 та -16777218? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-67-uk-1","group":67,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777218 та -16777219? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-68-en-0","group":68,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777219 + 16777219. Give only the decimal integer."}
+{"id":"exactint-0101-68-en-1","group":68,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777219 + 16777218. Give only the decimal integer."}
+{"id":"exactint-0101-68-uk-0","group":68,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777219 + 16777219. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-68-uk-1","group":68,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777219 + 16777218. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-69-en-0","group":69,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777219 - -16777218. Give only the decimal integer."}
+{"id":"exactint-0101-69-en-1","group":69,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777219 - -16777219. Give only the decimal integer."}
+{"id":"exactint-0101-69-uk-0","group":69,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777219 - -16777218. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-69-uk-1","group":69,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777219 - -16777219. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-70-en-0","group":70,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer 16777220. Give only the decimal integer."}
+{"id":"exactint-0101-70-en-1","group":70,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer 16777221. Give only the decimal integer."}
+{"id":"exactint-0101-70-uk-0","group":70,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число 16777220. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-70-uk-1","group":70,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число 16777221. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-71-en-0","group":71,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers 16777220 and 16777220? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-71-en-1","group":71,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers 16777220 and 16777221? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-71-uk-0","group":71,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777220 та 16777220? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-71-uk-1","group":71,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа 16777220 та 16777221? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-72-en-0","group":72,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777220 and 16777221? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-72-en-1","group":72,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: 16777221 and 16777220? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-72-uk-0","group":72,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777220 та 16777221? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-72-uk-1","group":72,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: 16777221 та 16777220? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-73-en-0","group":73,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777220 + -16777220. Give only the decimal integer."}
+{"id":"exactint-0101-73-en-1","group":73,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum 16777220 + -16777221. Give only the decimal integer."}
+{"id":"exactint-0101-73-uk-0","group":73,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777220 + -16777220. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-73-uk-1","group":73,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму 16777220 + -16777221. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-74-en-0","group":74,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777220 - 16777221. Give only the decimal integer."}
+{"id":"exactint-0101-74-en-1","group":74,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference 16777220 - 16777220. Give only the decimal integer."}
+{"id":"exactint-0101-74-uk-0","group":74,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777220 - 16777221. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-74-uk-1","group":74,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю 16777220 - 16777220. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-75-en-0","group":75,"language":"en","twin":0,"band":1,"op":0,"prompt":"Copy the exact integer -16777223. Give only the decimal integer."}
+{"id":"exactint-0101-75-en-1","group":75,"language":"en","twin":1,"band":1,"op":0,"prompt":"Copy the exact integer -16777222. Give only the decimal integer."}
+{"id":"exactint-0101-75-uk-0","group":75,"language":"uk","twin":0,"band":1,"op":0,"prompt":"Перепишіть точно число -16777223. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-75-uk-1","group":75,"language":"uk","twin":1,"band":1,"op":0,"prompt":"Перепишіть точно число -16777222. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-76-en-0","group":76,"language":"en","twin":0,"band":1,"op":1,"prompt":"Are the integers -16777223 and -16777223? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-76-en-1","group":76,"language":"en","twin":1,"band":1,"op":1,"prompt":"Are the integers -16777223 and -16777222? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-76-uk-0","group":76,"language":"uk","twin":0,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777223 та -16777223? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-76-uk-1","group":76,"language":"uk","twin":1,"band":1,"op":1,"prompt":"Чи рівні цілі числа -16777223 та -16777222? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-77-en-0","group":77,"language":"en","twin":0,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777223 and -16777222? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-77-en-1","group":77,"language":"en","twin":1,"band":1,"op":2,"prompt":"Is the first integer smaller than the second: -16777222 and -16777223? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-77-uk-0","group":77,"language":"uk","twin":0,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777223 та -16777222? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-77-uk-1","group":77,"language":"uk","twin":1,"band":1,"op":2,"prompt":"Чи перше ціле число менше за друге: -16777222 та -16777223? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-78-en-0","group":78,"language":"en","twin":0,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777223 + 16777223. Give only the decimal integer."}
+{"id":"exactint-0101-78-en-1","group":78,"language":"en","twin":1,"band":1,"op":3,"prompt":"Compute the exact integer sum -16777223 + 16777222. Give only the decimal integer."}
+{"id":"exactint-0101-78-uk-0","group":78,"language":"uk","twin":0,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777223 + 16777223. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-78-uk-1","group":78,"language":"uk","twin":1,"band":1,"op":3,"prompt":"Обчисліть цілу суму -16777223 + 16777222. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-79-en-0","group":79,"language":"en","twin":0,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777223 - -16777222. Give only the decimal integer."}
+{"id":"exactint-0101-79-en-1","group":79,"language":"en","twin":1,"band":1,"op":4,"prompt":"Compute the exact integer difference -16777223 - -16777223. Give only the decimal integer."}
+{"id":"exactint-0101-79-uk-0","group":79,"language":"uk","twin":0,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777223 - -16777222. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-79-uk-1","group":79,"language":"uk","twin":1,"band":1,"op":4,"prompt":"Обчисліть цілу різницю -16777223 - -16777223. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-80-en-0","group":80,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer 91177304. Give only the decimal integer."}
+{"id":"exactint-0101-80-en-1","group":80,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer 91177305. Give only the decimal integer."}
+{"id":"exactint-0101-80-uk-0","group":80,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число 91177304. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-80-uk-1","group":80,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число 91177305. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-81-en-0","group":81,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers 91177304 and 91177304? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-81-en-1","group":81,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers 91177304 and 91177305? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-81-uk-0","group":81,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177304 та 91177304? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-81-uk-1","group":81,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177304 та 91177305? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-82-en-0","group":82,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177304 and 91177305? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-82-en-1","group":82,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177305 and 91177304? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-82-uk-0","group":82,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177304 та 91177305? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-82-uk-1","group":82,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177305 та 91177304? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-83-en-0","group":83,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177304 + -91177304. Give only the decimal integer."}
+{"id":"exactint-0101-83-en-1","group":83,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177304 + -91177305. Give only the decimal integer."}
+{"id":"exactint-0101-83-uk-0","group":83,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177304 + -91177304. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-83-uk-1","group":83,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177304 + -91177305. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-84-en-0","group":84,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177304 - 91177305. Give only the decimal integer."}
+{"id":"exactint-0101-84-en-1","group":84,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177304 - 91177304. Give only the decimal integer."}
+{"id":"exactint-0101-84-uk-0","group":84,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177304 - 91177305. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-84-uk-1","group":84,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177304 - 91177304. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-85-en-0","group":85,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer -91177307. Give only the decimal integer."}
+{"id":"exactint-0101-85-en-1","group":85,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer -91177306. Give only the decimal integer."}
+{"id":"exactint-0101-85-uk-0","group":85,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число -91177307. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-85-uk-1","group":85,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число -91177306. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-86-en-0","group":86,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers -91177307 and -91177307? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-86-en-1","group":86,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers -91177307 and -91177306? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-86-uk-0","group":86,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177307 та -91177307? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-86-uk-1","group":86,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177307 та -91177306? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-87-en-0","group":87,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177307 and -91177306? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-87-en-1","group":87,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177306 and -91177307? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-87-uk-0","group":87,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177307 та -91177306? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-87-uk-1","group":87,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177306 та -91177307? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-88-en-0","group":88,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177307 + 91177307. Give only the decimal integer."}
+{"id":"exactint-0101-88-en-1","group":88,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177307 + 91177306. Give only the decimal integer."}
+{"id":"exactint-0101-88-uk-0","group":88,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177307 + 91177307. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-88-uk-1","group":88,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177307 + 91177306. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-89-en-0","group":89,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177307 - -91177306. Give only the decimal integer."}
+{"id":"exactint-0101-89-en-1","group":89,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177307 - -91177307. Give only the decimal integer."}
+{"id":"exactint-0101-89-uk-0","group":89,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177307 - -91177306. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-89-uk-1","group":89,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177307 - -91177307. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-90-en-0","group":90,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer 91177308. Give only the decimal integer."}
+{"id":"exactint-0101-90-en-1","group":90,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer 91177309. Give only the decimal integer."}
+{"id":"exactint-0101-90-uk-0","group":90,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число 91177308. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-90-uk-1","group":90,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число 91177309. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-91-en-0","group":91,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers 91177308 and 91177308? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-91-en-1","group":91,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers 91177308 and 91177309? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-91-uk-0","group":91,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177308 та 91177308? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-91-uk-1","group":91,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177308 та 91177309? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-92-en-0","group":92,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177308 and 91177309? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-92-en-1","group":92,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177309 and 91177308? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-92-uk-0","group":92,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177308 та 91177309? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-92-uk-1","group":92,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177309 та 91177308? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-93-en-0","group":93,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177308 + -91177308. Give only the decimal integer."}
+{"id":"exactint-0101-93-en-1","group":93,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177308 + -91177309. Give only the decimal integer."}
+{"id":"exactint-0101-93-uk-0","group":93,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177308 + -91177308. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-93-uk-1","group":93,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177308 + -91177309. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-94-en-0","group":94,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177308 - 91177309. Give only the decimal integer."}
+{"id":"exactint-0101-94-en-1","group":94,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177308 - 91177308. Give only the decimal integer."}
+{"id":"exactint-0101-94-uk-0","group":94,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177308 - 91177309. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-94-uk-1","group":94,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177308 - 91177308. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-95-en-0","group":95,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer -91177311. Give only the decimal integer."}
+{"id":"exactint-0101-95-en-1","group":95,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer -91177310. Give only the decimal integer."}
+{"id":"exactint-0101-95-uk-0","group":95,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число -91177311. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-95-uk-1","group":95,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число -91177310. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-96-en-0","group":96,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers -91177311 and -91177311? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-96-en-1","group":96,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers -91177311 and -91177310? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-96-uk-0","group":96,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177311 та -91177311? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-96-uk-1","group":96,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177311 та -91177310? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-97-en-0","group":97,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177311 and -91177310? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-97-en-1","group":97,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177310 and -91177311? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-97-uk-0","group":97,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177311 та -91177310? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-97-uk-1","group":97,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177310 та -91177311? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-98-en-0","group":98,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177311 + 91177311. Give only the decimal integer."}
+{"id":"exactint-0101-98-en-1","group":98,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177311 + 91177310. Give only the decimal integer."}
+{"id":"exactint-0101-98-uk-0","group":98,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177311 + 91177311. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-98-uk-1","group":98,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177311 + 91177310. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-99-en-0","group":99,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177311 - -91177310. Give only the decimal integer."}
+{"id":"exactint-0101-99-en-1","group":99,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177311 - -91177311. Give only the decimal integer."}
+{"id":"exactint-0101-99-uk-0","group":99,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177311 - -91177310. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-99-uk-1","group":99,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177311 - -91177311. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-100-en-0","group":100,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer 91177312. Give only the decimal integer."}
+{"id":"exactint-0101-100-en-1","group":100,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer 91177313. Give only the decimal integer."}
+{"id":"exactint-0101-100-uk-0","group":100,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число 91177312. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-100-uk-1","group":100,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число 91177313. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-101-en-0","group":101,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers 91177312 and 91177312? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-101-en-1","group":101,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers 91177312 and 91177313? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-101-uk-0","group":101,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177312 та 91177312? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-101-uk-1","group":101,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177312 та 91177313? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-102-en-0","group":102,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177312 and 91177313? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-102-en-1","group":102,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177313 and 91177312? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-102-uk-0","group":102,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177312 та 91177313? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-102-uk-1","group":102,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177313 та 91177312? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-103-en-0","group":103,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177312 + -91177312. Give only the decimal integer."}
+{"id":"exactint-0101-103-en-1","group":103,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177312 + -91177313. Give only the decimal integer."}
+{"id":"exactint-0101-103-uk-0","group":103,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177312 + -91177312. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-103-uk-1","group":103,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177312 + -91177313. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-104-en-0","group":104,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177312 - 91177313. Give only the decimal integer."}
+{"id":"exactint-0101-104-en-1","group":104,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177312 - 91177312. Give only the decimal integer."}
+{"id":"exactint-0101-104-uk-0","group":104,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177312 - 91177313. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-104-uk-1","group":104,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177312 - 91177312. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-105-en-0","group":105,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer -91177315. Give only the decimal integer."}
+{"id":"exactint-0101-105-en-1","group":105,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer -91177314. Give only the decimal integer."}
+{"id":"exactint-0101-105-uk-0","group":105,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число -91177315. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-105-uk-1","group":105,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число -91177314. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-106-en-0","group":106,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers -91177315 and -91177315? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-106-en-1","group":106,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers -91177315 and -91177314? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-106-uk-0","group":106,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177315 та -91177315? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-106-uk-1","group":106,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177315 та -91177314? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-107-en-0","group":107,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177315 and -91177314? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-107-en-1","group":107,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177314 and -91177315? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-107-uk-0","group":107,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177315 та -91177314? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-107-uk-1","group":107,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177314 та -91177315? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-108-en-0","group":108,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177315 + 91177315. Give only the decimal integer."}
+{"id":"exactint-0101-108-en-1","group":108,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177315 + 91177314. Give only the decimal integer."}
+{"id":"exactint-0101-108-uk-0","group":108,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177315 + 91177315. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-108-uk-1","group":108,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177315 + 91177314. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-109-en-0","group":109,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177315 - -91177314. Give only the decimal integer."}
+{"id":"exactint-0101-109-en-1","group":109,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177315 - -91177315. Give only the decimal integer."}
+{"id":"exactint-0101-109-uk-0","group":109,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177315 - -91177314. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-109-uk-1","group":109,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177315 - -91177315. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-110-en-0","group":110,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer 91177316. Give only the decimal integer."}
+{"id":"exactint-0101-110-en-1","group":110,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer 91177317. Give only the decimal integer."}
+{"id":"exactint-0101-110-uk-0","group":110,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число 91177316. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-110-uk-1","group":110,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число 91177317. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-111-en-0","group":111,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers 91177316 and 91177316? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-111-en-1","group":111,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers 91177316 and 91177317? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-111-uk-0","group":111,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177316 та 91177316? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-111-uk-1","group":111,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа 91177316 та 91177317? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-112-en-0","group":112,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177316 and 91177317? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-112-en-1","group":112,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: 91177317 and 91177316? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-112-uk-0","group":112,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177316 та 91177317? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-112-uk-1","group":112,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: 91177317 та 91177316? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-113-en-0","group":113,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177316 + -91177316. Give only the decimal integer."}
+{"id":"exactint-0101-113-en-1","group":113,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum 91177316 + -91177317. Give only the decimal integer."}
+{"id":"exactint-0101-113-uk-0","group":113,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177316 + -91177316. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-113-uk-1","group":113,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму 91177316 + -91177317. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-114-en-0","group":114,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177316 - 91177317. Give only the decimal integer."}
+{"id":"exactint-0101-114-en-1","group":114,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference 91177316 - 91177316. Give only the decimal integer."}
+{"id":"exactint-0101-114-uk-0","group":114,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177316 - 91177317. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-114-uk-1","group":114,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю 91177316 - 91177316. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-115-en-0","group":115,"language":"en","twin":0,"band":2,"op":0,"prompt":"Copy the exact integer -91177319. Give only the decimal integer."}
+{"id":"exactint-0101-115-en-1","group":115,"language":"en","twin":1,"band":2,"op":0,"prompt":"Copy the exact integer -91177318. Give only the decimal integer."}
+{"id":"exactint-0101-115-uk-0","group":115,"language":"uk","twin":0,"band":2,"op":0,"prompt":"Перепишіть точно число -91177319. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-115-uk-1","group":115,"language":"uk","twin":1,"band":2,"op":0,"prompt":"Перепишіть точно число -91177318. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-116-en-0","group":116,"language":"en","twin":0,"band":2,"op":1,"prompt":"Are the integers -91177319 and -91177319? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-116-en-1","group":116,"language":"en","twin":1,"band":2,"op":1,"prompt":"Are the integers -91177319 and -91177318? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-116-uk-0","group":116,"language":"uk","twin":0,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177319 та -91177319? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-116-uk-1","group":116,"language":"uk","twin":1,"band":2,"op":1,"prompt":"Чи рівні цілі числа -91177319 та -91177318? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-117-en-0","group":117,"language":"en","twin":0,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177319 and -91177318? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-117-en-1","group":117,"language":"en","twin":1,"band":2,"op":2,"prompt":"Is the first integer smaller than the second: -91177318 and -91177319? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-117-uk-0","group":117,"language":"uk","twin":0,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177319 та -91177318? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-117-uk-1","group":117,"language":"uk","twin":1,"band":2,"op":2,"prompt":"Чи перше ціле число менше за друге: -91177318 та -91177319? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-118-en-0","group":118,"language":"en","twin":0,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177319 + 91177319. Give only the decimal integer."}
+{"id":"exactint-0101-118-en-1","group":118,"language":"en","twin":1,"band":2,"op":3,"prompt":"Compute the exact integer sum -91177319 + 91177318. Give only the decimal integer."}
+{"id":"exactint-0101-118-uk-0","group":118,"language":"uk","twin":0,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177319 + 91177319. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-118-uk-1","group":118,"language":"uk","twin":1,"band":2,"op":3,"prompt":"Обчисліть цілу суму -91177319 + 91177318. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-119-en-0","group":119,"language":"en","twin":0,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177319 - -91177318. Give only the decimal integer."}
+{"id":"exactint-0101-119-en-1","group":119,"language":"en","twin":1,"band":2,"op":4,"prompt":"Compute the exact integer difference -91177319 - -91177319. Give only the decimal integer."}
+{"id":"exactint-0101-119-uk-0","group":119,"language":"uk","twin":0,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177319 - -91177318. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-119-uk-1","group":119,"language":"uk","twin":1,"band":2,"op":4,"prompt":"Обчисліть цілу різницю -91177319 - -91177319. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-120-en-0","group":120,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer 2147483632. Give only the decimal integer."}
+{"id":"exactint-0101-120-en-1","group":120,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer 2147483633. Give only the decimal integer."}
+{"id":"exactint-0101-120-uk-0","group":120,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483632. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-120-uk-1","group":120,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483633. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-121-en-0","group":121,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers 2147483632 and 2147483632? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-121-en-1","group":121,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers 2147483632 and 2147483633? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-121-uk-0","group":121,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483632 та 2147483632? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-121-uk-1","group":121,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483632 та 2147483633? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-122-en-0","group":122,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483632 and 2147483633? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-122-en-1","group":122,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483633 and 2147483632? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-122-uk-0","group":122,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483632 та 2147483633? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-122-uk-1","group":122,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483633 та 2147483632? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-123-en-0","group":123,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483632 + -2147483632. Give only the decimal integer."}
+{"id":"exactint-0101-123-en-1","group":123,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483632 + -2147483633. Give only the decimal integer."}
+{"id":"exactint-0101-123-uk-0","group":123,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483632 + -2147483632. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-123-uk-1","group":123,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483632 + -2147483633. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-124-en-0","group":124,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483632 - 2147483633. Give only the decimal integer."}
+{"id":"exactint-0101-124-en-1","group":124,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483632 - 2147483632. Give only the decimal integer."}
+{"id":"exactint-0101-124-uk-0","group":124,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483632 - 2147483633. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-124-uk-1","group":124,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483632 - 2147483632. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-125-en-0","group":125,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer -2147483635. Give only the decimal integer."}
+{"id":"exactint-0101-125-en-1","group":125,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer -2147483634. Give only the decimal integer."}
+{"id":"exactint-0101-125-uk-0","group":125,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483635. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-125-uk-1","group":125,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483634. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-126-en-0","group":126,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers -2147483635 and -2147483635? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-126-en-1","group":126,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers -2147483635 and -2147483634? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-126-uk-0","group":126,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483635 та -2147483635? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-126-uk-1","group":126,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483635 та -2147483634? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-127-en-0","group":127,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483635 and -2147483634? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-127-en-1","group":127,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483634 and -2147483635? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-127-uk-0","group":127,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483635 та -2147483634? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-127-uk-1","group":127,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483634 та -2147483635? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-128-en-0","group":128,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483635 + 2147483635. Give only the decimal integer."}
+{"id":"exactint-0101-128-en-1","group":128,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483635 + 2147483634. Give only the decimal integer."}
+{"id":"exactint-0101-128-uk-0","group":128,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483635 + 2147483635. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-128-uk-1","group":128,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483635 + 2147483634. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-129-en-0","group":129,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483635 - -2147483634. Give only the decimal integer."}
+{"id":"exactint-0101-129-en-1","group":129,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483635 - -2147483635. Give only the decimal integer."}
+{"id":"exactint-0101-129-uk-0","group":129,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483635 - -2147483634. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-129-uk-1","group":129,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483635 - -2147483635. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-130-en-0","group":130,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer 2147483636. Give only the decimal integer."}
+{"id":"exactint-0101-130-en-1","group":130,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer 2147483637. Give only the decimal integer."}
+{"id":"exactint-0101-130-uk-0","group":130,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483636. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-130-uk-1","group":130,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483637. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-131-en-0","group":131,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers 2147483636 and 2147483636? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-131-en-1","group":131,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers 2147483636 and 2147483637? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-131-uk-0","group":131,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483636 та 2147483636? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-131-uk-1","group":131,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483636 та 2147483637? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-132-en-0","group":132,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483636 and 2147483637? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-132-en-1","group":132,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483637 and 2147483636? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-132-uk-0","group":132,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483636 та 2147483637? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-132-uk-1","group":132,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483637 та 2147483636? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-133-en-0","group":133,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483636 + -2147483636. Give only the decimal integer."}
+{"id":"exactint-0101-133-en-1","group":133,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483636 + -2147483637. Give only the decimal integer."}
+{"id":"exactint-0101-133-uk-0","group":133,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483636 + -2147483636. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-133-uk-1","group":133,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483636 + -2147483637. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-134-en-0","group":134,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483636 - 2147483637. Give only the decimal integer."}
+{"id":"exactint-0101-134-en-1","group":134,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483636 - 2147483636. Give only the decimal integer."}
+{"id":"exactint-0101-134-uk-0","group":134,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483636 - 2147483637. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-134-uk-1","group":134,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483636 - 2147483636. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-135-en-0","group":135,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer -2147483639. Give only the decimal integer."}
+{"id":"exactint-0101-135-en-1","group":135,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer -2147483638. Give only the decimal integer."}
+{"id":"exactint-0101-135-uk-0","group":135,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483639. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-135-uk-1","group":135,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483638. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-136-en-0","group":136,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers -2147483639 and -2147483639? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-136-en-1","group":136,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers -2147483639 and -2147483638? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-136-uk-0","group":136,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483639 та -2147483639? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-136-uk-1","group":136,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483639 та -2147483638? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-137-en-0","group":137,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483639 and -2147483638? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-137-en-1","group":137,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483638 and -2147483639? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-137-uk-0","group":137,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483639 та -2147483638? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-137-uk-1","group":137,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483638 та -2147483639? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-138-en-0","group":138,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483639 + 2147483639. Give only the decimal integer."}
+{"id":"exactint-0101-138-en-1","group":138,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483639 + 2147483638. Give only the decimal integer."}
+{"id":"exactint-0101-138-uk-0","group":138,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483639 + 2147483639. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-138-uk-1","group":138,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483639 + 2147483638. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-139-en-0","group":139,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483639 - -2147483638. Give only the decimal integer."}
+{"id":"exactint-0101-139-en-1","group":139,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483639 - -2147483639. Give only the decimal integer."}
+{"id":"exactint-0101-139-uk-0","group":139,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483639 - -2147483638. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-139-uk-1","group":139,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483639 - -2147483639. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-140-en-0","group":140,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer 2147483640. Give only the decimal integer."}
+{"id":"exactint-0101-140-en-1","group":140,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer 2147483641. Give only the decimal integer."}
+{"id":"exactint-0101-140-uk-0","group":140,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483640. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-140-uk-1","group":140,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483641. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-141-en-0","group":141,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers 2147483640 and 2147483640? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-141-en-1","group":141,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers 2147483640 and 2147483641? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-141-uk-0","group":141,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483640 та 2147483640? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-141-uk-1","group":141,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483640 та 2147483641? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-142-en-0","group":142,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483640 and 2147483641? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-142-en-1","group":142,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483641 and 2147483640? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-142-uk-0","group":142,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483640 та 2147483641? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-142-uk-1","group":142,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483641 та 2147483640? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-143-en-0","group":143,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483640 + -2147483640. Give only the decimal integer."}
+{"id":"exactint-0101-143-en-1","group":143,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483640 + -2147483641. Give only the decimal integer."}
+{"id":"exactint-0101-143-uk-0","group":143,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483640 + -2147483640. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-143-uk-1","group":143,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483640 + -2147483641. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-144-en-0","group":144,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483640 - 2147483641. Give only the decimal integer."}
+{"id":"exactint-0101-144-en-1","group":144,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483640 - 2147483640. Give only the decimal integer."}
+{"id":"exactint-0101-144-uk-0","group":144,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483640 - 2147483641. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-144-uk-1","group":144,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483640 - 2147483640. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-145-en-0","group":145,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer -2147483643. Give only the decimal integer."}
+{"id":"exactint-0101-145-en-1","group":145,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer -2147483642. Give only the decimal integer."}
+{"id":"exactint-0101-145-uk-0","group":145,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483643. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-145-uk-1","group":145,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483642. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-146-en-0","group":146,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers -2147483643 and -2147483643? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-146-en-1","group":146,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers -2147483643 and -2147483642? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-146-uk-0","group":146,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483643 та -2147483643? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-146-uk-1","group":146,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483643 та -2147483642? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-147-en-0","group":147,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483643 and -2147483642? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-147-en-1","group":147,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483642 and -2147483643? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-147-uk-0","group":147,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483643 та -2147483642? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-147-uk-1","group":147,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483642 та -2147483643? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-148-en-0","group":148,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483643 + 2147483643. Give only the decimal integer."}
+{"id":"exactint-0101-148-en-1","group":148,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483643 + 2147483642. Give only the decimal integer."}
+{"id":"exactint-0101-148-uk-0","group":148,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483643 + 2147483643. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-148-uk-1","group":148,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483643 + 2147483642. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-149-en-0","group":149,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483643 - -2147483642. Give only the decimal integer."}
+{"id":"exactint-0101-149-en-1","group":149,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483643 - -2147483643. Give only the decimal integer."}
+{"id":"exactint-0101-149-uk-0","group":149,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483643 - -2147483642. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-149-uk-1","group":149,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483643 - -2147483643. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-150-en-0","group":150,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer 2147483644. Give only the decimal integer."}
+{"id":"exactint-0101-150-en-1","group":150,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer 2147483645. Give only the decimal integer."}
+{"id":"exactint-0101-150-uk-0","group":150,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483644. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-150-uk-1","group":150,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число 2147483645. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-151-en-0","group":151,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers 2147483644 and 2147483644? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-151-en-1","group":151,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers 2147483644 and 2147483645? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-151-uk-0","group":151,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483644 та 2147483644? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-151-uk-1","group":151,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа 2147483644 та 2147483645? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-152-en-0","group":152,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483644 and 2147483645? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-152-en-1","group":152,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: 2147483645 and 2147483644? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-152-uk-0","group":152,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483644 та 2147483645? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-152-uk-1","group":152,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: 2147483645 та 2147483644? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-153-en-0","group":153,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483644 + -2147483644. Give only the decimal integer."}
+{"id":"exactint-0101-153-en-1","group":153,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum 2147483644 + -2147483645. Give only the decimal integer."}
+{"id":"exactint-0101-153-uk-0","group":153,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483644 + -2147483644. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-153-uk-1","group":153,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму 2147483644 + -2147483645. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-154-en-0","group":154,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483644 - 2147483645. Give only the decimal integer."}
+{"id":"exactint-0101-154-en-1","group":154,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference 2147483644 - 2147483644. Give only the decimal integer."}
+{"id":"exactint-0101-154-uk-0","group":154,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483644 - 2147483645. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-154-uk-1","group":154,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю 2147483644 - 2147483644. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-155-en-0","group":155,"language":"en","twin":0,"band":3,"op":0,"prompt":"Copy the exact integer -2147483647. Give only the decimal integer."}
+{"id":"exactint-0101-155-en-1","group":155,"language":"en","twin":1,"band":3,"op":0,"prompt":"Copy the exact integer -2147483646. Give only the decimal integer."}
+{"id":"exactint-0101-155-uk-0","group":155,"language":"uk","twin":0,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483647. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-155-uk-1","group":155,"language":"uk","twin":1,"band":3,"op":0,"prompt":"Перепишіть точно число -2147483646. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-156-en-0","group":156,"language":"en","twin":0,"band":3,"op":1,"prompt":"Are the integers -2147483647 and -2147483647? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-156-en-1","group":156,"language":"en","twin":1,"band":3,"op":1,"prompt":"Are the integers -2147483647 and -2147483646? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-156-uk-0","group":156,"language":"uk","twin":0,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483647 та -2147483647? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-156-uk-1","group":156,"language":"uk","twin":1,"band":3,"op":1,"prompt":"Чи рівні цілі числа -2147483647 та -2147483646? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-157-en-0","group":157,"language":"en","twin":0,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483647 and -2147483646? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-157-en-1","group":157,"language":"en","twin":1,"band":3,"op":2,"prompt":"Is the first integer smaller than the second: -2147483646 and -2147483647? Answer 1 for yes, or 0 for no."}
+{"id":"exactint-0101-157-uk-0","group":157,"language":"uk","twin":0,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483647 та -2147483646? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-157-uk-1","group":157,"language":"uk","twin":1,"band":3,"op":2,"prompt":"Чи перше ціле число менше за друге: -2147483646 та -2147483647? Дайте 1, якщо так, або 0, якщо ні."}
+{"id":"exactint-0101-158-en-0","group":158,"language":"en","twin":0,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483647 + 2147483647. Give only the decimal integer."}
+{"id":"exactint-0101-158-en-1","group":158,"language":"en","twin":1,"band":3,"op":3,"prompt":"Compute the exact integer sum -2147483647 + 2147483646. Give only the decimal integer."}
+{"id":"exactint-0101-158-uk-0","group":158,"language":"uk","twin":0,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483647 + 2147483647. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-158-uk-1","group":158,"language":"uk","twin":1,"band":3,"op":3,"prompt":"Обчисліть цілу суму -2147483647 + 2147483646. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-159-en-0","group":159,"language":"en","twin":0,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483647 - -2147483646. Give only the decimal integer."}
+{"id":"exactint-0101-159-en-1","group":159,"language":"en","twin":1,"band":3,"op":4,"prompt":"Compute the exact integer difference -2147483647 - -2147483647. Give only the decimal integer."}
+{"id":"exactint-0101-159-uk-0","group":159,"language":"uk","twin":0,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483647 - -2147483646. Дайте лише десяткове ціле число."}
+{"id":"exactint-0101-159-uk-1","group":159,"language":"uk","twin":1,"band":3,"op":4,"prompt":"Обчисліть цілу різницю -2147483647 - -2147483647. Дайте лише десяткове ціле число."}
