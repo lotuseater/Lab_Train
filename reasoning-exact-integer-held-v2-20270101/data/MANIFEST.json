@@ -1,0 +1,11 @@
+{
+  "clusters": 128,
+  "files": {
+    "held-input.jsonl": "3b82cb18acbf3bce90ddc25940eee5a17a533396e303bde014ee81e1eca147e3",
+    "held-key.jsonl": "45fc083099e0fe3606d4d5dc6d4a925db6622e1ac568cec8fddd1ca6be2f79d0"
+  },
+  "license": "CC0-1.0",
+  "rows": 7168,
+  "seed": 1318902,
+  "split": "held"
+}
