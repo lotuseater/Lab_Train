@@ -1,44 +1,20 @@
-name: Held 2B photo-outline smoke
+name: Inspect actual held 2B outputs
 on:
   pull_request:
     branches: ["vision/held-model-outlines-0101"]
     paths: [".github/workflows/vision-outline-smoke-0101.yml"]
 permissions:
   contents: read
+  actions: read
 jobs:
-  capture:
+  inspect:
     if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
-    env:
-      MODEL: Qwen/Qwen3.5-2B
-      OMP_NUM_THREADS: "4"
-      TOKENIZERS_PARALLELISM: "false"
+    timeout-minutes: 3
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
-        with:
-          persist-credentials: false
-          sparse-checkout: |
-            candidates/real-photo-pilot-20261230
-            candidates/real-photo-outlines-20270101
-      - name: Install CPU inference and image dependencies
+      - name: Read exact 2B results from the completed public run
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 -m pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cpu
-          python3 -m pip install transformers==5.5.0 Pillow==11.3.0
-          npm install --prefix "$RUNNER_TEMP/outline-deps" --ignore-scripts --no-save jpeg-js@0.4.4
-          ln -s "$RUNNER_TEMP/outline-deps/node_modules" candidates/real-photo-outlines-20270101/node_modules
-      - name: Capture actual 2B answers and compare raw with multi-seed
-        working-directory: candidates/real-photo-outlines-20270101
-        run: |
-          revision=15852e8c16360a2fea060d615a32b45270f8a8fc
-          printf 'Model %s revision %s\n' "$MODEL" "$revision"
-          python3 capture-qwen35.py --model "$MODEL" --revision "$revision" --device cpu --cpu-threads 4 --max-new-tokens 320 --smoke --output "$RUNNER_TEMP/outline-predictions.jsonl"
-          node compare-model-outlines.mjs "$RUNNER_TEMP/outline-predictions.jsonl" > "$RUNNER_TEMP/outline-comparison.json"
-          cat "$RUNNER_TEMP/outline-comparison.json"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        if: always()
-        with:
-          name: held-2b-photo-outline-smoke
-          path: |
-            ${{ runner.temp }}/outline-predictions.jsonl
-            ${{ runner.temp }}/outline-comparison.json
+          gh run download 53109453288 --repo "$GITHUB_REPOSITORY" --name held-2b-photo-outline-smoke --dir "$RUNNER_TEMP/outline-public-inspect"
+          cat "$RUNNER_TEMP/outline-public-inspect/outline-predictions.jsonl"
