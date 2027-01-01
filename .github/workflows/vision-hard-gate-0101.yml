@@ -1,0 +1,34 @@
+name: Test photo background rejection
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/vision-hard-gate-0101.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-hard-gate-cv-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-point-authority-v2
+            candidates/real-photo-small-adjacent-v1
+            candidates/independent-photo-history-v1
+            candidates/independent-photo-history-v2
+            candidates/real-photo-referents-v1
+            candidates/photo-history-diverse-v1
+            candidates/photo-coordinate-control-v1
+            candidates/photo-hard-edge-train-v1
+      - run: python3 -m pip install Pillow==13.0.0 scipy==1.16.3 requests==2.32.5
+      - run: python3 -m pip install torch==2.9.1+cpu torchvision==0.24.1+cpu --index-url https://download.pytorch.org/whl/cpu
+      - run: python3 -m pip install transformers==5.5.0
+      - run: |
+          python3 candidates/photo-coordinate-control-v1/assemble.py sequence --assets candidates/photo-coordinate-control-v1/assets --out /tmp/coord-data --frames /tmp/coord-frames
+          diff -qr candidates/photo-coordinate-control-v1/data /tmp/coord-data
+          python3 candidates/photo-hard-edge-train-v1/edge.py sequence --assets candidates/photo-hard-edge-train-v1/assets --out /tmp/edge-data --frames /tmp/edge-frames
+          diff -qr candidates/photo-hard-edge-train-v1/data /tmp/edge-data
+          python3 -u candidates/real-photo-point-authority-v2/hard-edge-gate.py /tmp/coord-frames /tmp/edge-frames
