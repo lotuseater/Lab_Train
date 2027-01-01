@@ -1,0 +1,61 @@
+{
+  "entry_counts": {
+    "('en', 10)": 3122,
+    "('en', 3)": 3090,
+    "('en', 4)": 3009,
+    "('en', 5)": 2973,
+    "('en', 6)": 3092,
+    "('en', 7)": 3097,
+    "('en', 8)": 3038,
+    "('en', 9)": 3155,
+    "('uk', 10)": 754,
+    "('uk', 3)": 754,
+    "('uk', 4)": 783,
+    "('uk', 5)": 743,
+    "('uk', 6)": 776,
+    "('uk', 7)": 790,
+    "('uk', 8)": 766,
+    "('uk', 9)": 778
+  },
+  "family_counts": {
+    "('en', 0)": 4096,
+    "('en', 1)": 4096,
+    "('en', 2)": 4096,
+    "('en', 3)": 4096,
+    "('en', 4)": 4096,
+    "('en', 5)": 4096,
+    "('uk', 0)": 1024,
+    "('uk', 1)": 1024,
+    "('uk', 2)": 1024,
+    "('uk', 3)": 1024,
+    "('uk', 4)": 1024,
+    "('uk', 5)": 1024
+  },
+  "independent_exact": 30720,
+  "native_matching": "not measured; no tokenizer estimate accepted",
+  "prompt_character_min_max_mean": {
+    "en": [
+      769,
+      1742,
+      1222.6959635416667
+    ],
+    "uk": [
+      629,
+      1589,
+      1063.2805989583333
+    ]
+  },
+  "rows": 30720,
+  "schema": "ordinary-control-candidates.audit.v1",
+  "stream_sha256": "77b7e13e78401c74e39cf0d1178a1fdb5c1010a5f606791a42be77898bdeded5",
+  "unique_prompts": 30720,
+  "unique_worlds": 30720,
+  "source_hashes": {
+    "generate.cpp": "00e8d8a6eaf9ab278fb180d7e83788377c18943f81526b5afa00488ee5f683b5",
+    "verify.py": "a8718f76161f601f975ce1d24ece6e88689a8126972262a9dc0495356fe911a7",
+    "candidate_metadata.cpp": "1a2a686ae490d10638367e84a7345b1520f2566cec975444e296e7d5ab3efc26",
+    "select_pairs.py": "4dca5679f3c0ff0ca29b73071ed01056eeaf05ad62a8da866a0c42b12c5294ec"
+  },
+  "compiler": "g++ 14.2.0 -std=c++23 -Wall -Wextra -Werror -O2",
+  "selector_fixture": "pass, 3 negative checks"
+}
