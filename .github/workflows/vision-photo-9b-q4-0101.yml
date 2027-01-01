@@ -37,7 +37,7 @@ jobs:
           info = HfApi().model_info(repo, files_metadata=True)
           model = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower() == "qwen3.5-9b-q4_k_m.gguf"]
           projectors = [x for x in info.siblings if pathlib.PurePosixPath(x.rfilename).name.lower().startswith("mmproj") and x.rfilename.endswith(".gguf")]
-          projector = [x for x in projectors if "f16" in x.rfilename.lower()]
+          projector = [x for x in projectors if pathlib.PurePosixPath(x.rfilename).name.lower() == "mmproj-f16.gguf"]
           if not projector and len(projectors) == 1:
               projector = projectors
           if len(model) != 1 or len(projector) != 1:
@@ -47,7 +47,8 @@ jobs:
               path = hf_hub_download(repo, item.rfilename, revision=info.sha)
               with open(path, "rb") as stream:
                   digest = hashlib.file_digest(stream, "sha256").hexdigest()
-              if not item.lfs or digest != item.lfs.sha256:
+              expected = {"model":"03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8", "projector":"f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"}
+              if not item.lfs or digest != item.lfs.sha256 or digest != expected[key]:
                   raise ValueError("hash mismatch for " + item.rfilename)
               receipt["files"][key] = {"path": path, "filename": item.rfilename, "sha256": digest}
           out = pathlib.Path(os.environ["RUNNER_TEMP"])
