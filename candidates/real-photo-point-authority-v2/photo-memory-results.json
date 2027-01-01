@@ -1,0 +1,6126 @@
+{
+  "run": 53143057231,
+  "source_blob": "15806218d212941448f78d4a9a8dffa475a488aa",
+  "base": [
+    {
+      "variant": "base",
+      "train": 25,
+      "dev": 8,
+      "train_rows": 376,
+      "dev_rows": 128,
+      "memory_bytes": 4608,
+      "dev_targets_bilingual": 40
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "off",
+      "mean_iou": 0.07676791201811284,
+      "small_iou": 0.057960128699917166,
+      "small_f1": 0.035152537058884,
+      "mean_spill": 21760.89285714286,
+      "false_selection": 7,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 797,
+          "iou": 0.09342870116233826,
+          "small": true,
+          "spill": 588,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 797,
+          "iou": 0,
+          "small": true,
+          "spill": 797,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 797
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 33282,
+          "iou": 0.03827894851565361,
+          "small": true,
+          "spill": 32008,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 33282,
+          "iou": 0.03558846190571785,
+          "small": true,
+          "spill": 32090,
+          "f1": 0.04351023504971925
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 32414,
+          "iou": 0.20062966644763947,
+          "small": false,
+          "spill": 24767,
+          "f1": 0.04821216940022978
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 32414,
+          "iou": 0.03668661043047905,
+          "small": true,
+          "spill": 31022,
+          "f1": 0.01938908909387102
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 32414
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 11318,
+          "iou": 0.006143045146018267,
+          "small": true,
+          "spill": 11220,
+          "f1": 0.0639363760719955
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 11318,
+          "iou": 0.2987916171550751,
+          "small": true,
+          "spill": 7881,
+          "f1": 0.2871983161672002
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 95907,
+          "iou": 0.1428154855966568,
+          "small": false,
+          "spill": 82192,
+          "f1": 0.10200226440418168
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 95907,
+          "iou": 0.053383879363536835,
+          "small": true,
+          "spill": 90753,
+          "f1": 0.04988123664958842
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 95907
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 138633,
+          "iou": 0.04377024248242378,
+          "small": true,
+          "spill": 132565,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 138633,
+          "iou": 0.3486453592777252,
+          "small": false,
+          "spill": 90286,
+          "f1": 0.07077326341646838
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 138633
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 14896,
+          "iou": 0.24024832248687744,
+          "small": false,
+          "spill": 10252,
+          "f1": 0.08754984601986136
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 14896,
+          "iou": 0.07069097459316254,
+          "small": true,
+          "spill": 13698,
+          "f1": 0.07643824467649192
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 14896
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 29563,
+          "iou": 0.18245886266231537,
+          "small": true,
+          "spill": 24152,
+          "f1": 0.07958462503732139
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 29563,
+          "iou": 0.18932747840881348,
+          "small": true,
+          "spill": 23865,
+          "f1": 0.1151498907468716
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 29563
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 1169,
+          "iou": 0,
+          "small": true,
+          "spill": 1169,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 1169,
+          "iou": 0.16861388087272644,
+          "small": true,
+          "spill": 0,
+          "f1": 0.003115264743504663
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 1169
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "arm": "off",
+      "params": 6689,
+      "seconds": 1.434,
+      "decoder_ms": 0.649,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.019506,
+        "446924d9efea3ada": 0.019174,
+        "57b05e17d6075bed": 0.029009,
+        "6713ab29a7f1156b": 0.023501,
+        "833212810ef0c76b": 0.060096,
+        "b735c266429214b1": 0.105704,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.032124,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 16,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.028841
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "own",
+      "mean_iou": 0.382436267765505,
+      "small_iou": 0.31978234897057217,
+      "small_f1": 0.0933683631160337,
+      "mean_spill": 8093.071428571428,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 12373,
+          "iou": 0.5242146849632263,
+          "small": false,
+          "spill": 4363,
+          "f1": 0.20628586114789682
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 13461,
+          "iou": 0.33051255345344543,
+          "small": true,
+          "spill": 8657,
+          "f1": 0.13975573197291308
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 12072
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 11242,
+          "iou": 0.5838781595230103,
+          "small": false,
+          "spill": 2579,
+          "f1": 0.3083913365296808
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13006,
+          "iou": 0.40136250853538513,
+          "small": true,
+          "spill": 7468,
+          "f1": 0.07301006759610848
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 14469
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 10050,
+          "iou": 0.12835821509361267,
+          "small": true,
+          "spill": 8760,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 9222,
+          "iou": 0.14161786437034607,
+          "small": true,
+          "spill": 7916,
+          "f1": 0.0029850746672046525
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11049
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 4804,
+          "iou": 0.3432556092739105,
+          "small": true,
+          "spill": 3155,
+          "f1": 0.05607476623735212
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 4727,
+          "iou": 0.6327389478683472,
+          "small": true,
+          "spill": 1569,
+          "f1": 0.47417305314743907
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 4895
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 14277,
+          "iou": 0.08923443406820297,
+          "small": true,
+          "spill": 13003,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 14507,
+          "iou": 0.09678086638450623,
+          "small": true,
+          "spill": 13103,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 11893,
+          "iou": 0.44541648030281067,
+          "small": true,
+          "spill": 5936,
+          "f1": 0.10502283202547505
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 11564,
+          "iou": 0.5249682068824768,
+          "small": false,
+          "spill": 4962,
+          "f1": 0.12668764256976772
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 17639,
+          "iou": 0.627041220664978,
+          "small": false,
+          "spill": 5697,
+          "f1": 0.19427601512957524
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 14211,
+          "iou": 0.45247095823287964,
+          "small": true,
+          "spill": 7628,
+          "f1": 0.07994300142248184
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 14524
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 13386,
+          "iou": 0.3494451344013214,
+          "small": true,
+          "spill": 8694,
+          "f1": 0.09621149411710063
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 12436,
+          "iou": 0.29125121235847473,
+          "small": true,
+          "spill": 8814,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 22673,
+          "iou": 0.6104617714881897,
+          "small": false,
+          "spill": 8832,
+          "f1": 0.20319849060067005
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 18417,
+          "iou": 0.3145463466644287,
+          "small": true,
+          "spill": 12624,
+          "f1": 0.25000000263409855
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 25662
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 32968,
+          "iou": 0.18405726552009583,
+          "small": true,
+          "spill": 26900,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 30312,
+          "iou": 0.5492755174636841,
+          "small": false,
+          "spill": 2411,
+          "f1": 0.08692261523514092
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 31158
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 14458,
+          "iou": 0.5729466080665588,
+          "small": false,
+          "spill": 5885,
+          "f1": 0.17006284575027217
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 14584,
+          "iou": 0.22118742763996124,
+          "small": true,
+          "spill": 11354,
+          "f1": 0.09223875258729927
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10773
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 13839,
+          "iou": 0.39771661162376404,
+          "small": true,
+          "spill": 8335,
+          "f1": 0.05614973264599486
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 14188,
+          "iou": 0.4351279139518738,
+          "small": true,
+          "spill": 7997,
+          "f1": 0.08182504055635814
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 9408
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 12600,
+          "iou": 0.2001587301492691,
+          "small": true,
+          "spill": 10078,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13013,
+          "iou": 0.5172675848007202,
+          "small": true,
+          "spill": 6213,
+          "f1": 0.12183865396450752
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 12915
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13853,
+          "iou": 0.3793392479419708,
+          "small": true,
+          "spill": 8422,
+          "f1": 0.21903798689238824
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 8372,
+          "iou": 0.36358341574668884,
+          "small": true,
+          "spill": 5251,
+          "f1": 0.11246943496998629
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 9002
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "wrong_rgb",
+      "mean_iou": 0.36918268964758943,
+      "small_iou": 0.3251457139849663,
+      "small_f1": 0.08725033888335718,
+      "mean_spill": 8119.892857142857,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 11808,
+          "iou": 0.5637902617454529,
+          "small": false,
+          "spill": 3615,
+          "f1": 0.18570460590681706
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 12443,
+          "iou": 0.34367436170578003,
+          "small": true,
+          "spill": 7757,
+          "f1": 0.13302453246385282
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 9448
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 11830,
+          "iou": 0.5759240984916687,
+          "small": false,
+          "spill": 3027,
+          "f1": 0.2775208219329201
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13860,
+          "iou": 0.4035453498363495,
+          "small": true,
+          "spill": 8055,
+          "f1": 0.033328705356484085
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 11179
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 5379,
+          "iou": 0.22727273404598236,
+          "small": true,
+          "spill": 4144,
+          "f1": 0.2246540240582497
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 3286,
+          "iou": 0.38983049988746643,
+          "small": true,
+          "spill": 1998,
+          "f1": 0.1579415225227525
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 5173
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 12428,
+          "iou": 0.13268426060676575,
+          "small": true,
+          "spill": 10779,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 8312,
+          "iou": 0.4111846089363098,
+          "small": true,
+          "spill": 4893,
+          "f1": 0.19183068977239426
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 11948
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11437,
+          "iou": 0.11139284819364548,
+          "small": true,
+          "spill": 10163,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 10723,
+          "iou": 0.1309335082769394,
+          "small": true,
+          "spill": 9319,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 20629,
+          "iou": 0.35924258828163147,
+          "small": true,
+          "spill": 13211,
+          "f1": 0.041800182496967694
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 16128,
+          "iou": 0.4720982015132904,
+          "small": false,
+          "spill": 8514,
+          "f1": 0.03153298909628253
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 14333,
+          "iou": 0.5554618835449219,
+          "small": false,
+          "spill": 4448,
+          "f1": 0.09117281497909657
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 11127,
+          "iou": 0.5335202813148499,
+          "small": true,
+          "spill": 4848,
+          "f1": 0.08892139669808033
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 12397
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 19372,
+          "iou": 0.24432170391082764,
+          "small": true,
+          "spill": 14639,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 27270,
+          "iou": 0.13281995058059692,
+          "small": true,
+          "spill": 23648,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 28294,
+          "iou": 0.4891849756240845,
+          "small": false,
+          "spill": 14453,
+          "f1": 0.18947367948755975
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 22792,
+          "iou": 0.2541681230068207,
+          "small": true,
+          "spill": 16999,
+          "f1": 0.2329485801568606
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 32662
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 17481,
+          "iou": 0.3471197187900543,
+          "small": true,
+          "spill": 11413,
+          "f1": 0.07534246556188223
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 19243,
+          "iou": 0.37240496277809143,
+          "small": false,
+          "spill": 892,
+          "f1": 0.048668464159312905
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 16863
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 6427,
+          "iou": 0.4801909327507019,
+          "small": false,
+          "spill": 1397,
+          "f1": 0.12624310736603117
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 7277,
+          "iou": 0.3517400920391083,
+          "small": true,
+          "spill": 4538,
+          "f1": 0.18925519568838656
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 3146
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 11697,
+          "iou": 0.47054800391197205,
+          "small": true,
+          "spill": 6193,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 11140,
+          "iou": 0.558915913105011,
+          "small": true,
+          "spill": 4912,
+          "f1": 0.10681057419399995
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 6165
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 8764,
+          "iou": 0.28776815533638,
+          "small": true,
+          "spill": 6242,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 9912,
+          "iou": 0.5930584669113159,
+          "small": true,
+          "spill": 3641,
+          "f1": 0.14603817798245086
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 9156
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 15267,
+          "iou": 0.3512547016143799,
+          "small": true,
+          "spill": 9766,
+          "f1": 0.13844042269331214
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 17171,
+          "iou": 0.1930641233921051,
+          "small": true,
+          "spill": 13853,
+          "f1": 0.0719206469048269
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 15099
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "disk4",
+      "mean_iou": 0.43804339186421465,
+      "small_iou": 0.5016048068091983,
+      "small_f1": 0.21079139835406255,
+      "mean_spill": 431.35714285714283,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2632,
+          "iou": 0.23363380134105682,
+          "small": false,
+          "spill": 66,
+          "f1": 0.034375000512227416
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2582,
+          "iou": 0.41164693236351013,
+          "small": true,
+          "spill": 115,
+          "f1": 0.1761621615496742
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2710
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402,
+          "iou": 0.27753305435180664,
+          "small": false,
+          "spill": 0,
+          "f1": 0.0896985852956723
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3388,
+          "iou": 0.501777172088623,
+          "small": true,
+          "spill": 141,
+          "f1": 0.19092743299687967
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2769,
+          "iou": 0.40742024779319763,
+          "small": true,
+          "spill": 1594,
+          "f1": 0.3724632014868321
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2750,
+          "iou": 0.4574200510978699,
+          "small": true,
+          "spill": 1477,
+          "f1": 0.32190760531163826
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2833
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2416,
+          "iou": 0.5497521758079529,
+          "small": true,
+          "spill": 974,
+          "f1": 0.386740338731018
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2561,
+          "iou": 0.5761327743530273,
+          "small": true,
+          "spill": 374,
+          "f1": 0.4043194524424568
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2387
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2923,
+          "iou": 0.4309580624103546,
+          "small": true,
+          "spill": 1659,
+          "f1": 0.10557723529002308
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2905,
+          "iou": 0.4833046495914459,
+          "small": true,
+          "spill": 1501,
+          "f1": 0.1659959756421559
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3388,
+          "iou": 0.40396836400032043,
+          "small": true,
+          "spill": 273,
+          "f1": 0.07048826463428416
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3143,
+          "iou": 0.41279223561286926,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3240,
+          "iou": 0.24273298680782318,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3271,
+          "iou": 0.47261956334114075,
+          "small": true,
+          "spill": 0,
+          "f1": 0.10143660150585763
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3258
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 3047,
+          "iou": 0.6434305310249329,
+          "small": true,
+          "spill": 1,
+          "f1": 0.18524027260123616
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 2842,
+          "iou": 0.6302648186683655,
+          "small": true,
+          "spill": 343,
+          "f1": 0.2831333820164079
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3122,
+          "iou": 0.2255617380142212,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 2933,
+          "iou": 0.506300687789917,
+          "small": true,
+          "spill": 0,
+          "f1": 0.27748629851187895
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3192
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3234,
+          "iou": 0.5329598188400269,
+          "small": true,
+          "spill": 0,
+          "f1": 0.15740086896489772
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3053,
+          "iou": 0.06309806555509567,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3220
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507,
+          "iou": 0.27616214752197266,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2729,
+          "iou": 0.5008787512779236,
+          "small": true,
+          "spill": 734,
+          "f1": 0.1616581450336876
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2769,
+          "iou": 0.46191906929016113,
+          "small": true,
+          "spill": 155,
+          "f1": 0.09735449857148601
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 3016,
+          "iou": 0.48403146862983704,
+          "small": true,
+          "spill": 0,
+          "f1": 0.09013069224672139
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2414
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.6002160906791687,
+          "small": true,
+          "spill": 1180,
+          "f1": 0.3516068147599803
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.4891930818557739,
+          "small": true,
+          "spill": 7,
+          "f1": 0.07709958601602561
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.4902873635292053,
+          "small": true,
+          "spill": 334,
+          "f1": 0.2449103829168323
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.49921926856040955,
+          "small": true,
+          "spill": 1150,
+          "f1": 0.2045801542053396
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3402
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "disk8",
+      "mean_iou": 0.42038044785814627,
+      "small_iou": 0.347138982798372,
+      "small_f1": 0.06953598979309022,
+      "mean_spill": 6286.785714285715,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10844,
+          "iou": 0.6695565581321716,
+          "small": false,
+          "spill": 2117,
+          "f1": 0.2662788283542435
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10508,
+          "iou": 0.3953844904899597,
+          "small": true,
+          "spill": 5865,
+          "f1": 0.10206976867699719
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10058
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13188,
+          "iou": 0.5740442872047424,
+          "small": false,
+          "spill": 3908,
+          "f1": 0.22619297396324012
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13608,
+          "iou": 0.39651188254356384,
+          "small": true,
+          "spill": 7947,
+          "f1": 0.07013815346098083
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13580
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11467,
+          "iou": 0.11249672621488571,
+          "small": true,
+          "spill": 10177,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11354,
+          "iou": 0.11502554267644882,
+          "small": true,
+          "spill": 10048,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11676
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9806,
+          "iou": 0.16816234588623047,
+          "small": true,
+          "spill": 8157,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 8150,
+          "iou": 0.419877290725708,
+          "small": true,
+          "spill": 4728,
+          "f1": 0.15924426289903998
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9847
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11735,
+          "iou": 0.10856412351131439,
+          "small": true,
+          "spill": 10461,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11765,
+          "iou": 0.11933701485395432,
+          "small": true,
+          "spill": 10361,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 13608,
+          "iou": 0.536989688873291,
+          "small": true,
+          "spill": 6255,
+          "f1": 0.07099064410686966
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 12929,
+          "iou": 0.5889086723327637,
+          "small": false,
+          "spill": 5315,
+          "f1": 0.02417877621658696
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066,
+          "iou": 0.8251796364784241,
+          "small": false,
+          "spill": 1124,
+          "f1": 0.3662269679913911
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 12015,
+          "iou": 0.5721046328544617,
+          "small": true,
+          "spill": 5124,
+          "f1": 0.10823768888801752
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 12106,
+          "iou": 0.3909631669521332,
+          "small": true,
+          "spill": 7373,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 11723,
+          "iou": 0.3089652955532074,
+          "small": true,
+          "spill": 8101,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 11893,
+          "iou": 0.7903158664703369,
+          "small": false,
+          "spill": 533,
+          "f1": 0.3474144038610323
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 9345,
+          "iou": 0.6167895197868347,
+          "small": true,
+          "spill": 3570,
+          "f1": 0.4705882298657637
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 12859
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12946,
+          "iou": 0.46871620416641235,
+          "small": true,
+          "spill": 6878,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12263,
+          "iou": 0.2534463107585907,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12972
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10366,
+          "iou": 0.7792825698852539,
+          "small": false,
+          "spill": 1850,
+          "f1": 0.3205485779545029
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10838,
+          "iou": 0.2996586263179779,
+          "small": true,
+          "spill": 7590,
+          "f1": 0.05151515346420697
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 7967
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 11385,
+          "iou": 0.48344314098358154,
+          "small": true,
+          "spill": 5881,
+          "f1": 0.08356545828641535
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 12130,
+          "iou": 0.5135602951049805,
+          "small": true,
+          "spill": 5900,
+          "f1": 0.03147699820144884
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 8020
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.18571428954601288,
+          "small": true,
+          "spill": 11058,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.46218547224998474,
+          "small": true,
+          "spill": 7096,
+          "f1": 0.10322832408456445
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.3750969469547272,
+          "small": true,
+          "spill": 8288,
+          "f1": 0.12515555946575582
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.2403719425201416,
+          "small": true,
+          "spill": 10325,
+          "f1": 0.08404554425483438
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13202
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "arm": "own",
+      "params": 6689,
+      "seconds": 1.429,
+      "decoder_ms": 0.6671,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.413723,
+        "446924d9efea3ada": 0.533094,
+        "57b05e17d6075bed": 0.49173,
+        "6713ab29a7f1156b": 0.470187,
+        "833212810ef0c76b": 0.445189,
+        "b735c266429214b1": 0.273642,
+        "ccdde26daf772b7f": 0.46516,
+        "efec7a80347f24c7": 0.463743
+      },
+      "macro": 0.444559,
+      "positive_rows": 96,
+      "correct_positive": 28,
+      "false_selection": 32,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.006016
+    },
+    {
+      "seed": 17,
+      "arm": "absent",
+      "params": 6689,
+      "seconds": 1.429,
+      "decoder_ms": 0.5858,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 0,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0
+    },
+    {
+      "seed": 17,
+      "arm": "swap",
+      "params": 6689,
+      "seconds": 1.429,
+      "decoder_ms": 0.6404,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.017781,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0.002846,
+        "6713ab29a7f1156b": 0.00942,
+        "833212810ef0c76b": 0.008359,
+        "b735c266429214b1": 0.016254,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0.003165
+      },
+      "macro": 0.007228,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 32,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.451857
+    },
+    {
+      "seed": 17,
+      "arm": "sham",
+      "params": 6689,
+      "seconds": 1.429,
+      "decoder_ms": 0.5673,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.413723,
+        "446924d9efea3ada": 0.533094,
+        "57b05e17d6075bed": 0.49173,
+        "6713ab29a7f1156b": 0.470187,
+        "833212810ef0c76b": 0.445189,
+        "b735c266429214b1": 0.273642,
+        "ccdde26daf772b7f": 0.46516,
+        "efec7a80347f24c7": 0.463743
+      },
+      "macro": 0.444559,
+      "positive_rows": 96,
+      "correct_positive": 28,
+      "false_selection": 32,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.006016
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "off",
+      "mean_iou": 0.07553501074601497,
+      "small_iou": 0.060621172101015135,
+      "small_f1": 0.033401785719482026,
+      "mean_spill": 24589.64285714286,
+      "false_selection": 6,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 31200,
+          "iou": 0.022778600454330444,
+          "small": false,
+          "spill": 30262,
+          "f1": 0.08517763203913133
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 31200,
+          "iou": 0.023321282118558884,
+          "small": true,
+          "spill": 30355,
+          "f1": 0.05870736912359935
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 31200
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 30514,
+          "iou": 0.03892538323998451,
+          "small": true,
+          "spill": 29323,
+          "f1": 0.03829702458698236
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 30514,
+          "iou": 0.04491586610674858,
+          "small": true,
+          "spill": 29142,
+          "f1": 0.04087623428486051
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 52500,
+          "iou": 0.19860932230949402,
+          "small": false,
+          "spill": 41589,
+          "f1": 0.04420317976001736
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 52500,
+          "iou": 0.06901142746210098,
+          "small": true,
+          "spill": 48664,
+          "f1": 0.02017484883258751
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 52500
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 7393,
+          "iou": 0.13464957475662231,
+          "small": true,
+          "spill": 5954,
+          "f1": 0.03778677553663108
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 7393,
+          "iou": 0.3710480332374573,
+          "small": true,
+          "spill": 4412,
+          "f1": 0.27745665153327015
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 102613,
+          "iou": 0.09944203495979309,
+          "small": false,
+          "spill": 92080,
+          "f1": 0.02540033080895173
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 102613,
+          "iou": 0.02722371183335781,
+          "small": true,
+          "spill": 99740,
+          "f1": 0.017546791432184475
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 102613
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 109939,
+          "iou": 0.05519424378871918,
+          "small": true,
+          "spill": 103871,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 109939,
+          "iou": 0.4298073649406433,
+          "small": false,
+          "spill": 62346,
+          "f1": 0.03423118623059238
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 109939
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 40874,
+          "iou": 0.09129836410284042,
+          "small": false,
+          "spill": 36695,
+          "f1": 0.031946662245890683
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 40874,
+          "iou": 0.022809986025094986,
+          "small": true,
+          "spill": 39890,
+          "f1": 0.06627822144983471
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 40874
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 22672,
+          "iou": 0.22589626908302307,
+          "small": true,
+          "spill": 17480,
+          "f1": 0.105629430242863
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 22672,
+          "iou": 0.26004883646965027,
+          "small": true,
+          "spill": 16707,
+          "f1": 0.03868415308630946
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 22672
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "off",
+      "params": 6689,
+      "seconds": 1.362,
+      "decoder_ms": 0.5661,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.116087,
+        "446924d9efea3ada": 0.346447,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0.018569,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.060138,
+      "positive_rows": 96,
+      "correct_positive": 4,
+      "false_selection": 8,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.041639
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "own",
+      "mean_iou": 0.30049022380262613,
+      "small_iou": 0.23474286124110222,
+      "small_f1": 0.044121263887879736,
+      "mean_spill": 14428.714285714286,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 19449,
+          "iou": 0.4459311366081238,
+          "small": false,
+          "spill": 10084,
+          "f1": 0.16517177443516345
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 18616,
+          "iou": 0.2674773633480072,
+          "small": true,
+          "spill": 13447,
+          "f1": 0.06045550120753267
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 15905
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 16926,
+          "iou": 0.5317273139953613,
+          "small": false,
+          "spill": 6795,
+          "f1": 0.19074644302266705
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 19817,
+          "iou": 0.2853701710700989,
+          "small": true,
+          "spill": 14012,
+          "f1": 0.02700096452896917
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 21707
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 17902,
+          "iou": 0.07205899059772491,
+          "small": true,
+          "spill": 16612,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 16030,
+          "iou": 0.0814722403883934,
+          "small": true,
+          "spill": 14724,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 17105
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 10349,
+          "iou": 0.1593390703201294,
+          "small": true,
+          "spill": 8700,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 6995,
+          "iou": 0.48920658230781555,
+          "small": true,
+          "spill": 3573,
+          "f1": 0.16713880827013838
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9269
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 21639,
+          "iou": 0.058875180780887604,
+          "small": true,
+          "spill": 20365,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 23550,
+          "iou": 0.05961783602833748,
+          "small": true,
+          "spill": 22146,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 11536,
+          "iou": 0.4928402900695801,
+          "small": true,
+          "spill": 5272,
+          "f1": 0.14519023423160077
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 14385,
+          "iou": 0.4605630040168762,
+          "small": false,
+          "spill": 7448,
+          "f1": 0.09651654942415237
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 25786,
+          "iou": 0.46833258867263794,
+          "small": false,
+          "spill": 13304,
+          "f1": 0.027649769497695785
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 22129,
+          "iou": 0.3127570152282715,
+          "small": true,
+          "spill": 15208,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 22097
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 17299,
+          "iou": 0.27359962463378906,
+          "small": true,
+          "spill": 12566,
+          "f1": 0.027548783686084086
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 19383,
+          "iou": 0.18686477839946747,
+          "small": true,
+          "spill": 15761,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 30674,
+          "iou": 0.451229065656662,
+          "small": false,
+          "spill": 16833,
+          "f1": 0.1841432179282955
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 28105,
+          "iou": 0.20611990988254547,
+          "small": true,
+          "spill": 22312,
+          "f1": 0.21163012650581145
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 38955
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 58688,
+          "iou": 0.10339421778917313,
+          "small": true,
+          "spill": 52620,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 49777,
+          "iou": 0.6777534484863281,
+          "small": false,
+          "spill": 10123,
+          "f1": 0.04781464330464377
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 52097
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 19578,
+          "iou": 0.44858962297439575,
+          "small": false,
+          "spill": 10704,
+          "f1": 0.0991884611479877
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 19917,
+          "iou": 0.16201846301555634,
+          "small": true,
+          "spill": 16687,
+          "f1": 0.08435792299476971
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 16763
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 16223,
+          "iou": 0.3392713963985443,
+          "small": true,
+          "spill": 10719,
+          "f1": 0.055908512377234154
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 18206,
+          "iou": 0.3422498106956482,
+          "small": true,
+          "spill": 11975,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 12242
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 19222,
+          "iou": 0.13120383024215698,
+          "small": true,
+          "spill": 16700,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 22470,
+          "iou": 0.30854472517967224,
+          "small": true,
+          "spill": 15537,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 19040
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 16772,
+          "iou": 0.31700655817985535,
+          "small": true,
+          "spill": 11316,
+          "f1": 0.10012467624519672
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 11767,
+          "iou": 0.28031203150749207,
+          "small": true,
+          "spill": 8461,
+          "f1": 0.04719101159813736
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 12859
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "wrong_rgb",
+      "mean_iou": 0.2858655710837671,
+      "small_iou": 0.2242934395159994,
+      "small_f1": 0.028550997455161965,
+      "mean_spill": 14214.75,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 17607,
+          "iou": 0.5608208179473877,
+          "small": false,
+          "spill": 7358,
+          "f1": 0.24110078656711148
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 18548,
+          "iou": 0.27119436860084534,
+          "small": true,
+          "spill": 13337,
+          "f1": 0.060679183866997576
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 14382
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 17150,
+          "iou": 0.5250738859176636,
+          "small": false,
+          "spill": 7025,
+          "f1": 0.1763940868080869
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 21294,
+          "iou": 0.27135494351387024,
+          "small": true,
+          "spill": 15398,
+          "f1": 0.026565465124421338
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 19019
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 9474,
+          "iou": 0.13616213202476501,
+          "small": true,
+          "spill": 8184,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 9282,
+          "iou": 0.14070244133472443,
+          "small": true,
+          "spill": 7976,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 9998
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 20027,
+          "iou": 0.0823388397693634,
+          "small": true,
+          "spill": 18378,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9876,
+          "iou": 0.3464965522289276,
+          "small": true,
+          "spill": 6454,
+          "f1": 0.1507024234104286
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 17280
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 13838,
+          "iou": 0.09206532686948776,
+          "small": true,
+          "spill": 12564,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11349,
+          "iou": 0.12371134012937546,
+          "small": true,
+          "spill": 9945,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 29820,
+          "iou": 0.24942991137504578,
+          "small": true,
+          "spill": 22382,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 21945,
+          "iou": 0.34695830941200256,
+          "small": false,
+          "spill": 14331,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 24593,
+          "iou": 0.5069706439971924,
+          "small": false,
+          "spill": 11829,
+          "f1": 0.06323293764539453
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 17020,
+          "iou": 0.4021904766559601,
+          "small": true,
+          "spill": 10153,
+          "f1": 0.03992693192991391
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 22109
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 27481,
+          "iou": 0.17222808301448822,
+          "small": true,
+          "spill": 22748,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 36636,
+          "iou": 0.09886450320482254,
+          "small": true,
+          "spill": 33014,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 41069,
+          "iou": 0.3370181918144226,
+          "small": false,
+          "spill": 27228,
+          "f1": 0.170750991699221
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 38206,
+          "iou": 0.151625394821167,
+          "small": true,
+          "spill": 32413,
+          "f1": 0.19039450702858832
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 49931
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 27987,
+          "iou": 0.21681495010852814,
+          "small": true,
+          "spill": 21919,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 33488,
+          "iou": 0.5897669792175293,
+          "small": false,
+          "spill": 3115,
+          "f1": 0.06828068410019805
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 24042
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 13406,
+          "iou": 0.42746493220329285,
+          "small": false,
+          "spill": 6673,
+          "f1": 0.048179549777002624
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10335,
+          "iou": 0.2603451609611511,
+          "small": true,
+          "spill": 7529,
+          "f1": 0.046427650949609024
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 6111
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 17414,
+          "iou": 0.31606754660606384,
+          "small": true,
+          "spill": 11910,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 16230,
+          "iou": 0.3839186728000641,
+          "small": true,
+          "spill": 9999,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 10463
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 12222,
+          "iou": 0.2063492089509964,
+          "small": true,
+          "spill": 9700,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 17892,
+          "iou": 0.3874916136264801,
+          "small": true,
+          "spill": 10959,
+          "f1": 0.020217728442507642
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 14651
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 22050,
+          "iou": 0.2520161271095276,
+          "small": true,
+          "spill": 16425,
+          "f1": 0.06465705580593488
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 22400,
+          "iou": 0.14879463613033295,
+          "small": true,
+          "spill": 19067,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 20461
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "disk4",
+      "mean_iou": 0.43804339186421465,
+      "small_iou": 0.5016048068091983,
+      "small_f1": 0.21079139835406255,
+      "mean_spill": 431.35714285714283,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2632,
+          "iou": 0.23363380134105682,
+          "small": false,
+          "spill": 66,
+          "f1": 0.034375000512227416
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2582,
+          "iou": 0.41164693236351013,
+          "small": true,
+          "spill": 115,
+          "f1": 0.1761621615496742
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2710
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402,
+          "iou": 0.27753305435180664,
+          "small": false,
+          "spill": 0,
+          "f1": 0.0896985852956723
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3388,
+          "iou": 0.501777172088623,
+          "small": true,
+          "spill": 141,
+          "f1": 0.19092743299687967
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2769,
+          "iou": 0.40742024779319763,
+          "small": true,
+          "spill": 1594,
+          "f1": 0.3724632014868321
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2750,
+          "iou": 0.4574200510978699,
+          "small": true,
+          "spill": 1477,
+          "f1": 0.32190760531163826
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2833
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2416,
+          "iou": 0.5497521758079529,
+          "small": true,
+          "spill": 974,
+          "f1": 0.386740338731018
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2561,
+          "iou": 0.5761327743530273,
+          "small": true,
+          "spill": 374,
+          "f1": 0.4043194524424568
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2387
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2923,
+          "iou": 0.4309580624103546,
+          "small": true,
+          "spill": 1659,
+          "f1": 0.10557723529002308
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2905,
+          "iou": 0.4833046495914459,
+          "small": true,
+          "spill": 1501,
+          "f1": 0.1659959756421559
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3388,
+          "iou": 0.40396836400032043,
+          "small": true,
+          "spill": 273,
+          "f1": 0.07048826463428416
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3143,
+          "iou": 0.41279223561286926,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3240,
+          "iou": 0.24273298680782318,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3271,
+          "iou": 0.47261956334114075,
+          "small": true,
+          "spill": 0,
+          "f1": 0.10143660150585763
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3258
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 3047,
+          "iou": 0.6434305310249329,
+          "small": true,
+          "spill": 1,
+          "f1": 0.18524027260123616
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 2842,
+          "iou": 0.6302648186683655,
+          "small": true,
+          "spill": 343,
+          "f1": 0.2831333820164079
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3122,
+          "iou": 0.2255617380142212,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 2933,
+          "iou": 0.506300687789917,
+          "small": true,
+          "spill": 0,
+          "f1": 0.27748629851187895
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3192
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3234,
+          "iou": 0.5329598188400269,
+          "small": true,
+          "spill": 0,
+          "f1": 0.15740086896489772
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3053,
+          "iou": 0.06309806555509567,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3220
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507,
+          "iou": 0.27616214752197266,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2729,
+          "iou": 0.5008787512779236,
+          "small": true,
+          "spill": 734,
+          "f1": 0.1616581450336876
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2769,
+          "iou": 0.46191906929016113,
+          "small": true,
+          "spill": 155,
+          "f1": 0.09735449857148601
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 3016,
+          "iou": 0.48403146862983704,
+          "small": true,
+          "spill": 0,
+          "f1": 0.09013069224672139
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2414
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.6002160906791687,
+          "small": true,
+          "spill": 1180,
+          "f1": 0.3516068147599803
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.4891930818557739,
+          "small": true,
+          "spill": 7,
+          "f1": 0.07709958601602561
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.4902873635292053,
+          "small": true,
+          "spill": 334,
+          "f1": 0.2449103829168323
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.49921926856040955,
+          "small": true,
+          "spill": 1150,
+          "f1": 0.2045801542053396
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3402
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "disk8",
+      "mean_iou": 0.42038044785814627,
+      "small_iou": 0.347138982798372,
+      "small_f1": 0.06953598979309022,
+      "mean_spill": 6286.785714285715,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10844,
+          "iou": 0.6695565581321716,
+          "small": false,
+          "spill": 2117,
+          "f1": 0.2662788283542435
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10508,
+          "iou": 0.3953844904899597,
+          "small": true,
+          "spill": 5865,
+          "f1": 0.10206976867699719
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10058
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13188,
+          "iou": 0.5740442872047424,
+          "small": false,
+          "spill": 3908,
+          "f1": 0.22619297396324012
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13608,
+          "iou": 0.39651188254356384,
+          "small": true,
+          "spill": 7947,
+          "f1": 0.07013815346098083
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13580
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11467,
+          "iou": 0.11249672621488571,
+          "small": true,
+          "spill": 10177,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11354,
+          "iou": 0.11502554267644882,
+          "small": true,
+          "spill": 10048,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11676
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9806,
+          "iou": 0.16816234588623047,
+          "small": true,
+          "spill": 8157,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 8150,
+          "iou": 0.419877290725708,
+          "small": true,
+          "spill": 4728,
+          "f1": 0.15924426289903998
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9847
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11735,
+          "iou": 0.10856412351131439,
+          "small": true,
+          "spill": 10461,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11765,
+          "iou": 0.11933701485395432,
+          "small": true,
+          "spill": 10361,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 13608,
+          "iou": 0.536989688873291,
+          "small": true,
+          "spill": 6255,
+          "f1": 0.07099064410686966
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 12929,
+          "iou": 0.5889086723327637,
+          "small": false,
+          "spill": 5315,
+          "f1": 0.02417877621658696
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066,
+          "iou": 0.8251796364784241,
+          "small": false,
+          "spill": 1124,
+          "f1": 0.3662269679913911
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 12015,
+          "iou": 0.5721046328544617,
+          "small": true,
+          "spill": 5124,
+          "f1": 0.10823768888801752
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 12106,
+          "iou": 0.3909631669521332,
+          "small": true,
+          "spill": 7373,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 11723,
+          "iou": 0.3089652955532074,
+          "small": true,
+          "spill": 8101,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 11893,
+          "iou": 0.7903158664703369,
+          "small": false,
+          "spill": 533,
+          "f1": 0.3474144038610323
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 9345,
+          "iou": 0.6167895197868347,
+          "small": true,
+          "spill": 3570,
+          "f1": 0.4705882298657637
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 12859
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12946,
+          "iou": 0.46871620416641235,
+          "small": true,
+          "spill": 6878,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12263,
+          "iou": 0.2534463107585907,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12972
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10366,
+          "iou": 0.7792825698852539,
+          "small": false,
+          "spill": 1850,
+          "f1": 0.3205485779545029
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10838,
+          "iou": 0.2996586263179779,
+          "small": true,
+          "spill": 7590,
+          "f1": 0.05151515346420697
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 7967
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 11385,
+          "iou": 0.48344314098358154,
+          "small": true,
+          "spill": 5881,
+          "f1": 0.08356545828641535
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 12130,
+          "iou": 0.5135602951049805,
+          "small": true,
+          "spill": 5900,
+          "f1": 0.03147699820144884
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 8020
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.18571428954601288,
+          "small": true,
+          "spill": 11058,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.46218547224998474,
+          "small": true,
+          "spill": 7096,
+          "f1": 0.10322832408456445
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.3750969469547272,
+          "small": true,
+          "spill": 8288,
+          "f1": 0.12515555946575582
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.2403719425201416,
+          "small": true,
+          "spill": 10325,
+          "f1": 0.08404554425483438
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13202
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "own",
+      "params": 6689,
+      "seconds": 1.356,
+      "decoder_ms": 0.5498,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.427109,
+        "446924d9efea3ada": 0.619396,
+        "57b05e17d6075bed": 0.56663,
+        "6713ab29a7f1156b": 0.509836,
+        "833212810ef0c76b": 0.409065,
+        "b735c266429214b1": 0.279513,
+        "ccdde26daf772b7f": 0.485466,
+        "efec7a80347f24c7": 0.362504
+      },
+      "macro": 0.45744,
+      "positive_rows": 96,
+      "correct_positive": 28,
+      "false_selection": 32,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 4,
+      "mean_donor_iou": 0.016116
+    },
+    {
+      "seed": 29,
+      "arm": "absent",
+      "params": 6689,
+      "seconds": 1.356,
+      "decoder_ms": 0.575,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 0,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0
+    },
+    {
+      "seed": 29,
+      "arm": "swap",
+      "params": 6689,
+      "seconds": 1.356,
+      "decoder_ms": 0.5653,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.033598,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0.011061,
+        "6713ab29a7f1156b": 0.010353,
+        "833212810ef0c76b": 0.020492,
+        "b735c266429214b1": 0.034732,
+        "ccdde26daf772b7f": 0.002193,
+        "efec7a80347f24c7": 0.023611
+      },
+      "macro": 0.017005,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 32,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.456932
+    },
+    {
+      "seed": 29,
+      "arm": "sham",
+      "params": 6689,
+      "seconds": 1.356,
+      "decoder_ms": 0.5541,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.427109,
+        "446924d9efea3ada": 0.619396,
+        "57b05e17d6075bed": 0.56663,
+        "6713ab29a7f1156b": 0.509836,
+        "833212810ef0c76b": 0.409065,
+        "b735c266429214b1": 0.279513,
+        "ccdde26daf772b7f": 0.485466,
+        "efec7a80347f24c7": 0.362504
+      },
+      "macro": 0.45744,
+      "positive_rows": 96,
+      "correct_positive": 28,
+      "false_selection": 32,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 4,
+      "mean_donor_iou": 0.016116
+    }
+  ],
+  "aux": [
+    {
+      "variant": "aux",
+      "train": 25,
+      "dev": 8,
+      "train_rows": 376,
+      "dev_rows": 128,
+      "memory_bytes": 4608,
+      "dev_targets_bilingual": 40
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "off",
+      "mean_iou": 0,
+      "small_iou": 0,
+      "small_f1": 0,
+      "mean_spill": 0,
+      "false_selection": 0,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "arm": "off",
+      "params": 7386,
+      "seconds": 1.854,
+      "decoder_ms": 0.6553,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 0,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "own",
+      "mean_iou": 0.41064986639789175,
+      "small_iou": 0.4302792158864793,
+      "small_f1": 0.21651609065625527,
+      "mean_spill": 1769.2142857142858,
+      "false_selection": 2,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 5327,
+          "iou": 0.26718151569366455,
+          "small": false,
+          "spill": 1902,
+          "f1": 0.146013698404503
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 5954,
+          "iou": 0.4229705333709717,
+          "small": true,
+          "spill": 2437,
+          "f1": 0.1689189195017076
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 4424,
+          "iou": 0.5371640920639038,
+          "small": true,
+          "spill": 666,
+          "f1": 0.13969482010082954
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 3279,
+          "iou": 0.3634735941886902,
+          "small": true,
+          "spill": 2061,
+          "f1": 0.2565367590094682
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 3285,
+          "iou": 0.3766116797924042,
+          "small": true,
+          "spill": 2029,
+          "f1": 0.26000000224635006
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 1424,
+          "iou": 0.6105870008468628,
+          "small": true,
+          "spill": 259,
+          "f1": 0.4088921277747718
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2252,
+          "iou": 0.5385032296180725,
+          "small": true,
+          "spill": 266,
+          "f1": 0.4373547577116799
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 5042,
+          "iou": 0.2501979470252991,
+          "small": true,
+          "spill": 3778,
+          "f1": 0.06834628686790688
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 6616,
+          "iou": 0.21221281588077545,
+          "small": true,
+          "spill": 5212,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 5558,
+          "iou": 0.6726348996162415,
+          "small": false,
+          "spill": 261,
+          "f1": 0.2610290113158668
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 11365,
+          "iou": 0.6900088787078857,
+          "small": false,
+          "spill": 1275,
+          "f1": 0.19711563234164423
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 8129,
+          "iou": 0.5767417550086975,
+          "small": true,
+          "spill": 2624,
+          "f1": 0.151951262266338
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 7966,
+          "iou": 0.5704922080039978,
+          "small": true,
+          "spill": 3353,
+          "f1": 0.36871462607116456
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 6005,
+          "iou": 0.6020968556404114,
+          "small": true,
+          "spill": 2387,
+          "f1": 0.3041782736018683
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 15743,
+          "iou": 0.8325074315071106,
+          "small": false,
+          "spill": 2303,
+          "f1": 0.43580239933556175
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 15757,
+          "iou": 0.36764612793922424,
+          "small": true,
+          "spill": 9964,
+          "f1": 0.26365796089644505
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 7640,
+          "iou": 0.614345371723175,
+          "small": true,
+          "spill": 2638,
+          "f1": 0.16283130000151858
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 6924,
+          "iou": 0.6484962701797485,
+          "small": true,
+          "spill": 1749,
+          "f1": 0.20178204132730526
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 7054
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 4249,
+          "iou": 0.5039982199668884,
+          "small": true,
+          "spill": 1980,
+          "f1": 0.3167257536871379
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 5747,
+          "iou": 0.6759185791015625,
+          "small": true,
+          "spill": 633,
+          "f1": 0.315749915560703
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 5530,
+          "iou": 0.5810960531234741,
+          "small": true,
+          "spill": 1331,
+          "f1": 0.3242160163201901
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 2625,
+          "iou": 0.5833112001419067,
+          "small": true,
+          "spill": 430,
+          "f1": 0.39728708083597597
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3906
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "wrong_rgb",
+      "mean_iou": 0.22420868490423476,
+      "small_iou": 0.24469867703460513,
+      "small_f1": 0.09411379435402974,
+      "mean_spill": 2303.5714285714284,
+      "false_selection": 6,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3472
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 4335,
+          "iou": 0.5323982834815979,
+          "small": true,
+          "spill": 1640,
+          "f1": 0.4717346024726445
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 3344
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 4107,
+          "iou": 0.3070196807384491,
+          "small": true,
+          "spill": 2843,
+          "f1": 0.0672734463062117
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 4736,
+          "iou": 0.29645270109176636,
+          "small": true,
+          "spill": 3332,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 11571,
+          "iou": 0.6197171211242676,
+          "small": true,
+          "spill": 4298,
+          "f1": 0.1663305332048306
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 9534,
+          "iou": 0.5794418454170227,
+          "small": false,
+          "spill": 3243,
+          "f1": 0.05414207289647558
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 4611,
+          "iou": 0.34453845024108887,
+          "small": false,
+          "spill": 9,
+          "f1": 0.04378058116911401
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 5710,
+          "iou": 0.5620825886726379,
+          "small": true,
+          "spill": 1165,
+          "f1": 0.16329986313224626
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 4489
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 17204,
+          "iou": 0.2751104533672333,
+          "small": true,
+          "spill": 12471,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 25714,
+          "iou": 0.14085711538791656,
+          "small": true,
+          "spill": 22092,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 9983,
+          "iou": 0.44864621758461,
+          "small": true,
+          "spill": 5012,
+          "f1": 0.26650158310246147
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 10412,
+          "iou": 0.21519066393375397,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 4711
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 3100,
+          "iou": 0.4785747528076172,
+          "small": true,
+          "spill": 1045,
+          "f1": 0.15562881395114
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 3244
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 2681,
+          "iou": 0.6356491446495056,
+          "small": true,
+          "spill": 659,
+          "f1": 0.3590127041502194
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 4970
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 7707,
+          "iou": 0.44394904375076294,
+          "small": true,
+          "spill": 3525,
+          "f1": 0.11869504859326617
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 5754,
+          "iou": 0.398215115070343,
+          "small": true,
+          "spill": 3166,
+          "f1": 0.20791308652160437
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "disk4",
+      "mean_iou": 0.43804339186421465,
+      "small_iou": 0.5016048068091983,
+      "small_f1": 0.21079139835406255,
+      "mean_spill": 431.35714285714283,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2632,
+          "iou": 0.23363380134105682,
+          "small": false,
+          "spill": 66,
+          "f1": 0.034375000512227416
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2582,
+          "iou": 0.41164693236351013,
+          "small": true,
+          "spill": 115,
+          "f1": 0.1761621615496742
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2710
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402,
+          "iou": 0.27753305435180664,
+          "small": false,
+          "spill": 0,
+          "f1": 0.0896985852956723
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3388,
+          "iou": 0.501777172088623,
+          "small": true,
+          "spill": 141,
+          "f1": 0.19092743299687967
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2769,
+          "iou": 0.40742024779319763,
+          "small": true,
+          "spill": 1594,
+          "f1": 0.3724632014868321
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2750,
+          "iou": 0.4574200510978699,
+          "small": true,
+          "spill": 1477,
+          "f1": 0.32190760531163826
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2833
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2416,
+          "iou": 0.5497521758079529,
+          "small": true,
+          "spill": 974,
+          "f1": 0.386740338731018
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2561,
+          "iou": 0.5761327743530273,
+          "small": true,
+          "spill": 374,
+          "f1": 0.4043194524424568
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2387
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2923,
+          "iou": 0.4309580624103546,
+          "small": true,
+          "spill": 1659,
+          "f1": 0.10557723529002308
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2905,
+          "iou": 0.4833046495914459,
+          "small": true,
+          "spill": 1501,
+          "f1": 0.1659959756421559
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3388,
+          "iou": 0.40396836400032043,
+          "small": true,
+          "spill": 273,
+          "f1": 0.07048826463428416
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3143,
+          "iou": 0.41279223561286926,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3240,
+          "iou": 0.24273298680782318,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3271,
+          "iou": 0.47261956334114075,
+          "small": true,
+          "spill": 0,
+          "f1": 0.10143660150585763
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3258
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 3047,
+          "iou": 0.6434305310249329,
+          "small": true,
+          "spill": 1,
+          "f1": 0.18524027260123616
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 2842,
+          "iou": 0.6302648186683655,
+          "small": true,
+          "spill": 343,
+          "f1": 0.2831333820164079
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3122,
+          "iou": 0.2255617380142212,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 2933,
+          "iou": 0.506300687789917,
+          "small": true,
+          "spill": 0,
+          "f1": 0.27748629851187895
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3192
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3234,
+          "iou": 0.5329598188400269,
+          "small": true,
+          "spill": 0,
+          "f1": 0.15740086896489772
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3053,
+          "iou": 0.06309806555509567,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3220
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507,
+          "iou": 0.27616214752197266,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2729,
+          "iou": 0.5008787512779236,
+          "small": true,
+          "spill": 734,
+          "f1": 0.1616581450336876
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2769,
+          "iou": 0.46191906929016113,
+          "small": true,
+          "spill": 155,
+          "f1": 0.09735449857148601
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 3016,
+          "iou": 0.48403146862983704,
+          "small": true,
+          "spill": 0,
+          "f1": 0.09013069224672139
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2414
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.6002160906791687,
+          "small": true,
+          "spill": 1180,
+          "f1": 0.3516068147599803
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.4891930818557739,
+          "small": true,
+          "spill": 7,
+          "f1": 0.07709958601602561
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.4902873635292053,
+          "small": true,
+          "spill": 334,
+          "f1": 0.2449103829168323
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.49921926856040955,
+          "small": true,
+          "spill": 1150,
+          "f1": 0.2045801542053396
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3402
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 17,
+      "arm": "disk8",
+      "mean_iou": 0.42038044785814627,
+      "small_iou": 0.347138982798372,
+      "small_f1": 0.06953598979309022,
+      "mean_spill": 6286.785714285715,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10844,
+          "iou": 0.6695565581321716,
+          "small": false,
+          "spill": 2117,
+          "f1": 0.2662788283542435
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10508,
+          "iou": 0.3953844904899597,
+          "small": true,
+          "spill": 5865,
+          "f1": 0.10206976867699719
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10058
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13188,
+          "iou": 0.5740442872047424,
+          "small": false,
+          "spill": 3908,
+          "f1": 0.22619297396324012
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13608,
+          "iou": 0.39651188254356384,
+          "small": true,
+          "spill": 7947,
+          "f1": 0.07013815346098083
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13580
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11467,
+          "iou": 0.11249672621488571,
+          "small": true,
+          "spill": 10177,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11354,
+          "iou": 0.11502554267644882,
+          "small": true,
+          "spill": 10048,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11676
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9806,
+          "iou": 0.16816234588623047,
+          "small": true,
+          "spill": 8157,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 8150,
+          "iou": 0.419877290725708,
+          "small": true,
+          "spill": 4728,
+          "f1": 0.15924426289903998
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9847
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11735,
+          "iou": 0.10856412351131439,
+          "small": true,
+          "spill": 10461,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11765,
+          "iou": 0.11933701485395432,
+          "small": true,
+          "spill": 10361,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 13608,
+          "iou": 0.536989688873291,
+          "small": true,
+          "spill": 6255,
+          "f1": 0.07099064410686966
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 12929,
+          "iou": 0.5889086723327637,
+          "small": false,
+          "spill": 5315,
+          "f1": 0.02417877621658696
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066,
+          "iou": 0.8251796364784241,
+          "small": false,
+          "spill": 1124,
+          "f1": 0.3662269679913911
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 12015,
+          "iou": 0.5721046328544617,
+          "small": true,
+          "spill": 5124,
+          "f1": 0.10823768888801752
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 12106,
+          "iou": 0.3909631669521332,
+          "small": true,
+          "spill": 7373,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 11723,
+          "iou": 0.3089652955532074,
+          "small": true,
+          "spill": 8101,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 11893,
+          "iou": 0.7903158664703369,
+          "small": false,
+          "spill": 533,
+          "f1": 0.3474144038610323
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 9345,
+          "iou": 0.6167895197868347,
+          "small": true,
+          "spill": 3570,
+          "f1": 0.4705882298657637
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 12859
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12946,
+          "iou": 0.46871620416641235,
+          "small": true,
+          "spill": 6878,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12263,
+          "iou": 0.2534463107585907,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12972
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10366,
+          "iou": 0.7792825698852539,
+          "small": false,
+          "spill": 1850,
+          "f1": 0.3205485779545029
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10838,
+          "iou": 0.2996586263179779,
+          "small": true,
+          "spill": 7590,
+          "f1": 0.05151515346420697
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 7967
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 11385,
+          "iou": 0.48344314098358154,
+          "small": true,
+          "spill": 5881,
+          "f1": 0.08356545828641535
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 12130,
+          "iou": 0.5135602951049805,
+          "small": true,
+          "spill": 5900,
+          "f1": 0.03147699820144884
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 8020
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.18571428954601288,
+          "small": true,
+          "spill": 11058,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.46218547224998474,
+          "small": true,
+          "spill": 7096,
+          "f1": 0.10322832408456445
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.3750969469547272,
+          "small": true,
+          "spill": 8288,
+          "f1": 0.12515555946575582
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.2403719425201416,
+          "small": true,
+          "spill": 10325,
+          "f1": 0.08404554425483438
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13202
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "arm": "own",
+      "params": 7386,
+      "seconds": 1.68,
+      "decoder_ms": 0.587,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.263415,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0.159836,
+        "833212810ef0c76b": 0.409124,
+        "b735c266429214b1": 0.350195,
+        "ccdde26daf772b7f": 0.370714,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.19416,
+      "positive_rows": 96,
+      "correct_positive": 8,
+      "false_selection": 8,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.00023
+    },
+    {
+      "seed": 17,
+      "arm": "absent",
+      "params": 7386,
+      "seconds": 1.68,
+      "decoder_ms": 0.5858,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 0,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0
+    },
+    {
+      "seed": 17,
+      "arm": "swap",
+      "params": 7386,
+      "seconds": 1.68,
+      "decoder_ms": 0.6238,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0.002757,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.000345,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 16,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.194427
+    },
+    {
+      "seed": 17,
+      "arm": "sham",
+      "params": 7386,
+      "seconds": 1.68,
+      "decoder_ms": 0.5927,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.263415,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0.159836,
+        "833212810ef0c76b": 0.409124,
+        "b735c266429214b1": 0.350195,
+        "ccdde26daf772b7f": 0.370714,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.19416,
+      "positive_rows": 96,
+      "correct_positive": 8,
+      "false_selection": 8,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.00023
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "off",
+      "mean_iou": 0.02309290163352021,
+      "small_iou": 0.003986945508846215,
+      "small_f1": 0.0012212289512750327,
+      "mean_spill": 7169.535714285715,
+      "false_selection": 3,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 3091,
+          "iou": 0,
+          "small": true,
+          "spill": 3091,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 3091,
+          "iou": 0,
+          "small": true,
+          "spill": 3091,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 40201,
+          "iou": 0.15080919861793518,
+          "small": false,
+          "spill": 33119,
+          "f1": 0.049188391055414886
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 40201,
+          "iou": 0.008795210160315037,
+          "small": true,
+          "spill": 39800,
+          "f1": 0.025645807976775688
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 40201
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 79174,
+          "iou": 0.07493064552545547,
+          "small": true,
+          "spill": 73232,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 79174,
+          "iou": 0.41206619143486023,
+          "small": false,
+          "spill": 41950,
+          "f1": 0.10465866672617323
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 79174
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 3232,
+          "iou": 0,
+          "small": false,
+          "spill": 3232,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 3232,
+          "iou": 0,
+          "small": true,
+          "spill": 3232,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 3232
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 0
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "off",
+      "params": 7386,
+      "seconds": 1.666,
+      "decoder_ms": 0.5982,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 0,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "own",
+      "mean_iou": 0.4242995264274733,
+      "small_iou": 0.43161929079464506,
+      "small_f1": 0.2119322059667463,
+      "mean_spill": 2186.8214285714284,
+      "false_selection": 2,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 5102,
+          "iou": 0.28223806619644165,
+          "small": false,
+          "spill": 1576,
+          "f1": 0.13670857361955022
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 5222,
+          "iou": 0.546822726726532,
+          "small": true,
+          "spill": 1298,
+          "f1": 0.28129192541440196
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 4900,
+          "iou": 0.3810366988182068,
+          "small": false,
+          "spill": 166,
+          "f1": 0.05476451179522817
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 4494,
+          "iou": 0.5540559887886047,
+          "small": true,
+          "spill": 635,
+          "f1": 0.23126869703091268
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 3212,
+          "iou": 0.3780226409435272,
+          "small": true,
+          "spill": 1977,
+          "f1": 0.31547121100372755
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 3240,
+          "iou": 0.3880915939807892,
+          "small": true,
+          "spill": 1969,
+          "f1": 0.2921367312905078
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 1818,
+          "iou": 0.6462488174438477,
+          "small": true,
+          "spill": 457,
+          "f1": 0.45751283928214825
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2202,
+          "iou": 0.4726368188858032,
+          "small": true,
+          "spill": 397,
+          "f1": 0.2605700254352729
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 6994,
+          "iou": 0.18215613067150116,
+          "small": true,
+          "spill": 5720,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 8911,
+          "iou": 0.15755806863307953,
+          "small": true,
+          "spill": 7507,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 5369,
+          "iou": 0.670054018497467,
+          "small": false,
+          "spill": 160,
+          "f1": 0.4211573443356027
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13204,
+          "iou": 0.7505274415016174,
+          "small": false,
+          "spill": 1820,
+          "f1": 0.3041825047855896
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 8668,
+          "iou": 0.6406019926071167,
+          "small": true,
+          "spill": 2581,
+          "f1": 0.31698727102978846
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 8511,
+          "iou": 0.5291537046432495,
+          "small": true,
+          "spill": 3928,
+          "f1": 0.21765594893927195
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 7481,
+          "iou": 0.4841598570346832,
+          "small": true,
+          "spill": 3859,
+          "f1": 0.13464696395876297
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 18753,
+          "iou": 0.7325254082679749,
+          "small": false,
+          "spill": 4972,
+          "f1": 0.27001006785264314
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 18242,
+          "iou": 0.31756386160850525,
+          "small": true,
+          "spill": 12449,
+          "f1": 0.25783972323890947
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 7453,
+          "iou": 0.672950267791748,
+          "small": true,
+          "spill": 2241,
+          "f1": 0.23641117079872817
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 7124,
+          "iou": 0.7049661874771118,
+          "small": true,
+          "spill": 1602,
+          "f1": 0.29316420131840726
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 7048
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 4459,
+          "iou": 0.5103850960731506,
+          "small": true,
+          "spill": 2100,
+          "f1": 0.2330648541530077
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 6580,
+          "iou": 0.6251353025436401,
+          "small": true,
+          "spill": 1382,
+          "f1": 0.20074696882157203
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 5551,
+          "iou": 0.6844738721847534,
+          "small": true,
+          "spill": 900,
+          "f1": 0.44875512134031514
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 4305,
+          "iou": 0.5690221786499023,
+          "small": true,
+          "spill": 1535,
+          "f1": 0.2730526722459383
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3136
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "wrong_rgb",
+      "mean_iou": 0.25458341943366186,
+      "small_iou": 0.2612265610978717,
+      "small_f1": 0.10011803346158851,
+      "mean_spill": 3093.75,
+      "false_selection": 7,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3465
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 3405,
+          "iou": 0.4674796760082245,
+          "small": true,
+          "spill": 1795,
+          "f1": 0.25812282170094036
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 4333,
+          "iou": 0.5359477400779724,
+          "small": true,
+          "spill": 1627,
+          "f1": 0.4707035191265719
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 4268
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 3110,
+          "iou": 0.39617833495140076,
+          "small": true,
+          "spill": 1866,
+          "f1": 0.2519842315790887
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 3484,
+          "iou": 0.4029850661754608,
+          "small": true,
+          "spill": 2080,
+          "f1": 0.05896805866958416
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 15225,
+          "iou": 0.48853859305381775,
+          "small": true,
+          "spill": 7787,
+          "f1": 0.026675134275578757
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 12166,
+          "iou": 0.5001896023750305,
+          "small": false,
+          "spill": 5571,
+          "f1": 0.057213930568750786
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 5602,
+          "iou": 0.4012126624584198,
+          "small": false,
+          "spill": 176,
+          "f1": 0.10374010392286483
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 4476,
+          "iou": 0.5552674531936646,
+          "small": true,
+          "spill": 407,
+          "f1": 0.17694338228424814
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 5555
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 18644,
+          "iou": 0.25386184453964233,
+          "small": true,
+          "spill": 13911,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 27054,
+          "iou": 0.1338803917169571,
+          "small": true,
+          "spill": 23432,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 27762,
+          "iou": 0.4985591769218445,
+          "small": false,
+          "spill": 13921,
+          "f1": 0.19081271834581529
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 9797,
+          "iou": 0.47815150022506714,
+          "small": true,
+          "spill": 4665,
+          "f1": 0.04812834210483537
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 11739,
+          "iou": 0.24261651933193207,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 8520
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0,
+          "iou": 0,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2307,
+          "iou": 0.41051027178764343,
+          "small": true,
+          "spill": 690,
+          "f1": 0.20629115127327233
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2338
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3521,
+          "iou": 0.538833737373352,
+          "small": true,
+          "spill": 1405,
+          "f1": 0.2902344729202702
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 0,
+          "iou": 0,
+          "small": true,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 4452
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 7581,
+          "iou": 0.4527813792228699,
+          "small": true,
+          "spill": 3381,
+          "f1": 0.12669682952327438
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 6601,
+          "iou": 0.3713417947292328,
+          "small": true,
+          "spill": 3911,
+          "f1": 0.1877307592356944
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 7553
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "disk4",
+      "mean_iou": 0.43804339186421465,
+      "small_iou": 0.5016048068091983,
+      "small_f1": 0.21079139835406255,
+      "mean_spill": 431.35714285714283,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2632,
+          "iou": 0.23363380134105682,
+          "small": false,
+          "spill": 66,
+          "f1": 0.034375000512227416
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2582,
+          "iou": 0.41164693236351013,
+          "small": true,
+          "spill": 115,
+          "f1": 0.1761621615496742
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 2710
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402,
+          "iou": 0.27753305435180664,
+          "small": false,
+          "spill": 0,
+          "f1": 0.0896985852956723
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3388,
+          "iou": 0.501777172088623,
+          "small": true,
+          "spill": 141,
+          "f1": 0.19092743299687967
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 3402
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2769,
+          "iou": 0.40742024779319763,
+          "small": true,
+          "spill": 1594,
+          "f1": 0.3724632014868321
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2750,
+          "iou": 0.4574200510978699,
+          "small": true,
+          "spill": 1477,
+          "f1": 0.32190760531163826
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 2833
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2416,
+          "iou": 0.5497521758079529,
+          "small": true,
+          "spill": 974,
+          "f1": 0.386740338731018
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2561,
+          "iou": 0.5761327743530273,
+          "small": true,
+          "spill": 374,
+          "f1": 0.4043194524424568
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 2387
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2923,
+          "iou": 0.4309580624103546,
+          "small": true,
+          "spill": 1659,
+          "f1": 0.10557723529002308
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 2905,
+          "iou": 0.4833046495914459,
+          "small": true,
+          "spill": 1501,
+          "f1": 0.1659959756421559
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3388,
+          "iou": 0.40396836400032043,
+          "small": true,
+          "spill": 273,
+          "f1": 0.07048826463428416
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 3143,
+          "iou": 0.41279223561286926,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3240,
+          "iou": 0.24273298680782318,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3271,
+          "iou": 0.47261956334114075,
+          "small": true,
+          "spill": 0,
+          "f1": 0.10143660150585763
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 3258
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 3047,
+          "iou": 0.6434305310249329,
+          "small": true,
+          "spill": 1,
+          "f1": 0.18524027260123616
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 2842,
+          "iou": 0.6302648186683655,
+          "small": true,
+          "spill": 343,
+          "f1": 0.2831333820164079
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3122,
+          "iou": 0.2255617380142212,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 2933,
+          "iou": 0.506300687789917,
+          "small": true,
+          "spill": 0,
+          "f1": 0.27748629851187895
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 3192
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3234,
+          "iou": 0.5329598188400269,
+          "small": true,
+          "spill": 0,
+          "f1": 0.15740086896489772
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3053,
+          "iou": 0.06309806555509567,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 3220
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507,
+          "iou": 0.27616214752197266,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2729,
+          "iou": 0.5008787512779236,
+          "small": true,
+          "spill": 734,
+          "f1": 0.1616581450336876
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 2507
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2769,
+          "iou": 0.46191906929016113,
+          "small": true,
+          "spill": 155,
+          "f1": 0.09735449857148601
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 3016,
+          "iou": 0.48403146862983704,
+          "small": true,
+          "spill": 0,
+          "f1": 0.09013069224672139
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 2414
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.6002160906791687,
+          "small": true,
+          "spill": 1180,
+          "f1": 0.3516068147599803
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402,
+          "iou": 0.4891930818557739,
+          "small": true,
+          "spill": 7,
+          "f1": 0.07709958601602561
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 3402
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.4902873635292053,
+          "small": true,
+          "spill": 334,
+          "f1": 0.2449103829168323
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3388,
+          "iou": 0.49921926856040955,
+          "small": true,
+          "spill": 1150,
+          "f1": 0.2045801542053396
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 3402
+        }
+      ]
+    },
+    {
+      "panel": "493",
+      "seed": 29,
+      "arm": "disk8",
+      "mean_iou": 0.42038044785814627,
+      "small_iou": 0.347138982798372,
+      "small_f1": 0.06953598979309022,
+      "mean_spill": 6286.785714285715,
+      "false_selection": 11,
+      "rows": [
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10844,
+          "iou": 0.6695565581321716,
+          "small": false,
+          "spill": 2117,
+          "f1": 0.2662788283542435
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10508,
+          "iou": 0.3953844904899597,
+          "small": true,
+          "spill": 5865,
+          "f1": 0.10206976867699719
+        },
+        {
+          "photo": "ecdc2feacb058167",
+          "pixels": 10058
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13188,
+          "iou": 0.5740442872047424,
+          "small": false,
+          "spill": 3908,
+          "f1": 0.22619297396324012
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13608,
+          "iou": 0.39651188254356384,
+          "small": true,
+          "spill": 7947,
+          "f1": 0.07013815346098083
+        },
+        {
+          "photo": "34f6b7fadbe6754d",
+          "pixels": 13580
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11467,
+          "iou": 0.11249672621488571,
+          "small": true,
+          "spill": 10177,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11354,
+          "iou": 0.11502554267644882,
+          "small": true,
+          "spill": 10048,
+          "f1": 0
+        },
+        {
+          "photo": "14f20951f17a3a55",
+          "pixels": 11676
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9806,
+          "iou": 0.16816234588623047,
+          "small": true,
+          "spill": 8157,
+          "f1": 0
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 8150,
+          "iou": 0.419877290725708,
+          "small": true,
+          "spill": 4728,
+          "f1": 0.15924426289903998
+        },
+        {
+          "photo": "f832f9746423dbe6",
+          "pixels": 9847
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11735,
+          "iou": 0.10856412351131439,
+          "small": true,
+          "spill": 10461,
+          "f1": 0
+        },
+        {
+          "photo": "49c4253c40f7d642",
+          "pixels": 11765,
+          "iou": 0.11933701485395432,
+          "small": true,
+          "spill": 10361,
+          "f1": 0
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 13608,
+          "iou": 0.536989688873291,
+          "small": true,
+          "spill": 6255,
+          "f1": 0.07099064410686966
+        },
+        {
+          "photo": "7c455cd7bb04248b",
+          "pixels": 12929,
+          "iou": 0.5889086723327637,
+          "small": false,
+          "spill": 5315,
+          "f1": 0.02417877621658696
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066,
+          "iou": 0.8251796364784241,
+          "small": false,
+          "spill": 1124,
+          "f1": 0.3662269679913911
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 12015,
+          "iou": 0.5721046328544617,
+          "small": true,
+          "spill": 5124,
+          "f1": 0.10823768888801752
+        },
+        {
+          "photo": "1fc8f41dad194e06",
+          "pixels": 13066
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 12106,
+          "iou": 0.3909631669521332,
+          "small": true,
+          "spill": 7373,
+          "f1": 0
+        },
+        {
+          "photo": "c78165afc346ece0",
+          "pixels": 11723,
+          "iou": 0.3089652955532074,
+          "small": true,
+          "spill": 8101,
+          "f1": 0
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 11893,
+          "iou": 0.7903158664703369,
+          "small": false,
+          "spill": 533,
+          "f1": 0.3474144038610323
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 9345,
+          "iou": 0.6167895197868347,
+          "small": true,
+          "spill": 3570,
+          "f1": 0.4705882298657637
+        },
+        {
+          "photo": "c9ebd63bc789073a",
+          "pixels": 12859
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12946,
+          "iou": 0.46871620416641235,
+          "small": true,
+          "spill": 6878,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12263,
+          "iou": 0.2534463107585907,
+          "small": false,
+          "spill": 0,
+          "f1": 0
+        },
+        {
+          "photo": "52c33abf081b58ce",
+          "pixels": 12972
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10366,
+          "iou": 0.7792825698852539,
+          "small": false,
+          "spill": 1850,
+          "f1": 0.3205485779545029
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 10838,
+          "iou": 0.2996586263179779,
+          "small": true,
+          "spill": 7590,
+          "f1": 0.05151515346420697
+        },
+        {
+          "photo": "b88d7ed92b910aca",
+          "pixels": 7967
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 11385,
+          "iou": 0.48344314098358154,
+          "small": true,
+          "spill": 5881,
+          "f1": 0.08356545828641535
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 12130,
+          "iou": 0.5135602951049805,
+          "small": true,
+          "spill": 5900,
+          "f1": 0.03147699820144884
+        },
+        {
+          "photo": "c2c19be58ed7280b",
+          "pixels": 8020
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.18571428954601288,
+          "small": true,
+          "spill": 11058,
+          "f1": 0
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580,
+          "iou": 0.46218547224998474,
+          "small": true,
+          "spill": 7096,
+          "f1": 0.10322832408456445
+        },
+        {
+          "photo": "dc979cc4b88ae026",
+          "pixels": 13580
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.3750969469547272,
+          "small": true,
+          "spill": 8288,
+          "f1": 0.12515555946575582
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13608,
+          "iou": 0.2403719425201416,
+          "small": true,
+          "spill": 10325,
+          "f1": 0.08404554425483438
+        },
+        {
+          "photo": "5013a8a33f521259",
+          "pixels": 13202
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "own",
+      "params": 7386,
+      "seconds": 1.567,
+      "decoder_ms": 0.6023,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.280488,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0.183884,
+        "833212810ef0c76b": 0.423732,
+        "b735c266429214b1": 0.32624,
+        "ccdde26daf772b7f": 0.400279,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.201828,
+      "positive_rows": 96,
+      "correct_positive": 4,
+      "false_selection": 8,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.001526
+    },
+    {
+      "seed": 29,
+      "arm": "absent",
+      "params": 7386,
+      "seconds": 1.567,
+      "decoder_ms": 0.6208,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 0,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0
+    },
+    {
+      "seed": 29,
+      "arm": "swap",
+      "params": 7386,
+      "seconds": 1.567,
+      "decoder_ms": 0.6002,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.001495,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0.001805,
+        "833212810ef0c76b": 0,
+        "b735c266429214b1": 0.015009,
+        "ccdde26daf772b7f": 0,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.002289,
+      "positive_rows": 96,
+      "correct_positive": 0,
+      "false_selection": 16,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.203219
+    },
+    {
+      "seed": 29,
+      "arm": "sham",
+      "params": 7386,
+      "seconds": 1.567,
+      "decoder_ms": 0.5769,
+      "photo_iou": {
+        "3f244d0cd047e3b7": 0.280488,
+        "446924d9efea3ada": 0,
+        "57b05e17d6075bed": 0,
+        "6713ab29a7f1156b": 0.183884,
+        "833212810ef0c76b": 0.423732,
+        "b735c266429214b1": 0.32624,
+        "ccdde26daf772b7f": 0.400279,
+        "efec7a80347f24c7": 0
+      },
+      "macro": 0.201828,
+      "positive_rows": 96,
+      "correct_positive": 4,
+      "false_selection": 8,
+      "background_rows": 32,
+      "pairs": 64,
+      "both_correct": 0,
+      "mean_donor_iou": 0.001526
+    }
+  ]
+}
