@@ -66,3 +66,29 @@ The earlier 24×24 and 48×48 results used different photos. This [CPU probe](ht
 | 48×48 | .9127 | .8834 | .8879 | .8985 / .7380 / .7719 |
 
 The gate accepted 13 refinements at each resolution. At 24×24 it improved mean IoU on three photos and lowered it on five. At 48×48 it improved no photo and lowered mean IoU on seven. The 24×24 arms reduced off-target area from 906 pixels on average to 702 with existing refinement and 751 with the gate. At 48×48 raw spill was 520 pixels, compared with 633 and 678. Keep raw as the reference and the gate as research evidence. These fixtures do not establish how a saved model's own rough masks will respond.
+
+### Paired photo outcomes and loss comparison (BOARD 13729)
+
+Run `node test-photo-outcomes.mjs` here. The usual comparison also emits
+`all.photoMacro` and per-language `photoMacro`. Average readings within a
+target, targets within a photo, then photos equally. Pair deltas before
+counting photo wins, ties (absolute difference ≤1e-12) and losses.
+Small means strictly below 5% of the original annotation pixel area
+relative to the full photo. Invalid or unfinished positives stay in the
+denominator. For background anchors, report false outlines and explicit
+correct absence separately. Zero selected pixels alone can reflect a
+parse failure. These are background points on photos containing objects,
+not a test on object-free photos. Keep the existing PNG verification.
+
+Predeclare three arms from one saved parent with identical draws,
+optimizer, image transform, completed labels including EOS, updates and
+joint stream coefficients. For n_i supervised tokens in row i, use
+sum(n_i^p * meanCE_i) / sum(n_i^p) across the **whole picture update**,
+p = 1 (existing token mean), 0.5, 0 (equal rows). Use mixed-length
+updates with multiple rows. Singleton updates make all three identical.
+Log realized background and small-target weights. No class multiplier.
+Select on separate development photos before testing on the locked panel.
+Keep raw primary and KLT off. Report own vs none, donor/point controls,
+both-correct, small-mask IoU and boundary F1, spill, false selections,
+invalid/EOS counts, wall time, memory and EN/UK/math retention.
+This defines an evaluation protocol only. It does not change Native loss.
