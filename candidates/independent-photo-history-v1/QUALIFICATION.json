@@ -1,0 +1,187 @@
+{
+  "answer_tokens": {
+    "held/gap-0/en/outlined": {
+      "max": 177,
+      "rows": 48,
+      "sum": 5006,
+      "with_one_eos": 5054
+    },
+    "held/gap-0/en/target_absent": {
+      "max": 7,
+      "rows": 20,
+      "sum": 140,
+      "with_one_eos": 160
+    },
+    "held/gap-0/uk/outlined": {
+      "max": 177,
+      "rows": 48,
+      "sum": 5006,
+      "with_one_eos": 5054
+    },
+    "held/gap-0/uk/target_absent": {
+      "max": 7,
+      "rows": 20,
+      "sum": 140,
+      "with_one_eos": 160
+    },
+    "held/gap-64/en/outlined": {
+      "max": 177,
+      "rows": 48,
+      "sum": 5006,
+      "with_one_eos": 5054
+    },
+    "held/gap-64/en/target_absent": {
+      "max": 7,
+      "rows": 20,
+      "sum": 140,
+      "with_one_eos": 160
+    },
+    "held/gap-64/uk/outlined": {
+      "max": 177,
+      "rows": 48,
+      "sum": 5006,
+      "with_one_eos": 5054
+    },
+    "held/gap-64/uk/target_absent": {
+      "max": 7,
+      "rows": 20,
+      "sum": 140,
+      "with_one_eos": 160
+    },
+    "held/gap-8/en/outlined": {
+      "max": 177,
+      "rows": 48,
+      "sum": 5006,
+      "with_one_eos": 5054
+    },
+    "held/gap-8/en/target_absent": {
+      "max": 7,
+      "rows": 20,
+      "sum": 140,
+      "with_one_eos": 160
+    },
+    "held/gap-8/uk/outlined": {
+      "max": 177,
+      "rows": 48,
+      "sum": 5006,
+      "with_one_eos": 5054
+    },
+    "held/gap-8/uk/target_absent": {
+      "max": 7,
+      "rows": 20,
+      "sum": 140,
+      "with_one_eos": 160
+    },
+    "train/gap-0/en/outlined": {
+      "max": 243,
+      "rows": 76,
+      "sum": 8410,
+      "with_one_eos": 8486
+    },
+    "train/gap-0/en/target_absent": {
+      "max": 7,
+      "rows": 32,
+      "sum": 224,
+      "with_one_eos": 256
+    },
+    "train/gap-0/uk/outlined": {
+      "max": 243,
+      "rows": 76,
+      "sum": 8410,
+      "with_one_eos": 8486
+    },
+    "train/gap-0/uk/target_absent": {
+      "max": 7,
+      "rows": 32,
+      "sum": 224,
+      "with_one_eos": 256
+    },
+    "train/gap-64/en/outlined": {
+      "max": 243,
+      "rows": 76,
+      "sum": 8410,
+      "with_one_eos": 8486
+    },
+    "train/gap-64/en/target_absent": {
+      "max": 7,
+      "rows": 32,
+      "sum": 224,
+      "with_one_eos": 256
+    },
+    "train/gap-64/uk/outlined": {
+      "max": 243,
+      "rows": 76,
+      "sum": 8410,
+      "with_one_eos": 8486
+    },
+    "train/gap-64/uk/target_absent": {
+      "max": 7,
+      "rows": 32,
+      "sum": 224,
+      "with_one_eos": 256
+    },
+    "train/gap-8/en/outlined": {
+      "max": 243,
+      "rows": 76,
+      "sum": 8410,
+      "with_one_eos": 8486
+    },
+    "train/gap-8/en/target_absent": {
+      "max": 7,
+      "rows": 32,
+      "sum": 224,
+      "with_one_eos": 256
+    },
+    "train/gap-8/uk/outlined": {
+      "max": 243,
+      "rows": 76,
+      "sum": 8410,
+      "with_one_eos": 8486
+    },
+    "train/gap-8/uk/target_absent": {
+      "max": 7,
+      "rows": 32,
+      "sum": 224,
+      "with_one_eos": 256
+    }
+  },
+  "masks": 36,
+  "mean_letterbox_codec_iou": 0.8952726353049822,
+  "min_dhash_to_prior": 14,
+  "min_dhash_within": 19,
+  "min_letterbox_codec_iou": 0.7688442211055276,
+  "split_report": {
+    "held/gap-0": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 68,
+      "rows": 136
+    },
+    "held/gap-64": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 68,
+      "rows": 136
+    },
+    "held/gap-8": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 68,
+      "rows": 136
+    },
+    "train/gap-0": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 108,
+      "rows": 216
+    },
+    "train/gap-64": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 108,
+      "rows": 216
+    },
+    "train/gap-8": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 108,
+      "rows": 216
+    }
+  },
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "worlds": 18
+}
