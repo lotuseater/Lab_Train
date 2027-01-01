@@ -1,0 +1,20 @@
+name: Inspect actual held 2B outputs
+on:
+  pull_request:
+    branches: ["vision/held-model-outlines-0101"]
+    paths: [".github/workflows/vision-outline-smoke-0101.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Read exact 2B results from the completed public run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 53109453288 --repo "$GITHUB_REPOSITORY" --name held-2b-photo-outline-smoke --dir "$RUNNER_TEMP/outline-public-inspect"
+          cat "$RUNNER_TEMP/outline-public-inspect/outline-predictions.jsonl"
