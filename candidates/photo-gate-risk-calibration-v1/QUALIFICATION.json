@@ -1,0 +1,37 @@
+{
+  "boundary_distance_pixels": [
+    11.0,
+    12.82455532033676,
+    21.0
+  ],
+  "data_manifest_sha256": "229bcb06bdcf4a883403e36014d526648e87dc542ae4158c451133061266193d",
+  "exact_coordinate_match_by_world_language_ordinal": true,
+  "families": {
+    "animals": 16,
+    "buildings": 16,
+    "made objects": 16
+  },
+  "folded_worlds": {
+    "0": 12,
+    "1": 9,
+    "2": 9,
+    "3": 9,
+    "4": 9
+  },
+  "independent_prior_worlds": 607,
+  "mask_iou_mean": 0.9027343883937825,
+  "mask_iou_min": 0.7731893265565438,
+  "max_clearance_delta": 2.0,
+  "min_prior_dhash": 12,
+  "native_manifest_sha256": "2ec7930ba847258e28f407662c8fedd83f29cdbd25718fa5beae4a1072148842",
+  "original_size_masks": 48,
+  "rows": 768,
+  "source_families": {
+    "animals": 16,
+    "buildings": 16,
+    "made objects": 16
+  },
+  "source_manifest_sha256": "b8986cc7e8e26f9dd5805bd2c848ef3cd7f60efb7c65e3fbf699c8848ff95eef",
+  "split": "calibration",
+  "worlds": 48
+}
