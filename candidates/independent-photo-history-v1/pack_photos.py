@@ -83,10 +83,12 @@ def materialize(repo, zips, cache, out, *, selection=HOME/"selection.jsonl",
                     if aligned[y-b-6:y-b+7,x-a-6:x-a+7].any():
                         clear = False
                         break
-                if clear and len(masks_by_source[i]) >= 2:
+                if clear and len(masks_by_source[i]) >= len(targets):
                     source["background"] = {**background,"checked_masks":len(masks_by_source[i])}
                 else:
                     source["background_rejected"] = "annotated object or unverified mask alignment at point"
+            if len(targets) == 1 and "background" not in source:
+                raise ValueError(f"single-instance source needs a verified background: {i}")
             photos.append(source)
     write_jsonl(out/"sources.jsonl",photos)
     write_jsonl(out/"masks.jsonl",masks)

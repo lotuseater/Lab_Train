@@ -1,0 +1,69 @@
+{
+  "asset_manifest_sha256": "5e02973d05923981f01ae7de6fd11a8f24b8380b13895f049d3bcc3fd4935ee1",
+  "cue_shapes": "three nested square outlines, center at reviewed anchor",
+  "files": {
+    "frames.jsonl.gz": {
+      "rows": 625,
+      "sha256": "5c3e96b97b916a5488cfda8739d0d81961a2d480d07ceecb4d5ab457e5a1fbfb"
+    },
+    "train/gap-0/controls.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "e9e82bdd3b0cf0ed08f8413aa6fff7b2516dcd223e126d88cab7faf8b639e08e"
+    },
+    "train/gap-0/inputs.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "9aa3ae523692f15893bfe029afeb4bde9e0ffb5a038ac7575c52f2a41327d6c5"
+    },
+    "train/gap-0/key.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "2e6ff78a441012d7b3fad749cdaec10024ec518c69079069c302ce8308747c2d"
+    },
+    "train/gap-64/controls.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "873eb7b2d88fa2801618c25b37281d5ac407b87d113280e914cd3aa94fcb0dc7"
+    },
+    "train/gap-64/inputs.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "366696528466da31fa1601606357f9612d2cb7fe3f25041249e3b9df8e2920a1"
+    },
+    "train/gap-64/key.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "719f81cd0e01dc73307c23505d70108b9431aeb77615bc8b507fc102f5b74982"
+    },
+    "train/gap-8/controls.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "f773ad4f78e2cb97369202f6e85baae01c2ac53f78c7902992275a448019c0b3"
+    },
+    "train/gap-8/inputs.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "ffe9fef88129793593c867a605566890bdb1f400d77ee546f2951904dd6bb23e"
+    },
+    "train/gap-8/key.jsonl.gz": {
+      "rows": 1000,
+      "sha256": "1fb30e23d7fba651d2ef599a890d1aa98b1a8ecf9dc88cb8094ebe55ff8b8f31"
+    }
+  },
+  "frame_identity": "sha256 of decoded 448x448 RGB bytes",
+  "gap_unit": "distractor frames",
+  "id": "photo-history-diverse-v1",
+  "views": {
+    "train/gap-0": {
+      "absent_rows": 500,
+      "pairs": 500,
+      "rows": 1000,
+      "worlds": 125
+    },
+    "train/gap-64": {
+      "absent_rows": 500,
+      "pairs": 500,
+      "rows": 1000,
+      "worlds": 125
+    },
+    "train/gap-8": {
+      "absent_rows": 500,
+      "pairs": 500,
+      "rows": 1000,
+      "worlds": 125
+    }
+  }
+}

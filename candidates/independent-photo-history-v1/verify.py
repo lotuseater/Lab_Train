@@ -1,7 +1,7 @@
 """Independently check visual binding, paired histories and exact answer dose."""
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
-from itertools import combinations, product
+from itertools import combinations, permutations, product
 from pathlib import Path
 from zipfile import ZipFile
 import gzip
@@ -31,7 +31,7 @@ def mask_answer(mask, answer):
     return restored, float(np.logical_and(restored,gold).sum()/np.logical_or(restored,gold).sum())
 
 
-def verify(args, source_history=historical, splits=("train","held")):
+def verify(args, source_history=historical, splits=("train","held"), masks_per_source=2):
     spec = json.loads((args.data/"MANIFEST.json").read_text())
     raw_assets = (args.assets/"MANIFEST.json").read_bytes()
     assets = json.loads(raw_assets)
@@ -87,8 +87,9 @@ def verify(args, source_history=historical, splits=("train","held")):
         by_source[p].append((row,reconstructed,np.asarray(mask) > 0))
         ious.append(iou)
     for p in source:
-        assert len(by_source[p]) == 2
-        for a,b in (by_source[p],by_source[p][::-1]):
+        assert len(by_source[p]) == masks_per_source
+        assert masks_per_source != 1 or "background" in source[p]
+        for a, b in permutations(by_source[p], 2):
             x,y = a[0]["anchor"]
             assert not b[1][y,x] and not b[2][y,x]
         if point := source[p].get("background"):

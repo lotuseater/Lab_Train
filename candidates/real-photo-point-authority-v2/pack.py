@@ -84,6 +84,12 @@ def make_masks(entry,archive,frame):
         runs,iou,restored=encode(mask,GRID)
         if iou>=MIN_IOU:
             candidates.append((idx,r,raw,mask,arr,runs,iou,restored))
+    if entry.get("mask_count", 2) == 1:
+        for candidate in sorted(candidates, key=lambda item: item[6], reverse=True):
+            point = pick_point(candidate[3], np.zeros_like(candidate[4]), candidate[7])
+            if point is not None:
+                return False, [(candidate, point)]
+        return None
     matches=[]
     for a,b in combinations(candidates,2):
         if np.logical_and(a[4],b[4]).sum()>.04*min(a[4].sum(),b[4].sum()):

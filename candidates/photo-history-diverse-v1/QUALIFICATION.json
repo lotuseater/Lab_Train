@@ -1,0 +1,173 @@
+{
+  "answer_tokens": {
+    "train/gap-0/en/outlined": {
+      "max": 341,
+      "rows": 250,
+      "sum": 41162,
+      "with_one_eos": 41412
+    },
+    "train/gap-0/en/target_absent": {
+      "max": 7,
+      "rows": 250,
+      "sum": 1750,
+      "with_one_eos": 2000
+    },
+    "train/gap-0/uk/outlined": {
+      "max": 341,
+      "rows": 250,
+      "sum": 41162,
+      "with_one_eos": 41412
+    },
+    "train/gap-0/uk/target_absent": {
+      "max": 7,
+      "rows": 250,
+      "sum": 1750,
+      "with_one_eos": 2000
+    },
+    "train/gap-64/en/outlined": {
+      "max": 341,
+      "rows": 250,
+      "sum": 41162,
+      "with_one_eos": 41412
+    },
+    "train/gap-64/en/target_absent": {
+      "max": 7,
+      "rows": 250,
+      "sum": 1750,
+      "with_one_eos": 2000
+    },
+    "train/gap-64/uk/outlined": {
+      "max": 341,
+      "rows": 250,
+      "sum": 41162,
+      "with_one_eos": 41412
+    },
+    "train/gap-64/uk/target_absent": {
+      "max": 7,
+      "rows": 250,
+      "sum": 1750,
+      "with_one_eos": 2000
+    },
+    "train/gap-8/en/outlined": {
+      "max": 341,
+      "rows": 250,
+      "sum": 41162,
+      "with_one_eos": 41412
+    },
+    "train/gap-8/en/target_absent": {
+      "max": 7,
+      "rows": 250,
+      "sum": 1750,
+      "with_one_eos": 2000
+    },
+    "train/gap-8/uk/outlined": {
+      "max": 341,
+      "rows": 250,
+      "sum": 41162,
+      "with_one_eos": 41412
+    },
+    "train/gap-8/uk/target_absent": {
+      "max": 7,
+      "rows": 250,
+      "sum": 1750,
+      "with_one_eos": 2000
+    }
+  },
+  "compared_historical_pins": [
+    "450",
+    "452",
+    "467",
+    "493",
+    "501",
+    "504",
+    "pilot"
+  ],
+  "compared_historical_worlds": 322,
+  "distinct_distractors": [
+    0,
+    8,
+    64
+  ],
+  "held_rows": 0,
+  "masks": 125,
+  "mean_letterbox_codec_iou": 0.9072834651166514,
+  "min_dhash_to_prior": 12,
+  "min_dhash_within": 12,
+  "min_letterbox_codec_iou": 0.7346455527601007,
+  "source_photo_classes": {
+    "Airplane": 2,
+    "Backpack": 1,
+    "Bear": 3,
+    "Brown bear": 3,
+    "Bus": 1,
+    "Camera": 2,
+    "Car": 3,
+    "Cat": 2,
+    "Clock": 1,
+    "Crocodile": 3,
+    "Dog": 2,
+    "Dolphin": 3,
+    "Eagle": 3,
+    "Elephant": 1,
+    "Fire hydrant": 2,
+    "Fox": 3,
+    "Frog": 2,
+    "Giraffe": 3,
+    "Guitar": 3,
+    "Hippopotamus": 3,
+    "Kettle": 3,
+    "Laptop": 1,
+    "Lighthouse": 7,
+    "Lion": 3,
+    "Lizard": 3,
+    "Microwave oven": 1,
+    "Monkey": 3,
+    "Motorcycle": 2,
+    "Owl": 3,
+    "Parrot": 3,
+    "Penguin": 3,
+    "Piano": 2,
+    "Polar bear": 2,
+    "Rabbit": 3,
+    "Raccoon": 2,
+    "Rhinoceros": 3,
+    "Sculpture": 2,
+    "Sea lion": 2,
+    "Skateboard": 1,
+    "Skyscraper": 11,
+    "Squirrel": 3,
+    "Suitcase": 1,
+    "Swan": 1,
+    "Teapot": 3,
+    "Tiger": 1,
+    "Traffic light": 2,
+    "Train": 2,
+    "Truck": 2,
+    "Turtle": 1,
+    "Zebra": 3
+  },
+  "split_report": {
+    "train/gap-0": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 500,
+      "rows": 1000
+    },
+    "train/gap-64": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 500,
+      "rows": 1000
+    },
+    "train/gap-8": {
+      "final_only_pair_accuracy_ceiling": 0.5,
+      "history_flip_pairs": 500,
+      "rows": 1000
+    }
+  },
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "train_groups": {
+    "animals": 70,
+    "buildings": 18,
+    "made objects": 37
+  },
+  "worlds": 125
+}
