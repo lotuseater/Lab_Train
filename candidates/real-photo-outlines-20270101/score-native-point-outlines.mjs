@@ -1,3 +1,4 @@
+import {photoOutcomes} from "./photo-outcomes.mjs";
 import fs from "node:fs";
 import {performance} from "node:perf_hooks";
 import {deflateRawSync} from "node:zlib";
@@ -76,6 +77,7 @@ function score(records) {
     };
   };
   return {
+    photoMacro:photoOutcomes(records),
     rows:records.length,photos:new Set(records.map(r=>r.photo_id)).size,
     positive:positives.length,background:negatives.length,
     raw:summarize("raw"),refined:summarize("refined"),none:summarize("none"),
@@ -104,7 +106,8 @@ const rows = cases.map(row => {
   const selectedPixel = sourcePixel(row.anchor[1],height)*width + sourcePixel(row.anchor[0],width);
   const measure = candidate => {
     const anchorHit = Boolean(candidate.mask?.[selectedPixel]);
-    if (!expected) return {status:candidate.status,anchorHit};
+    if (!expected) return {status:candidate.status,anchorHit,
+      selectedPixels:candidate.mask?.reduce((n,p) => n+p, 0) ?? 0};
     const mask = candidate.mask ?? new Uint8Array(width*height);
     const metrics = maskScore(expected,mask,width,height);
     const donorIoU = candidate.mask ? Math.max(0,...Object.entries(asset.masks)
@@ -118,7 +121,8 @@ const rows = cases.map(row => {
     edits.push({id:row.id,photo_id:row.photo_id,raw:compact(raw.mask),refined:compact(refined.mask)});
   }
   const {normal, none: noPhoto, ...identity} = row;
-  return {...identity,raw:measure(raw),refined:measure(refined),none:measure(none),
+  return {...identity,sourcePixels:width*height,targetPixels:expected?.reduce((n,p) => n+p, 0) ?? null,
+    raw:measure(raw),refined:measure(refined),none:measure(none),
     refinement:{applied:stage.applied,seedCount:stage.seedCount,reason:stage.reason ?? null,seconds}};
 });
 const cohorts = Object.fromEntries(["en","uk"].map(language=>[language,score(rows.filter(r=>r.language===language))]));
