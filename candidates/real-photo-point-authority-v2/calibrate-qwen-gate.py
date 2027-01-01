@@ -25,17 +25,14 @@ policy = load("risk_policy", "photo-risk-policy.py")
 grid, held, cv = hard.grid, hard.held, hard.cv
 
 
-def main(cal_frames, edge_frames, packet_path):
+def predict(input_pixels, edge_frames):
     torch.set_num_threads(2)
-    grid.check(not packet_path.exists(), "packet exists")
-    grid.check(policy.digest((CAL / "data/MANIFEST.json").read_bytes()) == MANIFEST, "calibration pin")
     old_paths, _, _, ids, photos, clean, marks, masks, _ = grid.transfer_panel(True)
-    cif, ci, _, cp, cn, cr, cf, cm = held.read_inputs(
-        cal_frames, home=CAL, split="calibration", asset_pin=ASSETS, views=96, rows=768)
+    cp, cn, cr, cf, cm = input_pixels
     eif, ei, _, ep, en, er, ef, em = held.read_inputs(
         edge_frames, home=hard.EDGE, split="train", asset_pin=hard.EDGE_PIN, views=190, rows=1520)
     paths = old_paths | cp | ep
-    grid.check(len(paths) == 411, "frame collision")
+    grid.check(len(paths) == len(old_paths) + len(cp) + len(ep), "frame collision")
     features = grid.grid_caches(paths, "qwen-grid")["fine28"]
     training = grid.features(photos, clean, marks, ids, features)
     edge = grid.features(er, ef, em, en, features)
@@ -61,17 +58,7 @@ def main(cal_frames, edge_frames, packet_path):
     base_scores = base_members.mean(0)
     candidate = hard.fit_gate(mixed, cal_context, 17)
     with torch.no_grad():
-        nonempty = (head(calibration) > 0).flatten(1).any(1)
-
-    # Load calibration labels only after all mask and gate scores are fixed.
-    labels = {row["id"]: row for row in held.records(CAL / "data", cif, "calibration/key.jsonl.gz")}
-    raw_manifest = (CAL / "assets/MANIFEST.json").read_bytes()
-    sources_raw = (CAL / "assets/sources.jsonl").read_bytes()
-    grid.check(policy.digest(raw_manifest) == ASSETS and
-               policy.digest(sources_raw) == json.loads(raw_manifest)["files"]["sources.jsonl"], "source metadata pin")
-    sources = {row["photo_id"]: row for row in map(json.loads, sources_raw.splitlines())}
-    grid.check(len(sources) == 48 and all(row["split"] == "calibration" for row in sources.values()),
-               "calibration sources")
+        raw = head(calibration) > 0
 
     def binding(name, paths):
         sha = hashlib.sha256()
@@ -89,6 +76,26 @@ def main(cal_frames, edge_frames, packet_path):
         "candidate": binding("mixed95537", [*extractor, HERE / "hard-edge-gate.py", old_manifest, edge_manifest]),
         "preprocess": binding("coordinate-calibrated-grid", extractor),
     }
+
+    return raw, base_scores, candidate, provenance
+
+
+def main(cal_frames, edge_frames, packet_path):
+    grid.check(not packet_path.exists(), "packet exists")
+    grid.check(policy.digest((CAL / "data/MANIFEST.json").read_bytes()) == MANIFEST, "calibration pin")
+    cif, ci, _, *input_pixels = held.read_inputs(
+        cal_frames, home=CAL, split="calibration", asset_pin=ASSETS, views=96, rows=768)
+    raw, base_scores, candidate, provenance = predict(input_pixels, edge_frames)
+    nonempty = raw.flatten(1).any(1)
+    # Load calibration labels only after all mask and gate scores are fixed.
+    labels = {row["id"]: row for row in held.records(CAL / "data", cif, "calibration/key.jsonl.gz")}
+    raw_manifest = (CAL / "assets/MANIFEST.json").read_bytes()
+    sources_raw = (CAL / "assets/sources.jsonl").read_bytes()
+    grid.check(policy.digest(raw_manifest) == ASSETS and
+               policy.digest(sources_raw) == json.loads(raw_manifest)["files"]["sources.jsonl"], "source metadata pin")
+    sources = {row["photo_id"]: row for row in map(json.loads, sources_raw.splitlines())}
+    grid.check(len(sources) == 48 and all(row["split"] == "calibration" for row in sources.values()),
+               "calibration sources")
 
     rows = []
     for i, row in enumerate(ci):
