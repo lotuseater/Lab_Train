@@ -1,0 +1,15 @@
+{
+  "held/ambiguous_target": 4,
+  "held/outlined": 106,
+  "held/same_photo_text_swaps": 8,
+  "held/same_text_positive_absent_rows": 8,
+  "held/source_photos": 50,
+  "held/target_absent": 18,
+  "parent_photos_verified": 125,
+  "train/ambiguous_target": 14,
+  "train/outlined": 132,
+  "train/same_photo_text_swaps": 10,
+  "train/same_text_positive_absent_rows": 8,
+  "train/source_photos": 75,
+  "train/target_absent": 54
+}
