@@ -1,0 +1,48 @@
+name: Exact Stage C scene CPU check
+on:
+  pull_request:
+    branches: ["vision/held-model-outlines-0101"]
+    paths: [".github/workflows/vision-stage3-scene-cpu-0101.yml"]
+permissions:
+  contents: read
+jobs:
+  stage-c:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CC: gcc-14
+      CXX: g++-14
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: candidates/causal-order-v1-20270101
+          path: data
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          repository: lotuseater/probabilistic-learning-lab
+          ref: 718743f126635f0126529e8c18d94c772e072fe0
+          persist-credentials: false
+          path: lab
+      - name: Check data and run native driver and catalogue regressions
+        working-directory: lab
+        run: |
+          git rev-parse HEAD
+          "$CXX" --version
+          sha256sum ../data/candidates/causal-order-v1-20270101/{train,valid}.jsonl
+          cmake -S tools/lab-native -B "$RUNNER_TEMP/native" -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS_RELEASE="-O0 -DNDEBUG -g0"
+          cmake --build "$RUNNER_TEMP/native" --parallel 1 --target formal_stage_c_inputs_tests formal-c-run
+          ctest --test-dir "$RUNNER_TEMP/native" --output-on-failure -R '^(formal_stage_c_inputs|formal_c_run)$'
+      - name: Build trainer with exact torch CPU version and run matched #431 warm starts
+        working-directory: lab
+        run: |
+          python3 -m pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+          python3 -c 'import torch; print(torch.__version__); assert torch.__version__.startswith("2.16.0"); assert torch.version.cuda is None'
+          torch_root=$(python3 -c 'import pathlib,torch; print(pathlib.Path(torch.__file__).parent)')
+          torch_abi=$(python3 -c 'import torch; print(int(torch.compiled_with_cxx11_abi()))')
+          cmake -S tools/lab-nn/tests/torch-specialists -B "$RUNNER_TEMP/nn" -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS_RELEASE="-O0 -DNDEBUG -g0" -DLABNN_LIBTORCH_DIR="$torch_root" -DLABNN_LIBTORCH_CXX11_ABI="$torch_abi"
+          cmake --build "$RUNNER_TEMP/nn" --parallel 1 --target experiment_formal_stage_c
+          python3 tools/lab-nn/tests/formal_stage_c_promotion.py "$RUNNER_TEMP/nn/experiment_formal_stage_c" tools/lab-nn/tests/fixtures/formal_stage_c_smoke.jsonl "$RUNNER_TEMP/scene-promotion" ../data/candidates/causal-order-v1-20270101
