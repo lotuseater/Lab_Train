@@ -4,7 +4,7 @@ import argparse, collections, hashlib, json, pathlib, re, sys
 from typing import NamedTuple
 TOKEN="fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
 ENC="dec0779b34b9600c4b6dc80143451d80df316e471fdca09619e074618f5a72c1"
-CANDIDATE="77b7e13e78401c74e39cf0d1178a1fdb5c1010a5f606791a42be77898bdeded5"
+CANDIDATE="c95e4c3b0cfaa51440d91daa46f7a0ef3f940902150237041132483a5cc512cd"
 T_RECEIPT="3a534c0d248111cf33a9754d1187fd660ce2e122f084c35a03b6ba5a5e9be541"
 H_RECEIPT="6c9d463dc2a63d9c84b28d1977f4cd4582826f3ab00af66c537a08e91502162d"
 T_SOURCE="66223a9cffb891bcbca7cd9cc61af300d83a2732858066335c96410e0cb5e734"
@@ -95,12 +95,12 @@ def main():
     require(c["schema"]=="ordinary-long-candidate-metadata.v1" and c["source_sha256"]==CANDIDATE and c["tokenizer_sha256"]==TOKEN and
             c["encoding_sha256"]==ENC and c["reader"]=="text-rows-3" and c["tokens"]==384 and c["answer_cap"]==192 and
             c["tokenizer_split"]==teach["key"]["tokenizer_split"]==held["key"]["tokenizer_split"],"candidate key mismatch")
-    require(c["raw_rows"]==30720 and c["raw_by_language"]=={"en":24576,"uk":6144} and c["columns"]==COLUMNS and
+    require(c["raw_rows"]==79872 and c["raw_by_language"]=={"en":73728,"uk":6144} and c["columns"]==COLUMNS and
             sha(compact(c["rows"]))==c["rows_sha256"],"candidate metadata mismatch")
-    require(sum(c["rejected"].values())+len(c["rows"])==30720,"missing candidate accounting")
+    require(sum(c["rejected"].values())+len(c["rows"])==79872,"missing candidate accounting")
     t=rows_of(teach["rows"]);cand=rows_of(c["rows"])
     require(len({r.world for r in cand})==len(cand),"candidate worlds not unique")
-    require(all(r.id.startswith("hope-long-ordinary-20270101-") and r.world==r.id+"-world" and
+    require(all(r.id.startswith("hope-long-ordinary-20270101-r2-") and r.world==r.id+"-world" and
         r.topic in ("ordinary-long-math-control","ordinary-long-language-logic") for r in cand),"candidate namespace/topic")
     require(not {r.id for r in cand}&({r.id for r in t}|hid|ex) and not {r.world for r in cand}&({r.world for r in t}|hw),"candidate overlaps original or held")
     require(not {r.id for r in t}&hid and not {r.world for r in t}&hw,"teacher overlaps held")

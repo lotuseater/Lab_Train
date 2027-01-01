@@ -43,43 +43,69 @@ static Labels labels(int f,bool uk){
     return x.at(f);
 }
 static S answer(const Labels& l,int a,int b,int style,bool uk){
-    if(uk){
-        switch(style){
-            case 0:return l.first+": "+num(a)+". "+l.second+": "+num(b)+".";
-            case 1:return l.first+" — "+num(a)+"; "+l.second+" — "+num(b)+".";
-            case 2:return l.first+": "+num(a)+" "+l.units1+"; "+l.second+": "+num(b)+" "+l.units2+".";
-            case 3:return l.first+" дорівнює "+num(a)+", а "+l.second+" — "+num(b)+".";
-            case 4:return l.first+" = "+num(a)+"; "+l.second+" = "+num(b)+".";
-            default:return l.first+" становить "+num(a)+". "+l.second+" становить "+num(b)+".";
-        }
-    }
+    const S x=num(a),y=num(b);
+    // Concise numeric reporting is itself an ordinary valid answer when the
+    // question explicitly specifies ordered measures. No added tokens merely
+    // to hit a tokenizer length, and no cropping of either numerical value.
     switch(style){
-        case 0:return l.first+": "+num(a)+". "+l.second+": "+num(b)+".";
-        case 1:return l.first+" is "+num(a)+"; "+l.second+" is "+num(b)+".";
-        case 2:return l.first+": "+num(a)+" "+l.units1+"; "+l.second+": "+num(b)+" "+l.units2+".";
-        case 3:return l.first+" is "+num(a)+", and "+l.second+" is "+num(b)+".";
-        case 4:return l.first+" = "+num(a)+"; "+l.second+" = "+num(b)+".";
-        default:return l.first+" equals "+num(a)+". "+l.second+" equals "+num(b)+".";
+        case 0:return x+", "+y;
+        case 1:return x+", "+y+".";
+        case 2:return x+"; "+y;
+        case 3:return x+"; "+y+".";
+        case 4:return "("+x+", "+y+")";
+        case 5:return x+" "+y;
+        case 6:return x+"\n"+y;
+        case 7:return x+(uk?" і ":" and ")+y;
+        case 8:return x+(uk?" і ":" and ")+y+".";
+        case 9:return x+" "+l.units1+"; "+y+" "+l.units2+".";
+        case 10:return x+" "+l.units1+", "+y+" "+l.units2;
+        case 11:return x+" "+l.units1+(uk?" і ":" and ")+y+" "+l.units2+".";
+        case 12:return l.first+": "+x+"; "+l.second+": "+y;
+        case 13:return l.first+" "+x+", "+l.second+" "+y;
+        case 14:return l.first+" = "+x+", "+l.second+" = "+y;
+        default:return l.first+": "+x+". "+l.second+": "+y+".";
     }
 }
 static S format(const Labels& l,int style,bool uk){
-    // Answer instructions fix form, not content. The six styles also express
-    // distinct ordinary reporting preferences, not inserted meaningless text.
+    // The ordered values are complete outputs, not a clipped explanatory
+    // answer. Form is prescribed before calculation and never sees the gold.
     if(uk){
-        static const std::array<S,6> x{{"Запишіть обидва показники як підписані числа в окремих реченнях.",
-            "Подайте дві рівності зі словами та розділіть їх крапкою з комою.",
-            "Укажіть для кожного показника число й одиницю вимірювання, розділіть показники крапкою з комою.",
-            "Сформулюйте відповідь одним реченням із двома підписаними числовими показниками.",
-            "Запишіть дві підписані числові рівності зі знаком дорівнює.",
-            "Подайте два завершені речення, у кожному назвіть показник і його значення."}};
+        static const std::array<S,16> x{{
+            "Подайте лише два числа, розділені комою.",
+            "Подайте два числа через кому з крапкою наприкінці.",
+            "Подайте лише два числа, розділені крапкою з комою.",
+            "Подайте два числа через крапку з комою, завершивши відповідь крапкою.",
+            "Запишіть упорядковану пару чисел у дужках.",
+            "Запишіть два числа через пробіл.",
+            "Подайте два числа, кожне в окремому рядку.",
+            "Запишіть два числа, сполучені словом і.",
+            "Запишіть два числа, сполучені словом і, з крапкою наприкінці.",
+            "Укажіть два числа з одиницями вимірювання, розділивши їх крапкою з комою.",
+            "Укажіть обидва числа з одиницями вимірювання через кому.",
+            "Подайте числа з одиницями вимірювання, сполучені словом і.",
+            "Запишіть дві підписані величини через крапку з комою.",
+            "Назвіть кожну величину та її число через кому.",
+            "Подайте дві підписані рівності зі знаком дорівнює.",
+            "Подайте дві підписані величини в окремих реченнях."}};
         return x.at(style)+" Показники у порядку: "+l.first+", "+l.second+".";
     }
-    static const std::array<S,6> x{{"Report the two labelled numerical results in separate statements.",
-        "Report both results using their names and a semicolon between them.",
-        "Include the units with each labelled result and separate them by a semicolon.",
-        "Write one sentence joining the two named numerical results.",
-        "Write two labelled numerical equalities with equals signs.",
-        "Write two complete statements, each naming the measure and its exact value."}};
+    static const std::array<S,16> x{{
+        "Return only the two numbers separated by a comma.",
+        "Return the two numbers separated by a comma, ending with a period.",
+        "Return only the two numbers separated by a semicolon.",
+        "Return the two numbers separated by a semicolon, ending with a period.",
+        "Write an ordered pair of numbers in parentheses.",
+        "Write the two numbers separated by a space.",
+        "Write the two numbers on separate lines.",
+        "Write the two numbers joined by the word and.",
+        "Write the two numbers joined by and, ending with a period.",
+        "Report the two numerical values with units, separated by a semicolon.",
+        "Report the two numerical values with units, separated by a comma.",
+        "Report the two quantities with units, joining them by and.",
+        "Report the two labelled values separated by a semicolon.",
+        "Name each measure and its value, separating them by a comma.",
+        "Write two labelled equalities with equals signs.",
+        "Write two labelled quantities in separate statements."}};
     return x.at(style)+" The requested names, in order, are "+l.first+" and "+l.second+".";
 }
 struct Problem{S prompt;int first,second;};
@@ -166,15 +192,15 @@ static Problem make(int f,bool uk,Rng& r,int n,int prose,int style){
     return {p,a,b};
 }
 int main(int argc,char** argv){
-    int en=4096,uk=1024;
+    int en=12288,uk=1024;
     if(argc==3){en=std::stoi(argv[1]);uk=std::stoi(argv[2]);}
     else if(argc!=1){std::cerr<<"usage: generate [EN_PER_FAMILY UK_PER_FAMILY]\n";return 2;}
     if(en<1||uk<1||en>20000||uk>20000)return 2;
     for(int lang=0;lang<2;++lang)for(int f=0;f<6;++f)for(int k=0;k<(lang?uk:en);++k){
         bool u=lang!=0;
-        const S id="hope-long-ordinary-20270101-"+S(u?"uk":"en")+"-"+num(f)+"-"+num(k);
-        Rng r{0x36f454dec9a0b171ULL ^ (std::uint64_t(lang)<<56) ^ (std::uint64_t(f)<<48) ^ std::uint64_t(k)};
-        const int n=r.between(3,10),prose=r.between(0,2),style=r.between(0,5);
+        const S id="hope-long-ordinary-20270101-r2-"+S(u?"uk":"en")+"-"+num(f)+"-"+num(k);
+        Rng r{0x5d8a17c3e4b09f62ULL ^ (std::uint64_t(lang)<<56) ^ (std::uint64_t(f)<<48) ^ std::uint64_t(k)};
+        const int n=r.between(3,7),prose=r.between(0,2),style=r.between(0,15);
         auto z=make(f,u,r,n,prose,style);
         auto out=answer(labels(f,u),z.first,z.second,style,u);
         std::cout<<"{\"id\":"<<json(id)<<",\"group_id\":"<<json(id+"-world")<<",\"language\":"<<json(u?"uk":"en")

@@ -13,7 +13,7 @@
 
 using namespace formal_stage;
 namespace {
-constexpr std::string_view source_sha="77b7e13e78401c74e39cf0d1178a1fdb5c1010a5f606791a42be77898bdeded5";
+constexpr std::string_view source_sha="c95e4c3b0cfaa51440d91daa46f7a0ef3f940902150237041132483a5cc512cd";
 constexpr std::string_view tokenizer_sha="fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927";
 constexpr std::string_view encoding_sha="dec0779b34b9600c4b6dc80143451d80df316e471fdca09619e074618f5a72c1";
 void require(bool x,const char* why){if(!x)throw std::runtime_error(why);}
@@ -40,7 +40,7 @@ int main(int argc,char**argv){
         TextReader::lines(file.string(),[&](const std::string& line){
             ++n;auto j=json::parse(line);
             const auto id=j.at("id").get<std::string>(),world=j.at("group_id").get<std::string>(),lang=j.at("language").get<std::string>(),topic=j.at("topic").get<std::string>();
-            require(id.starts_with("hope-long-ordinary-20270101-")&&world==id+"-world"&&ids.insert(id).second&&worlds.insert(world).second,
+            require(id.starts_with("hope-long-ordinary-20270101-r2-")&&world==id+"-world"&&ids.insert(id).second&&worlds.insert(world).second,
                 "bad or duplicate candidate identity");
             require(lang=="en"||lang=="uk","invalid candidate language");
             require(topic=="ordinary-long-math-control"||topic=="ordinary-long-language-logic","invalid candidate topic");
@@ -62,7 +62,7 @@ int main(int argc,char**argv){
             rows.push_back(json::array({id,world,topic,lang,P,A,true,layout->glue.layout.statements(),h.finish({})}));
             return true;
         });
-        require(n==30720&&by_lang["en"]==24576&&by_lang["uk"]==6144,"candidate corpus count mismatch");
+        require(n==79872&&by_lang["en"]==73728&&by_lang["uk"]==6144,"candidate corpus count mismatch");
         require(verify(dir,file)==pin,"source/tokenizer changed");
 #ifndef LABNN_QWEN_NO_PCRE2
         constexpr auto split="PCRE2";
