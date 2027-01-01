@@ -1,0 +1,32 @@
+{
+  "after_cutoff": 2580,
+  "changed_current_stale_response": 3744,
+  "changed_current_stale_total": 3744,
+  "changed_current_stale_visible_history": 3744,
+  "current_stale_pairs": 3744,
+  "en/rows": 5616,
+  "excluded_rows": 288,
+  "excluded_worlds": 12,
+  "exclusions_sha256": "6a9b4dd8f86c155d3d59cead7ee353c073ba8cafe7712054c8667272015aebd7",
+  "groups_sha256": "dc02e8daf416c87189a7d72c4be5c1d935df43f0e92c9683af1e52ccba23cb97",
+  "held_ids": 5808,
+  "held_ids_sha256": "2397ecf92dfb21ac9617b248c93658128b8292d2bbd2762fc864c1c95e6a655d",
+  "held_prompt_history_or_identity_overlap": 0,
+  "mode/expiry": 1392,
+  "mode/prospective": 1368,
+  "mode/retro": 1440,
+  "mode/stable": 5640,
+  "mode/withdraw": 1392,
+  "rows": 11232,
+  "uk/rows": 5616,
+  "unique_prompt_texts": 120,
+  "unique_prompt_visible_history": 7478,
+  "visible_payload_only_overlap": 0,
+  "visible_versions_histogram": {
+    "3": 2208,
+    "4": 3696,
+    "5": 3828,
+    "6": 1500
+  },
+  "worlds": 468
+}

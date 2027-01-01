@@ -1,0 +1,32 @@
+{
+  "effective_sha256": "2366bbbb17b0a0500bb847d3df148e73f6dcf71724d6107d24b0d120acecf2da",
+  "held_ids": 5808,
+  "language": {
+    "en": {
+      "answer_tokens": 300159,
+      "max_answer_tokens": 74,
+      "max_prompt_tokens": 237,
+      "max_total_tokens": 311,
+      "prompt_tokens": 1291920,
+      "rows": 5616
+    },
+    "uk": {
+      "answer_tokens": 328239,
+      "max_answer_tokens": 79,
+      "max_prompt_tokens": 391,
+      "max_total_tokens": 470,
+      "prompt_tokens": 2143572,
+      "rows": 5616
+    }
+  },
+  "max_history_item_tokens": 15,
+  "max_layout_statements": 16,
+  "max_visible_versions": 6,
+  "node_capacity": 64,
+  "normalized": 0,
+  "rows": 11232,
+  "source_sha256": "3e6779ea1af1b62711d45b2e9eb3b9ae5c0dece3629a609843679b3e9d654e3f",
+  "token_cap": 470,
+  "visible_versions": 49548,
+  "with_history": 11232
+}
