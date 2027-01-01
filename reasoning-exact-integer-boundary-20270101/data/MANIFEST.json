@@ -1,0 +1,209 @@
+{
+  "format": "held-only diagnostic separate input/key; cf Lab_Train #326",
+  "rows": 640,
+  "groups": 160,
+  "independent_numeric_pairs": 32,
+  "collision_pairs_by_band": [
+    0,
+    2,
+    7,
+    8
+  ],
+  "band_starts": [
+    37,
+    16777208,
+    91177304,
+    2147483632
+  ],
+  "checks": {
+    "bigint_visible_prompt_reparse": "640/640",
+    "within_panel_unique_prompts": "640/640",
+    "native_cpp23": "PASS (root independent GCC14.2 -Wall -Wextra -Werror plus UBSan; both byte-identical 640 inputs/keys)",
+    "pinned_tokenizer": {
+      "status": "PASS",
+      "source": "coordinator BOARD13166",
+      "models": [
+        "2B",
+        "9B"
+      ],
+      "tokenizer_sha256_prefix": "fe000e3ed39ed12b",
+      "same_row_lengths": true,
+      "prompt_tokens": {
+        "min": 14,
+        "median": 35,
+        "max": 51,
+        "max_uk": 51,
+        "max_en": 45
+      },
+      "unsupported": 0,
+      "byte_roundtrip": "640/640",
+      "over256": 0,
+      "over512": 0,
+      "adjacent_pairs_equal_token_ids": "0/32",
+      "render": "trainer adds newline before answer, no extra template",
+      "digits": "one token per digit; sign separate"
+    },
+    "corpus_overlap": {
+      "status": "PASS for named prompt checks; not global or all-numeral holdout",
+      "source": "coordinator BOARD13166 plus previous #210/#212 screen",
+      "prior_train_banks": [
+        {
+          "name": "formal-v1-w72",
+          "rows": 20000,
+          "normalized_prompt_overlap": 0,
+          "numbers_masked_overlap": 0
+        },
+        {
+          "name": "topics21",
+          "rows": 96507,
+          "normalized_prompt_overlap": 0,
+          "numbers_masked_overlap": 0
+        },
+        {
+          "name": "#210/#212",
+          "rows": 17280,
+          "normalized_prompt_overlap": 0,
+          "numbers_masked_overlap": "not checked"
+        }
+      ],
+      "familiar_abs_magnitude_base_pair_ids_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        18,
+        31
+      ],
+      "familiar_abs_magnitude_pairs": "12/32",
+      "pair18": "groups90–94; one magnitude seen in 212 topics21 cpp prompts; report separately",
+      "limitation": "Screen exact selected additional training/replay banks for each evaluated checkpoint before claiming disjoint. Familiar magnitude is not prompt overlap; not a fully unseen-number test."
+    }
+  },
+  "blobs": {
+    "generate.cpp": "c65cb82a8f43f51e3e833ea04de2003950ea7f97",
+    "data/held-input.jsonl": "38b7e777f6ac4314172978b41dc6045e10b5d927",
+    "data/held-key.jsonl": "b76f2fb7152e806d3935a573154bdc7b49b25092"
+  },
+  "sha256": {
+    "data/held-input.jsonl": "9b00e53c185aecfa06de964305839196ed0d0e3851e6cd0e2f19da2c5bbbaa45",
+    "data/held-key.jsonl": "a66b7ac3c27a221cdf8f262466b938ec48d505431c2acac5bff8e5d7bf68d88e"
+  },
+  "overlap": [
+    {
+      "path": "candidates/civil-arithmetic-edge-cases-20261226/train.en.jsonl.gz",
+      "blob": "ed96aef22b7dc87461bce05928cb90745c3f2e99",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "88e2b1786189752fd3f705ec803955285971e00d037c1c870046518d6ab13a9e"
+    },
+    {
+      "path": "candidates/civil-arithmetic-edge-cases-20261226/train.uk.jsonl.gz",
+      "blob": "7d440fcf9f27f4211e3ea47ec2a695db588fe833",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "1f9d163b822bc5a8551e6e618a0b61b9823caf7b17b0365b0bb80815273dee47"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x01.en.jsonl.gz",
+      "blob": "1a2e33d54010cc385d3a75621ecb298c29f1b6ce",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "776dbbd7b18318d9881b368fe6e930ad875384749dcc81a7af83f8efe0b7c7d0"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x01.uk.jsonl.gz",
+      "blob": "7c557506f36b1579fd0961a798e631da6bf2489e",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "ed6e8df2037dbc75c1a6a0e020492983ef9964cb1a817a7c563b311b10b4651b"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x02.en.jsonl.gz",
+      "blob": "467d9cf54da290731b2a4c3f464fa622e6453f16",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "3d768023df895091833e35bad85cf8cbe4a36300158ebe370bd7e97840709f66"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x02.uk.jsonl.gz",
+      "blob": "6e79e51b151ade0f21dc334274e5cca0847936f8",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "f994d01d3b41c06de516dce67896b20e964a3c1748091ab088ece8c9ea923910"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x03.en.jsonl.gz",
+      "blob": "dbe2153f6a202d5eff0cb3006de65bcb7a6527d8",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "691e6b76148c1a4af059e08b93c91b0b37737bfc2a13fb62f489231e73ead0af"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x03.uk.jsonl.gz",
+      "blob": "67706bdac2baf64b36e393900995087714485873",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "1b7169785455275ddac0dbbe27fe9a043e89233c18125e5c960afd3f5116f438"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x04.en.jsonl.gz",
+      "blob": "6bdea1ca6f3271326e9f05b1e844eda0649da108",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "c59a0cb0a489f13b1c0a9297545c7a2100c11f1c791b7c08005c504780f1e264"
+    },
+    {
+      "path": "candidates/civil-crossed-cards-20261226/train.x04.uk.jsonl.gz",
+      "blob": "aa1a399291c6611e8938f05be6c4af97cea55b7b",
+      "rows": 1728,
+      "prompts": 1728,
+      "overlap": 0,
+      "sha256_decompressed": "041858d49b336c1fd420a40d7305fc6029958d2a8cc863f9a901b77ce14231fd"
+    }
+  ],
+  "frozen_split": {
+    "kind": "held-only",
+    "ce_registration": false,
+    "row_ids": "unchanged",
+    "frozen_blobs": {
+      "generate.cpp": "c65cb82a8f43f51e3e833ea04de2003950ea7f97",
+      "data/held-input.jsonl": "38b7e777f6ac4314172978b41dc6045e10b5d927",
+      "data/held-key.jsonl": "b76f2fb7152e806d3935a573154bdc7b49b25092"
+    },
+    "qualifier_board": 13166,
+    "qualifier_head": "1c342ec97c508430f43fc52a1a52f632ff58ee9c"
+  },
+  "reporting": {
+    "pair_cluster": "floor(group/5), 32 numeric pairs",
+    "strata": [
+      "language",
+      "operation",
+      "band",
+      "FP32 adjacent collision",
+      "familiar magnitude 12 vs 20",
+      "pair18 separate"
+    ],
+    "metrics": [
+      "exact decimal free-answer",
+      "teacher-forced full answer sequence",
+      "both twins correct",
+      "both languages correct"
+    ],
+    "rules": "do not expose key; retain IDs and all 640 held; no training registration"
+  }
+}
