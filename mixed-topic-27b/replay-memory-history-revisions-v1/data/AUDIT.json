@@ -1,0 +1,25 @@
+{
+  "changed_field_tokens": {
+    "en": 7200,
+    "uk": 7200
+  },
+  "changed_token_positions": {
+    "en": 6024,
+    "uk": 6032
+  },
+  "checked_held_rows": 2763,
+  "exact_held_or_exclusion_overlap": 0,
+  "history_answer_tokens": {
+    "en": 11600,
+    "uk": 11600
+  },
+  "history_max_length": {
+    "en": 211,
+    "uk": 246
+  },
+  "history_pairs": 400,
+  "index_sha256": "1425958358fb51380860d015e66a1eb9ad744782e4f2e06454f6c256ec7a4771",
+  "native_roundtrips": 8000,
+  "rows": 3200,
+  "unchanged_ordinary_rows": 2400
+}
