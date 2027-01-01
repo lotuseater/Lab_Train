@@ -55,3 +55,14 @@ The scorer accepts the original 24×24 pilot and a manifest-declared 24×24, 48�
 Pass `--edits-dir /path/to/new-directory` with the Native scorer to save the raw and refined outlines as lossless PNGs in the packaged source frame. Valid EOS-terminated outlines receive an inward three-pixel magenta stroke. Abstentions, invalid replies, and incomplete generations produce no PNG. Each score receipt binds the edit to the source image hash and records its PNG hash, stroke area, and protected-pixel count. The renderer decodes the saved PNG and checks exact equality to the source RGB at every pixel outside the stroke.
 
 The score also reports how often the supplied point lies inside the raw and refined masks, separately from boundary quality. The [CPU fixture](https://github.com/lotuseater/Lab_Train/actions/runs/53119128916) rendered 44 PNGs from the 24×24 panel and 112 from the 48×48 panel using synthetic gold-codec responses. Across repeated rows and both output arms, all 21,396,290 protected pixel positions matched. The same-photo donor swap on the 48×48 panel produced 56 wrong-instance selections, zero anchor hits, and zero both-correct pairs. This verifies the comparison and rendering path before a saved model supplies its own outlines.
+
+### Matched-resolution refinement probe
+
+The earlier 24×24 and 48×48 results used different photos. This [CPU probe](https://github.com/lotuseater/Lab_Train/actions/runs/53122233521) used the same 28 target instances from 14 independent held #467 photos at both resolutions and counted one language per target. It compared the raw gold codec mask, the existing multi-seed result, and a fixed image-only gate. The gate accepts a candidate only if it retains the supplied point and improves mean RGB contrast across its four-neighbor mask boundary by at least 10% and three RGB levels. It uses no KLT or gold mask during selection.
+
+| Grid | Raw IoU | Existing refinement IoU | Contrast-gated IoU | Raw / existing / gated boundary F1 at 3px |
+| --- | ---: | ---: | ---: | ---: |
+| 24×24 | .8510 | .8458 | .8477 | .6237 / .6066 / .6220 |
+| 48×48 | .9127 | .8834 | .8879 | .8985 / .7380 / .7719 |
+
+The gate accepted 13 refinements at each resolution. At 24×24 it improved mean IoU on three photos and lowered it on five. At 48×48 it improved no photo and lowered mean IoU on seven. The 24×24 arms reduced off-target area from 906 pixels on average to 702 with existing refinement and 751 with the gate. At 48×48 raw spill was 520 pixels, compared with 633 and 678. Keep raw as the reference and the gate as research evidence. These fixtures do not establish how a saved model's own rough masks will respond.

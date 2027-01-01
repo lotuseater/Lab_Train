@@ -1,0 +1,88 @@
+{
+  "cpu_run": "https://github.com/lotuseater/Lab_Train/actions/runs/53122233521",
+  "cpu_job": 164499901332,
+  "verified_test_head": "dae6f8d2fc43ec54ed39f76be78b3353e45ff238",
+  "evidence": "Synthetic gold codec masks on identical real held #467 photos",
+  "gate": {
+    "requires_original_and_refined_anchor": true,
+    "min_relative_boundary_contrast_gain": 0.1,
+    "min_absolute_rgb_boundary_contrast_gain": 3,
+    "klt": false
+  },
+  "summary": {
+    "24": {
+      "clusters": {
+        "gated": {
+          "losses": 5,
+          "wins": 3
+        },
+        "refined": {
+          "losses": 5,
+          "wins": 3
+        }
+      },
+      "existingApplied": 14,
+      "gateAccepted": 13,
+      "gated": {
+        "aboveRaw": 6,
+        "belowRaw": 7,
+        "boundaryF1At3px": 0.6219604661932202,
+        "iou": 0.8477136743799576,
+        "spill": 750.6428571428571
+      },
+      "photos": 14,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.6236891291210289,
+        "iou": 0.8509521885376984,
+        "spill": 905.8214285714286
+      },
+      "refined": {
+        "aboveRaw": 6,
+        "belowRaw": 8,
+        "boundaryF1At3px": 0.6066108711999442,
+        "iou": 0.8457922458190287,
+        "spill": 702.4642857142857
+      },
+      "rows": 28
+    },
+    "48": {
+      "clusters": {
+        "gated": {
+          "losses": 7,
+          "wins": 0
+        },
+        "refined": {
+          "losses": 8,
+          "wins": 0
+        }
+      },
+      "existingApplied": 15,
+      "gateAccepted": 13,
+      "gated": {
+        "aboveRaw": 1,
+        "belowRaw": 12,
+        "boundaryF1At3px": 0.7718902523886222,
+        "iou": 0.8879030668052568,
+        "spill": 677.9642857142857
+      },
+      "photos": 14,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.8984888029749737,
+        "iou": 0.9126817821279951,
+        "spill": 519.5
+      },
+      "refined": {
+        "aboveRaw": 1,
+        "belowRaw": 14,
+        "boundaryF1At3px": 0.73801914878603,
+        "iou": 0.8834340576797447,
+        "spill": 632.6785714285714
+      },
+      "rows": 28
+    }
+  }
+}
