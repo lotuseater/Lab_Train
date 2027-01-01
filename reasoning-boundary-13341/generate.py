@@ -67,12 +67,6 @@ def test():
                    position=j,space=space,negative=neg,reverse=rev)
             yield assemble(r,parts,prog,q,space)
 
-for arm,rotate,pad in [('rotate',1,0),('mix',0,1),('both',1,1)]:
-    save(arm+'/train',train(rotate,pad))
-save('held/probe',test())
-save('held/retention',(r for family in ['shared','independent'] for panel in ['dev','long']
-                       for edit in ['','cut_','reroute_'] for r in read(family+'/'+edit+panel)[:16]))
-
 def paired():
     for family in ['shared','independent']:
         for panel in ['dev','long']:
@@ -80,4 +74,12 @@ def paired():
                 for r in read(family+'/'+edit+panel):
                     yield dict(r,id=r['id']+'-pad',prompt=' '+r['prompt'],question_end=r['question_end']+1,
                                statement_ends=[b+1 for b in r['statement_ends']])
-save('held/padded',paired())
+
+if __name__=="__main__":
+    for arm,rotate,pad in [('rotate',1,0),('mix',0,1),('both',1,1)]:
+        save(arm+'/train',train(rotate,pad))
+    save('held/probe',test())
+    save('held/retention',(r for family in ['shared','independent'] for panel in ['dev','long']
+                           for edit in ['','cut_','reroute_'] for r in read(family+'/'+edit+panel)[:16]))
+
+    save('held/padded',paired())

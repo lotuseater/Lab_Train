@@ -56,14 +56,14 @@ for r in probe+retention:
     assert r['prompt'] not in seen
     seen.add(r['prompt'])
 
-for arm in ['rotate','mix','both']:
+for arm in ['rotate','mix','both','focus']:
     rows=read(arm+'/train')
     for x,y in zip(base,rows,strict=True):
         assert inspect(x)==inspect(y)
         assert all(x[k]==y[k] for k in ['world_id','id','answer','language','split'])
         assert sorted(x['formal'].split('; '))==sorted(y['formal'].split('; '))
         assert x['prompt'] not in seen and y['prompt'] not in seen
-        assert len(y['prompt'])-len(x['prompt'])==int(y['prompt'].startswith(' '))
+        if arm!="focus": assert len(y['prompt'])-len(x['prompt'])==int(y['prompt'].startswith(' '))
     print(arm,len(rows),sum(x['prompt'].startswith(' ') for x in rows),'padded')
 
 for i in range(16):
@@ -91,3 +91,14 @@ for x,y in zip(originals,read('held/padded'),strict=True):
     assert inspect(x)==inspect(y)
     assert ' '+x['prompt']==y['prompt'] and x['formal']==y['formal']
     assert x['world_id']==y['world_id'] and x['answer']==y['answer']
+cells=collections.Counter()
+for i,r in enumerate(read('focus/train')):
+    if (i%4-(i//64)%4)%4>=2:
+        assert r==base[i]
+        continue
+    first=r['formal'].split('; ')[0]
+    negative=first.startswith('r_ifnot')
+    reverse=not r['prompt'].startswith(('If ','Якщо '))
+    cells[r['language'],negative,reverse]+=1
+    assert first.startswith('r_if') and first.split(', ')[1]==r['formal'].split(', ')[-1]
+assert len(cells)==8 and set(cells.values())=={32}
