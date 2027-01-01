@@ -7,3 +7,14 @@ CC0-1.0 synthetic EN/UK reader tasks. Run bash build.sh in this folder to regene
 * The formal field contains the target records, statement_ends are UTF-8 byte offsets. The C++ reader consumes prompt and boundary information. Training uses target records and a zero-based focus index for the optional paired penalty. entailed is checked independently by forward chaining and never supplied to the model.
 
 These are parsing fixtures for the glue experiment, not registered Native answer-generation banks. No existing held panels were read to build them.
+
+## Formal B2 train inputs
+
+Run `python3 export_b2.py && sha256sum -c B2SUMS` to reproduce the train-only exports from the pinned fixtures. Select **one** of these additions to an existing bank, retaining its existing evaluation splits.
+
+* `b2/varied/train.jsonl.gz` is the candidate from [the CPU comparison](https://github.com/lotuseater/probabilistic-learning-lab/pull/6361).
+* `b2/train/train.jsonl.gz` is its matched control. Same 256 groups and IDs, four consecutive views per group.
+
+Each contains 512 true and 512 unknown labels. The open-world engine cannot infer false from a missing path. The export appends a localized answer cue after the UTF-8 question boundary. Only prompt text is model input. Keep group metadata and gold fields out of features. These are four-rule positive chains with a limited label distribution, unsuitable as a standalone general logic curriculum.
+
+Local check using formal_stage::read_split and the Qwen tokenizer (SHA256 5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42) accepted all 1024 rows per alternative without skips. All answers matched C++ solve. Prompt totals were 85,205 tokens for control and 89,437 for varied. The first 32 rows of each passed four InputGlue updates with random features. These checks do not qualify a host checkpoint. Scheduling and Native bank selection remain separate.
