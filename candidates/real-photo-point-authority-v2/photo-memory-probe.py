@@ -201,6 +201,11 @@ def stress(model,panel,seed,enabled):
         # Fixed disks bracket the area of a small object. No fit on this panel.
         for r in (4,8):
             arms["disk"+str(r)] = (d2 <= r*r) & (cue.amax((2,3),keepdim=True)>.1)
+    for arm, output in arms.items():
+        print(json.dumps(dict(panel="493",seed=seed,arm=arm,**static_metrics(output,gold,ids))))
+
+
+def static_metrics(output, gold, ids):
     def boundary(x):
         padded = F.pad(x,(1,1,1,1),value=False)
         return x & ~(padded[:-2,1:-1] & padded[2:,1:-1] & padded[1:-1,:-2] & padded[1:-1,2:])
@@ -212,26 +217,25 @@ def stress(model,panel,seed,enabled):
                 if dx*dx+dy*dy<=9:
                     mask |= padded[3+dy:3+dy+x.shape[0],3+dx:3+dx+x.shape[1]]
         return mask
-    for arm,output in arms.items():
-        results = []
-        for i,mask in enumerate(gold):
-            pred = F.interpolate(output[i:i+1].float(),size=mask.shape,mode="nearest-exact")[0,0].bool()
-            entry = {"photo":ids[i],"pixels":int(pred.sum())}
-            if mask.any():
-                a,b = boundary(pred),boundary(mask)
-                p = float((a & near(b)).sum()/a.sum().clamp_min(1))
-                r = float((b & near(a)).sum()/b.sum().clamp_min(1))
-                entry.update(iou=float((pred&mask).sum()/(pred|mask).sum()),
-                             small=float(mask.float().mean())<.05,spill=int((pred&~mask).sum()),
-                             f1=float(2*p*r/max(1e-9,p+r)))
-            results.append(entry)
-        pos = [x for x in results if "iou" in x]
-        small = [x for x in pos if x["small"]]
-        check(len(pos)==28 and len(small)==21,"area cohort")
-        print(json.dumps(dict(panel="493",seed=seed,arm=arm,mean_iou=statistics.mean(x["iou"] for x in pos),
-            small_iou=statistics.mean(x["iou"] for x in small),small_f1=statistics.mean(x["f1"] for x in small),
-            mean_spill=statistics.mean(x["spill"] for x in pos),
-            false_selection=sum(x["pixels"]>0 for x in results if "iou" not in x),rows=results)))
+    results = []
+    for i,mask in enumerate(gold):
+        pred = F.interpolate(output[i:i+1].float(),size=mask.shape,mode="nearest-exact")[0,0].bool()
+        entry = {"photo":ids[i],"pixels":int(pred.sum())}
+        if mask.any():
+            a,b = boundary(pred),boundary(mask)
+            p = float((a & near(b)).sum()/a.sum().clamp_min(1))
+            r = float((b & near(a)).sum()/b.sum().clamp_min(1))
+            entry.update(iou=float((pred&mask).sum()/(pred|mask).sum()),
+                         small=float(mask.float().mean())<.05,spill=int((pred&~mask).sum()),
+                         f1=float(2*p*r/max(1e-9,p+r)))
+        results.append(entry)
+    pos = [x for x in results if "iou" in x]
+    small = [x for x in pos if x["small"]]
+    check(len(pos)==28 and len(small)==21,"area cohort")
+    return dict(mean_iou=statistics.mean(x["iou"] for x in pos),
+        small_iou=statistics.mean(x["iou"] for x in small),small_f1=statistics.mean(x["f1"] for x in small),
+        mean_spill=statistics.mean(x["spill"] for x in pos),
+        false_selection=sum(x["pixels"]>0 for x in results if "iou" not in x),rows=results)
 
 
 def main(folder, aux):
