@@ -1,0 +1,67 @@
+{
+  "files": {
+    "train/gap-0/controls.jsonl.gz": {
+      "rows": 704,
+      "sha256": "aec8664dea4f62118aec1e1eb84eb183f07dcf659db994af98b58d1236990809"
+    },
+    "train/gap-0/inputs.jsonl.gz": {
+      "rows": 704,
+      "sha256": "8c42b545cd1971b22dd1a4c8765ad9dc12b19c961dc1f2c3450a81539afd3281"
+    },
+    "train/gap-0/key.jsonl.gz": {
+      "rows": 704,
+      "sha256": "34aaa5e0b93a81da80cc35f0232e84fb64f27b32205a9c09226e94445e1f4bf9"
+    },
+    "train/gap-64/controls.jsonl.gz": {
+      "rows": 704,
+      "sha256": "7641ccd73fa1a9a860a07c9279843c20cbbd14e2ae5f8db5c63a9b5b583fbed3"
+    },
+    "train/gap-64/inputs.jsonl.gz": {
+      "rows": 704,
+      "sha256": "7b1d7cf83f4b9fd6ecb1e685b762ea3ab8a18126684a6ebc67c646418574d264"
+    },
+    "train/gap-64/key.jsonl.gz": {
+      "rows": 704,
+      "sha256": "a29e157629e80cf6f4bc5f980908ceff0eb4e8ea6d7e2d1c0d07467564c95ea6"
+    },
+    "train/gap-8/controls.jsonl.gz": {
+      "rows": 704,
+      "sha256": "33edf5dcd0f0e8092339b5a1ff8f6fbb3960291ce9cf5fcf6c87121255ad3dd7"
+    },
+    "train/gap-8/inputs.jsonl.gz": {
+      "rows": 704,
+      "sha256": "2284f98f2bd0963bf6b14c615ad9e203830f36b3e215a4dc05e347762df59a04"
+    },
+    "train/gap-8/key.jsonl.gz": {
+      "rows": 704,
+      "sha256": "18774ed0d0e9f750b1f5aea89252aa7a56e764673a51698eb28a185800049636"
+    }
+  },
+  "frame_index": "Reuse #504 data/frames.jsonl.gz and materialized frames",
+  "id": "photo-history-instance-absence-v1",
+  "reviewed_pairs_sha256": "3d7d48c96bf74d6b1d16de62960096774258d4f5eefaa08689aae30401e68b11",
+  "source_asset_manifest_sha256": "edde0f8ff0b7596aff86b6ccd1786b5cafccbf4d1f6a5b5438576fc41d0584f0",
+  "source_commit": "75e33c7c40e66a0088e70626d5f9c3f8830a69c0",
+  "source_frame_index_sha256": "39590bc1ad6fedbdbe02fc99b9788fc2f24a63165fa3aae3194fe56bdc7c1e58",
+  "split": "train",
+  "views": {
+    "0": {
+      "quartets": 176,
+      "rows": 704,
+      "source_clusters": 22,
+      "worlds": 44
+    },
+    "64": {
+      "quartets": 176,
+      "rows": 704,
+      "source_clusters": 22,
+      "worlds": 44
+    },
+    "8": {
+      "quartets": 176,
+      "rows": 704,
+      "source_clusters": 22,
+      "worlds": 44
+    }
+  }
+}
