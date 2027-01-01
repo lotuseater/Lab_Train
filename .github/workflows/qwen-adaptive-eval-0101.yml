@@ -1,0 +1,45 @@
+name: Score frozen Qwen masks with the adaptive refiner
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/qwen-adaptive-eval-0101.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'qwen-adaptive-eval-cv-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/photo-coordinate-control-v1
+            candidates/photo-history-diverse-v1
+            candidates/independent-photo-history-v1
+            candidates/independent-photo-history-v2
+            candidates/real-photo-referents-v1
+            candidates/real-photo-small-adjacent-v1
+            candidates/real-photo-point-authority-v2
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: 6bece377fa0d5c2f9b1e35e29ae6c4e4ef3bf05a
+          path: refiner
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-outlines-20270101
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: 18411009764
+          run-id: 53163692728
+          github-token: ${{ github.token }}
+          path: /tmp/frozen-predictions
+      - run: python3 -m pip install Pillow==13.0.0 scipy==1.16.3 requests==2.32.5
+      - run: |
+          test "$(git -C refiner rev-parse HEAD)" = 6bece377fa0d5c2f9b1e35e29ae6c4e4ef3bf05a
+          g++ -std=c++23 -O2 -Wall -Wextra -Werror refiner/candidates/real-photo-outlines-20270101/adaptive-mask.cpp -o /tmp/adaptive-mask
+          python3 candidates/photo-coordinate-control-v1/assemble.py sequence --assets candidates/photo-coordinate-control-v1/assets --out /tmp/coord-data --frames /tmp/coord-frames
+          diff -qr candidates/photo-coordinate-control-v1/data /tmp/coord-data
+          python3 -u candidates/real-photo-point-authority-v2/evaluate-predicted-refinement.py /tmp/frozen-predictions/qwen-masks.jsonl /tmp/coord-frames /tmp/adaptive-mask
