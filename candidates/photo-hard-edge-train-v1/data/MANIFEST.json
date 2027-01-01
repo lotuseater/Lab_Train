@@ -1,0 +1,33 @@
+{
+  "asset_manifest_sha256": "64cc5b9872e907ea596f0713515c329119f16e53b584695c96ce23f580117b95",
+  "files": {
+    "frames.jsonl.gz": {
+      "rows": 950,
+      "sha256": "c5afe32d384c173167618b8748f138dfb388f6fa3757c5e0c1854c82f0ff24a6"
+    },
+    "train/controls.jsonl.gz": {
+      "rows": 1520,
+      "sha256": "dbdbe040d51cd4e4def52c4d0846877e727eba87a06bce665d346dabe7d87d3c"
+    },
+    "train/inputs.jsonl.gz": {
+      "rows": 1520,
+      "sha256": "6fbba702da2089315d6cade93729b97d5ff02bec069300220d0e3853478fbfa3"
+    },
+    "train/key.jsonl.gz": {
+      "rows": 1520,
+      "sha256": "ca49b3b62c4fe8782a6783475c87dda71eccc0e1ec0410b0bc7cbee518cd8a65"
+    }
+  },
+  "folded_worlds": {
+    "0": 20,
+    "1": 19,
+    "2": 19,
+    "3": 19,
+    "4": 18
+  },
+  "id": "photo-hard-edge-train-v1",
+  "pairs": 760,
+  "rows": 1520,
+  "split": "train",
+  "worlds": 95
+}
