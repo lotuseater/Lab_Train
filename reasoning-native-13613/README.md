@@ -12,3 +12,23 @@ mentions the common conclusion, partial substitutes an unrelated fact.
 All three should answer unknown. The independent seed and vocabulary
 do not remove the structural similarity to #478 and #479. Do not treat
 translations or prompt variants as independent samples.
+
+## W72 evaluation twin
+
+The Native B2 bank formal-v1-w72-trait uses w72-trait/ only for evaluation
+of saved W72 readers. Training, digits, held_all and other are identical
+to W72. The replacement files use the original #480 ID and group, and
+add panel and a split-local index. Each contains 64 answerable rows,
+then their 64 unknown controls in the same order.
+
+|Native split|First half|Second half|
+|---|---|---|
+|dev|direct|missing|
+|words|front|contrast|
+|long|novel|partial|
+
+These split names are transport slots. In particular long does not measure
+length generalization. Aggregate by panel and group. Never combine these
+with #480 as independent observations. Rebuild with Python 3.11+
+using `python3 twin.py NEW_DIRECTORY` with the W72 tree present. Gzip
+headers can vary across Python versions. Native uses the committed bytes.
