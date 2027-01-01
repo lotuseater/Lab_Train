@@ -1,0 +1,24 @@
+name: Train compact photo memory controls
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/vision-photo-stress-0101.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'vision-photo-stress-cpu-0101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            candidates/real-photo-point-authority-v2
+            candidates/real-photo-small-adjacent-v1
+      - run: python3 -m pip install Pillow==13.0.0
+      - run: python3 -m pip install torch==2.9.1+cpu --index-url https://download.pytorch.org/whl/cpu
+      - run: |
+          python3 candidates/real-photo-point-authority-v2/photo-history.py /tmp/photo-memory --gap 0
+          python3 -u candidates/real-photo-point-authority-v2/photo-memory-probe.py /tmp/photo-memory
