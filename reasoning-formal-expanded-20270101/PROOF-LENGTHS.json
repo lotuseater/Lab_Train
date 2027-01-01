@@ -1,0 +1,31 @@
+{
+  "complete_worlds_at_512": 60,
+  "complete_worlds_at_704": 256,
+  "inclusive_bucket_upper_bounds": [
+    384,
+    512,
+    576,
+    640,
+    704
+  ],
+  "max_prompt_newline_answer": {
+    "en": 500,
+    "uk": 684
+  },
+  "proof_sha256": "d853446963797d2691da41a118ac1b4a31d5afcb002b06ad84bbf7457fb4e64b",
+  "rows": 6144,
+  "rows_by_language_and_bucket_end": {
+    "en": {
+      "384": 1887,
+      "512": 1185
+    },
+    "uk": {
+      "512": 1548,
+      "576": 825,
+      "640": 510,
+      "704": 189
+    }
+  },
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "worlds": 256
+}
