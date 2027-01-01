@@ -1,0 +1,41 @@
+{
+  "cpu_workflow": "https://github.com/lotuseater/Lab_Train/actions/runs/53115269416",
+  "job_id": 164477996761,
+  "workflow_head": "cfde9d7a35b698823a018efc2ff13d48e8101240",
+  "pillow": "13.0.0",
+  "checks": [
+    "all PNG and mask SHA-256 and frame sizes verified",
+    "source, photo ID, and creator split isolation",
+    "individual instance mask and background anchor validation",
+    "24 by 24 round-trip and source-frame mask fidelity",
+    "same-photo same-prompt controls and answers",
+    "two exports byte-identical"
+  ],
+  "held": {
+    "backgrounds": 5,
+    "codec_anchor_hits": 11,
+    "codec_iou_mean": 0.8821,
+    "codec_iou_min": 0.7811,
+    "exclusive_mask_interior": 6,
+    "inputs_sha256": "a85a5d638b9fdc4d1212e83176865c3539f9c2716b2502a894fe4db902a37c10",
+    "masks": 11,
+    "parent_reviewed": 5,
+    "photos": 5,
+    "positive_pairs_per_language": 7,
+    "rows": 32,
+    "targets_sha256": "e7cdc27c5856e6c83446b7f2c58565a678928ee958af356e5be08ce9a23ccd9b"
+  },
+  "train": {
+    "backgrounds": 3,
+    "codec_anchor_hits": 15,
+    "codec_iou_mean": 0.7903,
+    "codec_iou_min": 0.406,
+    "inputs_sha256": "d713ef69a43457f3f82949129adfc27cacae02fd17347d084327b02682c2f893",
+    "masks": 16,
+    "parent_reviewed": 16,
+    "photos": 7,
+    "positive_pairs_per_language": 11,
+    "rows": 38,
+    "targets_sha256": "941e4fdfbe3109378042b47d7ca7eea84f129067e40598c3873933cef4e39980"
+  }
+}

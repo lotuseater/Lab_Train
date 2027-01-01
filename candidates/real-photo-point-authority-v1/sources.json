@@ -1,0 +1,526 @@
+{
+  "schema": "real-photo-point-authority-v1",
+  "background_review": "Visual review against the exact packaged PNGs, BOARD 13501 follow-up. Points use zero-based packaged pixels.",
+  "photos": [
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "707742c71cffd0ac",
+      "split": "train",
+      "group": "oi-flickr-2829066787",
+      "creator": "https://www.flickr.com/photos/farmking",
+      "flickr_id": "2829066787",
+      "image": "train/images/707742c71cffd0ac.png",
+      "image_sha256": "0f46e47e7fcb39db62780000056aa9ed875c5b70efd6f6b3fd4cc5bbe2d52f4f",
+      "size": [
+        448,
+        300
+      ],
+      "source_rights": "https://www.flickr.com/photos/farmking/2829066787",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "707742c71cffd0ac-0",
+          "mask": "train/masks/707742c71cffd0ac-0.png",
+          "sha256": "29e1f8512d3afe38cc734d4a90208769674e4ac6f611e1de7fcbb50210e32f73",
+          "point": [
+            532,
+            401
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "707742c71cffd0ac-1",
+          "mask": "train/masks/707742c71cffd0ac-1.png",
+          "sha256": "26f5e07867bafab1844150ef38f235675499f36dc4374121bf4d95073cdb520d",
+          "point": [
+            320,
+            635
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        410,
+        205,
+        "plain red blanket surface"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "5be7cdc013e0dbb8",
+      "split": "train",
+      "group": "oi-flickr-12009775244",
+      "creator": "https://www.flickr.com/photos/96828128@N02",
+      "flickr_id": "12009775244",
+      "image": "train/images/5be7cdc013e0dbb8.png",
+      "image_sha256": "df4b043c0b78a84375a8f94fcb17d9339b268afe037548a4c3155885a9b12e19",
+      "size": [
+        448,
+        252
+      ],
+      "source_rights": "https://www.flickr.com/photos/96828128@N02/12009775244",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "5be7cdc013e0dbb8-0",
+          "mask": "train/masks/5be7cdc013e0dbb8-0.png",
+          "sha256": "61c35eddeaded4470b3fd38793e3577c8a0e6495f3ab777b1e1e98020f735d41",
+          "point": [
+            340,
+            163
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "5be7cdc013e0dbb8-1",
+          "mask": "train/masks/5be7cdc013e0dbb8-1.png",
+          "sha256": "0885e0bae0fc55e84d91a20fafe37094e952f28097661f0bf58ef9a23d94ccd5",
+          "point": [
+            747,
+            526
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "5d0595903ab095e4",
+      "split": "train",
+      "group": "oi-flickr-459331914",
+      "creator": "https://www.flickr.com/photos/ryusuke",
+      "flickr_id": "459331914",
+      "image": "train/images/5d0595903ab095e4.png",
+      "image_sha256": "214549000b864bdf3f8490911e74d554c866868572249b143a0453e04abe3611",
+      "size": [
+        448,
+        336
+      ],
+      "source_rights": "https://www.flickr.com/photos/ryusuke/459331914",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "5d0595903ab095e4-0",
+          "mask": "train/masks/5d0595903ab095e4-0.png",
+          "sha256": "92e1dddb6dde1dec7660f5bb634425e1320df55489c17d19b5d2c9e22331dca9",
+          "point": [
+            727,
+            451
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "5d0595903ab095e4-1",
+          "mask": "train/masks/5d0595903ab095e4-1.png",
+          "sha256": "603f13b434dfabf08d73da7ab214ff52ab0668d4609ac4b62f3f70561c696527",
+          "point": [
+            479,
+            501
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "5d0595903ab095e4-2",
+          "mask": "train/masks/5d0595903ab095e4-2.png",
+          "sha256": "beebfea5ed5fa1b4fc8cd052354e037029ff8f44149347467db58802fa0712fc",
+          "point": [
+            172,
+            355
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        315,
+        305,
+        "gravel ground"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "bb84f05ea3bd7765",
+      "split": "train",
+      "group": "oi-flickr-5815636649",
+      "creator": "https://www.flickr.com/photos/candylynn",
+      "flickr_id": "5815636649",
+      "image": "train/images/bb84f05ea3bd7765.png",
+      "image_sha256": "c1efde6693644a2afad7338da97724ad3bc66f210752734f39695c6107a893d7",
+      "size": [
+        448,
+        324
+      ],
+      "source_rights": "https://www.flickr.com/photos/candylynn/5815636649",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "bb84f05ea3bd7765-0",
+          "mask": "train/masks/bb84f05ea3bd7765-0.png",
+          "sha256": "ebf4fc610c6b0e01cdc77fd55a669c0407b5547ed3809d3c914c7437369b2b31",
+          "point": [
+            763,
+            542
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "bb84f05ea3bd7765-1",
+          "mask": "train/masks/bb84f05ea3bd7765-1.png",
+          "sha256": "d99b9a42a0f2c43cfcfc9246b51505e89f8a5a6e9e09a4deafe2bbaabc860e84",
+          "point": [
+            251,
+            653
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        226,
+        91,
+        "gravel behind fence"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "567c0eb6e875f9a7",
+      "split": "train",
+      "group": "oi-flickr-8686139357",
+      "creator": "https://www.flickr.com/photos/agx2digi",
+      "flickr_id": "8686139357",
+      "image": "train/images/567c0eb6e875f9a7.png",
+      "image_sha256": "614b85d9afb1fb042996d620dcb61ca6a710d0686c52a3cc0cbfa360a8fd0a5e",
+      "size": [
+        448,
+        226
+      ],
+      "source_rights": "https://www.flickr.com/photos/agx2digi/8686139357",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "567c0eb6e875f9a7-0",
+          "mask": "train/masks/567c0eb6e875f9a7-0.png",
+          "sha256": "e34fc2cc6fd0d49ed8bc62d1a57546fadf875f2321efe31ffe664a7811de308b",
+          "point": [
+            834,
+            640
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "567c0eb6e875f9a7-1",
+          "mask": "train/masks/567c0eb6e875f9a7-1.png",
+          "sha256": "9db872997a731558ddb3a503f91423510e082b3fdd2bba8bd49e0155aea455e7",
+          "point": [
+            349,
+            556
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "417a41d1cb484a8a",
+      "split": "train",
+      "group": "oi-flickr-5063526579",
+      "creator": "https://www.flickr.com/photos/ganeshbrhills",
+      "flickr_id": "5063526579",
+      "image": "train/images/417a41d1cb484a8a.png",
+      "image_sha256": "77750003f43f98bac9a8568d13a9a2f25552708dcef064d24aceb6e929cb96d0",
+      "size": [
+        448,
+        299
+      ],
+      "source_rights": "https://www.flickr.com/photos/ganeshbrhills/5063526579",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "417a41d1cb484a8a-0",
+          "mask": "train/masks/417a41d1cb484a8a-0.png",
+          "sha256": "6f5bacada92694173eac982326a9e7399ab6fa329aeaef0e1bbc96fef67262a2",
+          "point": [
+            327,
+            745
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "417a41d1cb484a8a-1",
+          "mask": "train/masks/417a41d1cb484a8a-1.png",
+          "sha256": "ee3076b43ea4cab7bb999ebaf72b5139071c468f76469e2a4fa580e89300e75a",
+          "point": [
+            937,
+            211
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "40a6a19e94fa6b0d",
+      "split": "train",
+      "group": "oi-flickr-3877199569",
+      "creator": "https://www.flickr.com/photos/foolonhill",
+      "flickr_id": "3877199569",
+      "image": "train/images/40a6a19e94fa6b0d.png",
+      "image_sha256": "04b15f0c5d3bf68ba12c42c781e6b9649cfa73f53980520954a5c17227a79a69",
+      "size": [
+        343,
+        448
+      ],
+      "source_rights": "https://www.flickr.com/photos/foolonhill/3877199569",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "40a6a19e94fa6b0d-0",
+          "mask": "train/masks/40a6a19e94fa6b0d-0.png",
+          "sha256": "33a993a4a45e89a6515486187761d6727a98a1d0d7734693ba4b78e19c186cdd",
+          "point": [
+            442,
+            841
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "40a6a19e94fa6b0d-1",
+          "mask": "train/masks/40a6a19e94fa6b0d-1.png",
+          "sha256": "08e320f318cc649a10c930a7825594205e663ded6be81949e6656fb9dc7043a4",
+          "point": [
+            626,
+            378
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "40a6a19e94fa6b0d-2",
+          "mask": "train/masks/40a6a19e94fa6b0d-2.png",
+          "sha256": "1e551729a7f3446b6656955d0b2d7bc4e55ac4182db0e3f792cac1da68ef8283",
+          "point": [
+            690,
+            640
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "02eaecd683dbdb9f",
+      "split": "held",
+      "group": "oi-flickr-7308579380",
+      "creator": "https://www.flickr.com/photos/thebokeeffect",
+      "flickr_id": "7308579380",
+      "image": "held/images/02eaecd683dbdb9f.png",
+      "image_sha256": "786466d0ec55e6a5f39f3e303a93eadef4c690d3ef8cdaf22385726da5380aba",
+      "size": [
+        448,
+        251
+      ],
+      "source_rights": "https://www.flickr.com/photos/thebokeeffect/7308579380",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "02eaecd683dbdb9f-0",
+          "mask": "held/masks/02eaecd683dbdb9f-0.png",
+          "sha256": "f0b9689773ebd5379181bdd0abe8e873e9e670c30cf28ca83f082a72473e7098",
+          "point": [
+            356,
+            100
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "02eaecd683dbdb9f-1",
+          "mask": "held/masks/02eaecd683dbdb9f-1.png",
+          "sha256": "9914e9885a5a553f83927d1016613136a6a462d9df661e4d7d27486d169160a7",
+          "point": [
+            553,
+            508
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "02eaecd683dbdb9f-2",
+          "mask": "held/masks/02eaecd683dbdb9f-2.png",
+          "sha256": "98527d840741da34c89f396c49106fe3a6c1404b617a3cd7f95785ddbb503d04",
+          "point": [
+            881,
+            168
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        40,
+        213,
+        "tablecloth between utensils"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v2",
+      "ref": "e5621b6bb519aa5ceb72d5e63ec2211239a3e3f9",
+      "id": "976649e55a61ced7",
+      "split": "held",
+      "group": "oi-flickr-5212109808",
+      "creator": "https://www.flickr.com/photos/mdpettitt",
+      "flickr_id": "5212109808",
+      "image": "held/images/976649e55a61ced7.png",
+      "image_sha256": "d8cb73a2061d645d1ce166ff9f50d8a6bf6e728069c926963d7a8bfe42c5a41c",
+      "size": [
+        448,
+        298
+      ],
+      "source_rights": "https://www.flickr.com/photos/mdpettitt/5212109808",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "976649e55a61ced7-0",
+          "mask": "held/masks/976649e55a61ced7-0.png",
+          "sha256": "666ce3e104ec2a8846bebc71a5b4861b2dcfe4d01cab56624e1936ca2e119061",
+          "point": [
+            468,
+            266
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "976649e55a61ced7-1",
+          "mask": "held/masks/976649e55a61ced7-1.png",
+          "sha256": "1ace7fa3774ae9b0ff8a5c8540b2fe5d2249388336a133940c4026112f3dbeab",
+          "point": [
+            530,
+            620
+          ],
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        403,
+        166,
+        "bare wooden tabletop"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v1",
+      "ref": "16ae203061e5404b5640017f37b4d0c40945f677",
+      "id": "09f8e760f60df0da",
+      "split": "held",
+      "group": "oi-flickr-207320225",
+      "creator": "https://www.flickr.com/photos/pathfinderlinden",
+      "flickr_id": "207320225",
+      "image": "held/images/09f8e760f60df0da.png",
+      "image_sha256": "d6ecc5b246115e83432ac771ab79c54d29bde166ec672d4287e24d58c7376204",
+      "size": [
+        448,
+        299
+      ],
+      "source_rights": "https://www.flickr.com/photos/pathfinderlinden/207320225",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "09f8e760f60df0da-cat-left",
+          "mask": "held/masks/09f8e760f60df0da-cat-left.png",
+          "sha256": "291b394d05dc250804838d843388daf8e4de69f840c887d92faa4d69658338c6",
+          "point": null,
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "09f8e760f60df0da-cat-right",
+          "mask": "held/masks/09f8e760f60df0da-cat-right.png",
+          "sha256": "4d5327273449e53f1842540f5894865615dae9d7220c5d978063593f79db04e9",
+          "point": null,
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        93,
+        253,
+        "plain blue blanket surface"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v1",
+      "ref": "16ae203061e5404b5640017f37b4d0c40945f677",
+      "id": "97a73a0bb5d24ed8",
+      "split": "held",
+      "group": "oi-flickr-3838342976",
+      "creator": "https://www.flickr.com/photos/armydre2008",
+      "flickr_id": "3838342976",
+      "image": "held/images/97a73a0bb5d24ed8.png",
+      "image_sha256": "e9b2a8693a2481f961398371c17a9642202137eb658316afed995882d4cd1cdb",
+      "size": [
+        448,
+        336
+      ],
+      "source_rights": "https://www.flickr.com/photos/armydre2008/3838342976",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "97a73a0bb5d24ed8-cat-left",
+          "mask": "held/masks/97a73a0bb5d24ed8-cat-left.png",
+          "sha256": "bf968c88e1e8e1d6fa819311db248f65461806733f9c9188fd1c81481372c525",
+          "point": null,
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "97a73a0bb5d24ed8-cat-right",
+          "mask": "held/masks/97a73a0bb5d24ed8-cat-right.png",
+          "sha256": "a31c4f6685e4c85eefc0f8df7d1757acdc9f8c76c33ebb3ddbee201b8bb8b2f0",
+          "point": null,
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        222,
+        100,
+        "bare carpet"
+      ]
+    },
+    {
+      "dir": "real-photo-referents-v1",
+      "ref": "16ae203061e5404b5640017f37b4d0c40945f677",
+      "id": "ab59703165cd4e16",
+      "split": "held",
+      "group": "oi-flickr-16734351962",
+      "creator": "https://www.flickr.com/photos/alachuacounty",
+      "flickr_id": "16734351962",
+      "image": "held/images/ab59703165cd4e16.png",
+      "image_sha256": "e32de57753bc20940911e254540bd6483f5318d8f6b68a72b865a27b59ba303c",
+      "size": [
+        448,
+        321
+      ],
+      "source_rights": "https://www.flickr.com/photos/alachuacounty/16734351962",
+      "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+      "targets": [
+        {
+          "id": "ab59703165cd4e16-cat-left",
+          "mask": "held/masks/ab59703165cd4e16-cat-left.png",
+          "sha256": "a614440d2be8781357e11ad7c4ada29c78361c9b58ee70713c27a6b7bd435ab8",
+          "point": null,
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "ab59703165cd4e16-cat-right",
+          "mask": "held/masks/ab59703165cd4e16-cat-right.png",
+          "sha256": "5489303429957cb72b2096aa3a9c567d7b40e0845b4a1e05d82f326e42bdddf1",
+          "point": null,
+          "annotation_license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "background": [
+        400,
+        73,
+        "blank white backdrop"
+      ]
+    }
+  ]
+}
