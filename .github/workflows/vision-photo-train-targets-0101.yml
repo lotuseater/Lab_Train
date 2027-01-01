@@ -21,11 +21,37 @@ jobs:
             candidates/real-photo-semantic-referents-v1/data/train
       - name: Prepare train-only targets and verify exact reconstruction
         run: |
-          python3 -m pip install Pillow==13.0.0
+          python3 -m pip install Pillow==13.0.0 tokenizers==0.22.2
           python3 -B candidates/real-photo-outlines-20270101/export-semantic-train.py --out "$RUNNER_TEMP/semantic-train"
           python3 -B candidates/real-photo-outlines-20270101/export-semantic-train.py --out "$RUNNER_TEMP/semantic-repeat"
           cmp "$RUNNER_TEMP/semantic-train/train.jsonl" "$RUNNER_TEMP/semantic-repeat/train.jsonl"
           cmp "$RUNNER_TEMP/semantic-train/audit.json" "$RUNNER_TEMP/semantic-repeat/audit.json"
+      - name: Measure exact public 9B tokenizer answer lengths
+        run: |
+          python3 - <<'PY'
+          import collections, hashlib, json, os, pathlib, statistics, urllib.request
+          from tokenizers import Tokenizer
+          root = pathlib.Path(os.environ["RUNNER_TEMP"]) / "semantic-train"
+          rev = "68c46c4b3498877f3ef123c856ecfde50c39f404"
+          url = f"https://huggingface.co/Qwen/Qwen3.5-9B-Base/resolve/{rev}/tokenizer.json"
+          with urllib.request.urlopen(url, timeout=90) as source:
+              raw = source.read()
+          tok = Tokenizer.from_str(raw.decode())
+          buckets = collections.defaultdict(list)
+          for line in (root / "train.jsonl").read_text().splitlines():
+              row = json.loads(line)
+              packed = json.dumps(row["answer"], ensure_ascii=False, separators=(",",":"))
+              name = row["task"] + "/" + row["answer"]["status"]
+              for prefix in (""," "):
+                  length = len(tok.encode(prefix+packed, add_special_tokens=False).ids)
+                  buckets[(name,prefix)].append(length)
+          report = {"revision":rev,"tokenizer_sha256":hashlib.sha256(raw).hexdigest(),"buckets":{}}
+          for (name,prefix), lengths in buckets.items():
+              report["buckets"][name + ("/blank-prefix" if prefix else "/no-prefix")] = {
+                  "rows":len(lengths),"tokens":sum(lengths),"median":statistics.median(lengths),"max":max(lengths)}
+          (root / "token-dose.json").write_text(json.dumps(report,indent=2)+"\n")
+          print(json.dumps(report))
+          PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: semantic-train-target-verification
