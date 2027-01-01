@@ -42,13 +42,57 @@ def main():
     args = parser.parse_args()
     here = Path(__file__).resolve().parent
     repo = here.parents[1]
-    bank = repo / "candidates/real-photo-point-authority-v1"
-    photos = json.loads((bank / "sources.json").read_text())["photos"]
-    lookup = {row["image_sha256"]: row for row in photos if row["split"] == "held"}
     report = json.loads(args.native_result.read_text())
     identity = report["picture_stream"]["open_identity"]
+    present_manifest = args.held.parent / "MANIFEST.json"
+    grid = identity.get("grid", 24)
+    if type(grid) is not int or grid not in (24, 48, 64):
+        raise ValueError("unsupported Native mask grid")
+    if identity.get("format", "rle-row-major-background-first-v1") != "rle-row-major-background-first-v1":
+        raise ValueError("unsupported Native mask format")
+    manifest = {}
+    if present_manifest.is_file():
+        manifest_bytes = present_manifest.read_bytes()
+        if hashlib.sha256(manifest_bytes).hexdigest() != identity.get("manifest_sha256"):
+            raise ValueError("Native grid manifest digest mismatch")
+        manifest = json.loads(manifest_bytes)
+        if manifest["grid_size"] != grid or manifest["format"] != f"point-authority-{grid}-rle-v1":
+            raise ValueError("Native grid disagrees with the pinned input pack")
+        data = present_manifest.parent
+        verified = {}
+        for name in ("sources.jsonl", "held/masks.jsonl"):
+            path = data / name
+            payload = path.read_bytes()
+            if hashlib.sha256(payload).hexdigest() != manifest["files"][name]:
+                raise ValueError(f"pinned metadata digest mismatch: {name}")
+            verified[name] = [json.loads(line) for line in payload.splitlines()]
+        masks_by_photo = {}
+        for row in verified["held/masks.jsonl"]:
+            if row["mask_sha256"] != manifest["files"][row["mask"]]:
+                raise ValueError(f"mask hash differs from manifest: {row['mask']}")
+            masks_by_photo.setdefault(row["photo_id"], []).append({
+                "id": row["target_id"], "mask": row["mask"], "sha256": row["mask_sha256"],
+            })
+        lookup = {}
+        for row in verified["sources.jsonl"]:
+            if row["split"] != "held":
+                continue
+            if row["image_sha256"] != manifest["files"][row["image"]]:
+                raise ValueError(f"image hash differs from manifest: {row['image']}")
+            lookup[row["image"]] = {
+                **row, "id": row["photo_id"], "targets": masks_by_photo.pop(row["photo_id"]),
+            }
+        if masks_by_photo:
+            raise ValueError("pinned masks without source photos")
+    else:
+        if grid != 24 or identity.get("manifest_sha256"):
+            raise ValueError("a different mask grid requires a verified pack manifest")
+        bank = repo / "candidates/real-photo-point-authority-v1"
+        photos = json.loads((bank / "sources.json").read_text())["photos"]
+        lookup = {row["image_sha256"]: row for row in photos if row["split"] == "held"}
     for name, field in (("inputs.jsonl", "held_inputs_sha256"), ("targets.jsonl", "held_targets_sha256")):
-        if hashlib.sha256((args.held / name).read_bytes()).hexdigest() != identity[field]:
+        digest = hashlib.sha256((args.held / name).read_bytes()).hexdigest()
+        if digest != identity[field] or (manifest and digest != manifest["files"]["held/" + name]):
             raise ValueError(f"Native held digest mismatch: {name}")
     inputs = by_id(read_lines(args.held / "inputs.jsonl"))
     targets = by_id(read_lines(args.held / "targets.jsonl"))
@@ -59,8 +103,8 @@ def main():
     assets = {}
     for row_id, row in inputs.items():
         target = targets[row_id]
-        photo = lookup[row["image_sha256"]]
-        source = repo / "candidates" / photo["dir"] / "data"
+        photo = lookup[row["image"] if manifest else row["image_sha256"]]
+        source = data if manifest else repo / "candidates" / photo["dir"] / "data"
         photo_id = photo["id"]
         if photo_id not in assets:
             assets[photo_id] = {
@@ -78,11 +122,13 @@ def main():
                 raise ValueError(f"Native photo or anchor mismatch: {row_id}")
         cases.append({
             "id": row_id, "photo_id": photo_id, "group": target["pair_group"],
-            "language": row["language"], "target_id": target["mask_id"], "anchor": row["anchor"],
+            "language": target["language"] if manifest else row["language"],
+            "target_id": target["target_id"] if manifest else target["mask_id"], "anchor": row["anchor"],
             "normal": arms["normal"][row_id]["text"], "none": arms["none"][row_id]["text"],
+            "normal_stop": arms["normal"][row_id]["stop"], "none_stop": arms["none"][row_id]["stop"],
         })
     result = subprocess.run(["node", str(here / "score-native-point-outlines.mjs")],
-                            input=json.dumps({"cases": cases, "assets": assets}), text=True,
+                            input=json.dumps({"cases": cases, "assets": assets, "grid": grid}), text=True,
                             capture_output=True, check=True)
     scores = json.loads(result.stdout)
     scores["native_report_sha256"] = hashlib.sha256(args.native_result.read_bytes()).hexdigest()
