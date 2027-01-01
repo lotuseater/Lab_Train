@@ -1,5 +1,8 @@
 import fs from "node:fs";
 import {maskScore, refineMask} from "./multi-seed.mjs";
+import {refinePointMask} from "./point-refinement.mjs";
+
+const adaptive = process.argv[2];
 
 function contrastingEdges(mask, rgb, width, height) {
   let hits = 0, contrast = 0;
@@ -35,8 +38,8 @@ function sourceMask(encoded, grid, width, height) {
 }
 
 function mean(values) { return values.reduce((a,b)=>a+b,0)/values.length; }
-const {cases,assets} = JSON.parse(fs.readFileSync(0,"utf8"));
-const records = cases.flatMap(row => [24,48].map(grid => {
+const {cases,assets,grids = [24,48]} = JSON.parse(fs.readFileSync(0,"utf8"));
+const records = cases.flatMap(row => grids.map(grid => {
   const asset = assets[row.photo];
   const [width,height] = asset.size;
   const rgb = Buffer.from(asset.rgb,"base64");
@@ -47,9 +50,12 @@ const records = cases.flatMap(row => [24,48].map(grid => {
   const candidate = contrastingEdges(base.mask,rgb,width,height);
   const gate = base.applied && raw[anchor] && base.mask[anchor] &&
     candidate >= initial*1.10 && candidate-initial >= 3;
+  const trial = adaptive && refinePointMask(raw,rgb,width,height,grid,anchor,adaptive);
   const expected = Buffer.from(row.gold,"base64");
   return {
     photo:row.photo, target:row.id, grid, gate:Boolean(gate), applied:base.applied,
+    ...(trial ? {adaptive:maskScore(expected,trial.mask,width,height), decision:trial.reason ?? "applied",
+      rawHit:Boolean(raw[anchor]), adaptiveHit:Boolean(trial.mask[anchor]), info:trial.info} : {}),
     rawContrast:initial, refinedContrast:candidate,
     raw:maskScore(expected,raw,width,height),
     refined:maskScore(expected,base.mask,width,height),
@@ -63,16 +69,18 @@ const averages = (rows, arm) => ({
   belowRaw:rows.filter(row=>row[arm].iou<row.raw.iou).length,
   aboveRaw:rows.filter(row=>row[arm].iou>row.raw.iou).length,
 });
-const summary = Object.fromEntries([24,48].map(grid => {
+const summary = Object.fromEntries(grids.map(grid => {
   const rows = records.filter(row=>row.grid===grid);
   const photos = [...new Set(rows.map(row=>row.photo))];
-  const clusters = Object.fromEntries(["refined","gated"].map(arm => {
+  const clusters = Object.fromEntries(["refined","gated",...(adaptive ? ["adaptive"] : [])].map(arm => {
     const shifts = photos.map(photo=>mean(rows.filter(row=>row.photo===photo).map(row=>row[arm].iou-row.raw.iou)));
     return [arm,{wins:shifts.filter(v=>v>1e-12).length,losses:shifts.filter(v=>v< -1e-12).length}];
   }));
   return [grid,{rows:rows.length,photos:photos.length,
     raw:averages(rows,"raw"),refined:averages(rows,"refined"),gated:averages(rows,"gated"),
     existingApplied:rows.filter(row=>row.applied).length,gateAccepted:rows.filter(row=>row.gate).length,
+    ...(adaptive ? {adaptive:averages(rows,"adaptive"),accepted:rows.filter(r=>r.decision==="applied").length,
+      anchorLoss:rows.filter(r=>r.rawHit&&!r.adaptiveHit).length,rawMiss:rows.filter(r=>!r.rawHit).length} : {}),
     clusters}];
 }));
 console.log(JSON.stringify({summary,records}));

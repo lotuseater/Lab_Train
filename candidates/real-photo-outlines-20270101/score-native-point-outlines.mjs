@@ -2,7 +2,10 @@ import {photoOutcomes} from "./photo-outcomes.mjs";
 import fs from "node:fs";
 import {performance} from "node:perf_hooks";
 import {deflateRawSync} from "node:zlib";
-import {maskScore, refineMask} from "./multi-seed.mjs";
+import {maskScore} from "./multi-seed.mjs";
+import {refinePointMask} from "./point-refinement.mjs";
+
+const adaptive = process.argv[2];
 
 function decode(text, stop, width, height, gridSize) {
   if (stop !== "eos") return {status:"incomplete",mask:null};
@@ -98,12 +101,14 @@ const rows = cases.map(row => {
   const [width,height] = asset.size;
   const raw = decode(row.normal,row.normal_stop,width,height,grid);
   const none = decode(row.none,row.none_stop,width,height,grid);
+  if (!Array.isArray(row.anchor) || row.anchor.length !== 2 ||
+      row.anchor.some(v => !Number.isInteger(v) || v < 0 || v > 1000)) throw new Error("bad anchor");
+  const selectedPixel = sourcePixel(row.anchor[1],height)*width + sourcePixel(row.anchor[0],width);
   const start = performance.now();
-  const stage = raw.mask ? refineMask(raw.mask,asset.rgb,width,height) : {applied:false,seedCount:0,reason:raw.status};
+  const stage = raw.mask ? refinePointMask(raw.mask,asset.rgb,width,height,grid,selectedPixel,adaptive) : {applied:false,seedCount:0,reason:raw.status};
   const seconds = raw.mask ? (performance.now()-start)/1000 : 0;
   const expected = row.target_id === null ? null : asset.masks[row.target_id];
   if (row.target_id !== null && !expected) throw new Error("unknown target mask: " + row.id);
-  const selectedPixel = sourcePixel(row.anchor[1],height)*width + sourcePixel(row.anchor[0],width);
   const measure = candidate => {
     const anchorHit = Boolean(candidate.mask?.[selectedPixel]);
     if (!expected) return {status:candidate.status,anchorHit,
@@ -116,14 +121,14 @@ const rows = cases.map(row => {
       pass:metrics.iou>=.5 && metrics.iou>donorIoU};
   };
   const refined = {status:raw.status,mask:stage.mask ?? raw.mask};
-  if (exportEdits && raw.mask) {
+  if (exportEdits && raw.mask?.[selectedPixel]) {
     const compact = mask => deflateRawSync(mask).toString("base64");
     edits.push({id:row.id,photo_id:row.photo_id,raw:compact(raw.mask),refined:compact(refined.mask)});
   }
   const {normal, none: noPhoto, ...identity} = row;
   return {...identity,sourcePixels:width*height,targetPixels:expected?.reduce((n,p) => n+p, 0) ?? null,
     raw:measure(raw),refined:measure(refined),none:measure(none),
-    refinement:{applied:stage.applied,seedCount:stage.seedCount,reason:stage.reason ?? null,seconds}};
+    refinement:{applied:stage.applied,seedCount:stage.seedCount,reason:stage.reason ?? null,seconds,info:stage.info}};
 });
 const cohorts = Object.fromEntries(["en","uk"].map(language=>[language,score(rows.filter(r=>r.language===language))]));
-console.log(JSON.stringify({klt:false,grid,all:score(rows),cohorts,rows,...(exportEdits ? {edits} : {})}));
+console.log(JSON.stringify({klt:false,grid,refiner:adaptive ? "adaptive-v1" : "multi-seed-anchor-guard",all:score(rows),cohorts,rows,...(exportEdits ? {edits} : {})}));

@@ -87,6 +87,7 @@ def main():
     parser.add_argument("--held", required=True, type=Path, help="pack.py's held directory")
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--edits-dir", type=Path, help="save optional raw and refined outline PNGs in a new directory")
+    parser.add_argument("--adaptive-refiner", type=Path, help="local compiled adaptive-mask executable")
     args = parser.parse_args()
     if args.out.exists():
         raise FileExistsError(args.out)
@@ -177,7 +178,10 @@ def main():
             "normal": arms["normal"][row_id]["text"], "none": arms["none"][row_id]["text"],
             "normal_stop": arms["normal"][row_id]["stop"], "none_stop": arms["none"][row_id]["stop"],
         })
-    result = subprocess.run(["node", str(here / "score-native-point-outlines.mjs")],
+    command = ["node", str(here / "score-native-point-outlines.mjs")]
+    if args.adaptive_refiner:
+        command.append(str(args.adaptive_refiner.resolve(strict=True)))
+    result = subprocess.run(command,
                             input=json.dumps({"cases": cases, "assets": assets, "grid": grid,
                                               "exportEdits": args.edits_dir is not None}), text=True,
                             capture_output=True, check=True)
@@ -186,7 +190,7 @@ def main():
     scores["held_identity"] = identity
     if args.edits_dir is not None:
         jobs = scores.pop("edits")
-        eligible = {row["id"]: row["photo_id"] for row in scores["rows"] if row["raw"]["status"] == "outlined"}
+        eligible = {row["id"]: row["photo_id"] for row in scores["rows"] if row["raw"]["anchorHit"]}
         if {job["id"]: job["photo_id"] for job in jobs} != eligible or len(jobs) != len(eligible):
             raise RuntimeError("the PNG inputs do not match the scored outline rows")
         scores["edits"] = render_edits(args.edits_dir, jobs, assets, eligible)

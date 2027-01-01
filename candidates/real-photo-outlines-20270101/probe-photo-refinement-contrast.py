@@ -63,7 +63,10 @@ for target in rows("held/targets.jsonl"):
                   "anchor":[round(point*(axis-1)/1000) for point,axis in zip(source["anchor"],photo["size"],strict=True)]})
 assert len(cases)==28 and len(assets)==14
 script = Path(__file__).with_name("probe-photo-refinement-contrast.mjs")
-out = json.loads(subprocess.run(["node",str(script)],input=json.dumps({"assets":assets,"cases":cases}),
+command = ["node", str(script)]
+if len(sys.argv) == 3:
+    command.append(str(Path(sys.argv[2]).resolve(strict=True)))
+out = json.loads(subprocess.run(command,input=json.dumps({"assets":assets,"cases":cases}),
                                 text=True, check=True,capture_output=True).stdout)
 assert abs(out["summary"]["48"]["raw"]["iou"] - .9126817821279947)<1e-10
 assert abs(out["summary"]["48"]["refined"]["iou"] - .8834340576797448)<1e-10

@@ -1,0 +1,391 @@
+{
+  "codec467": {
+    "24": {
+      "accepted": 10,
+      "adaptive": {
+        "aboveRaw": 8,
+        "belowRaw": 2,
+        "boundaryF1At3px": 0.628822435389776,
+        "iou": 0.8518330726707605,
+        "spill": 900.4642857142857
+      },
+      "anchorLoss": 0,
+      "clusters": {
+        "adaptive": {
+          "losses": 1,
+          "wins": 7
+        },
+        "gated": {
+          "losses": 5,
+          "wins": 3
+        },
+        "refined": {
+          "losses": 5,
+          "wins": 3
+        }
+      },
+      "decisions": {
+        "applied": 10,
+        "fragmentation": 15,
+        "no_supported_shift": 3
+      },
+      "existingApplied": 14,
+      "gateAccepted": 13,
+      "gated": {
+        "aboveRaw": 6,
+        "belowRaw": 7,
+        "boundaryF1At3px": 0.6219604661932202,
+        "iou": 0.8477136743799576,
+        "spill": 750.6428571428571
+      },
+      "photoDeltas": {
+        "boundaryF1At3px": {
+          "best": 0.018098444158330118,
+          "delta": 0.005133306268747223,
+          "losses": 0,
+          "p025": 0.0020861313662077457,
+          "p975": 0.008480600284497914,
+          "wins": 8,
+          "worst": 0.0
+        },
+        "iou": {
+          "best": 0.006865722897190063,
+          "delta": 0.0008808841330621788,
+          "losses": 1,
+          "p025": 0.00019316256817199427,
+          "p975": 0.001906901744737998,
+          "wins": 7,
+          "worst": -0.0003440273443038877
+        }
+      },
+      "photos": 14,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.6236891291210289,
+        "iou": 0.8509521885376984,
+        "spill": 905.8214285714286
+      },
+      "rawMiss": 0,
+      "refined": {
+        "aboveRaw": 6,
+        "belowRaw": 8,
+        "boundaryF1At3px": 0.6066108711999442,
+        "iou": 0.8457922458190287,
+        "spill": 702.4642857142857
+      },
+      "rows": 28
+    },
+    "48": {
+      "accepted": 15,
+      "adaptive": {
+        "aboveRaw": 13,
+        "belowRaw": 2,
+        "boundaryF1At3px": 0.9021150858026757,
+        "iou": 0.9134811690024429,
+        "spill": 506.7857142857143
+      },
+      "anchorLoss": 0,
+      "clusters": {
+        "adaptive": {
+          "losses": 1,
+          "wins": 9
+        },
+        "gated": {
+          "losses": 7,
+          "wins": 0
+        },
+        "refined": {
+          "losses": 8,
+          "wins": 0
+        }
+      },
+      "decisions": {
+        "applied": 15,
+        "fragmentation": 11,
+        "no_supported_shift": 2
+      },
+      "existingApplied": 15,
+      "gateAccepted": 13,
+      "gated": {
+        "aboveRaw": 1,
+        "belowRaw": 12,
+        "boundaryF1At3px": 0.7718902523886222,
+        "iou": 0.8879030668052568,
+        "spill": 677.9642857142857
+      },
+      "photoDeltas": {
+        "boundaryF1At3px": {
+          "best": 0.018039426434179495,
+          "delta": 0.003626282827702058,
+          "losses": 1,
+          "p025": 0.0006336527880032147,
+          "p975": 0.007122468814114431,
+          "wins": 9,
+          "worst": -0.0007192323672949863
+        },
+        "iou": {
+          "best": 0.002363316448655284,
+          "delta": 0.0007993868744479279,
+          "losses": 1,
+          "p025": 0.0003730890641043657,
+          "p975": 0.0012520154126958807,
+          "wins": 9,
+          "worst": -2.1059609980944582e-05
+        }
+      },
+      "photos": 14,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.8984888029749737,
+        "iou": 0.9126817821279951,
+        "spill": 519.5
+      },
+      "rawMiss": 0,
+      "refined": {
+        "aboveRaw": 1,
+        "belowRaw": 14,
+        "boundaryF1At3px": 0.73801914878603,
+        "iou": 0.8834340576797447,
+        "spill": 632.6785714285714
+      },
+      "rows": 28
+    }
+  },
+  "source_sha256": "01343bd49d8e26384744576c8eaf730b59fa1eb9a07a4f3e6ff2dc902819498b",
+  "sources521": {
+    "24": {
+      "accepted": 8,
+      "adaptive": {
+        "aboveRaw": 7,
+        "belowRaw": 1,
+        "boundaryF1At3px": 0.46526525557295695,
+        "iou": 0.856692913874411,
+        "spill": 1915.2923076923078
+      },
+      "anchorLoss": 0,
+      "clusters": {
+        "adaptive": {
+          "losses": 1,
+          "wins": 7
+        },
+        "gated": {
+          "losses": 17,
+          "wins": 7
+        },
+        "refined": {
+          "losses": 20,
+          "wins": 8
+        }
+      },
+      "decisions": {
+        "applied": 8,
+        "change_budget": 1,
+        "component_veto": 2,
+        "fragmentation": 53,
+        "raw_anchor_miss": 1
+      },
+      "existingApplied": 28,
+      "gateAccepted": 24,
+      "gated": {
+        "aboveRaw": 7,
+        "belowRaw": 17,
+        "boundaryF1At3px": 0.4869511755700153,
+        "iou": 0.8504444465989316,
+        "spill": 1680.9384615384615
+      },
+      "photoDeltas": {
+        "boundaryF1At3px": {
+          "best": 0.17790074388161814,
+          "delta": 0.004100486029910981,
+          "losses": 1,
+          "p025": 0.00044277433444226154,
+          "p975": 0.010379819672048513,
+          "wins": 7,
+          "worst": -0.005126733219313229
+        },
+        "iou": {
+          "best": 0.03241569766585717,
+          "delta": 0.0007077895385304174,
+          "losses": 1,
+          "p025": 4.887293290309731e-05,
+          "p975": 0.0018420596508209614,
+          "wins": 7,
+          "worst": -0.0013085857755331665
+        }
+      },
+      "photos": 65,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.4611647695430459,
+        "iou": 0.8559851243358805,
+        "spill": 1944.4307692307693
+      },
+      "rawMiss": 1,
+      "refined": {
+        "aboveRaw": 8,
+        "belowRaw": 20,
+        "boundaryF1At3px": 0.48694969757648554,
+        "iou": 0.8485633264687672,
+        "spill": 1613.753846153846
+      },
+      "rows": 65
+    },
+    "48": {
+      "accepted": 23,
+      "adaptive": {
+        "aboveRaw": 19,
+        "belowRaw": 4,
+        "boundaryF1At3px": 0.8036507537769766,
+        "iou": 0.9192520142887655,
+        "spill": 1001.6307692307693
+      },
+      "anchorLoss": 0,
+      "clusters": {
+        "adaptive": {
+          "losses": 4,
+          "wins": 19
+        },
+        "gated": {
+          "losses": 27,
+          "wins": 2
+        },
+        "refined": {
+          "losses": 32,
+          "wins": 2
+        }
+      },
+      "decisions": {
+        "applied": 23,
+        "change_budget": 5,
+        "component_veto": 2,
+        "fragmentation": 35
+      },
+      "existingApplied": 34,
+      "gateAccepted": 29,
+      "gated": {
+        "aboveRaw": 2,
+        "belowRaw": 27,
+        "boundaryF1At3px": 0.6885230274675757,
+        "iou": 0.896167258811302,
+        "spill": 1069.8307692307692
+      },
+      "photoDeltas": {
+        "boundaryF1At3px": {
+          "best": 0.03231610256605988,
+          "delta": 0.0036431398765434247,
+          "losses": 2,
+          "p025": 0.0019693752878883965,
+          "p975": 0.005585291173057343,
+          "wins": 21,
+          "worst": -0.002287542897079442
+        },
+        "iou": {
+          "best": 0.010499115514420398,
+          "delta": 0.0006705856463209579,
+          "losses": 4,
+          "p025": 0.0002536266490966755,
+          "p975": 0.0011567034481198856,
+          "wins": 19,
+          "worst": -0.0022036666557386786
+        }
+      },
+      "photos": 65,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.8000076139004333,
+        "iou": 0.9185814286424445,
+        "spill": 1009.1846153846154
+      },
+      "rawMiss": 0,
+      "refined": {
+        "aboveRaw": 2,
+        "belowRaw": 32,
+        "boundaryF1At3px": 0.6624260959179314,
+        "iou": 0.890206568424121,
+        "spill": 1088.4307692307693
+      },
+      "rows": 65
+    },
+    "64": {
+      "accepted": 35,
+      "adaptive": {
+        "aboveRaw": 26,
+        "belowRaw": 9,
+        "boundaryF1At3px": 0.9536753957008024,
+        "iou": 0.9386674338949369,
+        "spill": 767.2153846153847
+      },
+      "anchorLoss": 0,
+      "clusters": {
+        "adaptive": {
+          "losses": 9,
+          "wins": 26
+        },
+        "gated": {
+          "losses": 27,
+          "wins": 1
+        },
+        "refined": {
+          "losses": 33,
+          "wins": 1
+        }
+      },
+      "decisions": {
+        "applied": 35,
+        "change_budget": 3,
+        "component_veto": 1,
+        "fragmentation": 26
+      },
+      "existingApplied": 34,
+      "gateAccepted": 28,
+      "gated": {
+        "aboveRaw": 1,
+        "belowRaw": 27,
+        "boundaryF1At3px": 0.787172716532643,
+        "iou": 0.9101316854021909,
+        "spill": 860.1538461538462
+      },
+      "photoDeltas": {
+        "boundaryF1At3px": {
+          "best": 0.0066131874757062725,
+          "delta": 0.0002952265310536187,
+          "losses": 13,
+          "p025": -0.00018701210014758176,
+          "p975": 0.0007964684615617134,
+          "wins": 22,
+          "worst": -0.005607053930864692
+        },
+        "iou": {
+          "best": 0.012577353841042194,
+          "delta": 0.001055731186708294,
+          "losses": 9,
+          "p025": 0.0005504290035672236,
+          "p975": 0.0016222589779689336,
+          "wins": 26,
+          "worst": -0.0010615064439873922
+        }
+      },
+      "photos": 65,
+      "raw": {
+        "aboveRaw": 0,
+        "belowRaw": 0,
+        "boundaryF1At3px": 0.953380169169749,
+        "iou": 0.9376117027082287,
+        "spill": 778.6
+      },
+      "rawMiss": 0,
+      "refined": {
+        "aboveRaw": 1,
+        "belowRaw": 33,
+        "boundaryF1At3px": 0.7379458560945895,
+        "iou": 0.9019125417166063,
+        "spill": 920.6153846153846
+      },
+      "rows": 65
+    }
+  }
+}
