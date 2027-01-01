@@ -1,0 +1,251 @@
+{
+  "cases": [
+    {
+      "id": "photo-03-animal-en",
+      "shift": [
+        0,
+        0
+      ],
+      "raw": {
+        "iou": 0.42430160984848486,
+        "recall": 1,
+        "backgroundPixels": 29181
+      },
+      "refined": {
+        "iou": 0.39577122667549963,
+        "recall": 1,
+        "backgroundPixels": 32835
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    },
+    {
+      "id": "photo-03-animal-en",
+      "shift": [
+        -12,
+        10
+      ],
+      "raw": {
+        "iou": 0.42121737076262844,
+        "recall": 0.9948853861533454,
+        "backgroundPixels": 29291
+      },
+      "refined": {
+        "iou": 0.38627102319033857,
+        "recall": 0.9696377923466778,
+        "backgroundPixels": 32481
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    },
+    {
+      "id": "photo-03-animal-en",
+      "shift": [
+        12,
+        -10
+      ],
+      "raw": {
+        "iou": 0.44865530777582896,
+        "recall": 0.9990700702096992,
+        "backgroundPixels": 26385
+      },
+      "refined": {
+        "iou": 0.3933548495420032,
+        "recall": 0.9803784814246524,
+        "backgroundPixels": 32096
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "shift": [
+        0,
+        0
+      ],
+      "raw": {
+        "iou": 0.483984375,
+        "recall": 1,
+        "backgroundPixels": 11889
+      },
+      "refined": {
+        "iou": 0.483984375,
+        "recall": 1,
+        "backgroundPixels": 11889
+      },
+      "seeds": 49,
+      "applied": false,
+      "reason": "change_budget"
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "shift": [
+        -12,
+        10
+      ],
+      "raw": {
+        "iou": 0.483984375,
+        "recall": 1,
+        "backgroundPixels": 11889
+      },
+      "refined": {
+        "iou": 0.5309992357661445,
+        "recall": 0.9969509461034884,
+        "backgroundPixels": 9785
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    },
+    {
+      "id": "photo-07-tree_trunk_left-en",
+      "shift": [
+        12,
+        -10
+      ],
+      "raw": {
+        "iou": 0.483984375,
+        "recall": 1,
+        "backgroundPixels": 11889
+      },
+      "refined": {
+        "iou": 0.483984375,
+        "recall": 1,
+        "backgroundPixels": 11889
+      },
+      "seeds": 49,
+      "applied": false,
+      "reason": "change_budget"
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "shift": [
+        0,
+        0
+      ],
+      "raw": {
+        "iou": 0.39697265625,
+        "recall": 1,
+        "backgroundPixels": 11115
+      },
+      "refined": {
+        "iou": 0.39697265625,
+        "recall": 1,
+        "backgroundPixels": 11115
+      },
+      "seeds": 35,
+      "applied": false,
+      "reason": "change_budget"
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "shift": [
+        -12,
+        10
+      ],
+      "raw": {
+        "iou": 0.37424289087362694,
+        "recall": 0.996446631132978,
+        "backgroundPixels": 12165
+      },
+      "refined": {
+        "iou": 0.37424289087362694,
+        "recall": 0.996446631132978,
+        "backgroundPixels": 12165
+      },
+      "seeds": 35,
+      "applied": false,
+      "reason": "change_budget"
+    },
+    {
+      "id": "photo-07-tree_trunk_right-en",
+      "shift": [
+        12,
+        -10
+      ],
+      "raw": {
+        "iou": 0.3008634868421053,
+        "recall": 1,
+        "backgroundPixels": 17003
+      },
+      "refined": {
+        "iou": 0.3008634868421053,
+        "recall": 1,
+        "backgroundPixels": 17003
+      },
+      "seeds": 42,
+      "applied": false,
+      "reason": "change_budget"
+    },
+    {
+      "id": "photo-15-building-en",
+      "shift": [
+        0,
+        0
+      ],
+      "raw": {
+        "iou": 0.5979487432556916,
+        "recall": 1,
+        "backgroundPixels": 48883
+      },
+      "refined": {
+        "iou": 0.6563555266626939,
+        "recall": 0.9999037152171222,
+        "backgroundPixels": 38053
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    },
+    {
+      "id": "photo-15-building-en",
+      "shift": [
+        -12,
+        10
+      ],
+      "raw": {
+        "iou": 0.5979487432556916,
+        "recall": 1,
+        "backgroundPixels": 48883
+      },
+      "refined": {
+        "iou": 0.6563555266626939,
+        "recall": 0.9999037152171222,
+        "backgroundPixels": 38053
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    },
+    {
+      "id": "photo-15-building-en",
+      "shift": [
+        12,
+        -10
+      ],
+      "raw": {
+        "iou": 0.6201463764159957,
+        "recall": 1,
+        "backgroundPixels": 44531
+      },
+      "refined": {
+        "iou": 0.6830861930989032,
+        "recall": 0.9979780195595659,
+        "backgroundPixels": 33514
+      },
+      "seeds": 49,
+      "applied": true,
+      "reason": null
+    }
+  ],
+  "stats": {
+    "applied": 7,
+    "rawMeanIoU": 0.4695208591900044,
+    "refinedMeanIoU": 0.47852011379700077,
+    "rawSpill": 25258.666666666668,
+    "refinedSpill": 23406.5
+  }
+}
