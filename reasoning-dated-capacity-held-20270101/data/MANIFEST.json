@@ -1,0 +1,50 @@
+{
+  "absent_control": "Native dated_free emits history_absent for every prompt",
+  "cap": 16,
+  "files": {
+    "quality/correct.jsonl.gz": {
+      "rows": 120,
+      "sha256": "6ba01641423a348637f4b9de82c7479d3c4e95578acee8660daec9bc46a4e215"
+    },
+    "quality/key.jsonl.gz": {
+      "rows": 120,
+      "sha256": "42516aa1ee803dfd1c9d0a7ca741d82415fb1a7ba45e57b52bd70260a1343720"
+    },
+    "quality/prompts.jsonl.gz": {
+      "rows": 120,
+      "sha256": "d24ee66f2c420ea4b51a8870f3305d60c002ecdf51e9bd66cef86032bc15e871"
+    },
+    "quality/stale.jsonl.gz": {
+      "rows": 120,
+      "sha256": "661e73279af52e4298cf1630a0358e649838b1f2a3d6aeb6c4de58016e037cf3"
+    },
+    "quality/swapped.jsonl.gz": {
+      "rows": 120,
+      "sha256": "0755771f4ca0b91e7f71d9aa8ec0b9cc459796dd7cadda86b0de4118e418fa9f"
+    },
+    "rejection/correct.jsonl.gz": {
+      "rows": 1,
+      "sha256": "268e0602fa8f751ae2e389afff496de3a4b758593fcb048483d616c3ab3886be"
+    },
+    "rejection/prompts.jsonl.gz": {
+      "rows": 1,
+      "sha256": "b4079945c7c6c0be87a726300e83435d7361d6e4f995f072ad86ecbdd81f9e09"
+    }
+  },
+  "fit_context": 512,
+  "id": "dated-capacity-held-v1",
+  "license": "lab-generated",
+  "rejection_expected_capacity": 64,
+  "rejection_visible_nodes": 65,
+  "seed": 1370101,
+  "split": "held-only",
+  "swap_pairs": 30,
+  "widths": [
+    8,
+    16,
+    32,
+    48,
+    64
+  ],
+  "worlds": 60
+}
