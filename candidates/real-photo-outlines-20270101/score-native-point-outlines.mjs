@@ -2,18 +2,17 @@ import fs from "node:fs";
 import {performance} from "node:perf_hooks";
 import {maskScore, refineMask} from "./multi-seed.mjs";
 
-const GRID = 24;
-
-function decode(text, width, height) {
+function decode(text, stop, width, height, gridSize) {
+  if (stop !== "eos") return {status:"incomplete",mask:null};
   let answer;
   try { answer = JSON.parse(text); } catch { return {status:"invalid", mask:null}; }
   if (answer && Object.keys(answer).length === 1 &&
       ["target_absent", "ambiguous_target"].includes(answer.status)) return {...answer,mask:null};
   if (!answer || Object.keys(answer).length !== 2 || answer.status !== "outlined" ||
-      !Array.isArray(answer.runs) || answer.runs.length < 2 || answer.runs.length > GRID*GRID + 1) {
+      !Array.isArray(answer.runs) || answer.runs.length < 2 || answer.runs.length > gridSize*gridSize + 1) {
     return {status:"invalid",mask:null};
   }
-  const grid = new Uint8Array(GRID*GRID);
+  const grid = new Uint8Array(gridSize*gridSize);
   let offset = 0;
   for (const [index,length] of answer.runs.entries()) {
     if (!Number.isInteger(length) || length < (index ? 1 : 0) || offset + length > grid.length)
@@ -24,10 +23,10 @@ function decode(text, width, height) {
   if (offset !== grid.length) return {status:"invalid",mask:null};
   const mask = new Uint8Array(width*height);
   for (let y = 0; y < height; y++) {
-    const gy = Math.floor(((y+.5)*GRID)/height);
+    const gy = Math.floor(((y+.5)*gridSize)/height);
     for (let x = 0; x < width; x++) {
-      const gx = Math.floor(((x+.5)*GRID)/width);
-      mask[y*width+x] = grid[gy*GRID+gx];
+      const gx = Math.floor(((x+.5)*gridSize)/width);
+      mask[y*width+x] = grid[gy*gridSize+gx];
     }
   }
   return {status:"outlined",mask};
@@ -64,6 +63,7 @@ function score(records) {
       backgroundCorrect:negatives.filter(r=>r[arm].status === "target_absent").length,
       backgroundFalseOutlines:negatives.filter(r=>r[arm].status === "outlined").length,
       invalid:records.filter(r=>r[arm].status === "invalid").length,
+      incomplete:records.filter(r=>r[arm].status === "incomplete").length,
       wrongInstance:positives.filter(r=>r[arm].wrongInstance).length,
       pairs,bothCorrect,
     };
@@ -77,7 +77,8 @@ function score(records) {
   };
 }
 
-const {cases,assets} = JSON.parse(fs.readFileSync(0,"utf8"));
+const {cases,assets,grid} = JSON.parse(fs.readFileSync(0,"utf8"));
+if (![24,48,64].includes(grid)) throw new Error("unsupported mask grid");
 for (const asset of Object.values(assets)) {
   asset.rgb = unpack(asset.rgb);
   asset.masks = Object.fromEntries(Object.entries(asset.masks).map(([id,data])=>[id,unpack(data)]));
@@ -85,8 +86,8 @@ for (const asset of Object.values(assets)) {
 const rows = cases.map(row => {
   const asset = assets[row.photo_id];
   const [width,height] = asset.size;
-  const raw = decode(row.normal,width,height);
-  const none = decode(row.none,width,height);
+  const raw = decode(row.normal,row.normal_stop,width,height,grid);
+  const none = decode(row.none,row.none_stop,width,height,grid);
   const start = performance.now();
   const stage = raw.mask ? refineMask(raw.mask,asset.rgb,width,height) : {applied:false,seedCount:0,reason:raw.status};
   const seconds = raw.mask ? (performance.now()-start)/1000 : 0;
@@ -101,9 +102,9 @@ const rows = cases.map(row => {
     return {status:candidate.status,...metrics,donorIoU,wrongInstance:donorIoU>metrics.iou,
       pass:metrics.iou>=.5 && metrics.iou>donorIoU};
   };
-  const {normal: normalText, none:noneText, ...identity} = row;
+  const {normal, none: noPhoto, ...identity} = row;
   return {...identity,raw:measure(raw),refined:measure({status:raw.status,mask:stage.mask ?? raw.mask}),none:measure(none),
     refinement:{applied:stage.applied,seedCount:stage.seedCount,reason:stage.reason ?? null,seconds}};
 });
 const cohorts = Object.fromEntries(["en","uk"].map(language=>[language,score(rows.filter(r=>r.language===language))]));
-console.log(JSON.stringify({klt:false,all:score(rows),cohorts,rows}));
+console.log(JSON.stringify({klt:false,grid,all:score(rows),cohorts,rows}));
