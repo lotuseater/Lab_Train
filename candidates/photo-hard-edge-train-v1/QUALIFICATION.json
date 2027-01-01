@@ -1,0 +1,57 @@
+{
+  "boundary_distance_pixels": [
+    11.045361017187261,
+    12.727922061357855,
+    15.620499351813308
+  ],
+  "clearance_abs_delta_max": 1.8723563327225925,
+  "clearance_abs_delta_median": 0.07053477982094414,
+  "exact_coordinate_match_by_world_language_ordinal": true,
+  "families": {
+    "animals": 10,
+    "buildings": 41,
+    "made objects": 44
+  },
+  "folded_worlds": {
+    "0": 20,
+    "1": 19,
+    "2": 19,
+    "3": 19,
+    "4": 18
+  },
+  "geometry": "coordinate and absolute target-edge clearance match",
+  "independent_prior_worlds": 512,
+  "mask_iou_mean": 0.9169020781058652,
+  "mask_iou_min": 0.7549312612074118,
+  "min_prior_dhash": 10,
+  "near_other_mask_within_36_worlds": {
+    "animals": 6,
+    "buildings": 4,
+    "made objects": 26
+  },
+  "offcenter_worlds": {
+    "animals": 2,
+    "buildings": 26,
+    "made objects": 29
+  },
+  "rendered_clearance_abs_delta_max": 1.8723563327225925,
+  "rows": 1520,
+  "rows_by_language_status": {
+    "en/outlined": 380,
+    "en/target_absent": 380,
+    "uk/outlined": 380,
+    "uk/target_absent": 380
+  },
+  "small_worlds_area_at_most_008": {
+    "animals": 6,
+    "buildings": 12,
+    "made objects": 14
+  },
+  "sources_by_family": {
+    "animals": 10,
+    "buildings": 41,
+    "made objects": 44
+  },
+  "upstream_split": "Open Images test; Lab_Train train only",
+  "worlds": 95
+}

@@ -40,12 +40,12 @@ def mask_codec(runs):
     return np.asarray(Image.fromarray(flat).resize((448,448),Image.Resampling.NEAREST),dtype=bool)
 
 
-def verify(args):
+def verify(args, *, previous_sources=history, split="held"):
     raw = (args.assets/"MANIFEST.json").read_bytes()
     assets = json.loads(raw)
     data = json.loads((args.data/"MANIFEST.json").read_bytes())
-    assert assets["split"] == data["split"] == "held"
-    assert set(data["files"])=={"held/inputs.jsonl.gz","held/key.jsonl.gz","held/controls.jsonl.gz","frames.jsonl.gz"}
+    assert assets["split"] == data["split"] == split
+    assert set(data["files"])=={f"{split}/inputs.jsonl.gz",f"{split}/key.jsonl.gz",f"{split}/controls.jsonl.gz","frames.jsonl.gz"}
     assert {p.relative_to(args.data).as_posix() for p in args.data.rglob("*") if p.is_file()}=={
         "MANIFEST.json",*data["files"]
     }
@@ -56,7 +56,7 @@ def verify(args):
     for path,check in data["files"].items():
         assert digest((args.data/path).read_bytes())==check["sha256"] and len(table(args.data/path))==check["rows"]
     sources={r["photo_id"]:r for r in lines(args.assets/"sources.jsonl")}
-    pins, earlier, signatures=history(args.repo)
+    pins, earlier, signatures=previous_sources(args.repo)
     assert pins==assets["prior"]
     min_old=64
     for field in (lambda r:r["photo_id"],lambda r:author(r["source_rights"]["creator_profile"]),
@@ -69,7 +69,7 @@ def verify(args):
     by_world, labels, bounds = {}, {}, []
     upstream=annotations(args.zips.parent/"seg.csv",sources)
     for p,row in sources.items():
-        assert row["split"]=="held" and row["duplicate_family"]==p
+        assert row["split"]==split and row["duplicate_family"]==p
         assert row["source_rights"]["license"] == "https://creativecommons.org/licenses/by/2.0/"
         image=Image.open(args.assets/row["image"]).convert("RGB")
         x,y=row["offset"]
@@ -118,7 +118,7 @@ def verify(args):
         assert (int(x.min()),int(y.min()),int(x.max()),int(y.max()))==(mx-8,my-8,mx+8,my+8)
         assert not changed[my,mx]
         marker_centers[f]=(mx,my)
-    inputs,keys,controls=({r["id"]:r for r in table(args.data/"held"/f"{kind}.jsonl.gz")}
+    inputs,keys,controls=({r["id"]:r for r in table(args.data/split/f"{kind}.jsonl.gz")}
                           for kind in ("inputs","key","controls"))
     assert inputs.keys()==keys.keys()==controls.keys() and len(inputs)==data["rows"]
     per_group=Counter()

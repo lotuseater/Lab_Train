@@ -73,10 +73,10 @@ def fold_map(entries):
             for i,p in enumerate(sorted(members, key=lambda x: stable("coord-fold/"+x)))}
 
 
-def pack(args):
-    entries = lines(HERE/"selection.jsonl")
+def pack(args, *, selection=HERE/"selection.jsonl", previous_sources=history, release=RELEASE, split="held"):
+    entries = lines(selection)
     folds = fold_map(entries)
-    pins, earlier, hashes = history(args.repo)
+    pins, earlier, hashes = previous_sources(args.repo)
     known = [
         {r["photo_id"] for r in earlier},
         {author(r["source_rights"]["creator_profile"]) for r in earlier},
@@ -116,7 +116,7 @@ def pack(args):
             image_path = f"photos/{p}.png"
             mask_path = f"masks/{p}.png"
             photos.append(dict(photo_id=p,family=entry["family"],visual_class=entry["visual_class"],
-                               duplicate_family=p,fold=folds[p], split="held", source_rights=proof,
+                               duplicate_family=p,fold=folds[p], split=split, source_rights=proof,
                                archive_jpeg_sha256=original,flickr_jpeg_sha256=flickr,flickr_dhash=delta,
                                image_dhash64=f"{signature:016x}", original_mask_sha256=digest(target["raw"]),
                                annotation=target["upstream"], crop_size=photo.size, offset=offset,
@@ -127,13 +127,13 @@ def pack(args):
     write_jsonl(args.assets/"sources.jsonl",photos)
     files = {p.relative_to(args.assets).as_posix():digest(p.read_bytes())
              for p in sorted(args.assets.rglob("*")) if p.is_file() and p.name != "MANIFEST.json"}
-    spec = dict(id=RELEASE+"-assets", split="held", prior=pins,files=files,
-                selection_sha256=digest((HERE/"selection.jsonl").read_bytes()),
+    spec = dict(id=release+"-assets", split=split, prior=pins,files=files,
+                selection_sha256=digest(selection.read_bytes()),
                 segmentation_sha256=digest((args.zips.parent/"seg.csv").read_bytes()))
     (args.assets/"MANIFEST.json").write_text(json.dumps(spec,indent=2,sort_keys=True)+"\n")
 
 
-def build(assets, out, scratch):
+def build(assets, out, scratch, *, release=RELEASE, split="held"):
     raw = (assets/"MANIFEST.json").read_bytes()
     spec = json.loads(raw)
     for name, expected in spec["files"].items():
@@ -164,7 +164,7 @@ def build(assets, out, scratch):
                    for index,xy in enumerate(anchors)]
             for lang,ordinal in product(PROMPTS,range(2)):
                 group = f"{world}/{side}/{lang}/{ordinal}"
-                ids = ["pc-"+stable(f"{RELEASE}/{group}/{order}")[:22] for order in (0,1)]
+                ids = ["pc-"+stable(f"{release}/{group}/{order}")[:22] for order in (0,1)]
                 for order, arrangement in enumerate(((0,1),(1,0))):
                     selected = arrangement[ordinal]
                     ident = ids[order]
@@ -175,10 +175,10 @@ def build(assets, out, scratch):
                                      answer=({"status":"outlined","runs":runs} if selected==0 else {"status":"target_absent"})))
                     controls.append(dict(id=ident,donor_id=ids[1-order],withheld_frames=[clean]*3,
                                          sham_frames=[cue[v][int(j!=ordinal)] for j,v in enumerate(arrangement)]+[clean]))
-    tables = {"held/inputs.jsonl.gz":inputs,"held/key.jsonl.gz":keys,
-              "held/controls.jsonl.gz":controls,"frames.jsonl.gz":list(frames.values())}
+    tables = {f"{split}/inputs.jsonl.gz":inputs,f"{split}/key.jsonl.gz":keys,
+              f"{split}/controls.jsonl.gz":controls,"frames.jsonl.gz":list(frames.values())}
     files = {name:save_rows(out/name,records) for name,records in tables.items()}
-    spec = dict(id=RELEASE,split="held",asset_manifest_sha256=digest(raw),worlds=len(sources),
+    spec = dict(id=release,split=split,asset_manifest_sha256=digest(raw),worlds=len(sources),
                 rows=len(inputs),pairs=len(inputs)//2,files=files,
                 folded_worlds=dict(Counter(r["fold"] for r in sources)))
     (out/"MANIFEST.json").write_text(json.dumps(spec,indent=2,sort_keys=True)+"\n")
