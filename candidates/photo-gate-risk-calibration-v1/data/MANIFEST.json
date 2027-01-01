@@ -1,0 +1,33 @@
+{
+  "asset_manifest_sha256": "b8986cc7e8e26f9dd5805bd2c848ef3cd7f60efb7c65e3fbf699c8848ff95eef",
+  "files": {
+    "calibration/controls.jsonl.gz": {
+      "rows": 768,
+      "sha256": "a0f12ce3d8626e2a1bb785e97034d53f0c07f5402dcbbfe5369b5f66bdf9dad0"
+    },
+    "calibration/inputs.jsonl.gz": {
+      "rows": 768,
+      "sha256": "920e74923584c8d1b44c7c93d68853ab4e863a94edeec504118c5a825b08124d"
+    },
+    "calibration/key.jsonl.gz": {
+      "rows": 768,
+      "sha256": "4ced7aa9400f8fbf29e9276a6b86bb72e81dab0277bc5e42b218d60c2c96dcea"
+    },
+    "frames.jsonl.gz": {
+      "rows": 480,
+      "sha256": "3c3e2b782ab104f90da8c48491bcb1e98d5d8f98f1bddd0b991aff1331039d4a"
+    }
+  },
+  "folded_worlds": {
+    "0": 12,
+    "1": 9,
+    "2": 9,
+    "3": 9,
+    "4": 9
+  },
+  "id": "photo-gate-risk-calibration-v1",
+  "pairs": 384,
+  "rows": 768,
+  "split": "calibration",
+  "worlds": 48
+}
