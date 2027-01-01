@@ -1,10 +1,10 @@
 # Question subject retry, board 13743
 
-Five disjoint groups of twelve synthetic bilingual worlds, 336 prompts per split.
+Six disjoint groups of twelve synthetic bilingual worlds, 336 prompts per split.
 Derived from reasoning-span-13721. Fit learns contextual roles and logistic
 weights. Cal selects the cutoff. Sealed and confirm were inspected before
 the ambiguity veto was added. Audit is the subsequent Native holdout.
-Confirm and audit mix invented and ordinary words. The same templates recur
+Checksign was held out after adding the rule sign veto. Confirm, checksign and audit mix invented and ordinary words. The same templates recur
 throughout. No independent author or long-proof transfer is implied.
 
 Half the unknown cases have a missing prerequisite even though both facts

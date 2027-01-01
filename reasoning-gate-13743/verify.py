@@ -2,7 +2,7 @@ import gzip,json,sys,subprocess
 from collections import Counter,defaultdict
 assert __debug__
 seen=set()
-for split,n in [('fit',336),('cal',336),('sealed',336),('confirm',336),('audit',336)]:
+for split,n in [('fit',336),('cal',336),('sealed',336),('confirm',336),('audit',336),('checksign',336)]:
     rows=list(map(json.loads,gzip.open(split+'.jsonl.gz')))
     assert len({r['prompt'] for r in rows})==len(rows)==n
     assert Counter(r['answer'] for r in rows)==dict(true=n//3,false=n//3,unknown=n//3)

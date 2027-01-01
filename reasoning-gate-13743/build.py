@@ -8,7 +8,7 @@ import sys
 dest = Path(sys.argv[1])
 dest.mkdir(exist_ok=True)
 split=sys.argv[2]
-prefix,seed={'fit':('P',13743),'cal':('D',17343),'sealed':('L',34713),'confirm':('R',41377),'audit':('T',74313)}[split]
+prefix,seed={'fit':('P',13743),'cal':('D',17343),'sealed':('L',34713),'confirm':('R',41377),'audit':('T',74313),'checksign':('G',57314)}[split]
 rng=random.Random(seed)
 def labels(prefix):
     return [prefix+a+b+c for a in 'aeiou' for b in 'rstn' for c in 'aeiou']
@@ -20,6 +20,9 @@ if split in ('confirm','audit'):
 if split=='audit':
     names[::2]='Bela Mika Dane Nola Emma Otto Jack Luka Rina Gabe Lila Finn'.split()
     traits[::2]='bead salt west dark beam pale wave yarn bold flax star silt bark rust oil'.split()
+if split=='checksign':
+    names[::2]='Aden Zoey Emil Isla TheoX Mira Sara Paul Elsa Moira Evan Dina'.split()
+    traits[::2]='pink flint kite wind ink navy dawn violet coal acorn sky reed quartz jade light'.split()
 rng.shuffle(names)
 rng.shuffle(traits)
 rows = []
