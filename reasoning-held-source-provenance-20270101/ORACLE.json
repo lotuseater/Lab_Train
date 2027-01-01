@@ -1,0 +1,14 @@
+{
+  "bilingual_prompts": 720,
+  "cases": 360,
+  "cases_by_independent_reachable_sources": {
+    "0": 72,
+    "1": 144,
+    "2": 144
+  },
+  "native_witness_rows": 576,
+  "number_of_distinct_topologies_across_worlds": 72,
+  "probability_oracle": "enumeration over independent source activations, BFS per assignment",
+  "whole_world_reachability_matches": 24,
+  "worlds": 24
+}
