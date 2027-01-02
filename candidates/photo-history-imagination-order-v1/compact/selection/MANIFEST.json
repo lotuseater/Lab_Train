@@ -1,0 +1,29 @@
+{
+  "files": {
+    "held-diagnostic-selection.jsonl": {
+      "rows": 780,
+      "sha256": "876e0309842faa0bbd1e529af3faa3aeadcdf3866925babc7916e59b912cf1a8",
+      "worlds": 65
+    },
+    "parent/held-diagnostic/inputs.jsonl.gz": {
+      "sha256": "cc4e37f1f6dbdcd472ed0fd2cad180538739efa51e4c09dbc17a8478fe6d02ef"
+    },
+    "parent/held-diagnostic/key.jsonl.gz": {
+      "sha256": "3ac6a1deda9d422e002d31b12b710d334b753ba616693162d8743750d99fadfb"
+    },
+    "parent/train/inputs.jsonl.gz": {
+      "sha256": "9b186fad18947f6fb85e547a52785e5d53188d102b3db0f88990800d33bf57e2"
+    },
+    "parent/train/key.jsonl.gz": {
+      "sha256": "e6e40eb2a6a89ca731492f6e92d48b1a767710bee25ca5a3884741b8d528749e"
+    },
+    "train-selection.jsonl": {
+      "rows": 2772,
+      "sha256": "260f425ef587e44df62aca3378f6e9747b2903dc0491b9ef7909f27f5f48b918",
+      "worlds": 231
+    }
+  },
+  "parent_manifest_sha256": "b2482b8798fb313cc9aeb80d198fca951ad77b06a6f8553f6fb3d17e0f7019f6",
+  "parent_pack": "candidates/photo-history-imagination-order-v1/data",
+  "parent_revision": "85dfe60bfe83f327040bb8679c78f6e090b1e6a4"
+}
