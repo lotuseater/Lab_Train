@@ -1,0 +1,40 @@
+{
+  "codec_iou_mean": 0.8964852835514019,
+  "codec_iou_min": 0.7514044943820225,
+  "excluded": {},
+  "files": {
+    "frames.jsonl.gz": {
+      "rows": 99,
+      "sha256": "278812d0297b5a1a76871c374109fbe61207fcb4e51a82d4fafbde61d2c74ce5"
+    },
+    "source-audit.jsonl.gz": {
+      "rows": 33,
+      "sha256": "a46c1ca17d0e689b06aba5740e6b41bdbfe289cec1596196a11a0af7f0591415"
+    },
+    "train-inputs.jsonl.gz": {
+      "rows": 792,
+      "sha256": "4783e32d3651d29d291a8bfd9b3e9206d76de763975c7681f43efd8065d24604"
+    },
+    "train-key.jsonl.gz": {
+      "rows": 792,
+      "sha256": "0f56e98bd6f8a645f54db9dc8295818a9171cc9b3898ea8a5612eaeae9ed69fa"
+    }
+  },
+  "frame_identity": "sha256 of decoded 448x448 RGB bytes",
+  "grid": 64,
+  "id": "dual-foreground-photo-history-imagination-v1",
+  "pairs": 396,
+  "prior_sources": {
+    "501.jsonl": "268b0abcb790fb756e0546fa24aeee09dcb44817b49cb43cecd805ab3efbd6c8",
+    "513.jsonl": "f1bcce1f05c5aaaa2d875806385c1dcb5a55387e4bd68f5a0417a3a4daf5481f",
+    "521.jsonl": "a36a244032077ea2e62609aac410bf551473e71b637d063dd38ad600d5d0f7aa",
+    "534.jsonl": "114f33acda81b9f89fcb710fcd5b3e0f9584b60b4c12f4ebf4aaa2e395ae6ccc",
+    "566.jsonl": "160de50dcd8e09c3b23ba54522a5ea565ff287be43db767e96b1e6574a9d9a0e"
+  },
+  "rows": 792,
+  "source_manifest_sha256": "1062f60809fa0e5e9c9bb1264599cde3f5e747bc00638c91e336f497e6d51b25",
+  "source_revision": "934943c705f48eda573c00b12cb4cb4b10bc3d60",
+  "source_worlds": 33,
+  "split": "train-only",
+  "worlds": 33
+}
