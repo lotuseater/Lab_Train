@@ -1,0 +1,61 @@
+{
+  "created": "2027-01-02",
+  "files": {
+    "dev.jsonl.gz": {
+      "rows": 192,
+      "sha256": "b9b62a383f17035551de0202c19aba2cea606167faf43144fc58b18e9b8c9b07",
+      "uncompressed_sha256": "f083e631687a74aab7bc8c6f4822bf64e82140ca580b3dabf7e4695e517e3810"
+    },
+    "key.jsonl.gz": {
+      "rows": 480,
+      "sha256": "173bf3bcca2e93a40685a961dc23618db7e15a9dfa4a0a6b02c72f021fbba676",
+      "uncompressed_sha256": "2b08127578f1f75ce3feb9762002809e69f6792c175bc8fb1886a274d4baf3e2"
+    },
+    "train.jsonl.gz": {
+      "rows": 768,
+      "sha256": "cd2b528d0359cb2582a39d73c32a7f95a017128391371e9b4953dfca524231e0",
+      "uncompressed_sha256": "fffa83fed79c1f1d522f82ff924f71b50fccb2b24a4234f4187cc20162f5474b"
+    }
+  },
+  "id": "natural-exact-answer-consistency-20270102",
+  "lexical_overlap": {
+    "exact_normalized": 0,
+    "maximum_shared_13_word_runs": 0
+  },
+  "schema": "id, group_id, topic, language, prompt, response",
+  "screened_panel_sha256": "0fd23cd443ccba03e338273c1190ed98e67f3250689c03b4fda00950b3f54c32",
+  "seed": 202701020615,
+  "source": "newly authored by this study",
+  "split": {
+    "dev_language": {
+      "en": 96,
+      "uk": 96
+    },
+    "dev_max_prompt_bytes": 345,
+    "dev_max_response_bytes": 307,
+    "dev_rows": 192,
+    "dev_topics": {
+      "mathematics": 96,
+      "probability": 96
+    },
+    "dev_wording": "third template per language, absent from train",
+    "dev_worlds": 96,
+    "families": 6,
+    "languages": [
+      "en",
+      "uk"
+    ],
+    "train_language": {
+      "en": 384,
+      "uk": 384
+    },
+    "train_max_prompt_bytes": 329,
+    "train_max_response_bytes": 307,
+    "train_rows": 768,
+    "train_topics": {
+      "mathematics": 384,
+      "probability": 384
+    },
+    "train_worlds": 384
+  }
+}
