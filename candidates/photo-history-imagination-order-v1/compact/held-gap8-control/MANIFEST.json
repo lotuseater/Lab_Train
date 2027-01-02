@@ -1,0 +1,20 @@
+{
+  "id": "photo-history-imagination-order-v1-held-gap8-control",
+  "purpose": "evaluation-only matched extension; not training or independent new worlds",
+  "parent_revision": "17902fa78a381f3353d4b1666e9fdcc751492fad",
+  "frame_revision": "614b990d4747e89b8b1ddf48aff3764d58b9e137",
+  "sources": {
+    "data/held-diagnostic/inputs.jsonl.gz": "cc4e37f1f6dbdcd472ed0fd2cad180538739efa51e4c09dbc17a8478fe6d02ef",
+    "data/held-diagnostic/key.jsonl.gz": "3ac6a1deda9d422e002d31b12b710d334b753ba616693162d8743750d99fadfb",
+    "data/train/inputs.jsonl.gz": "9b186fad18947f6fb85e547a52785e5d53188d102b3db0f88990800d33bf57e2",
+    "compact/selection/held-diagnostic-selection.jsonl": "876e0309842faa0bbd1e529af3faa3aeadcdf3866925babc7916e59b912cf1a8",
+    "../photo-coordinate-control-v1/data/frames.jsonl.gz": "bb376e54b7f1b6e2eefbf35478b3e9b425c0930d9975898d3d842eaa0bab8bfc"
+  },
+  "selection_sha256": "8eea9f05289bb331d617bb9ddbe84cc96f7985b86653773c65478e05932ac589",
+  "worlds": 65,
+  "rows": 780,
+  "opposed_pairs": 390,
+  "frames_per_row": 11,
+  "distractors_per_world": 8,
+  "independent_new_worlds": 0
+}
