@@ -1,0 +1,48 @@
+{
+  "codec_iou_mean": 0.9201054232017535,
+  "codec_iou_min": 0.7927927927927928,
+  "excluded": {},
+  "files": {
+    "frames.jsonl.gz": {
+      "rows": 42,
+      "sha256": "bbf3eaa48fd0a30cb0bfdc17c3a34204959bfd26086693d68246a9674ac08a82"
+    },
+    "held-controls.jsonl.gz": {
+      "rows": 336,
+      "sha256": "0de4d5a74bdbafec956f97708dbc34d3f96b456f0a242c2f090244a8866e9fb0"
+    },
+    "held-gap8-inputs.jsonl.gz": {
+      "rows": 336,
+      "sha256": "c68b83e02b5e7d0a4693913b94c2603ee3bc7ac41d5f1527af275d87a8906a77"
+    },
+    "held-inputs.jsonl.gz": {
+      "rows": 336,
+      "sha256": "f58c6d0ad8bf9d0fb6f393f2335475181ac47fe19455e2b4ea96497338795352"
+    },
+    "held-key.jsonl.gz": {
+      "rows": 336,
+      "sha256": "d9bd611da912549d7150a742eca396d1e072ed84bb6eadf2517a2c29d27c29e6"
+    },
+    "source-audit.jsonl.gz": {
+      "rows": 14,
+      "sha256": "e0a283e22a8a5d934aee35160eb633eec752320de8a8dee9e5aa663c6dda487e"
+    }
+  },
+  "frame_identity": "sha256 of decoded 448x448 RGB bytes",
+  "grid": 64,
+  "id": "dual-foreground-photo-history-imagination-held-v1",
+  "pairs": 168,
+  "prior_sources": {
+    "501.jsonl": "268b0abcb790fb756e0546fa24aeee09dcb44817b49cb43cecd805ab3efbd6c8",
+    "513.jsonl": "f1bcce1f05c5aaaa2d875806385c1dcb5a55387e4bd68f5a0417a3a4daf5481f",
+    "521.jsonl": "a36a244032077ea2e62609aac410bf551473e71b637d063dd38ad600d5d0f7aa",
+    "534.jsonl": "114f33acda81b9f89fcb710fcd5b3e0f9584b60b4c12f4ebf4aaa2e395ae6ccc",
+    "566.jsonl": "160de50dcd8e09c3b23ba54522a5ea565ff287be43db767e96b1e6574a9d9a0e"
+  },
+  "rows": 336,
+  "source_manifest_sha256": "1062f60809fa0e5e9c9bb1264599cde3f5e747bc00638c91e336f497e6d51b25",
+  "source_revision": "934943c705f48eda573c00b12cb4cb4b10bc3d60",
+  "source_worlds": 14,
+  "split": "held-only",
+  "worlds": 14
+}
