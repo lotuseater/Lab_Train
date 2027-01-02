@@ -1,0 +1,80 @@
+{
+  "files": {
+    "held-diagnostic/inputs.jsonl.gz": {
+      "rows": 3120,
+      "sha256": "cc4e37f1f6dbdcd472ed0fd2cad180538739efa51e4c09dbc17a8478fe6d02ef"
+    },
+    "held-diagnostic/key.jsonl.gz": {
+      "rows": 3120,
+      "sha256": "3ac6a1deda9d422e002d31b12b710d334b753ba616693162d8743750d99fadfb"
+    },
+    "train/inputs.jsonl.gz": {
+      "rows": 8208,
+      "sha256": "9b186fad18947f6fb85e547a52785e5d53188d102b3db0f88990800d33bf57e2"
+    },
+    "train/key.jsonl.gz": {
+      "rows": 8208,
+      "sha256": "e6e40eb2a6a89ca731492f6e92d48b1a767710bee25ca5a3884741b8d528749e"
+    }
+  },
+  "grid": 48,
+  "held_diagnostic": {
+    "order_changes": 520,
+    "outlined": 1560,
+    "reciprocal_pairs": 1560,
+    "rows": 3120,
+    "target_absent": 1560,
+    "worlds": 65
+  },
+  "id": "photo-history-imagination-order-v1",
+  "sources": {
+    "edge": {
+      "files": {
+        "frames.jsonl.gz": "c5afe32d384c173167618b8748f138dfb388f6fa3757c5e0c1854c82f0ff24a6",
+        "train/inputs.jsonl.gz": "6fbba702da2089315d6cade93729b97d5ff02bec069300220d0e3853478fbfa3",
+        "train/key.jsonl.gz": "ca49b3b62c4fe8782a6783475c87dda71eccc0e1ec0410b0bc7cbee518cd8a65"
+      },
+      "partition": "train",
+      "root": "candidates/photo-hard-edge-train-v1/data/",
+      "source_revision": "b360396fae00f6dcd27a3a8e0a15bb0f57fc5836"
+    },
+    "held": {
+      "files": {
+        "frames.jsonl.gz": "bb376e54b7f1b6e2eefbf35478b3e9b425c0930d9975898d3d842eaa0bab8bfc",
+        "held/inputs.jsonl.gz": "61b00728f79615562c0bc74b79c242b9dbcd41c89407b2bd474c6b201369501c",
+        "held/key.jsonl.gz": "2fe3282723771afc37765df66249c5e4d29f8fe3d094fe5d139af7bd1f296d07"
+      },
+      "partition": "held",
+      "root": "candidates/photo-coordinate-control-v1/data/",
+      "source_revision": "614b990d4747e89b8b1ddf48aff3764d58b9e137"
+    },
+    "history": {
+      "files": {
+        "frames.jsonl.gz": "5c3e96b97b916a5488cfda8739d0d81961a2d480d07ceecb4d5ab457e5a1fbfb",
+        "train/gap-8/inputs.jsonl.gz": "ffe9fef88129793593c867a605566890bdb1f400d77ee546f2951904dd6bb23e",
+        "train/gap-8/key.jsonl.gz": "1fb30e23d7fba651d2ef599a890d1aa98b1a8ecf9dc88cb8094ebe55ff8b8f31"
+      },
+      "partition": "train/gap-8",
+      "root": "candidates/photo-history-diverse-v1/data/",
+      "source_revision": "5d5b2b9e75744ca80a109275f5f1f7d69d7007ca"
+    },
+    "pilot": {
+      "files": {
+        "frames.jsonl.gz": "e5199ec6c71fd9a07afc1aeb603cf52ed29718f75425d08b7dc376b33c59dffd",
+        "train/gap-8/inputs.jsonl.gz": "406fef106d4bd85a18117e464358ab36a2f483f9967b33876e7ab817ddfc0493",
+        "train/gap-8/key.jsonl.gz": "727f24141ee5402c170393d334c240f9bbe14cc037429597fe2e8c73324416df"
+      },
+      "partition": "train/gap-8",
+      "root": "candidates/independent-photo-history-v1/data/",
+      "source_revision": "248b2368172ac0a7380a6937618c6771c6747570"
+    }
+  },
+  "train": {
+    "order_changes": 1412,
+    "outlined": 4236,
+    "reciprocal_pairs": 3972,
+    "rows": 8208,
+    "target_absent": 3972,
+    "worlds": 231
+  }
+}
